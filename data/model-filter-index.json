@@ -1,6 +1,6 @@
 {
  "source": "https://www.ultimatespecs.com",
- "generatedAt": "2026-11-13",
+ "generatedAt": "2026-11-30",
  "models": [
   {
    "brand": "Audi",
@@ -4473,10 +4473,7 @@
      "mobileModel": "C",
      "bodies": [
       "Class C (W205 2019)",
-      "Class C Cabrio (A205 2019)",
-      "Class C Coupe (C205 2019)",
       "Class C Station (S205 2019)",
-      "Klasa C W205 Coupe Facelifting (autocentrum)",
       "Klasa C W205 Sedan Facelifting (adac)"
      ],
      "engines": {
@@ -4505,7 +4502,6 @@
        ],
        "2996": [
         333,
-        367,
         390
        ],
        "3982": [
@@ -4520,6 +4516,48 @@
        ],
        "1950": [
         150,
+        194,
+        245
+       ]
+      }
+     }
+    },
+    {
+     "code": "W205",
+     "phase": "рестайлинг",
+     "years": "2018–2023",
+     "mobileModel": "C",
+     "bodies": [
+      "Class C Cabrio (A205 2019)",
+      "Class C Coupe (C205 2019)",
+      "Klasa C W205 Coupe Facelifting (autocentrum)"
+     ],
+     "engines": {
+      "petrol": {
+       "1497": [
+        156,
+        184
+       ],
+       "1595": [
+        156
+       ],
+       "1991": [
+        258
+       ],
+       "2996": [
+        333,
+        367
+       ],
+       "3982": [
+        476,
+        510
+       ]
+      },
+      "diesel": {
+       "1597": [
+        160
+       ],
+       "1950": [
         160,
         194,
         245
@@ -4633,19 +4671,45 @@
     {
      "code": "W204",
      "phase": "весь выпуск",
-     "years": "2007–2014",
+     "years": "2011–2015",
      "mobileModel": "C",
      "bodies": [
       "C Class Coupe (C204)",
-      "Klasa C W204 Coupe (autocentrum)",
-      "Klasa C W204 Sedan (autocentrum)",
-      "W204 Class C"
+      "Klasa C W204 Coupe (autocentrum)"
      ],
      "engines": {
       "petrol": {
        "1595": [
         156
        ],
+       "1796": [
+        156,
+        184,
+        204
+       ],
+       "3498": [
+        306
+       ]
+      },
+      "diesel": {
+       "2143": [
+        170,
+        204
+       ]
+      }
+     }
+    },
+    {
+     "code": "W204",
+     "phase": "весь выпуск",
+     "years": "2007–2014",
+     "mobileModel": "C",
+     "bodies": [
+      "Klasa C W204 Sedan (autocentrum)",
+      "W204 Class C"
+     ],
+     "engines": {
+      "petrol": {
        "1796": [
         156,
         184,
@@ -4659,8 +4723,7 @@
        ],
        "3498": [
         272,
-        292,
-        306
+        292
        ],
        "6208": [
         457,
@@ -4885,11 +4948,7 @@
      "mobileModel": "E",
      "bodies": [
       "E Class (W212 2013)",
-      "E Class Cabrio (A207 2013)",
-      "E Class Coupe (C207 2013)",
       "E Class Estate (W212 2013)",
-      "Klasa E W212 Cabrio Facelifting (autocentrum)",
-      "Klasa E W212 Coupe Facelifting (autocentrum)",
       "Klasa E W212 Kombi Facelifting (autocentrum)",
       "Klasa E W212 Sedan Facelifting (autocentrum)",
       "Klasa E W212 Sedan Facelifting AMG (autocentrum)"
@@ -4953,8 +5012,6 @@
      "mobileModel": "E",
      "bodies": [
       "E Class (W212)",
-      "E Class Cabrio (A207)",
-      "E Class Coupe (C207)",
       "E Class Estate (W212)",
       "Klasa E W212 Kombi (autocentrum)",
       "Klasa E W212 Sedan (autocentrum)"
@@ -4970,16 +5027,10 @@
         231
        ],
        "3498": [
-        252,
         272,
-        292,
-        306
-       ],
-       "4663": [
-        408
+        292
        ],
        "5461": [
-        387,
         388
        ],
        "6208": [
@@ -4998,6 +5049,89 @@
        ],
        "2987": [
         211,
+        231,
+        265
+       ]
+      }
+     }
+    },
+    {
+     "code": "W212",
+     "phase": "рестайлинг (2013)",
+     "years": "2009–2017",
+     "mobileModel": "E",
+     "bodies": [
+      "E Class Cabrio (A207 2013)",
+      "E Class Coupe (C207 2013)",
+      "Klasa E W212 Cabrio Facelifting (autocentrum)",
+      "Klasa E W212 Coupe Facelifting (autocentrum)"
+     ],
+     "engines": {
+      "petrol": {
+       "1991": [
+        184,
+        211
+       ],
+       "2996": [
+        333
+       ],
+       "3498": [
+        252,
+        306
+       ],
+       "4663": [
+        408
+       ]
+      },
+      "diesel": {
+       "2143": [
+        170,
+        204
+       ],
+       "2987": [
+        252,
+        258
+       ]
+      }
+     }
+    },
+    {
+     "code": "W212",
+     "phase": "весь выпуск",
+     "years": "2009–2017",
+     "mobileModel": "E",
+     "bodies": [
+      "E Class Cabrio (A207)",
+      "E Class Coupe (C207)"
+     ],
+     "engines": {
+      "petrol": {
+       "1796": [
+        184,
+        204
+       ],
+       "3498": [
+        252,
+        292,
+        306
+       ],
+       "4663": [
+        408
+       ],
+       "5461": [
+        387,
+        388
+       ]
+      },
+      "diesel": {
+       "2143": [
+        170,
+        204
+       ],
+       "2148": [
+        170
+       ],
+       "2987": [
         231,
         265
        ]
@@ -6221,8 +6355,6 @@
      "mobileModel": "308",
      "bodies": [
       "308",
-      "308 I CC (autocentrum)",
-      "308 I CC Facelifting (autocentrum)",
       "308 I Hatchback 3-door (autocentrum)",
       "308 I Hatchback 5-door (autocentrum)",
       "308 I Hatchback 5-door Facelifting (autocentrum)",
@@ -6253,13 +6385,44 @@
         109,
         112
        ],
+       "1997": [
+        136,
+        140,
+        150,
+        163
+       ]
+      }
+     }
+    },
+    {
+     "code": "308 I",
+     "phase": "весь выпуск",
+     "years": "2009–2015",
+     "mobileModel": "308",
+     "bodies": [
+      "308 I CC (autocentrum)",
+      "308 I CC Facelifting (autocentrum)"
+     ],
+     "engines": {
+      "petrol": {
+       "1598": [
+        120,
+        140,
+        150,
+        156,
+        200
+       ]
+      },
+      "diesel": {
+       "1560": [
+        112
+       ],
        "1600": [
         112
        ],
        "1997": [
         136,
         140,
-        150,
         163
        ]
       }
@@ -10533,9 +10696,7 @@
      "mobileModel": "Golf",
      "bodies": [
       "Golf 6",
-      "Golf 6 Cabrio",
       "Golf 6 Variant",
-      "Golf VI Cabriolet (autocentrum)",
       "Golf VI Hatchback 3-door (autocentrum)",
       "Golf VI Hatchback 5-door (autocentrum)",
       "Golf VI II (autocentrum)",
@@ -10561,7 +10722,6 @@
        ],
        "1984": [
         210,
-        211,
         235,
         270,
         271
@@ -10577,6 +10737,39 @@
         140,
         150,
         170
+       ]
+      }
+     }
+    },
+    {
+     "code": "Golf VI",
+     "phase": "весь выпуск",
+     "years": "2011–2016",
+     "mobileModel": "Golf",
+     "bodies": [
+      "Golf 6 Cabrio",
+      "Golf VI Cabriolet (autocentrum)"
+     ],
+     "engines": {
+      "petrol": {
+       "1197": [
+        105
+       ],
+       "1390": [
+        122,
+        160
+       ],
+       "1984": [
+        211
+       ]
+      },
+      "diesel": {
+       "1598": [
+        105
+       ],
+       "1968": [
+        110,
+        140
        ]
       }
      }
@@ -18464,10 +18657,33 @@
     {
      "code": "207",
      "phase": "весь выпуск",
+     "years": "2007–2015",
+     "mobileModel": "207",
+     "bodies": [
+      "207 CC (autocentrum)"
+     ],
+     "engines": {
+      "petrol": {
+       "1598": [
+        120,
+        150,
+        156
+       ]
+      },
+      "diesel": {
+       "1560": [
+        109,
+        112
+       ]
+      }
+     }
+    },
+    {
+     "code": "207",
+     "phase": "весь выпуск",
      "years": "2006–2013",
      "mobileModel": "207",
      "bodies": [
-      "207 CC (autocentrum)",
       "207 Hatchback 3-door (autocentrum)",
       "207 Hatchback 5-door (autocentrum)",
       "207 SW (autocentrum)"
@@ -39926,13 +40142,11 @@
     },
     {
      "code": "Range Rover Evoque I",
-     "phase": "дорестайлинг",
-     "years": "2011–2015",
+     "phase": "рестайлинг",
+     "years": "2016–2018",
      "mobileModel": "Range Rover Evoque",
      "bodies": [
-      "Range Rover Evoque I Convertible (autocentrum)",
-      "Range Rover Evoque I SUV 5-door (autocentrum)",
-      "Range Rover Evoque I SUV Coupe (autocentrum)"
+      "Range Rover Evoque I Convertible (autocentrum)"
      ],
      "engines": {
       "petrol": {
@@ -39945,10 +40159,6 @@
         150,
         180,
         240
-       ],
-       "2179": [
-        150,
-        190
        ]
       }
      }
@@ -39976,6 +40186,29 @@
         150,
         180,
         240
+       ]
+      }
+     }
+    },
+    {
+     "code": "Range Rover Evoque I",
+     "phase": "дорестайлинг",
+     "years": "2011–2015",
+     "mobileModel": "Range Rover Evoque",
+     "bodies": [
+      "Range Rover Evoque I SUV 5-door (autocentrum)",
+      "Range Rover Evoque I SUV Coupe (autocentrum)"
+     ],
+     "engines": {
+      "petrol": {
+       "1999": [
+        240
+       ]
+      },
+      "diesel": {
+       "2179": [
+        150,
+        190
        ]
       }
      }
@@ -41859,10 +42092,25 @@
     {
      "code": "IS II",
      "phase": "весь выпуск",
+     "years": "2009–2015",
+     "mobileModel": "IS",
+     "bodies": [
+      "IS II Cabrio (autocentrum)"
+     ],
+     "engines": {
+      "petrol": {
+       "2500": [
+        208
+       ]
+      }
+     }
+    },
+    {
+     "code": "IS II",
+     "phase": "весь выпуск",
      "years": "2005–2012",
      "mobileModel": "IS",
      "bodies": [
-      "IS II Cabrio (autocentrum)",
       "IS II Sedan (autocentrum)"
      ],
      "engines": {

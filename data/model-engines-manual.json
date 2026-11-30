@@ -1288,6 +1288,243 @@
     "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mitsubishi/outlander/2generation-facelift/281938",
     "https://www.auto-data.net/en/mitsubishi-outlander-ii-facelift-2009-2.2-di-d-156hp-tc-sst-4wd-42195"
    ]
+  },
+  {
+   "match": {
+    "Марка": "Mercedes-Benz",
+    "Модель": "Klasa C",
+    "Поколение": "W205",
+    "Этап": "рестайлинг",
+    "Кузов": "Cabrio (A205 2019)"
+   },
+   "set": {
+    "Годы (проверено)": "2018–2023"
+   },
+   "why": "купе C205 и кабриолет A205 выпускались до 03/2023, седан и универсал W205 — до 2021; иначе форма гасит «Cabrio» у C 180 2022–2023 (владелец 2026-11-30)",
+   "source": [
+    "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_205",
+    "https://en.wikipedia.org/wiki/Mercedes-Benz_C-Class_(W205)"
+   ]
+  },
+  {
+   "match": {
+    "Марка": "Mercedes-Benz",
+    "Модель": "Klasa C",
+    "Поколение": "W205",
+    "Этап": "рестайлинг",
+    "Кузов": "Coupe (C205 2019)"
+   },
+   "set": {
+    "Годы (проверено)": "2018–2023"
+   },
+   "why": "купе C205 и кабриолет A205 выпускались до 03/2023, седан и универсал W205 — до 2021; иначе форма гасит «Cabrio» у C 180 2022–2023 (владелец 2026-11-30)",
+   "source": [
+    "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_205",
+    "https://en.wikipedia.org/wiki/Mercedes-Benz_C-Class_(W205)"
+   ]
+  },
+  {
+   "match": {
+    "Марка": "Mercedes-Benz",
+    "Модель": "Klasa C",
+    "Поколение": "W205",
+    "Этап": "рестайлинг",
+    "Кузов": "W205 Coupe Facelifting"
+   },
+   "set": {
+    "Годы (проверено)": "2018–2023"
+   },
+   "why": "купе C205 и кабриолет A205 выпускались до 03/2023, седан и универсал W205 — до 2021; иначе форма гасит «Cabrio» у C 180 2022–2023 (владелец 2026-11-30)",
+   "source": [
+    "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_205",
+    "https://en.wikipedia.org/wiki/Mercedes-Benz_C-Class_(W205)"
+   ]
+  },
+  {
+   "match": {
+    "Марка": "Mercedes-Benz",
+    "Модель": "Klasa C",
+    "Поколение": "W204",
+    "Кузов": "Coupe (C204)"
+   },
+   "set": {
+    "Годы (проверено)": "2011–2015"
+   },
+   "why": "купе C204 — с 2011 по 06/2015, седан W204 — до 05/2014",
+   "source": [
+    "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_204"
+   ]
+  },
+  {
+   "match": {
+    "Марка": "Mercedes-Benz",
+    "Модель": "Klasa C",
+    "Поколение": "W204",
+    "Кузов": "W204 Coupe (autocentrum)"
+   },
+   "set": {
+    "Годы (проверено)": "2011–2015"
+   },
+   "why": "купе C204 — с 2011 по 06/2015, седан W204 — до 05/2014",
+   "source": [
+    "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_204"
+   ]
+  },
+  {
+   "match": {
+    "Марка": "Mercedes-Benz",
+    "Модель": "Klasa E",
+    "Поколение": "W212",
+    "Кузов": "A207"
+   },
+   "set": {
+    "Годы (проверено)": "2009–2017"
+   },
+   "why": "купе C207 и кабриолет A207 — 2009–2017, седан W212 — до 01/2016",
+   "source": [
+    "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_207",
+    "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_212"
+   ]
+  },
+  {
+   "match": {
+    "Марка": "Mercedes-Benz",
+    "Модель": "Klasa E",
+    "Поколение": "W212",
+    "Кузов": "C207"
+   },
+   "set": {
+    "Годы (проверено)": "2009–2017"
+   },
+   "why": "купе C207 и кабриолет A207 — 2009–2017, седан W212 — до 01/2016",
+   "source": [
+    "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_207",
+    "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_212"
+   ]
+  },
+  {
+   "match": {
+    "Марка": "Mercedes-Benz",
+    "Модель": "Klasa E",
+    "Поколение": "W212",
+    "Кузов": "W212 Cabrio Facelifting"
+   },
+   "set": {
+    "Годы (проверено)": "2009–2017"
+   },
+   "why": "купе C207 и кабриолет A207 — 2009–2017, седан W212 — до 01/2016",
+   "source": [
+    "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_207",
+    "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_212"
+   ]
+  },
+  {
+   "match": {
+    "Марка": "Mercedes-Benz",
+    "Модель": "Klasa E",
+    "Поколение": "W212",
+    "Кузов": "W212 Coupe Facelifting"
+   },
+   "set": {
+    "Годы (проверено)": "2009–2017"
+   },
+   "why": "купе C207 и кабриолет A207 — 2009–2017, седан W212 — до 01/2016",
+   "source": [
+    "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_207",
+    "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_212"
+   ]
+  },
+  {
+   "match": {
+    "Марка": "Volkswagen",
+    "Модель": "Golf",
+    "Поколение": "Golf VI",
+    "Кузов": "Golf 6 Cabrio"
+   },
+   "set": {
+    "Годы (проверено)": "2011–2016"
+   },
+   "why": "Golf VI Cabrio — 06/2011–03/2016, хэтчбек Golf VI — до 12/2012",
+   "source": [
+    "https://de.wikipedia.org/wiki/VW_Golf_VI"
+   ]
+  },
+  {
+   "match": {
+    "Марка": "Volkswagen",
+    "Модель": "Golf",
+    "Поколение": "Golf VI",
+    "Кузов": "Golf VI Cabriolet"
+   },
+   "set": {
+    "Годы (проверено)": "2011–2016"
+   },
+   "why": "Golf VI Cabrio — 06/2011–03/2016, хэтчбек Golf VI — до 12/2012",
+   "source": [
+    "https://de.wikipedia.org/wiki/VW_Golf_VI"
+   ]
+  },
+  {
+   "match": {
+    "Марка": "Peugeot",
+    "Модель": "308",
+    "Поколение": "308 I",
+    "Кузов": "308 I CC"
+   },
+   "set": {
+    "Годы (проверено)": "2009–2015"
+   },
+   "why": "308 CC — с 04/2009, снят в 03/2015 последним из первого поколения 308",
+   "source": [
+    "https://de.wikipedia.org/wiki/Peugeot_308_I"
+   ]
+  },
+  {
+   "match": {
+    "Марка": "Peugeot",
+    "Модель": "207",
+    "Поколение": "207",
+    "Кузов": "207 CC"
+   },
+   "set": {
+    "Годы (проверено)": "2007–2015"
+   },
+   "why": "207 CC — с 2007 (замена 206 CC) до 05/2015, хэтчбек 207 — до 06/2012",
+   "source": [
+    "https://de.wikipedia.org/wiki/Peugeot_207",
+    "https://en.wikipedia.org/wiki/Peugeot_207"
+   ]
+  },
+  {
+   "match": {
+    "Марка": "Lexus",
+    "Модель": "IS",
+    "Поколение": "IS II",
+    "Кузов": "IS II Cabrio"
+   },
+   "set": {
+    "Годы (проверено)": "2009–2015"
+   },
+   "why": "IS C — 04/2009–2015, седан IS II — до 04/2013",
+   "source": [
+    "https://en.wikipedia.org/wiki/Lexus_IS"
+   ]
+  },
+  {
+   "match": {
+    "Марка": "Land Rover",
+    "Модель": "Range Rover Evoque",
+    "Поколение": "Range Rover Evoque I",
+    "Кузов": "Evoque I Convertible"
+   },
+   "set": {
+    "Годы (проверено)": "2016–2018",
+    "Этап": "рестайлинг"
+   },
+   "why": "кабриолет Evoque — с 06/2016 (уже после рестайлинга 2015) до 2018 модельного года",
+   "source": [
+    "https://en.wikipedia.org/wiki/Range_Rover_Evoque"
+   ]
   }
  ]
 }
