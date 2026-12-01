@@ -1,0 +1,58 @@
+2dad65df Merge remote-tracking branch 'origin/main' into ux4-analiz
+1|RES|/dealers/82/monitoring|200|84|2751|408412|47063
+2|RES|/dealers/82/monitoring|200|55|935|408412|47070
+3|RES|/dealers/82/monitoring|200|55|914|408412|47056
+4|RES|/dealers/82/monitoring|200|55|816|408412|47063
+5|RES|/dealers/82/monitoring|200|55|917|408412|47069
+1|RES|Monitoring:sortBy:price#82|200|26|278|134337|17602
+2|RES|Monitoring:sortBy:price#82|200|26|275|134337|17607
+3|RES|Monitoring:sortBy:price#82|200|26|269|134337|17604
+4|RES|Monitoring:sortBy:price#82|200|26|251|134337|17599
+5|RES|Monitoring:sortBy:price#82|200|26|262|134337|17605
+1|RES|Monitoring:setView:all#82|200|26|610|2779952|96520
+2|RES|Monitoring:setView:all#82|200|26|807|2779952|96523
+3|RES|Monitoring:setView:all#82|200|26|605|2779952|96524
+4|RES|Monitoring:setView:all#82|200|26|593|2779952|96527
+5|RES|Monitoring:setView:all#82|200|26|570|2779952|96522
+1|RES|/dealers/84/monitoring|200|45|684|447007|49014
+2|RES|/dealers/84/monitoring|200|45|667|447007|49009
+3|RES|/dealers/84/monitoring|200|45|690|447007|49019
+4|RES|/dealers/84/monitoring|200|45|649|447007|49014
+5|RES|/dealers/84/monitoring|200|45|715|447007|49009
+1|RES|Monitoring:sortBy:price#84|200|26|188|179072|20123
+2|RES|Monitoring:sortBy:price#84|200|26|185|179072|20127
+3|RES|Monitoring:sortBy:price#84|200|26|207|179072|20125
+4|RES|Monitoring:sortBy:price#84|200|26|206|179072|20122
+5|RES|Monitoring:sortBy:price#84|200|26|178|179072|20128
+1|RES|Monitoring:setView:all#84|200|26|306|1121738|54129
+2|RES|Monitoring:setView:all#84|200|26|323|1121738|54126
+3|RES|Monitoring:setView:all#84|200|26|280|1121738|54127
+4|RES|Monitoring:setView:all#84|200|26|311|1121738|54128
+5|RES|Monitoring:setView:all#84|200|26|291|1121738|54128
+1|RES|/dealers/13/monitoring|200|66|1337|686554|62909
+2|RES|/dealers/13/monitoring|200|48|824|686554|62903
+3|RES|/dealers/13/monitoring|200|48|823|686554|62910
+4|RES|/dealers/13/monitoring|200|48|820|686554|62911
+5|RES|/dealers/13/monitoring|200|48|833|686554|62913
+1|RES|Monitoring:sortBy:price#13|200|26|208|408654|33128
+2|RES|Monitoring:sortBy:price#13|200|26|190|408654|33125
+3|RES|Monitoring:sortBy:price#13|200|26|165|408654|33128
+4|RES|Monitoring:sortBy:price#13|200|26|173|408654|33126
+5|RES|Monitoring:sortBy:price#13|200|26|157|408654|33127
+1|RES|Monitoring:setView:all#13|200|26|164|408653|33149
+2|RES|Monitoring:setView:all#13|200|26|159|408653|33147
+3|RES|Monitoring:setView:all#13|200|26|178|408653|33151
+4|RES|Monitoring:setView:all#13|200|26|167|408653|33148
+5|RES|Monitoring:setView:all#13|200|26|147|408653|33146
+C|82|mon 0.046 / 0.017 / 0.015|analysis 0.544 / 0.487 / 0.484|listings 229
+C|84|mon 0.018 / 0.019 / 0.016|analysis 0.011 / 0.010 / 0.010|listings 92
+C|13|mon 0.010 / 0.009 / 0.009|analysis 0.070 / 0.061 / 0.057|listings 10
+C|38|mon 0.335 / 0.015 / 0.015|analysis 0.214 / 0.230 / 0.228|listings 339
+Q|6|select * from "monitoring_checks" where "monitoring_checks"."portal_search_id" = ? and "monitoring_checks"."portal_search_id" is not null and "monitoring_checks"."status"
+Q|4|select * from "portal_search_marks" where "portal_search_marks"."portal_search_id" = ? and "portal_search_marks"."portal_search_id" is not null
+Q|3|select * from "monitoring_checks" where "monitoring_checks"."portal_search_id" = ? and "monitoring_checks"."portal_search_id" is not null order by "id" desc limit N
+Q|3|select * from "portal_searches" where "client_group" = ? and "user_id" = ? order by "id" asc
+Q|3|select * from "portal_searches" where "portal_searches"."id" = ? limit N
+Q|2|select * from "calculator_templates" where "company_id" is null order by "version" desc limit N
+Q|2|select * from "monitoring_checks" where "monitoring_checks"."portal_search_id" = ? and "monitoring_checks"."portal_search_id" is not null and ("queued_at" >= ? or ("monit
+Q|2|select exists(select * from "portal_searches" where "client_group" = ? and "user_id" = ? and "portal_searches"."id" != ?) as "exists"
