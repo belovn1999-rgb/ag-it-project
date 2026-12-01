@@ -1,0 +1,51 @@
+1|RES|/dealers/82/monitoring|200|44|818|414880|47981
+2|RES|/dealers/82/monitoring|200|44|831|414880|47971
+3|RES|/dealers/82/monitoring|200|44|763|414880|47970
+4|RES|/dealers/82/monitoring|200|44|788|414880|47968
+5|RES|/dealers/82/monitoring|200|44|813|414880|47980
+1|RES|Monitoring:sortBy:price#82|200|17|258|134337|17600
+2|RES|Monitoring:sortBy:price#82|200|17|229|134337|17602
+3|RES|Monitoring:sortBy:price#82|200|17|251|134337|17594
+4|RES|Monitoring:sortBy:price#82|200|17|247|134337|17601
+5|RES|Monitoring:sortBy:price#82|200|17|236|134337|17606
+1|RES|Monitoring:setView:all#82|200|17|815|2103664|83555
+2|RES|Monitoring:setView:all#82|200|17|750|2103664|83557
+3|RES|Monitoring:setView:all#82|200|17|700|2103664|83552
+4|RES|Monitoring:setView:all#82|200|17|794|2103664|83551
+5|RES|Monitoring:setView:all#82|200|17|707|2103664|83560
+1|RES|/dealers/84/monitoring|200|56|1983|446731|48962
+2|RES|/dealers/84/monitoring|200|34|742|446731|48957
+3|RES|/dealers/84/monitoring|200|34|637|446731|48957
+4|RES|/dealers/84/monitoring|200|34|676|446731|48960
+5|RES|/dealers/84/monitoring|200|34|710|446731|48957
+1|RES|Monitoring:sortBy:price#84|200|17|174|179072|20122
+2|RES|Monitoring:sortBy:price#84|200|17|166|179072|20127
+3|RES|Monitoring:sortBy:price#84|200|17|172|179072|20122
+4|RES|Monitoring:sortBy:price#84|200|17|186|179072|20126
+5|RES|Monitoring:sortBy:price#84|200|17|190|179072|20129
+1|RES|Monitoring:setView:all#84|200|17|339|889783|50609
+2|RES|Monitoring:setView:all#84|200|17|339|889783|50608
+3|RES|Monitoring:setView:all#84|200|17|335|889783|50610
+4|RES|Monitoring:setView:all#84|200|17|338|889783|50607
+5|RES|Monitoring:setView:all#84|200|17|332|889783|50610
+1|RES|/dealers/13/monitoring|200|55|1129|648366|63426
+2|RES|/dealers/13/monitoring|200|37|734|648366|63429
+3|RES|/dealers/13/monitoring|200|37|783|648366|63426
+4|RES|/dealers/13/monitoring|200|37|801|648366|63428
+5|RES|/dealers/13/monitoring|200|37|793|648366|63430
+1|RES|Monitoring:sortBy:price#13|200|17|167|363873|32646
+2|RES|Monitoring:sortBy:price#13|200|17|182|363873|32644
+3|RES|Monitoring:sortBy:price#13|200|17|179|363873|32650
+4|RES|Monitoring:sortBy:price#13|200|17|169|363873|32648
+5|RES|Monitoring:sortBy:price#13|200|17|172|363873|32645
+1|RES|Monitoring:setView:all#13|200|17|162|363872|32636
+2|RES|Monitoring:setView:all#13|200|17|156|363872|32636
+3|RES|Monitoring:setView:all#13|200|17|170|363872|32642
+4|RES|Monitoring:setView:all#13|200|17|169|363872|32638
+5|RES|Monitoring:setView:all#13|200|17|200|363872|32638
+Q|3|select * from "monitoring_checks" where "monitoring_checks"."portal_search_id" = ? and "monitoring_checks"."portal_search_id" is not null and "monitoring_checks"."status"
+Q|3|select * from "portal_searches" where "client_group" = ? and "user_id" = ? order by "id" asc
+Q|2|select * from "monitoring_checks" where "monitoring_checks"."portal_search_id" = ? and "monitoring_checks"."portal_search_id" is not null order by "id" desc limit N
+Q|2|select * from "calculator_templates" where "company_id" is null order by "version" desc limit N
+Q|2|select exists(select * from "portal_searches" where "client_group" = ? and "user_id" = ? and "portal_searches"."id" != ?) as "exists"
+Q|2|select * from "portal_searches" where "portal_searches"."id" = ? limit N
