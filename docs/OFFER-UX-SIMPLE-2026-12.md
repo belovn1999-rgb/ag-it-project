@@ -130,3 +130,23 @@ xDrive45e, AutoScout24, дочитан), оффер 11 (Kia, mobile.de, не д�
   открывались.
 - Тестовый оффер 12 «TEST · аукцион» (виден только владельцу, клиенту не отправлялся) остаётся до шага 4 для макетов на
   настоящих данных, потом — в архив.
+
+## Шаг 2 — как делают другие (02.12, источники — ссылки)
+
+Задача «собрать предложение клиенту и отдать его» есть у программ счетов и коммерческих предложений; страница клиента —
+у площадок продажи машин. Прочитаны справки Stripe, HubSpot, PandaDoc, Qwilr и живая страница машины Carvago (1440 и
+375 px). Редакторы Stripe, HubSpot и PandaDoc своими глазами не видели (нужен вход) — только их справку.
+
+| Что | Что делают почти все | Мы сейчас (шаг 1) |
+|---|---|---|
+| Список | Строка: клиент, сумма, состояние, дата; редкие действия у строки («Duplicate», «Delete») — в меню «⋯»; одна главная кнопка «Create»; черновик сохраняется сам ([Stripe](https://docs.stripe.com/invoicing/dashboard)); ссылку и письмо можно отдать прямо из списка ([HubSpot](https://knowledge.hubspot.com/quotes/create-and-send-quotes)) | 6 офферов на экране; 3 редких действия в шапке; недочитанные — «—» без подсказки (Г1–Г5) |
+| Новый документ | Одна кнопка «Create» — и сразу редактор; шаблон выбирают одним списком ([Stripe](https://docs.stripe.com/invoicing/dashboard), [HubSpot](https://knowledge.hubspot.com/quotes/create-and-send-quotes)) | Окно с 3 вкладками, открывается вкладкой лота, вопрос об альтернативах — первым, кнопка ниже края окна (Г10–Г13) |
+| Редактор | Документ — главный на экране: правят щелчком по части листа или в узкой боковой панели, части листа скрывают переключателями ([HubSpot](https://knowledge.hubspot.com/quotes/create-and-send-quotes)); справа — живой предпросмотр PDF, письма и страницы клиента вкладками ([Stripe](https://docs.stripe.com/get-started/use-cases/invoices)); у каждой части свои настройки на ней самой ([Qwilr](https://help.qwilr.com/article/175-getting-documents-accepted)); логотип, цвета, фирма — в общих настройках, не в каждом документе ([Stripe](https://docs.stripe.com/get-started/use-cases/invoices), [HubSpot](https://knowledge.hubspot.com/quotes/create-and-send-quotes)) | Лист — уменьшенная копия слева; правка — 15 блоков справа; «Тексты листа» — 37 полей; «Фирма в оффере» и «Контакт менеджера» — в каждом оффере (Д1, Д3, Д4, Д8, А7) |
+| Отдать клиенту | Одна главная кнопка вверху справа («Review invoice» / «Share» / «Review and send»); она открывает одно окно со всеми способами — ссылка, PDF, письмо, SMS ([Stripe](https://docs.stripe.com/invoicing/dashboard), [HubSpot](https://knowledge.hubspot.com/quotes/create-and-send-quotes), [PandaDoc](https://support.pandadoc.com/en/articles/9714673-send-and-sign-a-document-new-experience)); перед отправкой программа сама говорит, чего не хватает ([PandaDoc](https://support.pandadoc.com/en/articles/9714673-send-and-sign-a-document-new-experience), у HubSpot — нельзя без сделки, клиента и строки); после — состояние «отправлено / просмотрено» ([PandaDoc](https://support.pandadoc.com/en/articles/9714673-send-and-sign-a-document-new-experience)) | 6 кнопок отдачи в двух местах; синяя «Отметить отправленным» ничего не отправляет; аукцион «отмечается» без ставки (Д2, А3) |
+| Страница клиента | Одна главная кнопка у цены, одна на страницу ([Qwilr](https://help.qwilr.com/article/175-getting-documents-accepted): «одно Accept на страницу»; Carvago — «Kup teraz»); на телефоне сверху фото, сразу под ним название, 5 фактов, оценка цены плашкой («Atrakcyjna cena») и цена; полоса «цена + главная кнопка» — при прокрутке ([Carvago](https://carvago.com/pl/samochod/89328466/volkswagen-t-roc-1-0-tsi-r-line-81-kw), живая страница 02.12) | 1440 — близко к образцу; 375 — сверху карточка текстом, фото с 639 px, цена с 1 037 px; нижняя полоса есть всегда (П2) |
+| Правило | Главное — сразу, редкое — по запросу, не больше двух уровней ([NN/g, progressive disclosure](https://www.nngroup.com/articles/progressive-disclosure/)) | Редкие настройки раскрыты всегда |
+
+**Наше отличие — оставить и вынести наверх:** «под ключ» в Польше с расчётом по строкам и сноской; оценка машины по
+объявлению или отчёту эксперта (у образцов документ без оценки); оффер с аукциона до торгов — прямого образца нет,
+ближе всего — проверка «чего не хватает» перед отправкой (PandaDoc, HubSpot); один лист и для PDF, и для ссылки.
+Картинка «наша `/o/` против Carvago на 375 px» — `~/cloude/.tools/ux-offer/step2/` (не в git).
