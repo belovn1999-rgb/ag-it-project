@@ -1,0 +1,64 @@
+1|RES|/dealers/82?analiza=1|200|52|1416|1365343|115497
+2|RES|/dealers/82?analiza=1|200|52|1366|1365343|115495
+3|RES|/dealers/82?analiza=1|200|52|1337|1365343|115499
+4|RES|/dealers/82?analiza=1|200|52|1409|1365343|115516
+5|RES|/dealers/82?analiza=1|200|52|1595|1365343|115504
+1|RES|Analysis:sortBy:price#82|200|18|763|981817|70827
+2|RES|Analysis:sortBy:price#82|200|18|768|981817|70829
+3|RES|Analysis:sortBy:price#82|200|18|744|981817|70824
+4|RES|Analysis:sortBy:price#82|200|18|637|981817|70830
+5|RES|Analysis:sortBy:price#82|200|18|734|981817|70826
+1|RES|Analysis:showMore#82|200|18|794|1315874|84457
+2|RES|Analysis:showMore#82|200|18|740|1315874|84451
+3|RES|Analysis:showMore#82|200|18|697|1315874|84452
+4|RES|Analysis:showMore#82|200|18|652|1315874|84456
+5|RES|Analysis:showMore#82|200|18|701|1315874|84450
+1|RES|/dealers/82/analysis/pdf|200|9|2941|300815|249413
+2|RES|/dealers/82/analysis/pdf|200|9|3015|300815|249413
+3|RES|/dealers/82/analysis/pdf|200|9|3021|300815|249413
+4|RES|/dealers/82/analysis/pdf|200|9|3049|300815|249413
+5|RES|/dealers/82/analysis/pdf|200|9|3148|300815|249413
+1|RES|/dealers/84?analiza=1|404|1|25|6606|2135
+2|RES|/dealers/84?analiza=1|404|1|29|6606|2135
+3|RES|/dealers/84?analiza=1|404|1|30|6606|2135
+4|RES|/dealers/84?analiza=1|404|1|29|6606|2135
+5|RES|/dealers/84?analiza=1|404|1|27|6606|2135
+1|ERR|Analysis:sortBy:price|Illuminate\View\ViewException: App\Livewire\Dealers\Analysis::mount(): Argument #1 ($portalSearch) must be of type App\Models\PortalSearch, null given, called in /home/zrok/app/platform/vendor/laravel/framework/src/Illuminate/Conta
+2|ERR|Analysis:sortBy:price|Illuminate\View\ViewException: App\Livewire\Dealers\Analysis::mount(): Argument #1 ($portalSearch) must be of type App\Models\PortalSearch, null given, called in /home/zrok/app/platform/vendor/laravel/framework/src/Illuminate/Conta
+3|ERR|Analysis:sortBy:price|Illuminate\View\ViewException: App\Livewire\Dealers\Analysis::mount(): Argument #1 ($portalSearch) must be of type App\Models\PortalSearch, null given, called in /home/zrok/app/platform/vendor/laravel/framework/src/Illuminate/Conta
+4|ERR|Analysis:sortBy:price|Illuminate\View\ViewException: App\Livewire\Dealers\Analysis::mount(): Argument #1 ($portalSearch) must be of type App\Models\PortalSearch, null given, called in /home/zrok/app/platform/vendor/laravel/framework/src/Illuminate/Conta
+5|ERR|Analysis:sortBy:price|Illuminate\View\ViewException: App\Livewire\Dealers\Analysis::mount(): Argument #1 ($portalSearch) must be of type App\Models\PortalSearch, null given, called in /home/zrok/app/platform/vendor/laravel/framework/src/Illuminate/Conta
+1|ERR|Analysis:showMore|Illuminate\View\ViewException: App\Livewire\Dealers\Analysis::mount(): Argument #1 ($portalSearch) must be of type App\Models\PortalSearch, null given, called in /home/zrok/app/platform/vendor/laravel/framework/src/Illuminate/Conta
+2|ERR|Analysis:showMore|Illuminate\View\ViewException: App\Livewire\Dealers\Analysis::mount(): Argument #1 ($portalSearch) must be of type App\Models\PortalSearch, null given, called in /home/zrok/app/platform/vendor/laravel/framework/src/Illuminate/Conta
+3|ERR|Analysis:showMore|Illuminate\View\ViewException: App\Livewire\Dealers\Analysis::mount(): Argument #1 ($portalSearch) must be of type App\Models\PortalSearch, null given, called in /home/zrok/app/platform/vendor/laravel/framework/src/Illuminate/Conta
+4|ERR|Analysis:showMore|Illuminate\View\ViewException: App\Livewire\Dealers\Analysis::mount(): Argument #1 ($portalSearch) must be of type App\Models\PortalSearch, null given, called in /home/zrok/app/platform/vendor/laravel/framework/src/Illuminate/Conta
+5|ERR|Analysis:showMore|Illuminate\View\ViewException: App\Livewire\Dealers\Analysis::mount(): Argument #1 ($portalSearch) must be of type App\Models\PortalSearch, null given, called in /home/zrok/app/platform/vendor/laravel/framework/src/Illuminate/Conta
+1|RES|/dealers/84/analysis/pdf|404|1|19|6606|2135
+2|RES|/dealers/84/analysis/pdf|404|1|21|6606|2135
+3|RES|/dealers/84/analysis/pdf|404|1|20|6606|2135
+4|RES|/dealers/84/analysis/pdf|404|1|23|6606|2135
+5|RES|/dealers/84/analysis/pdf|404|1|19|6606|2135
+1|RES|/dealers/13?analiza=1|200|42|896|976676|93252
+2|RES|/dealers/13?analiza=1|200|42|945|976676|93237
+3|RES|/dealers/13?analiza=1|200|42|949|976676|93243
+4|RES|/dealers/13?analiza=1|200|42|998|976676|93224
+5|RES|/dealers/13?analiza=1|200|42|1105|976676|93234
+1|RES|Analysis:sortBy:price#13|200|18|189|473525|44445
+2|RES|Analysis:sortBy:price#13|200|18|209|473525|44443
+3|RES|Analysis:sortBy:price#13|200|18|212|473525|44442
+4|RES|Analysis:sortBy:price#13|200|18|205|473525|44447
+5|RES|Analysis:sortBy:price#13|200|18|195|473525|44443
+1|RES|Analysis:showMore#13|200|18|212|473522|44544
+2|RES|Analysis:showMore#13|200|18|215|473522|44546
+3|RES|Analysis:showMore#13|200|18|201|473522|44541
+4|RES|Analysis:showMore#13|200|18|191|473522|44542
+5|RES|Analysis:showMore#13|200|18|207|473522|44543
+1|RES|/dealers/13/analysis/pdf|200|9|1956|237387|217415
+2|RES|/dealers/13/analysis/pdf|200|9|1969|237387|217415
+3|RES|/dealers/13/analysis/pdf|200|9|1938|237387|217415
+4|RES|/dealers/13/analysis/pdf|200|9|1785|237387|217415
+5|RES|/dealers/13/analysis/pdf|200|9|1870|237387|217415
+C|82|mon 0.040 / 0.007 / 0.007|analysis 0.619 / 0.591 / 0.541|listings 11
+C|84|нет
+C|13|mon 0.013 / 0.011 / 0.010|analysis 0.072 / 0.065 / 0.067|listings 11
+C|38|mon 0.333 / 0.023 / 0.017|analysis 0.230 / 0.273 / 0.261|listings 339
