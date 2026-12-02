@@ -1,0 +1,44 @@
+1|RES|/dealers/82?analiza=1|200|55|1319|1369147|116153
+2|RES|/dealers/82?analiza=1|200|55|1292|1369147|116170
+3|RES|/dealers/82?analiza=1|200|55|1403|1369147|116171
+4|RES|/dealers/82?analiza=1|200|55|1510|1369147|116156
+5|RES|/dealers/82?analiza=1|200|55|1459|1369147|116158
+1|RES|Analysis:sortBy:price#82|200|18|792|983285|71157
+2|RES|Analysis:sortBy:price#82|200|18|704|983285|71151
+3|RES|Analysis:sortBy:price#82|200|18|638|983285|71153
+4|RES|Analysis:sortBy:price#82|200|18|674|983285|71154
+5|RES|Analysis:sortBy:price#82|200|18|734|983285|71152
+1|RES|Analysis:showMore#82|200|18|747|1317342|84788
+2|RES|Analysis:showMore#82|200|18|652|1317342|84785
+3|RES|Analysis:showMore#82|200|18|652|1317342|84786
+4|RES|Analysis:showMore#82|200|18|631|1317342|84786
+5|RES|Analysis:showMore#82|200|18|681|1317342|84787
+1|RES|/dealers/82/analysis/pdf|200|9|2950|300815|249413
+2|RES|/dealers/82/analysis/pdf|200|9|3002|300815|249413
+3|RES|/dealers/82/analysis/pdf|200|9|2940|300815|249413
+4|RES|/dealers/82/analysis/pdf|200|9|3095|300815|249413
+5|RES|/dealers/82/analysis/pdf|200|9|2782|300815|249413
+1|RES|/dealers/13?analiza=1|200|45|944|981409|94271
+2|RES|/dealers/13?analiza=1|200|45|962|981409|94275
+3|RES|/dealers/13?analiza=1|200|45|1005|981409|94272
+4|RES|/dealers/13?analiza=1|200|45|1030|981409|94268
+5|RES|/dealers/13?analiza=1|200|45|963|981409|94269
+1|RES|Analysis:sortBy:price#13|200|18|194|475585|44806
+2|RES|Analysis:sortBy:price#13|200|18|187|475585|44804
+3|RES|Analysis:sortBy:price#13|200|18|254|475585|44805
+4|RES|Analysis:sortBy:price#13|200|18|225|475585|44806
+5|RES|Analysis:sortBy:price#13|200|18|190|475585|44805
+1|RES|Analysis:showMore#13|200|18|228|475582|44903
+2|RES|Analysis:showMore#13|200|18|229|475582|44905
+3|RES|Analysis:showMore#13|200|18|180|475582|44908
+4|RES|Analysis:showMore#13|200|18|195|475582|44905
+5|RES|Analysis:showMore#13|200|18|179|475582|44909
+1|RES|/dealers/13/analysis/pdf|200|9|1826|237387|217415
+2|RES|/dealers/13/analysis/pdf|200|9|1983|237387|217415
+3|RES|/dealers/13/analysis/pdf|200|9|1841|237387|217415
+4|RES|/dealers/13/analysis/pdf|200|9|1858|237387|217415
+5|RES|/dealers/13/analysis/pdf|200|9|1858|237387|217415
+C|82|mon 0.295 / 0.007 / 0.007|analysis 0.499 / 0.527 / 0.495|listings 11
+C|84|нет
+C|13|mon 0.409 / 0.010 / 0.010|analysis 0.058 / 0.066 / 0.065|listings 11
+C|38|mon 0.340 / 0.026 / 0.016|analysis 0.221 / 0.230 / 0.231|listings 339
