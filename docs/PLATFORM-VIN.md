@@ -815,6 +815,7 @@ Ford 60, BMW 56, Peugeot 38, Volvo 34, Audi 31, Toyota 27, Ford Pro 25, Nissan 2
   входа. Только европейские VIN (WMI: W, V, S, T, Z, Y, K для Hyundai / Kia из ЕС и Кореи; без США и Канады — каталог ЕС их
   не знает). Пул — вне репозитория, `~/cloude/.tools/vin-runs/pool.csv` (VIN, марка, модель, год, топливо, объём, коробка,
   мощность, опции из объявления, ссылка); в мозге и отчётах VIN скрыт («WF0FXXWPMF******»).
+- *Пул собран 04.12:* 49 VIN, 16 марок (у Fiat — 4), годы 2011–2024; бензин, дизель, мягкий гибрид 48 V (Tucson, 500X), HEV (RAV4, Captur), PHEV (Tucson, 3008, XC60, GLC 300 de); Jeep — 2 из Италии (ZAC) и Compass 2012 рынка ЕС. Ожидаемые значения взяты из объявлений carsbat (не проверены) — файл `~/cloude/.tools/vin-runs/pool.csv`.
 - *Выбор:* 3 VIN на марку — разные годы (2016–2018, 2019–2021, 2022–2025) и двигатели (дизель, бензин, гибрид / PHEV).
   Марки по частоте отчётов: Hyundai, Kia, Ford, BMW, Peugeot, Volvo, Audi, Toyota, Nissan, Mercedes, Fiat, Volkswagen,
   Skoda, Opel, Renault, Jeep (+ 2 упавших Jeep 174, 175) — около 50 проверок, при пределе 10 в день — 5 дней.
