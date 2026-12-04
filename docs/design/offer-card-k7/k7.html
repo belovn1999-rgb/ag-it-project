@@ -1,0 +1,30 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><title>К7 — уборка</title>
+<style>
+body{font-family:-apple-system,Segoe UI,Roboto,sans-serif;margin:0;background:#f4f6f8;color:#1d2733}
+.wrap{width:1280px;box-sizing:border-box;margin:0 auto;padding:22px 28px 28px;position:relative}
+.tag{position:absolute;left:12px;top:8px;background:#1d2733;color:#fff;font:600 12px/1 sans-serif;padding:5px 8px;border-radius:4px}
+h1{font-size:22px;margin:18px 0 4px}.sub{color:#5b6b7a;font-size:14px;margin:0 0 14px}
+table{width:100%;border-collapse:collapse;font-size:13px;background:#fff;border:1px solid #dde3e9;border-radius:12px;overflow:hidden}
+th,td{padding:9px 10px;border-bottom:1px solid #e6ebf0;text-align:left;vertical-align:top}
+th{color:#5b6b7a;font-weight:600;font-size:12px;background:#f8fafc}
+td.n{font-weight:700;color:#1a5b80;width:22px}
+.s{display:inline-block;border-radius:999px;padding:3px 9px;font-weight:600;font-size:12px;white-space:nowrap}
+.done{background:#e6f4ea;color:#1d7a3a}.ask{background:#fff4ea;color:#9a4a0c}.igor{background:#eef0ff;color:#3b3f9e}
+.note{font-size:12px;color:#5b6b7a;margin-top:10px}
+</style></head><body><div class="wrap">
+<span class="tag">К7 · что осталось убрать</span>
+<h1>К7 «Уборка»: что уже убрано и что ждёт решения</h1>
+<p class="sub">Данные сервера на 04.12 (только чтение базы). Старые офферы не трогаем: их фото и копии объявлений остаются.</p>
+<table>
+<tr><th>№</th><th>Что убрать по плану</th><th>Что сейчас на сервере</th><th>Статус</th><th>Что предлагаю</th></tr>
+<tr><td class="n">1</td><td>Свои копии фото у новых офферов</td><td>С К4 и К6 фото нового оффера берутся из карточки машины. Новых офферов без карточки после К6 — 0. Своих копий — 5 офферов, все сделаны до К4.</td><td><span class="s done">уже сделано</span></td><td>Ничего не удалять. Запасной путь (если карточку записать не удалось) оставить.</td></tr>
+<tr><td class="n">2</td><td>Копия объявления (архив O2) у новых офферов</td><td>С К4 копией служит карточка. 2 оффера со своей копией — до К4, 1 — через карточку.</td><td><span class="s done">уже сделано</span></td><td>Ничего не удалять.</td></tr>
+<tr><td class="n">3</td><td>Старая папка расширения «Zrok»</td><td>Убрана в К5. Старая кнопка «Скачать» в «Chrome» ведёт на общий архив.</td><td><span class="s done">уже сделано</span></td><td>—</td></tr>
+<tr><td class="n">4</td><td>Старые ключи расширений (одно право)</td><td>Старых ключей 9. Восемь не работали с 28.10 или ни разу. Один ключ «Zrok» учётной записи «Администратор» работал 28.11 — там стоит старое расширение. Новых ключей 3, работают (последний раз 04.12).</td><td><span class="s ask">ваше «да»</span></td><td>Шаг 1: на компьютере с учётной записью «Администратор» поставить новое расширение. Шаг 2: платформа перестаёт принимать старые ключи, 9 старых ключей отключаются.</td></tr>
+<tr><td class="n">5</td><td>Предел фото 60 внутри расширения</td><td>Предел задаёт сервер (30 фото). Число 60 в расширении лишнее.</td><td><span class="s ask">ваше «да»</span></td><td>Убрать вместе с п. 4: одна переустановка расширения вместо двух.</td></tr>
+<tr><td class="n">6</td><td>Ручная «Цена для клиента» в черновике «Zrok»</td><td>Есть у 1 из 5 черновиков, последний раз 20.10.</td><td><span class="s igor">раздел Игоря</span></td><td>Записка Игорю: поле убрать, цену считает оффер.</td></tr>
+<tr><td class="n">7</td><td>«Результаты» в «Chrome» и «Архив объявлений» — один список карточек</td><td>Сейчас два списка: машины расширения и машины офферов — часто одни и те же.</td><td><span class="s igor">раздел Игоря</span></td><td>Записка Игорю, потом макет «до / после».</td></tr>
+<tr><td class="n">8</td><td>Две страницы подключения одного расширения</td><td>«Офферы → Расширение» и «Chrome → Расширение».</td><td><span class="s igor">раздел Игоря</span></td><td>Оставить одну. Решает Игорь вместе с п. 7.</td></tr>
+</table>
+<p class="note">Источник цифр: таблицы <code>personal_access_tokens</code>, <code>offers</code>, <code>zrok_cards</code> на сервере, 04.12.2026.</p>
+</div></body></html>
