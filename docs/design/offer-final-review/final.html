@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><style>
+*{box-sizing:border-box}
+body{margin:0;padding:28px;font:15px/1.45 -apple-system,Helvetica,Arial,sans-serif;background:#eef2f5;color:#1b2733;width:1500px}
+.label{position:absolute;top:10px;left:12px;background:#1a5b80;color:#fff;font-weight:700;padding:5px 12px;border-radius:6px;font-size:14px}
+h1{margin:22px 0 4px;font-size:24px}
+.sub{color:#5a6b7a;margin-bottom:18px}
+.row{display:flex;gap:24px;align-items:flex-start}
+.shot{position:relative;background:#fff;border-radius:14px;padding:10px;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+.wrap{position:relative}
+.shot img{display:block;width:375px;border-radius:8px}
+.cap{font-weight:600;margin:4px 2px 8px;font-size:14px}
+.m{position:absolute;width:34px;height:34px;border-radius:50%;background:#ea7317;color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:17px;border:3px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.35)}
+.box{position:absolute;border:3px solid #ea7317;border-radius:8px}
+.side{flex:1;min-width:0}
+table{border-collapse:collapse;width:100%;background:#fff;border-radius:12px;overflow:hidden;margin-bottom:16px}
+th,td{padding:8px 10px;border-bottom:1px solid #e3e8ee;text-align:left;vertical-align:top;font-size:14px}
+th{background:#f4f7fa;font-size:13px;color:#4a5b6b}
+.up{color:#1f7a3d;font-weight:700}
+.f{background:#fff;border-radius:12px;padding:10px 14px;margin-bottom:10px;display:flex;gap:12px}
+.n{flex:none;width:28px;height:28px;border-radius:50%;background:#ea7317;color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center}
+.f b{display:block}
+.tag{display:inline-block;font-size:12px;padding:1px 8px;border-radius:10px;background:#fde7d6;color:#9a4a0c;margin-left:6px;font-weight:600}
+.tag.g{background:#e3eef5;color:#1a5b80}
+</style></head><body>
+<div class="label">Финальный разбор «Офферов» · 04.12 · живой сервер, PL</div>
+<h1>Что стало и что осталось</h1>
+<div class="sub">Баллы — оценка, не замер. Высота и слова — замер на живом сервере (1440 × 900 и 375 × 812 px).</div>
+<div class="row">
+  <div class="shot"><div class="cap">Главная, телефон</div>
+    <div class="wrap"><img src="list-375.jpg">
+    <div class="box" style="left:90px;top:577px;width:80px;height:26px"></div>
+    <div class="m" style="left:150px;top:545px">1</div>
+    <div class="box" style="left:30px;top:518px;width:322px;height:90px;border-style:dashed"></div>
+    <div class="m" style="left:335px;top:600px">2</div></div>
+  </div>
+  <div class="shot"><div class="cap">Оффер с аукциона, телефон</div>
+    <div class="wrap"><img src="tabs-375.jpg">
+    <div class="box" style="left:12px;top:302px;width:351px;height:40px"></div>
+    <div class="m" style="left:335px;top:262px">3</div>
+    <div class="box" style="left:32px;top:722px;width:310px;height:40px"></div>
+    <div class="m" style="left:325px;top:690px">4</div></div>
+  </div>
+  <div class="side">
+    <table>
+      <tr><th>Экран</th><th>Балл</th><th>Высота 1440 / 375</th><th>Слов 1440 / 375</th></tr>
+      <tr><td>Главная</td><td>64 → 88 → <span class="up">90</span></td><td>1 079 / 1 519 → 1 076 / 1 539</td><td>217 / 184 → 191 / 160</td></tr>
+      <tr><td>Оффер дилера (8)</td><td>45 → 85 → <span class="up">89</span></td><td>1 723 / 2 711 → 1 511 / 2 371</td><td>362 / 341 → 240 / 219</td></tr>
+      <tr><td>Оффер с аукциона (12)</td><td>42 → 84 → <span class="up">88</span></td><td>1 674 / 2 955 → 1 520 / 2 736</td><td>397 / 376 → 301 / 282</td></tr>
+      <tr><td>PDF и страница клиента</td><td>78 → 78 → <span class="up">88</span></td><td>PDF 2 листа у обоих</td><td>—</td></tr>
+    </table>
+    <div class="f"><div class="n">1</div><div><b>Открыть оффер = сдвинуть его дату <span class="tag">важно</span></b>
+      Оффер 8 не правили с 27.10. Я его только открыл, и в списке стало «Szkic · 04.12». Ещё он поднялся на 2-е место: список идёт по дате изменения. Причина: при открытии раз в час ставится поиск на Carvago, и оффер записывается заново.</div></div>
+    <div class="f"><div class="n">2</div><div><b>Строка оффера на телефоне нажимается не вся <span class="tag g">удобство</span></b>
+      Оффер открывает только фото и название (24 px). Нажатие на цену, статус или дату ничего не делает. Правка: вся строка — одна ссылка.</div></div>
+    <div class="f"><div class="n">3</div><div><b>Вкладки оффера на телефоне уходят за край <span class="tag g">удобство</span></b>
+      Ряд вкладок 674 px, экран 343 px. «Auto i VIN», «Arkusz dla klienta» и «Ustawienia arkusza» не видны, подсказки нет. Правка: тень и стрелка у края или вкладки в две строки.</div></div>
+    <div class="f"><div class="n">4</div><div><b>Мелкие цели на телефоне <span class="tag g">мелочь</span></b>
+      «Oferty» в строке пути — 18 px. Выбор класса двигателя и способа покупки — 40 px (нужно 44).</div></div>
+  </div>
+</div>
+</body></html>
