@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><style>
+*{box-sizing:border-box}
+body{margin:0;padding:28px;font:15px/1.45 -apple-system,Helvetica,Arial,sans-serif;background:#eef2f5;color:#1b2733;width:1720px}
+.label{position:absolute;top:10px;left:12px;background:#1a5b80;color:#fff;font-weight:700;padding:5px 12px;border-radius:6px;font-size:14px}
+h1{margin:22px 0 4px;font-size:24px}
+.sub{color:#5a6b7a;margin-bottom:18px}
+.row{display:flex;gap:24px;align-items:flex-start;margin-bottom:24px}
+.shot{background:#fff;border-radius:14px;padding:10px;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+.wrap{position:relative}
+.shot img{display:block;width:800px;border-radius:8px}
+.cap{font-weight:600;margin:4px 2px 8px;font-size:14px}
+.m{position:absolute;width:34px;height:34px;border-radius:50%;background:#ea7317;color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:17px;border:3px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.35)}
+.box{position:absolute;border:3px solid #ea7317;border-radius:8px}
+.side{flex:1;min-width:0}
+.f{background:#fff;border-radius:12px;padding:10px 14px;margin-bottom:8px;display:flex;gap:12px}
+.n{flex:none;width:28px;height:28px;border-radius:50%;background:#ea7317;color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center}
+.n.g{background:#1a5b80}
+.f b{display:block}
+.tag{display:inline-block;font-size:12px;padding:1px 8px;border-radius:10px;background:#fde7d6;color:#9a4a0c;margin-left:6px;font-weight:600}
+.tag.r{background:#fbe0e0;color:#a12222}
+.tag.g{background:#e3eef5;color:#1a5b80}
+.ok{background:#e6f4ea;border-radius:12px;padding:10px 14px;color:#1f5f33}
+</style></head><body>
+<div class="label">Контрольная проверка «Офферов» · 04.12 · стенд, RU</div>
+<h1>Что нашли разбор, проверка доступности и разбор кода</h1>
+<div class="sub">Код не менялся. Пункты 1–6 видны менеджеру или клиенту, пункты 7–14 — только в коде.</div>
+<div class="row">
+  <div class="shot"><div class="cap">1 · Непрочитанный оффер mobile.de можно отправить</div>
+    <div class="wrap"><img src="send-unread.jpg">
+      <div class="box" style="left:188px;top:162px;width:148px;height:36px"></div>
+      <div class="m" style="left:318px;top:140px">1</div>
+      <div class="box" style="left:18px;top:202px;width:155px;height:80px;border-style:dashed"></div>
+    </div>
+  </div>
+  <div class="shot"><div class="cap">4 · Ширина 1024 px: колонка названия узкая</div>
+    <div class="wrap"><img src="list-1024.jpg">
+      <div class="box" style="left:88px;top:250px;width:100px;height:350px"></div>
+      <div class="m" style="left:170px;top:228px">4</div>
+    </div>
+  </div>
+</div>
+<div class="row">
+  <div class="shot"><div class="cap">5 · «Страна торгов»: два пункта-подсказки подряд</div>
+    <div class="wrap"><img src="auction-country.jpg">
+      <div class="box" style="left:512px;top:244px;width:254px;height:42px"></div>
+      <div class="m" style="left:748px;top:222px">5</div>
+    </div>
+  </div>
+  <div class="side">
+    <div class="f"><div class="n">1</div><div><b>Пустой оффер уходит клиенту <span class="tag r">важно</span></b>Объявление mobile.de не дочитано: нет машины, цены и фото. «Копировать ссылку» сама ставит «Отправлен», клиент видит пустую страницу.</div></div>
+    <div class="f"><div class="n">2</div><div><b>«Без расчёта ввоза» не там <span class="tag">стоит</span></b>Сводка непрочитанного mobile.de пишет «без расчёта ввоза», хотя это ввоз. Причина: текст «нет итога» считается в трёх местах по-разному.</div></div>
+    <div class="f"><div class="n">3</div><div><b>Поиск не знает польских букв <span class="tag">стоит</span></b>«probny» не находит «Próbny», «škoda» не находит «Skoda».</div></div>
+    <div class="f"><div class="n">4</div><div><b>Узкое название на 1024–1279 px <span class="tag">стоит</span></b>Видно 9–11 букв, у «Дочитать» — одна «О…». Колонка «Клиент» занимает место, даже пустая.</div></div>
+    <div class="f"><div class="n">5</div><div><b>Двойная подсказка в «Стране торгов» <span class="tag g">мелочь</span></b></div></div>
+    <div class="f"><div class="n">6</div><div><b>Фото во весь экран на /o/ <span class="tag g">мелочь</span></b>Esc закрывает, но фокус клавиатуры остаётся под окном.</div></div>
+    <div class="ok"><b>Проверено и в порядке:</b> контраст текста — 0 нарушений на 4 экранах и всех вкладках; у всех кнопок и полей есть названия; фокус с клавиатуры виден; цели на телефоне — 44 px; список без лишних запросов к базе; открытие оффера больше не меняет дату.</div>
+  </div>
+</div>
+</body></html>
