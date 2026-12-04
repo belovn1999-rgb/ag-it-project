@@ -123,9 +123,13 @@ Sprinter, Boxer, Master — менеджеру сказано); проверит
 Marktplaats, Kleinanzeigen, Blocket, ParuVendu, sauto.cz, AutoScout24 DE осталось 3 (кроме настоящих plug-in): BMW 530e
 (plug-in, портал пишет «дизель») — верно; «Audi A4 Avant Hybrid» без топлива и мотора — решить нечем.
 
-**Вопрос владельцу — акциз «под ключ»:** те же слова читает и расчёт акциза (`ListingTurnkey`, `EngineClass`): Mercedes
-«E 220 E … E 220 d» (Kleinanzeigen), «300e/Mo», Corolla «e-Hybrid» получают ставку plug-in (0 % до 2000 см³) вместо
-3,1 % дизеля / 1,55 % гибрида — цена «под ключ» ниже настоящей. Формулу не трогали.
+**Акциз «под ключ» — исправлен 04.12 по «да, исправь акциз» владельца (3а.118.3, платформа `42a0b889`, не выложено):**
+те же слова читал расчёт акциза (`ListingTurnkey`, `EngineClass`) — Mercedes «E 220 E … E 220 d» (Kleinanzeigen),
+«300e/Mo», Corolla «e-Hybrid» получали ставку plug-in (0 % до 2000 см³) вместо 3,1 % дизеля / 1,55 % гибрида, цена
+«под ключ» была ниже настоящей. Теперь `EngineClass::withoutSellerNoise`: заглавная «E 220 E» — класс Kleinanzeigen,
+строчная «E 300 e» — plug-in Mercedes, как раньше; рассрочка «… e/Mo», «… € par mois» — не мотор; «e-Hybrid» у Toyota
+и Lexus — полный гибрид. В данных сверки класс акциза поменялся у 17 машин (16 Mercedes E Kleinanzeigen, 1 Corolla);
+ставки и сама формула не менялись.
 
 ## 6. План
 
