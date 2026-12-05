@@ -193,6 +193,7 @@ def confirm(rows, ac):
             row[column] = ""
     gens = autocentrum.our_generations(rows)
     adac_rows, adac_gens = adac_check.evidence(rows)
+    one_drive = _adac_one_drive(adac_gens)
     # autocentrum: its engines found in our rows of other sources, their gearbox / drive options, its generations.
     autocentrum_models = [m for m in ac.get("models", []) if m.get("source") not in ("ultimatespecs", "adac")]
     found, options, ac_gens = _evidence(autocentrum_models, gens, "autocentrum")
@@ -355,6 +356,10 @@ def confirm(rows, ac):
                     stated.add("ultimatespecs")
                 if source != "adac" and codes.get(value) in adac.get("gearbox" if index == 0 else "drive", set()):
                     stated.add("adac")
+                # Stage 36: ADAC has the generation with one drive only (Clio, Polo: every version page read says
+                # front, no version named all-wheel) — the row's drive is ADAC's too.
+                if index == 1 and codes.get(value) and one_drive.get((row["Марка"], row["Модель"], row["Поколение"])) == codes[value]:
+                    stated.add("adac")
                 # EPA only when all its US versions say one value, ours (the US sells fewer variants: an A3 1.8
                 # TFSI there is automatic only, so another value of EPA is no contradiction).
                 if codes.get(value) and epa.get(id(row), (set(), set()))[index] == {codes[value]}:
@@ -396,6 +401,35 @@ def confirm(rows, ac):
             row.pop(NO_EPA + column, None)
     counts = {column: collections.Counter(row[column].split(":")[0].split(" (")[0] for row in rows) for column in COLUMNS}
     return counts
+
+
+ADAC_DRIVE = {"Vorderrad": "f", "Hinterrad": "r", "Allrad": "4"}
+TWO_WHEEL = re.compile(r"\b(2wd|4x2|sdrive|fwd|rwd|frontantrieb|heckantrieb)\b", re.I)
+
+
+def _adac_one_drive(adac_gens):
+    """{(brand, label, code): "f" | "r" | "4"} — generations whose ADAC pages give one drive: at least 3 version pages
+    read and a third of the versions, every one the same drive, and no version named for the other (an all-wheel word
+    on a front / rear page, a two-wheel word on an all-wheel one). Stage 36 (plan of stages 33–40)."""
+    names = collections.defaultdict(set)
+    for pages in _load("adac-versions.json").get("models", {}).values():
+        for page in pages:
+            names[page["page"]].update(v[0] for v in page["versions"])
+    details = _load("adac-details.json").get("versions", {})
+    out = {}
+    for key, gen in adac_gens.items():
+        every = {(page, name) for page in gen["pages"] for name in names.get(page, ())}
+        drives = [ADAC_DRIVE.get(details[f"{page}|{name}"].get("drive")) for page, name in every
+                  if f"{page}|{name}" in details]
+        drives = [d for d in drives if d]
+        if len(drives) < 3 or len(drives) * 3 < len(every) or len(set(drives)) != 1:
+            continue
+        drive = drives[0]
+        word = TWO_WHEEL if drive == "4" else adac_check.AWD
+        if any(word.search(name) for _page, name in every):
+            continue
+        out[key] = drive
+    return out
 
 
 LISTINGS_ENOUGH = 5

@@ -5008,6 +5008,13 @@
 "seats": "5",
 "transmission": "Automatic"
 },
+"https://www.ultimatespecs.com/car-specs/Cadillac/121950/Cadillac-XT5-36L-V-6-AWD.html": {
+"doors": "5",
+"drive": "AWD",
+"gearbox": "8 speed Automatic",
+"seats": "",
+"transmission": "Automatic"
+},
 "https://www.ultimatespecs.com/car-specs/Cadillac/36063/Cadillac-CTS-II-US-Spec-Sport-Wagon-36.html": {
 "doors": "5",
 "drive": "RWD",
@@ -5155,6 +5162,13 @@
 "seats": "3",
 "transmission": "Manual"
 },
+"https://www.ultimatespecs.com/car-specs/Citroen/12356/Citroen-Berlingo-II-Combi-X-16i-16v-90.html": {
+"doors": "4",
+"drive": "FWD",
+"gearbox": "5 speed Manual",
+"seats": "5",
+"transmission": "Manual"
+},
 "https://www.ultimatespecs.com/car-specs/Citroen/12359/Citroen-Berlingo-II-Combi-SX-Multispace-16-HDi-90.html": {
 "doors": "4",
 "drive": "FWD",
@@ -5240,6 +5254,13 @@
 "transmission": "Manual"
 },
 "https://www.ultimatespecs.com/car-specs/Citroen/150064/Citroen-Jumpy-2016-DoubleCab-M-BlueHDi-120-Start-Stop.html": {
+"doors": "4",
+"drive": "FWD",
+"gearbox": "6 speed Manual",
+"seats": "6",
+"transmission": "Manual"
+},
+"https://www.ultimatespecs.com/car-specs/Citroen/150197/Citroen-Jumpy-2007-Combi-L1-HDi-125-FAP-6-seats.html": {
 "doors": "4",
 "drive": "FWD",
 "gearbox": "6 speed Manual",
@@ -5561,6 +5582,13 @@
 "seats": "5",
 "transmission": "Manual"
 },
+"https://www.ultimatespecs.com/car-specs/Dacia/64743/Dacia-Dokker-16-85.html": {
+"doors": "4",
+"drive": "FWD",
+"gearbox": "5 speed Manual",
+"seats": "5",
+"transmission": "Manual"
+},
 "https://www.ultimatespecs.com/car-specs/Dacia/73302/Dacia-Sandero-2-dCi-75.html": {
 "doors": "5",
 "drive": "FWD",
@@ -5694,6 +5722,13 @@
 "seats": "5",
 "transmission": "Manual"
 },
+"https://www.ultimatespecs.com/car-specs/Fiat/114599/Fiat-Talento-Combi-L1H1-16-MultiJet-120HP.html": {
+"doors": "4",
+"drive": "FWD",
+"gearbox": "6 speed Manual",
+"seats": "9",
+"transmission": "Manual"
+},
 "https://www.ultimatespecs.com/car-specs/Fiat/118353/Fiat-Ducato-L1H1-2016-140-MultiJet-30.html": {
 "doors": "4",
 "drive": "FWD",
@@ -5715,11 +5750,32 @@
 "seats": "3",
 "transmission": "Manual"
 },
+"https://www.ultimatespecs.com/car-specs/Fiat/118368/Fiat-Talento-Van-L1H1-20-MultiJet-120HP.html": {
+"doors": "4",
+"drive": "FWD",
+"gearbox": "6 speed Manual",
+"seats": "2/3",
+"transmission": "Manual"
+},
+"https://www.ultimatespecs.com/car-specs/Fiat/118369/Fiat-Talento-Van-L1H1-20-MultiJet-146HP.html": {
+"doors": "4",
+"drive": "FWD",
+"gearbox": "6 speed Manual",
+"seats": "2/3",
+"transmission": "Manual"
+},
 "https://www.ultimatespecs.com/car-specs/Fiat/118987/Fiat-500-2016-10-Hybrid.html": {
 "doors": "3",
 "drive": "FWD",
 "gearbox": "6 speed Manual",
 "seats": "4",
+"transmission": "Manual"
+},
+"https://www.ultimatespecs.com/car-specs/Fiat/120333/Fiat-Talento-Van-L1H1-20-MultiJet-170HP.html": {
+"doors": "4",
+"drive": "FWD",
+"gearbox": "6 speed Manual",
+"seats": "2/3",
 "transmission": "Manual"
 },
 "https://www.ultimatespecs.com/car-specs/Fiat/123991/Fiat-Tipo-Cross-10.html": {
@@ -6542,6 +6598,20 @@
 "gearbox": "6 speed Manual",
 "transmission": "Manual"
 },
+"https://www.ultimatespecs.com/car-specs/Ford/148354/Ford-Transit-Connect-2013-Kombi-220-L1-16-TDCi-116HP.html": {
+"doors": "5",
+"drive": "FWD",
+"gearbox": "5 speed Manual",
+"seats": "5",
+"transmission": "Manual"
+},
+"https://www.ultimatespecs.com/car-specs/Ford/148368/Ford-Transit-Connect-2013-Kombi-220-L1-16-TDCi-95HP-.html": {
+"doors": "5",
+"drive": "FWD",
+"gearbox": "5 speed Manual",
+"seats": "5",
+"transmission": "Manual"
+},
 "https://www.ultimatespecs.com/car-specs/Ford/148596/Ford-Grand-Tourneo-Connect-2013-15-TDCi-75HP-5-seats.html": {
 "doors": "5",
 "drive": "FWD",
@@ -7122,6 +7192,13 @@
 "drive": "AWD",
 "gearbox": "6 speed Manual",
 "seats": "5",
+"transmission": "Manual"
+},
+"https://www.ultimatespecs.com/car-specs/Ford/64537/Ford-Tourneo-Custom-22-TDCi-100HP-Short.html": {
+"doors": "5",
+"drive": "FWD",
+"gearbox": "6 speed Manual",
+"seats": "8",
 "transmission": "Manual"
 },
 "https://www.ultimatespecs.com/car-specs/Ford/64684/Ford-Kuga-II-20-TDCi-140HP-4x4-Trend.html": {
@@ -8391,6 +8468,13 @@
 "seats": "5",
 "transmission": "Manual"
 },
+"https://www.ultimatespecs.com/car-specs/Hyundai/133703/Hyundai-H350-Bus-L3-25-CRDi-170HP.html": {
+"doors": "4",
+"drive": "RWD",
+"gearbox": "6 speed Manual",
+"seats": "14",
+"transmission": "Manual"
+},
 "https://www.ultimatespecs.com/car-specs/Hyundai/134750/Hyundai-i20-(BC3)-N.html": {
 "doors": "5",
 "drive": "FWD",
@@ -9420,6 +9504,13 @@
 "seats": "5",
 "transmission": "Manual"
 },
+"https://www.ultimatespecs.com/car-specs/MG/139239/MG-HS-2024-15T-GDI.html": {
+"doors": "5",
+"drive": "FWD",
+"gearbox": "6 speed Manual",
+"seats": "5",
+"transmission": "Manual"
+},
 "https://www.ultimatespecs.com/car-specs/MG/146991/MG-3-15.html": {
 "doors": "5",
 "drive": "FWD",
@@ -9454,6 +9545,13 @@
 "gearbox": "6 speed Automatic",
 "seats": "",
 "transmission": "Automatic"
+},
+"https://www.ultimatespecs.com/car-specs/Maserati/120840/Maserati-MC20-30-V6.html": {
+"doors": "2",
+"drive": "RWD",
+"gearbox": "8 speed Dualclutch Automatic",
+"seats": "2",
+"transmission": "Dualclutch Automatic"
 },
 "https://www.ultimatespecs.com/car-specs/Maserati/127076/Maserati-Ghibli-2021-38-V8-Trofeo.html": {
 "doors": "4",
@@ -9517,6 +9615,27 @@
 "gearbox": "8 speed Automatic",
 "seats": "5",
 "transmission": "Automatic"
+},
+"https://www.ultimatespecs.com/car-specs/Maxus/134625/Maxus-Deliver-9-L3H2-N1-20-Diesel-150HP.html": {
+"doors": "4",
+"drive": "FWD",
+"gearbox": "6 speed Manual",
+"seats": "3",
+"transmission": "Manual"
+},
+"https://www.ultimatespecs.com/car-specs/Maxus/134626/Maxus-Deliver-9-L3H2-N1-20-Diesel-163HP.html": {
+"doors": "4",
+"drive": "FWD",
+"gearbox": "6 speed Manual",
+"seats": "3",
+"transmission": "Manual"
+},
+"https://www.ultimatespecs.com/car-specs/Maxus/147050/Maxus-Deliver-7-L2H1-20-Diesel-.html": {
+"doors": "4",
+"drive": "FWD",
+"gearbox": "1 speed Manual",
+"seats": "3",
+"transmission": "Manual"
 },
 "https://www.ultimatespecs.com/car-specs/Maxus/147085/Maxus-T60-MAX-20-Diesel-4WD.html": {
 "doors": "4",
@@ -9839,6 +9958,13 @@
 "gearbox": "7 speed Dualclutch Automatic",
 "seats": "5",
 "transmission": "Dualclutch Automatic"
+},
+"https://www.ultimatespecs.com/car-specs/Mercedes-Benz/115855/Mercedes-Benz-Sprinter-2019-L1H1-FWD-214-CDI.html": {
+"doors": "4",
+"drive": "FWD",
+"gearbox": "9 speed Sequential Automatic",
+"seats": "2/3",
+"transmission": "Sequential Automatic"
 },
 "https://www.ultimatespecs.com/car-specs/Mercedes-Benz/115860/Mercedes-Benz-Sprinter-2019-L1H1-FWD-311-CDI.html": {
 "doors": "4",
@@ -10729,6 +10855,20 @@
 "seats": "3/6",
 "transmission": "Manual"
 },
+"https://www.ultimatespecs.com/car-specs/Mercedes-Benz/154332/Mercedes-Benz-Sprinter-2014-L1H1-Kombi-214-CDI-319t.html": {
+"doors": "4",
+"drive": "RWD",
+"gearbox": "6 speed Manual",
+"seats": "9",
+"transmission": "Manual"
+},
+"https://www.ultimatespecs.com/car-specs/Mercedes-Benz/154340/Mercedes-Benz-Sprinter-2014-L1H1-Kombi-211-CDI-319t.html": {
+"doors": "4",
+"drive": "RWD",
+"gearbox": "6 speed Manual",
+"seats": "9",
+"transmission": "Manual"
+},
 "https://www.ultimatespecs.com/car-specs/Mercedes-Benz/154390/Mercedes-Benz-Sprinter-2014-L1H1-Kombi-319-CDI-35t-.html": {
 "doors": "4",
 "drive": "RWD",
@@ -11585,6 +11725,27 @@
 "seats": "",
 "transmission": "Manual"
 },
+"https://www.ultimatespecs.com/car-specs/Nissan/111645/Nissan-NV300-L1H1-2700-9-seats-16-dCi-145.html": {
+"doors": "4",
+"drive": "FWD",
+"gearbox": "6 speed Manual",
+"seats": "9",
+"transmission": "Manual"
+},
+"https://www.ultimatespecs.com/car-specs/Nissan/111797/Nissan-NV300-L1H1-2700-3-seats-16-dCi-120.html": {
+"doors": "4",
+"drive": "FWD",
+"gearbox": "6 speed Manual",
+"seats": "3",
+"transmission": "Manual"
+},
+"https://www.ultimatespecs.com/car-specs/Nissan/111798/Nissan-NV300-L1H1-2700-3-seats-16-dCi-125.html": {
+"doors": "4",
+"drive": "FWD",
+"gearbox": "6 speed Manual",
+"seats": "3",
+"transmission": "Manual"
+},
 "https://www.ultimatespecs.com/car-specs/Nissan/11538/Nissan-Qashqai-(J10)-Acenta-15-dCi-(109HP)-DPF-4x2.html": {
 "doors": "5",
 "drive": "FWD",
@@ -11935,6 +12096,13 @@
 "seats": "9",
 "transmission": "Manual"
 },
+"https://www.ultimatespecs.com/car-specs/Opel/143405/Opel-Movano-B-2010-L1H1-Combi-23-CDTI-145HP-BiTurbo-30t-ecoFlex-Start-Stop-.html": {
+"doors": "3",
+"drive": "FWD",
+"gearbox": "6 speed Manual",
+"seats": "9",
+"transmission": "Manual"
+},
 "https://www.ultimatespecs.com/car-specs/Opel/143409/Opel-Movano-B-2010-L1H1-Combi-23-CDTI-163HP-30t-ecoFlex-Start-Stop-.html": {
 "doors": "3",
 "drive": "FWD",
@@ -11964,6 +12132,13 @@
 "transmission": "Manual"
 },
 "https://www.ultimatespecs.com/car-specs/Opel/143458/Opel-Movano-B-2010-L1H1-Combi-23-CDTI-100HP-30t-.html": {
+"doors": "3",
+"drive": "FWD",
+"gearbox": "6 speed Manual",
+"seats": "9",
+"transmission": "Manual"
+},
+"https://www.ultimatespecs.com/car-specs/Opel/143463/Opel-Movano-B-2010-L1H1-Combi-23-CDTI-125HP-30t-.html": {
 "doors": "3",
 "drive": "FWD",
 "gearbox": "6 speed Manual",
@@ -12442,6 +12617,13 @@
 "gearbox": "5 speed Manual",
 "transmission": "Manual"
 },
+"https://www.ultimatespecs.com/car-specs/Peugeot/107960/Peugeot-Partner-2-Phase-3-Tepee-12-PureTech-110.html": {
+"doors": "5",
+"drive": "FWD",
+"gearbox": "5 speed Manual",
+"seats": "5",
+"transmission": "Manual"
+},
 "https://www.ultimatespecs.com/car-specs/Peugeot/109310/Peugeot-5008-II-12-PureTech-130-GT-Line.html": {
 "drive": "FWD",
 "gearbox": "6 speed Manual",
@@ -12601,6 +12783,13 @@
 "transmission": "Manual"
 },
 "https://www.ultimatespecs.com/car-specs/Peugeot/12080/Peugeot-Partner-2-Tepee-Confort-16i-90.html": {
+"doors": "4",
+"drive": "FWD",
+"gearbox": "5 speed Manual",
+"seats": "5",
+"transmission": "Manual"
+},
+"https://www.ultimatespecs.com/car-specs/Peugeot/12081/Peugeot-Partner-Origin-Combi-HDI-75.html": {
 "doors": "4",
 "drive": "FWD",
 "gearbox": "5 speed Manual",
@@ -12861,7 +13050,42 @@
 "seats": "3",
 "transmission": "Manual"
 },
+"https://www.ultimatespecs.com/car-specs/Peugeot/133626/Peugeot-Boxer-(X250)-L2H2-435-30-HDi-FAP-.html": {
+"doors": "4",
+"drive": "FWD",
+"gearbox": "6 speed Manual",
+"seats": "3",
+"transmission": "Manual"
+},
 "https://www.ultimatespecs.com/car-specs/Peugeot/133628/Peugeot-Boxer-(X250)-L3H2-440-30-HDi-FAP-.html": {
+"doors": "4",
+"drive": "FWD",
+"gearbox": "6 speed Manual",
+"seats": "3",
+"transmission": "Manual"
+},
+"https://www.ultimatespecs.com/car-specs/Peugeot/133661/Peugeot-Boxer-(X250)-L2H1-330-22-HDi-110HP-FAP-.html": {
+"doors": "4",
+"drive": "FWD",
+"gearbox": "6 speed Manual",
+"seats": "3",
+"transmission": "Manual"
+},
+"https://www.ultimatespecs.com/car-specs/Peugeot/133663/Peugeot-Boxer-(X250)-L2H1-330-22-HDi-130HP-FAP-.html": {
+"doors": "4",
+"drive": "FWD",
+"gearbox": "6 speed Manual",
+"seats": "3",
+"transmission": "Manual"
+},
+"https://www.ultimatespecs.com/car-specs/Peugeot/133667/Peugeot-Boxer-(X250)-L2H1-333-22-HDi-150HP-FAP-.html": {
+"doors": "4",
+"drive": "FWD",
+"gearbox": "6 speed Manual",
+"seats": "3",
+"transmission": "Manual"
+},
+"https://www.ultimatespecs.com/car-specs/Peugeot/133668/Peugeot-Boxer-(X250)-L2H1-333-30-HDi-FAP-.html": {
 "doors": "4",
 "drive": "FWD",
 "gearbox": "6 speed Manual",
@@ -13126,6 +13350,13 @@
 "gearbox": "5 speed Manual",
 "transmission": "Manual"
 },
+"https://www.ultimatespecs.com/car-specs/Peugeot/61818/Peugeot-4008-18-HDi-Allure-4x4.html": {
+"doors": "5",
+"drive": "AWD",
+"gearbox": "6 speed Manual",
+"seats": "5",
+"transmission": "Manual"
+},
 "https://www.ultimatespecs.com/car-specs/Peugeot/63974/Peugeot-208-5-door-Intuitive-12-VTi-82.html": {
 "drive": "FWD",
 "gearbox": "5 speed Manual",
@@ -13135,6 +13366,13 @@
 "doors": "5",
 "drive": "FWD",
 "gearbox": "5 speed Manual",
+"seats": "5",
+"transmission": "Manual"
+},
+"https://www.ultimatespecs.com/car-specs/Peugeot/64786/Peugeot-4008-16-HDi-Allure-4x4.html": {
+"doors": "5",
+"drive": "AWD",
+"gearbox": "6 speed Manual",
 "seats": "5",
 "transmission": "Manual"
 },
@@ -18488,6 +18726,27 @@
 "seats": "",
 "transmission": ""
 },
+"https://www.ultimatespecs.com/car-specs/Toyota/141751/Toyota-Proace-Max-L3H2-35-Heavy-22D-180HP.html": {
+"doors": "4",
+"drive": "FWD",
+"gearbox": "6 speed Manual",
+"seats": "2",
+"transmission": "Manual"
+},
+"https://www.ultimatespecs.com/car-specs/Toyota/141767/Toyota-Proace-Max-L2H2-35-22D-140HP.html": {
+"doors": "4",
+"drive": "FWD",
+"gearbox": "6 speed Manual",
+"seats": "2",
+"transmission": "Manual"
+},
+"https://www.ultimatespecs.com/car-specs/Toyota/141768/Toyota-Proace-Max-L2H1-33-22D-120HP.html": {
+"doors": "4",
+"drive": "FWD",
+"gearbox": "6 speed Manual",
+"seats": "2",
+"transmission": "Manual"
+},
 "https://www.ultimatespecs.com/car-specs/Toyota/151797/Toyota-ProAce-2024-DoubleCab-L1-22-D.html": {
 "doors": "5",
 "drive": "FWD",
@@ -19805,6 +20064,13 @@
 "gearbox": "7 speed Dualclutch Automatic",
 "transmission": "Dualclutch Automatic"
 },
+"https://www.ultimatespecs.com/car-specs/Volkswagen/127967/Volkswagen-Crafter-L4H3-(LWB-High-Roof)-35-FWD-20-TDI-102HP.html": {
+"doors": "4",
+"drive": "FWD",
+"gearbox": "6 speed Manual",
+"seats": "3",
+"transmission": "Manual"
+},
 "https://www.ultimatespecs.com/car-specs/Volkswagen/128034/Volkswagen-Polo-2022-10-MPI-80HP.html": {
 "drive": "FWD",
 "gearbox": "5 speed Manual",
@@ -19978,6 +20244,13 @@
 "gearbox": "7 speed Dualclutch Automatic",
 "seats": "7",
 "transmission": "Dualclutch Automatic"
+},
+"https://www.ultimatespecs.com/car-specs/Volkswagen/136689/Volkswagen-Crafter-L4H3-(LWB-High-Roof)-35-RWD--20-TDI-163HP-.html": {
+"doors": "4",
+"drive": "RWD",
+"gearbox": "6 speed Manual",
+"seats": "3",
+"transmission": "Manual"
 },
 "https://www.ultimatespecs.com/car-specs/Volkswagen/136911/Volkswagen-Passat-B9-Variant-20-TDI-4MOTION-DSG.html": {
 "doors": "5",
