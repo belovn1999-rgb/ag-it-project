@@ -10,7 +10,8 @@ build worked out is "вывод" (a manual version because an automatic twin exi
 Per row, five columns (tools/build-model-engine-table.py calls confirm() after the merge):
 - "Подтверждение: мотор" — fuel, power, displacement: the other database has the same engine in this generation
   (tools/autocentrum.py engine_found(), both ways);
-- "Подтверждение: годы" — the generation's first and last year: both databases within a year;
+- "Подтверждение: годы" — the generation's first and last year: two sources within a year (stage 34: Wikipedia's
+  infoboxes too, data/model-years-wiki.json);
 - "Подтверждение: фаза" — the facelift year the phase rests on (ultimatespecs' facelift generation or body,
   autocentrum's "Facelifting" bodies, Wikipedia), or no facelift at all (Wikipedia by hand + autocentrum);
 - "Подтверждение: коробка", "Подтверждение: привод" — where the value came from, plus autocentrum's options for
@@ -204,6 +205,9 @@ def confirm(rows, ac):
     epa = register_check.epa_options(rows)
 
     wiki = {key: value["year"] for key, value in _load("model-facelifts-wiki.json").items() if value.get("accepted")}
+    # Stage 34: the generation's production years from the infoboxes of Wikipedia (tools/collect-years-wiki.py).
+    wiki_years = {key: tuple(value["span"]) for key, value in
+                  _load("model-years-wiki.json").get("generations", {}).items() if value.get("span")}
     manual = {key: value["year"] for key, value in _load("model-facelifts-manual.json").items()}
 
     def wiki_year(row):
@@ -240,6 +244,8 @@ def confirm(rows, ac):
             us_matched = us_gens.get((brand, label, code), [])
             if us_matched and "ultimatespecs" not in spans:
                 spans["ultimatespecs"] = _their_span(us_matched, gen)
+            if f"{brand}|{label}|{code}" in wiki_years:
+                spans["Википедия"] = wiki_years[f"{brand}|{label}|{code}"]
             agree = set()
             for a in spans:
                 for b in spans:

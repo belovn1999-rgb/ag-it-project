@@ -12,7 +12,7 @@ two languages -> "проверено", in one -> "частично провер�
 
     python3 tools/collect-facelifts-wiki.py            # writes data/model-facelifts-wiki.json
     python3 tools/collect-facelifts-wiki.py "Kia|Picanto"   # prints, writes nothing
-Pages are cached in /tmp/wiki-mhev (tools/wiki_engines.py), one request a second.
+Pages are cached in ~/.cache/autogood/wiki (tools/wiki_engines.py), one request in 2 seconds.
 """
 import collections
 import importlib.util

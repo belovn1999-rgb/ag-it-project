@@ -13,6 +13,8 @@ Steps (run in this order; --only / --skip by name):
                 tools/crawl-ultimatespecs-models.py — new brands (wave 4) and --check — the second source (30 s a page)
   adac          tools/collect-adac-versions.py, crawl-adac-models.py, collect-adac-extra.py, collect-adac-details.py,
                 collect-trims-adac.py (2 s)
+  wikipedia     tools/collect-years-wiki.py — generation years from the infoboxes, for the models whose years
+                two sources do not confirm (stage 34; the API lets an unnamed client about 12 requests in 2 min)
   build         tools/build-model-engine-table.py --offline, build-model-trims.py, build-model-specs.py
   report        tools/catalog-changes.py
   platform      <platform>/platform/tools/portals/build-catalogs.mjs <this repo> (only with --platform)
@@ -39,6 +41,7 @@ STEPS = {
     ],
     "adac": [["tools/collect-adac-versions.py"], ["tools/crawl-adac-models.py"], ["tools/collect-adac-extra.py"],
              ["tools/collect-adac-details.py"], ["tools/collect-trims-adac.py"]],
+    "wikipedia": [["tools/collect-years-wiki.py"]],
     "build": [["tools/build-model-engine-table.py", "--offline"], ["tools/build-model-trims.py"],
               ["tools/build-model-specs.py"]],
     "report": [["tools/catalog-changes.py"]],

@@ -4,7 +4,7 @@ de.wikipedia car articles carry "Technische Daten" tables: one column per
 engine, a power row ("110 kW (150 PS)") and, for mild hybrids, a row like
 "ab 02/2020 mit 48V Mild-Hybrid-Technologie" spanning the columns it applies
 to. mild_columns() returns, per engine column: its power in PS, the mild
-text and the year it starts. Pages are cached in /tmp/wiki-mhev.
+text and the year it starts. Pages are cached in ~/.cache/autogood/wiki (WIKI_CACHE).
 """
 import json
 import os
@@ -13,25 +13,39 @@ import subprocess
 import time
 import urllib.parse
 
-UA = "AUTOGOOD-tools/1.0 (internal model table; belovn1999@gmail.com)"
-CACHE = "/tmp/wiki-mhev"
+UA = os.environ.get("WIKI_UA", "model-table-check/1.0 (internal research script)")
+# 2026-11-13: a lasting folder (/tmp is emptied on restart; the pages of earlier runs were kept here).
+CACHE = os.environ.get("WIKI_CACHE", os.path.expanduser("~/.cache/autogood/wiki"))
 MILD = re.compile(r"mild[- ]?hybrid|mildhybrid|\bmhev\b|48[- ]?v(olt)?\b|eq[- ]?boost|\bisg\b|riemen-?starter|"
                   r"startergenerator|\betsi\b|\be-tec\b|m[- ]hybrid|\be-skyactiv", re.I)
 _last = [0.0]
 
 
-def _get(url, path):
-    if not os.path.exists(path):
-        # One request at a time (Wikimedia API etiquette); WIKI_PAUSE seconds between them.
-        wait = float(os.environ.get("WIKI_PAUSE", "1.0")) - (time.time() - _last[0])
-        if wait > 0:
-            time.sleep(wait)
-        subprocess.run(["curl", "-s", "--max-time", "60", "-A", UA, "-o", path, url], check=False)
-        _last[0] = time.time()
+def _read(path):
     try:
         return json.load(open(path, encoding="utf8"))
     except (OSError, ValueError):
-        return {}
+        return None
+
+
+def _get(url, path):
+    if os.path.exists(path) and _read(path) is None:
+        os.remove(path)  # a refusal kept by an earlier run ("You are making too many requests") is no page
+    for attempt in range(4):
+        if os.path.exists(path):
+            break
+        # One request at a time (Wikimedia API etiquette); WIKI_PAUSE seconds between them.
+        wait = float(os.environ.get("WIKI_PAUSE", "2.0")) - (time.time() - _last[0])
+        if wait > 0:
+            time.sleep(wait)
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        subprocess.run(["curl", "-s", "--max-time", "60", "-A", UA, "-o", path, url], check=False)
+        _last[0] = time.time()
+        if os.path.exists(path) and _read(path) is None:
+            # Not JSON: the API's rate limit or an error page. Not cached; wait and ask again.
+            os.remove(path)
+            time.sleep(30 * (attempt + 1))
+    return _read(path) or {}
 
 
 def wikitext(title, lang="de"):
@@ -41,6 +55,39 @@ def wikitext(title, lang="de"):
            f"&page={urllib.parse.quote(title)}")
     data = _get(url, os.path.join(CACHE, safe + ".json"))
     return (data.get("parse") or {}).get("wikitext", "")
+
+
+def _page_path(title, lang):
+    return os.path.join(CACHE, re.sub(r"[^A-Za-z0-9._-]+", "_", f"{lang}_{title}") + ".json")
+
+
+def prefetch(titles, lang="de"):
+    """Fetch the articles not cached yet 50 to a request (stage 34, 2026-11-13: the API lets an unnamed client
+    about a dozen requests in two minutes), cached as wikitext() reads them; a missing page is cached empty."""
+    todo = [t for t in dict.fromkeys(titles) if t and _read(_page_path(t, lang)) is None]
+    for i in range(0, len(todo), 50):
+        part = todo[i:i + 50]
+        url = (f"https://{lang}.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main"
+               f"&redirects=1&format=json&formatversion=2&titles={urllib.parse.quote('|'.join(part))}")
+        batch = os.path.join(CACHE, f"batch_{lang}_{abs(hash(tuple(part)))}.json")
+        data = _get(url, batch)
+        if os.path.exists(batch):
+            os.remove(batch)
+        query = data.get("query") or {}
+        if not query:
+            continue  # refused four times: wikitext() asks page by page later
+        moved = {item["from"]: item["to"] for item in query.get("normalized", []) + query.get("redirects", [])}
+        pages = {}
+        for page in query.get("pages", []):
+            revisions = page.get("revisions") or []
+            pages[page["title"]] = ((revisions[0].get("slots") or {}).get("main") or {}).get("content", "") \
+                if revisions else ""
+        for title in part:
+            target = title
+            for _ in range(3):
+                target = moved.get(target, target)
+            with open(_page_path(title, lang), "w", encoding="utf8") as handle:
+                json.dump({"parse": {"title": target, "wikitext": pages.get(target, "")}}, handle, ensure_ascii=False)
 
 
 def _clean(cell):

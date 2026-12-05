@@ -17,7 +17,7 @@ DE names both show up in listings), so the page gets both.
 
     python3 tools/collect-trims-wiki.py            # writes data/model-trims-wiki.json
     python3 tools/collect-trims-wiki.py --missing ["Toyota|Yaris Cross" …]   # only models with no rows yet
-Pages are cached in /tmp/wiki-mhev (tools/wiki_engines.py), one request a second.
+Pages are cached in ~/.cache/autogood/wiki (tools/wiki_engines.py), one request in 2 seconds.
 """
 import glob
 import json
