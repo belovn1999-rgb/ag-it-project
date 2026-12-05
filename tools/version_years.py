@@ -83,7 +83,14 @@ def apply(rows):
         row["Годы версии: откуда"] = f"с: {start_from}; по: {end_from}"
         # Confirmed: two of the three first years agree within a year (the register sees only 2010+).
         agree = [name for name, y in known.items() if y and abs(y - start) <= 1]
-        if start_from == "годы поколения":
+        # Stage 38 (plan of stages 33–40, owner 2026-11-13): the engine from the generation's first year by two of
+        # the version's own source, ADAC and the EU register (the register sees only 2012+ starts) — the whole span
+        # is confirmed. The own year equal to the generation start was no evidence before: it is one.
+        whole = [name for name, y in (("год версии", own), ("ADAC", adac), ("EEA", eea if gen_from >= FIRST_REGISTER_YEAR + 2 else 0))
+                 if y and abs(y - gen_from) <= 1]
+        if start_from == "годы поколения" and len(whole) >= 2:
+            status = "подтверждено: весь срок поколения (" + " + ".join(whole) + ")"
+        elif start_from == "годы поколения":
             status = "годы поколения"
         elif len(agree) >= 2:
             status = "подтверждено: " + " + ".join(agree)

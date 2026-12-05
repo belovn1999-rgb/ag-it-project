@@ -1525,6 +1525,96 @@
    "source": [
     "https://en.wikipedia.org/wiki/Range_Rover_Evoque"
    ]
+  },
+  {
+   "match": {
+    "Марка": "Audi",
+    "Модель": "Q8",
+    "Поколение": "SQ8",
+    "Топливо": "бензин",
+    "Объём, см³": "3996",
+    "Мощность, кВт": "373"
+   },
+   "set": {
+    "Мягкий гибрид": {
+     "since": 2019,
+     "system": "48V",
+     "optional": true
+    }
+   },
+   "why": "мягкий гибрид: SQ8 4.0 TFSI 373 кВт — Audi и Википедия: 48 В, ADAC и реестр ЕС: обычный; решение владельца 05.12: источники спорят — «может быть», как в VIN Check (льготный акциз — только если объявление пишет 48V / mild hybrid)",
+   "source": [
+    "https://www.autocentrum.pl/dane-techniczne/audi/q8/sq8/silnik-benzynowy-4.0-tfsi-507km-od-2020/",
+    "https://de.wikipedia.org/wiki/Audi_Q8"
+   ]
+  },
+  {
+   "match": {
+    "Марка": "Audi",
+    "Модель": "Q8",
+    "Поколение": "Q8",
+    "Этап": "рестайлинг",
+    "Топливо": "бензин",
+    "Объём, см³": "3996",
+    "Мощность, кВт": "373"
+   },
+   "set": {
+    "Мягкий гибрид": {
+     "since": 2023,
+     "system": "48V",
+     "optional": true
+    }
+   },
+   "why": "мягкий гибрид: SQ8 4.0 TFSI 373 кВт после рестайлинга — Audi и Википедия: 48 В, ADAC и реестр ЕС: обычный; решение владельца 05.12: источники спорят — «может быть», как в VIN Check (льготный акциз — только если объявление пишет 48V / mild hybrid)",
+   "source": [
+    "https://www.autocentrum.pl/dane-techniczne/audi/q8/sq8-facelifting/silnik-benzynowy-4.0-tfsi-507km-od-2023/",
+    "https://de.wikipedia.org/wiki/Audi_Q8"
+   ]
+  },
+  {
+   "match": {
+    "Марка": "Mercedes-Benz",
+    "Модель": "CLS",
+    "Поколение": "C257",
+    "Этап": "рестайлинг",
+    "Топливо": "бензин",
+    "Объём, см³": "1991",
+    "Мощность, кВт": "220"
+   },
+   "set": {
+    "Мягкий гибрид": {
+     "since": 2021,
+     "system": "48V",
+     "optional": true
+    }
+   },
+   "why": "мягкий гибрид: CLS 350 220 кВт после рестайлинга — мотор M264 с 48 В, реестр ЕС: гибрид, Auto Zeitung: без электропомощи; решение владельца 05.12: источники спорят — «может быть», как в VIN Check (льготный акциз — только если объявление пишет 48V / mild hybrid)",
+   "source": [
+    "https://www.autocentrum.pl/dane-techniczne/mercedes/cls/c257/coupe-facelifting/silnik-benzynowy-2.0-350-299km-2021-2023/",
+    "https://www.autozeitung.de/mercedes-cls-facelift-2021-preis-motoren-199364.html"
+   ]
+  },
+  {
+   "match": {
+    "Марка": "Mercedes-Benz",
+    "Модель": "Klasa V",
+    "Поколение": "W447",
+    "Этап": "рестайлинг",
+    "Топливо": "бензин",
+    "Объём, см³": "1999",
+    "Мощность, кВт": "170"
+   },
+   "set": {
+    "Мягкий гибрид": {
+     "since": 2024,
+     "system": "48V",
+     "optional": true
+    }
+   },
+   "why": "мягкий гибрид: V 300 бензин 170 кВт с 2024 — реестр ЕС и mbpassion: M254 с 48 В, ADAC: «Otto»; решение владельца 05.12: источники спорят — «может быть», как в VIN Check (льготный акциз — только если объявление пишет 48V / mild hybrid)",
+   "source": [
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/v-klasse/447-facelift-2/344661/"
+   ]
   }
  ]
 }

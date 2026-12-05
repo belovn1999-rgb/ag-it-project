@@ -1,0 +1,1859 @@
+{
+    "note": "Справочник, этап 37: коробка моторов по объявлениям (tools\/portals\/listing-gearboxes.php)",
+    "listings": 2180,
+    "engines": [
+        {
+            "make": "Volvo",
+            "model": "XC40",
+            "generation": "XC40 I",
+            "phase": "fl",
+            "fuel": "petrol",
+            "ccm": 1969,
+            "hp": 163,
+            "kw": 120,
+            "a": 279,
+            "m": 0,
+            "years": [
+                2022,
+                2026
+            ],
+            "first_registration": "2022-01"
+        },
+        {
+            "make": "Volvo",
+            "model": "XC40",
+            "generation": "XC40 I",
+            "phase": "fl",
+            "fuel": "petrol",
+            "ccm": 1969,
+            "hp": 197,
+            "kw": 145,
+            "a": 187,
+            "m": 0,
+            "years": [
+                2022,
+                2026
+            ],
+            "first_registration": "2022-05"
+        },
+        {
+            "make": "Renault",
+            "model": "ZOE",
+            "generation": "ZOE II",
+            "phase": "all",
+            "fuel": "electric",
+            "ccm": 0,
+            "hp": 109,
+            "kw": 80,
+            "a": 115,
+            "m": 0,
+            "years": [
+                2020,
+                2022
+            ],
+            "first_registration": "2020-01"
+        },
+        {
+            "make": "Renault",
+            "model": "ZOE",
+            "generation": "ZOE II",
+            "phase": "all",
+            "fuel": "electric",
+            "ccm": 0,
+            "hp": 136,
+            "kw": 100,
+            "a": 99,
+            "m": 0,
+            "years": [
+                2020,
+                2022
+            ],
+            "first_registration": "2020-01"
+        },
+        {
+            "make": "Audi",
+            "model": "A4",
+            "generation": "B9",
+            "phase": "fl",
+            "fuel": "petrol",
+            "ccm": 1984,
+            "hp": 265,
+            "kw": 195,
+            "a": 95,
+            "m": 0,
+            "years": [
+                2020,
+                2022
+            ],
+            "first_registration": "2020-09"
+        },
+        {
+            "make": "BMW",
+            "model": "5",
+            "generation": "G60",
+            "phase": "pre",
+            "fuel": "petrol",
+            "ccm": 1998,
+            "hp": 208,
+            "kw": 153,
+            "a": 88,
+            "m": 0,
+            "years": [
+                2024,
+                2025
+            ],
+            "first_registration": "2024-02"
+        },
+        {
+            "make": "Nissan",
+            "model": "Leaf",
+            "generation": "Leaf II",
+            "phase": "pre",
+            "fuel": "electric",
+            "ccm": 0,
+            "hp": 150,
+            "kw": 110,
+            "a": 83,
+            "m": 0,
+            "years": [
+                2017,
+                2021
+            ],
+            "first_registration": "2017-12"
+        },
+        {
+            "make": "Mercedes-Benz",
+            "model": "GLB",
+            "generation": "GLB",
+            "phase": "pre",
+            "fuel": "petrol",
+            "ccm": 1332,
+            "hp": 163,
+            "kw": 120,
+            "a": 79,
+            "m": 0,
+            "years": [
+                2022,
+                2022
+            ],
+            "first_registration": "2022-01"
+        },
+        {
+            "make": "Skoda",
+            "model": "Octavia",
+            "generation": "Octavia IV",
+            "phase": "pre",
+            "fuel": "diesel",
+            "ccm": 1968,
+            "hp": 150,
+            "kw": 110,
+            "a": 63,
+            "m": 13,
+            "years": [
+                2021,
+                2023
+            ],
+            "first_registration": "2021-01"
+        },
+        {
+            "make": "Toyota",
+            "model": "RAV4",
+            "generation": "XA50",
+            "phase": "all",
+            "fuel": "hybrid_petrol",
+            "ccm": 2487,
+            "hp": 218,
+            "kw": 160,
+            "a": 69,
+            "m": 0,
+            "years": [
+                2019,
+                2021
+            ],
+            "first_registration": "2019-01"
+        },
+        {
+            "make": "Toyota",
+            "model": "C-HR",
+            "generation": "C-HR I",
+            "phase": "fl",
+            "fuel": "hybrid_petrol",
+            "ccm": 1987,
+            "hp": 184,
+            "kw": 135,
+            "a": 58,
+            "m": 0,
+            "years": [
+                2019,
+                2021
+            ],
+            "first_registration": "2019-12"
+        },
+        {
+            "make": "Kia",
+            "model": "Sportage",
+            "generation": "Sportage V",
+            "phase": "pre",
+            "fuel": "diesel",
+            "ccm": 1598,
+            "hp": 136,
+            "kw": 100,
+            "a": 43,
+            "m": 9,
+            "years": [
+                2022,
+                2023
+            ],
+            "first_registration": "2022-01"
+        },
+        {
+            "make": "Skoda",
+            "model": "Octavia",
+            "generation": "Octavia IV",
+            "phase": "pre",
+            "fuel": "diesel",
+            "ccm": 1968,
+            "hp": 115,
+            "kw": 85,
+            "a": 19,
+            "m": 27,
+            "years": [
+                2021,
+                2023
+            ],
+            "first_registration": "2021-01"
+        },
+        {
+            "make": "Ford",
+            "model": "Transit Custom",
+            "generation": "Transit Custom I",
+            "phase": "all",
+            "fuel": "diesel",
+            "ccm": 1995,
+            "hp": 130,
+            "kw": 96,
+            "a": 8,
+            "m": 35,
+            "years": [
+                2020,
+                2022
+            ],
+            "first_registration": "2020-01"
+        },
+        {
+            "make": "Volvo",
+            "model": "XC60",
+            "generation": "XC60 II",
+            "phase": "fl",
+            "fuel": "petrol",
+            "ccm": 1969,
+            "hp": 250,
+            "kw": 184,
+            "a": 40,
+            "m": 0,
+            "years": [
+                2022,
+                2024
+            ],
+            "first_registration": "2022-08"
+        },
+        {
+            "make": "BMW",
+            "model": "3",
+            "generation": "G20",
+            "phase": "pre",
+            "fuel": "plugin",
+            "ccm": 1998,
+            "hp": 252,
+            "kw": 185,
+            "a": 39,
+            "m": 0,
+            "years": [
+                2022,
+                2022
+            ],
+            "first_registration": "2022-01"
+        },
+        {
+            "make": "Opel",
+            "model": "Astra",
+            "generation": "Astra K",
+            "phase": "pre",
+            "fuel": "petrol",
+            "ccm": 1399,
+            "hp": 150,
+            "kw": 110,
+            "a": 37,
+            "m": 0,
+            "years": [
+                2018,
+                2018
+            ],
+            "first_registration": "2018-01"
+        },
+        {
+            "make": "Toyota",
+            "model": "RAV4",
+            "generation": "XA50",
+            "phase": "all",
+            "fuel": "hybrid_petrol",
+            "ccm": 2487,
+            "hp": 222,
+            "kw": 163,
+            "a": 36,
+            "m": 0,
+            "years": [
+                2019,
+                2021
+            ],
+            "first_registration": "2019-04"
+        },
+        {
+            "make": "Volvo",
+            "model": "XC40",
+            "generation": "XC40 I",
+            "phase": "fl",
+            "fuel": "petrol",
+            "ccm": 1477,
+            "hp": 129,
+            "kw": 95,
+            "a": 36,
+            "m": 0,
+            "years": [
+                2022,
+                2024
+            ],
+            "first_registration": "2022-01"
+        },
+        {
+            "make": "Skoda",
+            "model": "Octavia",
+            "generation": "Octavia IV",
+            "phase": "pre",
+            "fuel": "diesel",
+            "ccm": 1968,
+            "hp": 200,
+            "kw": 147,
+            "a": 35,
+            "m": 0,
+            "years": [
+                2020,
+                2021
+            ],
+            "first_registration": "2020-12"
+        },
+        {
+            "make": "Nissan",
+            "model": "Leaf",
+            "generation": "Leaf II",
+            "phase": "pre",
+            "fuel": "electric",
+            "ccm": 0,
+            "hp": 218,
+            "kw": 160,
+            "a": 30,
+            "m": 0,
+            "years": [
+                2019,
+                2021
+            ],
+            "first_registration": "2019-08"
+        },
+        {
+            "make": "Audi",
+            "model": "A4",
+            "generation": "B9",
+            "phase": "fl",
+            "fuel": "petrol",
+            "ccm": 1984,
+            "hp": 245,
+            "kw": 180,
+            "a": 25,
+            "m": 0,
+            "years": [
+                2020,
+                2020
+            ],
+            "first_registration": "2020-01"
+        },
+        {
+            "make": "Ford",
+            "model": "Transit Custom",
+            "generation": "Transit Custom I",
+            "phase": "all",
+            "fuel": "diesel",
+            "ccm": 1995,
+            "hp": 105,
+            "kw": 77,
+            "a": 0,
+            "m": 24,
+            "years": [
+                2020,
+                2022
+            ],
+            "first_registration": "2020-02"
+        },
+        {
+            "make": "Toyota",
+            "model": "C-HR",
+            "generation": "C-HR I",
+            "phase": "fl",
+            "fuel": "hybrid_petrol",
+            "ccm": 1797,
+            "hp": 122,
+            "kw": 90,
+            "a": 23,
+            "m": 0,
+            "years": [
+                2020,
+                2021
+            ],
+            "first_registration": "2020-01"
+        },
+        {
+            "make": "Kia",
+            "model": "Sportage",
+            "generation": "Sportage V",
+            "phase": "pre",
+            "fuel": "plugin",
+            "ccm": 1591,
+            "hp": 265,
+            "kw": 195,
+            "a": 23,
+            "m": 0,
+            "years": [
+                2023,
+                2024
+            ],
+            "first_registration": "2023-04"
+        },
+        {
+            "make": "BMW",
+            "model": "iX3",
+            "generation": "G08",
+            "phase": "all",
+            "fuel": "electric",
+            "ccm": 0,
+            "hp": 286,
+            "kw": 210,
+            "a": 22,
+            "m": 0,
+            "years": [
+                2021,
+                2023
+            ],
+            "first_registration": "2021-05"
+        },
+        {
+            "make": "Toyota",
+            "model": "Prius",
+            "generation": "Prius V",
+            "phase": "all",
+            "fuel": "plugin",
+            "ccm": 1986,
+            "hp": 223,
+            "kw": 164,
+            "a": 21,
+            "m": 0,
+            "years": [
+                2023,
+                2026
+            ],
+            "first_registration": "2023-09"
+        },
+        {
+            "make": "Audi",
+            "model": "A4",
+            "generation": "B9",
+            "phase": "fl",
+            "fuel": "petrol",
+            "ccm": 1984,
+            "hp": 204,
+            "kw": 150,
+            "a": 21,
+            "m": 0,
+            "years": [
+                2020,
+                2022
+            ],
+            "first_registration": "2021-03"
+        },
+        {
+            "make": "BMW",
+            "model": "5",
+            "generation": "G30",
+            "phase": "fl",
+            "fuel": "diesel",
+            "ccm": 1995,
+            "hp": 190,
+            "kw": 140,
+            "a": 20,
+            "m": 0,
+            "years": [
+                2021,
+                2023
+            ],
+            "first_registration": "2021-03"
+        },
+        {
+            "make": "Volvo",
+            "model": "XC40",
+            "generation": "XC40 I",
+            "phase": "pre",
+            "fuel": "petrol",
+            "ccm": 1969,
+            "hp": 190,
+            "kw": 140,
+            "a": 20,
+            "m": 0,
+            "years": [
+                2018,
+                2020
+            ],
+            "first_registration": "2018-07"
+        },
+        {
+            "make": "Hyundai",
+            "model": "KONA",
+            "generation": "Kona I",
+            "phase": "fl",
+            "fuel": "hybrid_petrol",
+            "ccm": 1580,
+            "hp": 141,
+            "kw": 104,
+            "a": 19,
+            "m": 0,
+            "years": [
+                2022,
+                2022
+            ],
+            "first_registration": "2022-03"
+        },
+        {
+            "make": "BMW",
+            "model": "5",
+            "generation": "G30",
+            "phase": "fl",
+            "fuel": "diesel",
+            "ccm": 2993,
+            "hp": 286,
+            "kw": 210,
+            "a": 17,
+            "m": 0,
+            "years": [
+                2020,
+                2023
+            ],
+            "first_registration": "2020-09"
+        },
+        {
+            "make": "Volvo",
+            "model": "XC40",
+            "generation": "XC40 I",
+            "phase": "pre",
+            "fuel": "petrol",
+            "ccm": 1477,
+            "hp": 163,
+            "kw": 120,
+            "a": 16,
+            "m": 0,
+            "years": [
+                2019,
+                2019
+            ],
+            "first_registration": "2019-06"
+        },
+        {
+            "make": "BMW",
+            "model": "5",
+            "generation": "G30",
+            "phase": "pre",
+            "fuel": "diesel",
+            "ccm": 1995,
+            "hp": 190,
+            "kw": 140,
+            "a": 15,
+            "m": 0,
+            "years": [
+                2018,
+                2019
+            ],
+            "first_registration": "2018-02"
+        },
+        {
+            "make": "Hyundai",
+            "model": "KONA",
+            "generation": "Kona I",
+            "phase": "pre",
+            "fuel": "hybrid_petrol",
+            "ccm": 1580,
+            "hp": 141,
+            "kw": 104,
+            "a": 15,
+            "m": 0,
+            "years": [
+                2020,
+                2020
+            ],
+            "first_registration": "2020-01"
+        },
+        {
+            "make": "Volvo",
+            "model": "XC40",
+            "generation": "XC40 I",
+            "phase": "pre",
+            "fuel": "petrol",
+            "ccm": 1477,
+            "hp": 129,
+            "kw": 95,
+            "a": 13,
+            "m": 0,
+            "years": [
+                2020,
+                2021
+            ],
+            "first_registration": "2020-11"
+        },
+        {
+            "make": "Mercedes-Benz",
+            "model": "GLB",
+            "generation": "GLB",
+            "phase": "pre",
+            "fuel": "petrol",
+            "ccm": 1332,
+            "hp": 136,
+            "kw": 100,
+            "a": 12,
+            "m": 0,
+            "years": [
+                2022,
+                2022
+            ],
+            "first_registration": "2022-01"
+        },
+        {
+            "make": "Renault",
+            "model": "ZOE",
+            "generation": "ZOE I",
+            "phase": "all",
+            "fuel": "electric",
+            "ccm": 0,
+            "hp": 92,
+            "kw": 68,
+            "a": 12,
+            "m": 0,
+            "years": [
+                2017,
+                2019
+            ],
+            "first_registration": "2018-05"
+        },
+        {
+            "make": "Ford",
+            "model": "Transit Custom",
+            "generation": "Transit Custom I",
+            "phase": "all",
+            "fuel": "diesel",
+            "ccm": 1995,
+            "hp": 170,
+            "kw": 125,
+            "a": 5,
+            "m": 6,
+            "years": [
+                2020,
+                2022
+            ],
+            "first_registration": "2020-03"
+        },
+        {
+            "make": "Volvo",
+            "model": "XC60",
+            "generation": "XC60 II",
+            "phase": "pre",
+            "fuel": "petrol",
+            "ccm": 1969,
+            "hp": 250,
+            "kw": 184,
+            "a": 11,
+            "m": 0,
+            "years": [
+                2018,
+                2020
+            ],
+            "first_registration": "2019-06"
+        },
+        {
+            "make": "BMW",
+            "model": "Z4",
+            "generation": "G29",
+            "phase": "pre",
+            "fuel": "petrol",
+            "ccm": 1998,
+            "hp": 197,
+            "kw": 145,
+            "a": 8,
+            "m": 3,
+            "years": [
+                2021,
+                2022
+            ],
+            "first_registration": "2021-03"
+        },
+        {
+            "make": "Toyota",
+            "model": "RAV4",
+            "generation": "XA50",
+            "phase": "all",
+            "fuel": "petrol",
+            "ccm": 1987,
+            "hp": 173,
+            "kw": 127,
+            "a": 1,
+            "m": 9,
+            "years": [
+                2019,
+                2021
+            ],
+            "first_registration": "2019-05"
+        },
+        {
+            "make": "BMW",
+            "model": "X3",
+            "generation": "G01",
+            "phase": "fl",
+            "fuel": "petrol",
+            "ccm": 2998,
+            "hp": 360,
+            "kw": 265,
+            "a": 10,
+            "m": 0,
+            "years": [
+                2024,
+                2024
+            ],
+            "first_registration": "2024-01"
+        },
+        {
+            "make": "Skoda",
+            "model": "Octavia",
+            "generation": "Octavia III",
+            "phase": "fl",
+            "fuel": "diesel",
+            "ccm": 1598,
+            "hp": 115,
+            "kw": 85,
+            "a": 0,
+            "m": 9,
+            "years": [
+                2018,
+                2019
+            ],
+            "first_registration": null
+        },
+        {
+            "make": "Volvo",
+            "model": "XC60",
+            "generation": "XC60 II",
+            "phase": "fl2",
+            "fuel": "petrol",
+            "ccm": 1969,
+            "hp": 250,
+            "kw": 184,
+            "a": 9,
+            "m": 0,
+            "years": [
+                2026,
+                2026
+            ],
+            "first_registration": "2026-02"
+        },
+        {
+            "make": "Nissan",
+            "model": "Leaf",
+            "generation": "Leaf I",
+            "phase": "fl",
+            "fuel": "electric",
+            "ccm": 0,
+            "hp": 109,
+            "kw": 80,
+            "a": 9,
+            "m": 0,
+            "years": [
+                2017,
+                2017
+            ],
+            "first_registration": "2017-01"
+        },
+        {
+            "make": "BMW",
+            "model": "5",
+            "generation": "G30",
+            "phase": "pre",
+            "fuel": "diesel",
+            "ccm": 2993,
+            "hp": 265,
+            "kw": 195,
+            "a": 8,
+            "m": 0,
+            "years": [
+                2017,
+                2020
+            ],
+            "first_registration": "2017-12"
+        },
+        {
+            "make": "Volvo",
+            "model": "XC40",
+            "generation": "XC40 I",
+            "phase": "pre",
+            "fuel": "petrol",
+            "ccm": 1969,
+            "hp": 247,
+            "kw": 182,
+            "a": 8,
+            "m": 0,
+            "years": [
+                2018,
+                2021
+            ],
+            "first_registration": "2018-01"
+        },
+        {
+            "make": "Skoda",
+            "model": "Octavia",
+            "generation": "Octavia III",
+            "phase": "fl",
+            "fuel": "diesel",
+            "ccm": 1968,
+            "hp": 150,
+            "kw": 110,
+            "a": 3,
+            "m": 4,
+            "years": [
+                2017,
+                2019
+            ],
+            "first_registration": null
+        },
+        {
+            "make": "Toyota",
+            "model": "Prius",
+            "generation": "Prius III",
+            "phase": "fl",
+            "fuel": "hybrid_petrol",
+            "ccm": 1798,
+            "hp": 136,
+            "kw": 100,
+            "a": 6,
+            "m": 0,
+            "years": [
+                2012,
+                2020
+            ],
+            "first_registration": "2012-05"
+        },
+        {
+            "make": "BMW",
+            "model": "5",
+            "generation": "G60",
+            "phase": "pre",
+            "fuel": "diesel",
+            "ccm": 1995,
+            "hp": 197,
+            "kw": 145,
+            "a": 6,
+            "m": 0,
+            "years": [
+                2023,
+                2025
+            ],
+            "first_registration": "2023-11"
+        },
+        {
+            "make": "Skoda",
+            "model": "Octavia",
+            "generation": "Octavia III",
+            "phase": "fl",
+            "fuel": "diesel",
+            "ccm": 1968,
+            "hp": 184,
+            "kw": 135,
+            "a": 5,
+            "m": 0,
+            "years": [
+                2019,
+                2020
+            ],
+            "first_registration": "2020-01"
+        },
+        {
+            "make": "Volvo",
+            "model": "XC40",
+            "generation": "XC40 I",
+            "phase": "pre",
+            "fuel": "petrol",
+            "ccm": 1969,
+            "hp": 197,
+            "kw": 145,
+            "a": 5,
+            "m": 0,
+            "years": [
+                2020,
+                2021
+            ],
+            "first_registration": "2020-06"
+        },
+        {
+            "make": "BMW",
+            "model": "5",
+            "generation": "G30",
+            "phase": "fl",
+            "fuel": "plugin",
+            "ccm": 1998,
+            "hp": 292,
+            "kw": 215,
+            "a": 4,
+            "m": 0,
+            "years": [
+                2021,
+                2023
+            ],
+            "first_registration": "2021-09"
+        },
+        {
+            "make": "BMW",
+            "model": "5",
+            "generation": "G30",
+            "phase": "pre",
+            "fuel": "diesel",
+            "ccm": 1995,
+            "hp": 150,
+            "kw": 110,
+            "a": 4,
+            "m": 0,
+            "years": [
+                2018,
+                2018
+            ],
+            "first_registration": null
+        },
+        {
+            "make": "Toyota",
+            "model": "Verso",
+            "generation": "Verso",
+            "phase": "fl",
+            "fuel": "petrol",
+            "ccm": 1798,
+            "hp": 147,
+            "kw": 108,
+            "a": 4,
+            "m": 0,
+            "years": [
+                2014,
+                2015
+            ],
+            "first_registration": "2014-03"
+        },
+        {
+            "make": "Volvo",
+            "model": "XC60",
+            "generation": "XC60 II",
+            "phase": "pre",
+            "fuel": "petrol",
+            "ccm": 1969,
+            "hp": 310,
+            "kw": 228,
+            "a": 4,
+            "m": 0,
+            "years": [
+                2018,
+                2019
+            ],
+            "first_registration": "2018-02"
+        },
+        {
+            "make": "Volvo",
+            "model": "XC60",
+            "generation": "XC60 II",
+            "phase": "pre",
+            "fuel": "petrol",
+            "ccm": 1969,
+            "hp": 190,
+            "kw": 140,
+            "a": 4,
+            "m": 0,
+            "years": [
+                2019,
+                2020
+            ],
+            "first_registration": null
+        },
+        {
+            "make": "BMW",
+            "model": "Z4",
+            "generation": "G29",
+            "phase": "pre",
+            "fuel": "petrol",
+            "ccm": 1998,
+            "hp": 258,
+            "kw": 190,
+            "a": 4,
+            "m": 0,
+            "years": [
+                2021,
+                2022
+            ],
+            "first_registration": "2021-07"
+        },
+        {
+            "make": "Renault",
+            "model": "ZOE",
+            "generation": "ZOE I",
+            "phase": "all",
+            "fuel": "electric",
+            "ccm": 0,
+            "hp": 108,
+            "kw": 79,
+            "a": 4,
+            "m": 0,
+            "years": [
+                2018,
+                2018
+            ],
+            "first_registration": "2018-10"
+        },
+        {
+            "make": "Toyota",
+            "model": "Prius",
+            "generation": "Prius IV",
+            "phase": "fl",
+            "fuel": "hybrid_petrol",
+            "ccm": 1798,
+            "hp": 122,
+            "kw": 90,
+            "a": 3,
+            "m": 0,
+            "years": [
+                2021,
+                2022
+            ],
+            "first_registration": "2021-01"
+        },
+        {
+            "make": "BMW",
+            "model": "5",
+            "generation": "F10",
+            "phase": "fl",
+            "fuel": "diesel",
+            "ccm": 1995,
+            "hp": 218,
+            "kw": 160,
+            "a": 3,
+            "m": 0,
+            "years": [
+                2014,
+                2015
+            ],
+            "first_registration": "2014-11"
+        },
+        {
+            "make": "BMW",
+            "model": "5",
+            "generation": "G30",
+            "phase": "pre",
+            "fuel": "diesel",
+            "ccm": 2993,
+            "hp": 320,
+            "kw": 235,
+            "a": 3,
+            "m": 0,
+            "years": [
+                2018,
+                2020
+            ],
+            "first_registration": "2018-03"
+        },
+        {
+            "make": "BMW",
+            "model": "5",
+            "generation": "G30",
+            "phase": "pre",
+            "fuel": "diesel",
+            "ccm": 1995,
+            "hp": 231,
+            "kw": 170,
+            "a": 3,
+            "m": 0,
+            "years": [
+                2018,
+                2018
+            ],
+            "first_registration": "2018-06"
+        },
+        {
+            "make": "BMW",
+            "model": "5",
+            "generation": "G30",
+            "phase": "fl",
+            "fuel": "petrol",
+            "ccm": 1998,
+            "hp": 245,
+            "kw": 180,
+            "a": 3,
+            "m": 0,
+            "years": [
+                2023,
+                2023
+            ],
+            "first_registration": "2023-03"
+        },
+        {
+            "make": "Ford",
+            "model": "Transit Custom",
+            "generation": "Transit Custom I",
+            "phase": "all",
+            "fuel": "plugin",
+            "ccm": 998,
+            "hp": 126,
+            "kw": 92,
+            "a": 3,
+            "m": 0,
+            "years": [
+                2020,
+                2022
+            ],
+            "first_registration": "2020-08"
+        },
+        {
+            "make": "Skoda",
+            "model": "Octavia",
+            "generation": "Octavia III",
+            "phase": "pre",
+            "fuel": "diesel",
+            "ccm": 1598,
+            "hp": 105,
+            "kw": 77,
+            "a": 0,
+            "m": 3,
+            "years": [
+                2014,
+                2015
+            ],
+            "first_registration": null
+        },
+        {
+            "make": "Skoda",
+            "model": "Octavia",
+            "generation": "Octavia III",
+            "phase": "pre",
+            "fuel": "diesel",
+            "ccm": 1968,
+            "hp": 150,
+            "kw": 110,
+            "a": 1,
+            "m": 2,
+            "years": [
+                2015,
+                2016
+            ],
+            "first_registration": null
+        },
+        {
+            "make": "Skoda",
+            "model": "Octavia",
+            "generation": "Octavia III",
+            "phase": "pre",
+            "fuel": "diesel",
+            "ccm": 1968,
+            "hp": 184,
+            "kw": 135,
+            "a": 1,
+            "m": 2,
+            "years": [
+                2014,
+                2015
+            ],
+            "first_registration": null
+        },
+        {
+            "make": "Mercedes-Benz",
+            "model": "GLB",
+            "generation": "GLB",
+            "phase": "fl",
+            "fuel": "petrol",
+            "ccm": 1332,
+            "hp": 177,
+            "kw": 130,
+            "a": 3,
+            "m": 0,
+            "years": [
+                2023,
+                2023
+            ],
+            "first_registration": "2023-12"
+        },
+        {
+            "make": "BMW",
+            "model": "X1",
+            "generation": "U11",
+            "phase": "pre",
+            "fuel": "petrol",
+            "ccm": 1499,
+            "hp": 136,
+            "kw": 100,
+            "a": 3,
+            "m": 0,
+            "years": [
+                2023,
+                2023
+            ],
+            "first_registration": "2023-04"
+        },
+        {
+            "make": "Renault",
+            "model": "ZOE",
+            "generation": "ZOE I",
+            "phase": "all",
+            "fuel": "electric",
+            "ccm": 0,
+            "hp": 88,
+            "kw": 65,
+            "a": 3,
+            "m": 0,
+            "years": [
+                2018,
+                2019
+            ],
+            "first_registration": null
+        },
+        {
+            "make": "BMW",
+            "model": "5",
+            "generation": "F10",
+            "phase": "pre",
+            "fuel": "petrol",
+            "ccm": 4395,
+            "hp": 408,
+            "kw": 300,
+            "a": 2,
+            "m": 0,
+            "years": [
+                2010,
+                2012
+            ],
+            "first_registration": "2010-06"
+        },
+        {
+            "make": "BMW",
+            "model": "5",
+            "generation": "F10",
+            "phase": "fl",
+            "fuel": "diesel",
+            "ccm": 1995,
+            "hp": 190,
+            "kw": 140,
+            "a": 2,
+            "m": 0,
+            "years": [
+                2015,
+                2015
+            ],
+            "first_registration": "2015-06"
+        },
+        {
+            "make": "BMW",
+            "model": "5",
+            "generation": "F10",
+            "phase": "fl",
+            "fuel": "diesel",
+            "ccm": 1995,
+            "hp": 184,
+            "kw": 135,
+            "a": 1,
+            "m": 1,
+            "years": [
+                2016,
+                2016
+            ],
+            "first_registration": "2016-01"
+        },
+        {
+            "make": "BMW",
+            "model": "5",
+            "generation": "G30",
+            "phase": "pre",
+            "fuel": "petrol",
+            "ccm": 1998,
+            "hp": 184,
+            "kw": 135,
+            "a": 2,
+            "m": 0,
+            "years": [
+                2018,
+                2019
+            ],
+            "first_registration": "2018-10"
+        },
+        {
+            "make": "BMW",
+            "model": "5",
+            "generation": "G30",
+            "phase": "fl",
+            "fuel": "diesel",
+            "ccm": 2993,
+            "hp": 340,
+            "kw": 250,
+            "a": 2,
+            "m": 0,
+            "years": [
+                2022,
+                2022
+            ],
+            "first_registration": "2022-02"
+        },
+        {
+            "make": "BMW",
+            "model": "5",
+            "generation": "G30",
+            "phase": "pre",
+            "fuel": "diesel",
+            "ccm": 2993,
+            "hp": 400,
+            "kw": 294,
+            "a": 2,
+            "m": 0,
+            "years": [
+                2019,
+                2019
+            ],
+            "first_registration": "2019-05"
+        },
+        {
+            "make": "Opel",
+            "model": "Astra",
+            "generation": "Astra K",
+            "phase": "pre",
+            "fuel": "petrol",
+            "ccm": 999,
+            "hp": 105,
+            "kw": 77,
+            "a": 2,
+            "m": 0,
+            "years": [
+                2018,
+                2018
+            ],
+            "first_registration": "2018-01"
+        },
+        {
+            "make": "Ford",
+            "model": "Transit Custom",
+            "generation": "Transit Custom I",
+            "phase": "all",
+            "fuel": "diesel",
+            "ccm": 1995,
+            "hp": 185,
+            "kw": 136,
+            "a": 1,
+            "m": 1,
+            "years": [
+                2020,
+                2021
+            ],
+            "first_registration": "2020-12"
+        },
+        {
+            "make": "Toyota",
+            "model": "RAV4",
+            "generation": "XA50",
+            "phase": "all",
+            "fuel": "hybrid_petrol",
+            "ccm": 2487,
+            "hp": 197,
+            "kw": 145,
+            "a": 2,
+            "m": 0,
+            "years": [
+                2019,
+                2021
+            ],
+            "first_registration": "2019-02"
+        },
+        {
+            "make": "Toyota",
+            "model": "RAV4",
+            "generation": "XA50",
+            "phase": "all",
+            "fuel": "plugin",
+            "ccm": 2487,
+            "hp": 306,
+            "kw": 225,
+            "a": 2,
+            "m": 0,
+            "years": [
+                2020,
+                2020
+            ],
+            "first_registration": "2020-11"
+        },
+        {
+            "make": "Mercedes-Benz",
+            "model": "GLC",
+            "generation": "X254",
+            "phase": "pre",
+            "fuel": "plugin",
+            "ccm": 1993,
+            "hp": 333,
+            "kw": 245,
+            "a": 2,
+            "m": 0,
+            "years": [
+                2022,
+                2022
+            ],
+            "first_registration": "2022-03"
+        },
+        {
+            "make": "Volvo",
+            "model": "XC60",
+            "generation": "XC60 I",
+            "phase": "pre",
+            "fuel": "petrol",
+            "ccm": 2953,
+            "hp": 305,
+            "kw": 224,
+            "a": 2,
+            "m": 0,
+            "years": [
+                2011,
+                2011
+            ],
+            "first_registration": "2011-03"
+        },
+        {
+            "make": "Audi",
+            "model": "A4",
+            "generation": "B9",
+            "phase": "fl",
+            "fuel": "diesel",
+            "ccm": 1968,
+            "hp": 204,
+            "kw": 150,
+            "a": 2,
+            "m": 0,
+            "years": [
+                2022,
+                2023
+            ],
+            "first_registration": null
+        },
+        {
+            "make": "BMW",
+            "model": "X3",
+            "generation": "G45",
+            "phase": "pre",
+            "fuel": "petrol",
+            "ccm": 1998,
+            "hp": 208,
+            "kw": 153,
+            "a": 2,
+            "m": 0,
+            "years": [
+                2025,
+                2025
+            ],
+            "first_registration": null
+        },
+        {
+            "make": "Toyota",
+            "model": "Prius",
+            "generation": "Prius III",
+            "phase": "pre",
+            "fuel": "hybrid_petrol",
+            "ccm": 1798,
+            "hp": 136,
+            "kw": 100,
+            "a": 1,
+            "m": 0,
+            "years": [
+                2010,
+                2010
+            ],
+            "first_registration": "2010-03"
+        },
+        {
+            "make": "Toyota",
+            "model": "Prius",
+            "generation": "Prius IV",
+            "phase": "pre",
+            "fuel": "hybrid_petrol",
+            "ccm": 1798,
+            "hp": 122,
+            "kw": 90,
+            "a": 1,
+            "m": 0,
+            "years": [
+                2019,
+                2019
+            ],
+            "first_registration": "2019-06"
+        },
+        {
+            "make": "BMW",
+            "model": "5",
+            "generation": "F10",
+            "phase": "pre",
+            "fuel": "diesel",
+            "ccm": 2993,
+            "hp": 313,
+            "kw": 230,
+            "a": 1,
+            "m": 0,
+            "years": [
+                2012,
+                2012
+            ],
+            "first_registration": "2012-01"
+        },
+        {
+            "make": "BMW",
+            "model": "5",
+            "generation": "F10",
+            "phase": "pre",
+            "fuel": "diesel",
+            "ccm": 1995,
+            "hp": 184,
+            "kw": 135,
+            "a": 0,
+            "m": 1,
+            "years": [
+                2011,
+                2011
+            ],
+            "first_registration": "2011-10"
+        },
+        {
+            "make": "BMW",
+            "model": "5",
+            "generation": "F10",
+            "phase": "fl",
+            "fuel": "diesel",
+            "ccm": 2993,
+            "hp": 313,
+            "kw": 230,
+            "a": 1,
+            "m": 0,
+            "years": [
+                2014,
+                2014
+            ],
+            "first_registration": "2014-01"
+        },
+        {
+            "make": "BMW",
+            "model": "5",
+            "generation": "F10",
+            "phase": "pre",
+            "fuel": "diesel",
+            "ccm": 2993,
+            "hp": 204,
+            "kw": 150,
+            "a": 0,
+            "m": 1,
+            "years": [
+                2011,
+                2011
+            ],
+            "first_registration": "2011-05"
+        },
+        {
+            "make": "BMW",
+            "model": "5",
+            "generation": "F10",
+            "phase": "pre",
+            "fuel": "diesel",
+            "ccm": 2993,
+            "hp": 258,
+            "kw": 190,
+            "a": 1,
+            "m": 0,
+            "years": [
+                2012,
+                2012
+            ],
+            "first_registration": "2012-11"
+        },
+        {
+            "make": "BMW",
+            "model": "5",
+            "generation": "F10",
+            "phase": "pre",
+            "fuel": "petrol",
+            "ccm": 1997,
+            "hp": 245,
+            "kw": 180,
+            "a": 1,
+            "m": 0,
+            "years": [
+                2012,
+                2012
+            ],
+            "first_registration": "2012-07"
+        },
+        {
+            "make": "BMW",
+            "model": "5",
+            "generation": "F10",
+            "phase": "fl",
+            "fuel": "diesel",
+            "ccm": 2993,
+            "hp": 258,
+            "kw": 190,
+            "a": 1,
+            "m": 0,
+            "years": [
+                2016,
+                2016
+            ],
+            "first_registration": "2016-06"
+        },
+        {
+            "make": "BMW",
+            "model": "5",
+            "generation": "G30",
+            "phase": "pre",
+            "fuel": "plugin",
+            "ccm": 1998,
+            "hp": 252,
+            "kw": 185,
+            "a": 1,
+            "m": 0,
+            "years": [
+                2018,
+                2018
+            ],
+            "first_registration": "2018-06"
+        },
+        {
+            "make": "BMW",
+            "model": "5",
+            "generation": "G30",
+            "phase": "pre",
+            "fuel": "petrol",
+            "ccm": 1998,
+            "hp": 252,
+            "kw": 185,
+            "a": 1,
+            "m": 0,
+            "years": [
+                2019,
+                2019
+            ],
+            "first_registration": "2019-05"
+        },
+        {
+            "make": "BMW",
+            "model": "5",
+            "generation": "F10",
+            "phase": "pre",
+            "fuel": "petrol",
+            "ccm": 2979,
+            "hp": 306,
+            "kw": 225,
+            "a": 1,
+            "m": 0,
+            "years": [
+                2011,
+                2011
+            ],
+            "first_registration": "2011-11"
+        },
+        {
+            "make": "BMW",
+            "model": "5",
+            "generation": "G30",
+            "phase": "fl",
+            "fuel": "petrol",
+            "ccm": 1998,
+            "hp": 184,
+            "kw": 135,
+            "a": 1,
+            "m": 0,
+            "years": [
+                2023,
+                2023
+            ],
+            "first_registration": "2023-05"
+        },
+        {
+            "make": "BMW",
+            "model": "5",
+            "generation": "G30",
+            "phase": "pre",
+            "fuel": "petrol",
+            "ccm": 4395,
+            "hp": 462,
+            "kw": 340,
+            "a": 1,
+            "m": 0,
+            "years": [
+                2018,
+                2018
+            ],
+            "first_registration": "2018-08"
+        },
+        {
+            "make": "BMW",
+            "model": "5",
+            "generation": "G30",
+            "phase": "fl",
+            "fuel": "petrol",
+            "ccm": 2998,
+            "hp": 333,
+            "kw": 245,
+            "a": 1,
+            "m": 0,
+            "years": [
+                2022,
+                2022
+            ],
+            "first_registration": "2022-02"
+        },
+        {
+            "make": "Skoda",
+            "model": "Octavia",
+            "generation": "Octavia III",
+            "phase": "pre",
+            "fuel": "diesel",
+            "ccm": 1598,
+            "hp": 110,
+            "kw": 81,
+            "a": 0,
+            "m": 1,
+            "years": [
+                2016,
+                2016
+            ],
+            "first_registration": null
+        },
+        {
+            "make": "Mercedes-Benz",
+            "model": "GLC",
+            "generation": "X254",
+            "phase": "pre",
+            "fuel": "plugin",
+            "ccm": 1999,
+            "hp": 313,
+            "kw": 230,
+            "a": 1,
+            "m": 0,
+            "years": [
+                2022,
+                2022
+            ],
+            "first_registration": "2022-10"
+        },
+        {
+            "make": "Volvo",
+            "model": "XC60",
+            "generation": "XC60 I",
+            "phase": "fl",
+            "fuel": "petrol",
+            "ccm": 1969,
+            "hp": 245,
+            "kw": 180,
+            "a": 1,
+            "m": 0,
+            "years": [
+                2015,
+                2015
+            ],
+            "first_registration": null
+        },
+        {
+            "make": "Volvo",
+            "model": "XC60",
+            "generation": "XC60 II",
+            "phase": "pre",
+            "fuel": "petrol",
+            "ccm": 1969,
+            "hp": 197,
+            "kw": 145,
+            "a": 1,
+            "m": 0,
+            "years": [
+                2020,
+                2020
+            ],
+            "first_registration": null
+        },
+        {
+            "make": "Volvo",
+            "model": "XC60",
+            "generation": "XC60 II",
+            "phase": "fl",
+            "fuel": "petrol",
+            "ccm": 1969,
+            "hp": 197,
+            "kw": 145,
+            "a": 1,
+            "m": 0,
+            "years": [
+                2022,
+                2022
+            ],
+            "first_registration": null
+        },
+        {
+            "make": "Volvo",
+            "model": "XC60",
+            "generation": "XC60 II",
+            "phase": "pre",
+            "fuel": "petrol",
+            "ccm": 1969,
+            "hp": 326,
+            "kw": 240,
+            "a": 1,
+            "m": 0,
+            "years": [
+                2018,
+                2018
+            ],
+            "first_registration": "2018-04"
+        },
+        {
+            "make": "Volvo",
+            "model": "XC60",
+            "generation": "XC60 II",
+            "phase": "fl",
+            "fuel": "diesel",
+            "ccm": 1969,
+            "hp": 197,
+            "kw": 145,
+            "a": 1,
+            "m": 0,
+            "years": [
+                2023,
+                2023
+            ],
+            "first_registration": null
+        },
+        {
+            "make": "Audi",
+            "model": "A4",
+            "generation": "B9",
+            "phase": "fl",
+            "fuel": "diesel",
+            "ccm": 1968,
+            "hp": 163,
+            "kw": 120,
+            "a": 1,
+            "m": 0,
+            "years": [
+                2023,
+                2023
+            ],
+            "first_registration": null
+        }
+    ]
+}

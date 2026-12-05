@@ -203,6 +203,7 @@ def confirm(rows, ac):
     # Official registers (stage 27): the EU's new-car register for the engine, the US EPA for gearbox and drive.
     eea = register_check.eea_engines(rows)
     epa = register_check.epa_options(rows)
+    listed = _listing_gearboxes(rows)
 
     wiki = {key: value["year"] for key, value in _load("model-facelifts-wiki.json").items() if value.get("accepted")}
     # Stage 34: the generation's production years from the infoboxes of Wikipedia (tools/collect-years-wiki.py).
@@ -358,6 +359,9 @@ def confirm(rows, ac):
                 # TFSI there is automatic only, so another value of EPA is no contradiction).
                 if codes.get(value) and epa.get(id(row), (set(), set()))[index] == {codes[value]}:
                     stated.add("EPA")
+                # Stage 37: five or more listings the platform read with this engine and this gearbox.
+                if index == 0 and codes.get(value) and listed.get(id(row), {}).get(codes[value], 0) >= LISTINGS_ENOUGH:
+                    stated.add("объявления")
                 return stated
             stated = stated_by(value, origin)
             page = adac.get("page_gearbox" if index == 0 else "page_drive")
@@ -392,6 +396,37 @@ def confirm(rows, ac):
             row.pop(NO_EPA + column, None)
     counts = {column: collections.Counter(row[column].split(":")[0].split(" (")[0] for row in rows) for column in COLUMNS}
     return counts
+
+
+LISTINGS_ENOUGH = 5
+PHASE_CODES = {"дорестайлинг": "pre", "рестайлинг": "fl", "рестайлинг 2": "fl2", "обновление": "upd", "весь выпуск": "all"}
+FUEL_CODES = {"бензин": "petrol", "газ (CNG)": "petrol", "газ (LPG)": "petrol", "бензин/E85 (Flexible Fuel)": "petrol",
+              "дизель": "diesel", "гибрид": "hybrid_petrol", "гибрид (дизель)": "hybrid_diesel",
+              "плагин-гибрид": "plugin", "электро": "electric"}
+
+
+def _listing_gearboxes(rows):
+    """{id(row): {"a": n, "m": n}} — listings the platform read, by the engine of the catalog they belong to
+    (data/model-listings.json, platform tools/portals/listing-gearboxes.php: one engine of that fuel and power in
+    the listing's year, its own gearbox not used to pick it). Stage 37 (plan of stages 33–40, owner 2026-11-13)."""
+    # The catalog's model names (tools/build-model-specs.py label_to_model): "BMW 5" is our "Seria 5".
+    catalog_model = {(m["brand"], m["label"]): m["model"] for m in _load("model-generations.json").get("models", [])}
+    for name in ("autocentrum-models.json", "ultimatespecs-primary.json", "adac-primary.json"):
+        for m in _load(name).get("models", []):
+            if m.get("primary"):
+                catalog_model.setdefault((m["brand"], m["label"]), m["mobile"])
+    engines = collections.defaultdict(list)
+    for engine in _load("model-listings.json").get("engines", []):
+        engines[(engine["make"], engine["model"], engine["generation"], engine["phase"], engine["fuel"])].append(engine)
+    out = {}
+    for row in rows:
+        # As tools/build-model-specs.py: "рестайлинг (2015)" (one body's facelift) is "all".
+        key = (row["Марка"], catalog_model.get((row["Марка"], row["Модель"])), row["Поколение"], PHASE_CODES.get(row["Этап"], "all"),
+               FUEL_CODES.get(row["Топливо"], ""))
+        for engine in engines.get(key, []):
+            if abs(engine["ccm"] - int(row["Объём, см³"] or 0)) <= 60 and abs(engine["hp"] - int(row["Мощность, л.с."] or 0)) <= 3:
+                out[id(row)] = {"a": engine["a"], "m": engine["m"]}
+    return out
 
 
 def _odd_values(rows):

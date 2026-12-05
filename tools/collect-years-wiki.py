@@ -19,6 +19,7 @@ two sources; every generation of such a model gets its span (the article is read
 
     python3 tools/collect-years-wiki.py                  # writes data/model-years-wiki.json
     python3 tools/collect-years-wiki.py "Mini|Paceman"   # prints, writes nothing
+    python3 tools/collect-years-wiki.py --write "Ford|Transit"   # reads these models again into the file
 Pages are cached in ~/.cache/autogood/wiki (tools/wiki_engines.py), one request in 2 seconds.
 """
 import collections
@@ -115,6 +116,24 @@ def voice(per_lang):
     return best, [lang for lang in LANGS if lang in per_lang and same(per_lang[lang], best)]
 
 
+def siblings(brand, model):
+    """The brand's models of our table named like this one and longer ("Transit Courier", "Transit Connect" for
+    "Transit"; "e-tron GT" for "e-tron"): their articles are not this model's."""
+    return [other for b, other in MODELS if b == brand and other.lower() != model.lower()
+            and other.lower().startswith(model.lower() + " ")]
+
+
+def sibling_article(title, brand, model):
+    """An article of another model of our table ("Ford Transit Courier" for the Transit); with or without the make
+    ("Range Rover Sport (L494)")."""
+    name = re.sub(r"\s*\(.*", "", title).lower()
+    return any(name in (f"{brand} {other}".lower(), other.lower()) or name.startswith((f"{brand} {other} ".lower(), other.lower() + " "))
+               for other in siblings(brand, model))
+
+
+MODELS = set()
+
+
 def generations():
     """{(brand, model): {code: (from, to)}} of the table, and the target models."""
     rows = list(csv.DictReader(open(TABLE, encoding="utf-8-sig"), delimiter=";"))
@@ -126,6 +145,7 @@ def generations():
         if not start:
             continue
         key = (row["Марка"], row["Модель"])
+        MODELS.add(key)
         old = gens[key].get(row["Поколение"])
         gens[key][row["Поколение"]] = (min(start, old[0]), None if end is None or (old and old[1] is None)
                                        else max(end, old[1] if old else end)) if old else (start, end)
@@ -162,6 +182,8 @@ def model_years(brand, model, gens, langs=LANGS):
         for lang in langs:
             seen = {title for title, _text in found[lang]}
             found[lang] += [item for item in find("Range", [model[len("Range "):]], lang, []) if item[0] not in seen]
+    for lang in langs:
+        found[lang] = [item for item in found[lang] if not sibling_article(item[0], brand, model)]
     out = {}
     for code, (g_from, g_to) in gens.items():
         per_lang, urls = {}, {}
@@ -193,15 +215,19 @@ def main():
         if arg.startswith("--langs="):
             langs = tuple(lang for lang in arg.split("=", 1)[1].split(",") if lang in LANGS)
     only = [arg for arg in sys.argv[1:] if not arg.startswith("--")]
+    write = not only or "--write" in sys.argv[1:]
     gens, targets = generations()
     if only:
         targets = [tuple(arg.split("|", 1)) for arg in only]
-    old = {} if only or not os.path.exists(OUT) else json.load(open(OUT, encoding="utf8")).get("generations", {})
+    old = {} if not write or not os.path.exists(OUT) else json.load(open(OUT, encoding="utf8")).get("generations", {})
     out = dict(old)
+    # Reading a few models again keeps the count of the whole run.
+    models = json.load(open(OUT, encoding="utf8")).get("models", len(targets)) if only and os.path.exists(OUT) else len(targets)
     for n, (brand, model) in enumerate(targets, 1):
         for code, (per_lang, urls) in model_years(brand, model, gens.get((brand, model), {}), langs).items():
             key = f"{brand}|{model}|{code}"
             before = old.get(key, {})
+            # A model read again (--write): its languages of this run replace the old ones.
             merged = {lang: tuple(value) for lang, value in before.get("languages", {}).items() if lang not in langs}
             merged.update(per_lang)
             known = {url.split(".wikipedia")[0].rsplit("/", 1)[-1]: url for url in before.get("sources", [])}
@@ -213,10 +239,10 @@ def main():
             ours = gens[(brand, model)][code]
             print(f"{n}/{len(targets)} {key} ours {ours[0]}–{ours[1] or ''}: "
                   f"{out[key]['span'][0]}–{out[key]['span'][1] or ''} {out[key]['languages']}", flush=True)
-        if not only:
+        if write:
             with open(OUT, "w", encoding="utf8") as handle:
                 json.dump({"note": "B61 stage 34: generation years from Wikipedia infoboxes (tools/collect-years-wiki.py)",
-                           "models": len(targets), "generations": out}, handle, ensure_ascii=False, indent=1,
+                           "models": models, "generations": out}, handle, ensure_ascii=False, indent=1,
                           sort_keys=True)
                 handle.write("\n")
     print(f"DONE models={len(targets)} generations={len(out)}", flush=True)
