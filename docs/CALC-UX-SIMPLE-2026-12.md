@@ -616,3 +616,8 @@ BY только по-русски (решение 19.10); 11 размеров т
 - ShipMyCar: https://www.shipmycar.co.uk/quote/car-shipping, https://www.shipmycar.co.uk/international-car-shipping-cost-calculator
 - NN/g: https://www.nngroup.com/articles/recommendations-calculator/ (19.04.2024), https://www.nngroup.com/articles/calculator-expectations/ (22.03.2024), https://www.nngroup.com/articles/progressive-disclosure/ (03.12.2006), https://www.nngroup.com/articles/web-form-design/ (01.05.2016: одна колонка, логичный порядок, переключатели вместо списка при 2–3 вариантах, без кнопок «Сбросить»), https://www.nngroup.com/articles/the-power-of-defaults/ (25.09.2005)
 - Не открылись или не подошли: av.by (код 468), TransferGo (нет калькулятора машины), RuleCalc (не проверен вживую).
+
+### 6.17.8 А «Подписи и волна А» — готово (`2e29e649`, ветка `ux-calc`, не выложено, без миграций)
+
+Владелец 05.12: «Да, подписи и А». Сделано: кнопка «Nowa kalkulacja» / «Новый расчёт» (PL и BY) открывает пустой расчёт, прежний остаётся в истории как был; «Obrazek dla klienta» — синяя кнопка с подписью у листа PL и BY (на телефоне — значок, подпись — в полосе внизу); окно «браузер не дал скопировать»: сверху что случилось и большая «Pobierz obraz», ниже картинка, уведомление «Przygotowuję obraz…» закрывается; подписи типов двигателя по правилу 3,5 л («ДВС >2000 см³, гибрид >3500 см³», «PHEV / HEV / MHEV 2001–3500 см³») — всегда из кода, даже при сохранённом шаблоне фирмы; формулы и ставки не менялись; тесты калькулятора 938 / 938; на стенде вживую не проверено.
+Открыто: волны 6.17.8 Б и В, Г3, П1 — ждут владельца.
