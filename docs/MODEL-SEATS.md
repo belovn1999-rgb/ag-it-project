@@ -1,12 +1,12 @@
 # Справочник моделей — 7 мест (третий ряд)
 
-Сгенерировано `tools/seats.py` (2026-11-30) из `data/model-engines.csv`. B61, решение владельца 02.11 (кнопка «7 miejsc» формы сайта). Колонка «Места» — числа мест версии: «5/7» — третий ряд за доплату, «7» — всегда семь. Источники: каталог ADAC («Sitzanzahl / Sitzanzahl maximal» страницы версии, «(7-Sitzer)» в названии), ultimatespecs (страница и название версии), autocentrum (число мест мотора). **Подтверждено** — два источника называют третий ряд у поколения, один из них — у этой версии.
+Сгенерировано `tools/seats.py` (2026-12-06) из `data/model-engines.csv`. B61, решение владельца 02.11 (кнопка «7 miejsc» формы сайта). Колонка «Места» — числа мест версии: «5/7» — третий ряд за доплату, «7» — всегда семь. Источники: каталог ADAC («Sitzanzahl / Sitzanzahl maximal» страницы версии, «(7-Sitzer)» в названии), ultimatespecs (страница и название версии), autocentrum (число мест мотора). **Подтверждено** — два источника называют третий ряд у поколения, один из них — у этой версии.
 
 | Итог | поколений |
 |---|---|
 | подтверждено | 65 |
-| одна база | 144 |
-| нет источника | 64 |
+| одна база | 145 |
+| нет источника | 63 |
 
 ## Третий ряд — подтверждено двумя источниками
 
@@ -41,7 +41,7 @@
 | Mercedes-Benz | GL | X166 | 2012–2014 | 7 | adac + autocentrum |  |
 | Mercedes-Benz | GLS | X167 | 2019–2026 | 7 | adac + autocentrum |  |
 | Mercedes-Benz | R | Klasa R | 2005–2012 | 5/6/7 | adac + autocentrum |  |
-| Mercedes-Benz | Sprinter | Sprinter III | 2006–2014 | 2/3/6/9 | adac + autocentrum | Sprinter Furgon 2.1 216 CDI, Sprinter Furgon 2.1 316 CDI, Sprinter Furgon 2.1 516 CDI, Sprinter Furgon 2.1 516 CDI |
+| Mercedes-Benz | Sprinter | Sprinter III | 2006–2016 | 2/3/6/9 | adac + autocentrum | Sprinter Furgon 2.1 216 CDI, Sprinter Furgon 2.1 316 CDI, Sprinter Furgon 2.1 516 CDI, Sprinter Furgon 2.1 516 CDI … |
 | Mercedes-Benz | V | W447 | 2014–2024 | 6/8 | adac + autocentrum |  |
 | Mercedes-Benz | Viano | Viano | 2004–2010 | 6/8 | adac + autocentrum |  |
 | Mercedes-Benz | Vito | W447 | 2014–2024 | 2/6/8/9 | adac + autocentrum |  |
@@ -169,7 +169,7 @@
 | Mercedes-Benz | GLE | V167 | 2018–2024 | 5/7 | adac | GLE 350 de 4MATIC, GLE 400 e 4MATIC, GLE 350 de 4Matic, GLE 350e 4Matic |
 | Mercedes-Benz | GLS | X166 | 2015–2015 | 7 | autocentrum |  |
 | Mercedes-Benz | ML | W166 | 2011–2015 | 5/7 | adac |  |
-| Mercedes-Benz | Sprinter | Sprinter IV | 2023–2023 | 3/6 | adac |  |
+| Mercedes-Benz | Sprinter | Sprinter IV | 2019–2023 | 3/6 | adac | Sprinter Van 2.1 Kastenwagen Kompakt Normaldach 3,0t 214 CDI (Vorderradantrieb), Sprinter Van 2.1 Kastenwagen Kompakt Normaldach 3,5t 316 CDI (Hinterradantrieb) |
 | Mercedes-Benz | Vito | W639 | 2003–2011 | 6/9 | autocentrum |  |
 | Mitsubishi | Outlander | Outlander II | 2006–2010 | 5/7 | adac | Outlander II 2.0 DID DOHC |
 | Nissan | Evalia | Evalia I | 2013–2015 | 7 | autocentrum |  |
@@ -217,6 +217,7 @@
 | Volkswagen | Caddy | Caddy V | 2021–2024 | 2/5/7 | adac |  |
 | Volkswagen | Caddy | Caddy IV | 2015–2019 | 2/5/7 | adac |  |
 | Volkswagen | Caddy | Caddy III | 2004–2012 | 2/5/7 | adac |  |
+| Volkswagen | Crafter | Crafter I | 2006–2014 | 2/5/9 | adac |  |
 | Volkswagen | ID. Buzz | ID. Buzz | 2022–2026 | 5/6 | adac | ID. Buzz Van 82kwh, ID. Buzz Cargo 82kwh, ID. Buzz Van kurz Pro |
 | Volkswagen | Sharan | Sharan II | 2010–2018 | 5/7 | adac |  |
 | Volkswagen | Sharan | Sharan I | 1995–2005 | 5/6/7 | adac |  |
@@ -292,6 +293,5 @@
 | Toyota | Verso-S | Verso-S I | 2011–2011 |  |  |  |
 | Volkswagen | Amarok | Amarok I | 2012–2013 |  |  |  |
 | Volkswagen | Crafter | Crafter II | 2017–2023 |  |  |  |
-| Volkswagen | Crafter | Crafter I | 2006–2014 |  |  |  |
 | Volkswagen | T6 | T6.1 Transporter | 2019–2021 |  |  |  |
 | Volkswagen | T6 | T6.1 Multivan | 2019–2021 |  |  |  |
