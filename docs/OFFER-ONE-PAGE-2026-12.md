@@ -126,3 +126,12 @@ Volvo XC60 (25 960 € × 4,45 = 115 520 zł … итог 128 100 zł), форм
 альтернативы, требования и настройки листа; «Arkusz dla klienta» — кнопкой «Podgląd»). Без карточки, с аукциона и из
 лота — прежний вид. Тесты офферов 440 — 0 падений; все тесты 5 070 — 2 сбоя VIN-очереди только при параллельном
 запуске (отдельно 21 из 21). Лист «было / стало» — `~/cloude/.tools/ux-offer/one-page/volna1-bylo-stalo.jpg`.
+
+**Волна 2 «Глазки и Co zobaczy klient» — готова 07.12** (платформа 9.41, ветка `ux-offer-onepage-2`, `16247acf`,
+**не выложено**, без миграций): кнопка-глазок `x-offers.eye` («Klient widzi / Ukryte», `Editor::toggleClient`) у «Stan»
+(`show.facts`), «Wyposażenie», «Ocena i flagi», расчёта и контакта; у каждой строки оценки, которая может идти клиенту, —
+свой глазок (`data.hidden_lines`, `OfferPresenter::lineForClient`; строка остаётся у менеджера, на листе её место занимает
+следующая; «Stan» на листе строки не теряет — у него свой глазок); у строк, которые клиенту не идут, — замок; справа
+«Co zobaczy klient» — все блоки листа и «Pokaż klientowi» переключателями в группах «Klient widzi» / «Tylko dla Ciebie»,
+у «Ocena» — «N z M wierszy»; у нового оффера из объявления «Co dalej» скрыт (`hidden: ['process']`), прежние офферы — как
+были. Тесты офферов 452 — 0 падений. Лист — `~/cloude/.tools/ux-offer/one-page/volna2-bylo-stalo.jpg`.
