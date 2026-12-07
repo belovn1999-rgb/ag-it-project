@@ -82,7 +82,15 @@ def accepted(languages, g_from, g_to):
 def main():
     only = [arg for arg in sys.argv[1:] if not arg.startswith("--")]
     todo = targets()
-    out = {}
+    # 2026-12-07: the file is merged with what it held (a generation that got its facelift year from it is no target
+    # any more and must keep it) and saved after every model (a session that stops mid-run loses nothing).
+    out = {} if only or not os.path.exists(OUT) else json.load(open(OUT, encoding="utf8"))
+
+    def save():
+        with open(OUT, "w", encoding="utf8") as handle:
+            json.dump(out, handle, ensure_ascii=False, indent=1, sort_keys=True)
+            handle.write("\n")
+
     for key in sorted(todo):
         if only and key not in only:
             continue
@@ -117,11 +125,11 @@ def main():
                                     "accepted": accepted(per_lang, g_from, g_to), "from": g_from, "to": g_to,
                                     "languages": per_lang, "sources": urls}
             print(f"{key} {code} {g_from}–{g_to or ''}: {year} {per_lang}", flush=True)
+        if not only:
+            save()
     if only:
         return
-    with open(OUT, "w", encoding="utf8") as handle:
-        json.dump(out, handle, ensure_ascii=False, indent=1, sort_keys=True)
-        handle.write("\n")
+    save()
     total = sum(len(g) for g in todo.values())
     checked = sum(1 for v in out.values() if v["status"] == "проверено")
     print(f"generations={total} found={len(out)} проверено={checked} accepted={sum(v['accepted'] for v in out.values())}")
