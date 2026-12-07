@@ -87,10 +87,28 @@ def apply(rows):
         # A register's first edition: a voice for the start where it lists the engine's own power; matched by cm³
         # alone (VCA before 2019) only for a start of its own later than the generation's (another power of the size
         # could be the one listed at the generation start).
+        # Voices that may move the start: matched by power, not by cm³ alone; autocentrum's year equal to the
+        # generation's start is often its body's year, not the engine's (Grand C-Max 1.5 TDCi «od 2010»).
+        strong = {n: y for n, y in other.items() if not (n == "autocentrum" and y == gen_from)}
+        if adac:
+            strong["ADAC"] = adac
+        if eea >= FIRST_REGISTER_YEAR + 2:
+            strong["EEA"] = eea
         for name, found in firsts.items():
             year, with_kw = found.get(id(row), (0, False))
             if year and (with_kw or start > gen_from):
                 known[name] = year
+            if year and with_kw:
+                strong[name] = year
+        # 2026-12-07: two independent voices agree (± a year) on an earlier start than ours, inside the generation —
+        # our own year was a later model year (Golf VII 1.4 TSI 150 «2015» at ultimatespecs, VCA and autocentrum
+        # 2013): the start moves to the earlier of the two.
+        earlier = sorted((y, n) for n, y in strong.items() if gen_from <= y < start - 1)
+        pair = next(((a, b) for i, a in enumerate(earlier) for b in earlier[i + 1:] if b[0] - a[0] <= 1), None)
+        if pair:
+            start, start_from = pair[0][0], " + ".join(sorted({pair[0][1], pair[1][1]}))
+            known = {n: y for n, y in known.items() if n != "год версии"}
+            known.update({pair[0][1]: pair[0][0], pair[1][1]: pair[1][0]})
         end, end_from = gen_to, "годы поколения"
         if seen:
             last = seen[-1]

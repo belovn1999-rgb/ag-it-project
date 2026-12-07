@@ -1,0 +1,1235 @@
+{
+ "note": "Год рестайлинга поколения по Википедии (ручная проверка 07.12.2026, цитата ≤ 15 слов): второй голос для подтверждения фазы, значения справочника не меняет (tools/confirm.py). «unclear» — статья не говорит ясно. «also» — второй рестайлинг, названный в той же статье (из примечания).",
+ "generations": {
+  "Audi|A6|C6": {
+   "year": 2008,
+   "source": "en: Audi A6 — «Audi unveiled a facelifted \"C6\" Audi A6 on 12 August 2008»",
+   "url": "https://en.wikipedia.org/wiki/Audi_A6#C6",
+   "note": "No separate en article for C6; section 'C6 facelift' of the Audi A6 article. Unveiled at the Moscow motor show.",
+   "checked": "2026-12-07"
+  },
+  "Audi|Q7|4L": {
+   "year": 2009,
+   "source": "de: Audi Q7 4L — «Im Frühjahr 2009 wurde ein optisch dezentes Facelift durchgeführt.»",
+   "url": "https://de.wikipedia.org/wiki/Audi_Q7_4L",
+   "note": "en 'Audi Q7': facelift «unveiled at the 2009 Pebble Beach Concours d'Elegance», section titled 'Facelift (2010–2015)'.",
+   "checked": "2026-12-07"
+  },
+  "BMW|Seria 5|E60": {
+   "year": 2007,
+   "source": "en: BMW 5 Series (E60) — «The 'Life Cycle impulse' (LCI) models were introduced in March 2007»",
+   "url": "https://en.wikipedia.org/wiki/BMW_5_Series_(E60)",
+   "note": "For the 2008 model year.",
+   "checked": "2026-12-07"
+  },
+  "BMW|Seria 6|F06-F12-F13": {
+   "year": 2015,
+   "source": "en: BMW 6 Series (F12) — «At the 2015 Detroit Auto Show, BMW introduced the F06/F12/F13 facelift»",
+   "url": "https://en.wikipedia.org/wiki/BMW_6_Series_(F12)",
+   "note": "Section '2015 facelift' (LCI).",
+   "checked": "2026-12-07"
+  },
+  "BMW|X3|E83": {
+   "year": 2006,
+   "source": "en: BMW X3 — «In September 2006, the E83 received a facelift»",
+   "url": "https://en.wikipedia.org/wiki/BMW_X3#E83",
+   "note": "en 'BMW X3 (E83)' redirects to the E83 section of 'BMW X3'.",
+   "checked": "2026-12-07"
+  },
+  "BMW|Z4|E89": {
+   "year": 2013,
+   "source": "en: BMW Z4 (E89) — «The Z4 facelift (also known as LCI) models were introduced in March 2013.»",
+   "url": "https://en.wikipedia.org/wiki/BMW_Z4_(E89)",
+   "checked": "2026-12-07"
+  },
+  "Citroen|C4 Picasso|C4 Picasso II": {
+   "year": 2016,
+   "source": "de: Citroën C4 Picasso — «Im Herbst 2016 kam eine überarbeitete Version des C4 Picasso auf den Markt.»",
+   "url": "https://de.wikipedia.org/wiki/Citro%C3%ABn_C4_Picasso",
+   "note": "de gallery: «Citroën Grand C4 Picasso (2016–2018)»; renamed (Grand) C4 SpaceTourer in spring 2018. en 'Citroën C4 Picasso' shows facelift photos but gives no year.",
+   "checked": "2026-12-07"
+  },
+  "Citroen|DS3|DS3": {
+   "year": 2014,
+   "source": "en: DS 3 — «The DS3 range received a mild facelift in 2014»",
+   "url": "https://en.wikipedia.org/wiki/DS_3",
+   "note": "Second facelift February 2016 (Geneva), when the car became DS 3 without Citroën badges.",
+   "checked": "2026-12-07"
+  },
+  "Fiat|Talento|Talento II": {
+   "year": 2019,
+   "source": "en: Renault Trafic — «In October 2019, all of the vans were given a facelift»",
+   "url": "https://en.wikipedia.org/wiki/Renault_Trafic#Third_generation_(X82;_2014)",
+   "note": "Sentence is in the paragraph about the Fiat Talento rebadge and names Fiat's 'EcoJet' engine; exterior changes were small (revised front bumper, black mirrors). en 'Fiat Talento' (set index) and de 'Renault Trafic' (Talento section) say nothing about a Talento facelift. de 'Renault Trafic': Trafic facelift presented 23 April 2019, on sale Q3 2019. Talento sold until 2020/2021.",
+   "checked": "2026-12-07"
+  },
+  "Ford|C-Max|Mk1": {
+   "year": 2007,
+   "source": "en: Ford C-Max — «revealed at the 2006 Bologna Motor Show and went on sale in late spring 2007»",
+   "url": "https://en.wikipedia.org/wiki/Ford_C-Max",
+   "note": "Revealed December 2006, on sale spring 2007; before the facelift the car was called Ford Focus C-Max.",
+   "checked": "2026-12-07"
+  },
+  "Ford|Focus|Mk2": {
+   "year": 2008,
+   "source": "en: Ford Focus (second generation, Europe) — «Sales began in the United Kingdom in February 2008.»",
+   "url": "https://en.wikipedia.org/wiki/Ford_Focus_(second_generation,_Europe)",
+   "note": "Section '2008 facelift' (Mk2.5): unveiled at Frankfurt Motor Show in September 2007, sales from February 2008.",
+   "checked": "2026-12-07"
+  },
+  "Hyundai|ix35|ix35": {
+   "year": 2013,
+   "source": "en: Hyundai Tucson — «It received an update in September 2013 with new headlights and tail lights»",
+   "url": "https://en.wikipedia.org/wiki/Hyundai_Tucson#LM",
+   "note": "en 'Hyundai ix35' redirects to Tucson LM section. Korean-market facelift released 2 May 2013; in Europe only headlights and tail lights changed (UK, September 2013).",
+   "checked": "2026-12-07"
+  },
+  "Jaguar|F-Type|F-Type": {
+   "year": 2019,
+   "source": "en: Jaguar F-Type — «The facelifted F-Type was unveiled in December 2019»",
+   "url": "https://en.wikipedia.org/wiki/Jaguar_F-Type",
+   "note": "Facelift for the 2021 model year. Our table years 2016–present do not matter: the generation ran 2013–2024 and this was its only facelift.",
+   "checked": "2026-12-07"
+  },
+  "Jaguar|XJ|VII X351": {
+   "year": 2015,
+   "source": "de: Jaguar X351 — «2015 erhielt der XJ ein umfassendes Facelift»",
+   "url": "https://de.wikipedia.org/wiki/Jaguar_X351",
+   "note": "en 'Jaguar XJ (X351)': «The XJ received a facelift for MY2016.»",
+   "checked": "2026-12-07"
+  },
+  "Kia|Ceed|Ceed I": {
+   "year": 2009,
+   "source": "en: Kia Ceed — «In September 2009, the facelifted model was unveiled at the 63rd Frankfurt Motor Show.»",
+   "url": "https://en.wikipedia.org/wiki/Kia_Ceed",
+   "note": "Quote 14 words. Three-door version exterior was not updated.",
+   "checked": "2026-12-07"
+  },
+  "Kia|Sportage|Sportage III": {
+   "year": 2014,
+   "source": "de: Kia Sportage — «Im Frühjahr 2014 erhielt der Sportage ein Facelift.»",
+   "url": "https://de.wikipedia.org/wiki/Kia_Sportage",
+   "note": "Section 'Sportage (Typ SL, 2010–2015)'. en 'Kia Sportage': «facelift for the 2014 model year».",
+   "checked": "2026-12-07"
+  },
+  "Mercedes-Benz|Klasa C|W206": {
+   "year": 2026,
+   "source": "en: Mercedes-Benz C-Class (W206) — «The facelifted W206 C-Class was unveiled on 17 August 2026»",
+   "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_C-Class_(W206)",
+   "note": "Orders opened in Germany the following day.",
+   "checked": "2026-12-07"
+  },
+  "Mini|Clubman|R55": {
+   "year": "unclear",
+   "source": "en: Mini Clubman (2007) — «Mini Cooper S Clubman Facelift front 20100508»",
+   "url": "https://en.wikipedia.org/wiki/Mini_Clubman_(2007)",
+   "note": "Quote is only the infobox photo file name. No facelift date is stated in en 'Mini Clubman (2007)', de 'Mini Clubman', de 'Mini (R55–R61)' or pl 'Mini Clubman'. Hints only: en infobox length «2008–2010» vs «2011–2014»; de engine tables switch in 2010. Not a stated facelift year.",
+   "checked": "2026-12-07"
+  },
+  "Mini|Countryman|R60": {
+   "year": 2014,
+   "source": "en: Mini Countryman — «minor facelift to the Countryman was unveiled at the 2014 New York International Auto Show»",
+   "url": "https://en.wikipedia.org/wiki/Mini_Countryman",
+   "note": "Section '2014 update (R60 LCI)'; the article lead also says the Countryman «received a facelift in 2014».",
+   "checked": "2026-12-07"
+  },
+  "Mini|Paceman|Paceman": {
+   "year": 2014,
+   "source": "de: Mini Paceman — «Im Rahmen einer Modellpflege 2014 wurden alle Motoren an die Abgasnorm Euro 6b angepasst»",
+   "url": "https://de.wikipedia.org/wiki/Mini_Paceman",
+   "note": "Same paragraph: «Daneben gab es auch kleine optische Änderungen» (small visual changes only). en 'Mini Paceman' mentions no facelift.",
+   "checked": "2026-12-07"
+  },
+  "Nissan|NV300|NV300 I": {
+   "year": 2021,
+   "source": "de: Nissan NV300 — «Eine überarbeitete Version des NV300 präsentierte Nissan im Februar 2021.»",
+   "url": "https://de.wikipedia.org/wiki/Nissan_NV300",
+   "note": "de: on sale May 2021; from September 2021 sold again as Primastar. CONFLICT: en 'Renault Trafic' (NV300 redirects there) says «In October 2019, all of the vans were given a facelift» (new 2.0 engine, revised front bumper, black mirrors) in a paragraph about the Trafic rebadges.",
+   "checked": "2026-12-07"
+  },
+  "Opel|Corsa|Corsa D": {
+   "year": 2011,
+   "source": "en: Opel Corsa — «The modified version was available from dealers starting on January 29, 2011.»",
+   "url": "https://en.wikipedia.org/wiki/Opel_Corsa#Corsa_D",
+   "note": "Visual facelift announced November 2010, on sale January 2011. A separate 'Facelift 2010' section covers only Euro 5 engines, not a visual update.",
+   "checked": "2026-12-07"
+  },
+  "Opel|Zafira Life|Zafira Life I": {
+   "year": 2023,
+   "source": "de: Opel Zafira Life — «Opel präsentierte im Dezember 2023 eine überarbeitete Version des Zafira.»",
+   "url": "https://de.wikipedia.org/wiki/Opel_Zafira_Life",
+   "note": "Presented December 2023; the de gallery captions the facelift «Opel Zafira (seit 2024)», so sales likely from 2024. en 'Citroën Jumpy' (same K0 van family): «Stellantis introduced facelifts for the vans on October 23, 2023.»",
+   "checked": "2026-12-07"
+  },
+  "Peugeot|308|308 III": {
+   "year": 2025,
+   "source": "en: Peugeot 308 — «The facelift was unveiled on August 26, 2025.»",
+   "url": "https://en.wikipedia.org/wiki/Peugeot_308",
+   "note": "Section 'Facelift (2025)' of the third generation (P5; 2021).",
+   "checked": "2026-12-07"
+  },
+  "Peugeot|407|407": {
+   "year": 2008,
+   "source": "en: Peugeot 407 — «The models were given a minor facelift in August 2008»",
+   "url": "https://en.wikipedia.org/wiki/Peugeot_407",
+   "checked": "2026-12-07"
+  },
+  "Peugeot|5008|5008 I": {
+   "year": 2013,
+   "source": "en: Peugeot 5008 — «The first generation received a facelift in October 2013.»",
+   "url": "https://en.wikipedia.org/wiki/Peugeot_5008",
+   "note": "That section is marked 'unreferenced' in the article.",
+   "checked": "2026-12-07"
+  },
+  "Peugeot|Expert|Expert III": {
+   "year": 2023,
+   "source": "en: Citroën Jumpy — «Stellantis introduced facelifts for the vans on October 23, 2023.»",
+   "url": "https://en.wikipedia.org/wiki/Citro%C3%ABn_Jumpy#Third_generation_(2016)",
+   "note": "en 'Peugeot Expert' redirects to 'Citroën Jumpy'; third generation K0 (2016). Facelift applies to Jumpy/Expert/Vivaro/Zafira Life/Proace/Scudo. Sales most likely 2024 — the article does not say.",
+   "checked": "2026-12-07"
+  },
+  "Porsche|911|997": {
+   "year": 2008,
+   "source": "en: Porsche 911 (997) — «The 997 received a mid-cycle refresh in 2008 for the 2009 model year.»",
+   "url": "https://en.wikipedia.org/wiki/Porsche_911_(997)",
+   "note": "997.2 (Gen II), unveiled at the Paris Auto Show in September 2008; the article's lead says «During 2009, Porsche refreshed the 997 lineup» — section title gives 997.2 as 2009–2013.",
+   "checked": "2026-12-07"
+  },
+  "Porsche|Cayenne|Cayenne II": {
+   "year": 2014,
+   "source": "en: Porsche Cayenne — «In July 2014, Porsche launched a facelifted Cayenne range»",
+   "url": "https://en.wikipedia.org/wiki/Porsche_Cayenne",
+   "note": "Second generation 92A.",
+   "checked": "2026-12-07"
+  },
+  "Porsche|Panamera|Panamera I": {
+   "year": 2013,
+   "source": "en: Porsche Panamera — «Porsche announced its updated Panamera on 3 April 2013»",
+   "url": "https://en.wikipedia.org/wiki/Porsche_Panamera",
+   "note": "Section '2013 facelift (970.2)'; formal launch at Auto Shanghai.",
+   "checked": "2026-12-07"
+  },
+  "Skoda|Superb|Superb II": {
+   "year": 2013,
+   "source": "en: Škoda Superb — «In April 2013, Škoda unveiled a facelifted Superb in Shanghai.»",
+   "url": "https://en.wikipedia.org/wiki/%C5%A0koda_Superb#Facelift",
+   "note": "On sale in Europe from June 2013 (same section).",
+   "checked": "2026-12-07"
+  },
+  "Toyota|Land Cruiser|Land Cruiser VI": {
+   "year": 2013,
+   "source": "en: Toyota Land Cruiser Prado — «The first facelift was launched in Japan on 10 September 2013.»",
+   "url": "https://en.wikipedia.org/wiki/Toyota_Land_Cruiser_Prado#J150",
+   "note": "Assumed J150 Prado (2009–2023), sold in Europe as 'Land Cruiser'. Second facelift launched in Japan, Europe, Turkey, Australasia on 12 September 2017. Australia: facelift on sale October 2013.",
+   "checked": "2026-12-07"
+  },
+  "Toyota|Proace Max|Proace Max I": {
+   "year": "unclear",
+   "source": "en: Fiat Ducato — «As well as the Toyota Proace Max from 2023 onwards.»",
+   "url": "https://en.wikipedia.org/wiki/Fiat_Ducato",
+   "note": "en 'Toyota Proace Max' redirects to Fiat Ducato (third generation). Proace Max is a rebadge launched with the Ducato's second facelift (revealed 23 October 2023); no facelift of the Proace Max itself is mentioned.",
+   "checked": "2026-12-07"
+  },
+  "Toyota|RAV 4|XA30": {
+   "year": 2009,
+   "source": "de: Toyota RAV4 — «Im Februar 2009 wurde dem RAV4 ein Facelift zuteil.»",
+   "url": "https://de.wikipedia.org/wiki/Toyota_RAV4",
+   "note": "Second facelift: «Im April 2010 wurde der RAV4 erneut überarbeitet» (whole front). en 'Toyota RAV4' (XA30 redirects there): first facelift «In 2008 (for the 2009 model year)» in some markets, second «In 2010 (for the 2011 model year)»; both marked citation needed. de dates are the European ones.",
+   "checked": "2026-12-07"
+  },
+  "Volkswagen|Jetta|Jetta VI": {
+   "year": 2014,
+   "source": "de: VW Jetta VI — «Im September 2014 erfolgte ein leichtes Facelift»",
+   "url": "https://de.wikipedia.org/wiki/VW_Jetta_VI",
+   "note": "de gallery: «VW Jetta (2014–2018)» for the facelift. en 'Volkswagen Jetta (A6)' only says the 2015 Jetta facelift went on sale in India on 17 February 2015.",
+   "checked": "2026-12-07"
+  },
+  "Volkswagen|T6 (Multivan, Transporter)|T5 Multivan": {
+   "year": 2009,
+   "source": "en: Volkswagen Transporter (T5) — «In September 2009, Volkswagen Commercial Vehicles launched a revamped and facelifted T5 range»",
+   "url": "https://en.wikipedia.org/wiki/Volkswagen_Transporter_(T5)",
+   "note": "Same facelift as the T5 Transporter; article gallery: «Multivan facelift (2010–2015)».",
+   "checked": "2026-12-07"
+  },
+  "Volkswagen|T6 (Multivan, Transporter)|T5 Transporter": {
+   "year": 2009,
+   "source": "en: Volkswagen Transporter (T5) — «In September 2009, Volkswagen Commercial Vehicles launched a revamped and facelifted T5 range»",
+   "url": "https://en.wikipedia.org/wiki/Volkswagen_Transporter_(T5)",
+   "note": "Facelift often called T5.1 / GP; covers Transporter, Caravelle, Multivan, California.",
+   "checked": "2026-12-07"
+  },
+  "Volkswagen|T6 (Multivan, Transporter)|T6": {
+   "year": 2019,
+   "source": "en: Volkswagen Transporter (T6) — «unveiled the updated T6.1 version of the T6 … in March 2019»",
+   "url": "https://en.wikipedia.org/wiki/Volkswagen_Transporter_(T6)",
+   "note": "T6.1, Geneva Motor Show March 2019; article: «Essentially a mid-cycle refresh».",
+   "checked": "2026-12-07"
+  },
+  "Volkswagen|T6 (Multivan, Transporter)|T7 Transporter": {
+   "year": "unclear",
+   "source": "en: Volkswagen Transporter (2024) — «were unveiled in August 2024»",
+   "url": "https://en.wikipedia.org/wiki/Volkswagen_Transporter_(2024)",
+   "note": "No facelift mentioned: generation unveiled August 2024, production 2024–present (Ford Transit Custom based). Article does not say 'no facelift' — it is simply too new.",
+   "checked": "2026-12-07"
+  },
+  "Volkswagen|Touran|Touran II": {
+   "year": "unclear",
+   "source": "de: VW Touran II — «Zum Modelljahr 2021 wurden die angebotene Motoren durch solche ersetzt»",
+   "url": "https://de.wikipedia.org/wiki/VW_Touran_II",
+   "note": "No article calls a Touran II update a facelift. de: MY2021 = Euro 6d engines, Golf VIII radio/navigation, optional digital cockpit; MY2022 = model name large on tailgate; a gallery photo file is labelled '(II, Facelift)' with caption «VW Touran (2022–2026)». en 'Volkswagen Touran' and pl 'Volkswagen Touran' mention no facelift of the second generation (5T, 2015).",
+   "checked": "2026-12-07"
+  },
+  "Volvo|EC40|EC40 I": {
+   "year": 2026,
+   "source": "de: Volvo EC40 — «Eine Modellpflege präsentierte Volvo im September 2026»",
+   "url": "https://de.wikipedia.org/wiki/Volvo_EC40",
+   "note": "MAPPING: EC40 = C40 Recharge (2021), renamed EC40 for MY2025 (announced Feb 2024). The XC40's Feb 2022 facelift only aligned the XC40 with the C40, so this is the EC40's first facelift. en 'Volvo XC40': XC40/EX40/EC40 «received a second facelift for the 2028 model year»; «The EC40's rear remains unchanged».",
+   "checked": "2026-12-07"
+  },
+  "Volvo|EX40|EX40 I": {
+   "year": 2022,
+   "source": "de: Volvo XC40 — «Eine überarbeitete Version des XC40 präsentierte Volvo im Februar 2022.»",
+   "url": "https://de.wikipedia.org/wiki/Volvo_XC40",
+   "note": "MAPPING: EX40 = battery-electric XC40 Recharge, renamed EX40 in 2024 (en 'Volvo EX40' redirects to 'Volvo XC40'). The Feb 2022 facelift also changed the Recharge front. Second facelift: de «Eine weitere Modellpflege folgte im September 2026»; en «second facelift for the 2028 model year»; de gallery «Volvo EX40 (seit 2026)». For cars sold under the EX40 name (2024–) the only facelift is September 2026.",
+   "checked": "2026-12-07"
+  },
+  "Volvo|S60|S60 I": {
+   "year": 2005,
+   "source": "en: Volvo S60 — «The S60 was refreshed in 2005.»",
+   "url": "https://en.wikipedia.org/wiki/Volvo_S60",
+   "note": "Second facelift: «The S60 went through a final facelift in 2008». The en Volvo V70 article says all P2 Volvos got a minor facelift «for 2005».",
+   "checked": "2026-12-07"
+  },
+  "Volvo|S80|S80 II": {
+   "year": 2013,
+   "source": "de: Volvo S80 — «Im Zuge einer weiteren Modellpflege, die Mitte 2013 durchgeführt wurde»",
+   "url": "https://de.wikipedia.org/wiki/Volvo_S80",
+   "note": "JUDGEMENT CALL: two earlier updates exist. Sept 2009 (IAA) — de says visually only a larger Volvo logo; en calls it «The 2010 Volvo S80 facelift», «unveiled in 2009 at the Geneva Motor Show». May 2011 — de «kleines Facelift» (interior, engines). Mid-2013 is the main visual facelift (new grille, front apron, mirrors). en words it as «The 2nd half of year 2014 introduced a new facelift» (likely model-year wording). If the first update must count, year = 2009.",
+   "checked": "2026-12-07"
+  },
+  "Volvo|V60|V60 II": {
+   "year": 2022,
+   "source": "de: Volvo V60 — «Eine überarbeitete Version des V60 präsentierte Volvo im März 2022.»",
+   "url": "https://de.wikipedia.org/wiki/Volvo_V60",
+   "note": "de gallery: «Volvo V60 Cross Country (2022–2024)» for the facelift. en 'Volvo V60' mentions «the V60 facelift» (Malaysia) without a year.",
+   "checked": "2026-12-07"
+  },
+  "Volvo|V70|V70 III": {
+   "year": 2013,
+   "source": "de: Volvo V70 — «Mitte 2013 wurde der V70 einem Facelift und weiteren Verfeinerungen unterzogen.»",
+   "url": "https://de.wikipedia.org/wiki/Volvo_V70",
+   "note": "Earlier, smaller update mid-2011 (de: «im Rahmen der ersten Pflege innen vor allem das Armaturenbrett überarbeitet», plus LED mirror indicators); en 'Volvo V70' calls that one «a minor facelift» «For 2012». 2013 is the main visual facelift (new grille, front apron, rear).",
+   "checked": "2026-12-07"
+  },
+  "Volvo|XC70|XC70 II": {
+   "year": 2013,
+   "source": "de: Volvo XC70 — «Mitte 2013 wurde der XC70 im Rahmen einer Modellpflege modifiziert.»",
+   "url": "https://de.wikipedia.org/wiki/Volvo_XC70",
+   "note": "Further detail changes mid-2014 for MY2015. The smaller first update was in mid-2011 (de 'Volvo V70': «ersten Pflege», mostly dashboard); en 'Volvo V70': «For 2012 the V70 and XC70 received a minor facelift». 2013 is the main visual facelift.",
+   "checked": "2026-12-07"
+  },
+  "Renault|Clio|Clio II": {
+   "year": 2001,
+   "by": "пресса",
+   "source": "largus.fr: Coup de projecteur : Renault Clio II — «restylage en juin 2001»",
+   "url": "https://www.largus.fr/actualite-automobile/coup-de-projecteur-renault-clio-ii-63562.html",
+   "note": "Phase 2 = restylage de juin 2001 (new front, dCi diesel, new dashboard).",
+   "checked": "2026-12-07"
+  },
+  "Fiat|Panda|Panda III": {
+   "year": "unclear",
+   "by": "пресса",
+   "source": "de.motor1.com: Fiat Panda (2020): Kleines Facelift und Sport-Ausstattung — «Fiat Panda (2020): Kleines Facelift und Sport-Ausstattung»",
+   "url": "https://de.motor1.com/news/450344/fiat-panda-2020-facelift-sport/",
+   "note": "Mild update presented Oct 2020 (new bumpers, trims City Life/Sport/City Cross); Stellantis press 20.10.2020 «The new Panda is coming, celebrating its first 40 years». Further 2024 changes (Pandina) not checked. · не засчитано: цитата из заголовка поиска или рестайлинг вне Европы",
+   "checked": "2026-12-07",
+   "year_found": 2020
+  },
+  "Seat|Altea|Altea": {
+   "year": "unclear",
+   "by": "пресса",
+   "source": "motor1.com: 2009 Seat Leon & Altea Facelifts Revealed — «2009 Seat Leon & Altea Facelifts Revealed»",
+   "url": "https://www.motor1.com/news/13636/2009-seat-leon-altea-facelifts-revealed/",
+   "note": "Shown at Geneva March 2009 (new grille and headlights, new tailgate). · не засчитано: цитата из заголовка поиска или рестайлинг вне Европы",
+   "checked": "2026-12-07",
+   "year_found": 2009
+  },
+  "Land Rover|Defender|Defender III": {
+   "year": "unclear",
+   "by": "Википедия",
+   "source": "en: Land Rover Defender — «Land Rover announced an update of the Defender for the 2012 model year» (August 2011)",
+   "url": "https://en.wikipedia.org/wiki/Land_Rover_Defender",
+   "note": "The MY2012 update was the engine change to the 2.2 diesel (de: «ab dem Modelljahr 2012 nur noch mit einem 2,2-Liter-Dieselmotor»). No visual facelift within 2007–2016 found in en/de Wikipedia.",
+   "checked": "2026-12-07"
+  },
+  "Fiat|Scudo|Scudo II": {
+   "year": 2013,
+   "by": "пресса",
+   "source": "auto-swiat.pl: Odnowiony Fiat Scudo (19.06.2013) — «Rozpoczyna się sprzedaż zmodyfikowanego Fiata Scudo MY 2013»",
+   "url": "https://www.auto-swiat.pl/odnowiony-fiat-scudo/4vq0ty9",
+   "note": "Minor MY2013 update: «nowy srebrny grill przedni», new dark-grey dashboard. Fiat Professional press «Sales of Fiat Scudo MY 2013 are about to kick off» exists (media.stellantis.com, refused fetch).",
+   "checked": "2026-12-07"
+  },
+  "Renault|Scenic|Scénic IV": {
+   "year": 2020,
+   "by": "производитель",
+   "source": "media.renault.com: RENAULT SCENIC 2021, OPENING ORDERS (03.11.2020) — «Renault Scenic gets a makeover for 2021, with a new grille»",
+   "url": "https://media.renault.com/?p=51682",
+   "note": "Orders opened in France 03.11.2020; sold as 'Scenic 2021' (new grille, lower grille, fog lamps, full LED headlights). Light update.",
+   "checked": "2026-12-07"
+  },
+  "Mercedes-Benz|Klasa A|W169": {
+   "year": "unclear",
+   "by": "пресса",
+   "source": "autozeitung.de: Mercedes A-Klasse Facelift (2008): Preis & Motor — «Mercedes A-Klasse Facelift (2008)»",
+   "url": "https://www.autozeitung.de/mercedes-klasse-facelift-2008-preis-motor-klein-fein-sparsam-178394.html",
+   "note": "Same article: German market launch 21 June 2008; shown at AMI Leipzig, April 2008. · не засчитано: цитата из заголовка поиска или рестайлинг вне Европы",
+   "checked": "2026-12-07",
+   "year_found": 2008
+  },
+  "Jeep|Wrangler|Wrangler III": {
+   "year": 2011,
+   "by": "Википедия",
+   "source": "en: Jeep Wrangler (JK) — «For 2011, the Wrangler and Wrangler Unlimited received a mid-cycle restyling.»",
+   "url": "https://en.wikipedia.org/wiki/Jeep_Wrangler_%28JK%29",
+   "note": "Model year 2011 (US); mainly a redesigned interior. Same article: European models in Jeep dealerships from November 2011.",
+   "checked": "2026-12-07"
+  },
+  "Fiat|Punto|Grande Punto": {
+   "year": 2009,
+   "by": "пресса",
+   "source": "de.motor1.com: Fiat Punto Evo (2009) Test — «Das Auto kommt am 24. Oktober 2009 auf den Markt.»",
+   "url": "https://de.motor1.com/reviews/162097/fiat-punto-evo-16-16v-multijet-facegelifteter-kleinwagen-test/",
+   "note": "Facelift = Punto Evo: «Der modifizierte Grande Punto heißt Punto Evo.» Presented IAA Frankfurt Sept 2009. If our table treats Punto Evo as its own generation, the Grande Punto had no other facelift.",
+   "checked": "2026-12-07"
+  },
+  "Alfa Romeo|Giulietta|Giulietta II": {
+   "year": 2013,
+   "by": "Википедия",
+   "source": "en: Alfa Romeo Giulietta (2010), section «2013 facelift» — «At the 2013 Frankfurt International Motor Show Alfa Romeo presented an updated Giulietta.»",
+   "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_Giulietta_%282010%29",
+   "note": "Second facelift: Geneva 2016 (front resembling the Giulia).",
+   "checked": "2026-12-07"
+  },
+  "Alfa Romeo|Giulia|Giulia II": {
+   "year": 2022,
+   "by": "Википедия",
+   "source": "it: Alfa Romeo Giulia (2016), «Restyling 2022» — «A fine ottobre 2022 viene sottoposta a un leggero restyling, insieme con la Stelvio.»",
+   "url": "https://it.wikipedia.org/wiki/Alfa_Romeo_Giulia_%282016%29",
+   "note": "New full-LED Matrix headlights. en.wiki calls it the 2024-model-year facelift; en Stelvio article: «For 2023, the Stelvio, as well as the Giulia receive significant facelifts». 2020: interior/infotainment update only (en).",
+   "checked": "2026-12-07"
+  },
+  "Volkswagen|Beetle|Beetle": {
+   "year": 2016,
+   "by": "производитель",
+   "source": "nieuws.volkswagen.nl (VW importer press release): Volkswagen maakt prijzen en specificaties vernieuwde Beetle bekend — «Leusden, 12 juli 2016 De Beetle is vernieuwd.»",
+   "url": "https://nieuws.volkswagen.nl/download/178731/volkswagenmaaktprijzenenspecificatiesvernieuwdebeetlebekend.pdf",
+   "note": "New flatter bumpers, extra air intake; on sale in NL from mid-September 2016.",
+   "checked": "2026-12-07"
+  },
+  "Opel|Vivaro|Vivaro A": {
+   "year": 2006,
+   "by": "пресса",
+   "source": "theautochannel.com: Opel Vivaro and Movano: enhanced to meet new challenges (02.06.2006) — «the Vivaro also boasts a new, fresh face»",
+   "url": "https://www.theautochannel.com/news/2006/06/02/009558.html",
+   "note": "Orders accepted from the beginning of July 2006. Text reads as Opel's own announcement.",
+   "checked": "2026-12-07"
+  },
+  "Ford|Galaxy|Galaxy III": {
+   "year": "unclear",
+   "by": "производитель",
+   "source": "fordpers.be (Ford Belgium press kit, 15.12.2009): S-MAX en Galaxy MCA — «Nieuwe modellen debuteren op Autosalon van Brussel 2010»",
+   "url": "https://www.fordpers.be/content/old/news-2011_pdf_2009-12-15_s-max_en_galaxy_mca_nl.pdf",
+   "note": "Debut Brussels show, January 2010 (new bonnet, grille, LED tail lights); on sale spring 2010 per press. Quote taken from the search index, PDF not opened. · не засчитано: цитата из заголовка поиска или рестайлинг вне Европы",
+   "checked": "2026-12-07",
+   "year_found": 2010
+  },
+  "Mitsubishi|Lancer|Lancer IX": {
+   "year": 2015,
+   "by": "Википедия",
+   "source": "en: Mitsubishi Lancer, ninth generation «Facelift» — «In October 2015, Mitsubishi released details of the model year 2016 Lancer facelift»",
+   "url": "https://en.wikipedia.org/wiki/Mitsubishi_Lancer#Ninth_generation_%282007%29",
+   "note": "North America MY2016; Australia December 2015. Generation naming: en calls the 2007 Lancer the ninth generation.",
+   "checked": "2026-12-07"
+  },
+  "Alfa Romeo|159|159": {
+   "year": 2008,
+   "by": "Википедия",
+   "source": "de: Alfa Romeo 159, «Modellpflege» — «Anfang 2008 wurde der Alfa Romeo 159 in einigen Details überarbeitet»",
+   "url": "https://de.wikipedia.org/wiki/Alfa_Romeo_159",
+   "note": "Detail revision (weight −45 kg, chassis, boot opening by the badge); no major styling change described. en: «The revised 159 range was introduced at the Geneva Motor Show in March 2008.»",
+   "checked": "2026-12-07"
+  },
+  "Alfa Romeo|MiTo|MiTo": {
+   "year": 2013,
+   "by": "Википедия",
+   "source": "de: Alfa Romeo MiTo, «Modellpflege» — «Im Herbst 2013 wurde der MiTo leicht überarbeitet.»",
+   "url": "https://de.wikipedia.org/wiki/Alfa_Romeo_MiTo",
+   "note": "Visual: modified grille and darkened headlamp frames. Second facelift Geneva 2016 (new front bumper, new logo) — en: «Debuting at the 2016 Geneva Motor Show, the facelifted MiTo…».",
+   "checked": "2026-12-07"
+  },
+  "KGM|Tivoli|Tivoli": {
+   "year": 2019,
+   "by": "Википедия",
+   "source": "en: KGM Tivoli, «Facelift» — «In May 2019, SsangYong revealed a teaser image and main specs of the first facelift»",
+   "url": "https://en.wikipedia.org/wiki/KGM_Tivoli",
+   "checked": "2026-12-07"
+  },
+  "Honda|Accord|Accord VIII": {
+   "year": 2011,
+   "by": "Википедия",
+   "source": "de: Honda Accord 8. Generation, «Modellpflege» — «Auf dem Genfer Automobilsalon wurde im März 2011 ein überarbeitetes Modell des Accord präsentiert»",
+   "url": "https://de.wikipedia.org/wiki/Honda_Accord_8._Generation",
+   "note": "Same sentence: on the market in April 2011. This is the European/Japanese Accord (CU/CW, 2008–2015); the North-American 8th generation is a different car. en article on the Japan/Europe 8th generation does not mention a facelift.",
+   "checked": "2026-12-07"
+  },
+  "KGM|Korando|Korando III": {
+   "year": 2013,
+   "by": "Википедия",
+   "source": "en: SsangYong Korando, Korando C — «In 2013, SsangYong introduced facelift version of Korando.»",
+   "url": "https://en.wikipedia.org/wiki/SsangYong_Korando",
+   "note": "Second facelift revealed 2017 («In 2017, 2nd facelift version revealed.»).",
+   "checked": "2026-12-07"
+  },
+  "Seat|Leon|Leon IV": {
+   "year": null,
+   "by": "пресса",
+   "source": "auto-motor-und-sport.de: Seat Leon 2025: Das Update im Fahrbericht (10.01.2025) — «[das optische Facelift] bleibt beim Seat-Schwestermodell aus»",
+   "url": "https://www.auto-motor-und-sport.de/fahrbericht/seat-leon-2025-das-update-im-fahrbericht/",
+   "note": "No exterior restyle for SEAT Leon IV: the new nose went only to the Cupra Leon. SEAT did a technical/interior upgrade in 2024 (MY2025: engines, infotainment, optional matrix LED) — seat-mediacenter.com 2024 «New engines and improved interior for the upgraded SEAT Leon». If our table needs a split, 2024 is that update.",
+   "checked": "2026-12-07"
+  },
+  "Fiat|Panda|Panda II": {
+   "year": "unclear",
+   "by": "производитель",
+   "source": "media.stellantis.com (Fiat press): Panda 2009 — un look rinnovato per il leader del segmento — «Panda 2009 un look rinnovato per il leader del segmento»",
+   "url": "https://www.media.stellantis.com/it-it/fiat/press/panda-2009-un-look-rinnovato-per-il-leader-del-segmento",
+   "note": "Title taken from the page URL (site refuses automated fetch). Light restyling sold as Model Year 2010; orders from October 2009 (alvolante.it). · не засчитано: цитата из заголовка поиска или рестайлинг вне Европы",
+   "checked": "2026-12-07",
+   "year_found": 2009
+  },
+  "Fiat|Punto|Punto 2012": {
+   "year": "unclear",
+   "by": "пресса",
+   "source": "motor1.com: Fiat Punto Finally Ditched After 13 Years On Sale (09.08.2018) — «The Punto took back its more usual name in 2012 after seven years on sale»",
+   "url": "https://www.motor1.com/news/261714/fiat-punto-discontinued/",
+   "note": "The 'Punto 2012' is itself a light restyling of the Punto Evo (alvolante.it: «La Fiat Punto 2012 sostituisce la Grande Punto e la Punto Evo»). No later facelift found before the end of production in 2018.",
+   "checked": "2026-12-07"
+  },
+  "Alfa Romeo|Stelvio|Stelvio": {
+   "year": 2023,
+   "by": "Википедия",
+   "source": "en: Alfa Romeo Stelvio — «For 2023, the Stelvio, as well as the Giulia receive significant facelifts.»",
+   "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_Stelvio",
+   "note": "it.wiki (Giulia article) dates the presentation of this restyling to end of October 2022 («insieme con la Stelvio»). 2020: updated interior/infotainment only.",
+   "checked": "2026-12-07"
+  },
+  "Subaru|Impreza|Impreza III": {
+   "year": 2009,
+   "by": "Википедия",
+   "source": "en: Subaru Impreza, third generation — «The Impreza range received a facelift in late 2009 for the 2010 model year»",
+   "url": "https://en.wikipedia.org/wiki/Subaru_Impreza#Third_generation_%28GE%2C_GH%2C_GR%2C_GV%3B_2007%29",
+   "note": "Minor: new grille insert.",
+   "checked": "2026-12-07"
+  },
+  "Honda|Civic|Civic X": {
+   "year": 2018,
+   "by": "Википедия",
+   "source": "en: Honda Civic (tenth generation), «Facelift» — «The revised model of the Civic sedan and coupe was revealed in August 2018»",
+   "url": "https://en.wikipedia.org/wiki/Honda_Civic_%28tenth_generation%29#Facelift",
+   "note": "North America MY2019, on sale from 10.10.2018. Hatchback (the body sold in Europe) facelift: Japan 6 Feb 2020 per same article; European hatchback update not dated in en.",
+   "checked": "2026-12-07"
+  },
+  "Suzuki|SX4|SX4 I": {
+   "year": 2009,
+   "by": "Википедия",
+   "source": "de: Suzuki SX4, «Modellpflege» — «wurde auch der SX4 im Spätsommer 2009 leicht verändert»",
+   "url": "https://de.wikipedia.org/wiki/Suzuki_SX4",
+   "note": "New front bumper, slightly changed grille, smaller fog lights; shown at IAA 2009. en: «The 2010 SX4 received changes to the grille…»; en also mentions a second facelift in 2012 (new bumper, wider grille).",
+   "checked": "2026-12-07"
+  },
+  "Volvo|S60|S60 III": {
+   "year": "unclear",
+   "by": "Википедия",
+   "source": "de: Volvo S60, dritte Generation — «Die dritte Generation des S60 wurde am 20. Juni 2018 in Göteborg vorgestellt.»",
+   "url": "https://de.wikipedia.org/wiki/Volvo_S60",
+   "note": "No facelift / Modellpflege mentioned in de or en for the third generation; de: production for Europe and USA ended June 2024; en mentions only the 2022 T8 powertrain change.",
+   "checked": "2026-12-07"
+  },
+  "Mercedes-Benz|CLK|W209": {
+   "year": 2005,
+   "by": "Википедия",
+   "source": "de: Mercedes-Benz Baureihe 209, «Modellpflege» — «Im Juni 2005 gab es dann eine größere Modellpflege»",
+   "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_209",
+   "note": "2005: new front apron, grille, tail lights. Earlier July 2004 update was interior/technical only (new centre console, steering).",
+   "checked": "2026-12-07"
+  },
+  "Volkswagen|Sharan|Sharan I": {
+   "year": 2000,
+   "by": "Википедия",
+   "source": "en: Volkswagen Sharan, first generation — «The Sharan and its stablemates received a major facelift in May 2000.»",
+   "url": "https://en.wikipedia.org/wiki/Volkswagen_Sharan#First_generation_%28Typ_7M%3B_1995%29",
+   "note": "Further minor cosmetic facelift Frankfurt Sept 2003 for MY2004.",
+   "checked": "2026-12-07",
+   "also": [
+    2004
+   ]
+  },
+  "Citroen|C4|C4 II": {
+   "year": 2015,
+   "by": "Википедия",
+   "source": "en: Citroën C4, second generation — «The second-generation C4 received a facelift in 2015.»",
+   "url": "https://en.wikipedia.org/wiki/Citro%C3%ABn_C4#Second_generation_%28B7%3B_2010%29",
+   "checked": "2026-12-07"
+  },
+  "Citroen|Grand C4 Picasso|Grand C4 Picasso II": {
+   "year": 2016,
+   "by": "Википедия",
+   "source": "de: Citroën C4 Picasso — «Im Herbst 2016 kam eine überarbeitete Version des C4 Picasso auf den Markt.»",
+   "url": "https://de.wikipedia.org/wiki/Citro%C3%ABn_C4_Picasso",
+   "note": "de image captions date the Grand C4 Picasso II facelift as 2016–2018. en article does not mention this facelift (only the 2018 rename to SpaceTourer).",
+   "checked": "2026-12-07"
+  },
+  "Toyota|Corolla|E15": {
+   "year": 2010,
+   "by": "Википедия",
+   "source": "en: Toyota Corolla (E140/E150), E150 China — «the facelift arrived in September 2010 for the 2011 model year»",
+   "url": "https://en.wikipedia.org/wiki/Toyota_Corolla_%28E140/E150%29#E150_wide-body",
+   "note": "E140 wide-body (Asia) facelift also mid-2010. Japanese narrow-body Axio/Fielder (E140) facelift: 28 Oct 2008 — a different body. Europe section gives no facelift date.",
+   "checked": "2026-12-07"
+  },
+  "Renault|Fluence|Fluence": {
+   "year": 2012,
+   "by": "Википедия",
+   "source": "en: Renault Fluence — «As of 2012, the Renault Fluence was facelifted, unveiled during the Istanbul Motor Show»",
+   "url": "https://en.wikipedia.org/wiki/Renault_Fluence",
+   "note": "New corporate grille, projector headlights.",
+   "checked": "2026-12-07"
+  },
+  "Volkswagen|Jetta|Jetta V": {
+   "year": "unclear",
+   "by": "Википедия",
+   "source": "en: Volkswagen Jetta (A5) — «In 2010, the Sportwagen received a minor interior and exterior facelift»",
+   "url": "https://en.wikipedia.org/wiki/Volkswagen_Jetta_%28A5%29",
+   "note": "Only the Jetta SportWagen (= Golf Variant based) is said to be facelifted; no sedan facelift in en or de («VW Jetta V»).",
+   "checked": "2026-12-07"
+  },
+  "Seat|Tarraco|Tarraco": {
+   "year": "unclear",
+   "by": "Википедия",
+   "source": "en: SEAT Tarraco — «the Tarraco has ended production in the second quarter of 2024»",
+   "url": "https://en.wikipedia.org/wiki/SEAT_Tarraco",
+   "note": "No facelift mentioned in en or de Wikipedia, nor in press coverage of its end (carscoops 07/2024). de: market launch December 2018.",
+   "checked": "2026-12-07"
+  },
+  "Seat|Toledo|Toledo IV": {
+   "year": "unclear",
+   "by": "Википедия",
+   "source": "de: Seat Toledo — «zwischen Herbst 2012 und Herbst 2018 eine Pkw-Modellreihe»",
+   "url": "https://de.wikipedia.org/wiki/Seat_Toledo",
+   "note": "No facelift in en/de Wikipedia. Press: SEAT press kit «Nuevo SEAT Toledo 2015: con más tecnología y calidad» (MY2015 update; Full LED headlights offered from late 2014) — equipment/tech update, no restyle found.",
+   "checked": "2026-12-07"
+  },
+  "Mazda|CX-5|CX-5 I": {
+   "year": 2015,
+   "by": "Википедия",
+   "source": "en: Mazda CX-5, first generation — «The first-generation facelift was launched in Malaysia in May 2015.»",
+   "url": "https://en.wikipedia.org/wiki/Mazda_CX-5#First_generation_%28KE%3B_2012%29",
+   "note": "Unveiled at the Los Angeles Auto Show, November 2014, as a 2016 model («The facelifted Mazda CX-5 was unveiled at the 2014 Los Angeles Auto Show»).",
+   "checked": "2026-12-07"
+  },
+  "Fiat|Bravo|Bravo II": {
+   "year": "unclear",
+   "by": "пресса",
+   "source": "alvolante.it: Fiat Bravo Brasile restyling 2015 (30.04.2015) — «di recente è stata riveduta e corretta nell'estetica e negli allestimenti»",
+   "url": "https://www.alvolante.it/news/fiat-bravo-brasile-restyling-2015-340910",
+   "note": "Brazil-only restyling (bigger grille, new headlights). The European Bravo (Cassino production ended 2014) — no restyling found. · не засчитано: цитата из заголовка поиска или рестайлинг вне Европы",
+   "checked": "2026-12-07",
+   "year_found": 2015
+  },
+  "Suzuki|Grand Vitara|Grand Vitara II": {
+   "year": 2008,
+   "by": "Википедия",
+   "source": "en: Suzuki Escudo, third generation — «In the second half of 2008, the Grand Vitara was given a facelift»",
+   "url": "https://en.wikipedia.org/wiki/Suzuki_Escudo#Third_generation_%28JT%3B_2005%29",
+   "note": "Second facelift Q2 2012 for MY2013 (new grille and front lights). Generation: our 'Grand Vitara II' = JT (2005–2015); our years 2008–2014 cover only the facelifted part.",
+   "checked": "2026-12-07"
+  },
+  "Kia|Sorento|Sorento II": {
+   "year": 2012,
+   "by": "Википедия",
+   "source": "en: Kia Sorento, «2012 facelift» — «unveiled in 2012 at the Los Angeles International Auto Show»",
+   "url": "https://en.wikipedia.org/wiki/Kia_Sorento#Second_generation_%28XM%3B_2009%29",
+   "note": "MY2014 refresh; US on sale Q1 2013 (same sentence).",
+   "checked": "2026-12-07"
+  },
+  "Opel|Movano|Movano III": {
+   "year": "unclear",
+   "by": "пресса",
+   "source": "largus.fr: Opel Movano 2019 : la mise à jour — «Opel Movano 2019 : la mise à jour»",
+   "url": "https://www.largus.fr/actualite-automobile/opel-movano-2019-la-mise-a-jour-9805401.html",
+   "note": "Opel press 15.05.2019 «New Opel Movano…» (new front with large grille); sales from July 2019. Generation doubt: the 2010–2021 Renault-Master-based van is usually called Movano B (2nd generation); the Ducato-based Movano is from 2021. · не засчитано: цитата из заголовка поиска или рестайлинг вне Европы",
+   "checked": "2026-12-07",
+   "year_found": 2019
+  },
+  "Mazda|CX-30|CX-30 I": {
+   "year": 2026,
+   "by": "пресса",
+   "source": "autoexpress.co.uk: Mazda CX-30 updated in bid to push back Ford Puma (14.10.2026) — «A new 2027 model-year Mazda CX-30 has been revealed»",
+   "url": "https://www.autoexpress.co.uk/mazda/cx-30/370679/mazda-cx-30-updated-bid-push-back-ford-puma",
+   "note": "Minor update: adaptive LED headlights, upgraded LED tail-lights (gloss-black grille per Carscoops, June 2026 Europe reveal); showrooms late 2026 / early 2027. No facelift before that.",
+   "checked": "2026-12-07"
+  },
+  "Mitsubishi|L200|L200 IV": {
+   "year": "unclear",
+   "by": "Википедия",
+   "source": "de: Mitsubishi L200, Vierte Generation — «2006 kam die 4. Generation des Pick-ups auf den Markt.»",
+   "url": "https://de.wikipedia.org/wiki/Mitsubishi_L200",
+   "note": "No facelift of the 4th generation in en (Mitsubishi Triton) or de; press search found only the 2019 facelift of the 5th generation. Our 2014 split may be the generation change (5th gen shown Nov 2014, on sale in Germany 26.09.2015 per de).",
+   "checked": "2026-12-07"
+  },
+  "Alfa Romeo|Brera|Brera": {
+   "year": 2008,
+   "by": "Википедия",
+   "source": "de: Alfa Romeo Brera, «Modellpflege» — «Anfang 2008 wurde der Alfa Romeo Brera bezüglich einiger Details überarbeitet.»",
+   "url": "https://de.wikipedia.org/wiki/Alfa_Romeo_Brera",
+   "note": "Detail revision (−25 kg, new seats, boot opening by the badge); no styling change described. en: «Alfa Romeo introduced updated versions of the Brera and Spider» (Geneva 2008).",
+   "checked": "2026-12-07"
+  },
+  "Chevrolet|Aveo|T300": {
+   "year": "unclear",
+   "by": "пресса",
+   "source": "paultan.org: Facelifted Chevrolet Aveo/Sonic unveiled in China (19.05.2014) — «Facelifted Chevrolet Aveo/Sonic unveiled in China»",
+   "url": "https://paultan.org/2014/05/19/facelifted-chevrolet-aveo-sonic-unveiled-china",
+   "note": "China-only facelift (2015 model). US Chevrolet Sonic got its own facelift at New York 2016. In Europe the T300 Aveo was sold without facelift until Chevrolet left in 2015. · не засчитано: цитата из заголовка поиска или рестайлинг вне Европы",
+   "checked": "2026-12-07",
+   "year_found": 2014
+  },
+  "Chevrolet|Captiva|Captiva II": {
+   "year": 2013,
+   "by": "Википедия",
+   "source": "de: Chevrolet Captiva, «Modellpflegen» — «Im Frühjahr 2013 und formaler Premiere auf dem Genfer Auto-Salon desselben Jahres»",
+   "url": "https://de.wikipedia.org/wiki/Chevrolet_Captiva",
+   "note": "Generation doubt: Wikipedia treats 2006–2018 as one generation (C100/C140); first facelift early 2011 (shown Paris 2010: «Anfang 2011 wurde der Captiva überarbeitet»), second 2013, third Dubai Nov 2015 (MY2016). Our 'Captiva II' starts 2011, so its facelift = 2013.",
+   "checked": "2026-12-07"
+  },
+  "Toyota|Yaris|XP21": {
+   "year": 2024,
+   "by": "Википедия",
+   "source": "en: Toyota Yaris (XP210) — «The facelifted Japanese market Yaris was released on 17 January 2024 with redesigned grille.»",
+   "url": "https://en.wikipedia.org/wiki/Toyota_Yaris_%28XP210%29",
+   "note": "Japan only. Europe: uprated 'Hybrid 130' from 30 May 2023 (with interior updates) — no exterior facelift stated for Europe.",
+   "checked": "2026-12-07"
+  },
+  "BMW|X6|E71": {
+   "year": 2012,
+   "by": "Википедия",
+   "source": "de: BMW E71, «Modellpflege» — «Im Juli 2012 wurde der X6 überarbeitet»",
+   "url": "https://de.wikipedia.org/wiki/BMW_E71",
+   "note": "Facelift presented at Geneva 2012 (LED-look rings, changed aprons).",
+   "checked": "2026-12-07"
+  },
+  "Suzuki|S-Cross|S-Cross II": {
+   "year": 2016,
+   "by": "Википедия",
+   "source": "en: Suzuki SX4, second generation (JY), «Facelift» — «The SX4 S-Cross design was updated in September 2016»",
+   "url": "https://en.wikipedia.org/wiki/Suzuki_SX4#Facelift",
+   "note": "Generation naming: en treats the 2013 SX4 S-Cross (JY) as the second SX4 generation; our 'S-Cross II' (2013–2021) = this car.",
+   "checked": "2026-12-07"
+  },
+  "Subaru|Legacy|Legacy V": {
+   "year": 2013,
+   "by": "Википедия",
+   "source": "de: Subaru Legacy, 5. Generation (BM/BR) — «Anfang 2013 erfolgte ein leichtes Facelift.»",
+   "url": "https://de.wikipedia.org/wiki/Subaru_Legacy",
+   "note": "en (Subaru Legacy fifth generation) does not mention a facelift.",
+   "checked": "2026-12-07"
+  },
+  "BMW|Seria 6|G32": {
+   "year": 2020,
+   "by": "Википедия",
+   "source": "en: BMW 6 Series Gran Turismo — «facelifted version of the 6 Series Gran Turismo was unveiled … on 27 May 2020»",
+   "url": "https://en.wikipedia.org/wiki/BMW_6_Series_Gran_Turismo",
+   "checked": "2026-12-07"
+  },
+  "Peugeot|301|301": {
+   "year": 2017,
+   "by": "Википедия",
+   "source": "en: Peugeot 301 (2012), «2017 facelift» — «In 2017, the Peugeot 301 received a facelift alongside its twin sister C-Elysée»",
+   "url": "https://en.wikipedia.org/wiki/Peugeot_301_%282012%29",
+   "checked": "2026-12-07"
+  },
+  "Kia|Rio|Rio II": {
+   "year": 2009,
+   "by": "Википедия",
+   "source": "en: Kia Rio, second generation — «For the 2010 model year, the models received a facelift in late 2009»",
+   "url": "https://en.wikipedia.org/wiki/Kia_Rio#Second_generation_%28JB%3B_2005%29",
+   "note": "Tiger-nose grille.",
+   "checked": "2026-12-07"
+  },
+  "Kia|Sorento|Sorento IV": {
+   "year": 2023,
+   "by": "Википедия",
+   "source": "en: Kia Sorento, «2023 facelift» — «The facelifted model was unveiled on 25 July 2023.»",
+   "url": "https://en.wikipedia.org/wiki/Kia_Sorento#Fourth_generation_%28MQ4%3B_2020%29",
+   "note": "MY2024; markets from early 2024 (e.g. Australia January 2024).",
+   "checked": "2026-12-07"
+  },
+  "Opel|Cascada|Cascada I": {
+   "year": "unclear",
+   "by": "Википедия",
+   "source": "de: Opel Cascada — no Modellpflege section; en: Opel Cascada — no facelift mentioned",
+   "url": "https://de.wikipedia.org/wiki/Opel_Cascada",
+   "note": "Neither en nor de Wikipedia mentions a facelift for 2013–2019; no press check done.",
+   "checked": "2026-12-07"
+  },
+  "Citroen|C4 Picasso|C4 Picasso I": {
+   "year": 2010,
+   "by": "пресса",
+   "source": "largus.fr: Citroën C4 Picasso et C5 restylés : les tarifs (07.10.2010) — «l'adoption d'un bandeau d'éclairage à LED à l'avant»",
+   "url": "https://www.largus.fr/actualite-automobile/citroen-c4-picasso-et-c5-restyles-les-tarifs-193189.html",
+   "note": "Restyling of C4 Picasso and Grand C4 Picasso, autumn 2010 (Paris show).",
+   "checked": "2026-12-07"
+  },
+  "Dacia|Sandero|Sandero I": {
+   "year": "unclear",
+   "by": "Википедия",
+   "source": "en: Dacia Sandero, first generation — «In May 2011, Renault launched in Brazil a facelifted version of Sandero»",
+   "url": "https://en.wikipedia.org/wiki/Dacia_Sandero#First_generation_%28B90%3B_2008%29",
+   "note": "Renault-badged Sandero (Brazil; Colombia early 2012). en does not mention a facelift of the European Dacia Sandero I. · не засчитано: цитата из заголовка поиска или рестайлинг вне Европы",
+   "checked": "2026-12-07",
+   "year_found": 2011
+  },
+  "Mitsubishi|Outlander|Outlander II": {
+   "year": "unclear",
+   "by": "пресса",
+   "source": "goauto.com.au: Mitsubishi releases Evo-look Outlander for 2010 (23.09.2009) — «Mitsubishi releases Evo-look Outlander for 2010»",
+   "url": "https://www.goauto.com.au/new-models/mitsubishi/outlander/mitsubishi-releases-evo-look-outlander-for-2010/2009-09-23/1251.html",
+   "note": "First market (Australia) Sept 2009; Europe in 2010 (autobild «Facelift Mitsubishi Outlander (2010)»). Previewed as Outlander GT Prototype, New York 2009. · не засчитано: цитата из заголовка поиска или рестайлинг вне Европы",
+   "checked": "2026-12-07",
+   "year_found": 2009
+  },
+  "Mini|Cabrio|R57": {
+   "year": 2010,
+   "by": "Википедия",
+   "source": "en: Mini Hatch, second generation (R56/57) — «In August 2010 … the Mini Hatch was given … \"Life Cycle Impulse\" (LCI)»",
+   "url": "https://en.wikipedia.org/wiki/Mini_Hatch#Second_generation_%28R56/57%3B_2006%29",
+   "note": "The LCI sentence is about the hatch within the R56/R57 section; de (Mini R55–R61) gives no LCI date for the Cabrio specifically.",
+   "checked": "2026-12-07"
+  },
+  "Skoda|Octavia|Octavia I": {
+   "year": 2000,
+   "by": "Википедия",
+   "source": "en: Škoda Octavia, first generation — «The first generation Octavia had a facelift in 2000 for the 2001 model year»",
+   "url": "https://en.wikipedia.org/wiki/%C5%A0koda_Octavia#First_generation_%28Typ_1U%3B_1996%29",
+   "checked": "2026-12-07"
+  },
+  "Audi|A8|D3": {
+   "year": 2007,
+   "by": "Википедия",
+   "source": "en: Audi A8, D3 — section «2007 facelift» («Updated front fascia incorporating Audi's signature single frame full-nose grille»)",
+   "url": "https://en.wikipedia.org/wiki/Audi_A8#D3_%28Typ_4E%3B_2002%29",
+   "note": "Earlier slight restyle: «Audi restyled the D3 platform A8 range slightly in 2005» (taller, wider single-frame grille).",
+   "checked": "2026-12-07"
+  },
+  "Ford|Ranger|Ranger IV": {
+   "year": 2009,
+   "by": "Википедия",
+   "source": "en: Ford Ranger (international), second generation (PJ/PK) — «The Ranger received a facelift in 2009.»",
+   "url": "https://en.wikipedia.org/wiki/Ford_Ranger_%28international%29#Second_generation_%28PJ/PK%3B_2006%29",
+   "note": "Generation doubt: our years 1998–2010/2010–2012 mix two en generations. First generation (PE/PG/PH, 1998–2006) facelift: «The late 2002 facelift models feature a new grille, headlights…».",
+   "checked": "2026-12-07"
+  },
+  "Nissan|Micra|Micra III": {
+   "year": 2005,
+   "by": "Википедия",
+   "source": "en: Nissan Micra, K12 — section «2005 update» («Japanese models went on sale on 25 August 2005»)",
+   "url": "https://en.wikipedia.org/wiki/Nissan_Micra#Third_generation_%28K12%3B_2002%29",
+   "note": "Europe: revision launched with the 160 SR (chrome grille strip, clear indicators, restyled rear bumper). Second facelift late 2007 («In late 2007, the Nissan Micra was facelifted again.»).",
+   "checked": "2026-12-07",
+   "also": [
+    2007
+   ]
+  },
+  "Fiat|Doblo|Doblo III": {
+   "year": "unclear",
+   "by": "пресса",
+   "source": "parkers.co.uk: Fiat Doblo receives 2015 facelift — «Fiat Doblo receives 2015 facelift»",
+   "url": "https://www.parkers.co.uk/vans-pickups/news/2014/fiat-doblo-receives-2015-facelift",
+   "note": "Presented IAA Hannover Sept 2014; sales from early 2015 (UK launch Feb 2015). Fiat markets it as the 'fourth generation' Doblò. · не засчитано: цитата из заголовка поиска или рестайлинг вне Европы",
+   "checked": "2026-12-07",
+   "year_found": 2015
+  },
+  "Honda|Civic|Civic VIII": {
+   "year": 2009,
+   "by": "Википедия",
+   "source": "en: Honda Civic (eighth generation), hatchback «2009 facelift» — «Euro Civics (hatchback) received a mild facelift for 2009.»",
+   "url": "https://en.wikipedia.org/wiki/Honda_Civic_%28eighth_generation%29",
+   "note": "Second mild facelift for 2011 (new grille). North-American sedan/coupe facelift also MY2009.",
+   "checked": "2026-12-07"
+  },
+  "Mercedes-Benz|CLC|CLC I": {
+   "year": "unclear",
+   "by": "Википедия",
+   "source": "en: Mercedes-Benz C-Class (W203), «CLC-Class (2008–2011)» — «it was refreshed with an updated front and tail inspired by the W204»",
+   "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_C-Class_%28W203%29#CLC-Class_%282008%E2%80%932011%29",
+   "note": "The CLC itself (2008) is the refresh of the W203 Sport Coupé; for 2008–2011 only engine changes (2009: CLC 160, CLC 230→250) are mentioned, no facelift.",
+   "checked": "2026-12-07"
+  },
+  "Renault|Modus|Modus": {
+   "year": 2008,
+   "by": "пресса",
+   "source": "largus.fr: Bilan à 5 ans : pour la Renault Modus, mieux vaut tard… (14.05.2009) — «Date de restylage : janvier 2008 (Modus)»",
+   "url": "https://www.largus.fr/actualite-automobile/bilan-a-5-ans-pour-la-renault-modus-mieux-vaut-tard-153825.html",
+   "note": "Grand Modus launched at the same time (January 2008).",
+   "checked": "2026-12-07"
+  },
+  "Volkswagen|Eos|Eos": {
+   "year": 2010,
+   "by": "Википедия",
+   "source": "en: Volkswagen Eos, «Facelift» — «A facelifted Volkswagen Eos appeared in October 2010»",
+   "url": "https://en.wikipedia.org/wiki/Volkswagen_Eos#Facelift",
+   "note": "Sold as a 2012 model outside Europe.",
+   "checked": "2026-12-07"
+  },
+  "Citroen|C3|C3 I": {
+   "year": 2005,
+   "by": "Википедия",
+   "source": "en: Citroën C3, first generation — «The C3 was given a redesign in October 2005»",
+   "url": "https://en.wikipedia.org/wiki/Citro%C3%ABn_C3#First_generation_%28FC/FN%3B_2002%29",
+   "note": "South American C3 got its own facelift in 2008.",
+   "checked": "2026-12-07"
+  },
+  "Citroen|Grand C4 Picasso|Grand C4 Picasso I": {
+   "year": 2010,
+   "by": "пресса",
+   "source": "largus.fr: Citroën C4 Picasso et C5 restylés : les tarifs (07.10.2010) — «l'adoption d'un bandeau d'éclairage à LED à l'avant»",
+   "url": "https://www.largus.fr/actualite-automobile/citroen-c4-picasso-et-c5-restyles-les-tarifs-193189.html",
+   "note": "The article covers the restyled C4 Picasso and Grand C4 Picasso range together.",
+   "checked": "2026-12-07"
+  },
+  "Lexus|LS|LS IV": {
+   "year": 2009,
+   "by": "Википедия",
+   "source": "en: Lexus LS (XF40), «2009 updates» — «The 2009 (2010 model year) refresh added redesigned forward and rear fascias»",
+   "url": "https://en.wikipedia.org/wiki/Lexus_LS_%28XF40%29",
+   "note": "Second, major update: official photo July 2012 for MY2013 (spindle grille) — matches our 2012 split.",
+   "checked": "2026-12-07",
+   "also": [
+    2012
+   ]
+  },
+  "Jaguar|XK|XK II": {
+   "year": 2009,
+   "by": "Википедия",
+   "source": "en: Jaguar XK (X150) — «The XK received a facelift in 2009»",
+   "url": "https://en.wikipedia.org/wiki/Jaguar_XK_%28X150%29",
+   "note": "Second, more minor facelift 2011 (New York show; details at Geneva March 2011 for MY2012) — matches our 2011 split.",
+   "checked": "2026-12-07",
+   "also": [
+    2011
+   ]
+  },
+  "Toyota|RAV 4|XA50": {
+   "year": "unclear",
+   "by": "пресса",
+   "source": "caradvice.com.au: 2022 Toyota RAV4 update: First official photos, here early 2022 — «2022 Toyota RAV4 update: First official photos, here early 2022»",
+   "url": "https://www.caradvice.com.au/news/2022-toyota-rav4-update-first-photos/",
+   "note": "Wikipedia (en, de) does not describe an XA50 facelift, so press used. Revealed in Europe Sept 2021 (paultan.org 15.09.2021: «2022 Toyota RAV4 revealed – new headlights, wheels and USB-C ports»); on sale in Europe from Q1 2022. Mild: new LED projector headlights, LED fogs, wheels. · не засчитано: цитата из заголовка поиска или рестайлинг вне Европы",
+   "checked": "2026-12-07",
+   "year_found": 2022
+  },
+  "BMW|Seria 6|E63-64": {
+   "year": 2007,
+   "by": "Википедия",
+   "source": "en: BMW 6 Series (E63), «2007 facelift» — «In September 2007, the facelift (LCI) was introduced for the 2008 model year.»",
+   "url": "https://en.wikipedia.org/wiki/BMW_6_Series_%28E63%29",
+   "checked": "2026-12-07"
+  },
+  "Ford|Mustang|Mustang V": {
+   "year": 2009,
+   "by": "пресса",
+   "source": "goauto.com.au: LA show: Ford's sleek new 2010 Mustang (20.11.2008) — «a heavily reworked version of the current fifth-generation model»",
+   "url": "https://goauto.com.au/motor-show/los-angeles/2008/11098.html",
+   "note": "Unveiled LA Auto Show Nov 2008 as MY2010; same article: «will be released to the public in the middle of next year» (= mid-2009). Second update for MY2013 not checked.",
+   "checked": "2026-12-07"
+  },
+  "Mercedes-Benz|CLS|W219": {
+   "year": 2008,
+   "by": "Википедия",
+   "source": "en: Mercedes-Benz CLS-Class (C219), «2008 facelift» — «In 2008, a facelift was introduced for the CLS-Class»",
+   "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_CLS-Class_%28C219%29",
+   "checked": "2026-12-07"
+  },
+  "Mercedes-Benz|Klasa B|W245": {
+   "year": 2008,
+   "by": "Википедия",
+   "source": "de: Mercedes-Benz T 245 (W 245), «Modellpflege» — «Das modifizierte Fahrzeug kam im Juni 2008 auf den Markt.»",
+   "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_T_245",
+   "note": "Presented Geneva, 14 March 2008; recognisable by a two-part bumper. en has an empty 'Facelift' gallery section.",
+   "checked": "2026-12-07"
+  },
+  "Suzuki|Jimny|Jimny III": {
+   "year": 2012,
+   "by": "Википедия",
+   "source": "en: Suzuki Jimny, third generation — «In 2012, for the 2013 model year, the Jimny received a front facelift»",
+   "url": "https://en.wikipedia.org/wiki/Suzuki_Jimny#Third_generation_%281998%29",
+   "note": "More angular grille and front bumper, hood scoop.",
+   "checked": "2026-12-07"
+  },
+  "Mazda|2 Hybrid|2 Hybrid I": {
+   "year": 2024,
+   "by": "Википедия",
+   "source": "en: Mazda2, Mazda2 Hybrid — «went on sale in Europe starting 2022 … It was updated in 2024.»",
+   "url": "https://en.wikipedia.org/wiki/Mazda2",
+   "note": "en does not describe what changed in 2024.",
+   "checked": "2026-12-07"
+  },
+  "Ford|Transit Connect|Transit Connect I": {
+   "year": 2006,
+   "by": "Википедия",
+   "source": "en: Ford Transit Connect, first generation — «In 2006, the Transit Connect was facelifted with a new horizontal fish-gill style front grille»",
+   "url": "https://en.wikipedia.org/wiki/Ford_Transit_Connect#First_generation_%282002%29",
+   "note": "Second update 2009 (mid-cycle: restyled grille, deeper bumper, C307 Focus dashboard), together with the North-American launch. Our table covers only 2009–2013.",
+   "checked": "2026-12-07"
+  },
+  "Peugeot|107|107": {
+   "year": 2009,
+   "by": "Википедия",
+   "source": "en: Peugeot 107, «Facelifts» — «In February 2009, the Peugeot 107 received a facelift»",
+   "url": "https://en.wikipedia.org/wiki/Peugeot_107",
+   "note": "Second facelift beginning of 2012 (Brussels show). Our 2008 split does not match.",
+   "checked": "2026-12-07"
+  },
+  "Renault|Koleos|Koleos I": {
+   "year": 2011,
+   "by": "Википедия",
+   "source": "en: Renault Koleos, first generation — «A facelifted Koleos was unveiled in July 2011»",
+   "url": "https://en.wikipedia.org/wiki/Renault_Koleos#First_generation_%28HY%3B_2007%29",
+   "note": "Shown at Frankfurt, September 2011.",
+   "checked": "2026-12-07"
+  },
+  "Toyota|Hiace|Hiace V": {
+   "year": 2010,
+   "by": "производитель",
+   "source": "global.toyota: TOYOTA、ハイエースならびにレジアスエースをマイナーチェンジ (26.07.2010) — «外観においては、フロントバンパー・ヘッドランプ・フロントグリルの意匠を変更し»",
+   "url": "https://global.toyota/jp/detail/1423139",
+   "note": "H200 minor change on sale 26.07.2010 (new bumper, headlamps, grille). Press reports an earlier small grille change in 2007 and later changes (2013/2014). Generation doubt: in Europe the Hiace sold until 2012 was the Europe-only XH10 (AMS: «nach Europa kam der Hiace H200 nur über ambitionierte Importeure, offiziell aber nie»).",
+   "checked": "2026-12-07"
+  },
+  "Volkswagen|Touareg|Touareg I": {
+   "year": 2006,
+   "by": "Википедия",
+   "source": "en: Volkswagen Touareg, first generation «Facelift (2006–2010)» — «The first facelift was unveiled at the 2006 Paris Motor Show»",
+   "url": "https://en.wikipedia.org/wiki/Volkswagen_Touareg#First_generation_%287L%3B_2002%29",
+   "note": "North America from 2007 as MY2008 ('Touareg 2').",
+   "checked": "2026-12-07"
+  },
+  "Hyundai|Santa Fe|Santa Fe III": {
+   "year": 2015,
+   "by": "Википедия",
+   "source": "de: Hyundai Santa Fe, Dritte Generation (DM) — «Ende 2015 erhielt der Santa Fe ein Facelift.»",
+   "url": "https://de.wikipedia.org/wiki/Hyundai_Santa_Fe",
+   "note": "en: for the 2017 model year «both the LWB Santa Fe and Santa Fe Sport has received a facelift» (Korea: 'Santa Fe The Prime').",
+   "checked": "2026-12-07"
+  },
+  "Hyundai|Santa Fe|Santa Fe II": {
+   "year": 2009,
+   "by": "Википедия",
+   "source": "de: Hyundai Santa Fe, Zweite Generation (CM) — «Im Spätherbst 2009 erhielt der Santa Fe ein Facelift an Front und Heck.»",
+   "url": "https://de.wikipedia.org/wiki/Hyundai_Santa_Fe",
+   "note": "en: «A mid-cycle refresh … was implemented for the 2010 model year.»",
+   "checked": "2026-12-07"
+  },
+  "Seat|Alhambra|Alhambra I": {
+   "year": 2000,
+   "by": "Википедия",
+   "source": "en: SEAT Alhambra, first generation — «a major restyling in the year 2000 reflected the new SEAT image»",
+   "url": "https://en.wikipedia.org/wiki/SEAT_Alhambra#First_generation_%28Typ_7M%3B_1996%29",
+   "checked": "2026-12-07"
+  },
+  "Citroen|C-Elysée|C-Elysée II": {
+   "year": 2016,
+   "by": "Википедия",
+   "source": "en: Citroën C-Elysée, «2016 facelift» — «In November 2016 the car was restyled with the redesign of the grille»",
+   "url": "https://en.wikipedia.org/wiki/Citro%C3%ABn_C-Elys%C3%A9e",
+   "note": "The twin Peugeot 301 article dates the same facelift to 2017 («In 2017, the Peugeot 301 received a facelift alongside its twin sister C-Elysée»). Our split is 2017.",
+   "checked": "2026-12-07"
+  },
+  "Citroen|Jumper|Jumper II": {
+   "year": "unclear",
+   "by": "производитель",
+   "source": "media.stellantis.com (Citroën press, 22.04.2014): Nouveau Citroën Jumper — «Le Jumper, vendu à près de 800 000 exemplaires depuis son lancement, se renouvelle»",
+   "url": "https://www.media.stellantis.com/be-fr/citroen/press/nouveau-citroen-jumper-le-meilleur-du-savoir-faire-de-citroen-au-service-des-professionnels",
+   "note": "Mainly a new front end (L'argus); same update for Fiat Ducato and Peugeot Boxer. Quote and date from the search index (site refuses automated fetch). · не засчитано: цитата из заголовка поиска или рестайлинг вне Европы",
+   "checked": "2026-12-07",
+   "year_found": 2014
+  },
+  "Nissan|NV250|NV250 I": {
+   "year": "unclear",
+   "by": "Википедия",
+   "source": "en: Renault Kangoo (NV250) — «The Nissan NV250 launched in December 2019»",
+   "url": "https://en.wikipedia.org/wiki/Renault_Kangoo",
+   "note": "NV250 = rebadged, already facelifted Kangoo II (Kangoo facelift «available from the beginning of 2013»); replaced by the Townstar (revealed September 2021). No NV250 facelift mentioned.",
+   "checked": "2026-12-07"
+  },
+  "Skoda|Peaq|Peaq I": {
+   "year": null,
+   "by": "Википедия",
+   "source": "en: Škoda Peaq — «Škoda unveiled the Peaq in June 2026 and began series production in August»",
+   "url": "https://en.wikipedia.org/wiki/%C5%A0koda_Peaq",
+   "note": "Too new; no update since launch.",
+   "checked": "2026-12-07"
+  },
+  "Volkswagen|T6 (Multivan, Transporter)|T7 Multivan": {
+   "year": 2026,
+   "by": "Википедия",
+   "source": "en: Volkswagen Multivan (T7), «Facelift» — «In June 2026, the T7 received a facelift, including styling updates and interior alterations.»",
+   "url": "https://en.wikipedia.org/wiki/Volkswagen_Multivan_%28T7%29#Facelift",
+   "note": "Unveiled June 2021. In some countries (UK) the facelift revived the Caravelle badge.",
+   "checked": "2026-12-07"
+  },
+  "Ford|Edge|Edge II": {
+   "year": 2018,
+   "by": "Википедия",
+   "source": "en: Ford Edge, second generation «Facelift (2018)» — «The facelifted Edge was first shown at the 2018 Detroit Auto Show»",
+   "url": "https://en.wikipedia.org/wiki/Ford_Edge#Second_generation_%28CD539%3B_2015%29",
+   "note": "MY2019 mid-cycle facelift; European launch date not given (our split 2019).",
+   "checked": "2026-12-07"
+  },
+  "Mercedes-Benz|Klasa CL|W216": {
+   "year": "unclear",
+   "by": "пресса",
+   "source": "carmagazine.co.uk: Mercedes CL facelift (2010): first official photos — «Mercedes CL facelift (2010): first official photos»",
+   "url": "https://carmagazine.co.uk/News/Search-Results/First-Official-Pictures/Mercedes-CL-facelift-2010",
+   "note": "First images 1 June 2010; public debut Paris Motor Show 2010 (autobild «Pariser Autosalon 2010: Mercedes CL»). · не засчитано: цитата из заголовка поиска или рестайлинг вне Европы",
+   "checked": "2026-12-07",
+   "year_found": 2010
+  },
+  "Mercedes-Benz|SL|R231": {
+   "year": 2016,
+   "by": "Википедия",
+   "source": "en: Mercedes-Benz SL-Class (R231), «Facelift (2017)» — «A mid-cycle facelift was introduced in 2016 for the 2017 model year.»",
+   "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_SL-Class_%28R231%29",
+   "note": "Launched early 2016 (California). Our split 2015 = likely the Los Angeles show reveal (not stated in en).",
+   "checked": "2026-12-07"
+  },
+  "Mercedes-Benz|SLC|SLC": {
+   "year": 2016,
+   "by": "Википедия",
+   "source": "en: Mercedes-Benz SLK-Class, R172 — «A facelift was released for vehicles produced from March 2016»",
+   "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_SLK-Class#Third_generation_%28R172%3B_2011%E2%80%932020%29",
+   "note": "This facelift renamed SLK to SLC. If our 'SLC' generation starts in 2016, the SLC itself is the facelifted R172 and had no further facelift.",
+   "checked": "2026-12-07"
+  },
+  "Nissan|Pathfinder|Pathfinder III": {
+   "year": 2007,
+   "by": "Википедия",
+   "source": "en: Nissan Pathfinder, R51 «2008 facelift (US and Middle East)» — «The facelifted 2008 Pathfinder debuted at the 2007 Chicago Auto Show.»",
+   "url": "https://en.wikipedia.org/wiki/Nissan_Pathfinder#Third_generation_%28R51%3B_2004%29",
+   "note": "Europe got its facelift later: «An updated version debuted at the Geneva Motor Show in 2010» (new bonnet, grille, bumper) — matches our 2010 split.",
+   "checked": "2026-12-07",
+   "also": [
+    2010
+   ]
+  },
+  "Nissan|Primastar|Primastar II": {
+   "year": 2021,
+   "by": "производитель",
+   "source": "global.nissannews.com: Nissan upgrades the NV300 Combi with sharper look and feel… (10.02.2021) — «The new NV300 Combi will be on sale across Europe from May 2021.»",
+   "url": "https://global.nissannews.com/en/releases/nissan-upgrades-the-nv300-combi-with-sharper-look-and-feel-enhanced-powertrain-and-new-safety-technologies",
+   "note": "New front face with LED headlamps. In Sept 2021 the facelifted NV300 was renamed Primastar. Generation doubt: 'Primastar II' from 2016 = NV300 (Trafic III based) — check that our table means this van.",
+   "checked": "2026-12-07"
+  },
+  "Jeep|Cherokee|Cherokee V": {
+   "year": 2018,
+   "by": "Википедия",
+   "source": "en: Jeep Cherokee (KL), «Facelift» (restyled 2019 model) — «made its debut at the 2018 North American International Auto Show in Detroit»",
+   "url": "https://en.wikipedia.org/wiki/Jeep_Cherokee_%28KL%29#Facelift",
+   "note": "Debut 16 January 2018, MY2019.",
+   "checked": "2026-12-07"
+  },
+  "Mitsubishi|Space Star|Space Star": {
+   "year": 2016,
+   "by": "Википедия",
+   "source": "en: Mitsubishi Mirage, sixth generation — «In Japan, the first facelift went on sale in January 2016»",
+   "url": "https://en.wikipedia.org/wiki/Mitsubishi_Mirage#Sixth_generation_%28A00/LA%2C_A10%3B_2012-2024%29",
+   "note": "Previewed LA Auto Show 2015. Second facelift launched November 2019. Our 2018 split matches neither.",
+   "checked": "2026-12-07"
+  },
+  "Volkswagen|Tiguan|Tiguan III": {
+   "year": null,
+   "by": "Википедия",
+   "source": "en: Volkswagen Tiguan, third generation — «the third-generation Tiguan, which was officially launched in 2024»",
+   "url": "https://en.wikipedia.org/wiki/Volkswagen_Tiguan#Third_generation_%28CT1%3B_2024%29",
+   "note": "Too new; no facelift mentioned (only the China-only Tiguan L ePro, 2026).",
+   "checked": "2026-12-07"
+  },
+  "Mercedes-Benz|Klasa M (ML)|W164": {
+   "year": 2008,
+   "by": "Википедия",
+   "source": "en: Mercedes-Benz M-Class, W164 «Facelift» — «got a minor facelift as it debuted at the 2008 New York International Auto Show»",
+   "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_M-Class#Second_generation_%28W164%3B_2005%29",
+   "note": "MY2009; New York show March 2008.",
+   "checked": "2026-12-07"
+  },
+  "Volvo|C70|C70 II": {
+   "year": 2009,
+   "by": "Википедия",
+   "source": "en: Volvo C70, second generation «2010 update» — «Volvo introduced an updated version of the C70 … at the 2009 Frankfurt Motor Show»",
+   "url": "https://en.wikipedia.org/wiki/Volvo_C70#Second_generation_%282006%E2%80%932013%29",
+   "note": "Sold as MY2010. Our 2011 split does not match.",
+   "checked": "2026-12-07"
+  },
+  "Kia|Carnival|Carnival II": {
+   "year": "unclear",
+   "by": "пресса",
+   "source": "caradvice.com.au: 2010 Kia Carnival update for Australia — «2010 Kia Carnival update for Australia»",
+   "url": "https://www.caradvice.com.au/news/2010-kia-carnival-update-for-australia/",
+   "note": "Update brought Kia's 'tiger nose' corporate grille; US Sedona shown at New York 2010 as MY2011 (carsales «New York Motor Show: Kia Carnival freshens up»). Article page itself refused fetch; title from search index. · не засчитано: цитата из заголовка поиска или рестайлинг вне Европы",
+   "checked": "2026-12-07",
+   "year_found": 2010
+  },
+  "Nissan|370Z|370Z": {
+   "year": 2012,
+   "by": "Википедия",
+   "source": "en: Nissan 370Z, «2013 model year update» — «The Nissan 370Z was updated in 2012 for the 2013 model year.»",
+   "url": "https://en.wikipedia.org/wiki/Nissan_370Z",
+   "note": "Shown Chicago Auto Show 2012; sales from June 2012.",
+   "checked": "2026-12-07"
+  },
+  "Citroen|C1|C1 II": {
+   "year": "unclear",
+   "by": "пресса",
+   "source": "autoexpress.co.uk: Citroen C1 updated for 2018 with new tech and a refreshed engine — «Citroen C1 updated for 2018 with new tech and a refreshed engine»",
+   "url": "https://www.autoexpress.co.uk/citroen/c1/103108/citroen-c1-updated-for-2018-with-new-tech-and-a-refreshed-engine",
+   "note": "Light mid-life update (new rear chevron and badges, colours, interior trims; 72 hp VTi). Autozine.nl «Citroën C1 ondergaat facelift», 07.05.2018. · не засчитано: цитата из заголовка поиска или рестайлинг вне Европы",
+   "checked": "2026-12-07",
+   "year_found": 2018
+  },
+  "Citroen|C1|C1 I": {
+   "year": 2009,
+   "by": "Википедия",
+   "source": "en: Citroën C1, first generation «2009 facelift» — «In January 2009, the Citroën C1 was facelifted»",
+   "url": "https://en.wikipedia.org/wiki/Citro%C3%ABn_C1#First_generation_%28PM/PN%3B_2005%29",
+   "note": "Further facelift March 2012.",
+   "checked": "2026-12-07"
+  },
+  "Honda|CR-V|CR-V III": {
+   "year": 2009,
+   "by": "Википедия",
+   "source": "en: Honda CR-V (third generation), «2009 facelift» — «The 2010 model year update went on sale in the United States in September 2009.»",
+   "url": "https://en.wikipedia.org/wiki/Honda_CR-V_%28third_generation%29",
+   "note": "New grille, front bumper, tail lights. European date not given (our split 2010).",
+   "checked": "2026-12-07"
+  },
+  "Land Rover|Freelander|Freelander II": {
+   "year": 2010,
+   "by": "пресса",
+   "source": "carsuk.net: Land Rover Freelander 2 facelift 2011 revealed (04.08.2010) — «The 2011 Freelander 2 goes on sale in September»",
+   "url": "https://www.carsuk.net/land-rover-freelander-2-facelift-2011-revealed/",
+   "note": "2010: new bumper, fogs, grille, headlights. Second facelift (MY2013): LED lights, revealed Moscow Aug 2012, UK sale Oct 2012 (carbuyer.co.uk 23.08.2012; media.landrover.com 2012/08).",
+   "checked": "2026-12-07"
+  }
+ }
+}

@@ -51,6 +51,8 @@ def overlap(a, b):
 def trim_key(text):
     text = re.sub(r"\(.*?\)", "", text)
     text = unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode().lower()
+    # «M Sportpaket», «M Sport Paket», «M Sport package», «Pakiet M Sport» — the same line as «M Sport».
+    text = re.sub(r"(?<=[a-z])(paket|pakiet|package)\b|\b(paket|pakiet|package|pack)\b", " ", text)
     return re.sub(r"[^a-z0-9+]", "", text)
 
 

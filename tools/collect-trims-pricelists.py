@@ -26,6 +26,7 @@ import re
 import subprocess
 import time
 import unicodedata
+import urllib.parse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "data", "model-trims-pricelists.json")
@@ -123,6 +124,16 @@ MAKERS = {
                    (r"qubo", "Qubo"), (r"freemont", "Freemont"), (r"fullback", "Fullback"), (r"talento", "Talento"),
                    (r"124", "124 Spider"), (r"(?<!\d)600(?!\d)", "600"), (r"scudo", "Scudo")],
     },
+    "Mazda": {
+        "host": "mazda.pl",
+        "list": r"cennik|pricelist|pricing",
+        "skip": r"akcesori|gwaranc|serwis|ubezpiecz|wyposa.enie[-_ %20]*dodatkowe",
+        # «Cennik Mazda6 2015», «mazda3_cennik», «cx52015pricelist», «/brochures/mx-5/…», «mazda2_VI_31 03 09».
+        "models": [(r"cx[-_ %20]*30", "CX-30"), (r"cx[-_ %20]*60", "CX-60"), (r"cx[-_ %20]*80", "CX-80"),
+                   (r"cx[-_ %20]*3(?!0)", "CX-3"), (r"cx[-_ %20]*5(?!0)", "CX-5"), (r"cx[-_ %20]*7(?!\d)", "CX-7"),
+                   (r"mx[-_ %20]*30", "MX-30"), (r"mx[-_ %20]*5", "MX-5"), (r"rx[-_ %20]*8", "RX-8"),
+                   (r"mazda[-_ %20]*2[-_ %20]*hybrid", "2 Hybrid"), (r"mazda[-_ %20]*([2356])(?!\d)", None)],
+    },
     "Mitsubishi": {
         "host": "mitsubishi.pl",
         "list": r"cennik",
@@ -174,7 +185,7 @@ def archive_index(host):
 
 def year_of(name, stamp):
     """«spec_corolla_2022.pdf» -> 2022; «…_my24…», «…_rm26…» -> 2024 / 2026; else the archive's year."""
-    found = re.search(r"(?<!\d)(20[12]\d)(?!\d)", name)
+    found = re.search(r"(?<!\d)(20[012]\d)(?!\d)", name)
     if found:
         return int(found.group(1))
     found = re.search(r"(?:my|py|rm|rp|mc)[-_]?(\d{2})(?!\d)", name, re.I)
@@ -239,29 +250,37 @@ def columns(text, vocab):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--brand", action="append")
+    parser.add_argument("--out", default=OUT, help="another file, to run two makers at once; merge after")
     args = parser.parse_args()
     vocab = vocabulary()
-    old = json.load(open(OUT, encoding="utf8"))["rows"] if os.path.exists(OUT) else []
+    old = json.load(open(args.out, encoding="utf8"))["rows"] if os.path.exists(args.out) else []
     rows = [r for r in old if args.brand and r["brand"] not in args.brand]
     for brand, maker in MAKERS.items():
         if args.brand and brand not in args.brand:
             continue
         chosen = {}
         for stamp, original in sorted(archive_index(maker["host"])):
-            name = re.sub(r"[?#].*", "", original).rstrip("/").rsplit("/", 1)[-1]
-            where = re.sub(r"^https?://[^/]+", "", original)  # the path: «/models/octavia/cenniki/…», «/cenniki-2019/…»
+            raw = re.sub(r"[?#].*", "", original).rstrip("/").rsplit("/", 1)[-1]  # the cache file keeps this name
+            name = urllib.parse.unquote(raw)
+            where = urllib.parse.unquote(re.sub(r"^https?://[^/]+", "", original))  # the path: «/models/octavia/cenniki/…», «/cenniki-2019/…»
             if not re.search(maker["list"], where, re.I) or re.search(maker["skip"], where, re.I) or int(stamp[:4]) < 2014:
                 continue
-            model = next((m for pattern, m in maker["models"] if re.search(pattern, where, re.I)), None)
+            model = None
+            for pattern, m in maker["models"]:
+                found_model = re.search(pattern, where, re.I)
+                if found_model:
+                    # A pattern with a group and no name: the group is the model («mazda6» -> «6»).
+                    model = m if m or not found_model.groups() else found_model.group(1)
+                    break
             if not model:
                 continue
             year = year_of(name, "") or year_of(where, stamp)
             # One list per model and year: a «wyprzedaż» (clearance) one only when there is no other.
             rank = (0 if "wyprzeda" in name else 1, stamp)
             if (model, year) not in chosen or rank > chosen[(model, year)][0]:
-                chosen[(model, year)] = (rank, stamp, original, name)
-        for (model, year), (_rank, stamp, original, name) in sorted(chosen.items()):
-            path = fetch(f"https://web.archive.org/web/{stamp}id_/{original}", f"{brand.lower()}-{stamp}-{name}")
+                chosen[(model, year)] = (rank, stamp, original, name, raw)
+        for (model, year), (_rank, stamp, original, name, raw) in sorted(chosen.items()):
+            path = fetch(f"https://web.archive.org/web/{stamp}id_/{original}", f"{brand.lower()}-{stamp}-{raw}")
             if not path:
                 print(f"{brand} {model} {year}: не скачан {original}", flush=True)
                 continue
@@ -271,7 +290,7 @@ def main():
                 rows.append({"brand": brand, "model": model, "from": str(year), "to": str(year), "market": "PL",
                              "columns": found[:12], "packages": [], "file": name,
                              "source": f"https://web.archive.org/web/{stamp}/{original}"})
-    with open(OUT, "w", encoding="utf8") as handle:
+    with open(args.out, "w", encoding="utf8") as handle:
         json.dump({"note": "польские прайс-листы производителей (копии web.archive.org), только названия колонок",
                    "rows": rows}, handle, ensure_ascii=False, indent=1)
         handle.write("\n")

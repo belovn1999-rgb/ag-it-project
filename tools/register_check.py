@@ -139,8 +139,12 @@ def _register_options(name, rows):
                 continue
             boxes |= set(their_boxes)
             drives |= set(their_drives)
-        if not any("4" in their_drives for *_, their_drives in lines):
+        # «2» says front only where the register's descriptions name all-wheel drive somewhere in the model (CX-7
+        # 2.2 MZR-CD: all-wheel only, never named) — or where no source knows all-wheel drive in the model at all
+        # (tools/confirm.py: «2*»).
+        if not any("4" in their_drives for *_, their_drives in lines) and "2" in drives:
             drives.discard("2")
+            drives.add("2*")
         if boxes or drives:
             options[id(row)] = (boxes, drives)
     return options

@@ -212,6 +212,7 @@ def confirm(rows, ac):
     ademe = register_check.ademe_options(rows)
     vca = register_check.vca_options(rows)
     rear_generations = {(r["Марка"], r["Модель"], r["Поколение"]) for r in rows if r["Привод"] == "задний"}
+    awd_models = {(r["Марка"], r["Модель"]) for r in rows if r["Привод"] == "полный"}
     listed = _listing_gearboxes(rows)
 
     wiki = {key: value["year"] for key, value in _load("model-facelifts-wiki.json").items() if value.get("accepted")}
@@ -219,6 +220,16 @@ def confirm(rows, ac):
     wiki_years = {key: tuple(value["span"]) for key, value in
                   _load("model-years-wiki.json").get("generations", {}).items() if value.get("span")}
     manual = {key: value["year"] for key, value in _load("model-facelifts-manual.json").items()}
+    # 2026-12-07: the facelift year of the largest one-source generations, read by hand in Wikipedia
+    # (data/model-facelifts-check.json) — a voice when it agrees within a year, never a value of its own.
+    # «by»: Википедия (default), производитель (the maker's press site) or пресса (a motoring publication).
+    wiki_check = {key: (value["year"], value.get("by") or "Википедия", value.get("also", [])) for key, value in
+                  _load("model-facelifts-check.json").get("generations", {}).items() if isinstance(value["year"], int)}
+    # «year»: null — the source says the generation had no facelift (Seat Leon IV: only the Cupra got a new face).
+    no_lift_check = {key: value.get("by") or "Википедия" for key, value in
+                     _load("model-facelifts-check.json").get("generations", {}).items() if value["year"] is None}
+
+    facelift_doubts = []
 
     def wiki_year(row):
         """(known, year) — Wikipedia's facelift year of the row's generation (None: Wikipedia says none)."""
@@ -286,6 +297,11 @@ def confirm(rows, ac):
                     said.add("autocentrum")
                 if known and wiki_lift and abs(wiki_lift - lift) <= 1:
                     said.add("Википедия")
+                checked, by, also = wiki_check.get(f"{brand}|{items[0]['Модель']}|{items[0]['Поколение']}", (None, None, []))
+                if checked and any(abs(year - lift) <= 1 for year in [checked, *also]):
+                    said.add(by)
+                elif checked:
+                    facelift_doubts.append((brand, items[0]["Модель"], items[0]["Поколение"], lift, f"{checked} ({by})"))
                 if any(LIFT_STAGES.match(r["Этап"]) for r in by_source.get("adac", [])) or \
                         (adac and any(abs(year - lift) <= 1 for year in adac["lifts"])):
                     said.add("adac")
@@ -293,9 +309,13 @@ def confirm(rows, ac):
                 if not split:
                     phase += " (год есть, версии не разделены)"
             elif (known and wiki_lift is None) or adac:
+                checked, by, _also = wiki_check.get(f"{brand}|{items[0]['Модель']}|{items[0]['Поколение']}", (None, None, []))
+                if checked:
+                    facelift_doubts.append((brand, items[0]["Модель"], items[0]["Поколение"], None, f"{checked} ({by})"))
                 # No facelift: Wikipedia by hand, ADAC (its generation has no facelift page), autocentrum (none
                 # of its bodies is "Facelifting") — autocentrum alone is no statement.
                 said = ({"Википедия"} if known else set()) | ({"adac"} if adac else set())
+                said |= {no_lift_check[k] for k in [f"{brand}|{items[0]['Модель']}|{items[0]['Поколение']}"] if k in no_lift_check}
                 if said and matched and not any(autocentrum.facelift_years(g) for g in matched):
                     said.add("autocentrum")
                 phase = _status(said) + " (без рестайлинга)"
@@ -385,6 +405,10 @@ def confirm(rows, ac):
                     # table drives the rear wheels (a front-drive platform: «not all-wheel» can only be front).
                     # Not where another source knows all-wheel drive for this engine (ADAC page, autocentrum,
                     # ultimatespecs).
+                    # «2*»: the register's descriptions of the model never name all-wheel drive — front only where
+                    # our table has no all-wheel version of the model either (Polo, Clio: never all-wheel).
+                    if index == 1 and said == {"2*"} and (row["Марка"], row["Модель"]) not in awd_models:
+                        said = {"2"}
                     if index == 1 and codes.get(value) == "f" and said == {"2"} and \
                             (row["Марка"], row["Модель"], row["Поколение"]) not in rear_generations and \
                             "4" not in (adac.get("page_drive") or set()) and \
@@ -422,6 +446,7 @@ def confirm(rows, ac):
             else:
                 row[column] = "вывод: " + (origin or "без пометки")
     _odd_values(rows)
+    FACELIFT_DOUBTS[:] = sorted(set(facelift_doubts))
     for row in rows:
         for column in ("Подтверждение: коробка", "Подтверждение: привод"):
             row.pop(NO_EPA + column, None)
@@ -634,6 +659,9 @@ def _registers_section(rows, share):
     return lines
 
 
+FACELIFT_DOUBTS = []  # (brand, model, generation, our facelift year or None, Wikipedia's) — filled by confirm()
+
+
 def write_report(rows, today):
     """docs/MODEL-CONFIRMATION.md: the statuses by field, by source and by brand."""
     kinds = ["подтверждено", "одна база", "правило", "вывод", "нет", "нет данных о рестайлинге"]
@@ -740,6 +768,14 @@ def write_report(rows, today):
     if len(order) > 80:
         lines.append(f"| … ещё {len(order) - 80} | | | | | | | |")
     lines += _registers_section(rows, share)
+    if FACELIFT_DOUBTS:
+        lines += ["", "## Рестайлинг: ручная проверка называет другой год (проверить)", "",
+                  "Ручная проверка крупнейших поколений с одним источником (`data/model-facelifts-check.json`, 07.12: "
+                  "Википедия, пресс-релиз производителя или автомобильная пресса, с цитатой): год в пределах года от "
+                  "нашего — второй источник; иначе — здесь, значение не меняется.", "",
+                  "| Марка · модель · поколение | У нас | Проверка (источник) |", "|---|---|---|"]
+        for brand, model, generation, ours, says in FACELIFT_DOUBTS:
+            lines.append(f"| {brand} {model} {generation} | {ours or 'без рестайлинга'} | {says} |")
     lines += ["", "## По источнику строки", "", "| Источник строки | Версий | Мотор подтверждён | Годы подтверждены |",
               "|---|---:|---:|---:|"]
     by_source = collections.defaultdict(list)
