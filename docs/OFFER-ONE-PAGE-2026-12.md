@@ -152,3 +152,5 @@ Volvo XC60 (25 960 € × 4,45 = 115 520 zł … итог 128 100 zł), форм
 **Волна 5 (9.44) выложена 07.12** (сервер `ad3d63a6`): в «Dla kogo» — клиенты этой машины чипами, «+ Nowy klient» копирует настройки оффера без клиента и отправки. Кадры — `~/cloude/.tools/ux-offer/one-page/wave5-klienci.jpg`.
 
 **Волна 6, часть 1 (9.45) готова, не выложена:** телефон — «Co zobaczy klient» листом снизу, порядок фото кнопками. Часть 2 (переход с «Karta auta») — после решения по «Weryfikacja auta». Предложения с «Karta auta» (07.12, ждут ответа): 1 — «Weryfikacja auta» во вкладку «Ocena», 2 — «Opis sprzedającego» в «Stan i wyposażenie» (только менеджеру). Кадры — `~/cloude/.tools/ux-offer/one-page/wave6-telefon.jpg`, `karta-co-wziac.jpg`.
+
+**Волна 6, часть 2 и «что взять с Karta auta» (9.46) готовы, не выложены** («Да, оба» владельца 07.12): «Weryfikacja auta» во вкладке «Ocena» (подтверждение сразу в оффер), «Opis sprzedającego» в «Stan» только менеджеру, «Karta auta» объявления дилера со своим оффером ведёт на страницу машины, `?karta=1` — сама карточка. Кадры — `~/cloude/.tools/ux-offer/one-page/wave6-weryfikacja.jpg`. План волн 1–6 сделан целиком.
