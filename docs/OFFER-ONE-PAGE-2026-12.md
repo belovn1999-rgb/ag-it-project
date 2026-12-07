@@ -135,3 +135,11 @@ Volvo XC60 (25 960 € × 4,45 = 115 520 zł … итог 128 100 zł), форм
 «Co zobaczy klient» — все блоки листа и «Pokaż klientowi» переключателями в группах «Klient widzi» / «Tylko dla Ciebie»,
 у «Ocena» — «N z M wierszy»; у нового оффера из объявления «Co dalej» скрыт (`hidden: ['process']`), прежние офферы — как
 были. Тесты офферов 452 — 0 падений. Лист — `~/cloude/.tools/ux-offer/one-page/volna2-bylo-stalo.jpg`.
+
+**Волна 3 «Фото» — готова 07.12** (платформа 9.42, ветка `ux-offer-onepage-3`, `34214721`, **не выложено**, без
+миграций): галерея «Karta auta» (`x-car.gallery` с `manage`) — глазок на большом фото и каждой миниатюре, «Główne» и
+«Ustaw jako główne» (главное — одно на машину, как решено 07.11), скрытые бледные и уходят в конец ленты, подпись
+«klient widzi K (do 8)», порядок перетаскиванием, главное всегда первое (`Editor::togglePhoto`, `reorderPhotos`,
+`setMainPhotoUrl`); выбор — `data.photo_pick` (`OfferBuilder::setPhotoPick`), клиенту — не больше 8 фото, как было
+(`ListingOffer::MAX_PHOTOS`); без выбора — прежние первые фото карточки. «Co zobaczy klient» — «Zdjęcia K z N».
+Не сделано: перетаскивание на телефоне (волна 6). Открыто: поднять предел 8 фото у клиента — решает владелец.
