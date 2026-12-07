@@ -70,3 +70,17 @@
 (шапка: название, версия, VIN, метки слева и 6 плиток справа; ниже большое фото со стрелками и счётчиком «1 z N»,
 под ним лента всех фото; справа — панель); вкладки по порядку — **Stan i wyposażenie**, **Ocena**, дальше
 Kalkulacja · Klient · Źródło; отдельной вкладки фото нет — фото в галерее наверху. Вид клиента — владелец ещё решает.
+
+**Макет по выбору (07.12, «v1b»)** — кадры вне git (настоящие фото объявления): `~/cloude/.tools/ux-offer/one-page/`
+`v1b-sravnenie.jpg` (слева «Karta auta» BMW X5, справа новое начало), `v1b-stan-1440.png`, `v1b-ocena-1440.png`,
+`v1b-kalk-1440.png`, `v1b-telefon-375.png`; макет — `v1b.html` (`build_v1b.py`, вкладка — адресом `#t=ocena`).
+Что в макете:
+- шапка один в один с «Karta auta»: «Volvo XC60 AWD Inscription …», VIN в рамке («nie podano w ogłoszeniu»),
+  метки (страна, «Bezwypadkowy», «Ogłoszenie dealera · mobile.de», жёлтая «Ocena niepotwierdzona»), 6 плиток со значками;
+- большое фото 3 : 2 со стрелками и «1 z 13», глазок «Główne · klient widzi»; лента миниатюр с глазками,
+  скрытое фото бледное, «klient widzi 12»; порядок — перетаскиванием (новое, на будущее);
+- справа на месте цены «Karta auta» — «Dla kogo», «Cena w ogłoszeniu», «Pod klucz», жёлтая строка «Wysłana … 2 zmiany»,
+  «Podgląd jak klient» и «Wyślij zmiany klientowi», ниже «Co zobaczy klient» переключателями;
+- вкладки: Stan i wyposażenie (70 opcji) · Ocena (! niepotwierdzona) · Kalkulacja (128 100 zł) · Klient · Źródło;
+- телефон: шапка, плитки по две, лента из 4 миниатюр; внизу полоса «128 100 zł · 9 z 15 · Wyślij».
+Ждёт ответа владельца: «так?» и три вопроса §3; вид клиента — ещё решает.
