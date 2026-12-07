@@ -15,12 +15,58 @@ special (editions and packages that show up in listings), sources, status.
 
     python3 tools/build-model-trims.py
 """
+import collections
 import csv
 import datetime
 import json
 import os
+import re
+import unicodedata
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+CONFIRM_TWO = "два источника (+ ADAC)"
+CONFIRM_ONE = "один источник"
+CONFIRM_DISAGREE = "источники спорят (ADAC называет другие)"
+
+
+def span(years):
+    """'2015–2020' -> (2015, 2020); '2023–н. в.' -> (2023, 2026)."""
+    found = [int(y) for y in re.findall(r"(?:19|20)\d\d", years)]
+    if not found:
+        return 0, 0
+    return found[0], datetime.date.today().year if "н. в." in years else found[-1]
+
+
+def overlap(a, b):
+    """Two year ranges share at least a year of sales (one-year rows: share the year)."""
+    (a1, a2), (b1, b2) = span(a), span(b)
+    if not a1 or not b1:
+        return False
+    common = min(a2, b2) - max(a1, b1)
+    return common >= 1 or (common == 0 and (a1 == a2 or b1 == b2))
+
+
+def trim_key(text):
+    text = re.sub(r"\(.*?\)", "", text)
+    text = unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z0-9+]", "", text)
+
+
+def tails(text):
+    """'MCV Ambiance' -> {'mcvambiance', 'ambiance'}: ADAC keeps body or engine words before the line."""
+    words = re.sub(r"\(.*?\)", "", text).split()
+    return {trim_key(" ".join(words[i:])) for i in range(len(words))} - {""}
+
+
+def same_trim(ours, theirs):
+    """One source names the other's line: 'M Sport' ~ 'M Sport Paket', 'Ambiance' ~ 'MCV Ambiance',
+    'LBX Elegant' ~ 'Elegant'; short codes (S, GT) only exactly."""
+    a, b = trim_key(ours), trim_key(theirs)
+    if not a or not b:
+        return False
+    if a == b or a in tails(theirs) or b in tails(ours):
+        return True
+    return len(a) >= 4 and len(b) >= 4 and (b.startswith(a) or a.startswith(b))
 
 
 def plw(title):
@@ -530,6 +576,47 @@ def main():
         with open(adac_path, encoding="utf8") as handle:
             have = {(brand, model) for brand, model, _label in TRIMS} | {(r["brand"], r["model"]) for r in wiki_rows + commercial_rows}
             adac_rows = [r for r in json.load(handle)["rows"] if (r["brand"], r["model"]) not in have]
+    # Stage 39 (2026-12-07): the ADAC catalog of every model (tools/collect-trims-adac.py --all) is the second
+    # source. A row of another source is confirmed when ADAC names at least one of its lines in the same years
+    # (the rule two Wikipedias already follow); ADAC with none of them -> the sources disagree (values kept, the
+    # owner decides). Generations no other source lists (Mazda 2 III, Mercedes B W246…) take the ADAC row.
+    adac_all_path = os.path.join(ROOT, "data", "model-trims-adac-all.json")
+    if os.path.exists(adac_all_path):
+        with open(adac_all_path, encoding="utf8") as handle:
+            adac_all = collections.defaultdict(list)
+            for r in json.load(handle)["rows"]:
+                adac_all[(r["brand"], r["model"])].append(r)
+        own_rows = rows + wiki_rows + commercial_rows
+        for r in own_rows:
+            here = [a for a in adac_all.get((r["brand"], r["model"]), []) if overlap(r["years"], a["years"])]
+            if not here:
+                r["confirm"] = CONFIRM_ONE
+                continue
+            names = [t for a in here for t in a["trims"] + a["sport"] + a["special"]]
+            ours = r["trims"] + r["sport"]
+            if any(same_trim(t, n) for t in ours for n in names):
+                r["confirm"] = CONFIRM_TWO
+                for url in here[0]["sources"][:1]:
+                    if url not in r["sources"]:
+                        r["sources"] = r["sources"] + [url]
+            else:
+                r["confirm"] = CONFIRM_DISAGREE
+                r["adac"] = sorted({t for a in here for t in a["trims"]})
+        listed = collections.defaultdict(list)
+        for r in own_rows + adac_rows:
+            listed[(r["brand"], r["model"])].append(r["years"])
+        have_models = {(r["brand"], r["model"]) for r in own_rows + adac_rows}
+        for key, entries in adac_all.items():
+            if key not in have_models:
+                continue
+            for a in entries:
+                start, end = span(a["years"])
+                covered = {year for y in listed[key] for year in range(span(y)[0], span(y)[1] + 1)}
+                if start and len(set(range(start, end + 1)) - covered) >= 2:
+                    adac_rows.append({**a, "note": "ADAC Autokatalog (рынок Германии); другие источники это поколение не перечисляют"})
+                    listed[key].append(a["years"])
+        for r in adac_rows:
+            r.setdefault("confirm", CONFIRM_ONE)
     rows += wiki_rows + commercial_rows + adac_rows
     with open(os.path.join(ROOT, "data", "model-trims.json"), "w", encoding="utf8") as handle:
         json.dump({"generatedAt": today, "market": "EU (PL/DE)", "rows": rows}, handle, ensure_ascii=False, indent=1)
@@ -538,10 +625,10 @@ def main():
     with open(os.path.join(ROOT, "data", "model-trims.csv"), "w", encoding="utf-8-sig", newline="") as handle:
         writer = csv.writer(handle, delimiter=";", lineterminator="\n")
         writer.writerow(["Марка", "Модель", "Поколение", "Этап", "Годы", "Линейки", "Спорт", "Спецсерии и пакеты",
-                         "Статус", "Примечание", "Источники"])
+                         "Статус", "Подтверждение", "Примечание", "Источники"])
         for r in rows:
             writer.writerow([r["brand"], r["label"], r["code"], r["phase"], r["years"], ", ".join(r["trims"]),
-                             ", ".join(r["sport"]), ", ".join(r["special"]), r["status"], r["note"], " ".join(r["sources"])])
+                             ", ".join(r["sport"]), ", ".join(r["special"]), r["status"], r.get("confirm", ""), r["note"], " ".join(r["sources"])])
 
     counts = {status: sum(1 for r in rows if r["status"] == status) for status in (OK, PART, CHECK)}
     lines = [
@@ -619,6 +706,24 @@ def main():
             src = ", ".join(f"[{i + 1}]({url})" for i, url in enumerate(r["sources"])) or "—"
             lines.append(f"| {r['brand']} | {r['label']} | {r['code']} | {r['phase']} | {r['years']} | {', '.join(r['trims']) or '—'} | "
                          f"{', '.join(r['sport']) or '—'} | {', '.join(r['special']) or '—'} | {r['status']} | {src} |")
+        lines.append("")
+    disagree = [r for r in rows if r.get("confirm") == CONFIRM_DISAGREE]
+    if disagree:
+        confirm_counts = collections.Counter(r.get("confirm", "") for r in rows)
+        lines += [
+            "", "## Сверка с каталогом ADAC — где источники спорят (этап 39, 07.12)", "",
+            f"> Каталог ADAC собран по всем моделям (`tools/collect-trims-adac.py --all`, `data/model-trims-adac-all.json`).",
+            "> Строка подтверждена двумя источниками, когда ADAC в те же годы называет хотя бы одну её линейку",
+            f"> («{CONFIRM_TWO}»: {confirm_counts[CONFIRM_TWO]}, «{CONFIRM_ONE}»: {confirm_counts[CONFIRM_ONE]}).",
+            "> Ниже — строки, где ADAC называет только другие линейки: часто это разные рынки (Польша / Германия, Mazda",
+            "> SkyGo — Prime-Line), иногда ошибка Википедии (линейки США, подписи размеров). Значения не менялись —",
+            "> решает владелец.", "",
+            "| Марка | Модель | Поколение | Годы | Наши линейки | ADAC (Германия) | Источник строки |",
+            "|---|---|---|---|---|---|---|",
+        ]
+        for r in disagree:
+            lines.append(f"| {r['brand']} | {r['label']} | {r['code']} | {r['years']} | {', '.join(r['trims'][:6]) or '—'} | "
+                         f"{', '.join(r.get('adac', [])[:6]) or '—'} | {r.get('origin') or 'таблица'} |")
         lines.append("")
     with open(os.path.join(ROOT, "docs", "MODEL-TRIMS.md"), "w", encoding="utf8") as handle:
         handle.write("\n".join(lines).rstrip("\n") + "\n")

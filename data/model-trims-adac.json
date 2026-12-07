@@ -1,5 +1,5 @@
 {
- "collected": "2026-11-13",
+ "collected": "2026-12-07",
  "rows": [
   {
    "brand": "Abarth",
@@ -36,7 +36,7 @@
    "trims": [
     "Pista",
     "Tursimo",
-    "Monster Energy Yamaha",
+    "Monster Yamaha",
     "Scorpioneoro",
     "Edizione Turini blau",
     "Edizione Turini weiß",
@@ -4302,21 +4302,19 @@
    "phase": "рестайлинг",
    "years": "2016–н. в.",
    "trims": [
-    "Quickshift",
-    "S Quickshift",
-    "R Quickshift",
-    "R-Dynamic Quickshift"
+    "R-Dynamic"
    ],
    "sport": [
-    "S"
+    "S",
+    "R"
    ],
    "special": [
-    "S British Design Edition Quickshift",
-    "R-Dynamic Black Quickshift",
-    "First Edition Quickshift",
-    "ZP Edition Quickshift",
-    "R Alpine Rally Edition Quickshift",
-    "R Heritage Edition Quickshift"
+    "S British Design Edition",
+    "R-Dynamic Black",
+    "First Edition",
+    "ZP Edition",
+    "R Alpine Rally Edition",
+    "R Heritage Edition"
    ],
    "sources": [
     "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jaguar/f-type/x152/",
@@ -4333,16 +4331,13 @@
    "code": "F-Type",
    "phase": "дорестайлинг",
    "years": "2012–2016",
-   "trims": [
-    "Quickshift",
-    "S Quickshift",
-    "R Quickshift"
-   ],
+   "trims": [],
    "sport": [
-    "S"
+    "S",
+    "R"
    ],
    "special": [
-    "S British Design Edition Quickshift"
+    "S British Design Edition"
    ],
    "sources": [
     "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jaguar/f-type/x152/"
@@ -5189,6 +5184,41 @@
    "special": [],
    "sources": [
     "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/land-rover/range-rover-evoque/ii-facelift/"
+   ],
+   "status": "частично проверено",
+   "note": "ADAC Autokatalog (рынок Германии)",
+   "origin": "adac"
+  },
+  {
+   "brand": "Land Rover",
+   "model": "Range Rover Evoque",
+   "label": "Range Rover Evoque",
+   "code": "Range Rover Evoque I",
+   "phase": "рестайлинг",
+   "years": "2016–2018",
+   "trims": [
+    "Pure",
+    "SE",
+    "Sky View",
+    "SE Dynamic",
+    "HSE",
+    "HSE Dynamic",
+    "Autobiography",
+    "E-Capability Pure",
+    "E-Capability SE",
+    "E-Capability SE Dynamic",
+    "E-Capability HSE",
+    "E-Capability HSE Dynamic"
+   ],
+   "sport": [],
+   "special": [
+    "SE Black Edition",
+    "E-Capability SE Black Edition",
+    "E-Capability Landmark Edition",
+    "Landmark Edition"
+   ],
+   "sources": [
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/land-rover/range-rover-evoque/i-facelift/"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии)",
@@ -7372,6 +7402,73 @@
   },
   {
    "brand": "Opel",
+   "model": "Ampera-e",
+   "label": "Ampera-e",
+   "code": "Ampera-e I",
+   "phase": "весь выпуск",
+   "years": "2017–2019",
+   "trims": [
+    "Plus",
+    "Ultimate"
+   ],
+   "sport": [],
+   "special": [
+    "First Edition"
+   ],
+   "sources": [
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/ampera/2generation/"
+   ],
+   "status": "частично проверено",
+   "note": "ADAC Autokatalog (рынок Германии)",
+   "origin": "adac"
+  },
+  {
+   "brand": "Opel",
+   "model": "Rocks-e",
+   "label": "Rocks-e",
+   "code": "Rocks-e I",
+   "phase": "рестайлинг",
+   "years": "2025–н. в.",
+   "trims": [
+    "GS"
+   ],
+   "sport": [],
+   "special": [
+    "Edition"
+   ],
+   "sources": [
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/rocks-electric/1generation-facelift/"
+   ],
+   "status": "частично проверено",
+   "note": "ADAC Autokatalog (рынок Германии)",
+   "origin": "adac"
+  },
+  {
+   "brand": "Opel",
+   "model": "Rocks-e",
+   "label": "Rocks-e",
+   "code": "Rocks-e I",
+   "phase": "дорестайлинг",
+   "years": "2021–2025",
+   "trims": [
+    "Tekno",
+    "Klub",
+    "GS"
+   ],
+   "sport": [],
+   "special": [
+    "Edition"
+   ],
+   "sources": [
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/rocks-electric/1generation/",
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/rocks-electric/1generation-facelift/"
+   ],
+   "status": "частично проверено",
+   "note": "ADAC Autokatalog (рынок Германии)",
+   "origin": "adac"
+  },
+  {
+   "brand": "Opel",
    "model": "Zafira Life",
    "label": "Zafira Life",
    "code": "Zafira Life I",
@@ -7540,9 +7637,7 @@
     "Active",
     "Premium",
     "Allure",
-    "Bi-Turbo Tendance",
-    "Bi-Turbo Prémium",
-    "Bi-Turbo Platinum"
+    "Platinum"
    ],
    "sport": [],
    "special": [],
@@ -8776,17 +8871,10 @@
    "phase": "рестайлинг",
    "years": "2019–н. в.",
    "trims": [
-    "e-XGi ISG Crystal",
-    "e-XGi Crystal",
-    "e-XGi Flow",
-    "e-XGi ISG Forward",
-    "e-XGi Forward",
-    "e-XGi ISG Sapphire",
-    "e-XGi Sapphire",
-    "ISG Forward",
+    "Crystal",
+    "Flow",
     "Forward",
     "Sapphire",
-    "Crystal",
     "Amber",
     "Quartz",
     "real",
@@ -8814,33 +8902,17 @@
    "phase": "дорестайлинг",
    "years": "2015–2019",
    "trims": [
-    "e-XGi Crystal",
-    "e-XGi ISG Crystal",
-    "e-XGi real",
-    "e-XGi Flow",
-    "e-XGi Quartz",
-    "e-XGi ISG Quartz",
-    "e-XGi ISG Forward",
-    "e-XGi Forward",
-    "e-XGi Sapphire",
-    "e-XGi ISG Sapphire",
     "Crystal",
-    "ISG Crystal",
+    "real",
+    "Flow",
     "Quartz",
-    "ISG Quartz",
-    "ISG Forward",
     "Forward",
-    "Sapphire",
-    "ISG Sapphire"
+    "Sapphire"
    ],
    "sport": [],
    "special": [
-    "e-XGi Clever Edition",
-    "e-XGi ISG Clever Edition",
-    "e-XGi Black White",
-    "e-XGi ISG Black White",
-    "Black White",
-    "ISG Black White"
+    "Clever Edition",
+    "Black White"
    ],
    "sources": [
     "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ssangyong/tivoli/1generation/"
@@ -8867,6 +8939,33 @@
    ],
    "sources": [
     "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ssangyong/torres/1generation/"
+   ],
+   "status": "частично проверено",
+   "note": "ADAC Autokatalog (рынок Германии)",
+   "origin": "adac"
+  },
+  {
+   "brand": "Ssangyong",
+   "model": "XLV",
+   "label": "XLV",
+   "code": "XLV I",
+   "phase": "весь выпуск",
+   "years": "2016–2019",
+   "trims": [
+    "Crystal",
+    "real",
+    "Flow",
+    "Quartz",
+    "Forward",
+    "Sapphire"
+   ],
+   "sport": [],
+   "special": [
+    "Clever Edition",
+    "Black White"
+   ],
+   "sources": [
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ssangyong/tivoli/1generation/"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии)",
@@ -9749,12 +9848,11 @@
    "phase": "весь выпуск",
    "years": "2012–2017",
    "trims": [
-    "BMT",
-    "BlueTDI SCR"
+    "BlueTDI"
    ],
    "sport": [],
    "special": [
-    "BMT Dynamic Black"
+    "Dynamic Black"
    ],
    "sources": [
     "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/cc/1generation-facelift/"
@@ -9774,8 +9872,6 @@
     "Passat CC",
     "Passat CC Individual",
     "Passat CC Exclusive",
-    "Passat CC BMT",
-    "Passat CC BMT Exclusive",
     "Passat CC BlueTDI",
     "Passat CC BlueTDI Individual"
    ],
@@ -9838,11 +9934,7 @@
    "trims": [
     "Life",
     "Style",
-    "SCR Life",
-    "SCR Style",
-    "SCR R-Line",
-    "Elegance",
-    "SCR Elegance"
+    "Elegance"
    ],
    "sport": [
     "R-Line"
@@ -10140,9 +10232,7 @@
   "Nissan|Quest: нет в ADAC",
   "Nissan|Sentra: нет в ADAC",
   "Nissan|Skyline: нет в ADAC",
-  "Opel|Ampera-e: нет в ADAC",
   "Opel|Cascada: нет в ADAC",
-  "Opel|Rocks-e: нет в ADAC",
   "Peugeot|iOn: нет в ADAC",
   "Polestar|1: нет в ADAC",
   "Polestar|3: в ADAC нет названий линий",
@@ -10150,7 +10240,6 @@
   "Seres|3: в ADAC нет названий линий",
   "Ssangyong|Kyron: нет в ADAC",
   "Ssangyong|Rodius: нет в ADAC",
-  "Ssangyong|XLV: нет в ADAC",
   "Subaru|Tribeca: нет в ADAC",
   "Subaru|WRX STI: нет в ADAC",
   "Toyota|FJ: нет в ADAC",

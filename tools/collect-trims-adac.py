@@ -9,6 +9,8 @@ market) -> "частично проверено". robots.txt allows the catalog;
 
     python3 tools/collect-trims-adac.py                 # writes data/model-trims-adac.json
     python3 tools/collect-trims-adac.py "Kia|XCeed"     # prints, writes nothing
+    python3 tools/collect-trims-adac.py --all           # stage 39: every model -> data/model-trims-adac-all.json
+                                                        # (the second source for the Wikipedia / price-list rows)
 """
 import collections
 import datetime
@@ -26,6 +28,7 @@ import cache_age  # stage 21: re-read stale list pages (tools/cache_age.py)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "data", "model-trims-adac.json")
+OUT_ALL = os.path.join(ROOT, "data", "model-trims-adac-all.json")
 CACHE = os.path.expanduser("~/.cache/autogood/adac")
 BASE = "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/"
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128 Safari/537.36"
@@ -54,6 +57,9 @@ MANUAL = {
     "Volkswagen|Caddy": ["vw-nutzfahrzeuge/caddy"], "Volkswagen|Crafter": ["vw-nutzfahrzeuge/crafter"],
     "Volkswagen|Amarok": ["vw-nutzfahrzeuge/amarok"], "Volkswagen|ID. Buzz": ["vw-nutzfahrzeuge/id-buzz"],
     "Volkswagen|T6": ["vw-nutzfahrzeuge/transporter"],
+    # Stage 39 (2026-12-07): ADAC names these its own way.
+    "Opel|Ampera-e": ["opel/ampera#2generation"], "Opel|Rocks-e": ["opel/rocks-electric"],
+    "Ssangyong|XLV": ["ssangyong/tivoli"],
     "Mini|Cooper": ["mini/mini"], "Mini|Cabrio": ["mini/mini"], "Mini|Coupe": ["mini/mini"], "Mini|Roadster": ["mini/mini"],
     "Toyota|RAV 4": ["toyota/rav4"], "Toyota|GT86": ["toyota/gt86-gr86"], "Toyota|GR86": ["toyota/gt86-gr86"],
     "Toyota|Land Cruiser": ["toyota/land-cruiser-j8-j10-j20", "toyota/land-cruiser-j7-j9-j12-j15-j25"],
@@ -182,12 +188,14 @@ def versions(text):
 def trim_of(name, prefix_words):
     """'Kia Picanto 1.2 Spirit Launch Edition AMT' -> 'Spirit Launch Edition'."""
     name = re.sub(r"\([^)]*\)", " ", name)  # "(58 kWh)", "(Euro 6)"
+    # Stage 39: Mazda's mild hybrid "SKYACTIV-G 90 M Center-Line" — the "M" after the power, not the line.
+    name = re.sub(r"(?<=\d) M (?=(?:\w+-Line|Homura|Kizoku|Takumi|Nagisa|Ad.vantage|Exclusive|Center|Prime)\b)", " ", name)
     # Gearbox / engine words of two parts or with digits (Stellantis e-DSC6, Audi "S tronic", Cupra 4Drive).
     name = re.sub(r"(?<![\w-])(S[- ]tronic|Stop\s*&\s*Start|e-?DSC\d|e-?EAT\d|ETG\d?|EGS\d?|e-?HDi|FAP|e-?VTi|e-Boost|4Drive|"
                   r"E-REV|\d+-Volt-Mildhybrid|cod|extralang|Clean Diesel|2-Tronic|Multi-Mode-Automatik|e-4ORCE|EV\d{2,3}|iV|"
                   r"T[34]|T-Jet|e-\d{3,4}|eHybrid|OPF|Q2|TB|T\.Spark|M-Jet|MultiJet|JTDM?|Ibrida|VGT|\d+V-Hybrid|eDCT-?\d|TCT|Lineartronic|"
                   r"ecomatic|E-Performance|EcoLogic|Hybrid\+|EHS|twinamic|softouch|softip|mhd|EQ Boost|EQ|Start&Stopp|TwinAir|D\.F\.N-System|"
-                  r"GDI-T|e-XDi\d*|MTA|Single Cab|Space Cab|Double Cab|Extended Cab|Crew Cab|"
+                  r"GDI-T|e-XDi\d*|e-XGi\d*|ISG|MTA|Single Cab|Space Cab|Double Cab|Extended Cab|Crew Cab|"
                   # Wave 4 (2026-10-23): electric motors, hybrid gearboxes, the Grenadier's body and engines.
                   r"(?:Single|Dual|Twin|Rear|Front|Three|Tri) Motor|Performance Paket|\d?DHT(?: Pro)?|"
                   r"Station|Turbo-(?:Benziner|Diesel)|"
@@ -196,8 +204,9 @@ def trim_of(name, prefix_words):
                   r"(?:urban|comfort|long|extended|standard|max(?:imum)?|pro) range|(?:standard|boost|optimum|fast|quick) charge|"
                   r"ER|P\d{1,2}|"
                   # Body and engine words of vans and the new Chinese brands (stage 32): "mit Schiebetür", "teilverglast",
-                  # Fiat "Ecojet Twin", Maxus "N1", Leapmotor "BEV ProMax".
-                  r"mit Schiebet(?:ü|ue)r(?:en)?|(?:teil|voll)?verglast|Ecojet|Twin Turbo|N1|BEV|Pro ?Max|i-CTDi)(?![\w-])",
+                  # Fiat "Ecojet Twin", Maxus "N1", Leapmotor "BEV ProMax"; stage 39: Mazda gearbox "SKYACTIV-Drive", "i-ELOOP", "M Hybrid";
+                  # Renault "ENERGY" / "SCe" / "GPF", Ford "Start/Stopp", VW "BMT" / "SCR", Volvo "Geartronic".
+                  r"SKYACTIV-(?:Drive|MT)|i-ELOOP|M[ -]Hybrid|i-MMD|e:HEV|e:PHEV|SCR|ENERGY|GPF|SCe|Start/Stopp?|Green ?tec|Ti-VCT|Flexifuel|Eco-?G|BMT|Bi-Turbo|Natural Power|NGT|Geartronic|Easy-R|Quickshift|mit Schiebet(?:ü|ue)r(?:en)?|(?:teil|voll)?verglast|Ecojet|Twin Turbo|N1|BEV|Pro ?Max|i-CTDi)(?![\w-])",
                   " ", name, flags=re.I)
     name = re.sub(r"(?<![\w-])EU-(?=\w)|(?<=\w)-Paket\b", "", name)  # Leapmotor "EU-Life", Hyundai "Prime-Paket"
     words = name.split()
@@ -210,6 +219,7 @@ def trim_of(name, prefix_words):
 
 def main():
     only = [arg for arg in sys.argv[1:] if not arg.startswith("--")]
+    every = "--all" in sys.argv  # stage 39 (2026-12-07): ADAC for the models other sources cover too
     catalog = adac_generations()
     specs = page_models()
     rows, report = [], []
@@ -218,7 +228,7 @@ def main():
     covered = {f"{r['brand']}|{r['model']}" for r in json.load(open(trims_path, encoding="utf8"))["rows"]
                if r.get("origin") != "adac"} if os.path.exists(trims_path) else set()
     for key, spec in sorted(specs.items()):
-        if key in SKIP or key in covered or (spec.get("trims") and not os.path.exists(trims_path)) or (only and key not in only):
+        if key in SKIP or (key in covered and not every) or (spec.get("trims") and not os.path.exists(trims_path)) or (only and key not in only):
             continue
         pages = pages_of(key, catalog)
         if not pages:
@@ -265,7 +275,7 @@ def main():
             print(f"  {row['code']} {row['phase']} {row['years']}: lines={row['trims']} sport={row['sport']} special={row['special']}")
         print("\n".join(report))
         return
-    with open(OUT, "w", encoding="utf8") as handle:
+    with open(OUT_ALL if every else OUT, "w", encoding="utf8") as handle:
         json.dump({"collected": time.strftime("%Y-%m-%d"), "rows": rows, "missing": report}, handle, ensure_ascii=False, indent=1)
         handle.write("\n")
     print(f"rows={len(rows)} models={len({(r['brand'], r['model']) for r in rows})} missing={len(report)}")
