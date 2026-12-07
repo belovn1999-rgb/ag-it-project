@@ -724,9 +724,11 @@ assistance system» и Citroën «VISIO PARK1»; отдельная задача
 
 1. Поиск: «ничего не нашлось» считается по словам строк в самом `x-data` (`words`, `hit(i)`), без `$refs.list` — после обновления Livewire сообщение больше не встаёт рядом с найденной строкой, ошибки консоли нет.
 2. У строки отчёта — зелёные метки сильных опций на языке экрана (`OptionRules::keysFor`, поле `keys` у `VinEquipment::options`); слова меток — в словах поиска. У строк «нет» меток нет.
-3. `ModelOptions::comparePsa` (PSA, Toyota, Hyundai, Ford): коробка машины по строкам отчёта (`gearboxOf`: «8-SPEED AUTOMATIC GEARBOX», «Schaltgetriebe», «МКПП»…), опция прайс-листа только другой коробки (`gearboxOnly`: «manuelle Getriebe», «für DCT-Getriebe», «Manual Transmission», «pour BVM / BVA», «EAT8») пропускается. Отчёт молчит или говорит обе — как было. «Automatic Air Conditioning», «Klimatyzacja manualna» — не о коробке. C5 Aircross 161: строка «Aktywny tempomat (ACC), asystent martwego pola · od 682 €» уходит, сумма «нет» 4 533 → 3 851 €; оценка 4/10 та же (сильных опций модели 11 и до, и после).
+3. `ModelOptions::comparePsa` (PSA, Toyota, Hyundai, Ford): коробка машины по строкам отчёта (`gearboxOf`: «8-SPEED AUTOMATIC GEARBOX», «Schaltgetriebe», «МКПП»…), опция прайс-листа только другой коробки (`gearboxOnly`: «manuelle Getriebe», «für DCT-Getriebe», «Manual Transmission», «pour BVM / BVA», «EAT8») пропускается. Отчёт молчит или говорит обе — как было. «Automatic Air Conditioning», «Klimatyzacja manualna» — не о коробке. C5 Aircross 161: строка «Aktywny tempomat (ACC), asystent martwego pola · od 682 €» уходит, сумма «нет» 4 533 → 3 850 € (живое; цены с копейками); оценка 4/10 та же (сильных опций модели 11 и до, и после).
 4. Телефон (до 640 px): вкладка «Opcje · 188 · 67 brak» (RU «Опции · 188 · 67 нет», EN «Options · 188 · 67 none»); на компьютере — прежняя.
 5. `Page::exciseLabel`: перед «cm³ / см³ / cc» — неразрывный пробел.
 6. «Pokaż wynik» в «Истории VIN»: столбец результата бледнеет, в шапке «Wynik» — «Otwieram…» со значком загрузки (`wire:loading`, `wire:target="open"`).
 
 Тесты — `VinReaudit0712Test` (6) и поправленные старые; VIN и офферы — 1 036, 0 падений.
+
+**Выложено 07.12** по «Выкладывай» владельца: сервер `21bc5d36` (поверх `758f653b`), без миграций; `/up` и сайт — 200. Вживую (Citroën 161, 1440 / 1024 / 375) все шесть пунктов работают; ACC теперь строкой пакета для автомата «od 829 €». Лист — `docs/design/vin-audit-0712b/do-posle-zhivoe.jpg`.
