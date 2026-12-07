@@ -155,7 +155,9 @@ def evidence(rows, models=None):
                 row = item["src"]
                 # A generation ADAC splits too: a facelift row against the facelift pages, the rest against the base.
                 # Each version carries its generation page (the version page holds gearbox and drive, below).
-                if both:
+                # Our «весь выпуск» row (a generation we keep whole) is both: all the pages (stage 40, 2026-12-07 —
+                # the A5 8T 2.0 TFSI of 2013 found no twin, only the pre-facelift page was asked).
+                if both and not row["Этап"].startswith("весь выпуск"):
                     lift = FACELIFT_STAGE.match(row["Этап"]) is not None
                     versions = [[*v, p["page"]] for p in mine if p["facelift"] == lift for v in p["versions"]]
                 else:

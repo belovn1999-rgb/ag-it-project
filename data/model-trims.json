@@ -136,11 +136,15 @@
    "sources": [
     "https://de.wikipedia.org/wiki/Audi_A4_B9",
     "https://www.audi.pl/pl/business-edition/",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/audi/a4/b9-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/audi/a4/b9-facelift/",
+    "https://www.borgmann-krefeld.de/fileadmin/audi/audi-borgmann-krefeld-audi-a4-avant-preisliste-technische-daten.pdf"
    ],
    "status": "частично проверено",
    "note": "названия линеек после рестайлинга 2019 — как у A6 C8 и Q5 FY",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "Audi",
@@ -245,11 +249,15 @@
    ],
    "sources": [
     "https://de.motor1.com/news/369291/audi-a5-facelift-2020/",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/audi/a5/f5-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/audi/a5/f5-facelift/",
+    "https://www.borgmann-krefeld.de/fileadmin/audi/audi-borgmann-krefeld-audi-a5-sportback-preisliste-technische-daten.pdf"
    ],
    "status": "проверено",
    "note": "",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "Audi",
@@ -354,11 +362,15 @@
    "sources": [
     "https://de.motor1.com/news/669693/audi-a6-a7-modelljahr-2024/",
     "https://www.audi.pl/pl/business-edition/",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/audi/a6/c8-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/audi/a6/c8-facelift/",
+    "https://media.audi.com/is/content/audi/country/ch/assets/preislisten/mj25/Audi_A6_Preisliste_MJ25_ab_01.01.25_DE.pdf"
    ],
    "status": "проверено",
    "note": "",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "CH"
+   ]
   },
   {
    "brand": "Audi",
@@ -679,11 +691,15 @@
    "sources": [
     "https://audi-mediacenter.pl/komunikat,47749,kultowe-audi-q5-i-audi-q7-w-ofercie-specjalnej-audi-business-edition.html",
     "https://www.ultimatespecs.com/car-specs/Audi-models/Audi-Q7",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/audi/q7/4m-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/audi/q7/4m-facelift/",
+    "https://web.archive.org/web/20250914172559/https://media.audi.com/is/content/audi/country/ch/assets/preislisten/mj26/Audi_Q7_Preisliste_MJ26_ab_27.05.25_DE.pdf"
    ],
    "status": "частично проверено",
    "note": "design/sport — до рестайлинга 2019 (названия версий ultimatespecs)",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "CH"
+   ]
   },
   {
    "brand": "Audi",
@@ -846,12 +862,15 @@
    ],
    "special": [],
    "sources": [
-    "https://de.wikipedia.org/wiki/BMW_G20",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/3er-reihe/g20-g21-g80-g81-facelift/"
+    "https://de.wikipedia.org/wiki/BMW_G20"
    ],
    "status": "проверено",
    "note": "Sport Line и Luxury Line убраны",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "источники спорят (ADAC называет другие)",
+   "adac": [
+    "M Sportpaket",
+    "M Sportpaket Pro"
+   ]
   },
   {
    "brand": "BMW",
@@ -875,11 +894,15 @@
    "sources": [
     "https://pl.wikipedia.org/wiki/BMW_serii_3",
     "https://de.wikipedia.org/wiki/BMW_G20",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/3er-reihe/g20-g21-g80/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/3er-reihe/g20-g21-g80/",
+    "https://www.autofrey.at/wp-content/uploads/2017/01/Preisliste-3er-GT-03_2019.pdf"
    ],
    "status": "проверено",
    "note": "",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "AT"
+   ]
   },
   {
    "brand": "BMW",
@@ -908,11 +931,15 @@
    "sources": [
     "https://pl.wikipedia.org/wiki/BMW_serii_3",
     "https://de.wikipedia.org/wiki/BMW_F30",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/3er-reihe/f30-f31-f34-f80/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/3er-reihe/f30-f31-f34-f80/",
+    "https://www.autofrey.at/wp-content/uploads/2017/01/Preisliste-3er-GT-03_2019.pdf"
    ],
    "status": "проверено",
    "note": "одинаково до и после рестайлинга 2015 (Modern Line до 2016)",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "AT"
+   ]
   },
   {
    "brand": "BMW",
@@ -1021,12 +1048,15 @@
    ],
    "special": [],
    "sources": [
-    "https://www.7-forum.com/news/BMW-5er-Limousine-(G60-ab-2023)-Innenrau-10975.html",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/5er-reihe/g60-g61-g90-g99/"
+    "https://www.7-forum.com/news/BMW-5er-Limousine-(G60-ab-2023)-Innenrau-10975.html"
    ],
    "status": "проверено",
    "note": "",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "источники спорят (ADAC называет другие)",
+   "adac": [
+    "M Sportpaket",
+    "M Sportpaket Pro"
+   ]
   },
   {
    "brand": "BMW",
@@ -1049,11 +1079,15 @@
    ],
    "sources": [
     "https://www.bimmertoday.de/2020/05/27/bmw-5er-facelift-2020-alle-bilder-und-infos-zum-g30-lci/",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/5er-reihe/g30-g31-f90/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/5er-reihe/g30-g31-f90/",
+    "https://www.praller.de/wp-content/uploads/2022/09/5er-Limousine-Preisliste-G30-IV.pdf"
    ],
    "status": "проверено",
    "note": "Sport Line после рестайлинга убрана",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "BMW",
@@ -1075,11 +1109,15 @@
    "special": [],
    "sources": [
     "https://www.bmwblog.com/2016/10/14/lines-packages-new-bmw-5-series/",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/5er-reihe/g30-g31-f90/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/5er-reihe/g30-g31-f90/",
+    "https://www.praller.de/wp-content/uploads/2022/09/5er-Limousine-Preisliste-G30-IV.pdf"
    ],
    "status": "проверено",
    "note": "",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "BMW",
@@ -1103,11 +1141,15 @@
    "special": [],
    "sources": [
     "https://f10.bimmerpost.com/forums/showthread/1399336/confused-by-the-lines?p=21897377",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/5er-reihe/g30-g31-f90/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/5er-reihe/g30-g31-f90/",
+    "https://www.praller.de/wp-content/uploads/2022/09/5er-Limousine-Preisliste-G30-IV.pdf"
    ],
    "status": "частично проверено",
    "note": "Sport Line с 2013",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "BMW",
@@ -1224,12 +1266,15 @@
    ],
    "special": [],
    "sources": [
-    "https://www.bmw.pl/pl/all-models/x-series/x3/bmw-x3.html",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x3/g01-f97-facelift/"
+    "https://www.bmw.pl/pl/all-models/x-series/x3/bmw-x3.html"
    ],
    "status": "проверено",
    "note": "",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "источники спорят (ADAC называет другие)",
+   "adac": [
+    "M Sportpaket",
+    "M Sportpaket Pro"
+   ]
   },
   {
    "brand": "BMW",
@@ -1353,12 +1398,14 @@
    ],
    "special": [],
    "sources": [
-    "https://www.bimmertoday.de/2013/05/31/2013-bmw-x5-f15-schluessel-m-sportpaket-design-pure-excellence-experience/",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x5/f15-f85/"
+    "https://www.bimmertoday.de/2013/05/31/2013-bmw-x5-f15-schluessel-m-sportpaket-design-pure-excellence-experience/"
    ],
    "status": "проверено",
    "note": "",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "источники спорят (ADAC называет другие)",
+   "adac": [
+    "M Sportpaket"
+   ]
   },
   {
    "brand": "BMW",
@@ -1462,11 +1509,15 @@
    ],
    "sources": [
     "https://pl.wikipedia.org/wiki/Ford_Fiesta",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/fiesta/viii-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/fiesta/viii-facelift/",
+    "https://web.archive.org/web/20211129211318/https://www.ford.co.uk/content/dam/guxeu/uk/documents/price-list/cars/PL-New_Fiesta.pdf"
    ],
    "status": "проверено",
    "note": "",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "UK"
+   ]
   },
   {
    "brand": "Ford",
@@ -1523,11 +1574,15 @@
    "sources": [
     "https://pl.wikipedia.org/wiki/Ford_Focus",
     "https://de.wikipedia.org/wiki/Ford_Focus",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/focus/iv-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/focus/iv-facelift/",
+    "https://web.archive.org/web/20220807075633/https://www.ford.co.uk/content/dam/guxeu/uk/documents/price-list/cars/PL-New_Focus.pdf"
    ],
    "status": "проверено",
    "note": "",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "UK"
+   ]
   },
   {
    "brand": "Ford",
@@ -1616,11 +1671,16 @@
    "sources": [
     "https://pl.wikipedia.org/wiki/Ford_Kuga",
     "https://de.wikipedia.org/wiki/Ford_Kuga",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/kuga/iii-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/kuga/iii-facelift/",
+    "https://www.fordpers.be/editor/files/liste_de_prix_kuga.pdf"
    ],
    "status": "частично проверено",
    "note": "",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "BE",
+    "UK"
+   ]
   },
   {
    "brand": "Ford",
@@ -1698,11 +1758,15 @@
    ],
    "sources": [
     "https://pl.wikipedia.org/wiki/Ford_Mondeo",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/mondeo/iv-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/mondeo/iv-facelift/",
+    "https://web.archive.org/web/20240711233812/https://www.ford.co.uk/content/dam/guxeu/uk/documents/price-list/cars/PL-Mondeo.pdf"
    ],
    "status": "проверено",
    "note": "",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "UK"
+   ]
   },
   {
    "brand": "Ford",
@@ -1803,11 +1867,15 @@
    ],
    "sources": [
     "https://www.mercedes-fans.de/magazin/sternstunde/die-neue-a-klasse-limousine-kompakte-premium-limousine.13475",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/a-klasse/177-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/a-klasse/177-facelift/",
+    "https://media.mbpassion.de/preisliste/mbpassion.de-mercedes-benz-verzichtet-vollstaendig-auf-preislisten-mercedes-benz-preisliste-a-klasse-limousine-kompaktlimousine-wv177-2.pdf"
    ],
    "status": "частично проверено",
    "note": "",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "Mercedes-Benz",
@@ -1911,11 +1979,15 @@
    "special": [],
    "sources": [
     "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_206",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/c-klasse/206/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/c-klasse/206/",
+    "https://www.kunzmann.de/tiny/Marken/Mercedes_Benz/C_Klasse/T_Modell/Preisliste-Mercedes-Benz-C-Klasse-T-Modell-S206-Kunzmann.pdf"
    ],
    "status": "проверено",
    "note": "",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "Mercedes-Benz",
@@ -1991,11 +2063,15 @@
    "special": [],
    "sources": [
     "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_214",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/e-klasse/214/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/e-klasse/214/",
+    "https://media.mbpassion.de/preisliste/Mercedes-Benz-Preisliste-E-Klasse-Limousine-W214.pdf"
    ],
    "status": "проверено",
    "note": "",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "Mercedes-Benz",
@@ -2154,11 +2230,15 @@
    ],
    "sources": [
     "https://pl.wikipedia.org/wiki/Mercedes-Benz_CLA",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/cla/118-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/cla/118-facelift/",
+    "https://professional.auto-motor-und-sport.de/static-download/news/12987296/mbpassion.de-mercedes-benz-verzichtet-vollstaendig-auf-preislisten-mercedes-benz-preisliste-cla-coupe-shooting-brake-cx118.pdf"
    ],
    "status": "частично проверено",
    "note": "",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "Mercedes-Benz",
@@ -2184,11 +2264,15 @@
    "sources": [
     "https://mbpassion.de/2019/03/blick-auf-den-cla-in-der-progressive-line-der-baureihe-c118/",
     "https://mbpassion.de/2023/01/so-sieht-die-cla-modellpflege-aus-alle-infos-details/",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/cla/118-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/cla/118-facelift/",
+    "https://professional.auto-motor-und-sport.de/static-download/news/11241343/Mercedes-Benz-Preisliste-CLA-Coupe-Shooting-Brake-CX118.pdf"
    ],
    "status": "проверено",
    "note": "",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "Mercedes-Benz",
@@ -2274,11 +2358,15 @@
    ],
    "sources": [
     "https://media.daimler.com/marsMediaSite/en/instance/ko/Mercedes-Benz-GLC---The-full-spectrum-model-range-and-equipment.xhtml?oid=9905372",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/glc/540/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/glc/540/",
+    "https://www.kunzmann.de/tiny/Marken/Mercedes_Benz/Preislisten/GLC/Mercedes-Benz-Preisliste-GLC-Coupe-C253.pdf"
    ],
    "status": "проверено",
    "note": "",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "Mercedes-Benz",
@@ -2302,14 +2390,18 @@
     "Coupé (кузов)"
    ],
    "sources": [
-    "https://mbpassion.de/2015/06/details-zu-den-modellprogramm-des-glc-x156/"
+    "https://mbpassion.de/2015/06/details-zu-den-modellprogramm-des-glc-x156/",
+    "https://www.kunzmann.de/tiny/Marken/Mercedes_Benz/GLC/GLC_SUV/20210708_Mercedes-Benz-Preisliste-GLC-SUV-X253.pdf"
    ],
    "status": "проверено",
    "note": "",
-   "confirm": "источники спорят (ADAC называет другие)",
+   "confirm": "два источника (+ прайс-лист)",
    "adac": [
     "PLUS",
     "de"
+   ],
+   "pricelist": [
+    "DE"
    ]
   },
   {
@@ -2333,11 +2425,15 @@
    ],
    "sources": [
     "https://mbpassion.de/2018/12/blick-auf-die-amg-line-des-neuen-gle-im-detail-v167/",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/gle/167-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/gle/167-facelift/",
+    "https://www.kunzmann.de/tiny/Marken/Mercedes_Benz/Preislisten/GLE/Mercedes-Benz-Preisliste-GLE-SUV-V167.pdf"
    ],
    "status": "проверено",
    "note": "",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "Mercedes-Benz",
@@ -3415,11 +3511,15 @@
    "sources": [
     "https://pl.wikipedia.org/wiki/Škoda_Kodiaq",
     "https://www.ultimatespecs.com/car-specs/Skoda-models/Skoda-Kodiaq",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/skoda/kodiaq/1generation/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/skoda/kodiaq/1generation/",
+    "https://www.skoda.ie/_doc/86def4d1-4284-45da-88f0-c0954d98e71e"
    ],
    "status": "проверено",
    "note": "",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "IE"
+   ]
   },
   {
    "brand": "Skoda",
@@ -3583,11 +3683,15 @@
    "sources": [
     "https://pl.wikipedia.org/wiki/Škoda_Superb",
     "https://de.wikipedia.org/wiki/Škoda_Superb_III",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/skoda/superb/3generation-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/skoda/superb/3generation-facelift/",
+    "https://www.fiches-auto.fr/catalogues-pdf-officiels/538-Superb-18_01_2022-MY2022_Tarifs_SUPERB_04112021_v1.pdf"
    ],
    "status": "проверено",
    "note": "",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "FR"
+   ]
   },
   {
    "brand": "Skoda",
@@ -3836,11 +3940,15 @@
    "sources": [
     "https://autokatalog.pl/toyota/corolla/xii-e210/wyposazenie",
     "https://www.autocentrum.pl/newsy/toyota-corolla-hatchback-wersje-wyposazenia/",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/corolla/e21-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/corolla/e21-facelift/",
+    "https://www.konjunkturmotor.de/lima/5.0/toyota/pdfs/50-preisliste-11-2020.pdf"
    ],
    "status": "проверено",
    "note": "",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "Toyota",
@@ -3885,11 +3993,15 @@
    "special": [],
    "sources": [
     "https://www.autocentrum.pl/newsy/informacje-prasowe/toyota-rav4-wymiary-i-wersje-wyposazenia/",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/rav4/xa4-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/rav4/xa4-facelift/",
+    "https://localform.toyota.at/pdf/pricelist/WEB_PL_RAV4_PHEV_MY23.pdf"
    ],
    "status": "проверено",
    "note": "",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "AT"
+   ]
   },
   {
    "brand": "Toyota",
@@ -4167,11 +4279,16 @@
    ],
    "sources": [
     "https://pl.wikipedia.org/wiki/Volvo_V60",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/s60-v60/3generation/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/s60-v60/3generation/",
+    "https://kollinger-gruppe.de/tl_files/kollinger-gruppe/volvo/Preislisten_2023_05/Preisliste_Volvo_V60_MY24_DE_Stand_24032023.pdf"
    ],
    "status": "проверено",
    "note": "после рестайлинга — Essential/Core/Plus/Ultimate",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "DE",
+    "SK"
+   ]
   },
   {
    "brand": "Volvo",
@@ -4227,11 +4344,16 @@
    "sources": [
     "https://pl.wikipedia.org/wiki/Volvo_XC40",
     "https://de.wikipedia.org/wiki/Volvo_XC40",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/xc40/1generation-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/xc40/1generation-facelift/",
+    "https://volvo.cameacar.sk/files/volvo_model/13_7265_Cennik%20XC40%20MY19.pdf"
    ],
    "status": "проверено",
    "note": "с 2022 — Essential/Core/Plus/Ultimate",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "DE",
+    "SK"
+   ]
   },
   {
    "brand": "Volvo",
@@ -4254,11 +4376,16 @@
    "special": [],
    "sources": [
     "https://pl.wikipedia.org/wiki/Volvo_XC60",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/xc60/2generation-facelift-2/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/xc60/2generation-facelift-2/",
+    "https://kollinger-gruppe.de/tl_files/kollinger-gruppe/volvo/Preislisten_2023_05/Preisliste_Volvo_XC60_MY24_Stand_30032023.pdf"
    ],
    "status": "частично проверено",
    "note": "Core/Plus/Ultimate после 2021",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "DE",
+    "SK"
+   ]
   },
   {
    "brand": "Volvo",
@@ -4310,11 +4437,16 @@
    ],
    "sources": [
     "https://pl.wikipedia.org/wiki/Volvo_XC90",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/xc90/2generation-facelift-2/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/xc90/2generation-facelift-2/",
+    "https://volvo.cameacar.sk/files/volvo_model/2_8562_Cennik%20XC90%20MY20w20%20(1).pdf"
    ],
    "status": "частично проверено",
    "note": "Core/Plus/Ultimate после 2021",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "DE",
+    "SK"
+   ]
   },
   {
    "brand": "Volvo",
@@ -4365,11 +4497,15 @@
    "special": [],
    "sources": [
     "https://pl.wikipedia.org/wiki/Volkswagen_Golf",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/golf/viii-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/golf/viii-facelift/",
+    "https://www.fiches-auto.fr/catalogues-pdf-officiels/670-Golf-VIII-15_06_2021-golf_8-%281%29.pdf"
    ],
    "status": "проверено",
    "note": "",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "FR"
+   ]
   },
   {
    "brand": "Volkswagen",
@@ -4458,11 +4594,15 @@
    "special": [],
    "sources": [
     "https://pl.wikipedia.org/wiki/Volkswagen_Passat",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/passat/b9/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/passat/b9/",
+    "https://www.fiches-auto.fr/catalogues-pdf-officiels/747-Passat-27_09_2024-passat_2024.pdf"
    ],
    "status": "проверено",
    "note": "",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "FR"
+   ]
   },
   {
    "brand": "Volkswagen",
@@ -4888,11 +5028,15 @@
    ],
    "sources": [
     "https://de.wikipedia.org/wiki/VW_Tiguan_II",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/tiguan/ii/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/tiguan/ii/",
+    "https://www.fiches-auto.fr/catalogues-pdf-officiels/547-Tiguan-2-14_01_2022-tiguan_2-%284%29.pdf"
    ],
    "status": "проверено",
    "note": "",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "FR"
+   ]
   },
   {
    "brand": "Volkswagen",
@@ -6415,12 +6559,16 @@
    "special": [],
    "sources": [
     "https://pl.wikipedia.org/wiki/Ford_Galaxy",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/galaxy/iii/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/galaxy/iii/",
+    "https://web.archive.org/web/20210225081305/https://www.ford.co.uk/content/dam/guxeu/uk/documents/price-list/cars/PL-Galaxy.pdf"
    ],
    "status": "частично проверено",
    "note": "pl: Ford Galaxy",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "UK"
+   ]
   },
   {
    "brand": "Ford",
@@ -6514,12 +6662,16 @@
    "special": [],
    "sources": [
     "https://pl.wikipedia.org/wiki/Ford_Puma_%282019%29",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/puma/ii/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/puma/ii/",
+    "https://www.fordpers.be/editor/files/liste_de_prix_puma.pdf"
    ],
    "status": "частично проверено",
    "note": "pl: Ford Puma (2019)",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "BE"
+   ]
   },
   {
    "brand": "Ford",
@@ -8333,13 +8485,23 @@
     "Tamura Special Edition"
    ],
    "sources": [
-    "https://pl.wikipedia.org/wiki/Mazda_2",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/2/de-facelift/"
+    "https://pl.wikipedia.org/wiki/Mazda_2"
    ],
    "status": "частично проверено",
    "note": "pl: Mazda 2",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "источники спорят (ADAC называет другие)",
+   "adac": [
+    "Active",
+    "CD Center-Line",
+    "CD Sports-Line",
+    "Center-Line",
+    "Iro",
+    "Kenko",
+    "Prime-Line",
+    "Sendo",
+    "Sports-Line"
+   ]
   },
   {
    "brand": "Mazda",
@@ -9870,12 +10032,16 @@
    "sources": [
     "https://pl.wikipedia.org/wiki/Opel_Astra",
     "https://de.wikipedia.org/wiki/Opel_Astra_K",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/astra/k-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/astra/k-facelift/",
+    "https://www.fiches-auto.fr/catalogues-pdf-officiels/704-Astra-07_10_2022-Tarifs_Nouvelle_Astra_MY23.pdf"
    ],
    "status": "проверено",
    "note": "pl: Opel Astra · de: Opel Astra K",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "FR"
+   ]
   },
   {
    "brand": "Opel",
@@ -11272,12 +11438,16 @@
    "sources": [
     "https://pl.wikipedia.org/wiki/Seat_Alhambra",
     "https://de.wikipedia.org/wiki/Seat_Alhambra_II",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/alhambra/7n/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/alhambra/7n/",
+    "https://www.hackerott.de/fileadmin/media/user_upload/downloads/seat/alhambra-2020-preisliste.pdf"
    ],
    "status": "частично проверено",
    "note": "pl: Seat Alhambra · de: Seat Alhambra II",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "Seat",
@@ -11301,12 +11471,16 @@
    "sources": [
     "https://pl.wikipedia.org/wiki/Seat_Alhambra",
     "https://de.wikipedia.org/wiki/Seat_Alhambra_II",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/alhambra/7n/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/alhambra/7n/",
+    "https://www.hackerott.de/fileadmin/media/user_upload/downloads/seat/alhambra-2020-preisliste.pdf"
    ],
    "status": "частично проверено",
    "note": "pl: Seat Alhambra · de: Seat Alhambra II",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "Seat",
@@ -11352,12 +11526,16 @@
    "special": [],
    "sources": [
     "https://de.wikipedia.org/wiki/Seat_Arona",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/arona/kj/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/arona/kj/",
+    "https://www.hackerott.de/fileadmin/media/user_upload/downloads/seat/arona-2020-preisliste.pdf"
    ],
    "status": "частично проверено",
    "note": "de: Seat Arona",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "Seat",
@@ -11376,12 +11554,16 @@
    "special": [],
    "sources": [
     "https://de.wikipedia.org/wiki/Seat_Arona",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/arona/kj/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/arona/kj/",
+    "https://www.hackerott.de/fileadmin/media/user_upload/downloads/seat/arona-2020-preisliste.pdf"
    ],
    "status": "частично проверено",
    "note": "de: Seat Arona",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "Seat",
@@ -11399,12 +11581,16 @@
    "special": [],
    "sources": [
     "https://de.wikipedia.org/wiki/Seat_Ateca",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ateca/5fp/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ateca/5fp/",
+    "https://www.hackerott.de/fileadmin/media/user_upload/downloads/seat/ateca-2020-preisliste.pdf"
    ],
    "status": "частично проверено",
    "note": "de: Seat Ateca",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "Seat",
@@ -11422,12 +11608,16 @@
    "special": [],
    "sources": [
     "https://de.wikipedia.org/wiki/Seat_Ateca",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ateca/5fp/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ateca/5fp/",
+    "https://www.hackerott.de/fileadmin/media/user_upload/downloads/seat/ateca-2020-preisliste.pdf"
    ],
    "status": "частично проверено",
    "note": "de: Seat Ateca",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "Seat",
@@ -11448,12 +11638,16 @@
    "special": [],
    "sources": [
     "https://pl.wikipedia.org/wiki/Seat_Ibiza",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/kj/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/kj/",
+    "https://www.hackerott.de/fileadmin/media/user_upload/downloads/seat/ibiza-2020-preisliste.pdf"
    ],
    "status": "частично проверено",
    "note": "pl: Seat Ibiza",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "Seat",
@@ -11474,12 +11668,16 @@
    "special": [],
    "sources": [
     "https://pl.wikipedia.org/wiki/Seat_Ibiza",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/kj/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/kj/",
+    "https://www.hackerott.de/fileadmin/media/user_upload/downloads/seat/ibiza-2020-preisliste.pdf"
    ],
    "status": "частично проверено",
    "note": "pl: Seat Ibiza",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "Seat",
@@ -11504,12 +11702,16 @@
    "sources": [
     "https://pl.wikipedia.org/wiki/Seat_Leon",
     "https://de.wikipedia.org/wiki/Seat_Leon_IV",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/kl/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/kl/",
+    "https://www.hackerott.de/fileadmin/media/user_upload/downloads/seat/leon-2020-preisliste.pdf"
    ],
    "status": "проверено",
    "note": "pl: Seat Leon · de: Seat Leon IV",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "Seat",
@@ -14360,12 +14562,16 @@
    ],
    "sources": [
     "https://fr.wikipedia.org/wiki/Kia_Sportage",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/sportage/ql/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/sportage/ql/",
+    "https://www.konjunkturmotor.de/lima/5.0/kIA/pdfs/102-preisliste-10-2020.pdf"
    ],
    "status": "частично проверено",
    "note": "fr: Kia Sportage",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "Kia",
@@ -15042,13 +15248,16 @@
    "sport": [],
    "special": [],
    "sources": [
-    "https://fr.wikipedia.org/wiki/Volkswagen_ID.7",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/id7/1generation/"
+    "https://fr.wikipedia.org/wiki/Volkswagen_ID.7"
    ],
    "status": "частично проверено",
    "note": "fr: Volkswagen ID.7",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "источники спорят (ADAC называет другие)",
+   "adac": [
+    "Pro",
+    "Pro S"
+   ]
   },
   {
    "brand": "Volkswagen",
@@ -15180,12 +15389,16 @@
    ],
    "sources": [
     "https://fr.wikipedia.org/wiki/Volvo_C40",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/c40/1generation/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/c40/1generation/",
+    "https://kollinger-gruppe.de/tl_files/kollinger-gruppe/volvo/Preislisten_2023_05/Preisliste_Volvo_C40_Recharge_Pure_Electric_MY24_DE_Stand_24032023.pdf"
    ],
    "status": "частично проверено",
    "note": "fr: Volvo C40",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "Volvo",
@@ -16244,12 +16457,16 @@
    "sources": [
     "https://pl.wikipedia.org/wiki/Fiat_500X",
     "https://fr.wikipedia.org/wiki/Fiat_500X",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500x/334/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500x/334/",
+    "https://web.archive.org/web/20180107125443/http://cenniki.fiat.pl:80/download/fiat/cennik/500x/cennik-2018/500X_cennik_RP2018.pdf"
    ],
    "status": "проверено",
    "note": "pl: Fiat 500X · fr: Fiat 500X",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Fiat",
@@ -16285,12 +16502,16 @@
    "sources": [
     "https://pl.wikipedia.org/wiki/Fiat_500X",
     "https://fr.wikipedia.org/wiki/Fiat_500X",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500x/334/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500x/334/",
+    "https://web.archive.org/web/20190124061309/http://cenniki.fiat.pl/download/fiat/cennik/nowy-500x/cennik-2019/Nowy_500X_cennik_RP2019%20seria3.pdf"
    ],
    "status": "проверено",
    "note": "pl: Fiat 500X · fr: Fiat 500X",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Fiat",
@@ -18123,12 +18344,16 @@
    "sources": [
     "https://pl.wikipedia.org/wiki/Jeep_Compass",
     "https://fr.wikipedia.org/wiki/Jeep_Compass",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/compass/mx/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/compass/mx/",
+    "https://web.archive.org/web/20190916142135/http://cenniki.jeep.pl/jeep/download/jeep/cennik/compass/cennik-my2018/Compass_cennik%20RP_2018%2025.01.2019.pdf"
    ],
    "status": "проверено",
    "note": "pl: Jeep Compass · fr: Jeep Compass",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Jeep",
@@ -18157,12 +18382,16 @@
    "sources": [
     "https://pl.wikipedia.org/wiki/Jeep_Compass",
     "https://fr.wikipedia.org/wiki/Jeep_Compass",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/compass/mx-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/compass/mx-facelift/",
+    "https://web.archive.org/web/20211021055329/https://cenniki.jeep.pl/jeep/download/jeep/cennik/compass/cennik-4xe/compass-cennik.pdf"
    ],
    "status": "проверено",
    "note": "pl: Jeep Compass · fr: Jeep Compass",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Jeep",
@@ -19310,12 +19539,16 @@
    "sources": [
     "https://pl.wikipedia.org/wiki/Lexus_NX",
     "https://fr.wikipedia.org/wiki/Lexus_NX_II",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/nx/az1-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/nx/az1-facelift/",
+    "https://web.archive.org/web/20240630083242/https://www.lexus.de/content/dam/lexus/nmsc/germany/lexus-besitzer/broschueren-herunterladen/aktuelle-preislisten-2024/Preisliste_NX.pdf"
    ],
    "status": "частично проверено",
    "note": "pl: Lexus NX · fr: Lexus NX II",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "Lexus",
@@ -19338,12 +19571,16 @@
    "sources": [
     "https://pl.wikipedia.org/wiki/Lexus_NX",
     "https://fr.wikipedia.org/wiki/Lexus_NX_II",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/nx/az2/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/nx/az2/",
+    "https://web.archive.org/web/20240630083242/https://www.lexus.de/content/dam/lexus/nmsc/germany/lexus-besitzer/broschueren-herunterladen/aktuelle-preislisten-2024/Preisliste_NX.pdf"
    ],
    "status": "частично проверено",
    "note": "pl: Lexus NX · fr: Lexus NX II",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "Lexus",
@@ -21006,12 +21243,16 @@
    "sources": [
     "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/tourneo-custom/2generation/",
     "https://autokatalog.pl/ford/tourneo-custom/ii-v710/dane-techniczne",
-    "https://www.autobild.de/artikel/ford-tourneo-custom-active-test-18432923.html"
+    "https://www.autobild.de/artikel/ford-tourneo-custom-active-test-18432923.html",
+    "https://web.archive.org/web/20250518165801/https://www.ford.co.uk/content/dam/guxeu/uk/documents/price-list/cars/PL-New_Tourneo_Custom_2025.pdf"
    ],
    "status": "проверено",
    "note": "DE (ADAC): Trend, Titanium (с 07/2023), Active, Sport, Titanium X (с 09/2023), MS-RT (с 01/2026). PL (autokatalog): Titanium, Titanium X, Active. Trail у Tourneo Custom не предлагается (это линия Transit Custom). Реальный старт V710 — 2023.",
    "origin": "commercial",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "UK"
+   ]
   },
   {
    "brand": "Ford",
@@ -23210,12 +23451,16 @@
    "sport": [],
    "special": [],
    "sources": [
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/alfa-romeo/giulia/952/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/alfa-romeo/giulia/952/",
+    "https://www.media.stellantis.com/uploads/it/2019/ALFA-ROMEO/Listini/190923_Alfa-Romeo_Giulia_Listino.pdf"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии)",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "IT"
+   ]
   },
   {
    "brand": "Alfa Romeo",
@@ -23345,12 +23590,16 @@
    "special": [],
    "sources": [
     "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/alfa-romeo/stelvio/949/",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/alfa-romeo/stelvio/949-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/alfa-romeo/stelvio/949-facelift/",
+    "https://www.media.stellantis.com/uploads/it/model-pricelist/210421_ar_stelviomy21_listino-60805b042538f.pdf"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии)",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "IT"
+   ]
   },
   {
    "brand": "Alfa Romeo",
@@ -23375,12 +23624,16 @@
     "First Edition"
    ],
    "sources": [
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/alfa-romeo/stelvio/949/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/alfa-romeo/stelvio/949/",
+    "https://www.media.stellantis.com/uploads/it/model-pricelist/210421_ar_stelviomy21_listino-60805b042538f.pdf"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии)",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "IT"
+   ]
   },
   {
    "brand": "Alfa Romeo",
@@ -23759,12 +24012,16 @@
     "S line black edition"
    ],
    "sources": [
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/audi/e-tron/ge/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/audi/e-tron/ge/",
+    "https://www.borgmann-krefeld.de/fileadmin/audi/audi-borgmann-krefeld-preisliste-e-tron.pdf"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии)",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "BAIC",
@@ -23801,12 +24058,16 @@
    "sport": [],
    "special": [],
    "sources": [
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/6er-reihe/f06-f12-f13-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/6er-reihe/f06-f12-f13-facelift/",
+    "https://www.praller.de/wp-content/uploads/2022/03/BMW-6er-Gran-Turismo-Katalog-Preisliste.pdf"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии)",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "BMW",
@@ -24202,12 +24463,16 @@
    "sport": [],
    "special": [],
    "sources": [
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/i4/i04-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/i4/i04-facelift/",
+    "https://newsroom.bmwgroup.com/global/download/4de9fc1d-56f7-41a6-92da-fbe04b4aefc2/20260724104439208-323.pdf"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии)",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "BMW",
@@ -24226,12 +24491,16 @@
    "special": [],
    "sources": [
     "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/i4/i04/",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/i4/i04-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/i4/i04-facelift/",
+    "https://newsroom.bmwgroup.com/global/download/4de9fc1d-56f7-41a6-92da-fbe04b4aefc2/20260724104439208-323.pdf"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии)",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "BMW",
@@ -25393,12 +25662,16 @@
    "sport": [],
    "special": [],
    "sources": [
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/citroen/c4-spacetourer/1generation/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/citroen/c4-spacetourer/1generation/",
+    "https://www.sueverkruep.de/citroen/wp-content/uploads/sites/6/2019/11/Preisliste_C4-Spacetourer_Grand-C4-Spacetourer.pdf"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии)",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "Citroen",
@@ -26897,12 +27170,16 @@
    ],
    "sources": [
     "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/santa-fe/4generation/",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/santa-fe/4generation-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/santa-fe/4generation-facelift/",
+    "https://www.essox.cz/uploads/Elektromobilita/kampan%202021/23-santa-fe-pe-novy.cleaned.pdf"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии)",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "CZ"
+   ]
   },
   {
    "brand": "Hyundai",
@@ -27382,12 +27659,16 @@
     "R-Sport Edition"
    ],
    "sources": [
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jaguar/f-pace/x761/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jaguar/f-pace/x761/",
+    "https://www.autofrey.at/wp-content/uploads/2017/01/F-PACE-Preisliste_09-2018.pdf"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии)",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "AT"
+   ]
   },
   {
    "brand": "Jaguar",
@@ -29674,12 +29955,16 @@
     "Edition"
    ],
    "sources": [
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/eqc/293/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/eqc/293/",
+    "https://www.kunzmann.de/tiny/Marken/Mercedes_Benz/EQC/20210708_Mercedes-Benz-Preisliste-EQC-N293.pdf"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии)",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "Mercedes-Benz",
@@ -29799,12 +30084,16 @@
    ],
    "sources": [
     "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/gla/247-facelift/",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/gla/244-248/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/gla/244-248/",
+    "https://media.mbpassion.de/preisliste/mbpassion.de-mercedes-benz-verzichtet-vollstaendig-auf-preislisten-mercedes-benz-preisliste-gla-suv-h247-1.pdf"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии)",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "Mercedes-Benz",
@@ -29831,12 +30120,16 @@
    ],
    "sources": [
     "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/gla/247/",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/gla/247-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/gla/247-facelift/",
+    "https://www.kunzmann.de/tiny/Marken/Mercedes_Benz/GLA/20210505_Mercedes-Benz-Preisliste-GLA-SUV-H247%20%281%29.pdf"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии)",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "Mercedes-Benz",
@@ -29951,12 +30244,16 @@
    ],
    "sources": [
     "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/glb/247/",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/glb/247-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/glb/247-facelift/",
+    "https://www.kunzmann.de/tiny/Marken/Mercedes_Benz/GLB/Preisliste-Mercedes-Benz-GLB-Kunzmann.pdf"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии)",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "Mercedes-Benz",
@@ -30045,12 +30342,16 @@
    ],
    "special": [],
    "sources": [
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/gls/167/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/gls/167/",
+    "https://www.kunzmann.de/tiny/Marken/Mercedes_Benz/GLS/20210701_Mercedes-Benz-Preisliste-GLS-X167.pdf"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии)",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "Mercedes-Benz",
@@ -33123,12 +33424,16 @@
    "special": [],
    "sources": [
     "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/bz4x/eam1/",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/bz4x/eam1-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/bz4x/eam1-facelift/",
+    "https://web.archive.org/web/20240629144701/https://localform.toyota.at/pdf/pricelist/2023/WEB_PL_bZ4X_01012023.pdf"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии)",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "AT"
+   ]
   },
   {
    "brand": "VinFast",
@@ -33613,12 +33918,16 @@
     "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/2er-reihe/g42-g87-facelift/",
     "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/2er-reihe-active-gran-tourer/f45-f46-facelift/",
     "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/2er-reihe-active-gran-tourer/u06/",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/2er-reihe-gran-coupe/f44/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/2er-reihe-gran-coupe/f44/",
+    "https://cdn.mportal.de/CDN/pdf/F44-07-2022.PDF"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии); другие источники это поколение не перечисляют",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "BMW",
@@ -33880,12 +34189,16 @@
    "special": [],
    "sources": [
     "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500/312-facelift/",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500/f1a/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500/f1a/",
+    "https://www.lautomobile.aci.it//app/uploads/2025/08/Fiat-500e-nuova-2-2.pdf"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии); другие источники это поколение не перечисляют",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "IT"
+   ]
   },
   {
    "brand": "Fiat",
@@ -35092,12 +35405,16 @@
    ],
    "sources": [
     "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/b-klasse/246-242-facelift/",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/b-klasse/247/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/b-klasse/247/",
+    "https://www.kunzmann.de/tiny/Marken/Mercedes_Benz/B_Klasse/Preisliste-Mercedes-Benz-B-Klasse-W247-0505.pdf"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии); другие источники это поколение не перечисляют",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "Mercedes-Benz",
@@ -35816,12 +36133,16 @@
    "sources": [
     "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/astra/k-facelift/",
     "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/astra/l/",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/astra/l-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/astra/l-facelift/",
+    "https://www.fiches-auto.fr/catalogues-pdf-officiels/704-Astra-07_10_2022-Tarifs_Nouvelle_Astra_MY23.pdf"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии); другие источники это поколение не перечисляют",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "FR"
+   ]
   },
   {
    "brand": "Opel",

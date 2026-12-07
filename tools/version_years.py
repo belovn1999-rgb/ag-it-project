@@ -50,9 +50,13 @@ def _register_years(rows):
 
 def apply(rows):
     registered = _register_years(rows)
+    # 2026-12-07: the first edition of the UK (VCA) and French (ADEME) registers listing the engine.
+    firsts = {name: register_check.register_first_years(file, rows)
+              for name, file in (("VCA", "vca-vehicles.json"), ("ADEME", "ademe-vehicles.json"))}
     counts = collections.Counter()
     for row in rows:
         adac = row.pop("_adac_first", None) or 0
+        others = row.pop("_other_first", None) or []
         gen_from, gen_to = autocentrum.our_years(str(row["Годы (проверено)"] or row["Годы (источник)"]))
         if not gen_from:
             row["Годы версии"], row["Годы версии: откуда"], row["Подтверждение: годы версии"] = "", "", "нет"
@@ -73,6 +77,20 @@ def apply(rows):
         elif adac and adac == start and start_from != "годы поколения":
             start_from += " + ADAC"
         known = {"год версии": own, "ADAC": adac, "EEA": eea if start >= FIRST_REGISTER_YEAR + 1 else 0}
+        # 2026-12-07 (plan «основные марки ≥ 90–95 %»): the same engine's first year in the other database
+        # (autocentrum «Produkowany od», ultimatespecs) — its earliest within the generation, a voice of its own.
+        other = {}
+        for name, year in others:
+            if gen_from - 1 <= year <= end_cap and (name not in other or year < other[name]):
+                other[name] = year
+        known.update(other)
+        # A register's first edition: a voice for the start where it lists the engine's own power; matched by cm³
+        # alone (VCA before 2019) only for a start of its own later than the generation's (another power of the size
+        # could be the one listed at the generation start).
+        for name, found in firsts.items():
+            year, with_kw = found.get(id(row), (0, False))
+            if year and (with_kw or start > gen_from):
+                known[name] = year
         end, end_from = gen_to, "годы поколения"
         if seen:
             last = seen[-1]
@@ -86,7 +104,10 @@ def apply(rows):
         # Stage 38 (plan of stages 33–40, owner 2026-11-13): the engine from the generation's first year by two of
         # the version's own source, ADAC and the EU register (the register sees only 2012+ starts) — the whole span
         # is confirmed. The own year equal to the generation start was no evidence before: it is one.
-        whole = [name for name, y in (("год версии", own), ("ADAC", adac), ("EEA", eea if gen_from >= FIRST_REGISTER_YEAR + 2 else 0))
+        whole = [name for name, y in (("год версии", own), ("ADAC", adac), ("EEA", eea if gen_from >= FIRST_REGISTER_YEAR + 2 else 0),
+                                      *other.items(),
+                                      *[(name, found[id(row)][0]) for name, found in firsts.items()
+                                        if id(row) in found and found[id(row)][1]])
                  if y and abs(y - gen_from) <= 1]
         if start_from == "годы поколения" and len(whole) >= 2:
             status = "подтверждено: весь срок поколения (" + " + ".join(whole) + ")"

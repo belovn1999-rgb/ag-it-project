@@ -44,7 +44,7 @@
 | Mercedes-Benz | Sprinter | Sprinter III | 2006–2016 | 2/3/6/9 | adac + autocentrum | Sprinter Furgon 2.1 216 CDI, Sprinter Furgon 2.1 316 CDI, Sprinter Furgon 2.1 516 CDI, Sprinter Furgon 2.1 516 CDI … |
 | Mercedes-Benz | V | W447 | 2014–2024 | 6/8 | adac + autocentrum |  |
 | Mercedes-Benz | Viano | Viano | 2004–2010 | 6/8 | adac + autocentrum |  |
-| Mercedes-Benz | Vito | W447 | 2014–2024 | 2/6/8/9 | adac + autocentrum |  |
+| Mercedes-Benz | Vito | W447 | 2014–2024 | 2/3/6/8/9 | adac + autocentrum |  |
 | Mitsubishi | Grandis | Grandis I | 2003–2005 | 6/7 | adac + autocentrum |  |
 | Mitsubishi | Outlander | Outlander III | 2012–2020 | 5/7 | adac + autocentrum |  |
 | NIO | EL8 | EL8 | 2024–2024 | 6 | adac + ultimatespecs |  |
@@ -59,7 +59,7 @@
 | Peugeot | Traveller | Traveller | 2016–2020 | 5/6/8/9 | adac + autocentrum |  |
 | Renault | Espace | Espace IV | 2002–2012 | 6/7 | adac + autocentrum |  |
 | Renault | Kangoo | Kangoo II | 2011–2019 | 4/5/7 | adac + autocentrum |  |
-| Renault | Master | Master IV | 2010–2016 | 3/6/7/8 | adac + autocentrum | Master Pojedyncza kabina podwozie 2.3 dCi, Master Pojedyncza kabina podwozie 2.3 dCi, Master Van 2.3 Kastenwagen L3H2 3,3t Blue dCi 130 (Heckantrieb) |
+| Renault | Master | Master IV | 2010–2019 | 3/6/7/8 | adac + autocentrum | Master Furgon tylny napęd 2.3 dCi, Master Furgon tylny napęd 2.3 dCi, Master Pojedyncza kabina podwozie 2.3 dCi, Master Pojedyncza kabina podwozie 2.3 dCi … |
 | Renault | Scenic | Scénic III | 2009–2015 | 5/7 | adac + ultimatespecs |  |
 | Renault | Trafic | Trafic III | 2013–2023 | 3/6/8/9 | adac + ultimatespecs | Traffic Combi 2.0 Blue dCi 110, Traffic Combi 2.0 Blue dCi 150, Traffic Combi 2.0 Blue dCi 150 EDC, Traffic Combi 2.0 Blue dCi 170 EDC … |
 | Seat | Alhambra | Alhambra II | 2010–2016 | 5/7 | adac + autocentrum |  |
@@ -67,7 +67,7 @@
 | Skoda | Kodiaq | Kodiaq I | 2016–2021 | 5/7 | adac + ultimatespecs |  |
 | Tesla | Model X | Model X | 2016–2021 | 5/7 | adac + autocentrum |  |
 | Toyota | Highlander | Highlander III | 2020–2020 | 7 | adac + autocentrum |  |
-| Toyota | Proace (Verso) | Proace II | 2017–2020 | 6/8 | adac + autocentrum | Proace Furgon Medium 2.0 D-4D, Proace Furgon Medium 2.0 D-4D, Proace Furgon Long 2.0 D-4D, Proace Furgon Long 2.0 D-4D |
+| Toyota | Proace (Verso) | Proace II | 2017–2025 | 6/7/8/9 | adac + autocentrum | Proace Furgon Medium 2.0 D-4D, Proace Furgon Medium 2.0 D-4D, Proace Furgon Long 2.0 D-4D, Proace Furgon Long 2.0 D-4D |
 | VinFast | VF9 | VF 9 | 2022–2022 | 7 | adac + ultimatespecs |  |
 | Volkswagen | T6 | T7 Multivan | 2021–2024 | 6/7/8 | adac + autocentrum + ultimatespecs |  |
 | Volkswagen | T6 | T6 | 2015–2016 | 7/8 | adac + ultimatespecs | T6 Long 2.0 TDI 84HP |

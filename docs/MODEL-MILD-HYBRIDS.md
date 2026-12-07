@@ -11,7 +11,7 @@
 мягкий гибрид был опцией (Ford EcoBlue Hybrid, Hyundai/Kia CRDi 48V до 2020, Kia 1.0 T-GDi), — только по названию
 версии. «Hybrydowe» у autocentrum без правила и без названия ничего не решает.
 
-Итого: 1489 версий отмечены мягким гибридом (568 сочетаний модель · поколение · мотор); проверить: 0 сочетаний.
+Итого: 1491 версий отмечены мягким гибридом (569 сочетаний модель · поколение · мотор); проверить: 0 сочетаний.
 
 **Тот же мотор и без мягкого гибрида** (проверка «двойников» по таблицам моторов de.wikipedia, одна таблица,
 та же мощность, объём и коробка): если обе версии продавались в годы нашей версии — «бывает и без него»,
@@ -333,6 +333,7 @@ de.wikipedia (взято 2022); Volvo B5 вместо T5 — с 03/2020 (взя�
 | Kia | Sportage | Sportage IV | дизель | 1.6 | 115 | 2020 | 48V | механика | Sportage SUV 1.6 CRDI | подтверждено | производитель: de.motor1.com 14.02.2020 / 28.04.2020 · Википедия: motor1 2020 — Sportage: Diesel «ab dem neuen Modelljahr alle mit einem Mildhybridsystem auf 48-Volt-Basis»; Ceed — «ist ab sofort serienmäßig mit einem 48-Volt-Mildhybridsystem ausgestattet» |
 | Kia | Sportage | Sportage IV | дизель | 1.6 | 136 | 2020 | 48V | автомат, механика | Sportage SUV 1.6 CRDI | подтверждено | производитель: de.motor1.com 14.02.2020 / 28.04.2020 · Википедия: motor1 2020 — Sportage: Diesel «ab dem neuen Modelljahr alle mit einem Mildhybridsystem auf 48-Volt-Basis»; Ceed — «ist ab sofort serienmäßig mit einem 48-Volt-Mildhybridsystem ausgestattet» |
 | Kia | Sportage | Sportage IV | дизель | 2.0 | 185 | 2018 | 48V | автомат, механика | Sportage SUV 2.0 CRDI Mild hev 48V | подтверждено | autocentrum: в названии (2.0 CRDI Mild hev 48V 185KM 136kW (2018-2021)) · производитель: Kia media 2018-2020 · Википедия: de: Kia Sportage — «Im Februar 2020 entfielen alle Motorvarianten, die … keine Mild-Hybride waren»; Tabelle «1.6 CRDi 48V» |
+| Kia | Stonic | Stonic II | бензин | 1.0 | 115 | 2025 |  | автомат, механика | Stonic II 1.0 T-GDI | одна база, прямо в названии | ADAC: в названии (Kia Stonic 1.0 T-GDI 115 48V Spirit) |
 | Kia | Stonic | Stonic II | бензин | 1.0 | 100 | 2025 |  | автомат, механика | Stonic II 1.0 T-GDI | одна база, бывает и без него; бывает и без него | ADAC: в названии (Kia Stonic 1.0 T-GDI 120 48V-Mild-Hybrid Spirit) |
 | Kia | Stonic | Stonic I | бензин | 1.0 | 100 | 2020 |  | автомат, механика | Stonic Crossover 1.0 T-GDI | одна база, бывает и без него; бывает и без него | ADAC: в названии (Kia Stonic 1.0 T-GDI 120 48V-Mild-Hybrid Spirit) |
 | Kia | Stonic | Stonic I | бензин | 1.0 | 120 | 2017 | 48V | автомат, механика | Stonic Crossover 1.0 T-GDI MHEV | подтверждено | autocentrum: в названии (1.0 T-GDI MHEV 120KM 88kW (2020-2024)) · производитель: Kia Austria press 2020 · Википедия: Kia Austria 2020 — «Die Topmotorisierung 1.0 T-GDI 120 … verfügt jetzt serienmäßig über ein 48-Volt-Mildhybridsystem» |

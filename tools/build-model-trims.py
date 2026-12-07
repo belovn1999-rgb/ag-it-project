@@ -27,6 +27,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONFIRM_TWO = "два источника (+ ADAC)"
 CONFIRM_ONE = "один источник"
 CONFIRM_DISAGREE = "источники спорят (ADAC называет другие)"
+CONFIRM_LIST = "два источника (+ прайс-лист)"
+CONFIRM_THREE = "три источника (+ ADAC + прайс-лист)"
 
 
 def span(years):
@@ -66,7 +68,14 @@ def same_trim(ours, theirs):
         return False
     if a == b or a in tails(theirs) or b in tails(ours):
         return True
-    return len(a) >= 4 and len(b) >= 4 and (b.startswith(a) or a.startswith(b))
+    # Word-prefix: "S line" ~ "S line Sportpaket", "Style" ~ "Style-Paket" — not "Life" ~ "Lifestyle".
+    wa, wb = words(ours), words(theirs)
+    shorter, longer = (wa, wb) if len(wa) <= len(wb) else (wb, wa)
+    return len("".join(shorter)) >= 4 and longer[:len(shorter)] == shorter
+
+
+def words(text):
+    return [trim_key(w) for w in re.split(r"[\s/-]+", re.sub(r"\(.*?\)", "", text)) if trim_key(w)]
 
 
 def plw(title):
@@ -617,6 +626,31 @@ def main():
                     listed[key].append(a["years"])
         for r in adac_rows:
             r.setdefault("confirm", CONFIRM_ONE)
+    # Stage 39: the makers' price lists — those of the platform's VIN Check (tools/collect-trims-vin.py) and the
+    # Polish ones (tools/collect-trims-pricelists.py). A list of the same model and years that names one of the
+    # row's lines (a column «Style · FR», a package «S line Sportpaket») is one more independent source.
+    lists = collections.defaultdict(list)
+    for name in ("model-trims-vin.json", "model-trims-pricelists.json"):
+        path = os.path.join(ROOT, "data", name)
+        if os.path.exists(path):
+            with open(path, encoding="utf8") as handle:
+                for item in json.load(handle)["rows"]:
+                    lists[(item["brand"], item["model"])].append(item)
+    for r in rows + wiki_rows + commercial_rows + adac_rows:
+        ours = r["trims"] + r["sport"]
+        hits = [item for item in lists.get((r["brand"], r["model"]), [])
+                if overlap(r["years"], f"{(item.get('from') or '')[:4]}–{(item.get('to') or '')[:4] or 'н. в.'}")
+                and any(same_trim(t, n) for t in ours for n in item.get("columns", []) + item.get("packages", []))]
+        if not hits:
+            continue
+        r["pricelist"] = sorted({item.get("market") or "?" for item in hits})
+        for item in hits[:1]:
+            if item.get("source") and item["source"] not in r["sources"]:
+                r["sources"] = r["sources"] + [item["source"]]
+        if r.get("confirm") in (None, CONFIRM_ONE, CONFIRM_DISAGREE):  # the maker's list settles a dispute with ADAC
+            r["confirm"] = CONFIRM_LIST
+        elif r["confirm"] == CONFIRM_TWO:
+            r["confirm"] = CONFIRM_THREE
     rows += wiki_rows + commercial_rows + adac_rows
     with open(os.path.join(ROOT, "data", "model-trims.json"), "w", encoding="utf8") as handle:
         json.dump({"generatedAt": today, "market": "EU (PL/DE)", "rows": rows}, handle, ensure_ascii=False, indent=1)

@@ -3,6 +3,7 @@
 EEA (data/eea-registrations.json, tools/eea_import.py): the engine — a car of our model with our fuel, cm³ within
 30 and kW within 2 registered new in the EU in the version's years (to a year after). It also says the version
 was sold in Europe.
+ADEME (data/ademe-vehicles.json, tools/ademe_import.py, 2026-12-07): France's register — the gearbox and all-wheel drive.
 EPA (data/epa-vehicles.json, tools/epa_import.py): the gearbox and the drive — the US versions of our model with
 our litres and fuel in the version's years: which gearboxes (manual / automatic) and drives they have.
 """
@@ -97,6 +98,54 @@ def epa_options(rows):
     return options
 
 
+def ademe_options(rows):
+    return _register_options("ademe-vehicles.json", rows)
+
+
+def vca_options(rows):
+    """The same from the UK's VCA (data/vca-vehicles.json, tools/vca_import.py; editions before 2019 give no kW — those
+    lines match by cm³ alone)."""
+    return _register_options("vca-vehicles.json", rows)
+
+
+def _register_options(name, rows):
+    """{id(row): (gearbox codes, drive codes)} of the French register (data/ademe-vehicles.json, tools/ademe_import.py):
+    the versions of our model with our fuel and kW (± 2), litres of the description or cm³ like ours, on sale in the
+    row's years (to a year after). Drives: «4» — the description names all-wheel drive, «2» — it does not; «2» only
+    for models whose French descriptions name all-wheel drive somewhere (CX-7 2.2 MZR-CD: all-wheel only, never
+    named — no «2» for it)."""
+    by_model = collections.defaultdict(list)
+    for make, model, year, kw, litres, cm3, fuel, boxes, drives in _load(name).get("rows", []):
+        by_model[(make, model)].append((year, kw, litres, cm3, fuel, boxes, drives))
+    options = {}
+    for row in rows:
+        lines = by_model.get((row["Марка"], row["Модель"]))
+        fuels = EEA_FUEL.get(row["Топливо"])
+        kw = _int(row["Мощность, кВт"])
+        if not lines or not fuels or not kw:
+            continue
+        cm3 = _int(row["Объём, см³"])
+        start, end = _span(row)
+        if not start:
+            continue
+        boxes, drives = set(), set()
+        for year, their_kw, litres, their_cm3, fuel, their_boxes, their_drives in lines:
+            if fuel not in fuels or not start <= year <= end + 1:
+                continue
+            if their_kw and abs(their_kw - kw) > 2 or not their_kw and not (cm3 and their_cm3):
+                continue
+            if fuel != "ev" and cm3 and ((litres and abs(litres - round(cm3 / 1000, 1)) > 0.05) or
+                                         (their_cm3 and abs(their_cm3 - cm3) > 30)):
+                continue
+            boxes |= set(their_boxes)
+            drives |= set(their_drives)
+        if not any("4" in their_drives for *_, their_drives in lines):
+            drives.discard("2")
+        if boxes or drives:
+            options[id(row)] = (boxes, drives)
+    return options
+
+
 def eea_mild(rows):
     """{id(row): (countries plain, countries hybrid)} — petrol / diesel rows from 2016: how the EU register files
     the same engine (fuel mode M — plain, H — hybrid, mild hybrids included)."""
@@ -120,4 +169,46 @@ def eea_mild(rows):
                 hybrid = max(hybrid, countries)
         if plain or hybrid:
             out[id(row)] = (plain, hybrid)
+    return out
+
+# The first edition each register has (tools/vca_import.py, tools/ademe_import.py): an engine first seen in a later
+# edition started then (± a year: the UK lists in May–August); ADEME has no editions 2016–2025 — its first year says
+# something only up to 2015.
+REGISTER_FIRST_USEFUL = {"vca-vehicles.json": (2002, 2025), "ademe-vehicles.json": (2011, 2015)}
+
+
+def register_first_years(name, rows):
+    """{id(row): (first year, with kW)} — the first edition of the register where the row's engine appears (model,
+    fuel family, kW ± 2 where the edition gives kW, else cm³ alone), within the row's generation. «with kW» False: the
+    match was by cm³ alone (VCA before 2019) — another power of the same size may be the one listed."""
+    by_model = collections.defaultdict(list)
+    for make, model, year, kw, litres, cm3, fuel, boxes, drives in _load(name).get("rows", []):
+        by_model[(make, model)].append((year, kw, litres, cm3, fuel))
+    low, high = REGISTER_FIRST_USEFUL[name]
+    out = {}
+    for row in rows:
+        lines = by_model.get((row["Марка"], row["Модель"]))
+        fuels = EEA_FUEL.get(row["Топливо"])
+        kw = _int(row["Мощность, кВт"])
+        if not lines or not fuels or not kw:
+            continue
+        cm3 = _int(row["Объём, см³"])
+        years = str(row["Годы (проверено)"] or row["Годы (источник)"])
+        gen_from, gen_to = autocentrum.our_years(years)
+        if not gen_from:
+            continue
+        found = []
+        for year, their_kw, litres, their_cm3, fuel in lines:
+            if fuel not in fuels or not gen_from - 1 <= year <= (gen_to or 2026) + 1:
+                continue
+            if their_kw and abs(their_kw - kw) > 2 or not their_kw and not (cm3 and their_cm3):
+                continue
+            if fuel != "ev" and cm3 and ((litres and abs(litres - round(cm3 / 1000, 1)) > 0.05) or
+                                         (their_cm3 and abs(their_cm3 - cm3) > 30)):
+                continue
+            found.append((year, bool(their_kw)))
+        if found:
+            first = min(year for year, _ in found)
+            if low <= first <= high:
+                out[id(row)] = (first, any(with_kw for year, with_kw in found if year == first))
     return out

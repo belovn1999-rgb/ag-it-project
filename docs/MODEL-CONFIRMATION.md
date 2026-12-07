@@ -6,11 +6,11 @@
 
 | Поле | Подтверждено | Одна база | Правило | Вывод | Нет |
 |---|---:|---:|---:|---:|---:|
-| мотор | 24859 (94 %) | 1602 (6 %) | 0 (0 %) | 0 (0 %) | 0 (0 %) |
+| мотор | 24864 (94 %) | 1597 (6 %) | 0 (0 %) | 0 (0 %) | 0 (0 %) |
 | годы | 24647 (93 %) | 1729 (7 %) | 0 (0 %) | 0 (0 %) | 0 (0 %) |
 | фаза | 19962 (75 %) | 5489 (21 %) | 0 (0 %) | 28 (0 %) | 1070 (4 %) |
-| коробка | 22370 (84 %) | 3837 (14 %) | 52 (0 %) | 26 (0 %) | 259 (1 %) |
-| привод | 21426 (81 %) | 4169 (16 %) | 0 (0 %) | 209 (1 %) | 648 (2 %) |
+| коробка | 23596 (89 %) | 2615 (10 %) | 48 (0 %) | 26 (0 %) | 259 (1 %) |
+| привод | 22167 (83 %) | 3461 (13 %) | 0 (0 %) | 176 (1 %) | 648 (2 %) |
 
 **Фаза (дорест / рест)** подробно — источники года рестайлинга или «без рестайлинга»:
 
@@ -41,7 +41,7 @@
 
 ## Каталог ADAC (этап 17)
 
-Версий, у которых в ADAC (рынок Германии, данные производителя) нашлась та же версия — тот же вид топлива, мощность ± 3 л. с., объём ± 0,1 л, в продаже в те же годы: **18685 (70 %)**; пара — в колонке «ADAC: версия» (`data/model-engines.csv`). Страницы поколений — `data/adac-versions.json` (`tools/collect-adac-versions.py`).
+Версий, у которых в ADAC (рынок Германии, данные производителя) нашлась та же версия — тот же вид топлива, мощность ± 3 л. с., объём ± 0,1 л, в продаже в те же годы: **19114 (72 %)**; пара — в колонке «ADAC: версия» (`data/model-engines.csv`). Страницы поколений — `data/adac-versions.json` (`tools/collect-adac-versions.py`).
 
 ## Нет в Польше и Германии (этап 20)
 
@@ -122,7 +122,7 @@
 
 ## ADAC говорит другое (проверить)
 
-Коробка или привод версии не подтверждены вторым источником, а все прочитанные версии ADAC с тем же мотором (страницы версий, `data/adac-details.json`) называют другое: **417 (2 %)** версий, колонка «ADAC: другое». Наше значение называет один источник — это бывает его ошибка, разница рынков (ADAC — Германия) или версия, которой ADAC не перечисляет; сами не меняются.
+Коробка или привод версии не подтверждены вторым источником, а все прочитанные версии ADAC с тем же мотором (страницы версий, `data/adac-details.json`) называют другое: **393 (1 %)** версий, колонка «ADAC: другое». Наше значение называет один источник — это бывает его ошибка, разница рынков (ADAC — Германия) или версия, которой ADAC не перечисляет; сами не меняются.
 
 | Марка · модель · поколение | Что | У нас | У ADAC | Версий ADAC | Наших версий | Откуда наше | Например |
 |---|---|---|---|---:|---:|---|---|
@@ -130,65 +130,67 @@
 | Mercedes-Benz Klasa V W447 | коробка | механика | автомат | 53 | 1 | одна база: autocentrum | Klasa V Ekstra Długi 250 BlueTEC |
 | Volkswagen Polo Polo V | привод | полный | передний | 48 | 14 | одна база: autocentrum | Polo Hatchback 3d 1.2 TSI |
 | Mercedes-Benz Sprinter Sprinter III | привод | полный | задний | 30 | 13 | одна база: autocentrum | Sprinter Furgon 2.1 316 CDI |
+| Skoda Fabia Fabia II | привод | полный | передний | 24 | 2 | одна база: ultimatespecs | Fabia Combi Scout 1.2 TSI 105HP |
 | Opel Movano Movano III | привод | задний | передний | 24 | 2 | одна база: autocentrum | Movano Furgon L3H2 RWD SRW-DRW 2.3 CDTI |
 | Ssangyong Rexton Rexton IV | привод | передний | полный / задний | 24 | 2 | одна база: autocentrum | Rexton SUV 2.2 Diesel |
 | Skoda Yeti Yeti | привод | полный | передний | 24 | 1 | одна база: autocentrum | Yeti Outdoor 1.4 TSI |
 | Opel Astra Astra K | коробка | автомат | механика | 24 | 1 | одна база: autocentrum | Astra Hatchback 5d 1.4 Turbo |
+| Skoda Octavia Octavia II | привод | полный | передний | 23 | 16 | одна база: autocentrum | Octavia Kombi 1.8 TSI |
 | Ford Fiesta Mk7 | коробка | автомат | механика | 23 | 2 | одна база: autocentrum | Fiesta Hatchback 5d 1.0 EcoBoost |
 | Volvo V40 V40 II | привод | полный | передний | 22 | 32 | одна база: ultimatespecs | V40 Cross Country D3 Kinetic |
 | Volvo V60 V60 I | привод | полный | передний | 20 | 4 | одна база: autocentrum | V60 Cross Country 2.0 T5 |
+| Opel Mokka Mokka I | коробка | автомат | механика | 20 | 1 | одна база: autocentrum | Mokka X 1.6 CDTI Ecotec |
 | Renault Twingo Twingo III | привод | передний | задний | 19 | 4 | одна база: autocentrum | Twingo GT 0.9 tce |
 | Toyota Yaris XP21 | привод | полный | передний | 19 | 3 | одна база: autocentrum | Yaris Cross 1.5 Hybrid Dynamic Force |
+| Renault Clio Clio III | коробка | автомат | механика | 18 | 2 | одна база: ultimatespecs | Clio  1.5 dCi 85HP Exception eco2 Automa |
 | Volkswagen Sharan Sharan I | коробка | автомат | механика | 18 | 1 | одна база: autocentrum | Sharan I 2.0 i |
 | Skoda Rapid Rapid II | коробка | механика | автомат | 16 | 3 | одна база: autocentrum | Rapid Spaceback 1.4 TSI |
+| Mercedes-Benz Klasa C W204 | привод | полный | задний | 16 | 3 | одна база: autocentrum | Klasa C Coupe 250 BlueEFFICIENCY |
 | Subaru Legacy Legacy V | коробка | автомат | автомат | 15 | 2 | ручная проверка | Legacy Sedan 2.5 i |
+| Ford C-Max Mk2 | коробка | автомат | механика | 15 | 1 | одна база: autocentrum | C-Max Minivan 1.6 TDCi |
+| Toyota Auris E15 | коробка | автомат | механика | 15 | 1 | одна база: autocentrum | Auris Hatchback 2.0 D-4D |
 | Skoda Octavia Octavia III | привод | полный | передний | 14 | 4 | одна база: autocentrum | Octavia Liftback 1.6 TDI |
 | Ford Focus Mk2 | коробка | автомат | механика | 14 | 2 | одна база: ultimatespecs | Focus 1.6 TDCi 109HP CVT Ghia Sedan |
 | Seat Alhambra Alhambra II | привод | полный | передний | 14 | 1 | одна база: autocentrum | Alhambra Van 2.0 TDI |
-| Ford Kuga Mk3 | коробка | механика | автомат | 14 | 1 | одна база: autocentrum | Kuga SUV 2.0 EcoBlue |
-| Smart ForTwo ForTwo II | коробка | механика | автомат | 13 | 10 | одна база: autocentrum | ForTwo Cabrio 1.0 |
 | Skoda Roomster Roomster | коробка | автомат | механика | 13 | 1 | одна база: autocentrum | Roomster Mikrovan 1.6 TDI CR DPF |
 | Toyota RAV 4 XA40 | привод | передний | полный | 13 | 1 | одна база: autocentrum | RAV 4 MPV 2.0 Valvematic |
 | Suzuki Vitara Vitara III | коробка | механика | автомат | 12 | 4 | одна база: autocentrum | Vitara SUV 2024 1.5 Strong Hybrid |
 | Audi A4 B8 | привод | передний | полный | 12 | 1 | одна база: autocentrum | A4 Limousine 3.0 TDI |
-| Skoda Octavia Octavia II | привод | полный | передний | 11 | 13 | одна база: autocentrum | Octavia Kombi 1.8 TSI |
 | Volvo XC40 XC40 I | привод | полный | передний | 11 | 10 | одна база: ultimatespecs | XC40 T2 |
-| Renault Clio Clio IV | коробка | механика | автомат | 11 | 3 | одна база: autocentrum | Clio TCe 120 |
-| Mercedes-Benz Klasa C W204 | привод | полный | задний | 11 | 3 | одна база: autocentrum | Klasa C Coupe 250 BlueEFFICIENCY |
+| Renault Megane Mégane III | коробка | автомат | механика | 11 | 6 | одна база: autocentrum | Megane Hatchback 1.6 16v |
+| Smart ForTwo ForTwo II | коробка | механика | автомат | 11 | 2 | одна база: autocentrum | ForTwo Cabrio 1.0 mhd |
 | Opel Insignia Insignia II | привод | полный | передний | 11 | 1 | одна база: autocentrum | Insignia Country Tourer 1.5 Turbo |
-| Volkswagen Tiguan Tiguan I | коробка | автомат | механика | 11 | 1 | одна база: autocentrum | Tiguan SUV 1.4 TSI BlueMotion Technology |
+| Mercedes-Benz Klasa C W204 | коробка | механика | автомат | 11 | 1 | одна база: autocentrum | Klasa C Limuzyna 3.0 350 CDI BlueEFFICIE |
 | Volvo XC60 XC60 I | привод | передний | передний | 10 | 8 | ручная проверка | XC60 D3 Kinetic |
 | Nissan Qashqai Qashqai I | коробка | автомат | механика | 10 | 4 | одна база: autocentrum | Qashqai Crossover 1.6 |
 | Opel Combo Combo D | коробка | механика | автомат | 10 | 1 | одна база: autocentrum | Combo Tour 1.6 CDTI |
 | Fiat Punto Punto 2012 | коробка | автомат | механика | 10 | 1 | одна база: autocentrum | Punto Hatchback 5d 0.9 TwinAir 8v |
 | BMW X1 U11 | привод | полный | передний | 10 | 1 | одна база: autocentrum | X1 Crossover 2.0 20d |
+| Ford Mondeo Mk4 | коробка | автомат | механика | 10 | 1 | одна база: autocentrum | Mondeo Kombi 1.6 EcoBoost |
 | Mercedes-Benz CLA C118 | коробка | механика | автомат | 10 | 1 | одна база: autocentrum | CLA Coupe 2.0 200d |
-| Volkswagen Passat B7 | привод | полный | передний | 10 | 1 | одна база: autocentrum | Passat Alltrack 2.0 TSI |
 | Volvo S80 S80 II | коробка | автомат | механика | 9 | 1 | одна база: autocentrum | S80 Sedan 2.0 F |
 | Volvo V90 V90 II | привод | полный | передний | 9 | 1 | одна база: autocentrum | V90 Kombi 2.0 D3 |
-| Ford C-Max Mk2 | коробка | автомат | механика | 9 | 1 | одна база: autocentrum | C-Max Minivan 1.6 TDCi |
-| Toyota Auris E15 | коробка | автомат | механика | 9 | 1 | одна база: autocentrum | Auris Hatchback 2.0 D-4D |
 | Volvo XC60 XC60 I | коробка | механика | автомат | 9 | 1 | одна база: autocentrum | XC60 SUV 2.0 T5 DRIVE-E |
 | Ford Kuga Mk2 | коробка | автомат | механика | 8 | 5 | одна база: autocentrum | Kuga 2.0 TDCi 120HP 4x2 Titanium |
 | Renault Trafic Trafic III | коробка | автомат | механика | 8 | 3 | одна база: ultimatespecs | Trafic dCi 115 Black Edition LWB Quicksh |
-| Renault Clio Clio III | коробка | автомат | механика | 8 | 2 | одна база: ultimatespecs | Clio  1.5 dCi 85HP Exception eco2 Automa |
 | Alfa Romeo Giulia Giulia II | коробка | механика | автомат | 8 | 2 | одна база: autocentrum | Giulia Sedan 2.2 JtdM-2 |
 | BMW Seria 5 E60 | привод | полный | задний | 8 | 2 | одна база: autocentrum | Seria 5 Sedan 535i |
 | Opel Corsa Corsa D | коробка | автомат | механика | 8 | 1 | одна база: autocentrum | Corsa Hatchback 3d 1.7 CDTI ECOTEC |
-| Mercedes-Benz Klasa C W204 | коробка | механика | автомат | 8 | 1 | одна база: autocentrum | Klasa C Limuzyna 3.0 350 CDI BlueEFFICIE |
+| Ford Mondeo Mk5 | коробка | механика | автомат | 7 | 3 | одна база: autocentrum | Mondeo Sedan 2.0 EcoBlue |
 | Volkswagen Caddy Caddy III | коробка | автомат | механика | 7 | 2 | одна база: autocentrum | Caddy Kombi Maxi 2.0 TDI |
 | Seat Ibiza Ibiza IV | коробка | автомат | механика | 7 | 2 | одна база: autocentrum | Ibiza Hatchback 5d 1.0 MPI |
 | Mazda Mazda 2 Mazda 2 II | коробка | автомат | механика | 7 | 2 | одна база: autocentrum | Mazda 2 Hatchback 5d 1.3 MZR |
 | Audi A3 8V | привод | полный | передний | 7 | 2 | одна база: autocentrum | A3 Sportback 5d 1.6 TDI clean diesel |
-| Toyota RAV 4 XA50 | коробка | автомат | механика | 7 | 2 | одна база: autocentrum | RAV 4 SUV 2.0 Dual VVT-iE |
 | Volvo EX30 EX30 I | привод | задний | полный | 7 | 1 | одна база: autocentrum | EX30 I 69kWh Twin |
 | KGM Rexton Rexton IV | привод | передний | полный | 7 | 1 | одна база: autocentrum | Rexton SUV 2.2 diesel |
 | Genesis GV80 GV80 | привод | задний | полный | 7 | 1 | одна база: ultimatespecs | GV80 GV80 2.5 GV80 2.5T RWD |
 | Peugeot 2008 2008 I | коробка | автомат | механика | 7 | 1 | одна база: autocentrum | 2008 SUV 1.6 BlueHDi |
+| Toyota RAV 4 XA50 | коробка | автомат | механика | 7 | 1 | одна база: autocentrum | RAV 4 SUV 2.0 Dual VVT-iE |
 | Volvo S60 S60 II | привод | полный | передний | 7 | 1 | одна база: autocentrum | S60 Cross Country 2.0 T5 |
 | Seat Leon Leon III | привод | полный | передний | 6 | 5 | одна база: autocentrum | Leon X-Perience 1.8 TSI |
 | Skoda Superb Superb II | коробка | автомат | механика | 6 | 3 | одна база: autocentrum | Superb Sedan 1.6 TDI CR DPF |
 | Audi A4 B9 | коробка | механика | автомат | 6 | 2 | одна база: autocentrum | A4 Allroad 40 TDI quattro |
+| Renault Clio Clio III | коробка | механика | автомат | 6 | 2 | одна база: autocentrum | Clio  1.6 16v Luxe Privilege |
 | Skoda Yeti Yeti | коробка | автомат | механика | 6 | 2 | одна база: autocentrum | Yeti Minivan 1.8 TSI |
 | Seat Alhambra Alhambra I | коробка | автомат | механика | 6 | 2 | одна база: autocentrum | Alhambra Minivan 2.0 i |
 | Mercedes-Benz CLA C178 | привод | задний | полный / передний | 6 | 2 | одна база: autocentrum | CLA Saloon 1.5 200 Mild Hybrid |
@@ -202,11 +204,9 @@
 | Mercedes-Benz Klasa E W212 | коробка | механика | автомат | 6 | 1 | одна база: autocentrum | Klasa E Limuzyna 200 NGT BlueEFFICIENCY |
 | Volvo V40 V40 II | коробка | механика | автомат | 6 | 1 | одна база: autocentrum | V40 Hatchback 2.5 T5 |
 | Volvo XC60 XC60 I | привод | полный | передний | 6 | 1 | одна база: autocentrum | XC60 SUV 3.2 |
-| Peugeot Traveller Traveller | коробка | автомат | механика | 5 | 10 | одна база: autocentrum | Traveller Standard 1.6 BlueHDi |
 | Citroen SpaceTourer SpaceTourer | коробка | автомат | механика | 5 | 7 | одна база: autocentrum | SpaceTourer Van M 1.5 BlueHDi |
-| Renault Megane Mégane III | коробка | автомат | механика | 5 | 7 | одна база: autocentrum | Megane Hatchback 1.4 16v TCe |
 | Volkswagen Passat B6 | привод | передний | полный | 5 | 6 | подтверждено: EPA + autocentrum | Passat Advance 2.0 FSI 150HP Variant |
-| … ещё 102 | | | | | | | |
+| … ещё 99 | | | | | | | |
 
 ## Официальные реестры (этап 27)
 
@@ -214,35 +214,42 @@
 
 **EPA** — реестр США (fueleconomy.gov, все версии с 2000 года): коробка и привод (`data/epa-vehicles.json`, `tools/epa_import.py`). Подтверждает, только когда все версии США той модели, объёма, топлива и лет говорят одно и то же — наше; другое значение США ошибкой не считается (в США продают меньше вариантов: A3 1.8 TFSI там только автомат). Коробка: **3460 (13 %)**, привод: **2729 (10 %)** версий. На исправления по ADAC EPA не влияет.
 
+**ADEME** — реестр Франции (ADEME, выпуски 2010–2015 и нынешний рынок; Licence Ouverte / Etalab; `data/ademe-vehicles.json`, `tools/ademe_import.py`): коробка подтверждается, когда все версии реестра той модели, топлива, кВт ± 2 и объёма в годы версии называют одну коробку — нашу; полный привод — когда его называют все описания; передний — когда описания модели где-то называют полный, а у этого мотора — нигде, и ни одна версия поколения у нас не заднеприводная, и другие базы не знают у мотора полного. Коробка: **4774 (18 %)**, привод: **1982 (7 %)** версий.
+
+Коробка: у нас один источник, а все версии ADEME — другая (проверить): **141** версий; больше всего — Peugeot 508 508 I (автомат, 6); Peugeot 308 308 I (механика, 5); Ford Kuga Mk2 (автомат, 4); Volkswagen Passat B6 (механика, 4); Kia Rio Rio II (автомат, 4); Fiat Punto Punto Evo (автомат, 4); Renault Megane Mégane III (автомат, 4); Mercedes-Benz Vito W639 (механика, 3); Skoda Rapid Rapid II (механика, 3); Kia Ceed Ceed I (автомат, 3); Hyundai ix35 ix35 (автомат, 3); Seat Leon Leon III (автомат, 3).
+
+**VCA** — реестр Великобритании (VCA, выпуски 2000–2025; Open Government Licence; `data/vca-vehicles.json`, `tools/vca_import.py`; до 2019 года без мощности — мотор по см³): коробка подтверждается, когда все версии реестра той модели, топлива, кВт ± 2 и объёма в годы версии называют одну коробку — нашу; полный привод — когда его называют все описания; передний — когда описания модели где-то называют полный, а у этого мотора — нигде, и ни одна версия поколения у нас не заднеприводная, и другие базы не знают у мотора полного. Коробка: **6440 (24 %)**, привод: **3657 (14 %)** версий.
+
+Коробка: у нас один источник, а все версии VCA — другая (проверить): **159** версий; больше всего — Volkswagen T6 (Multivan, Transporter) T5 Transporter (механика, 6); Audi A6 C6 (механика, 4); Ford Focus Mk3 (механика, 4); Volkswagen Passat B6 (механика, 4); Toyota Proace Proace II (механика, 4); Suzuki Vitara Vitara III (механика, 4); Skoda Superb Superb II (автомат, 4); Volkswagen Passat B8 (механика, 4); Audi A3 8V (механика, 3); Volkswagen T6 (Multivan, Transporter) T5 Multivan (механика, 3); Mercedes-Benz Vito W639 (механика, 3); Skoda Rapid Rapid II (механика, 3).
+
 ### США говорят другое, а наше не подтверждено (проверить)
 
-Наше значение — один источник или вывод, а все версии США того же мотора — другое: **156** версий. Часто это разница рынков, но бывает и наша ошибка (Audi RS3 «передний» — RS3 всегда полный).
+Наше значение — один источник или вывод, а все версии США того же мотора — другое: **136** версий. Часто это разница рынков, но бывает и наша ошибка (Audi RS3 «передний» — RS3 всегда полный).
 
 | Марка · модель · поколение | Что | У нас | В США | Версий | Например |
 |---|---|---|---|---:|---|
 | Audi A3 8V | коробка | механика | автомат | 21 | A3 S3 2.0 TFSI 310HP Quattro |
-| Smart ForTwo ForTwo II | коробка | механика | автомат | 12 | ForTwo Cabrio 1.0 |
 | Audi A3 8V | привод | полный | передний | 9 | A3 Ambiente 1.8 TFSI Quattro Sportback |
 | BMW Seria 3 E90 | коробка | механика | автомат | 8 | E90 330d |
-| Audi Q5 8R | коробка | механика | автомат | 7 | Q5 2.0 TFSI 225HP Quattro Advance |
 | Jeep Commander Commander I | коробка | механика | автомат | 6 | Commander I 3.7 i V6 2WD |
 | Audi A6 C6 | коробка | механика | автомат | 4 | A6 3.2 FSI Quattro |
 | BMW X3 E83 | привод | задний | полный | 4 | E83 X3 2.5i |
 | Chevrolet Captiva Captiva II | привод | полный | передний | 4 | Captiva SUV 2.4 DOHC |
 | BMW Seria 3 F30 | коробка | механика | автомат | 3 | F34 318d GT |
 | Volvo XC90 XC90 I | коробка | механика | автомат | 3 | XC90 2.5T |
-| Volkswagen Passat B6 | коробка | механика | автомат | 3 | Passat R36 |
 | Jeep Grand Cherokee Grand Cherokee III | коробка | механика | автомат | 3 | Grand Cherokee III 3.7 i V6 4WD |
 | BMW Seria 5 F10 | коробка | механика | автомат | 3 | Seria 5 Touring M550d |
 | Audi A5 F5 | коробка | механика | автомат | 2 | A5 Coupe 35 TFSI |
 | BMW Seria 3 G20 | коробка | механика | автомат | 2 | G20 318i |
 | Mercedes-Benz Klasa S W222 | привод | задний | полный | 2 | S 63 AMG Coupe |
+| Volkswagen Passat B6 | коробка | механика | автомат | 2 | Passat R36 |
 | Mercedes-Benz AMG GT C190 | привод | полный | задний | 2 | AMG GT Coupe 4d 4.0 63 |
 | Jeep Cherokee Cherokee V | коробка | механика | автомат | 2 | Cherokee Terenowy 2.4 |
 | Mini Paceman Paceman | привод | передний | полный | 2 | Paceman Hatchback 3d 1.6 |
 | Alfa Romeo Giulia Giulia II | привод | полный | задний | 2 | Giulia Sedan 2023 2.9 GME Bi-Turbo |
 | Chevrolet Cruze Cruze | коробка | механика | автомат | 2 | Cruze Sedan 2.0 TD |
 | Subaru Impreza Impreza III | привод | передний | полный | 2 | Impreza Hatchback 2.0 i |
+| Smart ForTwo ForTwo II | коробка | механика | автомат | 2 | ForTwo Cabrio 1.0 mhd |
 | Genesis G90 G90 (RS4) | привод | задний | полный | 2 | G90 G90 SWB 3.5 G90 3.5T V6 e-S/C Automa |
 | Toyota Camry XV40 (вне ЕС) | коробка | механика | автомат | 2 | Camry VI 3.5 i V6 VVT-i |
 | Toyota Corolla E21 | привод | передний | полный | 2 | Corolla Sedan 1.6 Valvematic Dual VVT-i |
@@ -267,8 +274,6 @@
 | Porsche Panamera Panamera I | коробка | механика | автомат | 1 | Panamera Liftback 3.0 V6 |
 | Mitsubishi Outlander Outlander II | коробка | механика | автомат | 1 | Outlander II 3.0 i V6 24V XL |
 | Mitsubishi Galant Galant IX | коробка | механика | автомат | 1 | Galant IX 2.4 i 16V MIVEC |
-| Mini Countryman U25 | привод | передний | полный | 1 | Countryman SUV Electric Elektryczny 66.5 |
-| Dodge Journey Journey I | коробка | механика | автомат | 1 | Journey I 2.4 |
 | Dodge RAM RAM IV | привод | полный | задний | 1 | RAM IV 3.7 V6 |
 | Chevrolet Malibu Malibu VI | коробка | механика | автомат | 1 | Malibu VI 2.4 H |
 | Subaru Forester Forester III | коробка | механика | автомат | 1 | Forester III 2.0 |
@@ -280,6 +285,9 @@
 | BMW X3 F25 | коробка | механика | автомат | 1 | X3 SUV 2.0 28i |
 | Ford Fiesta Mk7 | коробка | автомат | механика | 1 | Fiesta Hatchback 5d 1.0 EcoBoost |
 | Mercedes-Benz Klasa C W204 | привод | полный | задний | 1 | Klasa C Coupe 250 BlueEFFICIENCY |
+| Toyota Corolla E21 | коробка | автомат | механика | 1 | Corolla Sedan 1.6 Valvematic Dual VVT-i |
+| Toyota RAV 4 XA30 | коробка | механика | автомат | 1 | RAV 4 MPV 2.4 i 16V VVT-i |
+| Volvo XC60 XC60 I | коробка | механика | автомат | 1 | XC60 SUV 2.0 T5 DRIVE-E |
 
 ### Мягкий гибрид по реестру ЕС (проверить)
 
@@ -381,8 +389,8 @@
 
 | Источник строки | Версий | Мотор подтверждён | Годы подтверждены |
 |---|---:|---:|---:|
-| autocentrum | 14268 | 13083 (92 %) | 12996 (91 %) |
-| ultimatespecs | 11141 | 10995 (99 %) | 10724 (96 %) |
+| autocentrum | 14268 | 13087 (92 %) | 12996 (91 %) |
+| ultimatespecs | 11141 | 10996 (99 %) | 10724 (96 %) |
 | adac | 1140 | 781 (69 %) | 927 (81 %) |
 
 ## По маркам
@@ -391,51 +399,51 @@
 
 | Марка | Моделей | Версий | Мотор | Годы | Фаза | Коробка | Привод |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| Volkswagen | 30 | 2575 | 97 % | 91 % | 71 % | 82 % | 77 % |
-| Mercedes-Benz | 40 | 2486 | 95 % | 89 % | 90 % | 89 % | 83 % |
-| BMW | 26 | 2309 | 97 % | 99 % | 88 % | 91 % | 92 % |
-| Audi | 19 | 2267 | 98 % | 100 % | 93 % | 92 % | 91 % |
-| Ford | 33 | 1748 | 94 % | 91 % | 79 % | 80 % | 76 % |
-| Renault | 29 | 1528 | 95 % | 97 % | 76 % | 81 % | 80 % |
-| Volvo | 22 | 1303 | 98 % | 100 % | 76 % | 93 % | 79 % |
-| Peugeot | 25 | 1302 | 97 % | 92 % | 83 % | 82 % | 84 % |
-| Opel | 21 | 1208 | 91 % | 99 % | 80 % | 84 % | 81 % |
-| Skoda | 16 | 1079 | 96 % | 98 % | 82 % | 87 % | 82 % |
-| Toyota | 34 | 786 | 88 % | 86 % | 64 % | 78 % | 75 % |
-| Fiat | 27 | 740 | 81 % | 89 % | 54 % | 67 % | 71 % |
-| Citroen | 29 | 662 | 96 % | 85 % | 62 % | 86 % | 86 % |
-| Kia | 26 | 570 | 95 % | 98 % | 72 % | 88 % | 81 % |
-| Hyundai | 28 | 544 | 92 % | 95 % | 77 % | 86 % | 82 % |
-| Seat | 10 | 535 | 97 % | 100 % | 77 % | 91 % | 86 % |
-| Nissan | 29 | 398 | 80 % | 83 % | 55 % | 77 % | 76 % |
-| Porsche | 7 | 396 | 95 % | 100 % | 71 % | 85 % | 73 % |
-| Mazda | 19 | 372 | 90 % | 94 % | 77 % | 89 % | 89 % |
-| Mini | 8 | 324 | 96 % | 97 % | 57 % | 95 % | 94 % |
-| Land Rover | 8 | 311 | 90 % | 98 % | 76 % | 73 % | 72 % |
-| Dacia | 8 | 268 | 95 % | 100 % | 91 % | 90 % | 91 % |
-| Jaguar | 8 | 198 | 92 % | 100 % | 58 % | 93 % | 84 % |
-| Alfa Romeo | 11 | 187 | 96 % | 98 % | 9 % | 74 % | 79 % |
-| Chevrolet | 18 | 181 | 72 % | 62 % | 50 % | 66 % | 71 % |
-| Honda | 18 | 181 | 83 % | 90 % | 37 % | 77 % | 72 % |
-| Mitsubishi | 11 | 175 | 86 % | 84 % | 50 % | 70 % | 73 % |
-| Jeep | 9 | 174 | 86 % | 91 % | 55 % | 75 % | 59 % |
-| Suzuki | 14 | 172 | 86 % | 87 % | 47 % | 53 % | 55 % |
+| Volkswagen | 30 | 2575 | 97 % | 91 % | 71 % | 85 % | 82 % |
+| Mercedes-Benz | 40 | 2486 | 95 % | 89 % | 90 % | 93 % | 86 % |
+| BMW | 26 | 2309 | 97 % | 99 % | 88 % | 92 % | 92 % |
+| Audi | 19 | 2267 | 98 % | 100 % | 93 % | 95 % | 94 % |
+| Ford | 33 | 1748 | 94 % | 91 % | 79 % | 90 % | 79 % |
+| Renault | 29 | 1528 | 96 % | 97 % | 76 % | 92 % | 86 % |
+| Volvo | 22 | 1303 | 98 % | 100 % | 76 % | 94 % | 81 % |
+| Peugeot | 25 | 1302 | 97 % | 92 % | 83 % | 89 % | 85 % |
+| Opel | 21 | 1208 | 91 % | 99 % | 80 % | 86 % | 82 % |
+| Skoda | 16 | 1079 | 96 % | 98 % | 82 % | 92 % | 91 % |
+| Toyota | 34 | 786 | 88 % | 86 % | 64 % | 83 % | 75 % |
+| Fiat | 27 | 740 | 81 % | 89 % | 54 % | 85 % | 78 % |
+| Citroen | 29 | 662 | 96 % | 85 % | 62 % | 91 % | 89 % |
+| Kia | 26 | 570 | 95 % | 98 % | 72 % | 90 % | 81 % |
+| Hyundai | 28 | 544 | 92 % | 95 % | 77 % | 86 % | 83 % |
+| Seat | 10 | 535 | 97 % | 100 % | 77 % | 93 % | 87 % |
+| Nissan | 29 | 398 | 80 % | 83 % | 55 % | 79 % | 77 % |
+| Porsche | 7 | 396 | 95 % | 100 % | 71 % | 89 % | 73 % |
+| Mazda | 19 | 372 | 90 % | 94 % | 77 % | 90 % | 90 % |
+| Mini | 8 | 324 | 96 % | 97 % | 57 % | 95 % | 96 % |
+| Land Rover | 8 | 311 | 90 % | 98 % | 76 % | 81 % | 72 % |
+| Dacia | 8 | 268 | 95 % | 100 % | 91 % | 94 % | 91 % |
+| Jaguar | 8 | 198 | 92 % | 100 % | 58 % | 97 % | 84 % |
+| Alfa Romeo | 11 | 187 | 96 % | 98 % | 9 % | 87 % | 91 % |
+| Chevrolet | 18 | 181 | 72 % | 62 % | 50 % | 73 % | 74 % |
+| Honda | 18 | 181 | 83 % | 90 % | 37 % | 82 % | 72 % |
+| Mitsubishi | 11 | 175 | 86 % | 84 % | 50 % | 71 % | 73 % |
+| Jeep | 9 | 174 | 86 % | 91 % | 55 % | 77 % | 59 % |
+| Suzuki | 14 | 172 | 86 % | 87 % | 47 % | 60 % | 66 % |
 | Ssangyong | 9 | 135 | 54 % | 66 % | 53 % | 53 % | 45 % |
 | Lexus | 14 | 133 | 78 % | 96 % | 39 % | 93 % | 75 % |
-| Subaru | 13 | 122 | 82 % | 95 % | 27 % | 55 % | 66 % |
-| KGM | 7 | 114 | 85 % | 53 % | 15 % | 23 % | 24 % |
+| Subaru | 13 | 122 | 82 % | 95 % | 27 % | 66 % | 80 % |
+| KGM | 7 | 114 | 85 % | 53 % | 15 % | 39 % | 36 % |
 | DS | 7 | 88 | 90 % | 100 % | 64 % | 86 % | 80 % |
 | Cupra | 7 | 78 | 91 % | 96 % | 96 % | 88 % | 84 % |
-| Smart | 5 | 77 | 98 % | 89 % | 75 % | 80 % | 42 % |
-| Chrysler | 7 | 75 | 41 % | 21 % | 18 % | 41 % | 42 % |
-| Genesis | 6 | 72 | 54 % | 26 % | 0 % | 91 % | 48 % |
+| Smart | 5 | 77 | 98 % | 89 % | 75 % | 93 % | 42 % |
+| Chrysler | 7 | 75 | 41 % | 21 % | 18 % | 44 % | 42 % |
+| Genesis | 6 | 72 | 54 % | 26 % | 0 % | 93 % | 50 % |
 | Infiniti | 12 | 70 | 80 % | 24 % | 21 % | 72 % | 45 % |
-| Dodge | 10 | 62 | 61 % | 14 % | 37 % | 69 % | 51 % |
-| Lancia | 6 | 55 | 89 % | 25 % | 14 % | 83 % | 74 % |
+| Dodge | 10 | 62 | 61 % | 14 % | 37 % | 82 % | 51 % |
+| Lancia | 6 | 55 | 89 % | 25 % | 14 % | 89 % | 74 % |
 | Cadillac | 9 | 49 | 67 % | 67 % | 51 % | 67 % | 63 % |
-| Maserati | 7 | 49 | 95 % | 73 % | 48 % | 65 % | 65 % |
+| Maserati | 7 | 49 | 95 % | 73 % | 48 % | 83 % | 65 % |
 | Tesla | 4 | 48 | 81 % | 100 % | 100 % | 100 % | 66 % |
-| MG | 11 | 39 | 61 % | 53 % | 33 % | 53 % | 41 % |
+| MG | 11 | 39 | 61 % | 53 % | 33 % | 58 % | 41 % |
 | Isuzu | 1 | 34 | 55 % | 20 % | 0 % | 29 % | 26 % |
 | Abarth | 2 | 30 | 100 % | 6 % | 6 % | 80 % | 86 % |
 | BYD | 11 | 28 | 89 % | 96 % | 60 % | 85 % | 60 % |

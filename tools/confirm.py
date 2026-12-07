@@ -135,7 +135,7 @@ def _same_years(a, b):
     return abs(a[0] - b[0]) <= 1 and abs(end_a - end_b) <= 1
 
 
-def _evidence(models, gens, source):
+def _evidence(models, gens, source, firsts=None):
     """(found {id(row)}, options {id(row): {(gearbox, drive)}}, generations {(brand, label, code): [their gens]}) of one
     database in autocentrum's shape, compared with our rows of the other sources (tools/autocentrum.py engine_found)."""
     found, options, their_gens = set(), collections.defaultdict(set), collections.defaultdict(list)
@@ -153,6 +153,10 @@ def _evidence(models, gens, source):
                     for item in autocentrum.engine_found(engine, ours, model["brand"]):
                         found.add(id(item["src"]))
                         options[id(item["src"])] |= {autocentrum.config_parts(c) for c in engine.get("configs", [])}
+                        # The engine's own first year in that database («Produkowany od 2016» at autocentrum, the
+                        # version's year at ultimatespecs) — a second voice for the row's start (tools/version_years.py).
+                        if firsts is not None and engine.get("from"):
+                            firsts[id(item["src"])].append((source, engine["from"]))
     return found, options, their_gens
 
 
@@ -196,14 +200,18 @@ def confirm(rows, ac):
     one_drive = _adac_one_drive(adac_gens)
     # autocentrum: its engines found in our rows of other sources, their gearbox / drive options, its generations.
     autocentrum_models = [m for m in ac.get("models", []) if m.get("source") not in ("ultimatespecs", "adac")]
-    found, options, ac_gens = _evidence(autocentrum_models, gens, "autocentrum")
+    other_firsts = collections.defaultdict(list)
+    found, options, ac_gens = _evidence(autocentrum_models, gens, "autocentrum", other_firsts)
     # ultimatespecs read again for the models we have from autocentrum or ADAC only (owner 2026-10-25,
     # tools/crawl-ultimatespecs-models.py --check): the same comparison, for the rows of the other sources.
     us_models = _with_configs(_load("ultimatespecs-check.json").get("models", []), _load("model-version-details.json"))
-    us_found, us_options, us_gens = _evidence(us_models, gens, "ultimatespecs")
+    us_found, us_options, us_gens = _evidence(us_models, gens, "ultimatespecs", other_firsts)
     # Official registers (stage 27): the EU's new-car register for the engine, the US EPA for gearbox and drive.
     eea = register_check.eea_engines(rows)
     epa = register_check.epa_options(rows)
+    ademe = register_check.ademe_options(rows)
+    vca = register_check.vca_options(rows)
+    rear_generations = {(r["Марка"], r["Модель"], r["Поколение"]) for r in rows if r["Привод"] == "задний"}
     listed = _listing_gearboxes(rows)
 
     wiki = {key: value["year"] for key, value in _load("model-facelifts-wiki.json").items() if value.get("accepted")}
@@ -319,6 +327,8 @@ def confirm(rows, ac):
             row[ADAC_COLUMN] = f"{twin[0]} · {twin[1]} · {twin[2]} kW · {twin[4]}–{twin[5] or ''}"
         # The engine's own first year at ADAC, for tools/version_years.py (not a column: it pops it).
         row["_adac_first"] = adac.get("first")
+        # The other databases' first years of the same engine (autocentrum, ultimatespecs), for the same.
+        row["_other_first"] = sorted(other_firsts.get(id(row), []))
         if id(row) in eea:
             engine.add("EEA")
         row["Подтверждение: мотор"] = _status(engine)
@@ -364,6 +374,22 @@ def confirm(rows, ac):
                 # TFSI there is automatic only, so another value of EPA is no contradiction).
                 if codes.get(value) and epa.get(id(row), (set(), set()))[index] == {codes[value]}:
                     stated.add("EPA")
+                # France's register (2026-12-07): every French version of the engine has this gearbox; all-wheel drive
+                # only where every description names it (front or rear it does not tell).
+                # The UK's VCA (2026-12-07): the same rules, its own register.
+                for register_name, register in (("ADEME", ademe), ("VCA", vca)):
+                    said = register.get(id(row), (set(), set()))[index]
+                    if codes.get(value) and (said == {codes[value]} if index == 0 else codes[value] == "4" and said == {"4"}):
+                        stated.add(register_name)
+                    # Front drive: the descriptions name no all-wheel drive and no version of the generation in our
+                    # table drives the rear wheels (a front-drive platform: «not all-wheel» can only be front).
+                    # Not where another source knows all-wheel drive for this engine (ADAC page, autocentrum,
+                    # ultimatespecs).
+                    if index == 1 and codes.get(value) == "f" and said == {"2"} and \
+                            (row["Марка"], row["Модель"], row["Поколение"]) not in rear_generations and \
+                            "4" not in (adac.get("page_drive") or set()) and \
+                            not any(option[1] == "4" for option in their | us_options.get(id(row), set())):
+                        stated.add(register_name)
                 # Stage 37: five or more listings the platform read with this engine and this gearbox.
                 if index == 0 and codes.get(value) and listed.get(id(row), {}).get(codes[value], 0) >= LISTINGS_ENOUGH:
                     stated.add("объявления")
@@ -463,6 +489,13 @@ def _listing_gearboxes(rows):
     return out
 
 
+def _confirmed_without(status, ignored):
+    """«подтверждено: ADEME + autocentrum» without ADEME — still two sources?"""
+    if not status.startswith("подтверждено"):
+        return False
+    return len(set(status.split(": ", 1)[1].split(" + ")) - ignored) >= 2
+
+
 def _odd_values(rows):
     """ADAC's gearbox / drive where ours is a lone, unconfirmed value of the generation (owner 2026-11-06)."""
     by_gen = collections.defaultdict(list)
@@ -483,7 +516,9 @@ def _odd_values(rows):
                 continue
             same = [o for o in by_gen[(row["Марка"], row["Модель"], row["Поколение"])]
                     if o is not row and o[field] == row[field]]
-            if len(same) > ODD_ROWS or any(o.get(NO_EPA + column, o[column]).startswith("подтверждено") for o in same):
+            # Another row's confirmation counts without the registers (ADEME: «not all-wheel» of other engines
+            # must not keep a lone front drive that ADAC's every version of this engine calls all-wheel).
+            if len(same) > ODD_ROWS or any(_confirmed_without(o.get(NO_EPA + column, o[column]), {"ADEME", "VCA"}) for o in same):
                 continue
             # "полный / задний" (Isuzu D-Max, Ford S-Max): the base drive, all-wheel is a version of its own.
             says = [w for w in found.group(2).split(" / ") if w != "полный"] or ["полный"]
@@ -521,6 +556,30 @@ def _registers_section(rows, share):
              "объёма, топлива и лет говорят одно и то же — наше; другое значение США ошибкой не считается (в США "
              f"продают меньше вариантов: A3 1.8 TFSI там только автомат). Коробка: **{share(epa_box, total)}**, "
              f"привод: **{share(epa_drive, total)}** версий. На исправления по ADAC EPA не влияет.", ""]
+    for name, register, text in (
+            ("ADEME", register_check.ademe_options(rows),
+             "реестр Франции (ADEME, выпуски 2010–2015 и нынешний рынок; Licence Ouverte / Etalab; "
+             "`data/ademe-vehicles.json`, `tools/ademe_import.py`)"),
+            ("VCA", register_check.vca_options(rows),
+             "реестр Великобритании (VCA, выпуски 2000–2025; Open Government Licence; `data/vca-vehicles.json`, "
+             "`tools/vca_import.py`; до 2019 года без мощности — мотор по см³)")):
+        box = sum(name in row["Подтверждение: коробка"] for row in rows)
+        drive = sum(name in row["Подтверждение: привод"] for row in rows)
+        lines += [f"**{name}** — {text}: коробка подтверждается, когда все версии реестра той модели, топлива, кВт ± 2 и "
+                  "объёма в годы версии называют одну коробку — нашу; полный привод — когда его называют все описания; "
+                  "передний — когда описания модели где-то называют полный, а у этого мотора — нигде, и ни одна версия "
+                  "поколения у нас не заднеприводная, и другие базы не знают у мотора полного. "
+                  f"Коробка: **{share(box, total)}**, привод: **{share(drive, total)}** версий.", ""]
+        doubt = collections.Counter()
+        for row in rows:
+            said = register.get(id(row), (set(), set()))[0]
+            ours = autocentrum.OUR_GEARBOX.get(row["Коробка"])
+            if len(said) == 1 and ours and ours not in said and not row["Подтверждение: коробка"].startswith("подтверждено"):
+                doubt[(row["Марка"], row["Модель"], row["Поколение"], row["Коробка"])] += 1
+        if doubt:
+            lines += [f"Коробка: у нас один источник, а все версии {name} — другая (проверить): "
+                      f"**{sum(doubt.values())}** версий; больше всего — " +
+                      "; ".join(f"{b} {m} {g} ({ours}, {n})" for (b, m, g, ours), n in doubt.most_common(12)) + ".", ""]
     epa = register_check.epa_options(rows)
     gearbox_codes, drive_codes = autocentrum.OUR_GEARBOX, autocentrum.OUR_DRIVE
     doubt = collections.defaultdict(list)
