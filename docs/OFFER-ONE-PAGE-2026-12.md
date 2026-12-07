@@ -84,3 +84,13 @@ Kalkulacja · Klient · Źródło; отдельной вкладки фото н
 - вкладки: Stan i wyposażenie (70 opcji) · Ocena (! niepotwierdzona) · Kalkulacja (128 100 zł) · Klient · Źródło;
 - телефон: шапка, плитки по две, лента из 4 миниатюр; внизу полоса «128 100 zł · 9 z 15 · Wyślij».
 Ждёт ответа владельца: «так?» и три вопроса §3; вид клиента — ещё решает.
+
+**Правки владельца 07.12 к макету (v1c)** — «страница авто ок», плюс:
+- справа сначала **«Na gotowo»** крупно (как было раньше), ниже мельче «Cena w ogłoszeniu» и «VAT nie jest wykazywany»;
+- слово **«na gotowo»**, а не «pod klucz», — везде на этой странице (панель, полоса телефона, расчёт);
+- вкладка **«Kalkulacja» — как наш «Kalkulator»**: сверху путь покупки («Od sprzedawcy», «Zmień»), слева «Dane»
+  (машина из объявления, «Cena pojazdu brutto», «Typ silnika · akcyza», «Oględziny», «Transport», «Więcej kosztów»),
+  справа лист «Kalkulacja — Od sprzedawcy» с итогом, «Kurs · Drukuj · Obrazek dla klienta · Kopiuj», строками «сумма PLN ⋯»,
+  «Dodaj pozycję», «Razem», полосой долей и «Z czego składa się cena»; к каждой строке — глазок «показать клиенту».
+Кадры: `v1c-kalk-1440.png`, `v1c-stan-1440.png`, `v1c-telefon-375.png` (вне git). Суммы в макете — прежние строки оффера
+Volvo XC60 (25 960 € × 4,45 = 115 520 zł … итог 128 100 zł), формула не менялась.
