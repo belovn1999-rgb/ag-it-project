@@ -7453,8 +7453,3624 @@
     2022,
     null
    ]
+  },
+  "Opel|Cascada|Cascada I": {
+   "agree": [
+    "de",
+    "en",
+    "pl",
+    "fr"
+   ],
+   "languages": {
+    "de": [
+     2013,
+     2019
+    ],
+    "en": [
+     2013,
+     2019
+    ],
+    "fr": [
+     2013,
+     2019
+    ],
+    "pl": [
+     2013,
+     2019
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Opel_Cascada",
+    "https://en.wikipedia.org/wiki/Opel_Cascada",
+    "https://pl.wikipedia.org/wiki/Opel_Cascada",
+    "https://fr.wikipedia.org/wiki/Opel_Cascada"
+   ],
+   "span": [
+    2013,
+    2019
+   ]
+  },
+  "Opel|Crossland|Crossland": {
+   "agree": [
+    "de",
+    "en",
+    "pl",
+    "fr"
+   ],
+   "languages": {
+    "de": [
+     2017,
+     2024
+    ],
+    "en": [
+     2017,
+     2024
+    ],
+    "fr": [
+     2017,
+     2024
+    ],
+    "pl": [
+     2017,
+     2024
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Opel_Crossland",
+    "https://en.wikipedia.org/wiki/Opel_Crossland",
+    "https://pl.wikipedia.org/wiki/Opel_Crossland",
+    "https://fr.wikipedia.org/wiki/Opel_Crossland"
+   ],
+   "span": [
+    2017,
+    2024
+   ]
+  },
+  "Opel|Meriva|Meriva I": {
+   "agree": [
+    "de",
+    "en",
+    "pl",
+    "fr"
+   ],
+   "languages": {
+    "de": [
+     2003,
+     2009
+    ],
+    "en": [
+     2003,
+     2010
+    ],
+    "fr": [
+     2003,
+     2010
+    ],
+    "pl": [
+     2003,
+     2010
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Opel_Meriva_A",
+    "https://en.wikipedia.org/wiki/Opel_Meriva",
+    "https://pl.wikipedia.org/wiki/Opel_Meriva",
+    "https://fr.wikipedia.org/wiki/Opel_Meriva_A"
+   ],
+   "span": [
+    2003,
+    2009
+   ]
+  },
+  "Opel|Meriva|Meriva II": {
+   "agree": [
+    "de",
+    "en",
+    "pl",
+    "fr"
+   ],
+   "languages": {
+    "de": [
+     2010,
+     2017
+    ],
+    "en": [
+     2010,
+     2017
+    ],
+    "fr": [
+     2010,
+     2017
+    ],
+    "pl": [
+     2010,
+     2017
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Opel_Meriva_B",
+    "https://en.wikipedia.org/wiki/Opel_Meriva",
+    "https://pl.wikipedia.org/wiki/Opel_Meriva",
+    "https://fr.wikipedia.org/wiki/Opel_Meriva_B"
+   ],
+   "span": [
+    2010,
+    2017
+   ]
+  },
+  "Opel|Movano|Movano III": {
+   "agree": [
+    "pl"
+   ],
+   "languages": {
+    "pl": [
+     2010,
+     2022
+    ]
+   },
+   "sources": [
+    "https://pl.wikipedia.org/wiki/Opel_Movano"
+   ],
+   "span": [
+    2010,
+    2022
+   ]
+  },
+  "Opel|Rocks-e|Rocks-e I": {
+   "agree": [
+    "de",
+    "pl",
+    "fr"
+   ],
+   "languages": {
+    "de": [
+     2020,
+     null
+    ],
+    "fr": [
+     2020,
+     null
+    ],
+    "pl": [
+     2021,
+     null
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Opel_Rocks-e",
+    "https://pl.wikipedia.org/wiki/Opel_Rocks-e",
+    "https://fr.wikipedia.org/wiki/Opel_Rocks-e"
+   ],
+   "span": [
+    2020,
+    null
+   ]
+  },
+  "Opel|Vivaro|Vivaro A": {
+   "agree": [
+    "en",
+    "pl"
+   ],
+   "languages": {
+    "en": [
+     2001,
+     2015
+    ],
+    "pl": [
+     2001,
+     2014
+    ]
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Opel_Vivaro_B",
+    "https://pl.wikipedia.org/wiki/Opel_Vivaro"
+   ],
+   "span": [
+    2001,
+    2015
+   ]
+  },
+  "Opel|Vivaro|Vivaro B": {
+   "agree": [
+    "en"
+   ],
+   "languages": {
+    "en": [
+     2014,
+     null
+    ],
+    "pl": [
+     2014,
+     2019
+    ]
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Opel_Vivaro_B"
+   ],
+   "span": [
+    2014,
+    null
+   ]
+  },
+  "Opel|Vivaro|Vivaro C": {
+   "agree": [
+    "pl"
+   ],
+   "languages": {
+    "pl": [
+     2019,
+     null
+    ]
+   },
+   "sources": [
+    "https://pl.wikipedia.org/wiki/Opel_Vivaro"
+   ],
+   "span": [
+    2019,
+    null
+   ]
+  },
+  "Opel|Zafira Life|Zafira Life I": {
+   "agree": [
+    "de",
+    "pl"
+   ],
+   "languages": {
+    "de": [
+     2019,
+     null
+    ],
+    "pl": [
+     2019,
+     null
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Opel_Zafira_Life",
+    "https://pl.wikipedia.org/wiki/Opel_Zafira_Life"
+   ],
+   "span": [
+    2019,
+    null
+   ]
+  },
+  "Peugeot|107|107": {
+   "agree": [
+    "de",
+    "en",
+    "pl",
+    "fr"
+   ],
+   "languages": {
+    "de": [
+     2005,
+     2014
+    ],
+    "en": [
+     2005,
+     2014
+    ],
+    "fr": [
+     2005,
+     2014
+    ],
+    "pl": [
+     2005,
+     2014
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Peugeot_107",
+    "https://en.wikipedia.org/wiki/Peugeot_107",
+    "https://pl.wikipedia.org/wiki/Peugeot_107",
+    "https://fr.wikipedia.org/wiki/Peugeot_107"
+   ],
+   "span": [
+    2005,
+    2014
+   ]
+  },
+  "Peugeot|108|108 I": {
+   "agree": [
+    "de",
+    "en",
+    "pl",
+    "fr"
+   ],
+   "languages": {
+    "de": [
+     2014,
+     2022
+    ],
+    "en": [
+     2014,
+     2022
+    ],
+    "fr": [
+     2014,
+     2021
+    ],
+    "pl": [
+     2014,
+     2022
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Peugeot_108",
+    "https://en.wikipedia.org/wiki/Peugeot_108",
+    "https://pl.wikipedia.org/wiki/Peugeot_108",
+    "https://fr.wikipedia.org/wiki/Peugeot_108"
+   ],
+   "span": [
+    2014,
+    2022
+   ]
+  },
+  "Peugeot|206|206": {
+   "agree": [
+    "de",
+    "pl"
+   ],
+   "languages": {
+    "de": [
+     1998,
+     2009
+    ],
+    "fr": [
+     1999,
+     2003
+    ],
+    "pl": [
+     1998,
+     2009
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Peugeot_206",
+    "https://pl.wikipedia.org/wiki/Peugeot_206"
+   ],
+   "span": [
+    1998,
+    2009
+   ]
+  },
+  "Peugeot|207|207": {
+   "agree": [
+    "de",
+    "en"
+   ],
+   "languages": {
+    "de": [
+     2006,
+     2015
+    ],
+    "en": [
+     2006,
+     2015
+    ],
+    "fr": [
+     2007,
+     2013
+    ],
+    "pl": [
+     2006,
+     2012
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Peugeot_207",
+    "https://en.wikipedia.org/wiki/Peugeot_207"
+   ],
+   "span": [
+    2006,
+    2015
+   ]
+  },
+  "Peugeot|301|301": {
+   "agree": [
+    "de",
+    "en",
+    "pl",
+    "fr"
+   ],
+   "languages": {
+    "de": [
+     2012,
+     2022
+    ],
+    "en": [
+     2012,
+     2021
+    ],
+    "fr": [
+     2012,
+     2020
+    ],
+    "pl": [
+     2012,
+     2021
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Peugeot_301_%282012%29",
+    "https://en.wikipedia.org/wiki/Peugeot_301",
+    "https://pl.wikipedia.org/wiki/Peugeot_301_%282012%29",
+    "https://fr.wikipedia.org/wiki/Peugeot_301_%282012%29"
+   ],
+   "span": [
+    2012,
+    2021
+   ]
+  },
+  "Peugeot|307|307 II": {
+   "agree": [
+    "pl"
+   ],
+   "languages": {
+    "pl": [
+     2004,
+     2006
+    ]
+   },
+   "sources": [
+    "https://pl.wikipedia.org/wiki/Peugeot_307_WRC"
+   ],
+   "span": [
+    2004,
+    2006
+   ]
+  },
+  "Peugeot|308|308 I": {
+   "agree": [
+    "en",
+    "pl"
+   ],
+   "languages": {
+    "de": [
+     2007,
+     2015
+    ],
+    "en": [
+     2007,
+     2013
+    ],
+    "fr": [
+     2007,
+     2021
+    ],
+    "pl": [
+     2007,
+     2013
+    ]
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Peugeot_308",
+    "https://pl.wikipedia.org/wiki/Peugeot_308"
+   ],
+   "span": [
+    2007,
+    2013
+   ]
+  },
+  "Peugeot|308|308 II": {
+   "agree": [
+    "de",
+    "en",
+    "pl"
+   ],
+   "languages": {
+    "de": [
+     2013,
+     2021
+    ],
+    "en": [
+     2013,
+     2021
+    ],
+    "pl": [
+     2013,
+     2021
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Peugeot_308_II",
+    "https://en.wikipedia.org/wiki/Peugeot_308",
+    "https://pl.wikipedia.org/wiki/Peugeot_308"
+   ],
+   "span": [
+    2013,
+    2021
+   ]
+  },
+  "Peugeot|308|308 III": {
+   "agree": [
+    "de",
+    "en",
+    "pl",
+    "fr"
+   ],
+   "languages": {
+    "de": [
+     2021,
+     null
+    ],
+    "en": [
+     2021,
+     null
+    ],
+    "fr": [
+     2021,
+     null
+    ],
+    "pl": [
+     2021,
+     null
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Peugeot_308_III",
+    "https://en.wikipedia.org/wiki/Peugeot_308",
+    "https://pl.wikipedia.org/wiki/Peugeot_308",
+    "https://fr.wikipedia.org/wiki/Peugeot_308_III"
+   ],
+   "span": [
+    2021,
+    null
+   ]
+  },
+  "Peugeot|4007|4007 I": {
+   "agree": [
+    "de",
+    "en",
+    "pl"
+   ],
+   "languages": {
+    "de": [
+     2007,
+     2012
+    ],
+    "en": [
+     2007,
+     2012
+    ],
+    "fr": [
+     2005,
+     2012
+    ],
+    "pl": [
+     2007,
+     2012
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Peugeot_4007",
+    "https://en.wikipedia.org/wiki/Peugeot_4007",
+    "https://pl.wikipedia.org/wiki/Peugeot_4007"
+   ],
+   "span": [
+    2007,
+    2012
+   ]
+  },
+  "Peugeot|4008|4008 I": {
+   "agree": [
+    "de",
+    "en",
+    "pl"
+   ],
+   "languages": {
+    "de": [
+     2012,
+     2017
+    ],
+    "en": [
+     2012,
+     2017
+    ],
+    "fr": [
+     2010,
+     null
+    ],
+    "pl": [
+     2012,
+     2016
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Peugeot_4008",
+    "https://en.wikipedia.org/wiki/Peugeot_4008",
+    "https://pl.wikipedia.org/wiki/Peugeot_4008"
+   ],
+   "span": [
+    2012,
+    2017
+   ]
+  },
+  "Peugeot|Expert|Expert II": {
+   "agree": [
+    "de",
+    "en",
+    "pl"
+   ],
+   "languages": {
+    "de": [
+     2007,
+     2016
+    ],
+    "en": [
+     2007,
+     2016
+    ],
+    "pl": [
+     2006,
+     2016
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Peugeot_Expert",
+    "https://en.wikipedia.org/wiki/Peugeot_Expert",
+    "https://pl.wikipedia.org/wiki/Peugeot_Expert"
+   ],
+   "span": [
+    2007,
+    2016
+   ]
+  },
+  "Peugeot|Partner|Partner I": {
+   "agree": [
+    "de",
+    "en",
+    "pl"
+   ],
+   "languages": {
+    "de": [
+     1996,
+     2009
+    ],
+    "en": [
+     1996,
+     2008
+    ],
+    "pl": [
+     1996,
+     2010
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Peugeot_Partner",
+    "https://en.wikipedia.org/wiki/Peugeot_Partner",
+    "https://pl.wikipedia.org/wiki/Peugeot_Partner"
+   ],
+   "span": [
+    1996,
+    2009
+   ]
+  },
+  "Peugeot|Partner|Partner II": {
+   "agree": [
+    "de",
+    "en",
+    "pl",
+    "fr"
+   ],
+   "languages": {
+    "de": [
+     2008,
+     2018
+    ],
+    "en": [
+     2008,
+     2018
+    ],
+    "fr": [
+     2008,
+     2018
+    ],
+    "pl": [
+     2008,
+     2018
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Peugeot_Partner",
+    "https://en.wikipedia.org/wiki/Peugeot_Partner",
+    "https://pl.wikipedia.org/wiki/Peugeot_Partner",
+    "https://fr.wikipedia.org/wiki/Peugeot_Partner_II"
+   ],
+   "span": [
+    2008,
+    2018
+   ]
+  },
+  "Peugeot|Partner|Partner III": {
+   "agree": [
+    "en",
+    "pl",
+    "fr"
+   ],
+   "languages": {
+    "en": [
+     2018,
+     null
+    ],
+    "fr": [
+     2018,
+     null
+    ],
+    "pl": [
+     2018,
+     null
+    ]
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Peugeot_Partner",
+    "https://pl.wikipedia.org/wiki/Peugeot_Partner",
+    "https://fr.wikipedia.org/wiki/Peugeot_Partner_III"
+   ],
+   "span": [
+    2018,
+    null
+   ]
+  },
+  "Peugeot|RCZ|RCZ": {
+   "agree": [
+    "de",
+    "en",
+    "pl",
+    "fr"
+   ],
+   "languages": {
+    "de": [
+     2010,
+     2015
+    ],
+    "en": [
+     2009,
+     2015
+    ],
+    "fr": [
+     2009,
+     2015
+    ],
+    "pl": [
+     2010,
+     2015
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Peugeot_RCZ",
+    "https://en.wikipedia.org/wiki/Peugeot_RCZ",
+    "https://pl.wikipedia.org/wiki/Peugeot_RCZ",
+    "https://fr.wikipedia.org/wiki/Peugeot_RCZ"
+   ],
+   "span": [
+    2010,
+    2015
+   ]
+  },
+  "Peugeot|iOn|iOn I": {
+   "agree": [
+    "de",
+    "pl",
+    "fr"
+   ],
+   "languages": {
+    "de": [
+     2009,
+     2020
+    ],
+    "fr": [
+     2010,
+     2020
+    ],
+    "pl": [
+     2010,
+     2020
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Peugeot_iOn",
+    "https://pl.wikipedia.org/wiki/Peugeot_iOn",
+    "https://fr.wikipedia.org/wiki/Peugeot_iOn"
+   ],
+   "span": [
+    2009,
+    2020
+   ]
+  },
+  "Renault|Alaskan|Alaskan I": {
+   "agree": [
+    "de",
+    "pl",
+    "fr"
+   ],
+   "languages": {
+    "de": [
+     2017,
+     2025
+    ],
+    "fr": [
+     2017,
+     2025
+    ],
+    "pl": [
+     2016,
+     2025
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Renault_Alaskan",
+    "https://pl.wikipedia.org/wiki/Renault_Alaskan",
+    "https://fr.wikipedia.org/wiki/Renault_Alaskan"
+   ],
+   "span": [
+    2017,
+    2025
+   ]
+  },
+  "Renault|Clio|Clio II": {
+   "agree": [
+    "de",
+    "pl"
+   ],
+   "languages": {
+    "de": [
+     1998,
+     2012
+    ],
+    "fr": [
+     1998,
+     2016
+    ],
+    "pl": [
+     1998,
+     2012
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Renault_Clio_II",
+    "https://pl.wikipedia.org/wiki/Renault_Clio"
+   ],
+   "span": [
+    1998,
+    2012
+   ]
+  },
+  "Renault|Clio|Clio III": {
+   "agree": [
+    "de",
+    "fr"
+   ],
+   "languages": {
+    "de": [
+     2005,
+     2014
+    ],
+    "en": [
+     2005,
+     2012
+    ],
+    "fr": [
+     2005,
+     2014
+    ],
+    "pl": [
+     2005,
+     2012
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Renault_Clio_III",
+    "https://fr.wikipedia.org/wiki/Renault_Clio"
+   ],
+   "span": [
+    2005,
+    2014
+   ]
+  },
+  "Renault|Clio|Clio IV": {
+   "agree": [
+    "de",
+    "en",
+    "pl",
+    "fr"
+   ],
+   "languages": {
+    "de": [
+     2012,
+     2020
+    ],
+    "en": [
+     2012,
+     2020
+    ],
+    "fr": [
+     2012,
+     2020
+    ],
+    "pl": [
+     2012,
+     2020
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Renault_Clio_IV",
+    "https://en.wikipedia.org/wiki/Renault_Clio",
+    "https://pl.wikipedia.org/wiki/Renault_Clio",
+    "https://fr.wikipedia.org/wiki/Renault_Clio"
+   ],
+   "span": [
+    2012,
+    2020
+   ]
+  },
+  "Renault|Clio|Clio V": {
+   "agree": [
+    "de",
+    "en",
+    "pl",
+    "fr"
+   ],
+   "languages": {
+    "de": [
+     2019,
+     2025
+    ],
+    "en": [
+     2018,
+     null
+    ],
+    "fr": [
+     2019,
+     null
+    ],
+    "pl": [
+     2019,
+     2026
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Renault_Clio_V",
+    "https://en.wikipedia.org/wiki/Renault_Clio",
+    "https://pl.wikipedia.org/wiki/Renault_Clio",
+    "https://fr.wikipedia.org/wiki/Renault_Clio"
+   ],
+   "span": [
+    2019,
+    2025
+   ]
+  },
+  "Renault|Express|Express II": {
+   "agree": [
+    "de",
+    "pl"
+   ],
+   "languages": {
+    "de": [
+     2021,
+     2024
+    ],
+    "en": [
+     2021,
+     null
+    ],
+    "fr": [
+     2021,
+     null
+    ],
+    "pl": [
+     2021,
+     2024
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Renault_Express",
+    "https://pl.wikipedia.org/wiki/Renault_Express_%282020%29"
+   ],
+   "span": [
+    2021,
+    2024
+   ]
+  },
+  "Renault|Koleos|Koleos I": {
+   "agree": [
+    "de",
+    "en",
+    "pl",
+    "fr"
+   ],
+   "languages": {
+    "de": [
+     2007,
+     2015
+    ],
+    "en": [
+     2007,
+     2016
+    ],
+    "fr": [
+     2008,
+     2016
+    ],
+    "pl": [
+     2007,
+     2016
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Renault_Koleos",
+    "https://en.wikipedia.org/wiki/Renault_Koleos",
+    "https://pl.wikipedia.org/wiki/Renault_Koleos",
+    "https://fr.wikipedia.org/wiki/Renault_Koleos"
+   ],
+   "span": [
+    2007,
+    2015
+   ]
+  },
+  "Renault|Koleos|Koleos II": {
+   "agree": [
+    "de",
+    "fr"
+   ],
+   "languages": {
+    "de": [
+     2016,
+     null
+    ],
+    "fr": [
+     2016,
+     null
+    ],
+    "pl": [
+     2016,
+     2022
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Renault_Koleos",
+    "https://fr.wikipedia.org/wiki/Renault_Koleos"
+   ],
+   "span": [
+    2016,
+    null
+   ]
+  },
+  "Renault|Master|Master IV": {
+   "agree": [
+    "en",
+    "pl",
+    "fr"
+   ],
+   "languages": {
+    "en": [
+     2010,
+     2024
+    ],
+    "fr": [
+     2010,
+     2024
+    ],
+    "pl": [
+     2010,
+     2024
+    ]
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Renault_Master",
+    "https://pl.wikipedia.org/wiki/Renault_Master",
+    "https://fr.wikipedia.org/wiki/Renault_Master"
+   ],
+   "span": [
+    2010,
+    2024
+   ]
+  },
+  "Renault|Modus|Modus": {
+   "agree": [
+    "de",
+    "en",
+    "pl",
+    "fr"
+   ],
+   "languages": {
+    "de": [
+     2004,
+     2012
+    ],
+    "en": [
+     2004,
+     2012
+    ],
+    "fr": [
+     2004,
+     2012
+    ],
+    "pl": [
+     2004,
+     2012
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Renault_Modus",
+    "https://en.wikipedia.org/wiki/Renault_Modus",
+    "https://pl.wikipedia.org/wiki/Renault_Modus",
+    "https://fr.wikipedia.org/wiki/Renault_Modus"
+   ],
+   "span": [
+    2004,
+    2012
+   ]
+  },
+  "Renault|Trafic|Trafic II": {
+   "agree": [
+    "en",
+    "pl",
+    "fr"
+   ],
+   "languages": {
+    "en": [
+     2001,
+     2015
+    ],
+    "fr": [
+     2001,
+     2014
+    ],
+    "pl": [
+     2001,
+     2014
+    ]
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Renault_Trafic",
+    "https://pl.wikipedia.org/wiki/Renault_Trafic",
+    "https://fr.wikipedia.org/wiki/Renault_Trafic_II"
+   ],
+   "span": [
+    2001,
+    2015
+   ]
+  },
+  "Renault|Trafic|Trafic III": {
+   "agree": [
+    "en",
+    "pl",
+    "fr"
+   ],
+   "languages": {
+    "en": [
+     2014,
+     null
+    ],
+    "fr": [
+     2014,
+     null
+    ],
+    "pl": [
+     2014,
+     null
+    ]
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Renault_Trafic",
+    "https://pl.wikipedia.org/wiki/Renault_Trafic",
+    "https://fr.wikipedia.org/wiki/Renault_Trafic_III"
+   ],
+   "span": [
+    2014,
+    null
+   ]
+  },
+  "Renault|Twizy|Twizy I": {
+   "agree": [
+    "de",
+    "pl",
+    "fr"
+   ],
+   "languages": {
+    "de": [
+     2011,
+     2023
+    ],
+    "fr": [
+     2011,
+     2024
+    ],
+    "pl": [
+     2012,
+     2023
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Renault_Twizy",
+    "https://pl.wikipedia.org/wiki/Renault_Twizy",
+    "https://fr.wikipedia.org/wiki/Renault_Twizy"
+   ],
+   "span": [
+    2011,
+    2023
+   ]
+  },
+  "Renault|Wind|Wind I": {
+   "agree": [
+    "de",
+    "en",
+    "pl",
+    "fr"
+   ],
+   "languages": {
+    "de": [
+     2010,
+     2013
+    ],
+    "en": [
+     2010,
+     2013
+    ],
+    "fr": [
+     2010,
+     2013
+    ],
+    "pl": [
+     2010,
+     2013
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Renault_Wind",
+    "https://en.wikipedia.org/wiki/Renault_Wind",
+    "https://pl.wikipedia.org/wiki/Renault_Wind",
+    "https://fr.wikipedia.org/wiki/Renault_Wind"
+   ],
+   "span": [
+    2010,
+    2013
+   ]
+  },
+  "Seat|Alhambra|Alhambra I": {
+   "agree": [
+    "de"
+   ],
+   "languages": {
+    "de": [
+     2000,
+     2010
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Seat_Alhambra_I"
+   ],
+   "span": [
+    2000,
+    2010
+   ]
+  },
+  "Seat|Alhambra|Alhambra II": {
+   "agree": [
+    "de",
+    "fr"
+   ],
+   "languages": {
+    "de": [
+     2010,
+     2022
+    ],
+    "en": [
+     2010,
+     2020
+    ],
+    "fr": [
+     2010,
+     2022
+    ],
+    "pl": [
+     2010,
+     2020
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Seat_Alhambra_II",
+    "https://fr.wikipedia.org/wiki/Seat_Alhambra"
+   ],
+   "span": [
+    2010,
+    2022
+   ]
+  },
+  "Skoda|Octavia|Octavia I": {
+   "agree": [
+    "de",
+    "en",
+    "pl",
+    "fr"
+   ],
+   "languages": {
+    "de": [
+     1996,
+     2010
+    ],
+    "en": [
+     1996,
+     2010
+    ],
+    "fr": [
+     1996,
+     2011
+    ],
+    "pl": [
+     1996,
+     2010
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Skoda_Octavia_I",
+    "https://en.wikipedia.org/wiki/Skoda_Octavia",
+    "https://pl.wikipedia.org/wiki/Skoda_Octavia",
+    "https://fr.wikipedia.org/wiki/Skoda_Octavia"
+   ],
+   "span": [
+    1996,
+    2010
+   ]
+  },
+  "Skoda|Octavia|Octavia II": {
+   "agree": [
+    "de",
+    "en",
+    "pl",
+    "fr"
+   ],
+   "languages": {
+    "de": [
+     2004,
+     2013
+    ],
+    "en": [
+     2004,
+     2013
+    ],
+    "fr": [
+     2004,
+     2013
+    ],
+    "pl": [
+     2004,
+     2013
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Skoda_Octavia_II",
+    "https://en.wikipedia.org/wiki/Skoda_Octavia",
+    "https://pl.wikipedia.org/wiki/Skoda_Octavia",
+    "https://fr.wikipedia.org/wiki/Skoda_Octavia"
+   ],
+   "span": [
+    2004,
+    2013
+   ]
+  },
+  "Skoda|Octavia|Octavia III": {
+   "agree": [
+    "de",
+    "en",
+    "pl",
+    "fr"
+   ],
+   "languages": {
+    "de": [
+     2012,
+     2020
+    ],
+    "en": [
+     2012,
+     2019
+    ],
+    "fr": [
+     2013,
+     2020
+    ],
+    "pl": [
+     2012,
+     2020
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Skoda_Octavia_III",
+    "https://en.wikipedia.org/wiki/Skoda_Octavia",
+    "https://pl.wikipedia.org/wiki/Skoda_Octavia",
+    "https://fr.wikipedia.org/wiki/Skoda_Octavia"
+   ],
+   "span": [
+    2012,
+    2020
+   ]
+  },
+  "Skoda|Octavia|Octavia IV": {
+   "agree": [
+    "de",
+    "en",
+    "pl",
+    "fr"
+   ],
+   "languages": {
+    "de": [
+     2019,
+     null
+    ],
+    "en": [
+     2019,
+     null
+    ],
+    "fr": [
+     2020,
+     null
+    ],
+    "pl": [
+     2019,
+     null
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Skoda_Octavia_IV",
+    "https://en.wikipedia.org/wiki/Skoda_Octavia",
+    "https://pl.wikipedia.org/wiki/Skoda_Octavia",
+    "https://fr.wikipedia.org/wiki/Skoda_Octavia"
+   ],
+   "span": [
+    2019,
+    null
+   ]
+  },
+  "Skoda|Praktik|Praktik": {
+   "agree": [
+    "en",
+    "pl"
+   ],
+   "languages": {
+    "en": [
+     2006,
+     2015
+    ],
+    "pl": [
+     2006,
+     2015
+    ]
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Skoda_Praktik",
+    "https://pl.wikipedia.org/wiki/Skoda_Praktik"
+   ],
+   "span": [
+    2006,
+    2015
+   ]
+  },
+  "Ssangyong|Korando|Korando III": {
+   "agree": [
+    "en",
+    "fr"
+   ],
+   "languages": {
+    "en": [
+     2010,
+     2019
+    ],
+    "fr": [
+     2010,
+     2019
+    ]
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ssangyong_Korando",
+    "https://fr.wikipedia.org/wiki/Ssangyong_Korando"
+   ],
+   "span": [
+    2010,
+    2019
+   ]
+  },
+  "Ssangyong|Korando|Korando V": {
+   "agree": [
+    "fr"
+   ],
+   "languages": {
+    "fr": [
+     2019,
+     null
+    ]
+   },
+   "sources": [
+    "https://fr.wikipedia.org/wiki/Ssangyong_Korando"
+   ],
+   "span": [
+    2019,
+    null
+   ]
+  },
+  "Ssangyong|Kyron|Kyron II": {
+   "agree": [
+    "de",
+    "en",
+    "pl",
+    "fr"
+   ],
+   "languages": {
+    "de": [
+     2005,
+     2015
+    ],
+    "en": [
+     2005,
+     2015
+    ],
+    "fr": [
+     2005,
+     2015
+    ],
+    "pl": [
+     2005,
+     2015
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Ssangyong_Kyron",
+    "https://en.wikipedia.org/wiki/Ssangyong_Kyron",
+    "https://pl.wikipedia.org/wiki/Ssangyong_Kyron",
+    "https://fr.wikipedia.org/wiki/Ssangyong_Kyron"
+   ],
+   "span": [
+    2005,
+    2015
+   ]
+  },
+  "Ssangyong|Rexton|Rexton IV": {
+   "agree": [
+    "en",
+    "fr"
+   ],
+   "languages": {
+    "en": [
+     2017,
+     null
+    ],
+    "fr": [
+     2017,
+     null
+    ]
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ssangyong_Rexton",
+    "https://fr.wikipedia.org/wiki/Ssangyong_Rexton"
+   ],
+   "span": [
+    2017,
+    null
+   ]
+  },
+  "Ssangyong|Rodius|Rodius I": {
+   "agree": [
+    "de",
+    "en",
+    "pl",
+    "fr"
+   ],
+   "languages": {
+    "de": [
+     2004,
+     2013
+    ],
+    "en": [
+     2004,
+     2012
+    ],
+    "fr": [
+     2005,
+     2012
+    ],
+    "pl": [
+     2004,
+     2013
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Ssangyong_Rodius",
+    "https://en.wikipedia.org/wiki/Ssangyong_Rodius",
+    "https://pl.wikipedia.org/wiki/Ssangyong_Rodius",
+    "https://fr.wikipedia.org/wiki/Ssangyong_Rodius"
+   ],
+   "span": [
+    2004,
+    2013
+   ]
+  },
+  "Ssangyong|Rodius|Rodius II": {
+   "agree": [
+    "de",
+    "en",
+    "pl"
+   ],
+   "languages": {
+    "de": [
+     2013,
+     2019
+    ],
+    "en": [
+     2012,
+     2019
+    ],
+    "fr": [
+     2013,
+     null
+    ],
+    "pl": [
+     2012,
+     2019
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Ssangyong_Rodius",
+    "https://en.wikipedia.org/wiki/Ssangyong_Rodius",
+    "https://pl.wikipedia.org/wiki/Ssangyong_Rodius"
+   ],
+   "span": [
+    2013,
+    2019
+   ]
+  },
+  "Subaru|BRZ|BRZ I": {
+   "agree": [
+    "de",
+    "pl",
+    "fr"
+   ],
+   "languages": {
+    "de": [
+     2012,
+     2020
+    ],
+    "en": [
+     2012,
+     null
+    ],
+    "fr": [
+     2012,
+     2020
+    ],
+    "pl": [
+     2012,
+     2021
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Subaru_BRZ",
+    "https://pl.wikipedia.org/wiki/Subaru_BRZ",
+    "https://fr.wikipedia.org/wiki/Subaru_BRZ"
+   ],
+   "span": [
+    2012,
+    2020
+   ]
+  },
+  "Subaru|BRZ|BRZ II": {
+   "agree": [
+    "de",
+    "pl",
+    "fr"
+   ],
+   "languages": {
+    "de": [
+     2021,
+     null
+    ],
+    "fr": [
+     2021,
+     null
+    ],
+    "pl": [
+     2021,
+     null
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Subaru_BRZ",
+    "https://pl.wikipedia.org/wiki/Subaru_BRZ",
+    "https://fr.wikipedia.org/wiki/Subaru_BRZ_II"
+   ],
+   "span": [
+    2021,
+    null
+   ]
+  },
+  "Subaru|Forester|Forester III": {
+   "agree": [
+    "de",
+    "en",
+    "pl",
+    "fr"
+   ],
+   "languages": {
+    "de": [
+     2008,
+     2013
+    ],
+    "en": [
+     2008,
+     2013
+    ],
+    "fr": [
+     2008,
+     2013
+    ],
+    "pl": [
+     2008,
+     2013
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Subaru_Forester",
+    "https://en.wikipedia.org/wiki/Subaru_Forester",
+    "https://pl.wikipedia.org/wiki/Subaru_Forester",
+    "https://fr.wikipedia.org/wiki/Subaru_Forester"
+   ],
+   "span": [
+    2008,
+    2013
+   ]
+  },
+  "Subaru|Forester|Forester IV": {
+   "agree": [
+    "de",
+    "en",
+    "pl",
+    "fr"
+   ],
+   "languages": {
+    "de": [
+     2012,
+     2019
+    ],
+    "en": [
+     2012,
+     2018
+    ],
+    "fr": [
+     2013,
+     2018
+    ],
+    "pl": [
+     2012,
+     2018
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Subaru_Forester",
+    "https://en.wikipedia.org/wiki/Subaru_Forester",
+    "https://pl.wikipedia.org/wiki/Subaru_Forester",
+    "https://fr.wikipedia.org/wiki/Subaru_Forester"
+   ],
+   "span": [
+    2012,
+    2019
+   ]
+  },
+  "Subaru|Forester|Forester V": {
+   "agree": [
+    "de",
+    "en",
+    "pl",
+    "fr"
+   ],
+   "languages": {
+    "de": [
+     2018,
+     2025
+    ],
+    "en": [
+     2018,
+     2025
+    ],
+    "fr": [
+     2018,
+     2024
+    ],
+    "pl": [
+     2018,
+     2024
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Subaru_Forester",
+    "https://en.wikipedia.org/wiki/Subaru_Forester",
+    "https://pl.wikipedia.org/wiki/Subaru_Forester",
+    "https://fr.wikipedia.org/wiki/Subaru_Forester"
+   ],
+   "span": [
+    2018,
+    2025
+   ]
+  },
+  "Subaru|Forester|Forester VI": {
+   "agree": [
+    "de",
+    "en",
+    "pl",
+    "fr"
+   ],
+   "languages": {
+    "de": [
+     2024,
+     null
+    ],
+    "en": [
+     2024,
+     null
+    ],
+    "fr": [
+     2023,
+     null
+    ],
+    "pl": [
+     2024,
+     null
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Subaru_Forester",
+    "https://en.wikipedia.org/wiki/Subaru_Forester",
+    "https://pl.wikipedia.org/wiki/Subaru_Forester",
+    "https://fr.wikipedia.org/wiki/Subaru_Forester"
+   ],
+   "span": [
+    2024,
+    null
+   ]
+  },
+  "Subaru|Impreza|Impreza III": {
+   "agree": [
+    "de",
+    "en",
+    "pl",
+    "fr"
+   ],
+   "languages": {
+    "de": [
+     2007,
+     2011
+    ],
+    "en": [
+     2007,
+     2011
+    ],
+    "fr": [
+     2007,
+     2011
+    ],
+    "pl": [
+     2007,
+     2011
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Subaru_Impreza",
+    "https://en.wikipedia.org/wiki/Subaru_Impreza",
+    "https://pl.wikipedia.org/wiki/Subaru_Impreza",
+    "https://fr.wikipedia.org/wiki/Subaru_Impreza"
+   ],
+   "span": [
+    2007,
+    2011
+   ]
+  },
+  "Subaru|Impreza|Impreza IV": {
+   "agree": [
+    "de",
+    "en",
+    "pl",
+    "fr"
+   ],
+   "languages": {
+    "de": [
+     2016,
+     2023
+    ],
+    "en": [
+     2016,
+     2023
+    ],
+    "fr": [
+     2016,
+     2023
+    ],
+    "pl": [
+     2016,
+     2023
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Subaru_Impreza",
+    "https://en.wikipedia.org/wiki/Subaru_Impreza",
+    "https://pl.wikipedia.org/wiki/Subaru_Impreza",
+    "https://fr.wikipedia.org/wiki/Subaru_Impreza"
+   ],
+   "span": [
+    2016,
+    2023
+   ]
+  },
+  "Subaru|Tribeca|Tribeca I": {
+   "agree": [
+    "de",
+    "en",
+    "pl",
+    "fr"
+   ],
+   "languages": {
+    "de": [
+     2005,
+     2014
+    ],
+    "en": [
+     2005,
+     2014
+    ],
+    "fr": [
+     2005,
+     2014
+    ],
+    "pl": [
+     2005,
+     2014
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Subaru_Tribeca",
+    "https://en.wikipedia.org/wiki/Subaru_Tribeca",
+    "https://pl.wikipedia.org/wiki/Subaru_Tribeca",
+    "https://fr.wikipedia.org/wiki/Subaru_Tribeca"
+   ],
+   "span": [
+    2005,
+    2014
+   ]
+  },
+  "Subaru|WRX STI|WRX STI": {
+   "agree": [
+    "de"
+   ],
+   "languages": {
+    "de": [
+     2014,
+     2021
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Subaru_WRX_STI"
+   ],
+   "span": [
+    2014,
+    2021
+   ]
+  },
+  "Suzuki|Jimny|Jimny III": {
+   "agree": [
+    "de",
+    "pl"
+   ],
+   "languages": {
+    "de": [
+     1998,
+     2018
+    ],
+    "fr": [
+     1998,
+     2022
+    ],
+    "pl": [
+     1998,
+     2018
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Suzuki_Jimny",
+    "https://pl.wikipedia.org/wiki/Suzuki_Jimny"
+   ],
+   "span": [
+    1998,
+    2018
+   ]
+  },
+  "Suzuki|Jimny|Jimny IV": {
+   "agree": [
+    "de",
+    "en",
+    "pl"
+   ],
+   "languages": {
+    "de": [
+     2018,
+     null
+    ],
+    "en": [
+     2018,
+     null
+    ],
+    "fr": [
+     2019,
+     2024
+    ],
+    "pl": [
+     2018,
+     null
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Suzuki_Jimny",
+    "https://en.wikipedia.org/wiki/Suzuki_Jimny",
+    "https://pl.wikipedia.org/wiki/Suzuki_Jimny"
+   ],
+   "span": [
+    2018,
+    null
+   ]
+  },
+  "Suzuki|Kizashi|Kizashi I": {
+   "agree": [
+    "de",
+    "en",
+    "pl",
+    "fr"
+   ],
+   "languages": {
+    "de": [
+     2009,
+     2015
+    ],
+    "en": [
+     2009,
+     2015
+    ],
+    "fr": [
+     2009,
+     2016
+    ],
+    "pl": [
+     2009,
+     2014
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Suzuki_Kizashi",
+    "https://en.wikipedia.org/wiki/Suzuki_Kizashi",
+    "https://pl.wikipedia.org/wiki/Suzuki_Kizashi",
+    "https://fr.wikipedia.org/wiki/Suzuki_Kizashi"
+   ],
+   "span": [
+    2009,
+    2015
+   ]
+  },
+  "Suzuki|S-Cross|S-Cross I": {
+   "agree": [
+    "de",
+    "en",
+    "fr"
+   ],
+   "languages": {
+    "de": [
+     2022,
+     null
+    ],
+    "en": [
+     2021,
+     null
+    ],
+    "fr": [
+     2021,
+     null
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Suzuki_S-Cross",
+    "https://en.wikipedia.org/wiki/Suzuki_S-Cross",
+    "https://fr.wikipedia.org/wiki/Suzuki_S-Cross"
+   ],
+   "span": [
+    2022,
+    null
+   ]
+  },
+  "Suzuki|S-Cross|S-Cross II": {
+   "agree": [
+    "de",
+    "en"
+   ],
+   "languages": {
+    "de": [
+     2013,
+     2021
+    ],
+    "en": [
+     2013,
+     2021
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Suzuki_S-Cross",
+    "https://en.wikipedia.org/wiki/Suzuki_S-Cross"
+   ],
+   "span": [
+    2013,
+    2021
+   ]
+  },
+  "Suzuki|SX4|SX4 I": {
+   "agree": [
+    "de",
+    "pl"
+   ],
+   "languages": {
+    "de": [
+     2006,
+     2014
+    ],
+    "fr": [
+     2006,
+     2018
+    ],
+    "pl": [
+     2006,
+     2014
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Suzuki_SX4",
+    "https://pl.wikipedia.org/wiki/Suzuki_SX4"
+   ],
+   "span": [
+    2006,
+    2014
+   ]
+  },
+  "Suzuki|Splash|Splash": {
+   "agree": [
+    "de",
+    "en",
+    "pl"
+   ],
+   "languages": {
+    "de": [
+     2008,
+     2014
+    ],
+    "en": [
+     2008,
+     2014
+    ],
+    "fr": [
+     2008,
+     2018
+    ],
+    "pl": [
+     2008,
+     2014
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Suzuki_Splash",
+    "https://en.wikipedia.org/wiki/Suzuki_Splash",
+    "https://pl.wikipedia.org/wiki/Suzuki_Splash"
+   ],
+   "span": [
+    2008,
+    2014
+   ]
+  },
+  "Suzuki|Swift|Swift IV": {
+   "agree": [
+    "de",
+    "pl"
+   ],
+   "languages": {
+    "de": [
+     2005,
+     2010
+    ],
+    "fr": [
+     2004,
+     2021
+    ],
+    "pl": [
+     2004,
+     2010
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Suzuki_Swift",
+    "https://pl.wikipedia.org/wiki/Suzuki_Swift"
+   ],
+   "span": [
+    2005,
+    2010
+   ]
+  },
+  "Suzuki|Swift|Swift V": {
+   "agree": [
+    "de",
+    "en",
+    "pl",
+    "fr"
+   ],
+   "languages": {
+    "de": [
+     2010,
+     2017
+    ],
+    "en": [
+     2010,
+     2017
+    ],
+    "fr": [
+     2010,
+     2017
+    ],
+    "pl": [
+     2010,
+     2017
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Suzuki_Swift",
+    "https://en.wikipedia.org/wiki/Suzuki_Swift",
+    "https://pl.wikipedia.org/wiki/Suzuki_Swift",
+    "https://fr.wikipedia.org/wiki/Suzuki_Swift"
+   ],
+   "span": [
+    2010,
+    2017
+   ]
+  },
+  "Suzuki|Swift|Swift VI": {
+   "agree": [
+    "de",
+    "pl",
+    "fr"
+   ],
+   "languages": {
+    "de": [
+     2017,
+     2025
+    ],
+    "fr": [
+     2016,
+     null
+    ],
+    "pl": [
+     2017,
+     2024
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Suzuki_Swift",
+    "https://pl.wikipedia.org/wiki/Suzuki_Swift",
+    "https://fr.wikipedia.org/wiki/Suzuki_Swift"
+   ],
+   "span": [
+    2017,
+    2025
+   ]
+  },
+  "Suzuki|Swift|Swift VII": {
+   "agree": [
+    "de",
+    "en",
+    "pl",
+    "fr"
+   ],
+   "languages": {
+    "de": [
+     2024,
+     null
+    ],
+    "en": [
+     2023,
+     null
+    ],
+    "fr": [
+     2023,
+     null
+    ],
+    "pl": [
+     2024,
+     null
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Suzuki_Swift",
+    "https://en.wikipedia.org/wiki/Suzuki_Swift",
+    "https://pl.wikipedia.org/wiki/Suzuki_Swift",
+    "https://fr.wikipedia.org/wiki/Suzuki_Swift"
+   ],
+   "span": [
+    2024,
+    null
+   ]
+  },
+  "Toyota|Corolla|E15": {
+   "agree": [
+    "de",
+    "pl"
+   ],
+   "languages": {
+    "de": [
+     2006,
+     2013
+    ],
+    "fr": [
+     2004,
+     2009
+    ],
+    "pl": [
+     2006,
+     2013
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Toyota_Corolla",
+    "https://pl.wikipedia.org/wiki/Toyota_Corolla"
+   ],
+   "span": [
+    2006,
+    2013
+   ]
+  },
+  "Toyota|Corolla|E170": {
+   "agree": [
+    "de"
+   ],
+   "languages": {
+    "de": [
+     2013,
+     null
+    ],
+    "pl": [
+     2013,
+     2019
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Toyota_Corolla"
+   ],
+   "span": [
+    2013,
+    null
+   ]
+  },
+  "Toyota|Corolla|E21": {
+   "agree": [
+    "de",
+    "pl",
+    "fr"
+   ],
+   "languages": {
+    "de": [
+     2018,
+     null
+    ],
+    "fr": [
+     2018,
+     null
+    ],
+    "pl": [
+     2018,
+     null
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Toyota_Corolla",
+    "https://pl.wikipedia.org/wiki/Toyota_Corolla",
+    "https://fr.wikipedia.org/wiki/Toyota_Corolla_E210"
+   ],
+   "span": [
+    2018,
+    null
+   ]
+  },
+  "Toyota|FJ Cruiser|FJ Cruiser I": {
+   "agree": [
+    "de",
+    "pl",
+    "fr"
+   ],
+   "languages": {
+    "de": [
+     2006,
+     2022
+    ],
+    "fr": [
+     2006,
+     2022
+    ],
+    "pl": [
+     2006,
+     2022
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Toyota_FJ_Cruiser",
+    "https://pl.wikipedia.org/wiki/Toyota_FJ_Cruiser",
+    "https://fr.wikipedia.org/wiki/Toyota_FJ_Cruiser"
+   ],
+   "span": [
+    2006,
+    2022
+   ]
+  },
+  "Toyota|Hiace|Hiace V": {
+   "agree": [
+    "fr"
+   ],
+   "languages": {
+    "fr": [
+     2004,
+     2019
+    ]
+   },
+   "sources": [
+    "https://fr.wikipedia.org/wiki/Toyota_Hiace"
+   ],
+   "span": [
+    2004,
+    2019
+   ]
+  },
+  "Toyota|Highlander|Highlander II": {
+   "agree": [
+    "de"
+   ],
+   "languages": {
+    "de": [
+     2007,
+     2013
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Toyota_Highlander"
+   ],
+   "span": [
+    2007,
+    2013
+   ]
+  },
+  "Toyota|Highlander|Highlander III": {
+   "agree": [
+    "de",
+    "en",
+    "pl",
+    "fr"
+   ],
+   "languages": {
+    "de": [
+     2019,
+     null
+    ],
+    "en": [
+     2019,
+     null
+    ],
+    "fr": [
+     2019,
+     null
+    ],
+    "pl": [
+     2019,
+     null
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Toyota_Highlander",
+    "https://en.wikipedia.org/wiki/Toyota_Highlander",
+    "https://pl.wikipedia.org/wiki/Toyota_Highlander",
+    "https://fr.wikipedia.org/wiki/Toyota_Highlander_IV"
+   ],
+   "span": [
+    2019,
+    null
+   ]
+  },
+  "Toyota|IQ|IQ I": {
+   "agree": [
+    "de",
+    "pl",
+    "fr"
+   ],
+   "languages": {
+    "de": [
+     2008,
+     2015
+    ],
+    "fr": [
+     2008,
+     2014
+    ],
+    "pl": [
+     2008,
+     2015
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Toyota_IQ",
+    "https://pl.wikipedia.org/wiki/Toyota_IQ",
+    "https://fr.wikipedia.org/wiki/Toyota_IQ"
+   ],
+   "span": [
+    2008,
+    2015
+   ]
+  },
+  "Toyota|Land Cruiser|Land Cruiser": {
+   "agree": [
+    "de",
+    "en"
+   ],
+   "languages": {
+    "de": [
+     2008,
+     2021
+    ],
+    "en": [
+     2007,
+     2021
+    ],
+    "fr": [
+     2009,
+     2023
+    ],
+    "pl": [
+     2009,
+     null
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Toyota_Land_Cruiser",
+    "https://en.wikipedia.org/wiki/Toyota_Land_Cruiser"
+   ],
+   "span": [
+    2008,
+    2021
+   ]
+  },
+  "Toyota|Land Cruiser|Land Cruiser IV": {
+   "agree": [
+    "de",
+    "en",
+    "fr"
+   ],
+   "languages": {
+    "de": [
+     2002,
+     2009
+    ],
+    "en": [
+     2002,
+     2009
+    ],
+    "fr": [
+     2003,
+     2009
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Toyota_Land_Cruiser",
+    "https://en.wikipedia.org/wiki/Toyota_Land_Cruiser_Prado",
+    "https://fr.wikipedia.org/wiki/Toyota_Land_Cruiser_Prado"
+   ],
+   "span": [
+    2002,
+    2009
+   ]
+  },
+  "Toyota|Land Cruiser|Land Cruiser V": {
+   "agree": [
+    "de",
+    "en",
+    "pl"
+   ],
+   "languages": {
+    "de": [
+     2008,
+     2021
+    ],
+    "en": [
+     2007,
+     2021
+    ],
+    "fr": [
+     2009,
+     2023
+    ],
+    "pl": [
+     2007,
+     2021
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Toyota_Land_Cruiser",
+    "https://en.wikipedia.org/wiki/Toyota_Land_Cruiser",
+    "https://pl.wikipedia.org/wiki/Toyota_Land_Cruiser"
+   ],
+   "span": [
+    2008,
+    2021
+   ]
+  },
+  "Toyota|Land Cruiser|Land Cruiser VI": {
+   "agree": [
+    "de",
+    "en",
+    "fr"
+   ],
+   "languages": {
+    "de": [
+     2009,
+     2024
+    ],
+    "en": [
+     2009,
+     2023
+    ],
+    "fr": [
+     2009,
+     2023
+    ],
+    "pl": [
+     2009,
+     null
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Toyota_Land_Cruiser",
+    "https://en.wikipedia.org/wiki/Toyota_Land_Cruiser_Prado",
+    "https://fr.wikipedia.org/wiki/Toyota_Land_Cruiser"
+   ],
+   "span": [
+    2009,
+    2024
+   ]
+  },
+  "Toyota|Land Cruiser|Land Cruiser VIII": {
+   "agree": [
+    "de",
+    "en",
+    "fr"
+   ],
+   "languages": {
+    "de": [
+     2024,
+     null
+    ],
+    "en": [
+     2023,
+     null
+    ],
+    "fr": [
+     2023,
+     null
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Toyota_Land_Cruiser",
+    "https://en.wikipedia.org/wiki/Toyota_Land_Cruiser_Prado",
+    "https://fr.wikipedia.org/wiki/Toyota_Land_Cruiser"
+   ],
+   "span": [
+    2024,
+    null
+   ]
+  },
+  "Toyota|Matrix|Matrix II": {
+   "agree": [
+    "de",
+    "en",
+    "fr"
+   ],
+   "languages": {
+    "de": [
+     2008,
+     2014
+    ],
+    "en": [
+     2008,
+     2014
+    ],
+    "fr": [
+     2008,
+     2014
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Toyota_Matrix",
+    "https://en.wikipedia.org/wiki/Toyota_Matrix",
+    "https://fr.wikipedia.org/wiki/Toyota_Matrix"
+   ],
+   "span": [
+    2008,
+    2014
+   ]
+  },
+  "Toyota|Mirai|Mirai II": {
+   "agree": [
+    "de",
+    "pl",
+    "fr"
+   ],
+   "languages": {
+    "de": [
+     2020,
+     null
+    ],
+    "fr": [
+     2020,
+     null
+    ],
+    "pl": [
+     2020,
+     null
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Toyota_Mirai",
+    "https://pl.wikipedia.org/wiki/Toyota_Mirai",
+    "https://fr.wikipedia.org/wiki/Toyota_Mirai_II"
+   ],
+   "span": [
+    2020,
+    null
+   ]
+  },
+  "Toyota|Previa|Previa III": {
+   "agree": [
+    "de",
+    "en",
+    "pl",
+    "fr"
+   ],
+   "languages": {
+    "de": [
+     2006,
+     2019
+    ],
+    "en": [
+     2006,
+     2019
+    ],
+    "fr": [
+     2006,
+     2019
+    ],
+    "pl": [
+     2006,
+     2019
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Toyota_Previa",
+    "https://en.wikipedia.org/wiki/Toyota_Previa",
+    "https://pl.wikipedia.org/wiki/Toyota_Previa",
+    "https://fr.wikipedia.org/wiki/Toyota_Previa"
+   ],
+   "span": [
+    2006,
+    2019
+   ]
+  },
+  "Toyota|Proace|Proace I": {
+   "agree": [
+    "de",
+    "pl"
+   ],
+   "languages": {
+    "de": [
+     2013,
+     2016
+    ],
+    "pl": [
+     2013,
+     2016
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Toyota_Proace",
+    "https://pl.wikipedia.org/wiki/Toyota_Proace"
+   ],
+   "span": [
+    2013,
+    2016
+   ]
+  },
+  "Toyota|Proace|Proace II": {
+   "agree": [
+    "de",
+    "pl"
+   ],
+   "languages": {
+    "de": [
+     2016,
+     null
+    ],
+    "pl": [
+     2016,
+     null
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Toyota_Proace",
+    "https://pl.wikipedia.org/wiki/Toyota_Proace"
+   ],
+   "span": [
+    2016,
+    null
+   ]
+  },
+  "Toyota|RAV 4|XA30": {
+   "agree": [
+    "fr"
+   ],
+   "languages": {
+    "fr": [
+     2005,
+     2016
+    ]
+   },
+   "sources": [
+    "https://fr.wikipedia.org/wiki/Toyota_RAV4"
+   ],
+   "span": [
+    2005,
+    2016
+   ]
+  },
+  "Toyota|RAV 4|XA40": {
+   "agree": [
+    "fr"
+   ],
+   "languages": {
+    "fr": [
+     2012,
+     2019
+    ]
+   },
+   "sources": [
+    "https://fr.wikipedia.org/wiki/Toyota_RAV4"
+   ],
+   "span": [
+    2012,
+    2019
+   ]
+  },
+  "Toyota|RAV 4|XA50": {
+   "agree": [
+    "fr"
+   ],
+   "languages": {
+    "fr": [
+     2018,
+     2026
+    ]
+   },
+   "sources": [
+    "https://fr.wikipedia.org/wiki/Toyota_RAV4"
+   ],
+   "span": [
+    2018,
+    2026
+   ]
+  },
+  "Toyota|Sequoia|Sequoia II": {
+   "agree": [
+    "de",
+    "en",
+    "pl"
+   ],
+   "languages": {
+    "de": [
+     2008,
+     2022
+    ],
+    "en": [
+     2007,
+     2022
+    ],
+    "pl": [
+     2008,
+     2022
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Toyota_Sequoia",
+    "https://en.wikipedia.org/wiki/Toyota_Sequoia",
+    "https://pl.wikipedia.org/wiki/Toyota_Sequoia"
+   ],
+   "span": [
+    2008,
+    2022
+   ]
+  },
+  "Toyota|Sienna|Sienna II": {
+   "agree": [
+    "de",
+    "pl",
+    "fr"
+   ],
+   "languages": {
+    "de": [
+     2004,
+     2010
+    ],
+    "fr": [
+     2004,
+     2010
+    ],
+    "pl": [
+     2003,
+     2009
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Toyota_Sienna",
+    "https://pl.wikipedia.org/wiki/Toyota_Sienna",
+    "https://fr.wikipedia.org/wiki/Toyota_Sienna"
+   ],
+   "span": [
+    2004,
+    2010
+   ]
+  },
+  "Toyota|Sienna|Sienna III": {
+   "agree": [
+    "de",
+    "pl",
+    "fr"
+   ],
+   "languages": {
+    "de": [
+     2010,
+     2020
+    ],
+    "fr": [
+     2010,
+     2020
+    ],
+    "pl": [
+     2010,
+     2020
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Toyota_Sienna",
+    "https://pl.wikipedia.org/wiki/Toyota_Sienna",
+    "https://fr.wikipedia.org/wiki/Toyota_Sienna"
+   ],
+   "span": [
+    2010,
+    2020
+   ]
+  },
+  "Toyota|Tacoma|Tacoma I": {
+   "agree": [
+    "en",
+    "fr"
+   ],
+   "languages": {
+    "en": [
+     2004,
+     2015
+    ],
+    "fr": [
+     2005,
+     2015
+    ]
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Toyota_Tacoma",
+    "https://fr.wikipedia.org/wiki/Toyota_Tacoma"
+   ],
+   "span": [
+    2004,
+    2015
+   ]
+  },
+  "Toyota|Verso|Verso": {
+   "agree": [
+    "de",
+    "pl",
+    "fr"
+   ],
+   "languages": {
+    "de": [
+     2009,
+     2018
+    ],
+    "fr": [
+     2009,
+     2018
+    ],
+    "pl": [
+     2009,
+     2018
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Toyota_Verso",
+    "https://pl.wikipedia.org/wiki/Toyota_Verso",
+    "https://fr.wikipedia.org/wiki/Toyota_Verso"
+   ],
+   "span": [
+    2009,
+    2018
+   ]
+  },
+  "Toyota|Yaris|XP13": {
+   "agree": [
+    "de",
+    "pl",
+    "fr"
+   ],
+   "languages": {
+    "de": [
+     2010,
+     2020
+    ],
+    "en": [
+     2013,
+     null
+    ],
+    "fr": [
+     2010,
+     2020
+    ],
+    "pl": [
+     2011,
+     2020
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Toyota_Yaris_%28XP13%29",
+    "https://pl.wikipedia.org/wiki/Toyota_Yaris",
+    "https://fr.wikipedia.org/wiki/Toyota_Yaris"
+   ],
+   "span": [
+    2010,
+    2020
+   ]
+  },
+  "Toyota|Yaris|XP21": {
+   "agree": [
+    "de",
+    "en",
+    "pl",
+    "fr"
+   ],
+   "languages": {
+    "de": [
+     2020,
+     null
+    ],
+    "en": [
+     2020,
+     null
+    ],
+    "fr": [
+     2020,
+     null
+    ],
+    "pl": [
+     2020,
+     null
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Toyota_Yaris_%28XP21%29",
+    "https://en.wikipedia.org/wiki/Toyota_Yaris_%28XP210%29",
+    "https://pl.wikipedia.org/wiki/Toyota_Yaris",
+    "https://fr.wikipedia.org/wiki/Toyota_Yaris"
+   ],
+   "span": [
+    2020,
+    null
+   ]
+  },
+  "Toyota|Yaris|XP9": {
+   "agree": [
+    "de",
+    "pl"
+   ],
+   "languages": {
+    "de": [
+     2005,
+     2011
+    ],
+    "fr": [
+     2005,
+     2016
+    ],
+    "pl": [
+     2005,
+     2011
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Toyota_Yaris_%28XP9%29",
+    "https://pl.wikipedia.org/wiki/Toyota_Yaris"
+   ],
+   "span": [
+    2005,
+    2011
+   ]
+  },
+  "Volkswagen|Crafter|Crafter I": {
+   "agree": [
+    "pl",
+    "fr"
+   ],
+   "languages": {
+    "en": [
+     2006,
+     null
+    ],
+    "fr": [
+     2006,
+     2016
+    ],
+    "pl": [
+     2006,
+     2016
+    ]
+   },
+   "sources": [
+    "https://pl.wikipedia.org/wiki/Volkswagen_Crafter",
+    "https://fr.wikipedia.org/wiki/Volkswagen_Crafter"
+   ],
+   "span": [
+    2006,
+    2016
+   ]
+  },
+  "Volkswagen|Crafter|Crafter II": {
+   "agree": [
+    "pl"
+   ],
+   "languages": {
+    "pl": [
+     2016,
+     null
+    ]
+   },
+   "sources": [
+    "https://pl.wikipedia.org/wiki/Volkswagen_Crafter"
+   ],
+   "span": [
+    2016,
+    null
+   ]
+  },
+  "Volkswagen|Eos|Eos": {
+   "agree": [
+    "de",
+    "en",
+    "pl",
+    "fr"
+   ],
+   "languages": {
+    "de": [
+     2006,
+     2015
+    ],
+    "en": [
+     2006,
+     2016
+    ],
+    "fr": [
+     2006,
+     2015
+    ],
+    "pl": [
+     2005,
+     2015
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Volkswagen_Eos",
+    "https://en.wikipedia.org/wiki/Volkswagen_Eos",
+    "https://pl.wikipedia.org/wiki/Volkswagen_Eos",
+    "https://fr.wikipedia.org/wiki/Volkswagen_Eos"
+   ],
+   "span": [
+    2006,
+    2015
+   ]
+  },
+  "Volkswagen|Golf|Golf VI": {
+   "agree": [
+    "de",
+    "en",
+    "pl",
+    "fr"
+   ],
+   "languages": {
+    "de": [
+     2008,
+     2012
+    ],
+    "en": [
+     2008,
+     2013
+    ],
+    "fr": [
+     2008,
+     2014
+    ],
+    "pl": [
+     2008,
+     2012
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Volkswagen_Golf_VI",
+    "https://en.wikipedia.org/wiki/Volkswagen_Golf_Mk6",
+    "https://pl.wikipedia.org/wiki/Volkswagen_Golf",
+    "https://fr.wikipedia.org/wiki/Volkswagen_Golf_VI"
+   ],
+   "span": [
+    2008,
+    2013
+   ]
+  },
+  "Volkswagen|Golf|Golf VII": {
+   "agree": [
+    "de",
+    "en",
+    "pl"
+   ],
+   "languages": {
+    "de": [
+     2012,
+     2021
+    ],
+    "en": [
+     2012,
+     2020
+    ],
+    "fr": [
+     2011,
+     2016
+    ],
+    "pl": [
+     2012,
+     2020
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Volkswagen_Golf_VII",
+    "https://en.wikipedia.org/wiki/Volkswagen_Golf_Mk7",
+    "https://pl.wikipedia.org/wiki/Volkswagen_Golf"
+   ],
+   "span": [
+    2012,
+    2021
+   ]
+  },
+  "Volkswagen|Golf|Golf VIII": {
+   "agree": [
+    "de",
+    "en",
+    "pl",
+    "fr"
+   ],
+   "languages": {
+    "de": [
+     2019,
+     null
+    ],
+    "en": [
+     2019,
+     null
+    ],
+    "fr": [
+     2020,
+     null
+    ],
+    "pl": [
+     2019,
+     null
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Volkswagen_Golf_VIII",
+    "https://en.wikipedia.org/wiki/Volkswagen_Golf_Mk8",
+    "https://pl.wikipedia.org/wiki/Volkswagen_Golf",
+    "https://fr.wikipedia.org/wiki/Volkswagen_Golf_VIII"
+   ],
+   "span": [
+    2019,
+    null
+   ]
+  },
+  "Volkswagen|Jetta|Jetta V": {
+   "agree": [
+    "en",
+    "pl",
+    "fr"
+   ],
+   "languages": {
+    "en": [
+     2005,
+     2010
+    ],
+    "fr": [
+     2005,
+     2010
+    ],
+    "pl": [
+     2005,
+     2011
+    ]
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Volkswagen_Jetta_%28A5%29",
+    "https://pl.wikipedia.org/wiki/Volkswagen_Jetta",
+    "https://fr.wikipedia.org/wiki/Volkswagen_Jetta"
+   ],
+   "span": [
+    2005,
+    2010
+   ]
+  },
+  "Volkswagen|Jetta|Jetta VI": {
+   "agree": [
+    "pl"
+   ],
+   "languages": {
+    "fr": [
+     2010,
+     2013
+    ],
+    "pl": [
+     2010,
+     2018
+    ]
+   },
+   "sources": [
+    "https://pl.wikipedia.org/wiki/Volkswagen_Jetta"
+   ],
+   "span": [
+    2010,
+    2018
+   ]
+  },
+  "Volkswagen|Phaeton|Phaeton I": {
+   "agree": [
+    "de",
+    "en",
+    "pl",
+    "fr"
+   ],
+   "languages": {
+    "de": [
+     2001,
+     2016
+    ],
+    "en": [
+     2001,
+     2016
+    ],
+    "fr": [
+     2002,
+     2016
+    ],
+    "pl": [
+     2002,
+     2016
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Volkswagen_Phaeton",
+    "https://en.wikipedia.org/wiki/Volkswagen_Phaeton",
+    "https://pl.wikipedia.org/wiki/Volkswagen_Phaeton",
+    "https://fr.wikipedia.org/wiki/Volkswagen_Phaeton"
+   ],
+   "span": [
+    2001,
+    2016
+   ]
+  },
+  "Volkswagen|Sharan|Sharan I": {
+   "agree": [
+    "en",
+    "pl",
+    "fr"
+   ],
+   "languages": {
+    "en": [
+     1995,
+     2010
+    ],
+    "fr": [
+     1995,
+     2010
+    ],
+    "pl": [
+     1995,
+     2010
+    ]
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Volkswagen_Sharan",
+    "https://pl.wikipedia.org/wiki/Volkswagen_Sharan",
+    "https://fr.wikipedia.org/wiki/Volkswagen_Sharan"
+   ],
+   "span": [
+    1995,
+    2010
+   ]
+  },
+  "Volkswagen|Sharan|Sharan II": {
+   "agree": [
+    "en",
+    "pl",
+    "fr"
+   ],
+   "languages": {
+    "en": [
+     2010,
+     2022
+    ],
+    "fr": [
+     2010,
+     2022
+    ],
+    "pl": [
+     2010,
+     2022
+    ]
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Volkswagen_Sharan",
+    "https://pl.wikipedia.org/wiki/Volkswagen_Sharan",
+    "https://fr.wikipedia.org/wiki/Volkswagen_Sharan"
+   ],
+   "span": [
+    2010,
+    2022
+   ]
+  },
+  "Volkswagen|Touareg|Touareg I": {
+   "agree": [
+    "en",
+    "pl",
+    "fr"
+   ],
+   "languages": {
+    "en": [
+     2002,
+     2010
+    ],
+    "fr": [
+     2002,
+     2010
+    ],
+    "pl": [
+     2002,
+     2010
+    ]
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Volkswagen_Touareg",
+    "https://pl.wikipedia.org/wiki/Volkswagen_Touareg",
+    "https://fr.wikipedia.org/wiki/Volkswagen_Touareg"
+   ],
+   "span": [
+    2002,
+    2010
+   ]
+  },
+  "Volkswagen|Touareg|Touareg II": {
+   "agree": [
+    "en",
+    "pl",
+    "fr"
+   ],
+   "languages": {
+    "en": [
+     2010,
+     2018
+    ],
+    "fr": [
+     2010,
+     2017
+    ],
+    "pl": [
+     2010,
+     2018
+    ]
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Volkswagen_Touareg",
+    "https://pl.wikipedia.org/wiki/Volkswagen_Touareg",
+    "https://fr.wikipedia.org/wiki/Volkswagen_Touareg"
+   ],
+   "span": [
+    2010,
+    2018
+   ]
+  },
+  "Volkswagen|Touareg|Touareg III": {
+   "agree": [
+    "en",
+    "pl",
+    "fr"
+   ],
+   "languages": {
+    "en": [
+     2018,
+     2026
+    ],
+    "fr": [
+     2018,
+     null
+    ],
+    "pl": [
+     2018,
+     2026
+    ]
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Volkswagen_Touareg",
+    "https://pl.wikipedia.org/wiki/Volkswagen_Touareg",
+    "https://fr.wikipedia.org/wiki/Volkswagen_Touareg"
+   ],
+   "span": [
+    2018,
+    2026
+   ]
+  },
+  "Volvo|V50|V50 I": {
+   "agree": [
+    "de",
+    "en",
+    "pl",
+    "fr"
+   ],
+   "languages": {
+    "de": [
+     2004,
+     2012
+    ],
+    "en": [
+     2004,
+     2012
+    ],
+    "fr": [
+     2004,
+     2012
+    ],
+    "pl": [
+     2004,
+     2012
+    ]
+   },
+   "sources": [
+    "https://de.wikipedia.org/wiki/Volvo_V50",
+    "https://en.wikipedia.org/wiki/Volvo_V50",
+    "https://pl.wikipedia.org/wiki/Volvo_V50",
+    "https://fr.wikipedia.org/wiki/Volvo_V50"
+   ],
+   "span": [
+    2004,
+    2012
+   ]
   }
  },
- "models": 251,
+ "models": 157,
  "note": "B61 stage 34: generation years from Wikipedia infoboxes (tools/collect-years-wiki.py)"
 }
