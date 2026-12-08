@@ -178,7 +178,9 @@ EU_NAMES = {("Hyundai", "Avante"): ["Elantra"], ("Hyundai", "Grand Starex"): ["H
             ("KG Mobility", "Rexton W"): ["Rexton"], ("KG Mobility", "Tivoli Air"): ["XLV"],
             ("Renault Korea", "XM3 / Arkana"): ["Arkana"], ("Renault Korea", "QM6"): ["Koleos"], ("Renault Korea", "QM5"): ["Koleos"],
             ("Renault Korea", "SM6"): ["Talisman"], ("Renault Korea", "QM3"): ["Captur"], ("Renault Korea", "Scenic E-Tech"): ["Scenic"],
-            ("Chevrolet Korea", "Trax Crossover"): ["Trax"]}
+            ("Chevrolet Korea", "Trax Crossover"): ["Trax"],
+            # Renault Korea sold in Europe under Renault names: SM3 L38 = Fluence (with Fluence Z.E.), SM5 L43 = Latitude.
+            ("Renault Korea", "SM3"): ["Fluence"], ("Renault Korea", "SM5"): ["Latitude"], ("Renault Korea", "Zoe"): ["ZOE"]}
 EU_BRAND = {"KG Mobility": ["KGM", "Ssangyong"], "Renault Korea": ["Renault"], "Chevrolet Korea": ["Chevrolet"]}
 EU_FUEL = {"petrol": {"p", "e85"}, "diesel": {"d"}, "hev": {"p_h", "d_h"}, "phev": {"phev", "dphev"}, "ev": {"ev"}, "lpg": {"lpg"}}
 
@@ -226,7 +228,8 @@ def eu_for(eu, brand, model, years, engine, siblings=()):
                     continue
                 size = row["cc"] or 0
                 # cm³ ± 30; a register that gives only litres (ADEME 2011–2015: «1.6») — ± 60.
-                tolerance = 60 if row.get("litres_only") else 30
+                # Ours only by litres in the name («1.3 TCe» — 1 332 cm³, «1.5 dCi» — 1 461) — ± 60 as well.
+                tolerance = 60 if row.get("litres_only") or not engine.get("cc") else 30
                 if not cc or not size or abs(size - cc) > tolerance:
                     continue
                 if fam in ("hev", "phev") or not kw or not row["kw"] or abs(row["kw"] - kw) <= 2:
@@ -281,7 +284,7 @@ def b61_for(b61, brand, model, years, engine, siblings=()):
                     if kw and row["kw"] and abs(row["kw"] - kw) <= 2:
                         found.append(row)
                     continue
-                if not cc or not row["cc"] or abs(row["cc"] - cc) > 30:
+                if not cc or not row["cc"] or abs(row["cc"] - cc) > (30 if engine.get("cc") else 60):
                     continue
                 if fam in ("hev", "phev") or not kw or not row["kw"] or abs(row["kw"] - kw) <= 2:
                     found.append(row)
@@ -552,10 +555,15 @@ def match(engine, listed):
     powered = [(min(abs(ps - p) / p for p in (o.get("power_ps"), o.get("system_power_ps")) if p), o) for o in same
                if ps and (o.get("power_ps") or o.get("system_power_ps"))]
     if powered:
-        gap, best = min(powered, key=lambda x: x[0])
+        # One engine, two rows (Trailblazer 1.35 FWD CVT and AWD 9AT): the row of our drive.
+        ours = drives(engine.get("drive"))
+        gap, best = min(powered, key=lambda x: (round(x[0], 3), not (ours & set(x[1].get("drives") or []))))
         hybrid_ice = fam in ("hev", "phev") and not best.get("system_power_ps") and best.get("power_ps", 0) < ps
         return best if gap <= 0.10 or hybrid_ice else None
-    return same[0] if same else None
+    if same:
+        ours = drives(engine.get("drive"))
+        return sorted(same, key=lambda o: not (ours & set(o.get("drives") or [])))[0]
+    return None
 
 
 def main():
