@@ -57,15 +57,16 @@ def fuel(name):
     up = name.upper()
     if "플러그인" in name or "PHEV" in up or "PLUG" in up:
         return "phev"
-    if "하이브리드" in name or "HEV" in up or "HYBRID" in up:
+    if "하이브리드" in name or re.search(r"(?<![A-Z])HEV(?![A-Z])", up) or "HYBRID" in up:  # not «CHEVROLET»
         return "hev"
     if "수소" in name or "FCEV" in up or "넥쏘" in name:
         return "fcev"
     if "일렉트릭" in name or "전기" in name or re.search(r"(?<![A-Z])EV(?![A-Z])", up) or "ELECTRIC" in up:
         return "ev"
-    if "LPI" in up or "LPG" in up or "LPLI" in up or "LPE" in up:
+    if "LPI" in up or "LPG" in up or "LPLI" in up or "LPE" in up or "LPDI" in up:
         return "lpg"
-    if "디젤" in name or "DIESEL" in up or "CRDI" in up or "VGT" in up or "XDI" in up or "LET" in up:
+    # «SCR» — urea after-treatment, diesel only («G4 렉스턴 2.2 7AT 2WD SCR»); «LET» — KGM's diesel family.
+    if "디젤" in name or "DIESEL" in up or "CRDI" in up or "VGT" in up or "XDI" in up or re.search(r"(?<![A-Z])(LET|SCR)(?![A-Z])", up):
         return "diesel"
     return "petrol"
 

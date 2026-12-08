@@ -312,6 +312,9 @@ SALES_ALIAS = {("Hyundai", "Santa-Fe"): "Santa Fe", ("Hyundai", "IONIQ"): "Ioniq
 # its code («쏘나타(DN8)»), else by its model year, else when the engine exists in one generation of the model only.
 LABEL_PREFIX = re.compile(r"^(쉐보레|제네시스|현대|한국GM|르노삼성|르노)\s+")
 LABEL_GENERIC = {"PE", "FL", "EV", "LWB", "PBV", "II", "III", "DM"}
+# Names the register uses and our sources do not: «봉고 1톤» (Bongo III), «G4 렉스턴» (Rexton Y400 at launch),
+# «콜레오스» (Grand Koleos 2024).
+LABEL_ALIAS = {("Kia", "Bongo III"): {"봉고"}, ("KG Mobility", "Rexton"): {"G4렉스턴"}, ("Renault Korea", "Grand Koleos"): {"콜레오스"}}
 TURBO = re.compile(r"T-?GDI|TURBO|T-MPI|TGDI|\bT\b|\dT\b|터보", re.I)
 
 
@@ -377,14 +380,14 @@ def load_label(wiki):
         models[(gen["brand"], gen["model"])].append(gen)
     keys = []
     for (brand, model), gens in models.items():
-        for key in label_keys(gens[0].get("native_name")) | label_keys(model):
+        for key in label_keys(gens[0].get("native_name")) | label_keys(model) | LABEL_ALIAS.get((brand, model), set()):
             keys.append((key, brand, model))
     keys.sort(key=lambda k: -len(k[0]))
     family = {"Hyundai": {"Hyundai", "Genesis"}}
     for row in rows:
         if not row["brand"]:
             continue
-        name = row["name"].upper().replace("Ⅲ", "3")
+        name = re.sub(r"^(CHEVROLET|쉐보레)\s+", "", row["name"].upper().replace("Ⅲ", "3"))
         hit = next(((b, m) for k, b, m in keys if b in family.get(row["brand"], {row["brand"]}) and label_prefix(name, k)), None)
         if not hit:
             continue
