@@ -304,6 +304,104 @@ SALES_ALIAS = {("Hyundai", "Santa-Fe"): "Santa Fe", ("Hyundai", "IONIQ"): "Ioniq
                ("KG Mobility", "Chairman"): "Chairman W"}
 
 
+
+# The Korean fuel-label register (Korea Energy Agency, data.go.kr/data/15083023 — a file, no key; tools/kr_label_import.py
+# -> data/kr-label.json): the certification name of every version sold in Korea since about 2015 — generation code,
+# size and fuel, often gearbox and drive. The same market as Wikipedia's Korean tables: it confirms the engine (fuel,
+# litres ± 0.06, turbo or not), the gearbox (speeds, or type only) and the drive. A row is given to one generation: by
+# its code («쏘나타(DN8)»), else by its model year, else when the engine exists in one generation of the model only.
+LABEL_PREFIX = re.compile(r"^(쉐보레|제네시스|현대|한국GM|르노삼성|르노)\s+")
+LABEL_GENERIC = {"PE", "FL", "EV", "LWB", "PBV", "II", "III", "DM"}
+TURBO = re.compile(r"T-?GDI|TURBO|T-MPI|TGDI|\bT\b|\dT\b|터보", re.I)
+
+
+def label_keys(native):
+    """«쉐보레 말리부» -> {"말리부"}; «XM3 → 아르카나» -> {"XM3", "아르카나"}; «봉고 Ⅲ» -> {"봉고3"}."""
+    keys = set()
+    for part in re.split(r"/|→", re.sub(r"\(.*?\)", "", native or "")):
+        part = LABEL_PREFIX.sub("", part.strip()).replace("Ⅲ", "3").replace(" ", "")
+        if part:
+            keys.add(part.upper())
+    return keys
+
+
+def _kind(char):
+    return "d" if char.isdigit() else "l" if "A" <= char <= "Z" else "h" if "가" <= char <= "힣" else ""
+
+
+def label_prefix(name, key):
+    """The name starts with the key, spaces ignored, and the key ends there: «SM6 2.0» / «아반떼1.6» / «K5(JF)» are
+    SM6, 아반떼, K5; «K52», «레이» of «레이싱» are not."""
+    taken, i = "", 0
+    while i < len(name) and len(taken) < len(key):
+        if name[i] != " ":
+            taken += name[i]
+        i += 1
+    if taken != key:
+        return False
+    nxt = name[i:i + 1]
+    return not nxt or nxt == " " or not _kind(nxt) or _kind(nxt) != _kind(key[-1])
+
+
+def gen_codes(generation):
+    return {c for c in re.findall(r"[A-Z]{1,3}\d{0,3}[A-Z]?\d?", (generation or "").upper()) if len(c) >= 2} - LABEL_GENERIC
+
+
+def engine_key(engine):
+    fam = fuel_family(engine.get("fuel"))
+    litre = (engine["cc"] / 1000) if engine.get("cc") else litres(engine.get("name"))
+    turbo = fam == "diesel" or bool(TURBO.search(engine.get("name") or ""))
+    return fam, litre, turbo
+
+
+def label_same(row, engine):
+    fam, litre, turbo = engine_key(engine)
+    if fam in ("ev", "fcev") or not litre or not row["litres"] or row["fuel"] != fam:
+        return False
+    if abs(row["litres"] - litre) > 0.06:
+        return False
+    # Hyundai, Kia and Genesis write «T-GDI» in the certification name; KGM («무쏘 가솔린 2.0» — the 2.0 turbo), Renault
+    # Korea («SM6 1.3» — a TCe) and GM Korea («트랙스 1.4» — a turbo) do not, so there the size and fuel decide.
+    return fam == "diesel" or row["brand"] not in ("Hyundai", "Kia") or row["turbo"] == turbo
+
+
+def load_label(wiki):
+    """{(brand, model, generation): [label rows]} — each row to one generation or to none."""
+    path = os.path.join(ROOT, "data", "kr-label.json")
+    out = collections.defaultdict(list)
+    if not os.path.exists(path):
+        return out
+    rows = json.load(open(path, encoding="utf8"))["rows"]
+    models = collections.defaultdict(list)
+    for gen in wiki:
+        models[(gen["brand"], gen["model"])].append(gen)
+    keys = []
+    for (brand, model), gens in models.items():
+        for key in label_keys(gens[0].get("native_name")) | label_keys(model):
+            keys.append((key, brand, model))
+    keys.sort(key=lambda k: -len(k[0]))
+    family = {"Hyundai": {"Hyundai", "Genesis"}}
+    for row in rows:
+        if not row["brand"]:
+            continue
+        name = row["name"].upper().replace("Ⅲ", "3")
+        hit = next(((b, m) for k, b, m in keys if b in family.get(row["brand"], {row["brand"]}) and label_prefix(name, k)), None)
+        if not hit:
+            continue
+        gens = [g for g in models[hit] if span(g.get("years"))]
+        code = (row.get("code") or "").upper().split(" ")[0]
+        chosen = [g for g in gens if code and any(code.startswith(c) for c in gen_codes(g.get("generation")))]
+        if not chosen and row.get("year"):
+            chosen = [g for g in gens if span(g["years"])[0] <= row["year"] <= span(g["years"])[1]]
+            if len(chosen) > 1:
+                chosen = [g for g in chosen if span(g["years"])[0] <= row["year"] - 1]
+        if not chosen:
+            chosen = [g for g in gens if span(g["years"])[1] >= 2012 and any(label_same(row, e) for e in g["engines"])]
+        if len(chosen) == 1:
+            out[(hit[0], hit[1], chosen[0].get("generation", ""))].append(row)
+    return out
+
+
 def sales_rank(wiki):
     path = os.path.join(ROOT, "data", "kr-sales.json")
     if not os.path.exists(path):
@@ -378,6 +476,9 @@ def main():
     eu = load_eu()
     ranks = sales_rank(wiki)
     b61 = load_b61()
+    label = load_label(wiki)
+    label_disputes = []
+    official = {}
     spans = collections.defaultdict(list)
     for gen in wiki:
         if span(gen.get("years")):
@@ -437,6 +538,39 @@ def main():
                 their_drive = set("".join(r["drive"] for r in rows_src))
                 if ("AWD" in ours_drive and "4" in their_drive) or (ours_drive and "AWD" not in ours_drive and their_drive == {"2"}):
                     status["привод"] = add_voice(status["привод"] or "одна база: Википедия", src)
+            mine = [r for r in label.get((gen["brand"], gen["model"], gen.get("generation", "")), []) if label_same(r, engine)]
+            if mine:
+                src = "реестр Кореи"
+                status["мотор"] = add_voice(status["мотор"], src)
+                ours_box = gearboxes(engine.get("gearbox"))
+                their_box = {b for r in mine for b in r["gearbox"]}
+                speeds = {b for b in their_box if b not in ("a", "m")}
+                if ours_box and speeds and ours_box & speeds:
+                    status["коробка"] = add_voice(status["коробка"] or "одна база: Википедия", src)
+                elif ours_box and their_box:
+                    types = {"m" if b.endswith("MT") else "a" for b in ours_box}
+                    theirs = {b if b in ("a", "m") else ("m" if b.endswith("MT") else "a") for b in their_box}
+                    if types & theirs:
+                        status["коробка"] = add_voice(status["коробка"] or "одна база: Википедия", src + " (тип)")
+                    list_box = gearboxes((other or {}).get("transmission_native"))
+                    # Another Wikipedia row of the same engine with that gearbox (Venue 1.6 6MT and IVT, Ray 1.0 CVT
+                    # and 4AT) is another version or period, not an error of this row.
+                    sibling = any(e is not engine and engine_key(e) == engine_key(engine) and gearboxes(e.get("gearbox")) & speeds
+                                  for e in gen["engines"])
+                    if sibling:
+                        pass
+                    elif speeds and list_box and list_box & speeds and not ours_box & speeds:
+                        # The price list and the register — the maker and the state, the same market — agree and
+                        # Wikipedia does not (Musso Q300 2.0 turbo: «6MT / 6AT» vs «자동 8단» and «8AT»): theirs.
+                        official[id(engine)] = (other.get("transmission_native"), engine.get("gearbox"))
+                        status["коробка"] = "подтверждено: прайс-лист + реестр Кореи"
+                    elif speeds and not ours_box & speeds and not types & theirs:
+                        label_disputes.append((gen["brand"], gen["model"], gen.get("generation"), engine.get("name"),
+                                               engine.get("gearbox"), sorted(speeds), mine[0]["name"]))
+                ours_drive = drives(engine.get("drive"))
+                their_drive = {d for r in mine for d in r["drive"]}
+                if ours_drive and their_drive and (their_drive & ours_drive or "2WD" in their_drive and ours_drive & {"FWD", "RWD"}):
+                    status["привод"] = add_voice(status["привод"] or "одна база: Википедия", src)
             for name, value in status.items():
                 if value:
                     counts[(name, value.split(":")[0])] += 1
@@ -447,7 +581,7 @@ def main():
                 "Версия": engine.get("name", ""), "Топливо": FUEL.get((engine.get("fuel") or "").lower(), engine.get("fuel") or ""),
                 "Электрификация": ELECTRIC.get((engine.get("fuel") or "").lower(), ""),
                 "Объём, см³": engine.get("cc") or (other or {}).get("cc") or "", "Мощность, л.с.": ps or "", "Мощность, кВт": kw or "",
-                "Коробка": engine.get("gearbox") or "", "Привод": engine.get("drive") or "", "Рынок": engine.get("market", ""),
+                "Коробка": official[id(engine)][0] if id(engine) in official else engine.get("gearbox") or "", "Привод": engine.get("drive") or "", "Рынок": engine.get("market", ""),
                 "Линии (комплектации)": "; ".join(gen.get("trims") or []),
                 "Место по продажам в Корее": ranks.get((gen["brand"], gen["model"]), ("", ""))[0],
                 "Продажи в Корее 2015–2025": ranks.get((gen["brand"], gen["model"]), ("", ""))[1],
@@ -455,7 +589,8 @@ def main():
                 "Подтверждение: коробка": status["коробка"] or ("одна база: Википедия" if engine.get("gearbox") else ""),
                 "Подтверждение: привод": status["привод"] or ("одна база: Википедия" if engine.get("drive") else ""),
                 "Второй источник": " ".join(f.get("source", "") for f in listed_files[:1]) if other else "",
-                "Примечание": gen.get("notes", ""), "Источник": " ".join(gen.get("sources") or []),
+                "Примечание": (f"Коробка по прайс-листу и реестру Кореи; Википедия — {official[id(engine)][1]}. " if id(engine) in official else "")
+                + gen.get("notes", ""), "Источник": " ".join(gen.get("sources") or []),
             })
     # A current price list describes today's phase only. A dispute where another version of the same engine in the same
     # generation agrees with the list is another period, not a dispute (Sportage NQ5 1.6 T-GDi: 7DCT before the
@@ -485,6 +620,8 @@ def main():
     print(f"{len(wiki)} generations, {len(rows)} engines, price lists for {len(lists)} generations -> {os.path.relpath(OUT, ROOT)}")
     for key, n in sorted(counts.items()):
         print(" ", key, n)
+    for item in label_disputes:
+        print("  реестр Кореи — другая коробка:", *item)
 
 
 if __name__ == "__main__":
