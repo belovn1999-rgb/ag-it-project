@@ -168,6 +168,72 @@ def epa_for(epa, brand, model, years, engine, siblings=()):
     return found
 
 
+# The European registers (B61): EEA (EU new-car register: make, model, fuel, cm³, kW, years registered), ADEME
+# (France) and VCA (UK): year, kW, litres / cm³, fuel, gearbox type (m / a), drive (4 / 2). A Korean model sold in
+# Europe under its name or another. They confirm the engine by fuel, size and power (kW ± 2; a hybrid — by size, the
+# register's kW is the combustion engine's), ADEME and VCA also the gearbox type and all-wheel drive. Only confirm.
+EU_NAMES = {("Hyundai", "Avante"): ["Elantra"], ("Hyundai", "Grand Starex"): ["H-1"], ("Hyundai", "Casper Electric"): ["Inster"],
+            ("Kia", "K5"): ["Optima"], ("Kia", "Morning"): ["Picanto"], ("Kia", "Niro EV"): ["Niro"], ("Kia", "Niro Plus"): ["Niro"],
+            ("KG Mobility", "Korando C"): ["Korando"], ("KG Mobility", "Korando Turismo"): ["Rodius"],
+            ("KG Mobility", "Rexton W"): ["Rexton"], ("KG Mobility", "Tivoli Air"): ["XLV"],
+            ("Renault Korea", "XM3 / Arkana"): ["Arkana"], ("Renault Korea", "QM6"): ["Koleos"], ("Renault Korea", "QM5"): ["Koleos"],
+            ("Renault Korea", "SM6"): ["Talisman"], ("Renault Korea", "QM3"): ["Captur"], ("Renault Korea", "Scenic E-Tech"): ["Scenic"],
+            ("Chevrolet Korea", "Trax Crossover"): ["Trax"]}
+EU_BRAND = {"KG Mobility": ["KGM", "Ssangyong"], "Renault Korea": ["Renault"], "Chevrolet Korea": ["Chevrolet"]}
+EU_FUEL = {"petrol": {"p", "e85"}, "diesel": {"d"}, "hev": {"p_h", "d_h"}, "phev": {"phev", "dphev"}, "ev": {"ev"}, "lpg": {"lpg"}}
+
+
+def load_eu():
+    out = collections.defaultdict(list)
+    path = os.path.join(ROOT, "data", "eea-registrations.json")
+    if os.path.exists(path):
+        for make, model, fuel, cm3, kw, years, _c in json.load(open(path, encoding="utf8"))["rows"]:
+            if years:
+                out[(make, model)].append({"src": "EEA", "fuel": fuel, "cc": cm3, "kw": kw, "years": (min(years), max(years)),
+                                           "box": "", "drive": ""})
+    for name, src in (("ademe-vehicles.json", "ADEME"), ("vca-vehicles.json", "VCA")):
+        path = os.path.join(ROOT, "data", name)
+        if os.path.exists(path):
+            for make, model, year, kw, lit, cm3, fuel, box, drive in json.load(open(path, encoding="utf8"))["rows"]:
+                out[(make, model)].append({"src": src, "fuel": fuel, "cc": cm3 or round((lit or 0) * 1000), "litres_only": not cm3,
+                                           "kw": kw, "years": (year, year), "box": box, "drive": drive})
+    return out
+
+
+def eu_for(eu, brand, model, years, engine, siblings=()):
+    fam = fuel_family(engine.get("fuel"))
+    gen = span(years)
+    if not gen or fam == "fcev":
+        return []
+    cc = engine.get("cc") or (round(litres(engine.get("name")) * 1000) if litres(engine.get("name")) else None)
+    ps = engine.get("ps") or (round(engine["kw"] / 0.7355) if engine.get("kw") else None)
+    kw = engine.get("kw") or (ps * 0.7355 if ps else None)
+    found = []
+    for make in EU_BRAND.get(brand, [brand]):
+        for name in EU_NAMES.get((brand, model), [model]):
+            for row in eu.get((make, name), []):
+                their = row["years"]
+                if min(their[1], gen[1]) < max(their[0], gen[0]):
+                    continue
+                mine = overlap_years(their, gen)
+                if any(other != gen and overlap_years(their, other) > mine for other in siblings):
+                    continue
+                if row["fuel"] not in EU_FUEL.get(fam, set()):
+                    continue
+                if fam == "ev":
+                    if kw and row["kw"] and abs(row["kw"] - kw) <= 2:
+                        found.append(row)
+                    continue
+                size = row["cc"] or 0
+                # cm³ ± 30; a register that gives only litres (ADEME 2011–2015: «1.6») — ± 60.
+                tolerance = 60 if row.get("litres_only") else 30
+                if not cc or not size or abs(size - cc) > tolerance:
+                    continue
+                if fam in ("hev", "phev") or not kw or not row["kw"] or abs(row["kw"] - kw) <= 2:
+                    found.append(row)
+    return found
+
+
 def add_voice(status, voice):
     """«одна база: Википедия» + EPA -> «подтверждено: Википедия + EPA»; a confirmed one gets the third voice."""
     if status.startswith("подтверждено"):
@@ -218,6 +284,7 @@ def main():
     wiki = json.load(open(WIKI, encoding="utf8"))["rows"]
     lists = load_lists(args.vin)
     epa = load_epa()
+    eu = load_eu()
     spans = collections.defaultdict(list)
     for gen in wiki:
         if span(gen.get("years")):
@@ -262,6 +329,20 @@ def main():
                 us_drive = {{"передний": "FWD", "полный": "AWD", "задний": "RWD"}.get(r["Привод"]) for r in us} - {None}
                 if us_drive & drives(engine.get("drive")):
                     status["привод"] = add_voice(status["привод"] or "одна база: Википедия", "EPA")
+            europe = eu_for(eu, gen["brand"], gen["model"], gen.get("years"), engine, spans[(gen["brand"], gen["model"])])
+            for src in sorted({r["src"] for r in europe}):
+                rows_src = [r for r in europe if r["src"] == src]
+                status["мотор"] = add_voice(status["мотор"], src)
+                if ps and fuel_family(engine.get("fuel")) not in ("hev", "phev") and any(r["kw"] for r in rows_src):
+                    status["мощность"] = add_voice(status["мощность"] or "одна база: Википедия", src)
+                types = {"m" if b.endswith("MT") else "a" for b in gearboxes(engine.get("gearbox"))}
+                their_types = set("".join(r["box"] for r in rows_src))
+                if types and their_types and types & their_types:
+                    status["коробка"] = add_voice(status["коробка"] or "одна база: Википедия", src + " (тип)")
+                ours_drive = drives(engine.get("drive"))
+                their_drive = set("".join(r["drive"] for r in rows_src))
+                if ("AWD" in ours_drive and "4" in their_drive) or (ours_drive and "AWD" not in ours_drive and their_drive == {"2"}):
+                    status["привод"] = add_voice(status["привод"] or "одна база: Википедия", src)
             for name, value in status.items():
                 if value:
                     counts[(name, value.split(":")[0])] += 1
