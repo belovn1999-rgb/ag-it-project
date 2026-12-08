@@ -41,9 +41,9 @@ COLUMNS = ["Марка", "Модель", "Название (родное)", "П�
            "Подтверждение: мотор", "Подтверждение: мощность", "Подтверждение: коробка", "Подтверждение: привод",
            "Второй источник", "Примечание", "Источник"]
 # Names of the European market (registers, B61, ultimatespecs) for Chinese-market models.
-EU_NAMES = {("BYD", "Yuan Plus"): ["Atto 3"], ("BYD", "Song Plus"): ["Seal U"], ("BYD", "Seagull"): ["Dolphin Surf"],
+EU_NAMES = {("BYD", "Yuan Plus"): ["Atto 3", "ATTO 3"], ("BYD", "Han"): ["Han", "HAN"], ("BYD", "Song Plus"): ["Seal U"], ("BYD", "Seagull"): ["Dolphin Surf"],
             ("BYD", "Song L"): ["Sealion 7"], ("BYD", "Sealion 06"): ["Seal U"], ("BYD", "Yuan Up"): ["Atto 2"],
-            ("BYD", "Seal 06"): ["Seal 6"], ("Geely", "Xingyue L"): ["Monjaro"], ("Geely", "Galaxy E5"): ["EX5"],
+            ("BYD", "Seal 06"): ["Seal 6"], ("Geely", "Xingyue L"): ["Monjaro"], ("Geely", "Galaxy E5"): ["EX5", "E5"],
             ("Geely", "Galaxy Starship 7"): ["Starray EM-i"], ("Geely", "Xingyuan"): ["EX2"], ("Chery", "Tiggo 8"): ["Tiggo 8"],
             ("Haval", "Big Dog"): ["Dargo"], ("Changan", "CS75 Plus"): ["CS75"], ("Deepal", "S05"): ["S05"],
             ("Leapmotor", "C10"): ["C10"], ("Xpeng", "X9"): ["X9"], ("Zeekr", "009"): ["009"], ("Buick", "Envision"): ["Envision"],
