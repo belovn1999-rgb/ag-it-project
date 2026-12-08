@@ -234,6 +234,60 @@ def eu_for(eu, brand, model, years, engine, siblings=()):
     return found
 
 
+# The European catalog (B61, data/model-engines.csv) — the same model sold in Europe, read from ADAC, autocentrum and
+# ultimatespecs (independent of Wikipedia). Each version is a voice named by its source; same matching as the
+# registers; gearbox type and drive from the row.
+B61_FUEL = {"бензин": "petrol", "дизель": "diesel", "гибрид": "hev", "плагин-гибрид": "phev", "электро": "ev", "газ (LPG)": "lpg"}
+
+
+def load_b61():
+    out = collections.defaultdict(list)
+    for row in csv.DictReader(open(os.path.join(ROOT, "data", "model-engines.csv"), encoding="utf-8-sig"), delimiter=";"):
+        if row.get("Рынок"):
+            continue
+        years = span(row.get("Годы версии") or row.get("Годы (проверено)") or row.get("Годы (источник)"))
+        if not years:
+            continue
+        kw = row.get("Мощность, кВт") or ""
+        out[(row["Марка"], row["Модель"])].append({
+            "src": (row.get("Источник") or "справочник ЕС").split()[0], "fuel": B61_FUEL.get(row["Топливо"], ""),
+            "cc": int(row["Объём, см³"]) if (row.get("Объём, см³") or "").isdigit() else 0,
+            "kw": float(kw.replace(",", ".")) if re.fullmatch(r"[\d.,]+", kw) else 0, "years": years,
+            "box": {"автомат": "a", "механика": "m"}.get(row.get("Коробка"), ""),
+            "drive": {"полный": "4", "передний": "2", "задний": "2"}.get(row.get("Привод"), "")})
+    return out
+
+
+def b61_for(b61, brand, model, years, engine, siblings=()):
+    fam = fuel_family(engine.get("fuel"))
+    gen = span(years)
+    if not gen:
+        return []
+    cc = engine.get("cc") or (round(litres(engine.get("name")) * 1000) if litres(engine.get("name")) else None)
+    ps = engine.get("ps") or (round(engine["kw"] / 0.7355) if engine.get("kw") else None)
+    kw = engine.get("kw") or (ps * 0.7355 if ps else None)
+    found = []
+    for make in EU_BRAND.get(brand, [brand]):
+        for name in EU_NAMES.get((brand, model), [model]):
+            for row in b61.get((make, name), []):
+                their = row["years"]
+                if min(their[1], gen[1]) < max(their[0], gen[0]):
+                    continue
+                if any(other != gen and overlap_years(their, other) > overlap_years(their, gen) for other in siblings):
+                    continue
+                if row["fuel"] != fam:
+                    continue
+                if fam == "ev":
+                    if kw and row["kw"] and abs(row["kw"] - kw) <= 2:
+                        found.append(row)
+                    continue
+                if not cc or not row["cc"] or abs(row["cc"] - cc) > 30:
+                    continue
+                if fam in ("hev", "phev") or not kw or not row["kw"] or abs(row["kw"] - kw) <= 2:
+                    found.append(row)
+    return found
+
+
 def add_voice(status, voice):
     """«одна база: Википедия» + EPA -> «подтверждено: Википедия + EPA»; a confirmed one gets the third voice."""
     if status.startswith("подтверждено"):
@@ -285,6 +339,7 @@ def main():
     lists = load_lists(args.vin)
     epa = load_epa()
     eu = load_eu()
+    b61 = load_b61()
     spans = collections.defaultdict(list)
     for gen in wiki:
         if span(gen.get("years")):
@@ -330,6 +385,7 @@ def main():
                 if us_drive & drives(engine.get("drive")):
                     status["привод"] = add_voice(status["привод"] or "одна база: Википедия", "EPA")
             europe = eu_for(eu, gen["brand"], gen["model"], gen.get("years"), engine, spans[(gen["brand"], gen["model"])])
+            europe += b61_for(b61, gen["brand"], gen["model"], gen.get("years"), engine, spans[(gen["brand"], gen["model"])])
             for src in sorted({r["src"] for r in europe}):
                 rows_src = [r for r in europe if r["src"] == src]
                 status["мотор"] = add_voice(status["мотор"], src)
