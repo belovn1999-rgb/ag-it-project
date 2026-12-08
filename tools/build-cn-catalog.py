@@ -3,7 +3,11 @@
 (tools/build-kr-catalog.py, whose helpers this reuses).
 
 First voice: Wikipedia (en, zh) — data/model-cn-wiki.json, a generation per row with its engines. Confirming voices:
-  - MIIT register (data/cn-miit.json, tools/cn_miit_import.py): the official declaration of every type on sale —
+  - MIIT register — NOT USED (2026-12-08): the search of yhgscx.miit.gov.cn is guarded by a slider check against
+    automatic use («检测到非人为操作»); asking its service directly goes around that check, so the data was deleted and
+    the importer removed. The code below reads data/cn-miit.json only if such a file is ever obtained the allowed way
+    (an official download or the owner's own export); without it the MIIT voice is silent. It was meant as:
+    the official declaration of every type on sale —
     displacement, rated power (kW), motor peak power, gearbox type, month of publication; a row belongs to a
     generation by its month (two years in common or within the generation; not when it fits another generation of
     the model as well); engine — same energy kind and displacement ± 30 ml; power ± 3 % (ICE: rated power; EV: motor
@@ -106,8 +110,16 @@ def fam_of(engine):
     return "ice"
 
 
+# The new list writes codes (the page's own formatter): 1 手动, 2 自动, 3 无级, 4 双离合, 5 MT, 6 AT, 7 AMT, 8 CVT, 9 DCT,
+# 10 其它, 11 中央减速器 (single reduction); drive (dictionary FC_DRIVER_MODEL): 1 front, 2 rear, 3–5 all-wheel.
+BOX_CODE = {"1": "MT", "2": "AT", "3": "CVT", "4": "DCT", "5": "MT", "6": "AT", "7": "AMT", "8": "CVT", "9": "DCT", "11": "减速器"}
+DRIVE_CODE = {"1": "FWD", "2": "RWD", "3": "AWD", "4": "AWD", "5": "AWD"}
+
+
 def box_type(text):
-    text = (text or "").upper()
+    text = BOX_CODE.get(str(text or ""), text or "").upper()
+    if "减速器" in text or "固定速比" in text:
+        return "single"
     if "MT" in text and "AMT" not in text or "手动" in text:
         return "m"
     if "CVT" in text or "无级" in text:
@@ -230,6 +242,10 @@ def main():
                 theirs = {box_type(r.get("transmissionType")) for r in mine} - {""}
                 if ours and ours in theirs:
                     status["коробка"] = kr.add_voice(status["коробка"] or "одна база: Википедия", "реестр Китая (MIIT, тип)")
+                ours_drive = kr.drives(engine.get("drive"))
+                their_drive = {DRIVE_CODE.get(str(r.get("drivingType"))) for r in mine} - {None}
+                if ours_drive & their_drive:
+                    status["привод"] = kr.add_voice(status["привод"] or "одна база: Википедия", "реестр Китая (MIIT)")
             engine_kr = dict(engine)
             if fam_of(engine) == "phev":
                 engine_kr["fuel"] = "plug-in hybrid"
