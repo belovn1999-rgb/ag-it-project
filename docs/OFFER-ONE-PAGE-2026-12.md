@@ -237,3 +237,13 @@ stawka» → «Na gotowo», «Wyślij», «Co zobaczy klient». Вкладки:
 **Страница клиента оффера с аукциона — ОТКРЫТО** (владелец 08.12: «посмотрим ещё, как лучше»): 1 — одной страницей, как
 у дилера (9.49), или 2 — вкладками «Stan auta · Wyposażenie i opony · Dokumenty i sprawdzenie» (макет
 `etap2/vkladki-klient.jpg`); вкладки у дилера пересматривают решение 9.49. Волна 9 — после решения.
+
+### Волна 8 — оффер с аукциона у менеджера (08.12, 9.51, платформа `8cd6551a`, **не выложено**, без миграций)
+
+- Одна страница, как у дилера и лота: шапка отчёта (название, VIN, плитки, плашки) и **плашка вывода** («Auto OK — polecamy do licytacji») — только у менеджера; лента фото отчёта с глазками — «Główne», порядок, что видит клиент (`data.photo_pick`, главное всегда первым; «Główne» пишет `auction_offer.main_photo`).
+- Справа: «Dla kogo», способ покупки, «Licytacja» (страна, дата, час, «Brakuje: …»), «Stawka» → «Na gotowo», «Wyślij klientowi», «Co zobaczy klient» с блоками листа аукциона. Строки «Cena w ogłoszeniu» у аукциона нет.
+- Вкладки по варианту C: **Szkody** (Stan, повреждения с глазком «Zdjęcia uszkodzeń», переключатель «Pokaż klientowi koszt naprawy w Polsce») · **Stan i wyposażenie** (оснащение, документы, шины) · **Ocena** (вывод, «Jak sprawdzono», торги) · **Kalkulacja** · **Klient** · **Raport** (источник отчёта, «brak w raporcie: N», «Uzupełnij po VIN»).
+- Блоки — те же, что видит клиент: `offers.partials.auction.*`, данные — `App\Offers\Auction\AuctionPageView`; страница клиента собрана из тех же кусков, разметка сверена — та же. Формула, ставка, PDF и тексты клиенту не менялись.
+- Проверено: тесты «Офферы» 467, «Cars» 36, «Zrok» 913 — зелёные; 1440 и 375 px, прокрутки вбок нет. Картинка «было / стало» — `~/cloude/.tools/ux-offer/one-page/etap2/volna8-bylo-stalo.jpg` (вне git).
+- Открыто: вид страницы клиента у аукциона (одна страница как 9.49 или вкладками) — решает владелец, потом волна 9.
+
