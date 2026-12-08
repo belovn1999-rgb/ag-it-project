@@ -90,6 +90,93 @@ def drives(text):
     return out
 
 
+# The US register (EPA, data/model-engines-us.csv, B61 stage 27): a Korean model sold in the US under its name or
+# another. It has no power; it confirms the engine (fuel and litres within the generation's years), the gearbox and
+# the drive. A US version may have another gearbox than the Korean one — the EPA only confirms, never disputes.
+US_NAMES = {("Hyundai", "Avante"): ["Elantra"], ("Hyundai", "Grandeur"): ["Azera"], ("Kia", "K5"): ["K5", "Optima"],
+            ("Kia", "K3"): ["Forte"], ("Kia", "K7"): ["Cadenza"], ("Kia", "K9"): ["K900"], ("Kia", "Mohave"): ["Borrego"],
+            ("Kia", "Carnival"): ["Carnival", "Sedona"], ("Chevrolet Korea", "Bolt EV"): ["Bolt EV", "BOLT"],
+            ("Chevrolet Korea", "Trailblazer"): ["Trailblazer", "TrailBlazer"]}
+US_BRAND = {"Chevrolet Korea": "Chevrolet"}
+US_FUEL = {"бензин": "petrol", "дизель": "diesel", "гибрид": "hev", "плагин-гибрид": "phev", "электро": "ev"}
+
+
+def us_gearbox(text):
+    text = text or ""
+    speeds = re.search(r"(\d+) ступ", text)
+    if "вариатор" in text:
+        return "CVT"
+    if "одна ступень" in text:
+        return "1-reduction"
+    if speeds:
+        kind = "MT" if "механика" in text else "DCT" if "робот" in text else "AT"
+        return speeds.group(1) + kind
+    return ""
+
+
+def span(years):
+    found = [int(y) for y in re.findall(r"(?:19|20)\d\d", years or "")]
+    if not found:
+        return None
+    return found[0], (found[-1] if len(found) > 1 and not str(years).strip().endswith(("–", "-")) else 2026)
+
+
+def load_epa():
+    path = os.path.join(ROOT, "data", "model-engines-us.csv")
+    out = collections.defaultdict(list)
+    if os.path.exists(path):
+        for row in csv.DictReader(open(path, encoding="utf-8-sig"), delimiter=";"):
+            out[(row["Марка"], row["Модель"])].append(row)
+    return out
+
+
+def overlap_years(a, b):
+    return min(a[1], b[1]) - max(a[0], b[0]) + 1
+
+
+def epa_for(epa, brand, model, years, engine, siblings=()):
+    """The EPA rows of the same model, overlapping years, fuel family and litres (± 0.1); not for EVs."""
+    fam = fuel_family(engine.get("fuel"))
+    gen = span(years)
+    litre = (engine["cc"] / 1000) if engine.get("cc") else litres(engine.get("name"))
+    if fam in ("ev", "fcev", "lpg") or not gen or not litre:
+        return []
+    name_up = (engine.get("name") or "").upper()
+    turbo = re.search(r"T-?GDI|TURBO|T-MPI|TGDI|\bT\b|CRDI|VGT|E-VGT", name_up) or fam == "diesel"
+    found = []
+    for name in US_NAMES.get((brand, model), [model]):
+        for row in epa.get((US_BRAND.get(brand, brand), name), []):
+            their = span(row["Годы"])
+            try:
+                their_l = float(row["Объём, л"] or 0)
+            except ValueError:
+                continue
+            # Turbo or not, as the engine name says («T-GDi», «turbo», «T-MPI») — a 1.6 MPI is not the US 1.6 T-GDi.
+            if row["Наддув"] and bool(turbo) != ("турбо" in row["Наддув"]):
+                continue
+            # Two years in common, or the US row starts within the generation: the edge year of the previous
+            # generation is not evidence (Elantra CN7 «2021–н. в.» vs Avante CN8 from 2026).
+            if not their or min(their[1], gen[1]) - max(their[0], gen[0]) + 1 < 2 and not gen[0] - 1 <= their[0] <= gen[1]:
+                continue
+            # A US row that fits another Korean generation of the model as well or better belongs to neither
+            # (Elantra «2026–н. в.» is the US 2026 model year of the CN7; in Korea 2026 is the CN8).
+            mine = overlap_years(their, gen)
+            if any(other != gen and overlap_years(their, other) >= mine for other in siblings):
+                continue
+            if US_FUEL.get(row["Топливо"]) == fam and abs(their_l - litre) <= 0.1:
+                found.append(row)
+    return found
+
+
+def add_voice(status, voice):
+    """«одна база: Википедия» + EPA -> «подтверждено: Википедия + EPA»; a confirmed one gets the third voice."""
+    if status.startswith("подтверждено"):
+        return status if voice in status else f"{status} + {voice}"
+    if status.startswith("одна база: Википедия"):
+        return f"подтверждено: Википедия + {voice}"
+    return status
+
+
 def load_lists(folder):
     lists = collections.defaultdict(list)
     for path in glob.glob(os.path.join(folder, "*", "*.json")):
@@ -130,6 +217,11 @@ def main():
     args = parser.parse_args()
     wiki = json.load(open(WIKI, encoding="utf8"))["rows"]
     lists = load_lists(args.vin)
+    epa = load_epa()
+    spans = collections.defaultdict(list)
+    for gen in wiki:
+        if span(gen.get("years")):
+            spans[(gen["brand"], gen["model"])].append(span(gen.get("years")))
     rows, counts = [], collections.Counter()
     for gen in wiki:
         listed_files = lists.get((gen["brand"], gen["model"].lower(), (gen.get("generation") or "").upper()), [])
@@ -160,6 +252,16 @@ def main():
                     their_drive = {d for d in their_drive if d != "2WD"} | ({"FWD", "RWD"} & ours_drive if "2WD" in their_drive else set())
                     status["привод"] = ("подтверждено: Википедия + прайс-лист" if their_drive and their_drive <= ours_drive | {"AWD"} and ours_drive & their_drive
                                         else f"спорят: прайс-лист {'/'.join(other.get('drives') or [])}")
+            us = epa_for(epa, gen["brand"], gen["model"], gen.get("years"), engine, spans[(gen["brand"], gen["model"])])
+            if us:
+                status["мотор"] = add_voice(status["мотор"], "EPA")
+                ours_box = gearboxes(engine.get("gearbox"))
+                us_box = {us_gearbox(r["Коробка"]) for r in us} - {""}
+                if ours_box & us_box or ("1-reduction" in us_box and "1-reduction" in ours_box):
+                    status["коробка"] = add_voice(status["коробка"] or "одна база: Википедия", "EPA")
+                us_drive = {{"передний": "FWD", "полный": "AWD", "задний": "RWD"}.get(r["Привод"]) for r in us} - {None}
+                if us_drive & drives(engine.get("drive")):
+                    status["привод"] = add_voice(status["привод"] or "одна база: Википедия", "EPA")
             for name, value in status.items():
                 if value:
                     counts[(name, value.split(":")[0])] += 1
