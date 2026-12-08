@@ -305,6 +305,81 @@ SALES_ALIAS = {("Hyundai", "Santa-Fe"): "Santa Fe", ("Hyundai", "IONIQ"): "Ioniq
 
 
 
+# ultimatespecs generation pages of the Korean makers (B61 cache + tools/collect-ultimatespecs-kr.py; Crawl-delay 30):
+# each version — name, year, hp / kW, cm³. A voice of the engine (fuel, cm³ ± 30, turbo by name) and of the power
+# (± 3 %). A page belongs to a generation by the Korean, US or European model name, by years (two years in common or
+# the page starts within the generation) and not when it fits another generation of the model as well or better.
+US_BRANDS = {"Hyundai": ["Hyundai", "Genesis"], "Genesis": ["Genesis", "Hyundai"], "Kia": ["Kia"], "KG Mobility": ["KGM", "Ssangyong", "SsangYong"],
+             "Chevrolet Korea": ["Chevrolet"], "Renault Korea": ["Renault"]}
+US_SECTION = {"petrol": "petrol", "diesel": "diesel", "hybrid": "hev", "plugin hybrid": "phev", "electric": "ev", "lpg": "lpg"}
+
+
+def load_specs_pages():
+    folder = os.path.expanduser("~/.cache/autogood/ultimatespecs")
+    pages = collections.defaultdict(list)
+    if not os.path.isdir(folder):
+        return pages
+    for path in glob.glob(os.path.join(folder, "*.html")):
+        parts = os.path.basename(path)[:-5].split("_", 2)
+        if len(parts) < 3:
+            continue
+        brand, _mid, rest = parts
+        if brand not in {b for v in US_BRANDS.values() for b in v}:
+            continue
+        text = open(path, encoding="utf8", errors="replace").read()
+        years = re.search(r"Production years:</b>\s*from (\d{4})(?: to (\d{4}))?", text)
+        if not years:
+            continue
+        name = re.sub(r"[-_]+", " ", rest).strip().lower()
+        versions = []
+        for table in re.findall(r"<table[^>]*class=\"table_versions\".*?</table>", text, re.S):
+            head = re.search(r"<h2>([^<]+)</h2>", table)
+            section = re.sub(r"\s*engines?$", "", (head.group(1) if head else "").strip().lower())
+            for vname, year, hp, kw, cc in re.findall(
+                    r'<a href="/car-specs/[^"]+">\s*([^<]+)</a> Specs</td><td>(\d{4})</td><td>(\d+) hp / (\d+) kW</td><td>(\d+) cm', table):
+                fam = US_SECTION.get(section, "")
+                low = vname.lower()
+                if "plug" in low:
+                    fam = "phev"
+                elif "hybrid" in low or "hev" in low.split():
+                    fam = "hev"
+                elif "lpg" in low or "lpi" in low:
+                    fam = "lpg"
+                versions.append({"name": vname.strip(), "year": int(year), "kw": int(kw), "ps": round(int(kw) / 0.7355),
+                                 "cc": int(cc), "fuel": fam, "turbo": bool(TURBO.search(vname))})
+        start = int(years.group(1))
+        pages[brand].append({"name": name, "years": (start, int(years.group(2)) if years.group(2) else 2026),
+                             "versions": versions, "file": os.path.basename(path)})
+    return pages
+
+
+def specs_for(pages, brand, model, years, engine, siblings=()):
+    gen = span(years)
+    fam, litre, turbo = engine_key(engine)
+    if not gen or fam in ("ev", "fcev") or not litre:
+        return []
+    names = {n.lower() for n in [model] + US_NAMES.get((brand, model), []) + EU_NAMES.get((brand, model), [])}
+    names |= {p.strip().lower() for n in list(names) for p in n.split("/")}
+    found = []
+    for make in US_BRANDS.get(brand, [brand]):
+        for page in pages.get(make, []):
+            if not any(page["name"] == n or page["name"].startswith(n + " ") for n in names):
+                continue
+            their = page["years"]
+            if min(their[1], gen[1]) - max(their[0], gen[0]) + 1 < 2 and not gen[0] <= their[0] <= gen[1]:
+                continue
+            mine = overlap_years(their, gen)
+            if any(other != gen and overlap_years(their, other) >= mine for other in siblings):
+                continue
+            for v in page["versions"]:
+                if v["fuel"] != fam or abs(v["cc"] / 1000 - litre) > 0.03:
+                    continue
+                if fam != "diesel" and v["turbo"] != turbo:
+                    continue
+                found.append(v)
+    return found
+
+
 # The Korean fuel-label register (Korea Energy Agency, data.go.kr/data/15083023 — a file, no key; tools/kr_label_import.py
 # -> data/kr-label.json): the certification name of every version sold in Korea since about 2015 — generation code,
 # size and fuel, often gearbox and drive. The same market as Wikipedia's Korean tables: it confirms the engine (fuel,
@@ -480,8 +555,10 @@ def main():
     ranks = sales_rank(wiki)
     b61 = load_b61()
     label = load_label(wiki)
+    specs_pages = load_specs_pages()
     label_disputes = []
     official = {}
+    official_drive = {}
     spans = collections.defaultdict(list)
     for gen in wiki:
         if span(gen.get("years")):
@@ -541,6 +618,11 @@ def main():
                 their_drive = set("".join(r["drive"] for r in rows_src))
                 if ("AWD" in ours_drive and "4" in their_drive) or (ours_drive and "AWD" not in ours_drive and their_drive == {"2"}):
                     status["привод"] = add_voice(status["привод"] or "одна база: Википедия", src)
+            spec = specs_for(specs_pages, gen["brand"], gen["model"], gen.get("years"), engine, spans[(gen["brand"], gen["model"])])
+            if spec:
+                status["мотор"] = add_voice(status["мотор"], "ultimatespecs")
+                if ps and any(abs(v["ps"] - ps) <= 0.03 * ps for v in spec):
+                    status["мощность"] = add_voice(status["мощность"] or "одна база: Википедия", "ultimatespecs")
             mine = [r for r in label.get((gen["brand"], gen["model"], gen.get("generation", "")), []) if label_same(r, engine)]
             if mine:
                 src = "реестр Кореи"
@@ -574,6 +656,16 @@ def main():
                 their_drive = {d for r in mine for d in r["drive"]}
                 if ours_drive and their_drive and (their_drive & ours_drive or "2WD" in their_drive and ours_drive & {"FWD", "RWD"}):
                     status["привод"] = add_voice(status["привод"] or "одна база: Википедия", src)
+                # Wikipedia is silent and the maker and the state agree: the value is theirs (Kona SX2, Palisade LX3).
+                list_box = gearboxes((other or {}).get("transmission_native"))
+                speeds = {b for b in their_box if b not in ("a", "m")}
+                if not ours_box and speeds and list_box & speeds:
+                    official[id(engine)] = (other.get("transmission_native"), "не указано")
+                    status["коробка"] = "подтверждено: прайс-лист + реестр Кореи"
+                list_drive = drives(" ".join((other or {}).get("drives") or []))
+                if not ours_drive and their_drive and list_drive and their_drive & list_drive:
+                    official_drive[id(engine)] = "/".join(sorted(list_drive & their_drive))
+                    status["привод"] = "подтверждено: прайс-лист + реестр Кореи"
             for name, value in status.items():
                 if value:
                     counts[(name, value.split(":")[0])] += 1
@@ -584,13 +676,15 @@ def main():
                 "Версия": engine.get("name", ""), "Топливо": FUEL.get((engine.get("fuel") or "").lower(), engine.get("fuel") or ""),
                 "Электрификация": ELECTRIC.get((engine.get("fuel") or "").lower(), ""),
                 "Объём, см³": engine.get("cc") or (other or {}).get("cc") or "", "Мощность, л.с.": ps or "", "Мощность, кВт": kw or "",
-                "Коробка": official[id(engine)][0] if id(engine) in official else engine.get("gearbox") or "", "Привод": engine.get("drive") or "", "Рынок": engine.get("market", ""),
+                "Коробка": official[id(engine)][0] if id(engine) in official else engine.get("gearbox") or "", "Привод": official_drive.get(id(engine)) or engine.get("drive") or "", "Рынок": engine.get("market", ""),
                 "Линии (комплектации)": "; ".join(gen.get("trims") or []),
                 "Место по продажам в Корее": ranks.get((gen["brand"], gen["model"]), ("", ""))[0],
                 "Продажи в Корее 2015–2025": ranks.get((gen["brand"], gen["model"]), ("", ""))[1],
                 "Подтверждение: мотор": status["мотор"], "Подтверждение: мощность": status["мощность"] or "одна база: Википедия" if ps else "",
                 "Подтверждение: коробка": status["коробка"] or ("одна база: Википедия" if engine.get("gearbox") else ""),
                 "Подтверждение: привод": status["привод"] or ("одна база: Википедия" if engine.get("drive") else ""),
+                **({"Примечание": "Привод по прайс-листу и реестру Кореи; Википедия — не указано. " + gen.get("notes", "")}
+                   if id(engine) in official_drive and id(engine) not in official else {}),
                 "Второй источник": " ".join(f.get("source", "") for f in listed_files[:1]) if other else "",
                 "Примечание": (f"Коробка по прайс-листу и реестру Кореи; Википедия — {official[id(engine)][1]}. " if id(engine) in official else "")
                 + gen.get("notes", ""), "Источник": " ".join(gen.get("sources") or []),
