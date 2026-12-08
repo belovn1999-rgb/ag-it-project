@@ -107,7 +107,9 @@ def apply(rows):
         # 2013): the start moves to the earlier of the two.
         earlier = sorted((y, n) for n, y in strong.items() if gen_from <= y < start - 1)
         pair = next(((a, b) for i, a in enumerate(earlier) for b in earlier[i + 1:] if b[0] - a[0] <= 1), None)
-        if pair:
+        # Not where our start already has two voices: an earlier pair is then another engine of the same power
+        # (Focus III 1.5 TDCi 95 — 2014 by ADAC, EEA and VCA; ADEME and autocentrum matched the 1.6 TDCi 95 of 2011).
+        if pair and len([n for n, y in known.items() if y and abs(y - start) <= 1]) < 2:
             start, start_from = pair[0][0], " + ".join(sorted({pair[0][1], pair[1][1]}))
             known = {n: y for n, y in known.items() if n != "год версии"}
             known.update({pair[0][1]: pair[0][0], pair[1][1]: pair[1][0]})
