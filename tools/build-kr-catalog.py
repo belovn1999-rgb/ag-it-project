@@ -147,6 +147,9 @@ def epa_for(epa, brand, model, years, engine, siblings=()):
     for name in US_NAMES.get((brand, model), [model]):
         for row in epa.get((US_BRAND.get(brand, brand), name), []):
             their = span(row["Годы"])
+            # One model year («2000») is that year only, not «from 2000 on» (Wildlander 2020 is not the RAV4 of 2000).
+            if re.fullmatch(r"\s*(?:19|20)\d\d\s*", row["Годы"] or ""):
+                their = (their[0], their[0])
             try:
                 their_l = float(row["Объём, л"] or 0)
             except ValueError:

@@ -49,7 +49,8 @@ EU_NAMES = {("BYD", "Yuan Plus"): ["Atto 3"], ("BYD", "Song Plus"): ["Seal U"], 
             ("Leapmotor", "C10"): ["C10"], ("Xpeng", "X9"): ["X9"], ("Zeekr", "009"): ["009"], ("Buick", "Envision"): ["Envision"],
             ("Volkswagen", "Tiguan L"): ["Tiguan Allspace"], ("Volkswagen", "Tayron"): ["Tayron"], ("Volkswagen", "Sagitar"): ["Jetta"],
             ("Volkswagen", "Magotan"): ["Passat"], ("Audi", "A6L"): ["A6"], ("Audi", "Q5L"): ["Q5"], ("Toyota", "Frontlander"): ["Corolla Cross"],
-            ("Toyota", "Wildlander"): ["RAV4"], ("Honda", "Breeze"): ["CR-V"], ("Nissan", "Sylphy"): ["Sylphy", "Sentra"]}
+            ("Toyota", "Wildlander"): ["RAV4", "RAV4 Prime"],
+               ("Toyota", "RAV4"): ["RAV4", "RAV4 Prime"], ("Honda", "Breeze"): ["CR-V"], ("Nissan", "Sylphy"): ["Sylphy", "Sentra"]}
 MIIT_PREFIX = re.compile(r"^(?:(?:比亚迪|吉利银河|吉利|长安|奇瑞|哈弗|魏牌|AITO|问界|理想|广汽|埃安|传祺|岚图|风行|东风|奔腾|五菱|宝骏|别克|大众|奥迪|奔驰|梅赛德斯-奔驰|日产|东风日产|丰田混合动力|丰田|本田|广汽丰田|一汽丰田|捷途|深蓝|零跑|小鹏|极氪|极狐|小米|腾势|方程豹|新|全新|E-POWER)\s*)+", re.I)
 # The maker of the register record must be the brand's Chinese maker: «汉兰达» (Toyota Highlander) is not BYD «汉»,
 # «汉腾» is another maker, a VW AG import is not the FAW-VW car.
@@ -212,6 +213,16 @@ def sales(wiki):
     return {k: (i + 1, units[k] or "") for i, k in enumerate(ranked)}
 
 
+# The US EPA register (data/model-engines-us.csv) for Chinese-market models built on the same platform and sold in the
+# US under a US name: engine, gearbox, drive. Honda Odyssey of China is the Japanese Odyssey, not the US one — none.
+CN_US_NAMES = {("Toyota", "Frontlander"): ["Corolla Cross"], ("Toyota", "Wildlander"): ["RAV4", "RAV4 Prime"],
+               ("Toyota", "RAV4"): ["RAV4", "RAV4 Prime"], ("Honda", "Breeze"): ["CR-V"],
+               ("Honda", "Odyssey"): [], ("Nissan", "Sylphy"): ["Sentra"], ("Volkswagen", "Sagitar"): ["Jetta"],
+               ("Volkswagen", "Tiguan L"): ["Tiguan"], ("Volkswagen", "Tharu"): ["Taos"], ("Audi", "A6L"): ["A6"],
+               ("Audi", "Q5L"): ["Q5"], ("Mercedes-Benz", "C-Class L"): ["C-Class"], ("Mercedes-Benz", "GLC L"): ["GLC-Class"],
+               ("Buick", "Envision S"): ["Envision"]}
+
+
 # ultimatespecs folder names of the makers of the Chinese catalog (the same maker sells its China models in Europe,
 # or describes them as Chinese: VW Magotan, Lavida, Tayron; Honda Elysion).
 CN_SPECS_BRANDS = {b: [b] for b in ("BYD", "Volkswagen", "Toyota", "Honda", "Audi", "Mercedes-Benz", "Nissan", "Buick",
@@ -248,6 +259,8 @@ def main():
     eu = kr.load_eu()
     b61 = kr.load_b61()
     kr.US_BRANDS.update(CN_SPECS_BRANDS)
+    kr.US_NAMES.update(CN_US_NAMES)
+    epa = kr.load_epa()
     pages = kr.load_specs_pages()
     ranks = sales(wiki)
     kr.EU_NAMES.update(EU_NAMES)
@@ -280,6 +293,16 @@ def main():
             engine_kr = dict(engine)
             if fam_of(engine) == "phev":
                 engine_kr["fuel"] = "plug-in hybrid"
+            us = kr.epa_for(epa, gen["brand"], gen["model"], gen.get("years"), engine_kr, spans[(gen["brand"], gen["model"])])
+            if us:
+                status["мотор"] = kr.add_voice(status["мотор"], "EPA")
+                ours_box = kr.gearboxes(engine.get("gearbox"))
+                us_box = {kr.us_gearbox(r["Коробка"]) for r in us} - {""}
+                if ours_box & us_box:
+                    status["коробка"] = kr.add_voice(status["коробка"] or "одна база: Википедия", "EPA")
+                us_drive = {{"передний": "FWD", "полный": "AWD", "задний": "RWD"}.get(r["Привод"]) for r in us} - {None}
+                if us_drive & kr.drives(engine.get("drive")):
+                    status["привод"] = kr.add_voice(status["привод"] or "одна база: Википедия", "EPA")
             europe = kr.eu_for(eu, gen["brand"], gen["model"], gen.get("years"), engine_kr, spans[(gen["brand"], gen["model"])])
             europe += kr.b61_for(b61, gen["brand"], gen["model"], gen.get("years"), engine_kr, spans[(gen["brand"], gen["model"])])
             for src in sorted({r["src"] for r in europe}):
@@ -287,6 +310,10 @@ def main():
                 status["мотор"] = kr.add_voice(status["мотор"], src)
                 if kw and fam_of(engine) in ("ice", "ev") and any(r["kw"] and abs(r["kw"] - kw) <= 2 for r in rows_src):
                     status["мощность"] = kr.add_voice(status["мощность"] or "одна база: Википедия", src)
+                types = {"m" if b.endswith("MT") else "a" for b in kr.gearboxes(engine.get("gearbox"))}
+                their_types = set("".join(r.get("box") or "" for r in rows_src))
+                if types and their_types and types & their_types:
+                    status["коробка"] = kr.add_voice(status["коробка"] or "одна база: Википедия", src + " (тип)")
                 ours_drive = kr.drives(engine.get("drive"))
                 their_drive = set("".join(r["drive"] for r in rows_src))
                 if ("AWD" in ours_drive and "4" in their_drive) or (ours_drive and "AWD" not in ours_drive and their_drive == {"2"}):
