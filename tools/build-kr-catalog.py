@@ -327,7 +327,9 @@ def load_specs_pages():
         if brand not in {b for v in US_BRANDS.values() for b in v}:
             continue
         text = open(path, encoding="utf8", errors="replace").read()
-        years = re.search(r"Production years:</b>\s*from (\d{4})(?: to (\d{4}))?", text)
+        # «from 2019 to 2023», «from 2023» (still built), or one year «2022» (171 pages): then the page ends with its
+        # newest version year.
+        years = re.search(r"Production years:</b>\s*(from )?(\d{4})(?: to (\d{4}))?", text)
         if not years:
             continue
         name = re.sub(r"[-_]+", " ", rest).strip().lower()
@@ -347,8 +349,20 @@ def load_specs_pages():
                     fam = "lpg"
                 versions.append({"name": vname.strip(), "year": int(year), "kw": int(kw), "ps": round(int(kw) / 0.7355),
                                  "cc": int(cc), "fuel": fam, "turbo": bool(TURBO.search(vname))})
-        start = int(years.group(1))
-        pages[brand].append({"name": name, "years": (start, int(years.group(2)) if years.group(2) else 2026),
+            if section == "electric":
+                # Electric rows carry the battery instead of cm³: «Seal 83kWh 313HP | 2023 | 313 hp / 230 kW | 83 kWh».
+                for vname, year, hp, kw in re.findall(
+                        r'<a href="/car-specs/[^"]+">\s*([^<]+)</a> Specs</td><td>(\d{4})</td><td>(\d+) hp / (\d+) kW</td>', table):
+                    versions.append({"name": vname.strip(), "year": int(year), "kw": int(kw), "ps": round(int(kw) / 0.7355),
+                                     "cc": 0, "fuel": "ev", "turbo": False})
+        start = int(years.group(2))
+        if years.group(3):
+            end = int(years.group(3))
+        elif years.group(1):
+            end = 2026
+        else:
+            end = max([start] + [v["year"] for v in versions])
+        pages[brand].append({"name": name, "years": (start, end),
                              "versions": versions, "file": os.path.basename(path)})
     return pages
 

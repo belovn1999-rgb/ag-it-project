@@ -10,6 +10,7 @@ all we take (tools/build-kr-catalog.py).
     python3 tools/collect-ultimatespecs-kr.py
 """
 import os
+import sys
 import re
 import subprocess
 import time
@@ -31,6 +32,10 @@ FAMILIES = [
 ]
 SINGLE = ["Hyundai/M11062/Palisade", "Hyundai/M3621/Veloster", "Hyundai/M4534/Veracruz", "Kia/M10639/Forte",
           "Kia/M11056/K5", "Kia/M9143/Stinger", "Kia/M10852/Seltos", "Kia/M10637/Telluride"]
+# Chinese-market models (B61-ASIA China): family pages of the brands that ultimatespecs describes.
+CN_FAMILIES = ["Volkswagen-models/Volkswagen-Tayron"]
+CN_SINGLE_BRANDS = {"BYD": ["Han", "Dolphin", "Seal-U", "Atto-3", "Atto-2", "Dolphin-Surf-(EQE)", "Sealion-7", "BYD-Tang-(EU-Market)", "Seal"],
+                    "Volkswagen": ["Magotan", "Lavida"], "Leapmotor": ["C10"], "Honda": ["Elysion"], "XPeng": ["XPeng-G9"]}
 _last = [0.0]
 
 
@@ -49,11 +54,32 @@ def get(url, path):
     return text
 
 
+def cn_pages():
+    """The China models' generation links, from the brand pages of the B61 cache (ultimatespecs-brands)."""
+    pages = set()
+    brands = os.path.expanduser("~/.cache/autogood/ultimatespecs-brands")
+    for brand, names in CN_SINGLE_BRANDS.items():
+        text = open(os.path.join(brands, brand + ".html"), encoding="utf8", errors="replace").read()
+        for link in re.findall(rf'href="/car-specs/({re.escape(brand)}[^"#?]*)"', text):
+            if link.rsplit("/", 1)[-1] in names:
+                if "-models/" in link:
+                    fam = get(f"{BASE}/car-specs/{link}", os.path.join(FAMILY_CACHE, link.split("/")[1] + ".html"))
+                    pages |= set(re.findall(rf'href="/car-specs/({brand}/M\d+/[^"#?]+)"', fam))
+                else:
+                    pages.add(link)
+    return pages
+
+
 def main():
     os.makedirs(CACHE, exist_ok=True)
     os.makedirs(FAMILY_CACHE, exist_ok=True)
-    pages = set(SINGLE)
-    for fam in FAMILIES:
+    if "--cn" in sys.argv:
+        pages = cn_pages()
+        families = CN_FAMILIES
+    else:
+        pages = set(SINGLE)
+        families = FAMILIES
+    for fam in families:
         text = get(f"{BASE}/car-specs/{fam}", os.path.join(FAMILY_CACHE, fam.split("/")[1] + ".html"))
         brand = fam.split("-models")[0]
         pages |= set(re.findall(rf'href="/car-specs/({brand}/M\d+/[^"#?]+)"', text))

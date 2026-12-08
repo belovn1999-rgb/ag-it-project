@@ -212,11 +212,42 @@ def sales(wiki):
     return {k: (i + 1, units[k] or "") for i, k in enumerate(ranked)}
 
 
+# ultimatespecs folder names of the makers of the Chinese catalog (the same maker sells its China models in Europe,
+# or describes them as Chinese: VW Magotan, Lavida, Tayron; Honda Elysion).
+CN_SPECS_BRANDS = {b: [b] for b in ("BYD", "Volkswagen", "Toyota", "Honda", "Audi", "Mercedes-Benz", "Nissan", "Buick",
+                                     "Leapmotor", "Geely", "Chery", "Haval", "Zeekr", "Denza", "Voyah", "Wey")}
+CN_SPECS_BRANDS.update({"Xpeng": ["XPeng"], "Aito": ["SERES", "Seres"], "Wey": ["WEY", "Wey"], "Changan": ["Changan"]})
+
+
+def specs_ev(pages, brand, model, years, kw, siblings=()):
+    """Electric versions of ultimatespecs with the same motor power (± 2 kW) in the same years — the voice for EVs,
+    whose rows carry no cm³ (specs_for compares engines by litres)."""
+    gen = kr.span(years)
+    if not gen or not kw:
+        return []
+    names = {n.lower() for n in [model] + kr.US_NAMES.get((brand, model), []) + kr.EU_NAMES.get((brand, model), [])}
+    names |= {p.strip().lower() for n in list(names) for p in n.split("/")}
+    found = []
+    for make in kr.US_BRANDS.get(brand, [brand]):
+        for page in pages.get(make, []):
+            if not any(page["name"] == n or page["name"].startswith(n + " ") for n in names):
+                continue
+            their = page["years"]
+            if min(their[1], gen[1]) - max(their[0], gen[0]) + 1 < 1:
+                continue
+            mine = kr.overlap_years(their, gen)
+            if any(other != gen and kr.overlap_years(their, other) > mine for other in siblings):
+                continue
+            found += [v for v in page["versions"] if v["fuel"] == "ev" and abs(v["kw"] - kw) <= 2]
+    return found
+
+
 def main():
     wiki = json.load(open(WIKI, encoding="utf8"))["rows"]
     miit = load_miit(wiki)
     eu = kr.load_eu()
     b61 = kr.load_b61()
+    kr.US_BRANDS.update(CN_SPECS_BRANDS)
     pages = kr.load_specs_pages()
     ranks = sales(wiki)
     kr.EU_NAMES.update(EU_NAMES)
@@ -262,6 +293,11 @@ def main():
                     status["привод"] = kr.add_voice(status["привод"] or "одна база: Википедия", src)
             spec = kr.specs_for(pages, gen["brand"], gen["model"], gen.get("years"), engine_kr, spans[(gen["brand"], gen["model"])]) \
                 if fam_of(engine) != "ev" else []
+            if fam_of(engine) == "ev":
+                spec = specs_ev(pages, gen["brand"], gen["model"], gen.get("years"), kw, spans[(gen["brand"], gen["model"])])
+                if spec:
+                    status["мощность"] = kr.add_voice(status["мощность"] or "одна база: Википедия", "ultimatespecs")
+                    spec = []
             if spec:
                 status["мотор"] = kr.add_voice(status["мотор"], "ultimatespecs")
                 if ps and any(abs(v["ps"] - ps) <= 0.03 * ps for v in spec):
