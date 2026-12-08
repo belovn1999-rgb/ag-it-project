@@ -1,0 +1,290 @@
+#!/usr/bin/env python3
+"""The Chinese catalog (B61-ASIA, docs/MODEL-ASIA.md, 2026-12-08) — same order as the Korean one
+(tools/build-kr-catalog.py, whose helpers this reuses).
+
+First voice: Wikipedia (en, zh) — data/model-cn-wiki.json, a generation per row with its engines. Confirming voices:
+  - MIIT register (data/cn-miit.json, tools/cn_miit_import.py): the official declaration of every type on sale —
+    displacement, rated power (kW), motor peak power, gearbox type, month of publication; a row belongs to a
+    generation by its month (two years in common or within the generation; not when it fits another generation of
+    the model as well); engine — same energy kind and displacement ± 30 ml; power ± 3 % (ICE: rated power; EV: motor
+    peak power); gearbox — by type (MT / AT / CVT / DCT);
+  - the European registers and the European catalog (B61) for models sold in Europe under their name or another;
+  - ultimatespecs generation pages of the Chinese makers.
+Popularity: data/cn-sales.json — CPCA retail figures as republished by CarNewsChina (an estimate).
+
+    python3 tools/build-cn-catalog.py -> data/model-engines-cn.csv
+"""
+import collections
+import csv
+import importlib.util
+import json
+import os
+import re
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+_spec = importlib.util.spec_from_file_location("kr", os.path.join(ROOT, "tools", "build-kr-catalog.py"))
+kr = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(kr)
+
+WIKI = os.path.join(ROOT, "data", "model-cn-wiki.json")
+OUT = os.path.join(ROOT, "data", "model-engines-cn.csv")
+FUEL = {"gasoline": "бензин", "diesel": "дизель", "hybrid": "гибрид", "plug-in hybrid": "plug-in гибрид",
+        "range extender": "EREV (электро с генератором)", "electric": "электро"}
+ELECTRIC = {"hybrid": "HEV", "plug-in hybrid": "PHEV", "range extender": "EREV", "electric": "EV"}
+COLUMNS = ["Марка", "Модель", "Название (родное)", "Поколение", "Годы", "Рестайлинг, год", "Кузов", "Версия", "Топливо",
+           "Электрификация", "Объём, см³", "Мощность, л.с.", "Мощность, кВт", "Коробка", "Привод", "Рынок",
+           "Линии (комплектации)", "Место по продажам в Китае (оценка)", "Продажи в Китае, шт. (оценка)",
+           "Подтверждение: мотор", "Подтверждение: мощность", "Подтверждение: коробка", "Подтверждение: привод",
+           "Второй источник", "Примечание", "Источник"]
+# Names of the European market (registers, B61, ultimatespecs) for Chinese-market models.
+EU_NAMES = {("BYD", "Yuan Plus"): ["Atto 3"], ("BYD", "Song Plus"): ["Seal U"], ("BYD", "Seagull"): ["Dolphin Surf"],
+            ("BYD", "Song L"): ["Sealion 7"], ("BYD", "Sealion 06"): ["Seal U"], ("BYD", "Yuan Up"): ["Atto 2"],
+            ("BYD", "Seal 06"): ["Seal 6"], ("Geely", "Xingyue L"): ["Monjaro"], ("Geely", "Galaxy E5"): ["EX5"],
+            ("Geely", "Galaxy Starship 7"): ["Starray EM-i"], ("Geely", "Xingyuan"): ["EX2"], ("Chery", "Tiggo 8"): ["Tiggo 8"],
+            ("Haval", "Big Dog"): ["Dargo"], ("Changan", "CS75 Plus"): ["CS75"], ("Deepal", "S05"): ["S05"],
+            ("Leapmotor", "C10"): ["C10"], ("Xpeng", "X9"): ["X9"], ("Zeekr", "009"): ["009"], ("Buick", "Envision"): ["Envision"],
+            ("Volkswagen", "Tiguan L"): ["Tiguan Allspace"], ("Volkswagen", "Tayron"): ["Tayron"], ("Volkswagen", "Sagitar"): ["Jetta"],
+            ("Volkswagen", "Magotan"): ["Passat"], ("Audi", "A6L"): ["A6"], ("Audi", "Q5L"): ["Q5"], ("Toyota", "Frontlander"): ["Corolla Cross"],
+            ("Toyota", "Wildlander"): ["RAV4"], ("Honda", "Breeze"): ["CR-V"], ("Nissan", "Sylphy"): ["Sylphy", "Sentra"]}
+MIIT_PREFIX = re.compile(r"^(?:(?:比亚迪|吉利银河|吉利|长安|奇瑞|哈弗|魏牌|AITO|问界|理想|广汽|埃安|传祺|岚图|风行|东风|奔腾|五菱|宝骏|别克|大众|奥迪|奔驰|梅赛德斯-奔驰|日产|东风日产|丰田混合动力|丰田|本田|广汽丰田|一汽丰田|捷途|深蓝|零跑|小鹏|极氪|极狐|小米|腾势|方程豹|新|全新|E-POWER)\s*)+", re.I)
+# The maker of the register record must be the brand's Chinese maker: «汉兰达» (Toyota Highlander) is not BYD «汉»,
+# «汉腾» is another maker, a VW AG import is not the FAW-VW car.
+MAKERS = {"BYD": "比亚迪", "Denza": "比亚迪|腾势", "Fang Cheng Bao": "比亚迪", "Geely": "吉利|浙江|领克|宁波|成都|晋中|湘潭|贵州|济南|宝鸡",
+          "Zeekr": "极氪|吉利|浙江", "Leapmotor": "零跑", "Xpeng": "小鹏|肇庆", "Arcfox": "北京|北汽|蓝谷", "Xiaomi": "小米",
+          "Changan": "长安", "Deepal": "长安|深蓝", "Chery": "奇瑞", "Jetour": "奇瑞|捷途", "Haval": "长城", "Wey": "长城",
+          "Aito": "赛力斯|金康", "Li Auto": "理想|车和家|常州", "GAC Aion": "广汽|埃安", "GAC Trumpchi": "广汽",
+          "Voyah": "岚图|东风", "Dongfeng Forthing": "东风柳州|东风", "Bestune": "一汽", "Wuling": "五菱",
+          "Buick": "上汽通用|上海通用", "Volkswagen": "上汽大众|上海大众|一汽-大众|一汽—大众|大众汽车（安徽）|大众汽车\\(安徽\\)",
+          "Audi": "一汽-大众|一汽—大众|奥迪一汽|上汽奥迪", "Mercedes-Benz": "北京奔驰", "Nissan": "东风汽车有限公司|东风日产",
+          "Toyota": "丰田", "Honda": "本田"}
+LATIN_SUFFIX = re.compile(r"^(DM|EV|PHEV|HEV|PRO|MAX|E-POWER)", re.I)
+
+
+def _kind(char):
+    return "d" if char.isdigit() else "l" if re.match(r"[A-Za-z]", char) else "h" if "\u4e00" <= char <= "\u9fff" else ""
+
+
+def miit_prefix(usual, key):
+    """usual (spaces removed, upper) starts with key and the key ends there: «速腾1.4T自动», «比亚迪汉,比亚迪e9»,
+    «传祺M6PRO», «海豹06DM-I» — yes; «汉兰达» for 汉, «唐L» for 唐, «缤果PLUS» for 缤果, «迈腾旅行版» — no."""
+    if not usual.startswith(key):
+        return False
+    rest = usual[len(key):]
+    if not rest:
+        return True
+    a, b = _kind(key[-1]), _kind(rest[0])
+    if b == "h":
+        return rest.startswith(("·经典", "经典"))  # the previous generation still on sale («轩逸·经典»), see below
+    if a == b == "d":
+        return rest[0] == "." and False
+    if b == "l":
+        return bool(LATIN_SUFFIX.match(rest))
+    if b == "d" and a == "h":
+        return bool(re.match(r"\d\.\d", rest))
+    return True
+
+
+def energy(rec):
+    """MIIT record -> energy kind: displacement and motor power -> plug-in; motor only -> ev; else ice."""
+    cc = int(rec.get("displacement") or 0)
+    motor = rec.get("peakPower") or rec.get("driveMotorPeakPower")
+    if cc and motor:
+        return "phev"
+    if not cc and motor:
+        return "ev"
+    return "ice" if cc else ""
+
+
+def fam_of(engine):
+    fuel = (engine.get("fuel") or "").lower()
+    if fuel in ("plug-in hybrid", "range extender"):
+        return "phev"
+    if fuel == "electric":
+        return "ev"
+    if fuel == "hybrid":
+        return "hev"
+    return "ice"
+
+
+def box_type(text):
+    text = (text or "").upper()
+    if "MT" in text and "AMT" not in text or "手动" in text:
+        return "m"
+    if "CVT" in text or "无级" in text:
+        return "cvt"
+    if "DCT" in text or "DSG" in text or "双离合" in text or "WDCT" in text:
+        return "dct"
+    if "DHT" in text or "E-CVT" in text or "ECVT" in text or "单速" in text or "REDUCTION" in text or "1-SPEED" in text:
+        return "single"
+    if "AT" in text or "自动" in text:
+        return "at"
+    return ""
+
+
+def miit_month(rec):
+    m = re.match(r"(\d{4})", rec.get("publicTime") or rec.get("activationDate") or "")
+    return int(m.group(1)) if m else None
+
+
+def load_miit(wiki):
+    """{(brand, model, generation): [records]} — each record to one generation or to none."""
+    path = os.path.join(ROOT, "data", "cn-miit.json")
+    out = collections.defaultdict(list)
+    if not os.path.exists(path):
+        return out
+    data = json.load(open(path, encoding="utf8"))
+    records = data.get("old", []) + data.get("new", [])
+    models = collections.defaultdict(list)
+    for gen in wiki:
+        models[(gen["brand"], gen["model"])].append(gen)
+    keys = []
+    for (brand, model), gens in models.items():
+        for name in {n for g in gens for n in (g.get("miit_names") or [g.get("native_name") or ""])}:
+            name = MIIT_PREFIX.sub("", name.split("(")[0].split("（")[0].strip()).replace(" ", "").upper()
+            if name:
+                keys.append((name, brand, model))
+    keys.sort(key=lambda k: -len(k[0]))
+    for rec in records:
+        usual = MIIT_PREFIX.sub("", (rec.get("usualName") or "").strip()).replace(" ", "").upper()
+        maker = rec.get("oversrasName") or ""
+        hit = next(((b, m) for k, b, m in keys if miit_prefix(usual, k) and re.search(MAKERS.get(b, "^$"), maker)), None)
+        year = miit_month(rec)
+        if not hit or not year:
+            continue
+        gens = [g for g in models[hit] if kr.span(g.get("years"))]
+        if "经典" in usual:  # «Classic»: the previous generation, built alongside the new one
+            gens = [g for g in gens if re.search(r"classic|经典", (g.get("generation") or "") + (g.get("notes") or ""), re.I)]
+        chosen = [g for g in gens if kr.span(g["years"])[0] <= year <= kr.span(g["years"])[1]]
+        if len(chosen) > 1:  # the first year of a generation is also the last of the previous one: the newer wins only if the older ended before
+            chosen = [g for g in chosen if kr.span(g["years"])[0] < year] or chosen
+        if len(chosen) == 1:
+            out[(hit[0], hit[1], chosen[0].get("generation", ""))].append(rec)
+    return out
+
+
+def miit_same(rec, engine):
+    fam = fam_of(engine)
+    kind = energy(rec)
+    cc = engine.get("cc") or (round(kr.litres(engine.get("name")) * 1000) if kr.litres(engine.get("name")) else None)
+    if fam == "ev":
+        return kind == "ev"
+    if fam == "phev":
+        return kind == "phev" and cc and abs(int(rec["displacement"]) - cc) <= 30
+    if fam == "hev":  # Toyota / Honda hybrids are declared as conventional vehicles
+        return kind in ("ice", "phev") and cc and abs(int(rec["displacement"]) - cc) <= 30 and box_type(rec.get("transmissionType")) in ("cvt", "single", "")
+    return kind == "ice" and cc and abs(int(rec["displacement"]) - cc) <= 30
+
+
+def sales(wiki):
+    path = os.path.join(ROOT, "data", "cn-sales.json")
+    if not os.path.exists(path):
+        return {}
+    rows = json.load(open(path, encoding="utf8"))["rows"]
+    units = collections.Counter()
+    seen = set()
+    norm = lambda s: re.sub(r"[^a-z0-9]", "", s.lower())
+    models = {(g["brand"], g["model"]) for g in wiki}
+    for row in rows:
+        name = norm(row["model"])
+        hit = None
+        for brand, model in sorted(models, key=lambda k: -len(k[1])):
+            m = norm(model)
+            if m and (name.endswith(m) or name.endswith(norm(brand) + m)) and (norm(brand)[:4] in name or len(m) >= 4):
+                hit = (brand, model)
+                break
+        if hit:
+            seen.add(hit)
+            if row["period"] in ("2024", "2025"):
+                units[hit] += row["units"]
+    ranked = sorted(seen, key=lambda k: -units[k])
+    return {k: (i + 1, units[k] or "") for i, k in enumerate(ranked)}
+
+
+def main():
+    wiki = json.load(open(WIKI, encoding="utf8"))["rows"]
+    miit = load_miit(wiki)
+    eu = kr.load_eu()
+    b61 = kr.load_b61()
+    pages = kr.load_specs_pages()
+    ranks = sales(wiki)
+    kr.EU_NAMES.update(EU_NAMES)
+    spans = collections.defaultdict(list)
+    for gen in wiki:
+        if kr.span(gen.get("years")):
+            spans[(gen["brand"], gen["model"])].append(kr.span(gen.get("years")))
+    rows, counts = [], collections.Counter()
+    for gen in wiki:
+        recs = miit.get((gen["brand"], gen["model"], gen.get("generation", "")), [])
+        for engine in gen.get("engines") or []:
+            ps = engine.get("ps") or (round(engine["kw"] * 1.36) if engine.get("kw") else None)
+            kw = engine.get("kw") or (round(ps * 0.7355) if ps else None)
+            status = {"мотор": "одна база: Википедия", "мощность": "", "коробка": "", "привод": ""}
+            mine = [r for r in recs if miit_same(r, engine)]
+            if mine:
+                status["мотор"] = kr.add_voice(status["мотор"], "реестр Китая (MIIT)")
+                fam = fam_of(engine)
+                their_kw = {int(r[k]) for r in mine for k in (("peakPower", "driveMotorPeakPower") if fam == "ev" else ("ratedPower", "maximumNetPower")) if (r.get(k) or "").isdigit()}
+                if kw and their_kw and any(abs(t - kw) <= max(2, 0.03 * kw) for t in their_kw) and fam in ("ice", "ev"):
+                    status["мощность"] = kr.add_voice(status["мощность"] or "одна база: Википедия", "реестр Китая (MIIT)")
+                ours = box_type(engine.get("gearbox"))
+                theirs = {box_type(r.get("transmissionType")) for r in mine} - {""}
+                if ours and ours in theirs:
+                    status["коробка"] = kr.add_voice(status["коробка"] or "одна база: Википедия", "реестр Китая (MIIT, тип)")
+            engine_kr = dict(engine)
+            if fam_of(engine) == "phev":
+                engine_kr["fuel"] = "plug-in hybrid"
+            europe = kr.eu_for(eu, gen["brand"], gen["model"], gen.get("years"), engine_kr, spans[(gen["brand"], gen["model"])])
+            europe += kr.b61_for(b61, gen["brand"], gen["model"], gen.get("years"), engine_kr, spans[(gen["brand"], gen["model"])])
+            for src in sorted({r["src"] for r in europe}):
+                rows_src = [r for r in europe if r["src"] == src]
+                status["мотор"] = kr.add_voice(status["мотор"], src)
+                if kw and fam_of(engine) in ("ice", "ev") and any(r["kw"] and abs(r["kw"] - kw) <= 2 for r in rows_src):
+                    status["мощность"] = kr.add_voice(status["мощность"] or "одна база: Википедия", src)
+                ours_drive = kr.drives(engine.get("drive"))
+                their_drive = set("".join(r["drive"] for r in rows_src))
+                if ("AWD" in ours_drive and "4" in their_drive) or (ours_drive and "AWD" not in ours_drive and their_drive == {"2"}):
+                    status["привод"] = kr.add_voice(status["привод"] or "одна база: Википедия", src)
+            spec = kr.specs_for(pages, gen["brand"], gen["model"], gen.get("years"), engine_kr, spans[(gen["brand"], gen["model"])]) \
+                if fam_of(engine) != "ev" else []
+            if spec:
+                status["мотор"] = kr.add_voice(status["мотор"], "ultimatespecs")
+                if ps and any(abs(v["ps"] - ps) <= 0.03 * ps for v in spec):
+                    status["мощность"] = kr.add_voice(status["мощность"] or "одна база: Википедия", "ultimatespecs")
+            for name, value in status.items():
+                if value:
+                    counts[(name, value.split(":")[0])] += 1
+            rank = ranks.get((gen["brand"], gen["model"]), ("", ""))
+            rows.append({
+                "Марка": gen["brand"], "Модель": gen["model"], "Название (родное)": gen.get("native_name", ""),
+                "Поколение": gen.get("generation", ""), "Годы": gen.get("years", ""),
+                "Рестайлинг, год": ", ".join(map(str, gen.get("facelifts") or [])), "Кузов": ", ".join(gen.get("bodies") or []),
+                "Версия": engine.get("name", ""), "Топливо": FUEL.get((engine.get("fuel") or "").lower(), engine.get("fuel") or ""),
+                "Электрификация": ELECTRIC.get((engine.get("fuel") or "").lower(), ""),
+                "Объём, см³": engine.get("cc") or "", "Мощность, л.с.": ps or "", "Мощность, кВт": kw or "",
+                "Коробка": engine.get("gearbox") or "", "Привод": engine.get("drive") or "", "Рынок": engine.get("market", ""),
+                "Линии (комплектации)": "; ".join(gen.get("trims") or []),
+                "Место по продажам в Китае (оценка)": rank[0], "Продажи в Китае, шт. (оценка)": rank[1],
+                "Подтверждение: мотор": status["мотор"],
+                "Подтверждение: мощность": status["мощность"] or ("одна база: Википедия" if ps else ""),
+                "Подтверждение: коробка": status["коробка"] or ("одна база: Википедия" if engine.get("gearbox") else ""),
+                "Подтверждение: привод": status["привод"] or ("одна база: Википедия" if engine.get("drive") else ""),
+                "Второй источник": "реестр MIIT: " + ", ".join(sorted({r.get("vehicleNumber") or r.get("vehicleModel") or "" for r in mine})[:3]) if mine else "",
+                "Примечание": gen.get("notes", ""), "Источник": " ".join(gen.get("sources") or []),
+            })
+    with open(OUT, "w", encoding="utf-8-sig", newline="") as handle:
+        writer = csv.DictWriter(handle, COLUMNS, delimiter=";", lineterminator="\n")
+        writer.writeheader()
+        writer.writerows(rows)
+    top = {k for k, (place, _u) in ranks.items() if place and place <= 30}
+    sel = [r for r in rows if (r["Марка"], r["Модель"]) in top]
+    if sel:
+        share = {k: round(100 * sum(r["Подтверждение: " + k].startswith("подтверждено") for r in sel) / len(sel))
+                 for k in ("мотор", "мощность", "коробка", "привод")}
+        print(f"топ-30 Китая (оценка по CPCA): {len(sel)} версий, подтверждено двумя источниками, %: {share}")
+    print(f"{len(wiki)} generations, {len(rows)} engines, MIIT rows for {len(miit)} generations -> {os.path.relpath(OUT, ROOT)}")
+    for key, n in sorted(counts.items()):
+        print(" ", key, n)
+
+
+if __name__ == "__main__":
+    main()
