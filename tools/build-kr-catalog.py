@@ -101,18 +101,27 @@ def load_lists(folder):
 
 
 def match(engine, listed):
+    """The price list's engine of the same fuel family and displacement. Several engines of one size (Morning 1.0 MPI
+    76 PS and 1.0 T-GDi 100 PS): the closest power; more than 10 % apart — not this engine (a version the current list
+    no longer sells), no pair."""
     fam = fuel_family(engine.get("fuel"))
     cc = engine.get("cc")
     lt = litres(engine.get("name"))
+    same = []
     for other in listed:
         if fuel_family(other.get("fuel")) != fam:
             continue
         their = other.get("cc")
-        if cc and their and abs(cc - their) <= 30:
-            return other
-        if not cc and lt and their and abs(lt - their / 1000) <= 0.06:
-            return other
-    return None
+        if (cc and their and abs(cc - their) <= 30) or (not cc and lt and their and abs(lt - their / 1000) <= 0.06):
+            same.append(other)
+    ps = engine.get("ps") or (round(engine["kw"] / 0.7355) if engine.get("kw") else None)
+    powered = [(min(abs(ps - p) / p for p in (o.get("power_ps"), o.get("system_power_ps")) if p), o) for o in same
+               if ps and (o.get("power_ps") or o.get("system_power_ps"))]
+    if powered:
+        gap, best = min(powered, key=lambda x: x[0])
+        hybrid_ice = fam in ("hev", "phev") and not best.get("system_power_ps") and best.get("power_ps", 0) < ps
+        return best if gap <= 0.10 or hybrid_ice else None
+    return same[0] if same else None
 
 
 def main():
@@ -169,6 +178,20 @@ def main():
                 "Второй источник": " ".join(f.get("source", "") for f in listed_files[:1]) if other else "",
                 "Примечание": gen.get("notes", ""), "Источник": " ".join(gen.get("sources") or []),
             })
+    # A current price list describes today's phase only. A dispute where another version of the same engine in the same
+    # generation agrees with the list is another period, not a dispute (Sportage NQ5 1.6 T-GDi: 7DCT before the
+    # facelift, 8AT after — the facelift row matches the 2026 list; Ray 1.0 CVT of the early years).
+    groups = collections.defaultdict(list)
+    for row in rows:
+        groups[(row["Марка"], row["Модель"], row["Поколение"], row["Топливо"], row["Объём, см³"])].append(row)
+    for group in groups.values():
+        for column in ("Подтверждение: коробка", "Подтверждение: привод"):
+            if any(r[column].startswith("подтверждено") for r in group):
+                for r in group:
+                    if r[column].startswith("спорят"):
+                        counts[(column.split(": ")[1], "спорят")] -= 1
+                        counts[(column.split(": ")[1], "другой период")] += 1
+                        r[column] = "одна база: Википедия; прайс-лист — другой период (" + r[column].split(": ", 1)[1] + ")"
     with open(OUT, "w", encoding="utf-8-sig", newline="") as handle:
         writer = csv.DictWriter(handle, COLUMNS, delimiter=";", lineterminator="\n")
         writer.writeheader()
