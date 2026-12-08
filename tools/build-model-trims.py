@@ -631,6 +631,15 @@ def main():
     # Stage 39: the makers' price lists — those of the platform's VIN Check (tools/collect-trims-vin.py) and the
     # Polish ones (tools/collect-trims-pricelists.py). A list of the same model and years that names one of the
     # row's lines (a column «Style · FR», a package «S line Sportpaket») is one more independent source.
+    def same_generation(r, item):
+        """The list's body code (BMW «G05», 2026-12-08) names the generation: it settles it, whatever year the
+        archive saved the list in (a list of the F48 saved in 2023 is not one of the X1 U11). A row with a body code of
+        its own and a list of another code: not the same. Else — the years overlap."""
+        row_codes = set(re.findall(r"[EFGUI]\d{2}", r.get("code") or ""))
+        if item.get("code") and row_codes:
+            return item["code"] in row_codes
+        return overlap(r["years"], f"{(item.get('from') or '')[:4]}–{(item.get('to') or '')[:4] or 'н. в.'}")
+
     lists = collections.defaultdict(list)
     for name in ("model-trims-vin.json", "model-trims-pricelists.json"):
         path = os.path.join(ROOT, "data", name)
@@ -640,9 +649,17 @@ def main():
                     lists[(item["brand"], item["model"])].append(item)
     for r in rows + wiki_rows + commercial_rows + adac_rows:
         ours = r["trims"] + r["sport"]
+        # 2026-12-08: not a line of its own — a word every list has («Basis»), the gearbox («SPEEDSHIFT MCT»), the
+        # model's own name («Z4»). Such a match confirmed AMG GT C190, S W221 and Z4 G29 by nothing.
+        def telling(name):
+            k = trim_key(re.sub(r"\(.*?\)", "", name))
+            return bool(k) and k not in {"basis", "base", "standard", trim_key(r["model"])} and not re.search(
+                r"speedshift|mct|steptronic|dsg|s ?tronic|automatik|getriebe", k)
+
+        ours = [t for t in ours if telling(t)]
         hits = [item for item in lists.get((r["brand"], r["model"]), [])
-                if overlap(r["years"], f"{(item.get('from') or '')[:4]}–{(item.get('to') or '')[:4] or 'н. в.'}")
-                and any(same_trim(t, n) for t in ours for n in item.get("columns", []) + item.get("packages", []))]
+                if same_generation(r, item)
+                and any(same_trim(t, n) for t in ours for n in item.get("columns", []) + item.get("packages", []) if telling(n))]
         if not hits:
             continue
         r["pricelist"] = sorted({item.get("market") or "?" for item in hits})

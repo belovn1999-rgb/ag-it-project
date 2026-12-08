@@ -772,11 +772,15 @@
    ],
    "sources": [
     "https://www.bimmertoday.de/2024/06/05/bmw-1er-2024-alle-bilder-und-infos-zum-neuen-1er-m135-f70/",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/1er-reihe/f40/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/1er-reihe/f40/",
+    "https://web.archive.org/web/20240614020944/https://www.bmw.de/content/dam/bmw/marketDE/bmw_de/new-vehicles/1-series/5-door/2024/preisliste-bmw1er.pdf.coredownload.pdf"
    ],
    "status": "проверено",
    "note": "",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "BMW",
@@ -798,11 +802,15 @@
    "special": [],
    "sources": [
     "https://de.wikipedia.org/wiki/BMW_F40",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/1er-reihe/f40/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/1er-reihe/f40/",
+    "https://web.archive.org/web/20200127213329/https://www.bmw.de/content/dam/bmw/marketDE/bmw_de/new-vehicles/pdf/Preisliste_F40_III.pdf.asset.1570605364442.pdf"
    ],
    "status": "проверено",
    "note": "",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "BMW",
@@ -829,11 +837,15 @@
    "sources": [
     "https://de.wikipedia.org/wiki/BMW_F20",
     "https://pl.wikipedia.org/wiki/BMW_serii_1",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/1er-reihe/f20-f21-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/1er-reihe/f20-f21-facelift/",
+    "https://web.archive.org/web/20130828151923/http://www.bmw.de/dam/bmw/marketDE/bmw_next/newvehicles/allfacts/pricelist/BMW_1er_3und5_Tuerer_Preisliste_12072013.pdf.download.1373634331605.pdf"
    ],
    "status": "частично проверено",
    "note": "M Sport с 2012, Advantage с рестайлинга 2015",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "BMW",
@@ -856,17 +868,21 @@
     "Edition Lifestyle"
    ],
    "sources": [
-    "https://www.bimmertoday.de/2010/01/17/sport-lifestyle-exclusive-drei-editionsmodelle-fur-die-3er-reihe/"
+    "https://www.bimmertoday.de/2010/01/17/sport-lifestyle-exclusive-drei-editionsmodelle-fur-die-3er-reihe/",
+    "https://web.archive.org/web/20130828151923/http://www.bmw.de/dam/bmw/marketDE/bmw_next/newvehicles/allfacts/pricelist/BMW_1er_3und5_Tuerer_Preisliste_12072013.pdf.download.1373634331605.pdf"
    ],
    "status": "частично проверено",
    "note": "линеек нет: базовая + пакеты/спецсерии",
-   "confirm": "источники спорят (ADAC называет другие)",
+   "confirm": "два источника (+ прайс-лист)",
    "adac": [
     "Advantage",
     "M Sportpaket",
     "Sport Line",
     "Sport-Automatic",
     "Urban Line"
+   ],
+   "pricelist": [
+    "DE"
    ]
   },
   {
@@ -1057,11 +1073,15 @@
    "sources": [
     "https://www.mobile.de/auto/bmw/4er/2013/coupe/modell/",
     "https://de.wikipedia.org/wiki/BMW_F32",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/4er-reihe/f32-f33-f36-f82-f83-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/4er-reihe/f32-f33-f36-f82-f83-facelift/",
+    "https://web.archive.org/web/20130828174204/http://www.bmw.de/dam/bmw/marketDE/bmw_next/newvehicles/4-series/coupe/2013/BMW_4er_Coupe_Preisliste_02072013.pdf.download.1372778338895.pdf"
    ],
    "status": "проверено",
    "note": "",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "BMW",
@@ -1230,11 +1250,15 @@
    "special": [],
    "sources": [
     "https://de.wikipedia.org/wiki/BMW_U11",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x1/u11/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x1/u11/",
+    "https://web.archive.org/web/20221206054730/https://www.bmw.de/content/dam/bmw/marketDE/bmw_de/new-vehicles/pdf/Desktop/Preisliste_U11.pdf.asset.1668440606248.pdf"
    ],
    "status": "проверено",
    "note": "",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "BMW",
@@ -1253,11 +1277,15 @@
    "special": [],
    "sources": [
     "https://www.mobile.de/magazin/artikel/bmw-x1-f48-kaufberatung-35646",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x1/f48/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x1/f48/",
+    "https://web.archive.org/web/20150927010227/http://www.bmw.de:80/dam/brandBM/marketDE/countryDE/newvehicles/allfacts/pricelist/BMW_X1_Preisliste.pdf.download.1442406512399.pdf"
    ],
    "status": "проверено",
    "note": "",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "BMW",
@@ -1276,11 +1304,15 @@
    "special": [],
    "sources": [
     "https://e84.xbimmers.com/forums/showthread.php?t=775070",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x1/e84/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x1/e84/",
+    "https://web.archive.org/web/20141012095202/http://www.bmw.de/dam/brandBM/marketDE/countryDE/newvehicles/allfacts/pricelist/BMW_X1_Preisliste.pdf.download.1404996448441.pdf"
    ],
    "status": "частично проверено",
    "note": "линии с рестайлинга 2012",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "BMW",
@@ -1301,11 +1333,15 @@
    "special": [],
    "sources": [
     "https://www.bmw.pl/pl/all-models/x-series/x3/bmw-x3.html",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x3/g01-f97-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x3/g01-f97-facelift/",
+    "https://web.archive.org/web/20240624084132/https://www.bmw.de/content/dam/bmw/marketDE/bmw_de/new-vehicles/pricelists/preisliste-bmwx3.pdf.coredownload.pdf"
    ],
    "status": "проверено",
    "note": "",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "BMW",
@@ -1358,11 +1394,15 @@
    "sources": [
     "https://www.press.bmwgroup.com/deutschland/photo/detail/P90142837/der-neue-bmw-x3-mit-xline-ausstattungspaket-02-2014",
     "https://www.bimmertoday.de/2014/02/07/2014-bmw-x3-m-sportpaket-f25-lci-facelift-m-paket/",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x3/f25-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x3/f25-facelift/",
+    "https://web.archive.org/web/20140311194548/http://www.bmw.de:80/dam/brandBM/marketDE/countryDE/newvehicles/allfacts/pricelist/BMW_X3_2014_Preisliste.pdf.download.1391706281082.pdf"
    ],
    "status": "проверено",
    "note": "xLine и M Sport — с рестайлинга 2014",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "BMW",
@@ -1415,7 +1455,8 @@
    "note": "M Sport Pro — по знанию",
    "confirm": "три источника (+ ADAC + прайс-лист)",
    "pricelist": [
-    "AT"
+    "AT",
+    "DE"
    ]
   },
   {
@@ -1438,11 +1479,15 @@
    "special": [],
    "sources": [
     "https://www.bimmertoday.de/2013/05/31/2013-bmw-x5-f15-schluessel-m-sportpaket-design-pure-excellence-experience/",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x5/f15-f85/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x5/f15-f85/",
+    "https://web.archive.org/web/20151009124302/http://www.bmw.de/dam/brandBM/marketDE/countryDE/newvehicles/allfacts/pricelist/BMW_X5_M_X6_M_Preisliste.pdf.download.1442405113896.pdf"
    ],
    "status": "проверено",
    "note": "",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "BMW",
@@ -1999,11 +2044,15 @@
    "sources": [
     "https://pl.wikipedia.org/wiki/Mercedes-Benz_klasy_A",
     "https://de.wikipedia.org/wiki/Mercedes-Benz_W_176",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/a-klasse/176/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/a-klasse/176/",
+    "https://web.archive.org/web/20121024142049/http://www.mercedes-benz.de/content/media_library/germany/mpc_germany/de/mercedes-benz_deutschland/pkw_emb_nextgen/neufahrzeuge/a-klasse/preislisten_pdf/A-Klasse_W176_Preisliste.object-Single-MEDIA.download.tmp/Preisliste_A-Klasse_121001.pdf"
    ],
    "status": "проверено",
    "note": "",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "Mercedes-Benz",
@@ -2022,11 +2071,15 @@
    "sources": [
     "https://pl.wikipedia.org/wiki/Mercedes-Benz_klasy_A",
     "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_169",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/a-klasse/168-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/a-klasse/168-facelift/",
+    "https://web.archive.org/web/20121024142049/http://www.mercedes-benz.de/content/media_library/germany/mpc_germany/de/mercedes-benz_deutschland/pkw_emb_nextgen/neufahrzeuge/a-klasse/preislisten_pdf/A-Klasse_W176_Preisliste.object-Single-MEDIA.download.tmp/Preisliste_A-Klasse_121001.pdf"
    ],
    "status": "проверено",
    "note": "",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "Mercedes-Benz",
@@ -2112,11 +2165,15 @@
    ],
    "sources": [
     "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_204",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/c-klasse/204-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/c-klasse/204-facelift/",
+    "https://web.archive.org/web/20160324020245/http://www.mercedes-benz.de/content/media_library/germany/mpc_germany/de/mercedes-benz_deutschland/pkw_emb_nextgen/neufahrzeuge/c-klasse/preislisten_pdf/pkw_c-klasse_coupe.object-Single-MEDIA.download.tmp/Preisliste_C-Klasse-Coupe_120404.pdf"
    ],
    "status": "проверено",
    "note": "",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "Mercedes-Benz",
@@ -2200,11 +2257,15 @@
    ],
    "sources": [
     "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_212",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/e-klasse/207-212/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/e-klasse/207-212/",
+    "https://web.archive.org/web/20121228190152/http://www.mercedes-benz.de/content/media_library/germany/mpc_germany/de/mercedes-benz_deutschland/personenwagen/home/produkte/neufahrzeuge/e-klasse/e-klasse_t-modell/preise/preisliste_e_klasse.download.pdf"
    ],
    "status": "проверено",
    "note": "",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "Mercedes-Benz",
@@ -2227,11 +2288,15 @@
    "special": [],
    "sources": [
     "https://pl.wikipedia.org/wiki/Mercedes-Benz_klasy_S",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/s-klasse/223-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/s-klasse/223-facelift/",
+    "https://web.archive.org/web/20200110154057/https://www.mercedes-benz.de/content/dam/germany/passengercars/Passenger-Cars/Preislisten/S-Klasse,%20SL,%20SLC%20und%20AMG%20GT/Mercedes-Benz-Preisliste-S-Klasse-Limousine-WVX222.pdf"
    ],
    "status": "частично проверено",
    "note": "названия из польской гаммы",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "Mercedes-Benz",
@@ -2255,11 +2320,15 @@
    ],
    "sources": [
     "https://mbpassion.de/2017/05/blick-auf-das-amg-line-plus-paket-der-s-klasse/",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/s-klasse/217-222-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/s-klasse/217-222-facelift/",
+    "https://web.archive.org/web/20130616061207/http://www.mercedes-benz.de:80/content/media_library/germany/mpc_germany/de/mercedes-benz_deutschland/pkw_emb_nextgen/neufahrzeuge/s-klasse/preislisten_pdf/0.object-Single-MEDIA.download.tmp/Preisliste_S-Klasse_130518.pdf"
    ],
    "status": "проверено",
    "note": "",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "Mercedes-Benz",
@@ -2278,12 +2347,17 @@
    "special": [
     "AMG Sportpaket"
    ],
-   "sources": [],
+   "sources": [
+    "https://web.archive.org/web/20121020060423/http://www.mercedes-benz.de/content/media_library/germany/mpc_germany/de/mercedes-benz_deutschland/pkw_emb_nextgen/neufahrzeuge/s-klasse/preislisten_pdf/pkw_s_klasse_preisliste0.object-Single-MEDIA.download.tmp/Preisliste_S-Klasse_120622.pdf"
+   ],
    "status": "проверить",
    "note": "линеек нет",
-   "confirm": "источники спорят (ADAC называет другие)",
+   "confirm": "два источника (+ прайс-лист)",
    "adac": [
     "PLUS"
+   ],
+   "pricelist": [
+    "DE"
    ]
   },
   {
@@ -2374,11 +2448,15 @@
    "sources": [
     "https://pl.wikipedia.org/wiki/Mercedes-Benz_CLA",
     "https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_117",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/cla/117-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/cla/117-facelift/",
+    "https://web.archive.org/web/20131213220830/http://www.mercedes-benz.de/content/media_library/germany/mpc_germany/de/mercedes-benz_deutschland/pkw_emb_nextgen/neufahrzeuge/cla-klasse/preislisten_pdf/pkw_cla-klasse_preisliste.object-Single-MEDIA.download.tmp/Preisliste_CLA-Klasse_131007.pdf"
    ],
    "status": "проверено",
    "note": "",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "Mercedes-Benz",
@@ -2533,11 +2611,15 @@
    ],
    "sources": [
     "https://www.mercedes-fans.de/load/file/38145/5312964/preisliste-gle-150423.pdf",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/gle/167/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/gle/167/",
+    "https://web.archive.org/web/20151228015205/http://www.mercedes-benz.de:80/content/media_library/germany/mpc_germany/de/mercedes-benz_deutschland/pkw_emb_nextgen/neufahrzeuge/gle-klasse/preislisten_pdf/pkw_gle-suv_preisliste.object-Single-MEDIA.download.tmp/Preisliste_GLE_166_150807.pdf"
    ],
    "status": "проверено",
    "note": "до 2015 — M-Klasse (ML)",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "Peugeot",
@@ -5045,15 +5127,11 @@
    ],
    "sources": [
     "https://pl.wikipedia.org/wiki/Volkswagen_T-Roc",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/t-roc/1generation/",
-    "https://web.archive.org/web/20190226190939/https://www.volkswagen.pl/content/dam/vw-ngw/vw_pkw/importers/pl/cenniki/katalogi/T-Roc_K_02.2018_web.pdf/_jcr_content/renditions/original./T-Roc_K_02.2018_web.pdf"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/t-roc/1generation/"
    ],
    "status": "частично проверено",
    "note": "",
-   "confirm": "три источника (+ ADAC + прайс-лист)",
-   "pricelist": [
-    "PL"
-   ]
+   "confirm": "два источника (+ ADAC)"
   },
   {
    "brand": "Volkswagen",
@@ -5493,12 +5571,16 @@
    "special": [],
    "sources": [
     "https://de.wikipedia.org/wiki/BMW_F22/F23",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/2er-reihe/f22-f23-f87/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/2er-reihe/f22-f23-f87/",
+    "https://web.archive.org/web/20141026092844/http://www.bmw.de/dam/brandBM/marketDE/countryDE/newvehicles/allfacts/pricelist/BMW_2er_Coupe_Preisliste.pdf.download.1411124890572.pdf"
    ],
    "status": "частично проверено",
    "note": "de: BMW F22/F23",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "BMW",
@@ -9528,12 +9610,16 @@
    "special": [],
    "sources": [
     "https://pl.wikipedia.org/wiki/Mercedes-Benz_klasy_V",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/v-klasse/447/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/v-klasse/447/",
+    "https://web.archive.org/web/20161125094735/http://www.mercedes-benz.de/content/media_library/germany/mpc_germany/de/mercedes-benz_deutschland/pkw_emb_nextgen/neufahrzeuge/v-klasse/preislisten_pdf/pkw_v-klasse_preisliste.object-Single-MEDIA.download.tmp/Preisliste_V-Klasse_05_140306.pdf"
    ],
    "status": "частично проверено",
    "note": "pl: Mercedes-Benz klasy V",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "Mercedes-Benz",
@@ -9610,12 +9696,16 @@
    ],
    "sources": [
     "https://pl.wikipedia.org/wiki/Mercedes-Benz_Viano",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/viano/639-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/viano/639-facelift/",
+    "https://web.archive.org/web/20121020053035/http://www.mercedes-benz.de/content/media_library/germany/mpc_germany/de/mercedes-benz_deutschland/vans_ng/neufahrzeuge/reisemobile/viano_marco_polo_westfalia/reisemobile_produkte1.object-Single-MEDIA.download.tmp/MB_Preisliste_Viano_MarcoPolo_09-2012.pdf"
    ],
    "status": "частично проверено",
    "note": "pl: Mercedes-Benz Viano",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "Mercedes-Benz",
@@ -9639,12 +9729,16 @@
    "special": [],
    "sources": [
     "https://pl.wikipedia.org/wiki/Mercedes-Benz_Vito",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/vito/447/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/vito/447/",
+    "https://web.archive.org/web/20160516165259/http://www.mercedes-benz.de/content/media_library/germany/mpc_germany/de/mercedes-benz_deutschland/transporter_ng/neue_transporter/vito_447/preislisten_pdf/Vito_Preisliste.object-Single-MEDIA.download.tmp/MB_Preisliste_Vito_140729.pdf"
    ],
    "status": "частично проверено",
    "note": "pl: Mercedes-Benz Vito",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "Mercedes-Benz",
@@ -10398,7 +10492,7 @@
     "https://pl.wikipedia.org/wiki/Opel_Astra",
     "https://de.wikipedia.org/wiki/Opel_Astra_K",
     "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/astra/j-facelift/",
-    "https://web.archive.org/web/20160818083756/http://www.opel.pl/content/dam/Opel/Europe/poland/hq/pl/14_Local_Assets/pricelist/PR_15_MY_15/astra/cennik_astra_energy_hbnb_rp15_15_062.pdf"
+    "https://web.archive.org/web/20170517050619/http://www.opel.pl:80/content/dam/Opel/Europe/poland/hq/pl/14_Local_Assets/pricelist/PR_16_MY_17/astra/cennik_astra5_hb_rp16_17_05.pdf"
    ],
    "status": "проверено",
    "note": "pl: Opel Astra · de: Opel Astra K",
@@ -10569,7 +10663,7 @@
    "sources": [
     "https://de.wikipedia.org/wiki/Opel_Astra_H",
     "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/astra/j/",
-    "https://web.archive.org/web/20141130225716/http://www.opel.pl/content/dam/Opel/Europe/poland/hq/pl/14_Local_Assets/pricelist/MY_12_0/astra_classic/cennik_astra_classic_rp11_12_09_mp.pdf"
+    "https://web.archive.org/web/20160611144534/http://www.opel.pl/content/dam/Opel/Europe/poland/hq/pl/14_Local_Assets/pricelist/PR_14_MY_14/astra/cennik_astra4_st_rp14_14_11.pdf"
    ],
    "status": "частично проверено",
    "note": "de: Opel Astra H",
@@ -10636,16 +10730,12 @@
    "sources": [
     "https://pl.wikipedia.org/wiki/Opel_Corsa",
     "https://de.wikipedia.org/wiki/Opel_Corsa_F",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/corsa/f-facelift/",
-    "https://web.archive.org/web/20260225202536/https://www.opel.pl/content/dam/opel/poland/tools/pdf/cenniki/2026/feb-26/cennik_Opel_Corsa_RP2025_J0_16.02.26.pdf"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/corsa/f-facelift/"
    ],
    "status": "проверено",
    "note": "pl: Opel Corsa · de: Opel Corsa F",
    "origin": "wiki",
-   "confirm": "три источника (+ ADAC + прайс-лист)",
-   "pricelist": [
-    "PL"
-   ]
+   "confirm": "два источника (+ ADAC)"
   },
   {
    "brand": "Opel",
@@ -14532,15 +14622,19 @@
    "sport": [],
    "special": [],
    "sources": [
-    "https://fr.wikipedia.org/wiki/BMW_X7"
+    "https://fr.wikipedia.org/wiki/BMW_X7",
+    "https://web.archive.org/web/20211108194608/https://www.bmw.de/content/dam/bmw/marketDE/bmw_de/new-vehicles/pdf/Desktop/Preisliste_G07_II_28_05.pdf.asset.1636033673275.pdf"
    ],
    "status": "частично проверено",
    "note": "fr: BMW X7",
    "origin": "wiki",
-   "confirm": "источники спорят (ADAC называет другие)",
+   "confirm": "два источника (+ прайс-лист)",
    "adac": [
     "Design Pure Excellence",
     "M Sportpaket Sport"
+   ],
+   "pricelist": [
+    "DE"
    ]
   },
   {
@@ -14583,12 +14677,16 @@
    "special": [],
    "sources": [
     "https://fr.wikipedia.org/wiki/BMW_Z4_%28G29%29",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/z4/g29-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/z4/g29-facelift/",
+    "https://web.archive.org/web/20211022060149/https://www.bmw.de/content/dam/bmw/marketDE/bmw_de/new-vehicles/pdf/Desktop/Preisliste_G29_II_0206.pdf.asset.1632211595135.pdf"
    ],
    "status": "частично проверено",
    "note": "fr: BMW Z4 (G29)",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "BMW",
@@ -14606,12 +14704,16 @@
    "special": [],
    "sources": [
     "https://fr.wikipedia.org/wiki/BMW_Z4_%28G29%29",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/z4/g29-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/z4/g29-facelift/",
+    "https://web.archive.org/web/20211022060149/https://www.bmw.de/content/dam/bmw/marketDE/bmw_de/new-vehicles/pdf/Desktop/Preisliste_G29_II_0206.pdf.asset.1632211595135.pdf"
    ],
    "status": "частично проверено",
    "note": "fr: BMW Z4 (G29)",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "BMW",
@@ -16156,18 +16258,14 @@
     "Trueno Edition"
    ],
    "sources": [
-    "https://fr.wikipedia.org/wiki/Toyota_GR86",
-    "https://web.archive.org/web/20220222150812/https://pdf.sites.toyota.pl/spec_gr86.pdf"
+    "https://fr.wikipedia.org/wiki/Toyota_GR86"
    ],
    "status": "частично проверено",
    "note": "fr: Toyota GR86",
    "origin": "wiki",
-   "confirm": "два источника (+ прайс-лист)",
+   "confirm": "источники спорят (ADAC называет другие)",
    "adac": [
     "Pure"
-   ],
-   "pricelist": [
-    "PL"
    ]
   },
   {
@@ -24855,12 +24953,16 @@
    ],
    "sources": [
     "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/7er-reihe/g70/",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/7er-reihe/g70-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/7er-reihe/g70-facelift/",
+    "https://web.archive.org/web/20221206022521/https://www.bmw.de/content/dam/bmw/marketDE/bmw_de/new-vehicles/pdf/Preisliste_G70.pdf.asset.1668437931079.pdf"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии)",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "BMW",
@@ -24887,12 +24989,16 @@
    ],
    "sources": [
     "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/7er-reihe/g70/",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/7er-reihe/g70-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/7er-reihe/g70-facelift/",
+    "https://web.archive.org/web/20221206022521/https://www.bmw.de/content/dam/bmw/marketDE/bmw_de/new-vehicles/pdf/Preisliste_G70.pdf.asset.1668437931079.pdf"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии)",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "BMW",
@@ -24908,12 +25014,16 @@
    "sport": [],
    "special": [],
    "sources": [
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/7er-reihe/g11-g12-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/7er-reihe/g11-g12-facelift/",
+    "https://web.archive.org/web/20211123235818/https://www.bmw.de/content/dam/bmw/marketDE/bmw_de/new-vehicles/pdf/Desktop/Preisliste_G11G12_III_1006.pdf.asset.1636011067812.pdf"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии)",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "BMW",
@@ -24932,12 +25042,16 @@
    ],
    "sources": [
     "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/7er-reihe/g11-g12/",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/7er-reihe/g11-g12-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/7er-reihe/g11-g12-facelift/",
+    "https://web.archive.org/web/20151123185825/https://www.bmw.de/dam/brandBM/marketDE/countryDE/newvehicles/allfacts/pricelist/BMW_7er_Preisliste.pdf.download.1442405107589.pdf"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии)",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "BMW",
@@ -24954,12 +25068,16 @@
     "Edition Exclusive"
    ],
    "sources": [
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/7er-reihe/f01-f02-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/7er-reihe/f01-f02-facelift/",
+    "https://web.archive.org/web/20151123185825/https://www.bmw.de/dam/brandBM/marketDE/countryDE/newvehicles/allfacts/pricelist/BMW_7er_Preisliste.pdf.download.1442405107589.pdf"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии)",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "BMW",
@@ -24974,12 +25092,16 @@
    "sport": [],
    "special": [],
    "sources": [
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/8er-reihe/g14-g15-g16-f91-f92-f93-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/8er-reihe/g14-g15-g16-f91-f92-f93-facelift/",
+    "https://web.archive.org/web/20240617140109/https://www.bmw.de/content/dam/bmw/marketDE/bmw_de/new-vehicles/8-series/gran-coupe/2022/preisliste-bmw8er-grancoupe.pdf.asset.1717658163375.pdf"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии)",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "BMW",
@@ -24995,12 +25117,16 @@
    "sport": [],
    "special": [],
    "sources": [
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/8er-reihe/g14-g15-g16-f91-f92-f93/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/8er-reihe/g14-g15-g16-f91-f92-f93/",
+    "https://web.archive.org/web/20211022001538/https://www.bmw.de/content/dam/bmw/marketDE/bmw_de/new-vehicles/pdf/Preisliste_G14G15_II_0608.pdf.asset.1632213731455.pdf"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии)",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "BMW",
@@ -25023,12 +25149,16 @@
    ],
    "sources": [
     "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x4/g02-f98/",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x4/g02-f98-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x4/g02-f98-facelift/",
+    "https://web.archive.org/web/20240713115236/https://www.bmw.de/content/dam/bmw/marketDE/bmw_de/new-vehicles/pricelists/preisliste-bmwx4.pdf.asset.1718801123113.pdf"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии)",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "BMW",
@@ -25095,12 +25225,16 @@
    "sport": [],
    "special": [],
    "sources": [
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x6/g06-f96-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x6/g06-f96-facelift/",
+    "https://web.archive.org/web/20211021230404/https://www.bmw.de/content/dam/bmw/marketDE/bmw_de/new-vehicles/pdf/Preisliste_G06V_08_20.pdf.asset.1633094255294.pdf"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии)",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "BMW",
@@ -25116,12 +25250,16 @@
    "sport": [],
    "special": [],
    "sources": [
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x6/g06-f96-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x6/g06-f96-facelift/",
+    "https://web.archive.org/web/20211021230404/https://www.bmw.de/content/dam/bmw/marketDE/bmw_de/new-vehicles/pdf/Preisliste_G06V_08_20.pdf.asset.1633094255294.pdf"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии)",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "BMW",
@@ -25329,12 +25467,16 @@
    ],
    "sources": [
     "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/ix/i20/",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/ix/i20-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/ix/i20-facelift/",
+    "https://web.archive.org/web/20211224135222/https://www.bmw.de/content/dam/bmw/marketDE/bmw_de/new-vehicles/pdf/Preisliste_i20_ES.pdf.asset.1638885474393.pdf"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии)",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "BMW",
@@ -25393,12 +25535,16 @@
    "sport": [],
    "special": [],
    "sources": [
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/ix3/na5/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/ix3/na5/",
+    "https://web.archive.org/web/20250905104946/https://www.bmw.de/content/dam/bmw/marketDE/bmw_de/new-vehicles/pricelists/preisliste-bmwiX3-50-xdrive.pdf.coredownload.pdf"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии)",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "BMW",
@@ -25414,12 +25560,16 @@
    "sport": [],
    "special": [],
    "sources": [
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/ix3/g08/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/ix3/g08/",
+    "https://web.archive.org/web/20221208142339/https://www.bmw.de/content/dam/bmw/marketDE/bmw_de/new-vehicles/pdf/Desktop/Preisliste_G08.pdf.asset.1668434938482.pdf"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии)",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "BYD",
@@ -28337,12 +28487,16 @@
    ],
    "sources": [
     "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jaguar/e-pace/x540/",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jaguar/e-pace/x540-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jaguar/e-pace/x540-facelift/",
+    "https://web.archive.org/web/20231129182639/https://www.jaguar.pl/uploads/pricelist/Cennik_Jaguar_E-PACE_MY245%2012102023.pdf"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии)",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Jaguar",
@@ -28399,12 +28553,16 @@
     "R-Dynamic HSE Anniversary Edition"
    ],
    "sources": [
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jaguar/f-pace/x761-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jaguar/f-pace/x761-facelift/",
+    "https://web.archive.org/web/20240222233055/https://www.jaguar.pl/uploads/pricelist/Cennik-Jaguar-F-PACE-MY25-07.11.2023.pdf"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии)",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Jaguar",
@@ -28437,7 +28595,8 @@
    "origin": "adac",
    "confirm": "два источника (+ прайс-лист)",
    "pricelist": [
-    "AT"
+    "AT",
+    "PL"
    ]
   },
   {
@@ -28464,12 +28623,16 @@
    ],
    "sources": [
     "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jaguar/f-type/x152/",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jaguar/f-type/x152-facelift-2/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jaguar/f-type/x152-facelift-2/",
+    "https://web.archive.org/web/20170627201358/http://jaguar.pl/system/car_models/brochures/000/000/165/original/Jaguar_F-TYPE_18MY.pdf?1487925278"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии)",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Jaguar",
@@ -28512,12 +28675,16 @@
     "First Edition"
    ],
    "sources": [
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jaguar/i-pace/x590/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jaguar/i-pace/x590/",
+    "https://web.archive.org/web/20231129194810/https://www.jaguar.pl/uploads/pricelist/Cennik_Jaguar_I-PACE_MY245%2030.10.2023.pdf"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии)",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Jaguar",
@@ -28570,12 +28737,16 @@
     "R-Sport Edition"
    ],
    "sources": [
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jaguar/xe/x760/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jaguar/xe/x760/",
+    "https://web.archive.org/web/20150824010200/http://jaguar.pl:80/system/car_models/price_lists/000/000/079/original/XE_16MY2_poprawka.pdf?"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии)",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Jaguar",
@@ -28634,12 +28805,16 @@
    ],
    "sources": [
     "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jaguar/xf/x260/",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jaguar/xf/x260-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jaguar/xf/x260-facelift/",
+    "https://web.archive.org/web/20150616060726/http://jaguar.pl:80/system/car_models/price_lists/000/000/082/original/XF_14MY.pdf?"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии)",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Jaguar",
@@ -28657,12 +28832,16 @@
    "sport": [],
    "special": [],
    "sources": [
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jaguar/xf/x250/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jaguar/xf/x250/",
+    "https://web.archive.org/web/20150616060726/http://jaguar.pl:80/system/car_models/price_lists/000/000/082/original/XF_14MY.pdf?"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии)",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Jaguar",
@@ -30599,12 +30778,16 @@
     "Final Edition PLUS"
    ],
    "sources": [
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/cls/218-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/cls/218-facelift/",
+    "https://web.archive.org/web/20140825003609/http://www.mercedes-benz.de/content/media_library/germany/mpc_germany/de/mercedes-benz_deutschland/pkw_emb_nextgen/neufahrzeuge/cls-klasse/preislisten_pdf/pkw_cls-klasse_shooting-brake.object-Single-MEDIA.download.tmp/Preisliste_CLS-Klasse_Shooting_Brake_140630.pdf"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии)",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "Mercedes-Benz",
@@ -30622,12 +30805,16 @@
    ],
    "sources": [
     "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/cls/218/",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/cls/218-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/cls/218-facelift/",
+    "https://web.archive.org/web/20161109220758/http://www.mercedes-benz.de/content/media_library/germany/mpc_germany/de/mercedes-benz_deutschland/pkw_emb_nextgen/neufahrzeuge/cls-klasse/preislisten_pdf/pkw_cls-klasse_preisliste.object-Single-MEDIA.download.tmp/Preisliste_CLS-Klasse_120404_2.pdf"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии)",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "Mercedes-Benz",
@@ -30776,12 +30963,16 @@
     "Edition"
    ],
    "sources": [
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/eqs/297/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/eqs/297/",
+    "https://web.archive.org/web/20231024173352/https://www.mercedes-benz.de/content/dam/germany/passengercars/Passenger-Cars/Preislisten/EQS/Mercedes-Benz-Preisliste-EQS-SUV-X296.pdf"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии)",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "Mercedes-Benz",
@@ -30949,12 +31140,16 @@
    ],
    "sources": [
     "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/gla/156/",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/gla/156-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/gla/156-facelift/",
+    "https://web.archive.org/web/20151228015133/http://www.mercedes-benz.de:80/content/media_library/germany/mpc_germany/de/mercedes-benz_deutschland/pkw_emb_nextgen/neufahrzeuge/gla-klasse/preislisten_pdf/pkw_gla-klasse_preisliste.object-Single-MEDIA.download.tmp/Preisliste_GLA-Klasse_02_131129.pdf"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии)",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "Mercedes-Benz",
@@ -30982,12 +31177,16 @@
    ],
    "sources": [
     "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/glb/247-facelift/",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/glb/244-248/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/glb/244-248/",
+    "https://web.archive.org/web/20240527084909/https://www.mercedes-benz.de/content/dam/germany/passengercars/Passenger-Cars/Preislisten/g-klasse-gla-glb/Mercedes-Benz-Preisliste-GLB-X247.pdf"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии)",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "Mercedes-Benz",
@@ -33352,12 +33551,16 @@
     "Final Edition"
    ],
    "sources": [
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/brz/2generation/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/brz/2generation/",
+    "https://web.archive.org/web/20260409202541/https://www.subaru.de/hubfs/Modellshowrooms/MSR%20Subaru%20BRZ/Brosch%C3%BCren/PTA_BRZ_2023_RZ4_ES_v2.pdf?hsLang=de"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии)",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "Subaru",
@@ -33375,12 +33578,16 @@
    "sport": [],
    "special": [],
    "sources": [
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/crosstrek/1generation/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/crosstrek/1generation/",
+    "https://web.archive.org/web/20260327140922/https://www.subaru.de/hubfs/Modellshowrooms/MSR%20Crosstrek/Brosch%C3%BCren/PTA_Crosstrek_MY_2024.pdf?hsLang=de"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии)",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "Subaru",
@@ -33401,12 +33608,16 @@
    ],
    "sources": [
     "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/forester/v-facelift/",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/forester/vi/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/forester/vi/",
+    "https://web.archive.org/web/20250214202651/https://www.subaru.de/hubfs/Preise-Technische_Daten-Ausstattung-Subaru_Forester_MY25-WEB_PTA.pdf?hsLang=de"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии)",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "Subaru",
@@ -33505,12 +33716,16 @@
    "sport": [],
    "special": [],
    "sources": [
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/impreza/vi/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/impreza/vi/",
+    "https://web.archive.org/web/20260113130353/https://www.subaru.de/hubfs/Modellshowrooms/MSR%20Impreza%20MJ24/Brosch%C3%BCren/PTA_Impreza_MY_2024.pdf?hsLang=de"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии)",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "Subaru",
@@ -33646,12 +33861,16 @@
    ],
    "special": [],
    "sources": [
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/levorg/1generation/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/levorg/1generation/",
+    "https://web.archive.org/web/20150921171923/http://www.subaru.de:80/fileadmin/downloads/modelle/levorg/preisedaten/levorg-preise-technische-daten-ausstattung.pdf"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии)",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "Subaru",
@@ -33676,12 +33895,16 @@
    ],
    "sources": [
     "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/outback/vi/",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/outback/vii/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/outback/vii/",
+    "https://web.archive.org/web/20250710095827/https://www.subaru.de/hubfs/Modellshowrooms/MSR%20Outback/Brosch%C3%BCren/Outback_MY24_PTA_Web-PTA.pdf?hsLang=de"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии)",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "Subaru",
@@ -33726,12 +33949,16 @@
    "special": [],
    "sources": [
     "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/solterra/1generation/",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/solterra/1generation-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/solterra/1generation-facelift/",
+    "https://web.archive.org/web/20240528002950/https://www.subaru.de/fileadmin/downloads/modelle/solterra/LY02_23B_SOL_DEDE_220520_H_-_ok_RS_24-04-24.pdf"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии)",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "Subaru",
@@ -34662,12 +34889,16 @@
     "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/2er-reihe/g42-g87-facelift/",
     "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/2er-reihe-active-gran-tourer/u06/",
     "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/2er-reihe-gran-coupe/f44/",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/2er-reihe-gran-coupe/f74/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/2er-reihe-gran-coupe/f74/",
+    "https://web.archive.org/web/20241208125800/https://www.bmw.de/content/dam/bmw/marketDE/bmw_de/new-vehicles/pricelists/preisliste-bmw2er.pdf.coredownload.inline.pdf"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии); другие источники это поколение не перечисляют",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "BMW",
@@ -34730,12 +34961,16 @@
    "sport": [],
    "special": [],
    "sources": [
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x2/u10/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x2/u10/",
+    "https://web.archive.org/web/20231017190802/https://www.bmw.de/content/dam/bmw/marketDE/bmw_de/new-vehicles/pricelists/preisliste-bmwx2.pdf.coredownload.inline.pdf"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии); другие источники это поколение не перечисляют",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "BMW",
@@ -36287,12 +36522,16 @@
     "Edition Style"
    ],
    "sources": [
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/b-klasse/246-242-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/b-klasse/246-242-facelift/",
+    "https://web.archive.org/web/20141026230308/http://www.mercedes-benz.de/content/media_library/germany/mpc_germany/de/mercedes-benz_deutschland/pkw_emb_nextgen/neufahrzeuge/b-klasse/preislisten_pdf/pkw_b-klasse_preisliste.object-Single-MEDIA.download.tmp/Preisliste_B_Klasse_090914.pdf"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии); другие источники это поколение не перечисляют",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "Mercedes-Benz",
@@ -36338,12 +36577,16 @@
     "Station-Wagen Edition STRONGER THAN THE"
    ],
    "sources": [
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/g-klasse/465/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/g-klasse/465/",
+    "https://web.archive.org/web/20240524142222/https://www.mercedes-benz.de/content/dam/germany/passengercars/Passenger-Cars/Preislisten/g-klasse-gla-glb/Mercedes-Benz-Preisliste-G-Klasse-WN465.pdf"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии); другие источники это поколение не перечисляют",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "DE"
+   ]
   },
   {
    "brand": "Mercedes-Benz",

@@ -10,7 +10,7 @@ Where the lists are: a maker keeps them on one host (Toyota — pdf.sites.toyota
 archive copy («…/web/<date>id_/<url>»), one file every 3 s, cached in ~/.cache/autogood/pricelists. Only the
 names of the columns go to the data — no prices, nothing else from the document.
 
-    uv run --with pypdf python3 tools/collect-trims-pricelists.py [--brand Toyota] [--brand Hyundai]
+    uv run --with pypdf --with cryptography python3 tools/collect-trims-pricelists.py [--brand Toyota] [--brand Hyundai]
         -> data/model-trims-pricelists.json
 
 Columns: a line of the text with two or more names known as trims (our table, ADAC, the VIN Check price lists of
@@ -38,6 +38,63 @@ _last = [0.0]
 # Per maker: the host of its Polish PDFs, which file names are price lists, and file name -> our model
 # (first match wins, so the longer names go first).
 MAKERS = {
+    # 2026-12-08: Jaguar Poland (jaguar.pl, «Cennik-Jaguar-F-Pace-MY23», 2015–2024) and Subaru Germany (subaru.de,
+    # «Preise · Technische Daten · Ausstattung» and the model brochures, 2018–2026; ADAC names the German lines).
+    "Jaguar": {
+        "host": "jaguar.pl", "packages": True, "since": 2015,
+        "list": r"cennik|(?:xe|xf|xj|f-type)_1\dmy",
+        "skip": r"akcesori|serwis|gwaranc(?!ja\.pdf)|ubezpiecz",
+        "models": [(r"e[-_ ]?pace", "E-Pace"), (r"f[-_ ]?pace", "F-Pace"), (r"i[-_ ]?pace", "I-Pace"), (r"f[-_ ]?type", "F-Type"),
+                   (r"(?<![a-z])xe(?![a-z])", "XE"), (r"(?<![a-z])xf(?![a-z])", "XF"), (r"(?<![a-z])xj(?![a-z])", "XJ")],
+    },
+    "Subaru": {
+        "host": "subaru.de", "market": "DE", "packages": True, "since": 2015, "name_first": True,
+        "list": r"preis|pta|_dede_|modellprospekt",
+        "skip": r"zubeh|archiv|ncap|flyer|aubi",
+        "models": [(r"forester|(?<![a-z])for(?![a-z])", "Forester"), (r"crosstrek|(?<![a-z])ct(?![a-z])", "Crosstrek"),
+                   (r"impreza|(?<![a-z])imp(?![a-z])", "Impreza"), (r"(?<![a-z])xv(?![a-z])", "XV"),
+                   (r"outback|(?<![a-z])out(?![a-z])", "Outback"), (r"levorg|(?<![a-z])lev(?![a-z])", "Levorg"),
+                   (r"brz", "BRZ"), (r"solterra|(?<![a-z])sol(?![a-z])", "Solterra"), (r"legacy", "Legacy"),
+                   (r"uncharted", "UNCHARTED")],
+    },
+    # 2026-12-08: the German price lists of BMW (bmw.de, 2013–2026), named by the body code («Preisliste_G05»,
+    # «F46_III») or the model («BMW_X1_Preisliste», «preisliste-bmwx2»). The code is kept with the list: a list
+    # confirms only the generation of its code (the archive saved some lists years after they were made).
+    "BMW": {
+        "host": "bmw.de", "market": "DE", "since": 2013, "name_first": True, "packages": True,
+        "code": r"(?<![A-Za-z0-9])([EFGUI]\d{2})(?!\d)",
+        "list": r"preisliste",
+        "skip": r"zubeh|leistungsverz|finan|bank|service|h.ndler|haendler|motorrad|rent|bps|brosch|preisangabe",
+        "models": [(r"ix[-_ ]?1|U10_?BEV", "iX1"), (r"ix[-_ ]?2", "iX2"), (r"ix[-_ ]?3|(?<![a-z0-9])G08(?!\d)", "iX3"),
+                   (r"(?<![a-z0-9])ix(?![a-z0-9])|(?<![a-z0-9])I20(?!\d)", "iX"), (r"(?<![a-z0-9])i3|I01", "i3"),
+                   (r"(?<![a-z0-9])i8|I12|I15", "i8"), (r"(?<![a-z0-9])i4|G26_BEV", "i4"), (r"(?<![a-z0-9])i5", "i5"),
+                   (r"(?<![a-z0-9])i7", "i7"), (r"xm|(?<![a-z0-9])G09(?!\d)", "XM"),
+                   (r"x1|E84|F48|U11", "X1"), (r"x2|F39|U10", "X2"), (r"x3|F25|G01|G45|F97", "X3"),
+                   (r"x4|F26|G02|F98", "X4"), (r"x5|F15|G05|F85|F95|G18", "X5"), (r"x6|F16|G06|F86|F96", "X6"),
+                   (r"x7|G07", "X7"), (r"z4|E89|G29", "Z4"),
+                   (r"(?<![a-z0-9])m8|8er|G14|G15|G16|F91|F92|F93", "8"), (r"(?<![a-z0-9])m6|6er|F06|F12|F13|G32", "6"),
+                   (r"7er|F01|F02|G11|G12|G70", "7"), (r"(?<![a-z0-9])m5|5er|F10|F11|F07|G30|G31|G60|G61|G90|F90", "5"),
+                   (r"(?<![a-z0-9])m4|4er|F32|F33|F36|F82|F83|G22|G23|G26|G82|G83", "4"),
+                   (r"(?<![a-z0-9])m3|3er|F30|F31|F34|F80|G20|G21|G80|G81", "3"),
+                   (r"(?<![a-z0-9])m2|2er|F22|F23|F44|F45|F46|F87|G42|G87|U06|F74", "2"),
+                   (r"1er|F20|F21|F40|F70|E8[1278]", "1")],
+    },
+    # 2026-12-08: the German price lists of Mercedes-Benz (mercedes-benz.de, one «Preisliste» per model, 2012–2017,
+    # dated «_160808» = 08.08.2016). The Polish catalogs name the engines only, not the lines (checked 2016, 2021).
+    # ADAC is the German market too: its lines («Urban», «Style», «AVANTGARDE») are the ones these lists name.
+    "Mercedes-Benz": {
+        "host": "mercedes-benz.de", "market": "DE", "since": 2012, "yymmdd": True, "packages": True, "name_first": True,
+        "list": r"preisliste|preisblatt",
+        "skip": r"flotten|grosskunden|kids|zubeh|collection|accessor|start[-_]paket|lifestyle|service",
+        "models": [(r"amg[-_ ]?gt", "AMG GT"), (r"(?<![a-z])sls(?![a-z])", "SLS AMG"),
+                   *[(rf"(?<![a-z]){m.lower()}(?![a-z])", m) for m in ("CLA", "CLS", "CLK", "CLC", "GLA", "GLB", "GLC", "GLE",
+                                                                       "GLK", "GLS", "SLK", "SLC", "EQA", "EQB", "EQC",
+                                                                       "EQE", "EQS", "EQV", "EQT")],
+                   (r"(?<![a-z])ml(?![a-z])|(?<![a-z])m[-_]klasse", "ML"), (r"viano", "Viano"), (r"vito", "Vito"),
+                   (r"sprinter", "Sprinter"), (r"citan", "Citan"),
+                   *[(rf"(?<![a-z]){m.lower()}[-_ ]?(?:klasse|class)", m) for m in ("CL", "GL", "SL", "R", "G", "V", "X",
+                                                                                    "A", "B", "C", "E", "S")]],
+    },
     "Toyota": {
         "host": "pdf.sites.toyota.pl",
         "list": r"(?:^|[/_])spec[-_]",
@@ -197,6 +254,9 @@ def fetch(url, name):
             time.sleep(wait)
         subprocess.run(["curl", "-s", "-L", "--max-time", "120", "-A", UA, "-o", path, url], check=False)
         _last[0] = time.time()
+    # A copy of exactly 1 MiB is the archive's cut (2026-12-08: it kept the first MiB of 256 lists) — not a list.
+    if os.path.exists(path) and os.path.getsize(path) == 1048576:
+        return None
     return path if os.path.exists(path) and open(path, "rb").read(5) == b"%PDF-" else None
 
 
@@ -229,11 +289,15 @@ def archive_index(host):
     return []
 
 
-def year_of(name, stamp):
+def year_of(name, stamp, yymmdd=False):
     """«spec_corolla_2022.pdf» -> 2022; «…_my24…», «…_rm26…» -> 2024 / 2026; else the archive's year."""
     found = re.search(r"(?<!\d)(20[012]\d)(?!\d)", name)
     if found:
         return int(found.group(1))
+    if yymmdd:  # «Preisliste_A-Klasse_w176_2_160808.pdf» -> 2016
+        found = re.search(r"(?<!\d)(1\d|2[0-6])(0[1-9]|1[0-2])([0-3]\d)(?!\d)", name)
+        if found:
+            return 2000 + int(found.group(1))
     found = re.search(r"(?:my|py|rm|rp|mc)[-_]?(\d{2})(?!\d)", name, re.I)
     if found:
         return 2000 + int(found.group(1))
@@ -273,6 +337,19 @@ def vocabulary():
     return {n for n in names if len(key(n)) >= 3 and not re.fullmatch(r"[\d\s.]+", n) and key(n) not in stop}
 
 
+def own_names():
+    """{(brand, model): its own line names} — our table and the ADAC catalog; the stop words of vocabulary() out."""
+    names = collections.defaultdict(set)
+    for name in ("model-trims.json", "model-trims-adac-all.json"):
+        path = os.path.join(ROOT, "data", name)
+        if os.path.exists(path):
+            for row in json.load(open(path, encoding="utf8"))["rows"]:
+                names[(row["brand"], row["model"])].update(re.sub(r"\s*\(.*?\)", "", n).strip() for n in row["trims"] + row["sport"])
+    stop = {"basis", "base", "plus", "edition", "pack", "sport", "line", "standard", "hybrid", "business", "speedshift"}
+    return {k: sorted(n for n in v if len(key(n)) >= 4 and key(n) not in stop and not re.fullmatch(r"[\d\s.]+", n))
+            for k, v in names.items()}
+
+
 def columns(text, vocab):
     patterns = {name: re.compile(r"(?<![\w-])" + r"\s+".join(map(re.escape, name.split())) + r"(?![\w-])", re.I)
                 for name in vocab}
@@ -302,6 +379,7 @@ def main():
     global SAVED_ONLY
     SAVED_ONLY = args.saved
     vocab = vocabulary()
+    own = own_names()
     old = json.load(open(args.out, encoding="utf8"))["rows"] if os.path.exists(args.out) else []
     rows = [r for r in old if args.brand and r["brand"] not in args.brand]
     for brand, maker in MAKERS.items():
@@ -312,32 +390,49 @@ def main():
             raw = re.sub(r"[?#].*", "", original).rstrip("/").rsplit("/", 1)[-1]  # the cache file keeps this name
             name = urllib.parse.unquote(raw)
             where = urllib.parse.unquote(re.sub(r"^https?://[^/]+", "", original))  # the path: «/models/octavia/cenniki/…», «/cenniki-2019/…»
-            if not re.search(maker["list"], where, re.I) or re.search(maker["skip"], where, re.I) or int(stamp[:4]) < 2014:
+            if not re.search(maker["list"], where, re.I) or re.search(maker["skip"], where, re.I) or int(stamp[:4]) < maker.get("since", 2014):
                 continue
             model = None
-            for pattern, m in maker["models"]:
-                found_model = re.search(pattern, where, re.I)
-                if found_model:
-                    # A pattern with a group and no name: the group is the model («mazda6» -> «6»).
-                    model = m if m or not found_model.groups() else found_model.group(1)
+            # The German lists: the file name first («…/mercedes-amg-gt/…/Preisliste-S-Klasse…» is the S-Class).
+            for place in ((name, where) if maker.get("name_first") else (where,)):
+                for pattern, m in maker["models"]:
+                    found_model = re.search(pattern, place, re.I)
+                    if found_model:
+                        # A pattern with a group and no name: the group is the model («mazda6» -> «6»).
+                        model = m if m or not found_model.groups() else found_model.group(1)
+                        break
+                if model:
                     break
             if not model:
                 continue
-            year = year_of(name, "") or year_of(where, stamp)
+            year = year_of(name, "", maker.get("yymmdd")) or year_of(where, stamp)
+            if maker.get("yymmdd") and year < maker["since"]:
+                continue
             # One list per model and year: a «wyprzedaż» (clearance) one only when there is no other.
             rank = (0 if "wyprzeda" in name else 1, stamp)
-            if (model, year) not in chosen or rank > chosen[(model, year)][0]:
-                chosen[(model, year)] = (rank, stamp, original, name, raw)
-        for (model, year), (_rank, stamp, original, name, raw) in sorted(chosen.items()):
-            path = fetch(f"https://web.archive.org/web/{stamp}id_/{original}", f"{brand.lower()}-{stamp}-{raw}")
+            code = re.search(maker["code"], name) if maker.get("code") else None
+            code = code.group(1).upper() if code else ""
+            chosen.setdefault((model, year, code), []).append((rank, stamp, original, name, raw))
+        for (model, year, code), candidates in sorted(chosen.items()):
+            # The best candidate first; a cut or missing copy -> the next one of the same model, year and code.
+            for _rank, stamp, original, name, raw in sorted(candidates, reverse=True)[:4]:
+                path = fetch(f"https://web.archive.org/web/{stamp}id_/{original}", f"{brand.lower()}-{stamp}-{raw}")
+                if path:
+                    break
             if not path:
                 print(f"{brand} {model} {year}: не скачан {original}", flush=True)
                 continue
-            found = columns(pdf_text(path), vocab)
-            print(f"{brand} {model} {year}: {found[:8]}  ({name})", flush=True)
-            if found:
-                rows.append({"brand": brand, "model": model, "from": str(year), "to": str(year), "market": "PL",
-                             "columns": found[:12], "packages": [], "file": name,
+            text = pdf_text(path)
+            found = columns(text, vocab)
+            # A line of this very model that the list names twice or more (a package row «AMG Line», a heading
+            # «Ausstattungslinie Urban»): the maker's own list of that model and year names it.
+            packages = [n for n in own.get((brand, model), []) if key(n) not in {key(f) for f in found}
+                        and len(re.findall(r"(?<![\w-])" + r"\s+".join(map(re.escape, n.split())) + r"(?![\w-])", text, re.I)) >= 2
+                        ] if maker.get("packages") else []
+            print(f"{brand} {model} {year}: {found[:8]} + {packages[:6]}  ({name})", flush=True)
+            if found or packages:
+                rows.append({"brand": brand, "model": model, "from": str(year), "to": str(year), "market": maker.get("market", "PL"),
+                             "columns": found[:12], "packages": packages[:12], "file": name, **({"code": code} if code else {}),
                              "source": f"https://web.archive.org/web/{stamp}/{original}"})
     with open(args.out, "w", encoding="utf8") as handle:
         json.dump({"note": "польские прайс-листы производителей (копии web.archive.org), только названия колонок",
