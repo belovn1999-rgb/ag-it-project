@@ -33,7 +33,7 @@ FUEL = {"gasoline": "бензин", "diesel": "дизель", "lpg": "газ (LP
 ELECTRIC = {"hybrid": "HEV", "plug-in hybrid": "PHEV", "electric": "EV", "hydrogen fuel cell": "FCEV"}
 COLUMNS = ["Марка", "Модель", "Название (родное)", "Поколение", "Годы", "Рестайлинг, год", "Кузов", "Версия", "Топливо",
            "Электрификация", "Объём, см³", "Мощность, л.с.", "Мощность, кВт", "Коробка", "Привод", "Рынок",
-           "Линии (комплектации)", "Подтверждение: мотор", "Подтверждение: мощность", "Подтверждение: коробка",
+           "Линии (комплектации)", "Место по продажам в Корее", "Продажи в Корее 2015–2025", "Подтверждение: мотор", "Подтверждение: мощность", "Подтверждение: коробка",
            "Подтверждение: привод", "Второй источник", "Примечание", "Источник"]
 
 
@@ -288,6 +288,43 @@ def b61_for(b61, brand, model, years, engine, siblings=()):
     return found
 
 
+# Popularity (2026-12-08): the makers' official domestic sales by model (tools/kr_sales_import.py -> data/kr-sales.json;
+# Hyundai with Genesis 2016–2025, Kia and KG Mobility 2015–2025). The file names -> our models.
+SALES_ALIAS = {("Hyundai", "Santa-Fe"): "Santa Fe", ("Hyundai", "IONIQ"): "Ioniq", ("Hyundai", "IONIQ 5"): "Ioniq 5",
+               ("Hyundai", "IONIQ 6"): "Ioniq 6", ("Hyundai", "IONIQ 9"): "Ioniq 9", ("Hyundai", "NEXO"): "Nexo",
+               ("Hyundai", "EQ900"): "G90", ("Kia", "K7 / K8"): "K8", ("Kia", "BongoⅢ"): "Bongo III", ("Kia", "Bongo"): "Bongo III",
+               ("Kia", "DE"): "Niro", ("Kia", "New Soul"): "Soul", ("Kia", "New Carens"): "Carens",
+               ("KG Mobility", "Musso sports"): "Rexton Sports / Rexton Sports Khan",
+               ("KG Mobility", "Musso Khan"): "Rexton Sports / Rexton Sports Khan",
+               ("KG Mobility", "R/Sports"): "Rexton Sports / Rexton Sports Khan",
+               ("KG Mobility", "R/Sports KHAN"): "Rexton Sports / Rexton Sports Khan",
+               ("KG Mobility", "Torres HEV"): "Torres", ("KG Mobility", "Actyon HEV"): "Actyon", ("KG Mobility", "Torres EVX"): "Torres",
+               ("KG Mobility", "토레스 EVX"): "Torres", ("KG Mobility", "Korando EV"): "Korando",
+               ("KG Mobility", "K/Sports"): "Korando Sports", ("KG Mobility", "K/Turismo"): "Korando Turismo",
+               ("KG Mobility", "Chairman"): "Chairman W"}
+
+
+def sales_rank(wiki):
+    path = os.path.join(ROOT, "data", "kr-sales.json")
+    if not os.path.exists(path):
+        return {}
+    models = collections.defaultdict(set)
+    for gen in wiki:
+        models[gen["brand"]].add(gen["model"])
+    total = collections.Counter()
+    for row in json.load(open(path, encoding="utf8"))["rows"]:
+        for name, units in row["domestic"].items():
+            base = re.sub(r"\s+(S/B|Coupe|N)$", "", re.sub(r"\s*\(.*?\)", "", name).strip())
+            brand = "Genesis" if row["brand"] == "Hyundai" and re.match(r"(G70|G80|G90|GV\d0|EQ900)", base) else row["brand"]
+            model = SALES_ALIAS.get((row["brand"], base)) or SALES_ALIAS.get((row["brand"], name))
+            if not model:
+                model = next((m for m in sorted(models[brand], key=len, reverse=True)
+                              if base.lower() == m.lower() or base.lower().startswith(m.lower() + " ")), None)
+            if model:
+                total[(brand, model)] += units
+    return {key: (place, units) for place, (key, units) in enumerate(total.most_common(), 1)}
+
+
 def add_voice(status, voice):
     """«одна база: Википедия» + EPA -> «подтверждено: Википедия + EPA»; a confirmed one gets the third voice."""
     if status.startswith("подтверждено"):
@@ -339,6 +376,7 @@ def main():
     lists = load_lists(args.vin)
     epa = load_epa()
     eu = load_eu()
+    ranks = sales_rank(wiki)
     b61 = load_b61()
     spans = collections.defaultdict(list)
     for gen in wiki:
@@ -411,6 +449,8 @@ def main():
                 "Объём, см³": engine.get("cc") or (other or {}).get("cc") or "", "Мощность, л.с.": ps or "", "Мощность, кВт": kw or "",
                 "Коробка": engine.get("gearbox") or "", "Привод": engine.get("drive") or "", "Рынок": engine.get("market", ""),
                 "Линии (комплектации)": "; ".join(gen.get("trims") or []),
+                "Место по продажам в Корее": ranks.get((gen["brand"], gen["model"]), ("", ""))[0],
+                "Продажи в Корее 2015–2025": ranks.get((gen["brand"], gen["model"]), ("", ""))[1],
                 "Подтверждение: мотор": status["мотор"], "Подтверждение: мощность": status["мощность"] or "одна база: Википедия" if ps else "",
                 "Подтверждение: коробка": status["коробка"] or ("одна база: Википедия" if engine.get("gearbox") else ""),
                 "Подтверждение: привод": status["привод"] or ("одна база: Википедия" if engine.get("drive") else ""),
@@ -435,6 +475,13 @@ def main():
         writer = csv.DictWriter(handle, COLUMNS, delimiter=";", lineterminator="\n")
         writer.writeheader()
         writer.writerows(rows)
+    # The goal of the plan: the top 30 models of the official ranking, generations on sale since 2015.
+    top = {key for key, (place, _u) in ranks.items() if place <= 30}
+    sel = [r for r in rows if (r["Марка"], r["Модель"]) in top and (span(r["Годы"]) or (0, 0))[1] >= 2015]
+    if sel:
+        share = {k: round(100 * sum(r["Подтверждение: " + k].startswith("подтверждено") for r in sel) / len(sel))
+                 for k in ("мотор", "мощность", "коробка", "привод")}
+        print(f"топ-30 по продажам (поколения с 2015): {len(sel)} версий, подтверждено двумя источниками, %: {share}")
     print(f"{len(wiki)} generations, {len(rows)} engines, price lists for {len(lists)} generations -> {os.path.relpath(OUT, ROOT)}")
     for key, n in sorted(counts.items()):
         print(" ", key, n)
