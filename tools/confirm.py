@@ -780,7 +780,10 @@ def write_report(rows, today):
                   "Википедия, пресс-релиз производителя или автомобильная пресса, с цитатой): год в пределах года от "
                   "нашего — второй источник; иначе — здесь, значение не меняется.", "",
                   "| Марка · модель · поколение | У нас | Проверка (источник) |", "|---|---|---|"]
+        fixed = {(r["Марка"], r["Модель"], r["Поколение"]) for r in rows if r.get("Подтверждение: фаза") == "ручная проверка"}
         for brand, model, generation, ours, says in FACELIFT_DOUBTS:
+            if (brand, model, generation) in fixed:  # corrected by hand (data/model-engines-manual.json)
+                continue
             lines.append(f"| {brand} {model} {generation} | {ours or 'без рестайлинга'} | {says} |")
     lines += ["", "## По источнику строки", "", "| Источник строки | Версий | Мотор подтверждён | Годы подтверждены |",
               "|---|---:|---:|---:|"]

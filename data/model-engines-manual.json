@@ -1615,6 +1615,40 @@
    "source": [
     "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/v-klasse/447-facelift-2/344661/"
    ]
+  },
+  {
+   "match": {
+    "Марка": "BMW",
+    "Модель": "Seria 6",
+    "Поколение": "F06-F12-F13",
+    "Этап": "дорестайлинг"
+   },
+   "set": {
+    "Годы (проверено)": "2011–2015",
+    "Подтверждение: фаза": "ручная проверка"
+   },
+   "why": "BMW 6 F06/F12/F13: рестайлинг (LCI) — 2015, не 2013",
+   "source": [
+    "ADAC: bmw/6er-reihe/f06-f12-f13-facelift — версии с 03.2015",
+    "de/en Wikipedia: BMW 6er F06/F12/F13 — LCI 2015 (проверка 07.12.2026, data/model-facelifts-check.json)"
+   ]
+  },
+  {
+   "match": {
+    "Марка": "BMW",
+    "Модель": "Seria 6",
+    "Поколение": "F06-F12-F13",
+    "Этап": "рестайлинг"
+   },
+   "set": {
+    "Годы (проверено)": "2015–2018",
+    "Подтверждение: фаза": "ручная проверка"
+   },
+   "why": "BMW 6 F06/F12/F13: рестайлинг (LCI) — 2015, не 2013",
+   "source": [
+    "ADAC: bmw/6er-reihe/f06-f12-f13-facelift — версии с 03.2015",
+    "de/en Wikipedia: BMW 6er F06/F12/F13 — LCI 2015 (проверка 07.12.2026, data/model-facelifts-check.json)"
+   ]
   }
  ]
 }
