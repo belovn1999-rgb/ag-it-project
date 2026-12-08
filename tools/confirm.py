@@ -417,6 +417,12 @@ def confirm(rows, ac):
                 # Stage 37: five or more listings the platform read with this engine and this gearbox.
                 if index == 0 and codes.get(value) and listed.get(id(row), {}).get(codes[value], 0) >= LISTINGS_ENOUGH:
                     stated.add("объявления")
+                # 2026-12-08: the drive the listings name (platform tools/portals/listing-gearboxes.php, «drive»): five
+                # or more with ours and none with another.
+                seen_drives = {k[6:]: n for k, n in listed.get(id(row), {}).items() if k.startswith("drive_") and n}
+                if index == 1 and codes.get(value) and seen_drives.get(codes[value], 0) >= LISTINGS_ENOUGH and \
+                        set(seen_drives) == {codes[value]}:
+                    stated.add("объявления")
                 return stated
             stated = stated_by(value, origin)
             page = adac.get("page_gearbox" if index == 0 else "page_drive")
@@ -510,7 +516,7 @@ def _listing_gearboxes(rows):
                FUEL_CODES.get(row["Топливо"], ""))
         for engine in engines.get(key, []):
             if abs(engine["ccm"] - int(row["Объём, см³"] or 0)) <= 60 and abs(engine["hp"] - int(row["Мощность, л.с."] or 0)) <= 3:
-                out[id(row)] = {"a": engine["a"], "m": engine["m"]}
+                out[id(row)] = {"a": engine["a"], "m": engine["m"], **{f"drive_{k}": v for k, v in engine.get("drive", {}).items()}}
     return out
 
 

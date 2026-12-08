@@ -53,6 +53,8 @@ def apply(rows):
     # 2026-12-07: the first edition of the UK (VCA) and French (ADEME) registers listing the engine.
     firsts = {name: register_check.register_first_years(file, rows)
               for name, file in (("VCA", "vca-vehicles.json"), ("ADEME", "ademe-vehicles.json"))}
+    # The Dutch register (RDW): the first year the model has the engine's cm³ — by size alone, as VCA before 2019.
+    firsts["RDW"] = {key: (year, False) for key, year in register_check.rdw_first_years(rows).items()}
     counts = collections.Counter()
     for row in rows:
         adac = row.pop("_adac_first", None) or 0

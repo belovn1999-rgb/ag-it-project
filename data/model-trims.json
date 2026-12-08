@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07",
+ "generatedAt": "2026-12-08",
  "market": "EU (PL/DE)",
  "rows": [
   {
@@ -84,11 +84,15 @@
    "sources": [
     "https://pl.wikipedia.org/wiki/Audi_A3",
     "https://de.wikipedia.org/wiki/Audi_A3_8V",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/audi/a3/8v/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/audi/a3/8v/",
+    "https://web.archive.org/web/20140513125337/http://www.audi.pl:80/content/dam/ngw/pl/Cenniki_04_2014/wszystkie/Audi_A3_Limousine_2013_11.pdf"
    ],
    "status": "проверено",
    "note": "",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Audi",
@@ -111,11 +115,15 @@
    ],
    "sources": [
     "https://de.wikipedia.org/wiki/Audi_A3_8P",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/audi/a3/8v/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/audi/a3/8v/",
+    "https://web.archive.org/web/20140513125337/http://www.audi.pl:80/content/dam/ngw/pl/Cenniki_04_2014/wszystkie/Audi_A3_Limousine_2013_11.pdf"
    ],
    "status": "проверено",
    "note": "",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Audi",
@@ -179,7 +187,8 @@
    "note": "включая обновление 2018–2019",
    "confirm": "три источника (+ ADAC + прайс-лист)",
    "pricelist": [
-    "DE"
+    "DE",
+    "PL"
    ]
   },
   {
@@ -540,11 +549,15 @@
    ],
    "sources": [
     "https://www.ultimatespecs.com/car-specs/Audi-models/Audi-Q3",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/audi/q3/8u-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/audi/q3/8u-facelift/",
+    "https://web.archive.org/web/20160418101111/http://www.audi.pl:80/content/dam/ngw/pl/cenniki/2016_02/Audi_Q3_facelifting_2015_12.pdf"
    ],
    "status": "частично проверено",
    "note": "по названиям версий ultimatespecs; design/sport — после рестайлинга 2015",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Audi",
@@ -647,13 +660,17 @@
     "Advance (Бенилюкс)"
    ],
    "sources": [
-    "https://www.ultimatespecs.com/car-specs/Audi-models/Audi-Q5"
+    "https://www.ultimatespecs.com/car-specs/Audi-models/Audi-Q5",
+    "https://web.archive.org/web/20140920063328/http://www.audi.pl/content/dam/ngw/pl/Cenniki-06_2014/Audi_SQ5_2014_05.pdf"
    ],
    "status": "частично проверено",
    "note": "по названиям версий ultimatespecs",
-   "confirm": "источники спорят (ADAC называет другие)",
+   "confirm": "два источника (+ прайс-лист)",
    "adac": [
     "design"
+   ],
+   "pricelist": [
+    "PL"
    ]
   },
   {
@@ -706,7 +723,8 @@
    "note": "design/sport — до рестайлинга 2019 (названия версий ultimatespecs)",
    "confirm": "три источника (+ ADAC + прайс-лист)",
    "pricelist": [
-    "CH"
+    "CH",
+    "PL"
    ]
   },
   {
@@ -1472,11 +1490,15 @@
    "sources": [
     "https://pl.wikipedia.org/wiki/Ford_C-Max",
     "https://de.wikipedia.org/wiki/Ford_C-MAX",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/c-max/i-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/c-max/i-facelift/",
+    "https://web.archive.org/web/20140117071137/http://www.ford.pl:80/cs/BlobServer?blobtable=MungoBlobs&blobcol=urldata&blobheadervalue1=attachment%3Bfilename%3D%22C-MAX_cennik_promocyjny_02_2013.pdf%22&blobheadervalue2=abinary%3Bcharset%3DUTF-8&blobheadername1=Content-Disposition&blobheadername2=MDT-Type&blobheader=application%2Fpdf&blobwhere=1214459775741&blobkey=id"
    ],
    "status": "проверено",
    "note": "",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Ford",
@@ -1535,6 +1557,7 @@
    "note": "",
    "confirm": "три источника (+ ADAC + прайс-лист)",
    "pricelist": [
+    "PL",
     "UK"
    ]
   },
@@ -1561,11 +1584,15 @@
    ],
    "sources": [
     "https://pl.wikipedia.org/wiki/Ford_Fiesta",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/fiesta/vii/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/fiesta/vii/",
+    "https://web.archive.org/web/20140708160723/http://m.ford.pl/cs/BlobServer?blobtable=MungoBlobs&blobcol=urldata&blobheadervalue1=attachment%3Bfilename%3D%22Fiesta+VIN+2013+cennik+ogolny+01_2014%2C0.pdf%22&blobheadervalue2=abinary%3Bcharset%3DUTF-8&blobheadername1=Content-Disposition&blobheadername2=MDT-Type&blobheader=application%2Fpdf&blobwhere=1214468494991&blobkey=id"
    ],
    "status": "проверено",
    "note": "",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Ford",
@@ -1600,6 +1627,7 @@
    "note": "",
    "confirm": "три источника (+ ADAC + прайс-лист)",
    "pricelist": [
+    "PL",
     "UK"
    ]
   },
@@ -1630,11 +1658,15 @@
    "sources": [
     "https://pl.wikipedia.org/wiki/Ford_Focus",
     "https://de.wikipedia.org/wiki/Ford_Focus",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/focus/ii-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/focus/ii-facelift/",
+    "https://web.archive.org/web/20140708154328/http://m.ford.pl/cs/BlobServer?blobtable=MungoBlobs&blobcol=urldata&blobheadervalue1=attachment%3Bfilename%3D%22Focus+VIN+2013+cennik+promcyjny+01_2014.pdf%22&blobheadervalue2=abinary%3Bcharset%3DUTF-8&blobheadername1=Content-Disposition&blobheadername2=MDT-Type&blobheader=application%2Fpdf&blobwhere=1214466607917&blobkey=id"
    ],
    "status": "проверено",
    "note": "",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Ford",
@@ -1698,6 +1730,7 @@
    "confirm": "три источника (+ ADAC + прайс-лист)",
    "pricelist": [
     "BE",
+    "PL",
     "UK"
    ]
   },
@@ -1723,11 +1756,15 @@
    "sources": [
     "https://pl.wikipedia.org/wiki/Ford_Kuga",
     "https://de.wikipedia.org/wiki/Ford_Kuga",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/kuga/ii-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/kuga/ii-facelift/",
+    "https://web.archive.org/web/20140117071813/http://www.ford.pl:80/cs/BlobServer?blobtable=MungoBlobs&blobcol=urldata&blobheadervalue1=attachment%3Bfilename%3D%22Kuga+VIN+2013+cennik+promocyjny+01_2014.pdf%22&blobheadervalue2=abinary%3Bcharset%3DUTF-8&blobheadername1=Content-Disposition&blobheadername2=MDT-Type&blobheader=application%2Fpdf&blobwhere=1214466609099&blobkey=id"
    ],
    "status": "проверено",
    "note": "",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Ford",
@@ -1784,6 +1821,7 @@
    "note": "",
    "confirm": "три источника (+ ADAC + прайс-лист)",
    "pricelist": [
+    "PL",
     "UK"
    ]
   },
@@ -1810,11 +1848,15 @@
    ],
    "sources": [
     "https://pl.wikipedia.org/wiki/Ford_Mondeo",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/mondeo/iv/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/mondeo/iv/",
+    "https://web.archive.org/web/20140313050536/http://www.ford.pl:80/cs/BlobServer?blobtable=MungoBlobs&blobcol=urldata&blobheadervalue1=attachment%3Bfilename%3D%22MondeoVIN2013_cennik_promocyjny_01_2014.pdf%22&blobheadervalue2=abinary%3Bcharset%3DUTF-8&blobheadername1=Content-Disposition&blobheadername2=MDT-Type&blobheader=application%2Fpdf&blobwhere=1214469860405&blobkey=id"
    ],
    "status": "проверено",
    "note": "",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Ford",
@@ -1833,11 +1875,15 @@
    "special": [],
    "sources": [
     "https://moto.infor.pl/testy-aut/poradniki-kupujacego/277285,Ford-SMax-jakiego-wybrac-Poradnik-kupujacego.html",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/s-max/ii/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/s-max/ii/",
+    "https://web.archive.org/web/20150331033519/http://m.ford.pl/cs/BlobServer?blobtable=MungoBlobs&blobcol=urldata&blobheadervalue1=attachment%3Bfilename%3D%22SMAX_cennik_promocyjny.pdf%22&blobheadervalue2=abinary%3Bcharset%3DUTF-8&blobheadername1=Content-Disposition&blobheadername2=MDT-Type&blobheader=application%2Fpdf&blobwhere=1214486302961&blobkey=id"
    ],
    "status": "проверено",
    "note": "",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Ford",
@@ -1859,11 +1905,15 @@
    ],
    "sources": [
     "https://pl.wikipedia.org/wiki/Ford_S-Max",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/s-max/i-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/s-max/i-facelift/",
+    "https://web.archive.org/web/20140117071152/http://www.ford.pl:80/cs/BlobServer?blobtable=MungoBlobs&blobcol=urldata&blobheadervalue1=attachment%3Bfilename%3D%22S-MAX+VIN+2013+cennik+promocyjny+01_2014.pdf%22&blobheadervalue2=abinary%3Bcharset%3DUTF-8&blobheadername1=Content-Disposition&blobheadername2=MDT-Type&blobheader=application%2Fpdf&blobwhere=1214466609113&blobkey=id"
    ],
    "status": "проверено",
    "note": "",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Mercedes-Benz",
@@ -2512,11 +2562,15 @@
    "sources": [
     "https://pl.wikipedia.org/wiki/Peugeot_208",
     "https://de.wikipedia.org/wiki/Peugeot_208_II",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/peugeot/208/2generation-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/peugeot/208/2generation-facelift/",
+    "https://web.archive.org/web/20200519210155/https://media.peugeot.pl/file/88/8/cennik-klienta-nowy-peugeot-208-01-04-2020-rp2020.657888.pdf"
    ],
    "status": "проверено",
    "note": "после рестайлинга 2023 — Active, Allure, GT",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Peugeot",
@@ -2545,11 +2599,15 @@
     "https://pl.wikipedia.org/wiki/Peugeot_208",
     "https://de.wikipedia.org/wiki/Peugeot_208_I",
     "https://www.ultimatespecs.com/car-specs/Peugeot-models/Peugeot-208",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/peugeot/208/1generation/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/peugeot/208/1generation/",
+    "https://web.archive.org/web/20150621022518/http://nowy208.peugeot.pl:80/Cennik_Nowy208_062015.pdf"
    ],
    "status": "проверено",
    "note": "",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Peugeot",
@@ -2574,11 +2632,15 @@
    ],
    "sources": [
     "https://www.media.stellantis.com/pl-pl/peugeot/press/nowy-peugeot-308-i-peugeot-308-sw-stworzony-z-mysla-o-przyjemnosci-1",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/peugeot/308/2generation-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/peugeot/308/2generation-facelift/",
+    "https://web.archive.org/web/20250325031715/https://www.peugeot.pl/content/dam/peugeot/poland/cenniki/2024/Cennik_Klienta_Peugeot_308_HB_SW_RM_2024.pdf"
    ],
    "status": "проверено",
    "note": "",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Peugeot",
@@ -2602,11 +2664,15 @@
    "sources": [
     "https://de.wikipedia.org/wiki/Peugeot_308_II",
     "https://www.ultimatespecs.com/car-specs/Peugeot-models/Peugeot-308",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/peugeot/308/2generation/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/peugeot/308/2generation/",
+    "https://web.archive.org/web/20160508132433/http://style.peugeot.pl:80/docs/cennik_308.pdf"
    ],
    "status": "проверено",
    "note": "",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Peugeot",
@@ -2682,11 +2748,15 @@
    "sources": [
     "https://de.wikipedia.org/wiki/Peugeot_508_I",
     "https://www.ultimatespecs.com/car-specs/Peugeot-models/Peugeot-508",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/peugeot/508/1generation/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/peugeot/508/1generation/",
+    "https://web.archive.org/web/20170702035356/http://media.peugeot.pl/file/28/3/peu7c501701-cenniki-czerwiec-508.249283.pdf?lcdv16=1PW2CAXKAQ04A0C6"
    ],
    "status": "проверено",
    "note": "",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Peugeot",
@@ -2761,11 +2831,15 @@
    ],
    "sources": [
     "https://autogaleria.pl/peugeot-3008-2024-cennik-wersje-wyposazenie",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/peugeot/3008/3generation/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/peugeot/3008/3generation/",
+    "https://web.archive.org/web/20240719035134/https://www.peugeot.pl/content/dam/peugeot/poland/cenniki/may-2023/Cennik_Klienta_Peugeot_3008_G2-2023-05-17.pdf"
    ],
    "status": "проверено",
    "note": "",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Peugeot",
@@ -2790,11 +2864,15 @@
    ],
    "sources": [
     "https://autokult.pl/peugeot-3008-i-5008-po-liftingu-polskie-ceny-modeli,6809443123103873a",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/peugeot/3008/2generation/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/peugeot/3008/2generation/",
+    "https://web.archive.org/web/20180814050134/https://media.peugeot.pl/file/75/8/cennik-klienta-peugeot-3008-01082018.437758.pdf?lcdv16=1PP8SYDLHKB0A0C4"
    ],
    "status": "проверено",
    "note": "",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Peugeot",
@@ -2817,11 +2895,15 @@
    "sources": [
     "https://de.wikipedia.org/wiki/Peugeot_3008",
     "https://www.ultimatespecs.com/car-specs/Peugeot-models/Peugeot-3008",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/peugeot/3008/1generation/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/peugeot/3008/1generation/",
+    "https://web.archive.org/web/20150813024124/http://style.peugeot.pl:80/docs/cennik_3008.pdf"
    ],
    "status": "проверено",
    "note": "Premium/Sport/Style — польская гамма до рестайлинга 2013",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Peugeot",
@@ -2842,11 +2924,15 @@
    ],
    "sources": [
     "https://francuskie.pl/peugeot-5008-drozszy-4-950-zl-cennik-znika-wersja/",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/peugeot/5008/2generation-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/peugeot/5008/2generation-facelift/",
+    "https://web.archive.org/web/20250325032349/https://www.peugeot.pl/content/dam/peugeot/poland/cenniki/2024/Cennik_Klienta_Peugeot_5008_RM_2024.pdf"
    ],
    "status": "проверено",
    "note": "",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Peugeot",
@@ -2868,11 +2954,15 @@
    ],
    "sources": [
     "https://autokult.pl/peugeot-3008-i-5008-po-liftingu-polskie-ceny-modeli,6809443123103873a",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/peugeot/5008/2generation-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/peugeot/5008/2generation-facelift/",
+    "https://web.archive.org/web/20170809233354/http://media.peugeot.pl:80/file/16/4/cennik-klienta-nowy-peugeot-5008-rp2017-03-07-2017.266164.pdf?"
    ],
    "status": "проверено",
    "note": "",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Peugeot",
@@ -2898,11 +2988,15 @@
    "sources": [
     "https://pl.wikipedia.org/wiki/Peugeot_5008",
     "https://www.ultimatespecs.com/car-specs/Peugeot-models/Peugeot-5008",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/peugeot/5008/1generation/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/peugeot/5008/1generation/",
+    "https://web.archive.org/web/20150813023623/http://style.peugeot.pl:80/docs/cennik_5008.pdf"
    ],
    "status": "проверено",
    "note": "",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Renault",
@@ -3373,11 +3467,15 @@
    ],
    "sources": [
     "https://pl.wikipedia.org/wiki/Škoda_Fabia",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/skoda/fabia/3generation/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/skoda/fabia/3generation/",
+    "https://web.archive.org/web/20140403063133/http://www.skoda-auto.pl/documents/models/fabia/cenniki/f2hst14131401b.pdf"
    ],
    "status": "проверено",
    "note": "",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Skoda",
@@ -3408,11 +3506,15 @@
    ],
    "sources": [
     "https://pl.wikipedia.org/wiki/Škoda_Fabia",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/skoda/fabia/2generation/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/skoda/fabia/2generation/",
+    "https://web.archive.org/web/20140403063133/http://www.skoda-auto.pl/documents/models/fabia/cenniki/f2hst14131401b.pdf"
    ],
    "status": "проверено",
    "note": "",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Skoda",
@@ -3549,7 +3651,8 @@
    "note": "",
    "confirm": "три источника (+ ADAC + прайс-лист)",
    "pricelist": [
-    "IE"
+    "IE",
+    "PL"
    ]
   },
   {
@@ -3630,11 +3733,15 @@
    "sources": [
     "https://pl.wikipedia.org/wiki/Škoda_Octavia",
     "https://de.wikipedia.org/wiki/Škoda_Octavia_III",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/skoda/octavia/3generation-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/skoda/octavia/3generation-facelift/",
+    "https://web.archive.org/web/20151207205955/http://www.skoda-auto.pl/Documents/models/nowa-octavia/cenniki/2014-sellout/O3XST15141501A.PDF"
    ],
    "status": "проверено",
    "note": "",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Skoda",
@@ -3721,7 +3828,8 @@
    "note": "",
    "confirm": "три источника (+ ADAC + прайс-лист)",
    "pricelist": [
-    "FR"
+    "FR",
+    "PL"
    ]
   },
   {
@@ -3777,11 +3885,15 @@
    "sources": [
     "https://pl.wikipedia.org/wiki/Toyota_Auris",
     "https://de.wikipedia.org/wiki/Toyota_Auris",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/auris/e18/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/auris/e18/",
+    "https://web.archive.org/web/20140702025530/http://pdf.sites.toyota.pl/spec_auris_2013.pdf"
    ],
    "status": "проверено",
    "note": "",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Toyota",
@@ -3836,11 +3948,15 @@
    ],
    "sources": [
     "https://pl.wikipedia.org/wiki/Toyota_Avensis",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/avensis/t27/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/avensis/t27/",
+    "https://web.archive.org/web/20140701150646/http://pdf.sites.toyota.pl/spec_avensis_2013.pdf"
    ],
    "status": "проверено",
    "note": "",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Toyota",
@@ -3861,11 +3977,15 @@
    ],
    "sources": [
     "https://www.toyotanews.eu/pl/aktualnosci/2906-item-nowa-toyota-c-hr-od-139-900-zl-szesc-wersji-wyposazenia-do-wyboru",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/c-hr/x20/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/c-hr/x20/",
+    "https://web.archive.org/web/20230722004732/https://pdf.sites.toyota.pl/spec_nowa_toyota_c-hr.pdf"
    ],
    "status": "проверено",
    "note": "",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Toyota",
@@ -3889,11 +4009,15 @@
    ],
    "sources": [
     "https://www.auto-swiat.pl/wiadomosci/aktualnosci/toyota-c-hr-w-sprzedazy-znamy-ceny/bg2t4hk",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/c-hr/x10/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/c-hr/x10/",
+    "https://web.archive.org/web/20160910105336/http://pdf.sites.toyota.pl:80/spec_C_HR.pdf"
    ],
    "status": "частично проверено",
    "note": "",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Toyota",
@@ -3913,11 +4037,15 @@
     "Executive + VIP"
    ],
    "sources": [
-    "https://spidersweb.pl/autoblog/toyota-camry-w-polsce-ceny-specyfikacja/"
+    "https://spidersweb.pl/autoblog/toyota-camry-w-polsce-ceny-specyfikacja/",
+    "https://web.archive.org/web/20190719211855/https://pdf.sites.toyota.pl/spec-camry.pdf"
    ],
    "status": "проверено",
    "note": "в ЕС вернулась в 2019",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Toyota",
@@ -3978,7 +4106,8 @@
    "note": "",
    "confirm": "три источника (+ ADAC + прайс-лист)",
    "pricelist": [
-    "DE"
+    "DE",
+    "PL"
    ]
   },
   {
@@ -4031,7 +4160,8 @@
    "note": "",
    "confirm": "три источника (+ ADAC + прайс-лист)",
    "pricelist": [
-    "AT"
+    "AT",
+    "PL"
    ]
   },
   {
@@ -4057,11 +4187,15 @@
    ],
    "sources": [
     "https://pl.wikipedia.org/wiki/Toyota_RAV4",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/rav4/xa4-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/rav4/xa4-facelift/",
+    "https://web.archive.org/web/20140630005131/http://pdf.sites.toyota.pl:80/spec_rav4.pdf"
    ],
    "status": "проверено",
    "note": "",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Toyota",
@@ -4110,11 +4244,15 @@
    ],
    "sources": [
     "https://de.wikipedia.org/wiki/Toyota_Yaris_(XP21)",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/yaris/xp13-facelift-2/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/yaris/xp13-facelift-2/",
+    "https://web.archive.org/web/20200525052158/https://pdf.sites.toyota.pl/spec_yaris_2020.pdf"
    ],
    "status": "частично проверено",
    "note": "польская гамма — по знанию",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Toyota",
@@ -4145,11 +4283,15 @@
    "sources": [
     "https://pl.wikipedia.org/wiki/Toyota_Yaris",
     "https://de.wikipedia.org/wiki/Toyota_Yaris_(XP13)",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/yaris/xp9-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/yaris/xp9-facelift/",
+    "https://web.archive.org/web/20140630033320/http://pdf.sites.toyota.pl/spec_yaris_2013.pdf"
    ],
    "status": "проверено",
    "note": "до 2014: Terra/Luna/Sol/Premium/Prestige; после 2014 и 2017: Life/Active/Premium/Dynamic/Selection",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Toyota",
@@ -4576,7 +4718,8 @@
    "note": "",
    "confirm": "три источника (+ ADAC + прайс-лист)",
    "pricelist": [
-    "FR"
+    "FR",
+    "PL"
    ]
   },
   {
@@ -4693,11 +4836,15 @@
    "sources": [
     "https://pl.wikipedia.org/wiki/Volkswagen_Passat",
     "https://de.wikipedia.org/wiki/VW_Passat_B8",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/passat/b7/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/passat/b7/",
+    "https://web.archive.org/web/20190226191332/https://www.volkswagen.pl/content/dam/vw-ngw/vw_pkw/importers/pl/cenniki/katalogi/Passat_Pas%20Var_K_08.2017_web.pdf/_jcr_content/renditions/original./Passat_Pas%20Var_K_08.2017_web.pdf"
    ],
    "status": "проверено",
    "note": "",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Volkswagen",
@@ -4804,11 +4951,15 @@
    ],
    "sources": [
     "https://pl.wikipedia.org/wiki/Volkswagen_Polo",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/polo/v-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/polo/v-facelift/",
+    "https://web.archive.org/web/20190226190602/https://www.volkswagen.pl/content/dam/vw-ngw/vw_pkw/importers/pl/cenniki/katalogi/Polo_nowe_F_08.2018_web.pdf/_jcr_content/renditions/original./Polo_nowe_F_08.2018_web.pdf"
    ],
    "status": "проверено",
    "note": "",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Volkswagen",
@@ -4894,11 +5045,15 @@
    ],
    "sources": [
     "https://pl.wikipedia.org/wiki/Volkswagen_T-Roc",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/t-roc/1generation/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/t-roc/1generation/",
+    "https://web.archive.org/web/20190226190939/https://www.volkswagen.pl/content/dam/vw-ngw/vw_pkw/importers/pl/cenniki/katalogi/T-Roc_K_02.2018_web.pdf/_jcr_content/renditions/original./T-Roc_K_02.2018_web.pdf"
    ],
    "status": "частично проверено",
    "note": "",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Volkswagen",
@@ -5105,7 +5260,8 @@
    "note": "",
    "confirm": "три источника (+ ADAC + прайс-лист)",
    "pricelist": [
-    "FR"
+    "FR",
+    "PL"
    ]
   },
   {
@@ -5225,12 +5381,16 @@
    "sources": [
     "https://pl.wikipedia.org/wiki/Audi_A1",
     "https://de.wikipedia.org/wiki/Audi_A1_8X",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/audi/a1/8x/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/audi/a1/8x/",
+    "https://web.archive.org/web/20140920063352/http://www.audi.pl/content/dam/ngw/pl/Cenniki-06_2014/Audi_A1_Sportback_2014_05.pdf"
    ],
    "status": "проверено",
    "note": "pl: Audi A1 · de: Audi A1 8X",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Audi",
@@ -5258,12 +5418,16 @@
    "sources": [
     "https://pl.wikipedia.org/wiki/Audi_A1",
     "https://de.wikipedia.org/wiki/Audi_A1_8X",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/audi/a1/8x-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/audi/a1/8x-facelift/",
+    "https://web.archive.org/web/20160417104110/http://www.audi.pl:80/content/dam/ngw/pl/cenniki/2016_02/Audi_A1_Sportback_facelifting_2015_12.pdf"
    ],
    "status": "проверено",
    "note": "pl: Audi A1 · de: Audi A1 8X",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Audi",
@@ -5531,12 +5695,16 @@
    "special": [],
    "sources": [
     "https://pl.wikipedia.org/wiki/Citroen_C3",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/citroen/c3/3generation-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/citroen/c3/3generation-facelift/",
+    "https://web.archive.org/web/20240625225913/https://www.citroen.pl/content/dam/citroen/poland/cenniki/12-23/Cennik_C3_30_11_2023_promo.pdf"
    ],
    "status": "частично проверено",
    "note": "pl: Citroen C3",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Citroen",
@@ -5579,12 +5747,16 @@
    "special": [],
    "sources": [
     "https://pl.wikipedia.org/wiki/Citro%C3%ABn_C3_Aircross",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/citroen/c3/3generation/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/citroen/c3/3generation/",
+    "https://web.archive.org/web/20241111181959/https://business.citroen.pl/content/dam/citroen/poland/cenniki/01_23/Cennik_C3_29_12_2022.pdf"
    ],
    "status": "частично проверено",
    "note": "pl: Citroën C3 Aircross",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Citroen",
@@ -5722,12 +5894,16 @@
    "special": [],
    "sources": [
     "https://pl.wikipedia.org/wiki/Citro%C3%ABn_C3_Aircross",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/citroen/c3-aircross/1generation-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/citroen/c3-aircross/1generation-facelift/",
+    "https://web.archive.org/web/20230204085303/https://business.citroen.pl/content/dam/citroen/poland/cenniki/09_22/Cennik_C3_Aircross_11_09_2022.pdf"
    ],
    "status": "частично проверено",
    "note": "pl: Citroën C3 Aircross",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Citroen",
@@ -5992,12 +6168,16 @@
    "special": [],
    "sources": [
     "https://pl.wikipedia.org/wiki/Citro%C3%ABn_C5_Aircross",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/citroen/c5-aircross/1generation/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/citroen/c5-aircross/1generation/",
+    "https://web.archive.org/web/20260901224349/https://www.citroen.pl/content/dam/citroen/poland/cenniki/09_22/Cennik_Nowy_C5_Aircross_PHEV_AM50_11_09_2022.pdf"
    ],
    "status": "частично проверено",
    "note": "pl: Citroën C5 Aircross",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Citroen",
@@ -6016,12 +6196,16 @@
    "special": [],
    "sources": [
     "https://pl.wikipedia.org/wiki/Citro%C3%ABn_C5_Aircross",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/citroen/c5-aircross/2generation/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/citroen/c5-aircross/2generation/",
+    "https://web.archive.org/web/20260901224349/https://www.citroen.pl/content/dam/citroen/poland/cenniki/09_22/Cennik_Nowy_C5_Aircross_PHEV_AM50_11_09_2022.pdf"
    ],
    "status": "частично проверено",
    "note": "pl: Citroën C5 Aircross",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Citroen",
@@ -6291,12 +6475,16 @@
    "special": [],
    "sources": [
     "https://pl.wikipedia.org/wiki/Ford_B-Max",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/b-max/1generation/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/b-max/1generation/",
+    "https://web.archive.org/web/20140708170658/http://m.ford.pl/cs/BlobServer?blobtable=MungoBlobs&blobcol=urldata&blobheadervalue1=attachment%3Bfilename%3D%22B-MAX+VIN2013+cennik+promocyjny+01_2014.pdf%22&blobheadervalue2=abinary%3Bcharset%3DUTF-8&blobheadername1=Content-Disposition&blobheadername2=MDT-Type&blobheader=application%2Fpdf&blobwhere=1214466607973&blobkey=id"
    ],
    "status": "частично проверено",
    "note": "pl: Ford B-Max",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Ford",
@@ -6345,12 +6533,16 @@
    ],
    "sources": [
     "https://pl.wikipedia.org/wiki/Ford_EcoSport",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/ecosport/1generation-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/ecosport/1generation-facelift/",
+    "https://web.archive.org/web/20180803101416/https://www.ford.pl/content/dam/guxeu/pl/pl_pl/documents/price-list/cars/PL-ford_ecosport.pdf"
    ],
    "status": "частично проверено",
    "note": "pl: Ford EcoSport",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Ford",
@@ -6374,12 +6566,16 @@
    "special": [],
    "sources": [
     "https://pl.wikipedia.org/wiki/Ford_Edge",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/edge/1generation/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/edge/1generation/",
+    "https://web.archive.org/web/20170820042402/http://www.ford.pl:80/cs/BlobServer?blobtable=MungoBlobs&blobcol=urldata&blobheadervalue1=attachment;filename=%22Cennik_Ford_EDGE.pdf%22&blobheadervalue2=abinary;charset=UTF-8&blobheadername1=Content-Disposition&blobheadername2=MDT-Type&blobheader=application/pdf&blobwhere=1214594833467&blobkey=id"
    ],
    "status": "частично проверено",
    "note": "pl: Ford Edge",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Ford",
@@ -6430,12 +6626,16 @@
    "special": [],
    "sources": [
     "https://pl.wikipedia.org/wiki/Ford_Edge",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/edge/1generation/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/edge/1generation/",
+    "https://web.archive.org/web/20170820042402/http://www.ford.pl:80/cs/BlobServer?blobtable=MungoBlobs&blobcol=urldata&blobheadervalue1=attachment;filename=%22Cennik_Ford_EDGE.pdf%22&blobheadervalue2=abinary;charset=UTF-8&blobheadername1=Content-Disposition&blobheadername2=MDT-Type&blobheader=application/pdf&blobwhere=1214594833467&blobkey=id"
    ],
    "status": "частично проверено",
    "note": "pl: Ford Edge",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Ford",
@@ -6583,12 +6783,16 @@
    "special": [],
    "sources": [
     "https://pl.wikipedia.org/wiki/Ford_Galaxy",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/galaxy/iii/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/galaxy/iii/",
+    "https://web.archive.org/web/20150401034717/http://m.ford.pl/cs/BlobServer?blobtable=MungoBlobs&blobcol=urldata&blobheadervalue1=attachment%3Bfilename%3D%22Galaxy_cennik_promocyjny.pdf%22&blobheadervalue2=abinary%3Bcharset%3DUTF-8&blobheadername1=Content-Disposition&blobheadername2=MDT-Type&blobheader=application%2Fpdf&blobwhere=1214486302813&blobkey=id"
    ],
    "status": "частично проверено",
    "note": "pl: Ford Galaxy",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Ford",
@@ -6614,6 +6818,7 @@
    "origin": "wiki",
    "confirm": "три источника (+ ADAC + прайс-лист)",
    "pricelist": [
+    "PL",
     "UK"
    ]
   },
@@ -6633,12 +6838,16 @@
    "special": [],
    "sources": [
     "https://pl.wikipedia.org/wiki/Ford_Galaxy",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/galaxy/ii/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/galaxy/ii/",
+    "https://web.archive.org/web/20140117071723/http://www.ford.pl:80/cs/BlobServer?blobtable=MungoBlobs&blobcol=urldata&blobheadervalue1=attachment%3Bfilename%3D%22Galaxy+VIN+2013+cennik+promocyjny+01_2013%2C0.pdf%22&blobheadervalue2=abinary%3Bcharset%3DUTF-8&blobheadername1=Content-Disposition&blobheadername2=MDT-Type&blobheader=application%2Fpdf&blobwhere=1214466607931&blobkey=id"
    ],
    "status": "частично проверено",
    "note": "pl: Ford Galaxy",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Ford",
@@ -6680,12 +6889,16 @@
    "special": [],
    "sources": [
     "https://pl.wikipedia.org/wiki/Ford_Ka",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/ka/ii/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/ka/ii/",
+    "https://web.archive.org/web/20140117071142/http://www.ford.pl:80/cs/BlobServer?blobtable=MungoBlobs&blobcol=urldata&blobheadervalue1=attachment%3Bfilename%3D%22KA+VIN2013+cennik+promocyjny+01_2014%2C0.pdf%22&blobheadervalue2=abinary%3Bcharset%3DUTF-8&blobheadername1=Content-Disposition&blobheadername2=MDT-Type&blobheader=application%2Fpdf&blobwhere=1214466609057&blobkey=id"
    ],
    "status": "частично проверено",
    "note": "pl: Ford Ka",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Ford",
@@ -6717,7 +6930,8 @@
    "origin": "wiki",
    "confirm": "три источника (+ ADAC + прайс-лист)",
    "pricelist": [
-    "BE"
+    "BE",
+    "PL"
    ]
   },
   {
@@ -6742,12 +6956,16 @@
    "special": [],
    "sources": [
     "https://pl.wikipedia.org/wiki/Ford_Puma_%282019%29",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/puma/ii-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/puma/ii-facelift/",
+    "https://web.archive.org/web/20240503073927/https://www.ford.pl/content/dam/guxeu/pl/pl_pl/documents/price-list/cars/PL-Puma-nr-2.pdf"
    ],
    "status": "частично проверено",
    "note": "pl: Ford Puma (2019)",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Ford",
@@ -6767,14 +6985,18 @@
     "Limited"
    ],
    "sources": [
-    "https://pl.wikipedia.org/wiki/Ford_Ranger"
+    "https://pl.wikipedia.org/wiki/Ford_Ranger",
+    "https://web.archive.org/web/20140727012454/http://www.ford.pl/cs/BlobServer?blobtable=MungoBlobs&blobcol=urldata&blobheadervalue1=attachment%3Bfilename%3D%22Ranger+cennik+ogolny+01_2014.pdf%22&blobheadervalue2=abinary%3Bcharset%3DUTF-8&blobheadername1=Content-Disposition&blobheadername2=MDT-Type&blobheader=application%2Fpdf&blobwhere=1214465602612&blobkey=id"
    ],
    "status": "частично проверено",
    "note": "pl: Ford Ranger",
    "origin": "wiki",
-   "confirm": "источники спорят (ADAC называет другие)",
+   "confirm": "два источника (+ прайс-лист)",
    "adac": [
     "Extrakabine"
+   ],
+   "pricelist": [
+    "PL"
    ]
   },
   {
@@ -6796,12 +7018,16 @@
    ],
    "sources": [
     "https://pl.wikipedia.org/wiki/Ford_Ranger",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/ranger/3generation-facelift-2/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/ranger/3generation-facelift-2/",
+    "https://web.archive.org/web/20171008033040/http://m.ford.pl/cs/BlobServer?blobtable=MungoBlobs&blobcol=urldata&blobheadervalue1=attachment%3Bfilename%3D%22Ford_Rangern_cennik.pdf%22&blobheadervalue2=abinary%3Bcharset%3DUTF-8&blobheadername1=Content-Disposition&blobheadername2=MDT-Type&blobheader=application%2Fpdf&blobwhere=1214606750930&blobkey=id"
    ],
    "status": "частично проверено",
    "note": "pl: Ford Ranger",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Ford",
@@ -6894,12 +7120,16 @@
    ],
    "sources": [
     "https://pl.wikipedia.org/wiki/Hyundai_Grand_Santa_Fe",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/santa-fe/4generation/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/santa-fe/4generation/",
+    "https://web.archive.org/web/20140909173839/http://www.hyundai.pl/fileadmin/user_upload/cenniki/Cennik_GrandSantaFe_2014.pdf"
    ],
    "status": "частично проверено",
    "note": "pl: Hyundai Grand Santa Fe",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Hyundai",
@@ -6951,12 +7181,16 @@
    "sport": [],
    "special": [],
    "sources": [
-    "https://pl.wikipedia.org/wiki/Hyundai_i10"
+    "https://pl.wikipedia.org/wiki/Hyundai_i10",
+    "https://web.archive.org/web/20150503070712/http://www.hyundai.pl/fileadmin/user_upload/cenniki/Cennik_i10_2014.pdf"
    ],
    "status": "частично проверено",
    "note": "pl: Hyundai i10",
    "origin": "wiki",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Hyundai",
@@ -6978,12 +7212,16 @@
    "special": [],
    "sources": [
     "https://pl.wikipedia.org/wiki/Hyundai_i10",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i10/2generation-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i10/2generation-facelift/",
+    "https://web.archive.org/web/20170517005629/http://www.hyundai.pl:80/fileadmin/user_upload/cenniki/Cennik_Nowy_i10_2016.pdf"
    ],
    "status": "частично проверено",
    "note": "pl: Hyundai i10",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Hyundai",
@@ -7065,12 +7303,16 @@
    "sources": [
     "https://pl.wikipedia.org/wiki/Hyundai_i20",
     "https://de.wikipedia.org/wiki/Hyundai_i20",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i20/1generation-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i20/1generation-facelift/",
+    "https://web.archive.org/web/20160902132105/http://marvel.hyundai.pl/fileadmin/user_upload/cenniki/Cennik_Nowy_i20_Coupe_2015.pdf"
    ],
    "status": "проверено",
    "note": "pl: Hyundai i20 · de: Hyundai i20",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Hyundai",
@@ -7097,12 +7339,16 @@
    "sources": [
     "https://pl.wikipedia.org/wiki/Hyundai_i20",
     "https://de.wikipedia.org/wiki/Hyundai_i20",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i20/2generation-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i20/2generation-facelift/",
+    "https://web.archive.org/web/20180417180312/http://www.hyundai.pl:80/fileadmin/user_upload/cenniki/Cennik_i20_2018_GO.pdf"
    ],
    "status": "проверено",
    "note": "pl: Hyundai i20 · de: Hyundai i20",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Hyundai",
@@ -7155,12 +7401,16 @@
    "sources": [
     "https://pl.wikipedia.org/wiki/Hyundai_i20",
     "https://de.wikipedia.org/wiki/Hyundai_i20",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i20/1generation-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i20/1generation-facelift/",
+    "https://web.archive.org/web/20160902132105/http://marvel.hyundai.pl/fileadmin/user_upload/cenniki/Cennik_Nowy_i20_Coupe_2015.pdf"
    ],
    "status": "проверено",
    "note": "pl: Hyundai i20 · de: Hyundai i20",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Hyundai",
@@ -7187,12 +7437,16 @@
    "sources": [
     "https://pl.wikipedia.org/wiki/Hyundai_i30",
     "https://de.wikipedia.org/wiki/Hyundai_i30_%28PD%29",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i30/3generation/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i30/3generation/",
+    "https://web.archive.org/web/20180109122005/http://www.hyundai.pl/fileadmin/user_upload/cenniki/01012018/Cennik_Nowy_i30_Wagon_2017.pdf"
    ],
    "status": "проверено",
    "note": "pl: Hyundai i30 · de: Hyundai i30 (PD)",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Hyundai",
@@ -7251,12 +7505,16 @@
    "sources": [
     "https://pl.wikipedia.org/wiki/Hyundai_i30",
     "https://de.wikipedia.org/wiki/Hyundai_i30_%28GD%29",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i30/2generation/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i30/2generation/",
+    "https://web.archive.org/web/20150509200746/http://www.hyundai.pl/systemUploadFiles/CCennik2013Pdf/Cennik_i30_3D_2013.pdf"
    ],
    "status": "проверено",
    "note": "pl: Hyundai i30 · de: Hyundai i30 (GD)",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Hyundai",
@@ -7279,12 +7537,16 @@
    "sources": [
     "https://pl.wikipedia.org/wiki/Hyundai_i30",
     "https://de.wikipedia.org/wiki/Hyundai_i30_%28GD%29",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i30/2generation-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i30/2generation-facelift/",
+    "https://web.archive.org/web/20160913032448/http://autokopex.hyundai.pl/fileadmin/user_upload/cenniki/Cennik_Nowy_i30_Wagon_2015.pdf"
    ],
    "status": "проверено",
    "note": "pl: Hyundai i30 · de: Hyundai i30 (GD)",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Hyundai",
@@ -7385,12 +7647,16 @@
    "special": [],
    "sources": [
     "https://pl.wikipedia.org/wiki/Hyundai_i40",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i40/1generation/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i40/1generation/",
+    "https://web.archive.org/web/20140909190713/http://www.hyundai.pl/fileadmin/user_upload/cenniki/Cennik_i40Sedan_2014.pdf"
    ],
    "status": "частично проверено",
    "note": "pl: Hyundai i40",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Hyundai",
@@ -7415,12 +7681,16 @@
    "special": [],
    "sources": [
     "https://pl.wikipedia.org/wiki/Hyundai_i40",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i40/1generation-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i40/1generation-facelift/",
+    "https://web.archive.org/web/20160821045910/http://mmcars.hyundai.pl/fileadmin/user_upload/wyprzedaz_2015/cenniki/Cennik_Nowy_i40_Sedan_2015.pdf"
    ],
    "status": "частично проверено",
    "note": "pl: Hyundai i40",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Hyundai",
@@ -7441,12 +7711,16 @@
    "special": [],
    "sources": [
     "https://pl.wikipedia.org/wiki/Hyundai_ix20",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/ix20/1generation/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/ix20/1generation/",
+    "https://web.archive.org/web/20140909055631/http://www.hyundai.pl/fileadmin/user_upload/cenniki/Cennik_ix20_2014.pdf"
    ],
    "status": "частично проверено",
    "note": "pl: Hyundai ix20",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Hyundai",
@@ -7467,12 +7741,16 @@
    "special": [],
    "sources": [
     "https://pl.wikipedia.org/wiki/Hyundai_ix20",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/ix20/1generation/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/ix20/1generation/",
+    "https://web.archive.org/web/20160815194549/http://mmcars.hyundai.pl/fileadmin/user_upload/cenniki/Cennik_Nowy_ix20_2015.pdf"
    ],
    "status": "частично проверено",
    "note": "pl: Hyundai ix20",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Hyundai",
@@ -7513,12 +7791,16 @@
    "sport": [],
    "special": [],
    "sources": [
-    "https://pl.wikipedia.org/wiki/Hyundai_ix35"
+    "https://pl.wikipedia.org/wiki/Hyundai_ix35",
+    "https://web.archive.org/web/20150501172140/http://www.hyundai.pl/fileadmin/user_upload/cenniki/Cennik_ix35_2014.pdf"
    ],
    "status": "частично проверено",
    "note": "pl: Hyundai ix35",
    "origin": "wiki",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Kia",
@@ -8536,12 +8818,13 @@
     "Tamura Special Edition"
    ],
    "sources": [
-    "https://pl.wikipedia.org/wiki/Mazda_2"
+    "https://pl.wikipedia.org/wiki/Mazda_2",
+    "https://web.archive.org/web/20150921205633/http://www.mazda.pl:80/assets/poland/modele/mazda2/general/cennik2014_mazda2.pdf?"
    ],
    "status": "частично проверено",
    "note": "pl: Mazda 2",
    "origin": "wiki",
-   "confirm": "источники спорят (ADAC называет другие)",
+   "confirm": "два источника (+ прайс-лист)",
    "adac": [
     "Active",
     "CD Center-Line",
@@ -8552,6 +8835,9 @@
     "Prime-Line",
     "Sendo",
     "Sports-Line"
+   ],
+   "pricelist": [
+    "PL"
    ]
   },
   {
@@ -8598,12 +8884,13 @@
    "sport": [],
    "special": [],
    "sources": [
-    "https://pl.wikipedia.org/wiki/Mazda_3"
+    "https://pl.wikipedia.org/wiki/Mazda_3",
+    "https://web.archive.org/web/20140809044722/http://www.mazda.pl:80/assets/poland/cars/brochures/mazda3/mazda3_cennik.pdf?bodyType=hatchback&grade=skygo&engine=SKYACTIV-G%201.5"
    ],
    "status": "частично проверено",
    "note": "pl: Mazda 3",
    "origin": "wiki",
-   "confirm": "источники спорят (ADAC называет другие)",
+   "confirm": "два источника (+ прайс-лист)",
    "adac": [
     "CD Kenko",
     "Center-Line",
@@ -8612,6 +8899,9 @@
     "Nakama",
     "Prime-Line",
     "Sports-Line"
+   ],
+   "pricelist": [
+    "PL"
    ]
   },
   {
@@ -8630,12 +8920,13 @@
    "sport": [],
    "special": [],
    "sources": [
-    "https://pl.wikipedia.org/wiki/Mazda_3"
+    "https://pl.wikipedia.org/wiki/Mazda_3",
+    "https://web.archive.org/web/20160910123151/http://www.mazda.pl:80/assets/poland/cenniki/Cennik_Mazda3.pdf?"
    ],
    "status": "частично проверено",
    "note": "pl: Mazda 3",
    "origin": "wiki",
-   "confirm": "источники спорят (ADAC называет другие)",
+   "confirm": "два источника (+ прайс-лист)",
    "adac": [
     "Center-Line",
     "Exclusive-Line",
@@ -8643,6 +8934,9 @@
     "Nakama",
     "Prime-Line",
     "Sports-Line"
+   ],
+   "pricelist": [
+    "PL"
    ]
   },
   {
@@ -8726,12 +9020,13 @@
    "sport": [],
    "special": [],
    "sources": [
-    "https://pl.wikipedia.org/wiki/Mazda_6"
+    "https://pl.wikipedia.org/wiki/Mazda_6",
+    "https://web.archive.org/web/20140626015057/http://www.mazda.pl/assets/poland/cars/brochures/mazda6/mazda6_cennik.pdf?bodyType=sedan&grade=skygo&engine=2.0l%20SKYACTIV-G%20145KM%20(6MT%20(SKYACTIV-MT))"
    ],
    "status": "частично проверено",
    "note": "pl: Mazda 6",
    "origin": "wiki",
-   "confirm": "источники спорят (ADAC называет другие)",
+   "confirm": "два источника (+ прайс-лист)",
    "adac": [
     "Center-Line",
     "Prime-Line",
@@ -8739,6 +9034,9 @@
     "Sport Exclusive-Line",
     "Sport Prime-Line",
     "Sports-Line"
+   ],
+   "pricelist": [
+    "PL"
    ]
   },
   {
@@ -8758,12 +9056,13 @@
    "sport": [],
    "special": [],
    "sources": [
-    "https://pl.wikipedia.org/wiki/Mazda_6"
+    "https://pl.wikipedia.org/wiki/Mazda_6",
+    "https://web.archive.org/web/20140626015057/http://www.mazda.pl/assets/poland/cars/brochures/mazda6/mazda6_cennik.pdf?bodyType=sedan&grade=skygo&engine=2.0l%20SKYACTIV-G%20145KM%20(6MT%20(SKYACTIV-MT))"
    ],
    "status": "частично проверено",
    "note": "pl: Mazda 6",
    "origin": "wiki",
-   "confirm": "источники спорят (ADAC называет другие)",
+   "confirm": "два источника (+ прайс-лист)",
    "adac": [
     "Center-Line",
     "Exclusive-Line",
@@ -8773,6 +9072,9 @@
     "Sports-Line",
     "Takumi",
     "Takumi Plus"
+   ],
+   "pricelist": [
+    "PL"
    ]
   },
   {
@@ -8838,18 +9140,22 @@
    "sport": [],
    "special": [],
    "sources": [
-    "https://pl.wikipedia.org/wiki/Mazda_CX-3"
+    "https://pl.wikipedia.org/wiki/Mazda_CX-3",
+    "https://web.archive.org/web/20150906220622/http://www.mazda.pl/assets/poland/cars/mazda_cx3_cennik.pdf?epslanguage=en"
    ],
    "status": "частично проверено",
    "note": "pl: Mazda CX-3",
    "origin": "wiki",
-   "confirm": "источники спорят (ADAC называет другие)",
+   "confirm": "два источника (+ прайс-лист)",
    "adac": [
     "Center-Line",
     "Exclusive-Line",
     "Kizoku Intense",
     "Prime-Line",
     "Sports-Line"
+   ],
+   "pricelist": [
+    "PL"
    ]
   },
   {
@@ -8935,17 +9241,21 @@
    "sport": [],
    "special": [],
    "sources": [
-    "https://pl.wikipedia.org/wiki/Mazda_CX-5"
+    "https://pl.wikipedia.org/wiki/Mazda_CX-5",
+    "https://web.archive.org/web/20151203105208/http://www.mazda.pl:80/assets/poland/cars/Cennik%20Mazda%20CX-5%20YoP'15%20od%201%20pa%C5%BAdziernika%202015.pdf?epslanguage=en"
    ],
    "status": "частично проверено",
    "note": "pl: Mazda CX-5",
    "origin": "wiki",
-   "confirm": "источники спорят (ADAC называет другие)",
+   "confirm": "два источника (+ прайс-лист)",
    "adac": [
     "Center-Line",
     "Prime-Line",
     "Sendo",
     "Sports-Line"
+   ],
+   "pricelist": [
+    "PL"
    ]
   },
   {
@@ -8964,17 +9274,21 @@
    "sport": [],
    "special": [],
    "sources": [
-    "https://pl.wikipedia.org/wiki/Mazda_CX-5"
+    "https://pl.wikipedia.org/wiki/Mazda_CX-5",
+    "https://web.archive.org/web/20151203105208/http://www.mazda.pl:80/assets/poland/cars/Cennik%20Mazda%20CX-5%20YoP'15%20od%201%20pa%C5%BAdziernika%202015.pdf?epslanguage=en"
    ],
    "status": "частично проверено",
    "note": "pl: Mazda CX-5",
    "origin": "wiki",
-   "confirm": "источники спорят (ADAC называет другие)",
+   "confirm": "два источника (+ прайс-лист)",
    "adac": [
     "Center-Line",
     "Exclusive-Line",
     "Prime-Line",
     "Sports-Line"
+   ],
+   "pricelist": [
+    "PL"
    ]
   },
   {
@@ -9105,18 +9419,22 @@
    ],
    "sources": [
     "https://pl.wikipedia.org/wiki/Mazda_MX-5",
-    "https://de.wikipedia.org/wiki/Mazda_MX-5"
+    "https://de.wikipedia.org/wiki/Mazda_MX-5",
+    "https://web.archive.org/web/20150906220938/http://www.mazda.pl/assets/poland/cars/brochures/anmx-5/Cennik%20Mazda%20MX-5%20YoP'15%20od%2012%20czerwca%202015.pdf?epslanguage=en"
    ],
    "status": "частично проверено",
    "note": "pl: Mazda MX-5 · de: Mazda MX-5",
    "origin": "wiki",
-   "confirm": "источники спорят (ADAC называет другие)",
+   "confirm": "два источника (+ прайс-лист)",
    "adac": [
     "Center-Line",
     "Exclusive-Line",
     "Prime-Line",
     "Sakura",
     "Sports-Line"
+   ],
+   "pricelist": [
+    "PL"
    ]
   },
   {
@@ -9472,12 +9790,16 @@
    ],
    "sources": [
     "https://pl.wikipedia.org/wiki/Nissan_Juke",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/juke/f16-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/juke/f16-facelift/",
+    "https://web.archive.org/web/20250909055649/https://www.nissan.pl/content/dam/Nissan/pl/brochures/Pricelists/rok-produkcji-2025/rok-modelowy-2025/juke-cennik.pdf"
    ],
    "status": "частично проверено",
    "note": "pl: Nissan Juke",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Nissan",
@@ -9538,12 +9860,16 @@
    ],
    "sources": [
     "https://pl.wikipedia.org/wiki/Nissan_Juke",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/juke/f15/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/juke/f15/",
+    "https://web.archive.org/web/20151223150439/http://www.nissan.pl:80/content/dam/services/PL/prices_brossure/prices/NEW_JUKE_PL.pdf"
    ],
    "status": "частично проверено",
    "note": "pl: Nissan Juke",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Nissan",
@@ -9643,12 +9969,16 @@
    "sport": [],
    "special": [],
    "sources": [
-    "https://pl.wikipedia.org/wiki/Nissan_Note"
+    "https://pl.wikipedia.org/wiki/Nissan_Note",
+    "https://web.archive.org/web/20140308001208/http://www.nissan.pl:80/content/dam/services/PL/prices_brossure/prices/2014_FEB_NEW_NOTE_POL.pdf"
    ],
    "status": "частично проверено",
    "note": "pl: Nissan Note",
    "origin": "wiki",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Nissan",
@@ -9710,12 +10040,16 @@
    "special": [],
    "sources": [
     "https://pl.wikipedia.org/wiki/Nissan_Pulsar_%28Europa%29",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/pulsar/c13/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/pulsar/c13/",
+    "https://web.archive.org/web/20150430232136/http://www.nissan.pl:80/content/dam/services/PL/prices_brossure/prices/PULSAR_PL.pdf"
    ],
    "status": "частично проверено",
    "note": "pl: Nissan Pulsar (Europa)",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Nissan",
@@ -9758,12 +10092,16 @@
    ],
    "sources": [
     "https://pl.wikipedia.org/wiki/Nissan_Qashqai",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/qashqai/j12-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/qashqai/j12-facelift/",
+    "https://web.archive.org/web/20260119044357/https://www.nissan.pl/content/dam/Nissan/pl/brochures/Pricelists/rok-produkcji-2025/rok-modelowy-2025/qashqai-cennik.pdf"
    ],
    "status": "частично проверено",
    "note": "pl: Nissan Qashqai",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Nissan",
@@ -9783,12 +10121,16 @@
    ],
    "sources": [
     "https://pl.wikipedia.org/wiki/Nissan_Qashqai",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/qashqai/j11/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/qashqai/j11/",
+    "https://web.archive.org/web/20150615154534/http://www.nissan.pl:80/content/dam/services/PL/prices_brossure/prices/QASHQAI_PL.pdf"
    ],
    "status": "частично проверено",
    "note": "pl: Nissan Qashqai",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Nissan",
@@ -9878,12 +10220,16 @@
    "special": [],
    "sources": [
     "https://pl.wikipedia.org/wiki/Nissan_X-Trail",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/x-trail/t32/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/x-trail/t32/",
+    "https://web.archive.org/web/20140801083322/http://www.nissan.pl:80/content/dam/services/PL/prices_brossure/prices/NEW_XTRAIL_cennik_POL.pdf"
    ],
    "status": "частично проверено",
    "note": "pl: Nissan X-Trail",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Nissan",
@@ -9949,12 +10295,16 @@
    "special": [],
    "sources": [
     "https://de.wikipedia.org/wiki/Opel_Adam",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/adam/1generation/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/adam/1generation/",
+    "https://web.archive.org/web/20140501130813/http://www.opel.pl:80/content/dam/Opel/Europe/poland/hq/pl/14_Local_Assets/pricelist/PR_13_MY_14/adam/cennik_adam_rp13_14_023.pdf"
    ],
    "status": "частично проверено",
    "note": "de: Opel Adam",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Opel",
@@ -10003,12 +10353,16 @@
    "sources": [
     "https://pl.wikipedia.org/wiki/Opel_Antara",
     "https://de.wikipedia.org/wiki/Opel_Antara",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/antara/1generation/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/antara/1generation/",
+    "https://web.archive.org/web/20140211172827/http://www.opel.pl:80/content/dam/Opel/Europe/poland/hq/pl/14_Local_Assets/pricelist/PR_13_MY_13/antara/cennik_antara_rp13_13_04.pdf"
    ],
    "status": "частично проверено",
    "note": "pl: Opel Antara · de: Opel Antara",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Opel",
@@ -10043,12 +10397,16 @@
    "sources": [
     "https://pl.wikipedia.org/wiki/Opel_Astra",
     "https://de.wikipedia.org/wiki/Opel_Astra_K",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/astra/j-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/astra/j-facelift/",
+    "https://web.archive.org/web/20160818083756/http://www.opel.pl/content/dam/Opel/Europe/poland/hq/pl/14_Local_Assets/pricelist/PR_15_MY_15/astra/cennik_astra_energy_hbnb_rp15_15_062.pdf"
    ],
    "status": "проверено",
    "note": "pl: Opel Astra · de: Opel Astra K",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Opel",
@@ -10091,7 +10449,8 @@
    "origin": "wiki",
    "confirm": "три источника (+ ADAC + прайс-лист)",
    "pricelist": [
-    "FR"
+    "FR",
+    "PL"
    ]
   },
   {
@@ -10171,12 +10530,16 @@
    "sources": [
     "https://pl.wikipedia.org/wiki/Opel_Astra",
     "https://de.wikipedia.org/wiki/Opel_Astra_J",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/astra/j-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/astra/j-facelift/",
+    "https://web.archive.org/web/20140915092837/http://www.opel.pl/content/dam/Opel/Europe/poland/hq/pl/14_Local_Assets/pricelist/PR_13_MY_14/astra/cennik_astra_active_hbnb_rp13_14_21.pdf"
    ],
    "status": "проверено",
    "note": "pl: Opel Astra · de: Opel Astra J",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Opel",
@@ -10205,12 +10568,16 @@
    ],
    "sources": [
     "https://de.wikipedia.org/wiki/Opel_Astra_H",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/astra/j/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/astra/j/",
+    "https://web.archive.org/web/20141130225716/http://www.opel.pl/content/dam/Opel/Europe/poland/hq/pl/14_Local_Assets/pricelist/MY_12_0/astra_classic/cennik_astra_classic_rp11_12_09_mp.pdf"
    ],
    "status": "частично проверено",
    "note": "de: Opel Astra H",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Opel",
@@ -10235,12 +10602,16 @@
    "sources": [
     "https://pl.wikipedia.org/wiki/Opel_Corsa",
     "https://de.wikipedia.org/wiki/Opel_Corsa_F",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/corsa/e/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/corsa/e/",
+    "https://web.archive.org/web/20200128111513/https://www.opel.pl/content/dam/opel/poland/tools/pdf/cenniki/corsa/rp19-rm20/cennik-corsa-rp19-20_2.pdf"
    ],
    "status": "проверено",
    "note": "pl: Opel Corsa · de: Opel Corsa F",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Opel",
@@ -10265,12 +10636,16 @@
    "sources": [
     "https://pl.wikipedia.org/wiki/Opel_Corsa",
     "https://de.wikipedia.org/wiki/Opel_Corsa_F",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/corsa/f-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/corsa/f-facelift/",
+    "https://web.archive.org/web/20260225202536/https://www.opel.pl/content/dam/opel/poland/tools/pdf/cenniki/2026/feb-26/cennik_Opel_Corsa_RP2025_J0_16.02.26.pdf"
    ],
    "status": "проверено",
    "note": "pl: Opel Corsa · de: Opel Corsa F",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Opel",
@@ -10302,12 +10677,16 @@
    "sources": [
     "https://pl.wikipedia.org/wiki/Opel_Corsa",
     "https://de.wikipedia.org/wiki/Opel_Corsa_E",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/corsa/d-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/corsa/d-facelift/",
+    "https://web.archive.org/web/20160222070409/http://www.opel.pl:80/content/dam/Opel/Europe/poland/hq/pl/14_Local_Assets/pricelist/PR_14_MY_14/corsa/cennik_corsa5d_rp14_14_10.pdf"
    ],
    "status": "частично проверено",
    "note": "pl: Opel Corsa · de: Opel Corsa E",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Opel",
@@ -10327,12 +10706,13 @@
     "120 Lat"
    ],
    "sources": [
-    "https://pl.wikipedia.org/wiki/Opel_Crossland"
+    "https://pl.wikipedia.org/wiki/Opel_Crossland",
+    "https://web.archive.org/web/20180420041934/http://www.opel.pl/content/dam/opel/poland/tools/pdf/cenniki/corssland-x/rp17-rm18/cennik_crosslandX_rp17_18_51.pdf"
    ],
    "status": "частично проверено",
    "note": "pl: Opel Crossland",
    "origin": "wiki",
-   "confirm": "источники спорят (ADAC называет другие)",
+   "confirm": "два источника (+ прайс-лист)",
    "adac": [
     "X DI Design Line",
     "X DI Innovation",
@@ -10345,6 +10725,9 @@
     "X Opel",
     "X Selection",
     "X Ultimate"
+   ],
+   "pricelist": [
+    "PL"
    ]
   },
   {
@@ -10418,12 +10801,16 @@
    ],
    "sources": [
     "https://pl.wikipedia.org/wiki/Opel_Grandland",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/grandland/1generation/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/grandland/1generation/",
+    "https://web.archive.org/web/20180420042249/http://www.opel.pl/content/dam/opel/poland/tools/pdf/cenniki/grandland-x/rp17-rm18/cennik_grandlandX_rp17_18_41.pdf"
    ],
    "status": "частично проверено",
    "note": "pl: Opel Grandland",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Opel",
@@ -10453,7 +10840,8 @@
    "origin": "wiki",
    "confirm": "три источника (+ ADAC + прайс-лист)",
    "pricelist": [
-    "DE"
+    "DE",
+    "PL"
    ]
   },
   {
@@ -10476,12 +10864,16 @@
    "special": [],
    "sources": [
     "https://pl.wikipedia.org/wiki/Opel_Insignia",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/insignia/b/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/insignia/b/",
+    "https://web.archive.org/web/20180110073216/http://www.opel.pl/content/dam/opel/poland/tools/pdf/cenniki/insignia/rp17-rm18/cennik_Ninsignia_grand_sport_rp17_18_21.pdf"
    ],
    "status": "частично проверено",
    "note": "pl: Opel Insignia",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Opel",
@@ -10503,12 +10895,16 @@
    "special": [],
    "sources": [
     "https://pl.wikipedia.org/wiki/Opel_Insignia",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/insignia/b-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/insignia/b-facelift/",
+    "https://web.archive.org/web/20231021224659/https://www.opel.pl/content/dam/opel/poland/tools/pdf/cenniki/insignia/rp22_rm22/cennik-insignia-ST-rp22-22b_41.pdf"
    ],
    "status": "частично проверено",
    "note": "pl: Opel Insignia",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Opel",
@@ -10534,12 +10930,16 @@
    ],
    "sources": [
     "https://pl.wikipedia.org/wiki/Opel_Insignia",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/insignia/a/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/insignia/a/",
+    "https://web.archive.org/web/20150711220506/http://www.opel.pl/content/dam/Opel/Europe/poland/hq/pl/14_Local_Assets/pricelist/PR_13_MY_13/insignia/cennik_insignia_st_rp13_13_01.pdf"
    ],
    "status": "частично проверено",
    "note": "pl: Opel Insignia",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Opel",
@@ -10565,12 +10965,16 @@
    ],
    "sources": [
     "https://pl.wikipedia.org/wiki/Opel_Insignia",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/insignia/a-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/insignia/a-facelift/",
+    "https://web.archive.org/web/20150711220506/http://www.opel.pl/content/dam/Opel/Europe/poland/hq/pl/14_Local_Assets/pricelist/PR_13_MY_13/insignia/cennik_insignia_st_rp13_13_01.pdf"
    ],
    "status": "частично проверено",
    "note": "pl: Opel Insignia",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Opel",
@@ -10592,16 +10996,20 @@
    ],
    "sources": [
     "https://pl.wikipedia.org/wiki/Opel_Meriva",
-    "https://de.wikipedia.org/wiki/Opel_Meriva_B"
+    "https://de.wikipedia.org/wiki/Opel_Meriva_B",
+    "https://web.archive.org/web/20140211172859/http://www.opel.pl:80/content/dam/Opel/Europe/poland/hq/pl/14_Local_Assets/pricelist/PR_13_MY_13/meriva/cennik_meriva_rp13_13_06.pdf"
    ],
    "status": "частично проверено",
    "note": "pl: Opel Meriva · de: Opel Meriva B",
    "origin": "wiki",
-   "confirm": "источники спорят (ADAC называет другие)",
+   "confirm": "два источника (+ прайс-лист)",
    "adac": [
     "Innovation",
     "Selection",
     "Style"
+   ],
+   "pricelist": [
+    "PL"
    ]
   },
   {
@@ -10624,18 +11032,22 @@
    ],
    "sources": [
     "https://pl.wikipedia.org/wiki/Opel_Meriva",
-    "https://de.wikipedia.org/wiki/Opel_Meriva_B"
+    "https://de.wikipedia.org/wiki/Opel_Meriva_B",
+    "https://web.archive.org/web/20150501044539/http://www.opel.pl:80/content/dam/Opel/Europe/poland/hq/pl/14_Local_Assets/pricelist/PR_14_MY_15/meriva/cennik_meriva_rp14_15_51.pdf"
    ],
    "status": "частично проверено",
    "note": "pl: Opel Meriva · de: Opel Meriva B",
    "origin": "wiki",
-   "confirm": "источники спорят (ADAC называет другие)",
+   "confirm": "два источника (+ прайс-лист)",
    "adac": [
     "Active",
     "Innovation",
     "Selection",
     "Style",
     "drive"
+   ],
+   "pricelist": [
+    "PL"
    ]
   },
   {
@@ -10684,12 +11096,16 @@
    ],
    "sources": [
     "https://pl.wikipedia.org/wiki/Opel_Mokka",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/mokka/b/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/mokka/b/",
+    "https://web.archive.org/web/20231021223443/https://www.opel.pl/content/dam/opel/poland/tools/pdf/cenniki/mokka/rp22-rm22/cennik-Mokka-rp22-22_62.pdf"
    ],
    "status": "частично проверено",
    "note": "pl: Opel Mokka",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Opel",
@@ -10710,12 +11126,16 @@
    "sources": [
     "https://pl.wikipedia.org/wiki/Opel_Mokka",
     "https://de.wikipedia.org/wiki/Opel_Mokka_A",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/mokka/a/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/mokka/a/",
+    "https://web.archive.org/web/20140211172908/http://www.opel.pl:80/content/dam/Opel/Europe/poland/hq/pl/14_Local_Assets/pricelist/PR_13_MY_13/mokka/cennik_mokka_rp13_13_4.pdf"
    ],
    "status": "частично проверено",
    "note": "pl: Opel Mokka · de: Opel Mokka A",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Opel",
@@ -10732,12 +11152,16 @@
    "special": [],
    "sources": [
     "https://pl.wikipedia.org/wiki/Opel_Zafira",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/zafira/b-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/zafira/b-facelift/",
+    "https://web.archive.org/web/20150501023825/http://www.opel.pl:80/content/dam/Opel/Europe/poland/hq/pl/14_Local_Assets/pricelist/PR_14_MY_15/zafira_tourer/cennik_zafira_tourer_rp14_15_31.pdf"
    ],
    "status": "частично проверено",
    "note": "pl: Opel Zafira",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Opel",
@@ -10753,12 +11177,13 @@
    "sport": [],
    "special": [],
    "sources": [
-    "https://pl.wikipedia.org/wiki/Opel_Zafira"
+    "https://pl.wikipedia.org/wiki/Opel_Zafira",
+    "https://web.archive.org/web/20170421101220/http://www.opel.pl/content/dam/Opel/Europe/poland/hq/pl/14_Local_Assets/pricelist/PR_16_MY_16/zafira-tourer/cennik_zafira_tourer_rp16_16_21.pdf"
    ],
    "status": "частично проверено",
    "note": "pl: Opel Zafira",
    "origin": "wiki",
-   "confirm": "источники спорят (ADAC называет другие)",
+   "confirm": "два источника (+ прайс-лист)",
    "adac": [
     "Active",
     "Business Innovation",
@@ -10771,6 +11196,9 @@
     "Jahre",
     "ON",
     "Selection"
+   ],
+   "pricelist": [
+    "PL"
    ]
   },
   {
@@ -10793,12 +11221,16 @@
    "special": [],
    "sources": [
     "https://pl.wikipedia.org/wiki/Opel_Zafira",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/zafira/b-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/zafira/b-facelift/",
+    "https://web.archive.org/web/20141209234658/http://www.opel.pl/content/dam/Opel/Europe/poland/hq/pl/14_Local_Assets/pricelist/PR_13_MY_14/zf/cennik_zafira_family_active_rp13_14_033.pdf"
    ],
    "status": "частично проверено",
    "note": "pl: Opel Zafira",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Peugeot",
@@ -10881,12 +11313,16 @@
    "sport": [],
    "special": [],
    "sources": [
-    "https://de.wikipedia.org/wiki/Peugeot_301_%282012%29"
+    "https://de.wikipedia.org/wiki/Peugeot_301_%282012%29",
+    "https://web.archive.org/web/20150122052148/http://emotiondays.peugeot.pl:80/price_list_peugeot_301.pdf"
    ],
    "status": "частично проверено",
    "note": "de: Peugeot 301 (2012)",
    "origin": "wiki",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Peugeot",
@@ -10903,12 +11339,16 @@
    "sport": [],
    "special": [],
    "sources": [
-    "https://de.wikipedia.org/wiki/Peugeot_301_%282012%29"
+    "https://de.wikipedia.org/wiki/Peugeot_301_%282012%29",
+    "https://web.archive.org/web/20170807045209/http://media.peugeot.pl/file/27/5/peu7c501701-cenniki-czerwiec-301.249275.pdf"
    ],
    "status": "частично проверено",
    "note": "de: Peugeot 301 (2012)",
    "origin": "wiki",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Peugeot",
@@ -11968,12 +12408,16 @@
    "special": [],
    "sources": [
     "https://de.wikipedia.org/wiki/Skoda_Citigo",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/skoda/citigo/1generation/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/skoda/citigo/1generation/",
+    "https://web.archive.org/web/20160118104419/http://www.skoda-auto.pl/Documents/models/citigo/Cenniki/2014-sellout/C1HST15141501B.pdf"
    ],
    "status": "частично проверено",
    "note": "de: Skoda Citigo",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Skoda",
@@ -11992,12 +12436,16 @@
    "special": [],
    "sources": [
     "https://de.wikipedia.org/wiki/Skoda_Citigo",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/skoda/citigo/1generation-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/skoda/citigo/1generation-facelift/",
+    "https://web.archive.org/web/20171006051141/http://www.br.skoda-auto.pl/microsites/pakietyprzegladow/public/cennik_citigo.pdf"
    ],
    "status": "частично проверено",
    "note": "de: Skoda Citigo",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Skoda",
@@ -12116,12 +12564,16 @@
    ],
    "sources": [
     "https://pl.wikipedia.org/wiki/Skoda_Roomster",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/skoda/roomster/1generation-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/skoda/roomster/1generation-facelift/",
+    "https://web.archive.org/web/20140408033613/http://www.skoda-auto.pl/documents/models/praktik/cenniki/p1vst14141401a.pdf"
    ],
    "status": "частично проверено",
    "note": "pl: Skoda Roomster",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Skoda",
@@ -12142,12 +12594,16 @@
    "special": [],
    "sources": [
     "https://pl.wikipedia.org/wiki/Skoda_Scala",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/skoda/scala/1generation/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/skoda/scala/1generation/",
+    "https://web.archive.org/web/20190819071036/http://scala.skoda-auto.pl:80/assets/pdf/cennik-Scala.PDF"
    ],
    "status": "частично проверено",
    "note": "pl: Skoda Scala",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Skoda",
@@ -12246,12 +12702,16 @@
    ],
    "sources": [
     "https://pl.wikipedia.org/wiki/Skoda_Yeti",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/skoda/yeti/1generation/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/skoda/yeti/1generation/",
+    "https://web.archive.org/web/20140807031200/http://www.skoda-auto.pl/documents/models/nowy-yeti/cenniki/y1lk15141401a.pdf"
    ],
    "status": "частично проверено",
    "note": "pl: Skoda Yeti",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Toyota",
@@ -12267,12 +12727,16 @@
    "special": [],
    "sources": [
     "https://pl.wikipedia.org/wiki/Toyota_Aygo",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/aygo/ab1-gen2/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/aygo/ab1-gen2/",
+    "https://web.archive.org/web/20170516225704/http://pdf.sites.toyota.pl:80/aygo_spec_2017.pdf"
    ],
    "status": "частично проверено",
    "note": "pl: Toyota Aygo",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Toyota",
@@ -12297,12 +12761,13 @@
    ],
    "special": [],
    "sources": [
-    "https://pl.wikipedia.org/wiki/Toyota_Aygo"
+    "https://pl.wikipedia.org/wiki/Toyota_Aygo",
+    "https://web.archive.org/web/20140702001626/http://pdf.sites.toyota.pl/spec_cg_aygo.pdf"
    ],
    "status": "частично проверено",
    "note": "pl: Toyota Aygo",
    "origin": "wiki",
-   "confirm": "источники спорят (ADAC называет другие)",
+   "confirm": "два источника (+ прайс-лист)",
    "adac": [
     "City",
     "City MMT",
@@ -12320,6 +12785,9 @@
     "x-play x-shift",
     "x-wave",
     "x-wave x-shift"
+   ],
+   "pricelist": [
+    "PL"
    ]
   },
   {
@@ -12336,14 +12804,18 @@
    "sport": [],
    "special": [],
    "sources": [
-    "https://pl.wikipedia.org/wiki/Toyota_GT86"
+    "https://pl.wikipedia.org/wiki/Toyota_GT86",
+    "https://web.archive.org/web/20140702181108/http://pdf.sites.toyota.pl/spec_gt86.pdf"
    ],
    "status": "частично проверено",
    "note": "pl: Toyota GT86",
    "origin": "wiki",
-   "confirm": "источники спорят (ADAC называет другие)",
+   "confirm": "два источника (+ прайс-лист)",
    "adac": [
     "Pure"
+   ],
+   "pricelist": [
+    "PL"
    ]
   },
   {
@@ -12386,12 +12858,16 @@
    "sport": [],
    "special": [],
    "sources": [
-    "https://pl.wikipedia.org/wiki/Toyota_Land_Cruiser"
+    "https://pl.wikipedia.org/wiki/Toyota_Land_Cruiser",
+    "https://web.archive.org/web/20150414115426/http://pdf.sites.toyota.pl/spec_lc150_2015.pdf"
    ],
    "status": "частично проверено",
    "note": "pl: Toyota Land Cruiser",
    "origin": "wiki",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Toyota",
@@ -12433,12 +12909,16 @@
    "sport": [],
    "special": [],
    "sources": [
-    "https://pl.wikipedia.org/wiki/Toyota_Land_Cruiser"
+    "https://pl.wikipedia.org/wiki/Toyota_Land_Cruiser",
+    "https://web.archive.org/web/20150414115426/http://pdf.sites.toyota.pl/spec_lc150_2015.pdf"
    ],
    "status": "частично проверено",
    "note": "pl: Toyota Land Cruiser",
    "origin": "wiki",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Toyota",
@@ -12479,15 +12959,19 @@
    "sport": [],
    "special": [],
    "sources": [
-    "https://pl.wikipedia.org/wiki/Toyota_Prius"
+    "https://pl.wikipedia.org/wiki/Toyota_Prius",
+    "https://web.archive.org/web/20200525051322/https://pdf.sites.toyota.pl/spec_nowy_prius.pdf"
    ],
    "status": "частично проверено",
    "note": "pl: Toyota Prius",
    "origin": "wiki",
-   "confirm": "источники спорят (ADAC называет другие)",
+   "confirm": "два источника (+ прайс-лист)",
    "adac": [
     "Executive",
     "Life"
+   ],
+   "pricelist": [
+    "PL"
    ]
   },
   {
@@ -12507,12 +12991,16 @@
    "special": [],
    "sources": [
     "https://pl.wikipedia.org/wiki/Toyota_Prius",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/prius/zvw30-zvw35-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/prius/zvw30-zvw35-facelift/",
+    "https://web.archive.org/web/20140702175601/http://pdf.sites.toyota.pl/spec_prius.pdf"
    ],
    "status": "частично проверено",
    "note": "pl: Toyota Prius",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Toyota",
@@ -12655,12 +13143,13 @@
    "sport": [],
    "special": [],
    "sources": [
-    "https://pl.wikipedia.org/wiki/Toyota_Verso"
+    "https://pl.wikipedia.org/wiki/Toyota_Verso",
+    "https://web.archive.org/web/20140630014542/http://pdf.sites.toyota.pl:80/spec_verso.pdf"
    ],
    "status": "частично проверено",
    "note": "pl: Toyota Verso",
    "origin": "wiki",
-   "confirm": "источники спорят (ADAC называет другие)",
+   "confirm": "два источника (+ прайс-лист)",
    "adac": [
     "Comfort",
     "Comfort Multidrive S",
@@ -12670,6 +13159,9 @@
     "Executive Multidrive S",
     "Life",
     "Life Multidrive S"
+   ],
+   "pricelist": [
+    "PL"
    ]
   },
   {
@@ -12744,12 +13236,16 @@
    "special": [],
    "sources": [
     "https://pl.wikipedia.org/wiki/Volkswagen_Arteon",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/arteon/1generation/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/arteon/1generation/",
+    "https://web.archive.org/web/20190226191418/https://www.volkswagen.pl/content/dam/vw-ngw/vw_pkw/importers/pl/cenniki/katalogi/Arteon_K_06.2017_web.pdf/_jcr_content/renditions/original./Arteon_K_06.2017_web.pdf"
    ],
    "status": "частично проверено",
    "note": "pl: Volkswagen Arteon",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Volkswagen",
@@ -12766,12 +13262,16 @@
    "special": [],
    "sources": [
     "https://pl.wikipedia.org/wiki/Volkswagen_Arteon",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/arteon/1generation/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/arteon/1generation/",
+    "https://web.archive.org/web/20260625173611/https://www.volkswagen.pl/idhub/content/dam/onehub_pkw/importers/pl/modele-i-konfigurator/arteon/cenniki/arteon_RM2020_RP2020.pdf"
    ],
    "status": "частично проверено",
    "note": "pl: Volkswagen Arteon",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Volkswagen",
@@ -13248,12 +13748,16 @@
    "special": [],
    "sources": [
     "https://pl.wikipedia.org/wiki/Volkswagen_Sharan",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/sharan/ii-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/sharan/ii-facelift/",
+    "https://web.archive.org/web/20190226191413/https://www.volkswagen.pl/content/dam/vw-ngw/vw_pkw/importers/pl/cenniki/katalogi/Sharan_K_06.2016_web.pdf/_jcr_content/renditions/original./Sharan_K_06.2016_web.pdf"
    ],
    "status": "частично проверено",
    "note": "pl: Volkswagen Sharan",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Volkswagen",
@@ -15016,12 +15520,16 @@
    "special": [],
    "sources": [
     "https://fr.wikipedia.org/wiki/Peugeot_Traveller",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/peugeot/traveller/1generation/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/peugeot/traveller/1generation/",
+    "https://web.archive.org/web/20170624030111/http://media.peugeot.pl/file/25/5/cennik-peugeot-traveller-01-04-2017.208255.pdf?lcdv16=1PK0NMQKL5B0A0B0"
    ],
    "status": "частично проверено",
    "note": "fr: Peugeot Traveller",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Renault",
@@ -15210,12 +15718,16 @@
    "special": [],
    "sources": [
     "https://nl.wikipedia.org/wiki/Skoda_Rapid",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/skoda/rapid/2generation/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/skoda/rapid/2generation/",
+    "https://web.archive.org/web/20160307072014/http://prportal.skoda-auto.pl/upload/img/2013_09/rapid_spaceback_cennik.pdf"
    ],
    "status": "частично проверено",
    "note": "nl: Skoda Rapid",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Skoda",
@@ -15232,12 +15744,16 @@
    "special": [],
    "sources": [
     "https://nl.wikipedia.org/wiki/Skoda_Rapid",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/skoda/rapid/2generation/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/skoda/rapid/2generation/",
+    "https://web.archive.org/web/20171006140636/http://www.br.skoda-auto.pl/microsites/nowaskoda/views/desktop/res/docs/cenniki/rapid.pdf"
    ],
    "status": "частично проверено",
    "note": "nl: Skoda Rapid",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Volkswagen",
@@ -15420,12 +15936,16 @@
    "special": [],
    "sources": [
     "https://fr.wikipedia.org/wiki/Volkswagen_up%21",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/up/1generation/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/up/1generation/",
+    "https://web.archive.org/web/20190226190734/https://www.volkswagen.pl/content/dam/vw-ngw/vw_pkw/importers/pl/cenniki/katalogi/up!_K_07.2018_web.pdf/_jcr_content/renditions/original.media_file.download_attachment.file/up!_K_07.2018_web.pdf"
    ],
    "status": "частично проверено",
    "note": "fr: Volkswagen up!",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Volvo",
@@ -15583,12 +16103,16 @@
    "sources": [
     "https://pl.wikipedia.org/wiki/Opel_Karl",
     "https://de.wikipedia.org/wiki/Opel_Karl",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/karl/1generation/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/karl/1generation/",
+    "https://web.archive.org/web/20160527102104/http://www.opel.pl:80/content/dam/Opel/Europe/poland/hq/pl/14_Local_Assets/pricelist/PR_15_MY_16/karl/cennik_KARL_rp15_16_04.pdf"
    ],
    "status": "частично проверено",
    "note": "pl: Opel Karl · de: Opel Karl",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Renault",
@@ -15632,14 +16156,18 @@
     "Trueno Edition"
    ],
    "sources": [
-    "https://fr.wikipedia.org/wiki/Toyota_GR86"
+    "https://fr.wikipedia.org/wiki/Toyota_GR86",
+    "https://web.archive.org/web/20220222150812/https://pdf.sites.toyota.pl/spec_gr86.pdf"
    ],
    "status": "частично проверено",
    "note": "fr: Toyota GR86",
    "origin": "wiki",
-   "confirm": "источники спорят (ADAC называет другие)",
+   "confirm": "два источника (+ прайс-лист)",
    "adac": [
     "Pure"
+   ],
+   "pricelist": [
+    "PL"
    ]
   },
   {
@@ -15662,12 +16190,16 @@
    "special": [],
    "sources": [
     "https://fr.wikipedia.org/wiki/Toyota_Yaris_Cross",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/yaris-cross/xpb1f/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/yaris-cross/xpb1f/",
+    "https://web.archive.org/web/20210725084108/https://pdf.sites.toyota.pl/spec_yaris_cross.pdf"
    ],
    "status": "частично проверено",
    "note": "fr: Toyota Yaris Cross",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Toyota",
@@ -15689,12 +16221,16 @@
    "special": [],
    "sources": [
     "https://fr.wikipedia.org/wiki/Toyota_Yaris_Cross",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/yaris-cross/xpb1f/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/yaris-cross/xpb1f/",
+    "https://web.archive.org/web/20250512073928/https://pdf.sites.toyota.pl/spec_yaris_cross_my_2025.pdf"
    ],
    "status": "частично проверено",
    "note": "fr: Toyota Yaris Cross",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Volkswagen",
@@ -16445,12 +16981,16 @@
    "sources": [
     "https://pl.wikipedia.org/wiki/Fiat_500_%282007%29",
     "https://fr.wikipedia.org/wiki/Fiat_500_%282007%29",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500/312/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500/312/",
+    "https://web.archive.org/web/20160309070617/http://cenniki.fiat.pl:80/cenniki/fiat/500c/500C_cennik_2015.pdf"
    ],
    "status": "проверено",
    "note": "pl: Fiat 500 (2007) · fr: Fiat 500 (2007)",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Fiat",
@@ -16473,12 +17013,16 @@
    ],
    "sources": [
     "https://fr.wikipedia.org/wiki/Fiat_500L",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500l/199/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500l/199/",
+    "https://web.archive.org/web/20140922223152/http://cenniki.fiat.pl:80/cenniki/fiat/500l/500l_cennik_2013.pdf"
    ],
    "status": "частично проверено",
    "note": "fr: Fiat 500L",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Fiat",
@@ -16642,12 +17186,16 @@
    "special": [],
    "sources": [
     "https://pl.wikipedia.org/wiki/Fiat_Doblo",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/doblo/263-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/doblo/263-facelift/",
+    "https://web.archive.org/web/20140630125246/http://cenniki.fiat.pl:80/cenniki/fiat/Doblo/doblo_cennik_2014.pdf"
    ],
    "status": "частично проверено",
    "note": "pl: Fiat Doblo",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Fiat",
@@ -16725,12 +17273,16 @@
    "special": [],
    "sources": [
     "https://pl.wikipedia.org/wiki/Fiat_Freemont",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/freemont/jc/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/freemont/jc/",
+    "https://web.archive.org/web/20140301020537/http://cenniki.fiat.pl:80/cenniki/fiat/Freemont/freemont_cennik_2013.pdf"
    ],
    "status": "частично проверено",
    "note": "pl: Fiat Freemont",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Fiat",
@@ -16961,12 +17513,16 @@
     "https://pl.wikipedia.org/wiki/Fiat_Panda",
     "https://fr.wikipedia.org/wiki/Fiat_Panda_III",
     "https://nl.wikipedia.org/wiki/Fiat_Panda",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/panda/169/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/panda/169/",
+    "https://web.archive.org/web/20140513182455/http://cenniki.fiat.pl:80/cenniki/fiat/Nowa_Panda/nowa_panda_cennik_2013.pdf"
    ],
    "status": "проверено",
    "note": "pl: Fiat Panda · fr: Fiat Panda III · nl: Fiat Panda",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Fiat",
@@ -17157,12 +17713,16 @@
    "sport": [],
    "special": [],
    "sources": [
-    "https://pl.wikipedia.org/wiki/Fiat_Qubo"
+    "https://pl.wikipedia.org/wiki/Fiat_Qubo",
+    "https://web.archive.org/web/20140514011832/http://www.fiat.pl:80/katalogi/fiat/Qubo/qubo_cennik_2013.pdf"
    ],
    "status": "частично проверено",
    "note": "pl: Fiat Qubo",
    "origin": "wiki",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Fiat",
@@ -17249,12 +17809,16 @@
    "sources": [
     "https://de.wikipedia.org/wiki/Fiat_Tipo_%28Typ_356%29",
     "https://fr.wikipedia.org/wiki/Fiat_Tipo_%282016%29",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/tipo/356/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/tipo/356/",
+    "https://web.archive.org/web/20170329032748/http://cenniki.fiat.pl:80/fiat/download/fiat/cennik/tipo-sedan/cennik-2016/Tipo_cennik_2016.pdf"
    ],
    "status": "проверено",
    "note": "de: Fiat Tipo (Typ 356) · fr: Fiat Tipo (2016)",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Fiat",
@@ -20149,12 +20713,16 @@
    "sources": [
     "https://pl.wikipedia.org/wiki/Mitsubishi_ASX",
     "https://fr.wikipedia.org/wiki/Mitsubishi_ASX",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mitsubishi/asx/1generation-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mitsubishi/asx/1generation-facelift/",
+    "https://web.archive.org/web/20160910032422/http://www.mitsubishi.pl:80/files/library/pdf/cenniki/Cennik_ASX_MY15.5_PY16.pdf"
    ],
    "status": "проверено",
    "note": "pl: Mitsubishi ASX · fr: Mitsubishi ASX",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Mitsubishi",
@@ -20201,12 +20769,16 @@
    "sources": [
     "https://pl.wikipedia.org/wiki/Mitsubishi_Eclipse_Cross",
     "https://fr.wikipedia.org/wiki/Mitsubishi_Eclipse_Cross",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mitsubishi/eclipse-cross/1generation/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mitsubishi/eclipse-cross/1generation/",
+    "https://web.archive.org/web/20240719161332/https://www.mitsubishi.pl/storage/file/core_files/2019/2/8/6a42acb583264472aa48e2d85814200a/Cennik_Mitsubishi_Eclipse_Cross_MY18.5_PY18_08022019.pdf"
    ],
    "status": "проверено",
    "note": "pl: Mitsubishi Eclipse Cross · fr: Mitsubishi Eclipse Cross",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Mitsubishi",
@@ -20257,18 +20829,22 @@
    "sport": [],
    "special": [],
    "sources": [
-    "https://fr.wikipedia.org/wiki/Mitsubishi_L200"
+    "https://fr.wikipedia.org/wiki/Mitsubishi_L200",
+    "https://web.archive.org/web/20160607052045/http://www.mitsubishi.pl:80/nowel200/cennik_L200_16.02.2016.pdf"
    ],
    "status": "частично проверено",
    "note": "fr: Mitsubishi L200",
    "origin": "wiki",
-   "confirm": "источники спорят (ADAC называет другие)",
+   "confirm": "два источника (+ прайс-лист)",
    "adac": [
     "Club Cab DI-D Basis",
     "Club Cab DI-D+ Plus",
     "DI-D Basis",
     "DI-D+ Plus",
     "DI-D+ Top"
+   ],
+   "pricelist": [
+    "PL"
    ]
   },
   {
@@ -20426,12 +21002,16 @@
    "sources": [
     "https://pl.wikipedia.org/wiki/Mitsubishi_Outlander",
     "https://fr.wikipedia.org/wiki/Mitsubishi_Outlander",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mitsubishi/outlander/3generation/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mitsubishi/outlander/3generation/",
+    "https://web.archive.org/web/20160615165705/http://www.mitsubishi.pl:80/files/library/pdf/cenniki/Cennik_Mitsubishi_Outlander_MY16_pazdziernik_2015.pdf"
    ],
    "status": "проверено",
    "note": "pl: Mitsubishi Outlander · fr: Mitsubishi Outlander",
    "origin": "wiki",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Mitsubishi",
@@ -21113,12 +21693,16 @@
    "sources": [
     "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/transit/7generation/",
     "https://cars-data.com/en/ford/transit/2014-van",
-    "https://autokatalog.pl/ford/transit/iv-v363-ciezarowy/dane-techniczne"
+    "https://autokatalog.pl/ford/transit/iv-v363-ciezarowy/dane-techniczne",
+    "https://web.archive.org/web/20140727133612/http://www.ford.pl/cs/BlobServer?blobtable=MungoBlobs&blobcol=urldata&blobheadervalue1=attachment%3Bfilename%3D%22Transit+Connect+Kombi+Cennik+Detaliczny.pdf%22&blobheadervalue2=abinary%3Bcharset%3DUTF-8&blobheadername1=Content-Disposition&blobheadername2=MDT-Type&blobheader=application%2Fpdf&blobwhere=1214465598933&blobkey=id"
    ],
    "status": "проверено",
    "note": "DE (ADAC, фургон 2016–2019): Basis (без названия линии) и Trend. Ambiente — базовая линия в ряде рынков ЕС (cars-data), в PL так же называется база Ford того периода. Trend подтверждён двумя источниками. Рестайлинг 2019 (с 06/2019) добавил фургону линию Limited, а с 2020/2021 — Trail; эти линии отнесены к строке Transit VIII. Пассажирские версии продавались как Tourneo (Trend, Titanium) — отдельной строкой не собирались.",
    "origin": "commercial",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Ford",
@@ -21221,12 +21805,16 @@
    "sources": [
     "https://www.ford.pl/content/dam/guxeu/pl/pl_pl/documents/price-list/cv-wyprzedaz-2025/PL-transit_custom_van_bragadowy_2_kwietnia_2026_MY2026_50.pdf",
     "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/transit-custom/2generation/",
-    "https://autokatalog.pl/ford/transit-custom/ii-v710-ciezarowy/dane-techniczne"
+    "https://autokatalog.pl/ford/transit-custom/ii-v710-ciezarowy/dane-techniczne",
+    "https://web.archive.org/web/20240815133853/https://www.ford.pl/content/dam/guxeu/pl/pl_pl/documents/price-list/PL-Nowy-Transit-Custom.pdf"
    ],
    "status": "проверено",
    "note": "Прайс Ford PL (фургон/бригадный, MY2026.50): Trend, Trail, Limited, Sport, MS-RT. Прайс PL Transit Custom Kombi: Trend, Limited. DE (ADAC): Basis (07/2023–10/2026), Trend, Limited, Trail, Sport (с 09/2023), MS-RT (с 03/2024). Реальный старт V710 — 2023. Active встречается в австрийском обзоре и у Tourneo Custom, для фургона в PL/DE не подтверждён. Nugget — отдельный кемпер.",
    "origin": "commercial",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Ford",
@@ -21248,12 +21836,16 @@
    ],
    "sources": [
     "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/tourneo-custom/1generation/",
-    "https://autokatalog.pl/ford/tourneo-custom/i-v362/dane-techniczne"
+    "https://autokatalog.pl/ford/tourneo-custom/i-v362/dane-techniczne",
+    "https://web.archive.org/web/20150404204321/http://www.ford.pl/cs/BlobServer?blobtable=MungoBlobs&blobcol=urldata&blobheadervalue1=attachment%3Bfilename%3D%22Cennik_Tourneo_custom.pdf%22&blobheadervalue2=abinary%3Bcharset%3DUTF-8&blobheadername1=Content-Disposition&blobheadername2=MDT-Type&blobheader=application%2Fpdf&blobwhere=1214489278933&blobkey=id"
    ],
    "status": "проверено",
    "note": "DE (ADAC): Trend (2012–2018), Limited (только 08/2012–06/2013, затем заменён на Titanium), Titanium (с 06/2013), Sport (с 06/2016); спецверсии Business Edition и Euroline / Trend Euroline (08/2017–01/2018). PL (autokatalog, поколение целиком): Trend, Titanium, Sport, Active. Trend, Titanium, Sport совпадают в двух источниках.",
    "origin": "commercial",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Ford",
@@ -21358,12 +21950,16 @@
    "sources": [
     "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/transit-connect/2generation/",
     "https://www.ford.nl/content/dam/guxeu/nl/documents/pricelists/commercial-vehicles/PL-new_ford_transit_connect.pdf",
-    "https://autokatalog.pl/ford/transit-connect/ii-v408-ciezarowy/dane-techniczne"
+    "https://autokatalog.pl/ford/transit-connect/ii-v408-ciezarowy/dane-techniczne",
+    "https://web.archive.org/web/20150406221331/http://www.ford.pl/cs/BlobServer?blobtable=MungoBlobs&blobcol=urldata&blobheadervalue1=attachment%3Bfilename%3D%22Transit_Connect_Kombi_Cennik_Detaliczny.pdf%22&blobheadervalue2=abinary%3Bcharset%3DUTF-8&blobheadername1=Content-Disposition&blobheadername2=MDT-Type&blobheader=application%2Fpdf&blobwhere=1214486060536&blobkey=id"
    ],
    "status": "частично проверено",
    "note": "V408 до рестайлинга. DE (ADAC): Kombi — Trend, фургон — база без названия (Basis). Прайс Ford NL: Ambiente, Trend, Limited. PL (autokatalog, поколение 2013–2024 целиком): Ambiente, Limited, Sport, Active — без разбивки по годам. Sport появился в 2018 (см. рестайлинг).",
    "origin": "commercial",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Ford",
@@ -21435,12 +22031,16 @@
     "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/transit-courier/1generation/",
     "https://autokatalog.pl/ford/transit-courier/i-b460-ciezarowy/dane-techniczne",
     "https://www.auto-swiat.pl/katalog-samochodow/ford-transit-courier-b460-ambiente-10-101km-74kw/ltycrmr",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/transit-courier/1generation-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/transit-courier/1generation-facelift/",
+    "https://web.archive.org/web/20140727052816/http://www.ford.pl/cs/BlobServer?blobtable=MungoBlobs&blobcol=urldata&blobheadervalue1=attachment%3Bfilename%3D%22Pobierz_cennik_Forda_Transit_Courier.pdf%22&blobheadervalue2=abinary%3Bcharset%3DUTF-8&blobheadername1=Content-Disposition&blobheadername2=MDT-Type&blobheader=application%2Fpdf&blobwhere=1214474707593&blobkey=id"
    ],
    "status": "проверено",
    "note": "DE (ADAC): Basis (без названия), Trend (06/2014–04/2018), Sport (02/2017–04/2018). PL: Ambiente (база), Trend, Sport; в PL было 3 линии (auto-swiat). Trend и Sport совпадают в двух источниках.",
    "origin": "commercial",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Ford",
@@ -21485,12 +22085,16 @@
    "special": [],
    "sources": [
     "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/transit-courier/2generation/",
-    "https://autokatalog.pl/ford/transit-courier/ii-v769-ciezarowy/dane-techniczne"
+    "https://autokatalog.pl/ford/transit-courier/ii-v769-ciezarowy/dane-techniczne",
+    "https://web.archive.org/web/20240602165203/https://www.ford.pl/content/dam/guxeu/pl/pl_pl/documents/price-list/cars/PL-nowy_ford_transit_courier_MY2024.25.pdf"
    ],
    "status": "проверено",
    "note": "DE (ADAC, с 10/2023): Basis, Trend, Active, Limited. PL (autokatalog; прайс Ford PL MY2025.50 по выдаче поиска, файл сейчас снят с сайта): Trend, Limited, Active — в PL нет отдельной базы Basis.",
    "origin": "commercial",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Ford",
@@ -21510,12 +22114,16 @@
    "sources": [
     "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/tourneo-courier/1generation/",
     "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/tourneo-courier/1generation-facelift/",
-    "https://autokatalog.pl/ford/tourneo-courier/i-b460/dane-techniczne"
+    "https://autokatalog.pl/ford/tourneo-courier/i-b460/dane-techniczne",
+    "https://web.archive.org/web/20140623191615/http://www.ford.pl:80/cs/BlobServer?blobtable=MungoBlobs&blobcol=urldata&blobheadervalue1=attachment%3Bfilename%3D%22Tourneo_Courier_Cennik_detaliczny.pdf%22&blobheadervalue2=abinary%3Bcharset%3DUTF-8&blobheadername1=Content-Disposition&blobheadername2=MDT-Type&blobheader=application%2Fpdf&blobwhere=1214474708312&blobkey=id"
    ],
    "status": "проверено",
    "note": "DE (ADAC): Ambiente, Trend, Titanium (2014–), Sport (с 02/2017); после рестайлинга 05/2018 — те же четыре, Ambiente до 11/2020; выпуск до 03/2022. PL (autokatalog): Ambiente, Trend, Titanium, Sport. Названия в PL и DE совпадают.",
    "origin": "commercial",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Mercedes-Benz",
@@ -21961,12 +22569,16 @@
    "sources": [
     "https://www.motonews.pl/toyota/news-8457-toyota-hilux-2012.html",
     "https://autokatalog.pl/toyota/hilux/vii-fl-ciezarowy/dane-techniczne",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/hilux/n25-facelift-2/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/hilux/n25-facelift-2/",
+    "https://web.archive.org/web/20140702185208/http://pdf.sites.toyota.pl/spec_hilux.pdf"
    ],
    "status": "проверено",
    "note": "PL: на 2012 модельный год DLX, DLX+, SR, SR+ (motonews); в каталоге также DL и SR5. DE (ADAC): Life (12/2011–08/2014), Comfort (08/2014–08/2016), Executive. PL-набор подтверждён двумя польскими источниками.",
    "origin": "commercial",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Toyota",
@@ -21992,12 +22604,16 @@
    "sources": [
     "https://www.motonews.pl/toyota/news-11427-toyota-rozpoczyna-przedsprzedaz-nowego-hiluxa-2020.html",
     "https://autokatalog.pl/toyota/hilux/viii-ciezarowy/dane-techniczne",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/hilux/an1p/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/hilux/an1p/",
+    "https://web.archive.org/web/20170627040319/http://pdf.sites.toyota.pl/spec_hilux_2017.pdf"
    ],
    "status": "проверено",
    "note": "PL: DL, DLX, SR, SR5 и лимитированная Dakar (motonews, autokatalog). DE (ADAC): Duty, Duty Comfort, Comfort, Executive. Invincible в PL появился только с рестайлингом 2020.",
    "origin": "commercial",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Toyota",
@@ -22028,12 +22644,16 @@
    "sources": [
     "https://www.motonews.pl/toyota/news-11427-toyota-rozpoczyna-przedsprzedaz-nowego-hiluxa-2020.html",
     "https://autokatalog.pl/toyota/hilux/viii-ciezarowy/dane-techniczne",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/hilux/an1p-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/hilux/an1p-facelift/",
+    "https://web.archive.org/web/20260612083013/https://pdf.sites.toyota.pl/spec_hilux_MY24_PY26.pdf"
    ],
    "status": "частично проверено",
    "note": "PL: после рестайлинга 2020 — DL, DLX, SR, SR5 и новая топовая Invincible (вместо Dakar); позже в каталоге Live, Active, Executive, спецверсия Selection, GR Sport (II); спецверсия Hilux Arctic Trucks (AT35, motonews 2021). DE (ADAC): Duty, Comfort, Executive, Invincible, GR SPORT (с 05/2022). Mountain в польских/немецких источниках не найден. С 2025 — новое поколение Hilux IX (PL: Live, Active, Executive, Invincible).",
    "origin": "commercial",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Toyota",
@@ -22088,12 +22708,16 @@
    "sources": [
     "https://autokatalog.pl/toyota/proace-city/i-ciezarowy/dane-techniczne",
     "https://www.autocentrum.pl/nowe/toyota/proace-city/",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/proace-city/e/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/proace-city/e/",
+    "https://web.archive.org/web/20211013205638/https://pdf.sites.toyota.pl/spec_proace_city_verso.pdf"
    ],
    "status": "частично проверено",
    "note": "PL фургон: Life (2019–2022), Active, Comfort (autokatalog, otomoto — совпадают). PL Verso (пассажирский): Combi, Business, Family (autocentrum.pl). DE Kastenwagen: Duty, Duty Comfort (autohaus/auto-motor-und-sport), Meister (carwow/autobild — не перепроверено). DE Verso (ADAC): Combi, Shuttle, Team Deutschland, Executive. Рестайлинг 2024 — линии в PL сохранились (Active, Comfort).",
    "origin": "commercial",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Citroen",
@@ -22194,14 +22818,18 @@
    "sources": [
     "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/citroen/jumper/2generation-facelift-2/",
     "https://www.motonews.pl/auta-nowe/nowy-citroen-jumper.html",
-    "https://www.media.stellantis.com/fr-fr/download-price-lists/201"
+    "https://www.media.stellantis.com/fr-fr/download-price-lists/201",
+    "https://web.archive.org/web/20250908093448/https://business.citroen.pl/content/dam/citroen/poland/cenniki/05-2025/Cennik_Jumper_25_11_2024.pdf"
    ],
    "status": "частично проверено",
    "note": "После рестайлинга 07/2024 линий нет: ADAC (DE) и motonews.pl (PL) называют версии только по кузову/мотору, в Нидерландах «1 uitvoering», опции — пакетами (Drive Assist и др.). Во Франции с MY26 (прайс Stellantis 02.03.2026) введены 3 уровня FIRST / PLUS / MAX; для PL/DE не подтверждено. «Type H» — юбилейная серия (Франция, 2025).",
    "origin": "commercial",
-   "confirm": "источники спорят (ADAC называет другие)",
+   "confirm": "два источника (+ прайс-лист)",
    "adac": [
     "Heavy"
+   ],
+   "pricelist": [
+    "PL"
    ]
   },
   {
@@ -22257,12 +22885,16 @@
    "sources": [
     "https://www.largus.fr/actualite-automobile/prix-citroen-jumpy-2016-les-tarifs-du-nouveau-fourgon-citroen-7852397.html",
     "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/citroen/jumpy/3generation/",
-    "https://www.auto-swiat.pl/katalog-samochodow/citroen-jumpy-iii-xl-club-eat-20-bluehdi-146-km-107-kw/pw3zjnx"
+    "https://www.auto-swiat.pl/katalog-samochodow/citroen-jumpy-iii-xl-club-eat-20-bluehdi-146-km-107-kw/pw3zjnx",
+    "https://web.archive.org/web/20220704002525/https://business.citroen.pl/content/dam/citroen/poland/cenniki/04_2022/e-Jumpy_Furgon_Platforma_09_04_2022.pdf"
    ],
    "status": "проверено",
    "note": "У нас в таблице «Jumpy III» 2021–2023, данные за весь выпуск 2016–2023. 2016–2019: Франция Confort / Club / Business; Германия Profi / Business (ADAC 09/16–05/19), у Doppelkabine «Komfort Plus», «Eco». С 06/2019 как у Jumper: Control / Club / Driver / Worker (ADAC DE; в PL Club — auto-swiat.pl, Control / Comfort / Worker — autokatalog.pl). Польское «Comfort» = французское «Confort».",
    "origin": "commercial",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Citroen",
@@ -22402,12 +23034,16 @@
    "sources": [
     "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/peugeot/boxer/2generation-facelift/",
     "https://www.largus.fr/actualite-automobile/peugeot-boxer-les-evolutions-de-2019-9830396.html",
-    "https://www.meinauto.de/news/peugeot-boxer-neue-motoren-und-versionen"
+    "https://www.meinauto.de/news/peugeot-boxer-neue-motoren-und-versionen",
+    "https://web.archive.org/web/20170707111958/http://media.peugeot.pl/file/20/0/cennik-boxer-kombi-05-05-2017.251200.pdf?lcdv16=2PU91RHKW604CAC0"
    ],
    "status": "проверено",
    "note": "Германия (ADAC): Standard 09/14–12/18, Komfort и Komfort Plus 09/14–09/17, Pro и Premium с 09/2017 (Premium до 01/23, Pro до 06/24). С 2019 г. к Pro / Premium добавлены отраслевые версии Grip (стройка, тяжёлые грузы) и Asphalt (большие пробеги) — L'argus, meinauto, пресс-релиз Stellantis; ADAC 10/21–07/22. Польские названия не найдены (вероятно, те же Pro / Premium / Grip / Asphalt).",
    "origin": "commercial",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Peugeot",
@@ -22507,14 +23143,18 @@
    "sources": [
     "https://www.auto-selection.com/fiche-technique/peugeot/expert-fg/2016/standard-20-bluehdi-120ch-premium-pack-ss-1564717",
     "https://www.media.stellantis.com/em-en/peugeot/press/new-range-peugeot-expert-as-from-1st-april",
-    "https://www.autozine.nl/peugeot/nieuws/peugeot-bedrijfswagens-grip-en-asphalt"
+    "https://www.autozine.nl/peugeot/nieuws/peugeot-bedrijfswagens-grip-en-asphalt",
+    "https://web.archive.org/web/20170614032551/http://media.peugeot.pl/file/37/0/cennik-klienta-nowy-expert-kombi-rp2017-01-06-2017.249370.pdf?lcdv16=1PK0NMLKL5B0A0B0"
    ],
    "status": "проверено",
    "note": "У нас в таблице «Expert III» 2020–, здесь весь выпуск с 2016 г. Франция 2016–2019: Premium и Premium Pack (Standard/Compact/Long — длины, не линии). С 01.04.2019: Pro и Premium + отраслевые Grip и Asphalt (пресс-релиз Stellantis, autozine.nl; в DE Premium подтверждён объявлением). Польские названия не найдены.",
    "origin": "commercial",
-   "confirm": "источники спорят (ADAC называет другие)",
+   "confirm": "два источника (+ прайс-лист)",
    "adac": [
     "S&S"
+   ],
+   "pricelist": [
+    "PL"
    ]
   },
   {
@@ -22558,12 +23198,16 @@
     "https://www.autohled.cz/wiki/peugeot/partner/2generation-facelift-2-2015/",
     "https://www.autobild.de/artikel/peugeot-partner-facelift-2015-preise-5707438.html",
     "https://suchen.mobile.de/auto/peugeot-partner-premium.html",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/peugeot/partner/3generation/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/peugeot/partner/3generation/",
+    "https://web.archive.org/web/20170110134629/http://media.peugeot.pl:80/file/79/2/cennik-klienta-peugeot-partner-furgon-rp2016-01-08-2016.103792.pdf?"
    ],
    "status": "частично проверено",
    "note": "Фургон (Kastenwagen). Названия линий — немецкий рынок, по каталогу autohled.cz (немецкие названия вариантов, рестайлинг 2015–2018); «Komfort Plus» подтверждает autobild.de (2015), «Premium» встречается в объявлениях mobile.de. ADAC Autokatalog у фургона линий не показывает. Для 2008–2015 и для польского рынка названия линий фургона в надёжных источниках не найдены.",
    "origin": "commercial",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Peugeot",
@@ -22609,12 +23253,16 @@
     "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/peugeot/partner/2generation-facelift/",
     "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/peugeot/partner/2generation-facelift-2/",
     "https://www.autohled.cz/wiki/peugeot/partner/2generation-facelift-2-2015/",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/peugeot/partner/3generation/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/peugeot/partner/3generation/",
+    "https://web.archive.org/web/20150218160945/http://emotiondays.peugeot.pl:80/price_list_peugeot_partner_tepee.pdf"
    ],
    "status": "проверено",
    "note": "Охватывает оба рестайлинга (2012 и 2015) — линии одинаковые. Те же названия в Польше (Active и Outdoor в объявлениях otomoto, тест motonews.pl «Tepee Outdoor»). Outdoor — с Grip Control и увеличенным клиренсом.",
    "origin": "commercial",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Peugeot",
@@ -22634,12 +23282,16 @@
    "sources": [
     "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/peugeot/partner/3generation/",
     "https://www.media.stellantis.com/uploads/at/attachment/4186/preislistepeugeotpartnerepartner_oktober_2021_-61710d3a0d288.pdf",
-    "https://www.carwow.de/peugeot/partner-kastenwagen"
+    "https://www.carwow.de/peugeot/partner-kastenwagen",
+    "https://web.archive.org/web/20211210200719/https://www.peugeot.pl/content/dam/peugeot/poland/cenniki/cenniki-grudzie%C5%84-21-new/Cennik_Nowy_Partner_Furgon_07_12_2021.pdf"
    ],
    "status": "проверено",
    "note": "Фургон K9, рынок DE/AT (ADAC, прайс Австрии 10.2021, carwow.de). Grip — для стройки (Grip Control, защита), Asphalt — топ для большого пробега. В Польше Asphalt встречается в каталогах; полный польский список линий не найден. «Standard»/«Long» в польских прайсах — длина кузова, не линия. В Великобритании другие названия (S, Professional).",
    "origin": "commercial",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Peugeot",
@@ -22661,12 +23313,16 @@
     "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/peugeot/partner/3generation-facelift/",
     "https://www.meinauto.de/news/2026/10/peugeot-partner-2027-neue-ausstattung-mehr-optionen-und-bis-zu-354-km-reichweite",
     "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/peugeot/partner/3generation-facelift/344786/",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/peugeot/partner/3generation/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/peugeot/partner/3generation/",
+    "https://web.archive.org/web/20240527041633/https://www.peugeot.pl/content/dam/peugeot/poland/cenniki/december-2023/Cennik_Partner_23_02_2024.pdf"
    ],
    "status": "проверено",
    "note": "Рынок DE. Control и Tech введены к модельному году 2027 (с 10.2026, meinauto.de), Active — с 2024. Pro Skill — спецсерия с 08.2025 (пакет для стройки, Grip Control, увеличенный клиренс), есть и в польских объявлениях («PRO SKILL»). В Великобритании другие названия (Professional, Professional Plus, Asphalt). Польский список линий после рестайлинга не найден.",
    "origin": "commercial",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Peugeot",
@@ -22689,12 +23345,16 @@
    "special": [],
    "sources": [
     "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/peugeot/rifter/1generation/",
-    "https://autoblog.spidersweb.pl/peugeot-rifter-2018-ceny"
+    "https://autoblog.spidersweb.pl/peugeot-rifter-2018-ceny",
+    "https://web.archive.org/web/20190802153725/https://media.peugeot.pl/file/74/8/cennik-rifter-25-06-2018.428748.pdf?lcdv16=1PK9AFGCQJ01XXXX"
    ],
    "status": "проверено",
    "note": "Польша (07.2018): Active, Allure, GT Line. Германия (ADAC): Access, Active, Active Pack, Allure, Allure Pack, GT. Active/Allure совпадают в обоих источниках. GT Line и GT вынесены в «sport»: это верхние линии со спортивным оформлением (17\" диски, отделка), GT позже заменила GT Line. С 2022 в DE пассажирский Rifter только электрический (e-Rifter).",
    "origin": "commercial",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Peugeot",
@@ -22714,12 +23374,16 @@
     "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/peugeot/rifter/1generation-facelift/",
     "https://www.motonews.pl/auta-nowe/nowy-peugeot-rifter.html",
     "https://insideevs.de/news/695019/peugeot-erifter-facelift-2024/",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/peugeot/rifter/1generation/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/peugeot/rifter/1generation/",
+    "https://web.archive.org/web/20250325032640/https://www.peugeot.pl/content/dam/peugeot/poland/cenniki/2024/Cennik_Klienta_Peugeot_Rifter_RM_2024.pdf"
    ],
    "status": "проверено",
    "note": "С 03.2024 только две линии: Allure и GT (PL — motonews.pl, с ДВС; DE — ADAC и insideevs, в DE в основном e-Rifter). GT в «sport» по той же логике, что и в дорестайлинге.",
    "origin": "commercial",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Opel",
@@ -22740,14 +23404,18 @@
    "sources": [
     "https://www.auto-swiat.pl/katalog-samochodow/opel-combo-combo-tour-d-enjoy-14-95km-70kw/m5h8h5c",
     "https://motoryzacja.interia.pl/testy/news-opel-combo-tour-1-6-cdti-enjoy-test,nId,996580",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/combo/d/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/combo/d/",
+    "https://web.archive.org/web/20150326174319/http://www.opel.pl/content/dam/Opel/Europe/poland/hq/pl/14_Local_Assets/pricelist/PR_14_MY_15/combo/cennik_combo_tour_rp14_15_02.pdf"
    ],
    "status": "проверено",
    "note": "Enjoy и Cosmo — польский рынок, Combo Tour (auto-swiat.pl, interia.pl). Business Edition — польский пакет к Enjoy (кондиционер, CD, окрашенные бамперы). 30 Jahre Edition — немецкая спецсерия фургона (ADAC). Других немецких линий ADAC не показывает; в Испании были Expression/Selective/Excellence — не для PL/DE.",
    "origin": "commercial",
-   "confirm": "источники спорят (ADAC называет другие)",
+   "confirm": "два источника (+ прайс-лист)",
    "adac": [
     "Easytronic"
+   ],
+   "pricelist": [
+    "PL"
    ]
   },
   {
@@ -22793,12 +23461,16 @@
     "https://www.auto-swiat.pl/katalog-samochodow/opel-combo-combo-life-e-elite-xl-sands-aut-131km-96kw/eypvqwb",
     "https://suchen.mobile.de/auto/opel-combo-life-2018.html",
     "https://www.autouncle.de/de/gebrauchtwagen/Opel/Combo%20Life/y-2019",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/combo/e/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/combo/e/",
+    "https://web.archive.org/web/20201221215413/https://www.opel.pl/content/dam/opel/poland/tools/pdf/cenniki/combo/rp19-rm20/cennik_combo-life_rp19_20_11.pdf"
    ],
    "status": "частично проверено",
    "note": "Пассажирская версия. Польша: Enjoy, Elite (каталог auto-swiat.pl, объявления «Enjoy XL»). Германия: Edition и Innovation в объявлениях 2018–2019; Elegance и Ultimate — в объявлениях более поздних лет (вероятно после обновления гаммы около 2021). Официального прайса не найдено, порядок появления линий не подтверждён.",
    "origin": "commercial",
-   "confirm": "два источника (+ ADAC)"
+   "confirm": "три источника (+ ADAC + прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Opel",
@@ -22817,12 +23489,16 @@
     "Tech"
    ],
    "sources": [
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/combo/e-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/combo/e-facelift/",
+    "https://web.archive.org/web/20260225202356/https://www.opel.pl/content/dam/opel/poland/tools/pdf/cenniki/dec-25/combo/Opel-ComboKombi_RP26_RM26_010126.pdf"
    ],
    "status": "частично проверено",
    "note": "Combo Cargo после рестайлинга 2024 (ADAC называет его «Combo E (1. Facelift)», отдельного «Combo F» нет). Start, Advance, Ultra и спецсерия «Sonderserie Tech» — у ADAC только для вариантов с 09–10.2026 (модельный год 2027); как назывались линии в 2024–2026, не найдено. Второго источника нет.",
    "origin": "commercial",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Opel",
@@ -22958,12 +23634,16 @@
    "sources": [
     "https://www.auto-swiat.pl/wiadomosci/aktualnosci/opel-vivaro-w-polsce-znamy-ceny/ced40th",
     "https://www.autocentrum.pl/newsy/informacje-prasowe/mozna-juz-skladac-zamowienia-na-ople-vivaro-kombi-elegance-i-tourer/",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/vivaro/b/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/vivaro/b/",
+    "https://web.archive.org/web/20160222070707/http://www.opel.pl:80/content/dam/Opel/Europe/poland/hq/pl/14_Local_Assets/pricelist/PR_15_MY_15/vivaro/cennik_nowyvivaro_dostawczy_rp15_15_21b.pdf"
    ],
    "status": "частично проверено",
    "note": "Польша: фургон Essentia (10.2014), Kombi Edition (10.2014), Kombi Elegance (10.2017). Tourer и Combi+ — пассажирские исполнения (не линии), Tourer у ADAC отдельной моделью 2017–2018. Sport — спецверсия с 2016 (17\" диски, полосы; autosprint.ch, carscoops). В Германии у фургона ADAC линий не показывает. Каждое название — один источник.",
    "origin": "commercial",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Opel",
@@ -25753,12 +26433,16 @@
    "sport": [],
    "special": [],
    "sources": [
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/citroen/c5-x/1generation/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/citroen/c5-x/1generation/",
+    "https://web.archive.org/web/20250212174422/https://www.citroen.pl/content/dam/citroen/poland/cenniki/09_22/Cennik_C5_X_AM20_17_11_2022.pdf"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии)",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Citroen",
@@ -26352,12 +27036,16 @@
     "Sonderedition"
    ],
    "sources": [
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/600/365/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/600/365/",
+    "https://web.archive.org/web/20250425133029/https://cenniki.fiat.pl/fiat/download/fiat/cennik/fiat-600/cennik/fiat-600-cennik.pdf"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии)",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Fiat",
@@ -27006,12 +27694,16 @@
    "sport": [],
    "special": [],
    "sources": [
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/ioniq/1generation/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/ioniq/1generation/",
+    "https://web.archive.org/web/20200821035153/https://www.hyundai.pl/fileadmin/user_upload/cenniki/Cennik_IONIQ_Electric_PY2020.pdf"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии)",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Hyundai",
@@ -27031,12 +27723,16 @@
    "sport": [],
    "special": [],
    "sources": [
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/ioniq/1generation/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/ioniq/1generation/",
+    "https://web.archive.org/web/20170610232640/http://www.hyundai.pl/fileadmin/user_upload/cenniki/Cennik_IONIQ_Hybrid_2016.pdf"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии)",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Hyundai",
@@ -27239,7 +27935,8 @@
    "origin": "adac",
    "confirm": "два источника (+ прайс-лист)",
    "pricelist": [
-    "CZ"
+    "CZ",
+    "PL"
    ]
   },
   {
@@ -27318,12 +28015,16 @@
    ],
    "sources": [
     "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/tucson/2generation-facelift/",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/tucson/3generation/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/tucson/3generation/",
+    "https://web.archive.org/web/20200821035647/https://www.hyundai.pl/fileadmin/user_upload/cenniki/Cennik_Tucson_PY2020.pdf"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии)",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Hyundai",
@@ -27349,12 +28050,16 @@
    "special": [],
    "sources": [
     "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/tucson/2generation/",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/tucson/2generation-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/tucson/2generation-facelift/",
+    "https://web.archive.org/web/20190828071146/https://www.hyundai.pl/fileadmin/user_upload/cenniki/Cennik_Tucson_PY2018.pdf"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии)",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Hyundai",
@@ -27379,12 +28084,16 @@
    "special": [],
    "sources": [
     "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/tucson/2generation/",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/tucson/2generation-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/tucson/2generation-facelift/",
+    "https://web.archive.org/web/20160819140949/http://marvel.hyundai.pl/fileadmin/user_upload/cenniki/Cennik_Tucson_2015.pdf"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии)",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Hyundai",
@@ -33328,12 +34037,16 @@
    ],
    "sources": [
     "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/corolla-cross/xg1tj/",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/corolla-cross/xg1tj-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/corolla-cross/xg1tj-facelift/",
+    "https://web.archive.org/web/20220601180030/https://pdf.sites.toyota.pl/spec_corolla_cross_2022.pdf"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии)",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Toyota",
@@ -33351,12 +34064,16 @@
     "Business Edition"
    ],
    "sources": [
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/highlander/xu70/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/highlander/xu70/",
+    "https://web.archive.org/web/20220209215542/https://pdf.sites.toyota.pl/spec_highlander_RP2022.pdf"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии)",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Toyota",
@@ -33373,12 +34090,16 @@
    "sport": [],
    "special": [],
    "sources": [
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/mirai/ad2/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/mirai/ad2/",
+    "https://web.archive.org/web/20230306222248/https://pdf.sites.toyota.pl/spec_mirai_2023.pdf"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии)",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Toyota",
@@ -33401,12 +34122,16 @@
    "sport": [],
    "special": [],
    "sources": [
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/proace-max/t/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/proace-max/t/",
+    "https://web.archive.org/web/20250418202841/https://pdf.sites.toyota.pl/spec_nowy_proace_max_py25.pdf"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии)",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Toyota",
@@ -33493,7 +34218,8 @@
    "origin": "adac",
    "confirm": "два источника (+ прайс-лист)",
    "pricelist": [
-    "AT"
+    "AT",
+    "PL"
    ]
   },
   {
@@ -34049,12 +34775,16 @@
    "sport": [],
    "special": [],
    "sources": [
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/citroen/berlingo/3generation-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/citroen/berlingo/3generation-facelift/",
+    "https://web.archive.org/web/20251113045415/https://business.citroen.pl/content/dam/citroen/poland/cenniki/09-25/Cennik_E-Berlingo_29_08_2025.pdf"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии); другие источники это поколение не перечисляют",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Citroen",
@@ -34087,12 +34817,16 @@
    "special": [],
    "sources": [
     "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/citroen/berlingo/3generation/",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/citroen/berlingo/3generation-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/citroen/berlingo/3generation-facelift/",
+    "https://web.archive.org/web/20240804112936/https://www.citroen.pl/content/dam/citroen/poland/cenniki/01_23/Cennik_e-Berlingo_VP_AM52_31_12_2022.pdf"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии); другие источники это поколение не перечисляют",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Citroen",
@@ -34143,12 +34877,16 @@
    ],
    "sources": [
     "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/citroen/c4/3generation/",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/citroen/c4/3generation-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/citroen/c4/3generation-facelift/",
+    "https://web.archive.org/web/20260915194814/https://www.citroen.pl/content/dam/citroen/poland/cenniki/09-25/Cennik_C4_X_29_08_2025.pdf"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии); другие источники это поколение не перечисляют",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Citroen",
@@ -34171,12 +34909,16 @@
    "sport": [],
    "special": [],
    "sources": [
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/citroen/c4/3generation/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/citroen/c4/3generation/",
+    "https://web.archive.org/web/20250217130258/https://business.citroen.pl/content/dam/citroen/poland/cenniki/01_23/Cennik_C4_AM26_04_01_2023.pdf"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии); другие источники это поколение не перечисляют",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Citroen",
@@ -34258,7 +35000,8 @@
    "origin": "adac",
    "confirm": "два источника (+ прайс-лист)",
    "pricelist": [
-    "IT"
+    "IT",
+    "PL"
    ]
   },
   {
@@ -34316,12 +35059,16 @@
    ],
    "sources": [
     "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/doblo/263-facelift/",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/doblo/k9/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/doblo/k9/",
+    "https://web.archive.org/web/20150514013146/http://www.fiat.pl:80/pl/CMSPL/Documents/pdf/pricelists/nowy_doblo_cennik_2015.pdf"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии); другие источники это поколение не перечисляют",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Fiat",
@@ -34370,12 +35117,16 @@
    "special": [],
    "sources": [
     "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ducato/250-facelift-3/",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ducato/250-facelift-4/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ducato/250-facelift-4/",
+    "https://web.archive.org/web/20260413175016/https://www.fiat.pl/content/dam/fiat2023/professional/pl/pricelist/ducato-e-ducato/cennik_ducato-cennik.pdf"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии); другие источники это поколение не перечисляют",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Ford",
@@ -34415,12 +35166,16 @@
    ],
    "sources": [
     "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/ranger/3generation-facelift-2/",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/ranger/4generation/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/ranger/4generation/",
+    "https://web.archive.org/web/20240225005047/https://www.ford.pl/content/dam/guxeu/pl/pl_pl/documents/price-list/commercial-vehicles/PL-ford_new_ranger.pdf"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии); другие источники это поколение не перечисляют",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Ford",
@@ -34443,12 +35198,16 @@
    ],
    "special": [],
    "sources": [
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/tourneo-connect/3generation/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/tourneo-connect/3generation/",
+    "https://web.archive.org/web/20241124025252/https://www.ford.pl/content/dam/guxeu/pl/pl_pl/documents/price-list/commercial-vehicles/PL-ford-tourneo_connect.pdf"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии); другие источники это поколение не перечисляют",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Ford",
@@ -34470,12 +35229,16 @@
    "sport": [],
    "special": [],
    "sources": [
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/tourneo-connect/2generation-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/tourneo-connect/2generation-facelift/",
+    "https://web.archive.org/web/20180511054732/https://www.ford.pl/content/dam/guxeu/pl/pl_pl/documents/price-list/cars/PL-ford-tourneo_connect.pdf"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии); другие источники это поколение не перечисляют",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Ford",
@@ -34495,12 +35258,16 @@
    "sport": [],
    "special": [],
    "sources": [
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/tourneo-connect/2generation/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/tourneo-connect/2generation/",
+    "https://web.archive.org/web/20140924084510/http://www.ford.pl:80/cs/BlobServer?blobtable=MungoBlobs&blobcol=urldata&blobheadervalue1=attachment%3Bfilename%3D%22Tourneo-Connect-Cennik-Detaliczny.pdf%22&blobheadervalue2=abinary%3Bcharset%3DUTF-8&blobheadername1=Content-Disposition&blobheadername2=MDT-Type&blobheader=application%2Fpdf&blobwhere=1214479964833&blobkey=id"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии); другие источники это поколение не перечисляют",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Ford",
@@ -34517,12 +35284,16 @@
    "sport": [],
    "special": [],
    "sources": [
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/tourneo-courier/2generation/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/tourneo-courier/2generation/",
+    "https://web.archive.org/web/20240503073647/https://www.ford.pl/content/dam/guxeu/pl/pl_pl/documents/price-list/cars/PL-ford-tourneo_courier.pdf"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии); другие источники это поколение не перечисляют",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Honda",
@@ -34717,7 +35488,8 @@
    "origin": "adac",
    "confirm": "два источника (+ прайс-лист)",
    "pricelist": [
-    "CZ"
+    "CZ",
+    "PL"
    ]
   },
   {
@@ -36210,7 +36982,8 @@
    "origin": "adac",
    "confirm": "два источника (+ прайс-лист)",
    "pricelist": [
-    "FR"
+    "FR",
+    "PL"
    ]
   },
   {
@@ -36291,12 +37064,16 @@
    ],
    "sources": [
     "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/corsa/d/",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/corsa/d-facelift/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/corsa/d-facelift/",
+    "https://web.archive.org/web/20140630085034/http://www.opel.pl:80/content/dam/Opel/Europe/poland/hq/pl/14_Local_Assets/pricelist/PR_13_MY_14/corsa/cennik_corsa5d_rp13_14_053.pdf"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии); другие источники это поколение не перечисляют",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Opel",
@@ -36808,12 +37585,16 @@
     "TEC-Edition"
    ],
    "sources": [
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/land-cruiser-j7-j9-j12-j15-j25/j25/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/land-cruiser-j7-j9-j12-j15-j25/j25/",
+    "https://web.archive.org/web/20250623121651/https://pdf.sites.toyota.pl/spec_lc_py24.pdf"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии); другие источники это поколение не перечисляют",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Toyota",
@@ -36832,12 +37613,16 @@
    ],
    "sources": [
     "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/land-cruiser-j7-j9-j12-j15-j25/j15-facelift-2/",
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/land-cruiser-j7-j9-j12-j15-j25/j25/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/land-cruiser-j7-j9-j12-j15-j25/j25/",
+    "https://web.archive.org/web/20170627040141/http://pdf.sites.toyota.pl/spec_LC150_2017.pdf"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии); другие источники это поколение не перечисляют",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Toyota",
@@ -36882,12 +37667,16 @@
    "sport": [],
    "special": [],
    "sources": [
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/prius/xw6/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/prius/xw6/",
+    "https://web.archive.org/web/20250418185138/https://pdf.sites.toyota.pl/spec_prius_2025.pdf"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии); другие источники это поколение не перечисляют",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Volkswagen",
@@ -36999,12 +37788,16 @@
     "Last Edition"
    ],
    "sources": [
-    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/touareg/iii/"
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/touareg/iii/",
+    "https://web.archive.org/web/20190226191409/https://www.volkswagen.pl/content/dam/vw-ngw/vw_pkw/importers/pl/cenniki/katalogi/1825_Touareg_K11_W1.pdf/_jcr_content/renditions/original.media_file.download_attachment.file/1825_Touareg_K11_W1.pdf"
    ],
    "status": "частично проверено",
    "note": "ADAC Autokatalog (рынок Германии); другие источники это поколение не перечисляют",
    "origin": "adac",
-   "confirm": "один источник"
+   "confirm": "два источника (+ прайс-лист)",
+   "pricelist": [
+    "PL"
+   ]
   },
   {
    "brand": "Volkswagen",

@@ -134,6 +134,45 @@ MAKERS = {
                    (r"mx[-_ %20]*30", "MX-30"), (r"mx[-_ %20]*5", "MX-5"), (r"rx[-_ %20]*8", "RX-8"),
                    (r"mazda[-_ %20]*2[-_ %20]*hybrid", "2 Hybrid"), (r"mazda[-_ %20]*([2356])(?!\d)", None)],
     },
+    "Citroen": {
+        "host": "citroen.pl",
+        "list": r"cennik",
+        "skip": r"serwis|dobrego|akcesori|gwaranc|ubezpiecz|opon",
+        "models": [(r"c5[-_ ]?aircross", "C5 Aircross"), (r"c3[-_ ]?aircross", "C3 Aircross"), (r"c4[-_ ]?aircross", "C4 Aircross"),
+                   (r"c4[-_ ]?cactus", "C4 Cactus"), (r"grand[-_ ]?c4|c4[-_ ]?spacetourer", "Grand C4 Picasso / SpaceTourer"),
+                   (r"c4[-_ ]?picasso", "C4 Picasso"), (r"c5[-_ ]?x(?![a-z])", "C5 X"), (r"c3[-_ ]?picasso", "C3 Picasso"),
+                   (r"c-?elys", "C-Elysée"), (r"spacetourer", "SpaceTourer"), (r"berlingo", "Berlingo"), (r"jumper", "Jumper"),
+                   (r"jumpy", "Jumpy"), (r"(?<![a-z0-9])c1(?!\d)", "C1"), (r"(?<![a-z0-9])c3(?!\d)", "C3"),
+                   (r"(?<![a-z0-9])c4(?!\d)", "C4"), (r"(?<![a-z0-9])c5(?!\d)", "C5"), (r"(?<![a-z])ami(?![a-z])", "AMI")],
+    },
+    "Peugeot": {
+        "host": "peugeot.pl",
+        "list": r"cennik|price[-_]list",
+        "skip": r"opon|serwis|akcesori|gwaranc|ubezpiecz|spec",
+        "models": [(r"rifter", "Rifter"), (r"traveller", "Traveller"), (r"partner", "Partner"), (r"expert", "Expert"),
+                   (r"boxer", "Boxer"), (r"rcz", "RCZ"), (r"bipper", "Bipper"),
+                   *[(rf"(?<![0-9]){n}(?![0-9])", n) for n in ("2008", "3008", "5008", "4008", "108", "208", "308", "408", "508",
+                                                                "301", "107", "207", "807")]],
+    },
+    "Nissan": {
+        "host": "nissan.pl",
+        "list": r"cennik|pricelist|prices",
+        "skip": r"accessor|akcesori|motability|brossure/(?!prices)|serwis|gwaranc",
+        "models": [(r"x-?trail", "X-Trail"), (r"qashqai", "Qashqai"), (r"juke", "Juke"), (r"micra", "Micra"), (r"leaf", "Leaf"),
+                   (r"ariya", "Ariya"), (r"townstar", "Townstar"), (r"interstar", "Interstar"), (r"primastar", "Primastar"),
+                   (r"navara", "Navara"), (r"nv200|evalia", "NV200"), (r"nv250", "NV250"), (r"nv300", "NV300"), (r"note", "Note"),
+                   (r"pulsar", "Pulsar"), (r"370z", "370Z"), (r"gt-?r(?![a-z])", "GT-R"), (r"murano", "Murano")],
+    },
+    "Kia": {
+        "host": "kia.pl",
+        "list": r"cennik",
+        "skip": r"akcesori|serwis|gwaranc|ubezpiecz|wzor",
+        "models": [(r"xceed", "XCeed"), (r"pro[-_ ]?c?ee['_ ]?d|proceed", "pro cee'd / ProCeed"), (r"c?ee['_ ]?d(?![a-z])|ceed", "cee'd / Ceed"),
+                   (r"sportage", "Sportage"), (r"sorento", "Sorento"), (r"picanto", "Picanto"), (r"(?<![a-z])rio", "Rio"),
+                   (r"stonic", "Stonic"), (r"niro", "Niro"), (r"carens", "Carens"), (r"carnival", "Carnival"), (r"soul", "Soul"),
+                   (r"optima", "Optima"), (r"venga", "Venga"), (r"stinger", "Stinger"), (r"ev6", "EV6"), (r"ev9", "EV9"),
+                   (r"ev3", "EV3"), (r"magentis", "Magentis")],
+    },
     "Mitsubishi": {
         "host": "mitsubishi.pl",
         "list": r"cennik",
@@ -161,9 +200,16 @@ def fetch(url, name):
     return path if os.path.exists(path) and open(path, "rb").read(5) == b"%PDF-" else None
 
 
+SAVED_ONLY = False  # --saved: the lists read earlier (cdx-*.json, dom-*.txt), the archive not asked again
+
+
 def archive_index(host):
     """Every PDF the archive saved on the maker's domain (www. and without, http and https)."""
     path = os.path.join(CACHE, f"cdx-{host}.json")
+    if SAVED_ONLY and not os.path.exists(path):
+        text = os.path.join(CACHE, f"dom-{host}.txt")
+        return [tuple(line.split()[:2]) for line in open(text, encoding="utf8")
+                if ".pdf" in line.lower() and len(line.split()) >= 2] if os.path.exists(text) else []
     url = (f"https://web.archive.org/cdx/search/cdx?url={host}&matchType=domain&output=json&fl=timestamp,original"
            "&filter=statuscode:200&filter=mimetype:application/pdf&collapse=urlkey&limit=30000")
     for attempt in range(4):
@@ -251,7 +297,10 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--brand", action="append")
     parser.add_argument("--out", default=OUT, help="another file, to run two makers at once; merge after")
+    parser.add_argument("--saved", action="store_true", help="use the archive lists read earlier, do not ask again")
     args = parser.parse_args()
+    global SAVED_ONLY
+    SAVED_ONLY = args.saved
     vocab = vocabulary()
     old = json.load(open(args.out, encoding="utf8"))["rows"] if os.path.exists(args.out) else []
     rows = [r for r in old if args.brand and r["brand"] not in args.brand]

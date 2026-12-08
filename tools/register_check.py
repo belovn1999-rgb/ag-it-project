@@ -216,3 +216,27 @@ def register_first_years(name, rows):
             if low <= first <= high:
                 out[id(row)] = (first, any(with_kw for year, with_kw in found if year == first))
     return out
+
+
+def rdw_first_years(rows, enough=3):
+    """{id(row): year} — the first year the Dutch register (data/rdw-first-years.json, tools/rdw_import.py) has at
+    least `enough` cars of the row's model with its cm³ (± 3), when that year falls inside the row's generation: the
+    size is new to the model there (a size the model had before says nothing about this engine). By cm³ alone."""
+    by_model = collections.defaultdict(lambda: collections.defaultdict(int))
+    for make, model, cm3, year, cars in _load("rdw-first-years.json").get("rows", []):
+        by_model[(make, model)][(cm3, year)] += cars
+    out = {}
+    for row in rows:
+        lines = by_model.get((row["Марка"], row["Модель"]))
+        cm3 = _int(row["Объём, см³"])
+        if not lines or not cm3:
+            continue
+        per_year = collections.Counter()
+        for (their_cm3, year), cars in lines.items():
+            if abs(their_cm3 - cm3) <= 3:
+                per_year[year] += cars
+        years = sorted(y for y, cars in per_year.items() if cars >= enough)
+        gen_from, _gen_to = autocentrum.our_years(str(row["Годы (проверено)"] or row["Годы (источник)"]))
+        if years and gen_from and years[0] >= gen_from - 1:
+            out[id(row)] = years[0]
+    return out
