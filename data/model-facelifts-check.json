@@ -1991,6 +1991,736 @@
    "url": "https://www.automoto.it/news/fiat-idea-2008.html",
    "note": "обновление Model Year 2008 в Европе («In questi giorni la gamma Fiat Idea si rinnova»): новая решётка, логотип, диски. Рестайлинг около 2010 — только для Бразилии, не считается (по поиску, страницу не открывал)",
    "checked": "2026-12-08"
+  },
+  "Fiat|Linea|Linea": {
+   "year": "unclear",
+   "also": [
+    2014
+   ],
+   "by": "Википедия",
+   "source": "de: Fiat Linea — «Im Frühjahr 2012 erhielt der Linea Änderungen an Front und Heck.»",
+   "url": "https://de.wikipedia.org/wiki/Fiat_Linea",
+   "note": "2014: «Zur Modellpflege im Frühjahr 2014 erhielt er den Namen New Linea» — рынок не указан (вероятно Бразилия/Турция). В Германии Linea снят с продажи осенью 2010; en и it тоже называют 2012 без рынка. · не засчитано: рестайлинг вне Европы или продажи в Европе видны только в выдаче поиска",
+   "checked": "2026-12-08",
+   "year_found": 2012
+  },
+  "Fiat|Sedici|Sedici I": {
+   "year": 2009,
+   "by": "пресса",
+   "source": "autohaus.de: Fiat: Modellpflege für den Sedici — «Fiat hat dem Sedici im Modelljahr 2010 eine kleine Modellpflege gegönnt.»",
+   "url": "https://www.autohaus.de/nachrichten/autohandel/fiat-modellpflege-fuer-den-sedici-2754848",
+   "note": "Заметка от 06.08.2009, «neue Front»; модельный год 2010.",
+   "checked": "2026-12-08"
+  },
+  "Dacia|Jogger|Jogger I": {
+   "year": 2025,
+   "by": "Википедия",
+   "source": "en: Dacia Jogger — «In October 2025, the Jogger … received a heavy facelift»",
+   "url": "https://en.wikipedia.org/wiki/Dacia_Jogger",
+   "note": "Показ — октябрь 2025, начало продаж, вероятно, 2026 (в статье не указано). В июне 2022 — только новый логотип и решётка («slight update»), не рестайлинг.",
+   "checked": "2026-12-08"
+  },
+  "Lexus|ES|ES VI": {
+   "year": 2015,
+   "by": "Википедия",
+   "source": "en: Lexus ES — «The facelifted ES was unveiled at the April 2015 Shanghai … Exhibition.»",
+   "url": "https://en.wikipedia.org/wiki/Lexus_ES_(XV60)",
+   "note": "Производство обновлённого ES 350 в Кентукки — с 19.10.2015 (модельный год 2016). ES VI в Европе официально не продавался; рестайлинг общий для рынков.",
+   "checked": "2026-12-08"
+  },
+  "Lexus|GS|GS III": {
+   "year": 2007,
+   "by": "Википедия",
+   "source": "en: Lexus GS — «The GS 460 … replaced the GS 430 in 2007 for the 2008 model year»",
+   "url": "https://en.wikipedia.org/wiki/Lexus_GS",
+   "note": "В том же месте: «the GS lineup received a mid-cycle styling refresh, including a revised front bumper, headlights and grille». Модельный год 2008; дата начала продаж в Европе не указана.",
+   "checked": "2026-12-08"
+  },
+  "Porsche|Boxster|987": {
+   "year": 2009,
+   "by": "пресса",
+   "source": "autobild.de: Facelift Porsche Boxster/Cayman 2009 — «Die neuen Versionen von Boxster und Cayman brummen im Februar 2009 zu den Händlern.»",
+   "url": "https://www.autobild.de/artikel/facelift-porsche-boxster-cayman-2009-_808072.html",
+   "note": "Показ — LA Auto Show, ноябрь 2008; у дилеров — февраль 2009 (987.2).",
+   "checked": "2026-12-08"
+  },
+  "Chevrolet|Nubira|Nubira": {
+   "year": "unclear",
+   "by": "пресса",
+   "source": "auto-motor-und-sport.de: Chevrolet Nubira — страница модели называет поколения «2003 - 2006» и «2005 - 2010», о рестайлинге не пишет",
+   "url": "https://www.auto-motor-und-sport.de/marken-modelle/chevrolet/nubira/",
+   "note": "Независимого (не Википедия) источника о рестайлинге не нашёл. Вне Википедии упоминается только смена облика 2004 (решётка Chevrolet вместо Daewoo) по зеркалам Википедии — не засчитано. В 2007 добавлен дизель 2.0 (ADAC/autoplenum), без смены внешности. Неясно, считается ли Daewoo Nubira 2003 (J200) тем же поколением.",
+   "checked": "2026-12-08"
+  },
+  "Ssangyong|Rexton|Rexton II": {
+   "year": "unclear",
+   "by": "Википедия",
+   "source": "de: SsangYong Rexton — «Im Sommer 2012 wurde der Rexton ein weiteres Mal überarbeitet.»",
+   "url": "https://de.wikipedia.org/wiki/SsangYong_Rexton",
+   "note": "Rexton II — это сам рестайлинг 2006 («Im Sommer 2006 erschien auch in Europa … der modellgepflegte Rexton»). Внутри 2006–2012 рестайлинга в en/de/pl нет; следующий — Rexton W 2012 (если в нашей таблице Rexton W отдельное поколение). Рестайлинга 2010 ни один источник не называет.",
+   "checked": "2026-12-08"
+  },
+  "KGM|Rexton|Rexton II": {
+   "year": "unclear",
+   "by": "Википедия",
+   "source": "de: SsangYong Rexton — «Im Sommer 2012 wurde der Rexton ein weiteres Mal überarbeitet.»",
+   "url": "https://de.wikipedia.org/wiki/SsangYong_Rexton",
+   "note": "То же, что Ssangyong|Rexton|Rexton II: Rexton II = рестайлинг 2006; внутри 2006–2012 рестайлинга нет, следующий — Rexton W 2012; 2010 никто не называет.",
+   "checked": "2026-12-08"
+  },
+  "Mercedes-Benz|EQT|W420": {
+   "year": "unclear",
+   "by": "Википедия",
+   "source": "de: Mercedes-Benz T-Klasse — «Im April 2025 wurde bekannt, dass die Produktion … im zweiten Quartal 2026 eingestellt werden soll.»",
+   "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_T-Klasse",
+   "note": "Ни en, ни de не упоминают рестайлинг EQT; серийный EQT показан в декабре 2022, производство по таблице 05/2023–05/2026. Прямой фразы «рестайлинга не было» нет.",
+   "checked": "2026-12-08"
+  },
+  "Ford|Escape|Escape III": {
+   "year": 2016,
+   "by": "пресса",
+   "source": "torquenews.com: 2017 Ford Escape gets edgier in LA — «The 2017 Ford Escape will make its global debut this week at the 2015 LA Auto Show.»",
+   "url": "https://www.torquenews.com/106/2017-ford-escape-gets-edgier-la",
+   "note": "Там же: «The arrival of the 2017 Escape during the 2016 calendar year», «The most noticeable difference comes up front». Показ — ноябрь 2015, продажи — 2016 (рынок США; европейский близнец — Kuga II).",
+   "checked": "2026-12-08"
+  },
+  "Ford|Tourneo Connect|Tourneo Connect I": {
+   "year": 2009,
+   "by": "производитель",
+   "source": "Ford (пресс-релиз 23.04.2009, архивная копия): Fresh design and new features for new Ford Transit Connect range — «a new trapezoidal shape to the front bumper and grille»",
+   "url": "https://ophelia.sdsu.edu:8443/ford/02-28-2010/about-ford/news-announcements/press-releases/press-releases-detail/pr-fresh-design-and-new-features-for-30244.html",
+   "note": "Релиз Ford of Britain (Brentwood) от 23.04.2009 касается Transit Connect и Tourneo Connect; продажи в Великобритании «this summer» 2009. Страница — копия сайта Ford на сервере университета.",
+   "checked": "2026-12-08"
+  },
+  "Toyota|bZ4X|bZ4X I": {
+   "year": 2025,
+   "by": "Википедия",
+   "source": "en: Toyota bZ4X — «The model received a major refresh in 2025, initially for Europe and North America.»",
+   "url": "https://en.wikipedia.org/wiki/Toyota_bZ4X",
+   "note": "Также: «In May 2025, Toyota announced a mid-cycle refresh». Месяц начала продаж в Европе не указан.",
+   "checked": "2026-12-08"
+  },
+  "Toyota|Land Cruiser|Land Cruiser V": {
+   "year": 2015,
+   "also": [
+    2011
+   ],
+   "by": "Википедия",
+   "source": "en: Toyota Land Cruiser — «In August 2015, Toyota launched an updated, facelifted version of the J200 Land Cruiser»",
+   "url": "https://en.wikipedia.org/wiki/Toyota_Land_Cruiser_(J200)",
+   "note": "Принято, что Land Cruiser V = J200 (2007–2021). 2011: «In December 2011, for the 2013 model year, a partially facelifted version was released» — частичный. 2015 — второй, большой рестайлинг (Япония, «later sold globally»). Европейские даты не указаны.",
+   "checked": "2026-12-08"
+  },
+  "Kia|Niro|Niro II": {
+   "year": "unclear",
+   "by": "Википедия",
+   "source": "en: Kia Niro — «The Niro facelift, unveiled in South Korea on 20 January 2026, introduced a revised front and rear design»",
+   "url": "https://en.wikipedia.org/wiki/Kia_Niro",
+   "note": "Википедия называет только Корею; по поиску в прессе (не открыто, только выдача) европейская версия показана в 2026 и только гибридом, в продаже около лета 2026. · не засчитано: рестайлинг вне Европы или продажи в Европе видны только в выдаче поиска",
+   "checked": "2026-12-08",
+   "year_found": 2026
+  },
+  "Mazda|Mazda 5|Mazda 5 II": {
+   "year": 2013,
+   "by": "Википедия",
+   "source": "de: Mazda5 — «Im Zuge einer Modellpflegemaßnahme wurde der Mazda5 im Februar 2013 innen und außen aufgewertet»",
+   "url": "https://de.wikipedia.org/wiki/Mazda5",
+   "note": "en (Mazda Premacy) описывает только японское обновление 2013 (продажи с января 2013) и снятие Mazda5 с рынка Европы в 2015.",
+   "checked": "2026-12-08"
+  },
+  "Nissan|X-Trail|X-Trail IV": {
+   "year": 2025,
+   "by": "Википедия",
+   "source": "en: Nissan X-Trail — «The facelifted X-Trail was unveiled in Japan on 21 August 2025.»",
+   "url": "https://en.wikipedia.org/wiki/Nissan_X-Trail",
+   "note": "Дата для Европы в Википедии не указана. autoexpress.co.uk (03.03.2026): «Precise timing and specifications are yet to be confirmed for the UK» — в Европе рестайлинг приходит в 2026. Рестайлинг Rogue 2024 (США) — только для США, не засчитан.",
+   "checked": "2026-12-08"
+  },
+  "Jeep|Avenger|Avenger": {
+   "year": 2026,
+   "by": "пресса",
+   "source": "auto-motor-und-sport.de: Jeep Avenger Facelift 2026 (15.05.2026) — «Laut Hersteller kann der neue Modelljahrgang ab sofort bestellt werden»",
+   "url": "https://www.auto-motor-und-sport.de/neuheiten/jeep-avenger-facelift-2026-der-kleinste-jeep-bekommt-ein-grosses-update/",
+   "note": "Википедия (en): «For the 2027 model year, the Avenger received a facelift» — календарного года нет, поэтому взята пресса. Статья от 15.05.2026.",
+   "checked": "2026-12-08"
+  },
+  "Land Rover|Range Rover|Range Rover III": {
+   "year": 2005,
+   "also": [
+    2009
+   ],
+   "by": "пресса",
+   "source": "goauto.com.au (05.08.2005): Range Rover — «Visually the latest Range Rover is identifiable by its revised front bumper, headlight and tail-light treatments»",
+   "url": "https://web1.goauto.com.au/new-models/land-rover/range-rover/2005-08-05/1894.html",
+   "note": "Первый рестайлинг — модельный год 2006 (бампер, фары, решётка, двигатели Jaguar), 2005. Второй, 2009 (модельный год 2010): autoblog.nl, 08.04.2009 — «een nieuwe grille en bumper gekregen, met nieuwe koplampen», в салонах около сентября 2009 — https://www.autoblog.nl/nieuws/land-rover-range-rover-2010-facelift-28356 . Какой из них считать главным — решать; заметнее обычно 2009.",
+   "checked": "2026-12-08"
+  },
+  "Lexus|RZ|RZ I": {
+   "year": 2025,
+   "by": "Википедия",
+   "source": "en: Lexus RZ — «In June 2025, Lexus announced an updated version of the RZ»",
+   "url": "https://en.wikipedia.org/wiki/Lexus_RZ",
+   "note": "Обновление в основном техническое (батарея, моторы, новая F Sport с виртуальной коробкой); изменения внешности в статье не описаны — возможно, это не рестайлинг внешности. Ссылка в статье — европейский пресс-релиз Lexus от 16.06.2025.",
+   "checked": "2026-12-08"
+  },
+  "Fiat|Topolino|Topolino I": {
+   "year": "unclear",
+   "by": "Википедия",
+   "source": "en: Fiat Topolino (2023) — рестайлинг не упоминается; «In 2025 Fiat released the Topolino Vilebrequin Collector's Edition»",
+   "url": "https://en.wikipedia.org/wiki/Fiat_Topolino_(2023)",
+   "note": "Только спецверсия 2025, не рестайлинг. Прямой фразы «рестайлинга не было» нет.",
+   "checked": "2026-12-08"
+  },
+  "Renault|Alaskan|Alaskan I": {
+   "year": "unclear",
+   "by": "Википедия",
+   "source": "fr: Renault Alaskan — «En 2020, Renault a arrêté les ventes d'Alaskan pour le marché français»",
+   "url": "https://fr.wikipedia.org/wiki/Renault_Alaskan",
+   "note": "Ни fr, ни en (статья Nissan Navara) не упоминают рестайлинг Alaskan. Рестайлинг Navara D23 2020 к Alaskan не привязан; Alaskan в Латинской Америке выпускался до 2025.",
+   "checked": "2026-12-08"
+  },
+  "Opel|Rocks-e|Rocks-e I": {
+   "year": 2025,
+   "by": "пресса",
+   "source": "auto-motor-und-sport.de: Opel Rocks 2025: Das E im Namen verschwindet — «Mit der Modellpflege zum Jahr 2025 entfällt das \"E\" im Namen»",
+   "url": "https://www.auto-motor-und-sport.de/neuheiten/opel-rocks-2025-ohne-e-mit-vizor-und-neuem-fokus/",
+   "note": "Wikipedia en/de: no facelift of Rocks-e (only 2023 rename to Rocks Electric). Press: new black Vizor front; article 28.03.2025, «Ein offizieller Marktstart ist für Juni 2025 vorgesehen».",
+   "checked": "2026-12-08"
+  },
+  "Ford|Flex|Flex": {
+   "year": 2011,
+   "by": "Википедия",
+   "source": "en: Ford Flex — «Introduced at the 2011 LA Auto Show, the MY 2013 Flex received a mid-cycle facelift»",
+   "url": "https://en.wikipedia.org/wiki/Ford_Flex",
+   "note": "Presentation Nov 2011 (LA), model year 2013; market-launch date not given. Model sold only in North America and Middle East, never in Europe.",
+   "checked": "2026-12-08"
+  },
+  "Toyota|GT86|GT86": {
+   "year": 2016,
+   "by": "Википедия",
+   "source": "de: Toyota GT86 — «Auf der New York International Auto Show 2016 wurde die eigentliche Modellpflege … vorgestellt»",
+   "url": "https://de.wikipedia.org/wiki/Toyota_GT86",
+   "note": "Presentation NY 2016 for model year 2017; European market date not given. en Wikipedia heading «Facelift (2017)». de also mentions a «kleine Modellpflege» April 2014 (MY2014), not a visual facelift.",
+   "checked": "2026-12-08"
+  },
+  "Toyota|Sequoia|Sequoia II": {
+   "year": 2017,
+   "by": "производитель",
+   "source": "pressroom.toyota.com: 2018 Toyota Sequoia: Big Power, Big Space, Big Capability — «For 2018, Sequoia looks even more alluring with a new front grille and lower bumper»",
+   "url": "https://pressroom.toyota.com/2018-toyota-sequoia-big-power-big-space-big-capability/",
+   "note": "Release dated September 19, 2017, model year 2018 (TRD Sport shown at Chicago 2017). No earlier styling update mentioned. Sequoia never sold in Europe.",
+   "checked": "2026-12-08"
+  },
+  "Hyundai|Elantra|Elantra VII": {
+   "year": 2023,
+   "by": "Википедия",
+   "source": "en: Hyundai Elantra — «The facelifted Avante was revealed in South Korea on 27 February 2023.»",
+   "url": "https://en.wikipedia.org/wiki/Hyundai_Elantra",
+   "note": "Korea reveal Feb 2023; North America 30 Aug 2023. Wikipedia: CN7 «was not widely sold in Europe» (only Turkey, Ukraine); no separate European facelift date.",
+   "checked": "2026-12-08"
+  },
+  "Hyundai|Elantra|Elantra V": {
+   "year": 2013,
+   "by": "Википедия",
+   "source": "en: Hyundai Elantra — «In 2013 for the 2014 model year, the Elantra sedan received significant updates.»",
+   "url": "https://en.wikipedia.org/wiki/Hyundai_Elantra",
+   "note": "Market not named in the sentence (likely US model year 2014); no European date given.",
+   "checked": "2026-12-08"
+  },
+  "Hyundai|Tucson|Tucson I": {
+   "year": "unclear",
+   "by": "Википедия",
+   "source": "en: Hyundai Tucson — «2009 Tucsons saw restyling and trim changes.»",
+   "url": "https://en.wikipedia.org/wiki/Hyundai_Tucson",
+   "note": "Only model year 2009 restyling, market not named (photo caption: 2008–2010 Australian facelift); no European date in en/de/pl Wikipedia. pl: China-only restyling March 2013 (does not count). Press pages (carsales.com.au) blocked (403). If the MY2009 restyling is accepted, calendar year ≈ 2008 — not verified.",
+   "checked": "2026-12-08"
+  },
+  "Mazda|CX-9|CX-9": {
+   "year": 2013,
+   "also": [
+    2010
+   ],
+   "by": "Википедия",
+   "source": "en: Mazda CX-9 — «For the model year of 2013, the CX-9 received a refresh that included a new grille»",
+   "url": "https://en.wikipedia.org/wiki/Mazda_CX-9",
+   "note": "Both years are MODEL years only (calendar launch probably a year earlier, not verified). MY2010: «received a minor facelift» (new front fascia, taillights). MY2013: major refresh (grille, bumper, lights, Kodo). Europe not mentioned in the article.",
+   "checked": "2026-12-08"
+  },
+  "Mazda|MX-30|MX-30": {
+   "year": "unclear",
+   "by": "Википедия",
+   "source": "en: Mazda MX-30 — «The plug-in hybrid variant was presented on 14 January 2023.»",
+   "url": "https://en.wikipedia.org/wiki/Mazda_MX-30",
+   "note": "Neither en nor de Wikipedia mentions a facelift. 2023 = new R-EV (rotary range extender) variant, a powertrain addition, not a visual update. de: MY2022 only new colours and charging. No press checked.",
+   "checked": "2026-12-08"
+  },
+  "Nissan|Altima|Altima V": {
+   "year": 2016,
+   "by": "Википедия",
+   "source": "en: Nissan Altima — «the 2016 model year received a thorough facelift.»",
+   "url": "https://en.wikipedia.org/wiki/Nissan_Altima",
+   "note": "MODEL year 2016 (US); calendar date not given (≈2015, not verified). Teana (China) facelift July 2016. Europe not mentioned — Altima L33 not sold in EU.",
+   "checked": "2026-12-08"
+  },
+  "Nissan|Leaf|Leaf II": {
+   "year": 2022,
+   "by": "производитель",
+   "source": "uk.nissannews.com: Nissan LEAF gets a new glow for 2022 — «The LEAF 2022 lands in Europe in April.»",
+   "url": "https://uk.nissannews.com/en-GB/releases/nissan-leaf-gets-a-new-glow-for-2022-with-sharp-design-and-advanced-tech",
+   "note": "European release dated 23 Feb 2022 (new logo on wheels, grille, rear), orders from 1 March 2022. Wikipedia only gives the US one: «In June 2022, the Leaf received a facelift for the 2023 model year».",
+   "checked": "2026-12-08"
+  },
+  "Nissan|Murano|Murano II": {
+   "year": 2010,
+   "by": "пресса",
+   "source": "topgear.com.ph: Nissan releases refreshed Murano in Europe — «The European market is now enjoying a refreshed version of the second-generation Nissan Murano»",
+   "url": "https://www.topgear.com.ph/news/Nissan-releases-refreshed-Murano-in-Europe",
+   "note": "Article dated Jul 20, 2010; «new, more aggressive front fascia», with first diesel (2.5 dCi). US model year 2011 refresh announced Aug 2010.",
+   "checked": "2026-12-08"
+  },
+  "Jeep|Gladiator|Gladiator": {
+   "year": null,
+   "by": "пресса",
+   "source": "auto-motor-und-sport.de: Jeep Gladiator Facelift 2024 — «Nach Deutschland wird das Facelift … nicht kommen; hier läuft das Modell aus.»",
+   "url": "https://www.auto-motor-und-sport.de/neuheiten/jeep-gladiator-facelift-2024-alle-infos/",
+   "note": "Facelift (new grille) presented Detroit Sept 2023 for US model year 2024 — not offered in Germany/Europe, model phased out there. So no European facelift; if the US one is wanted: 2023.",
+   "checked": "2026-12-08"
+  },
+  "Jeep|Patriot|Patriot": {
+   "year": 2011,
+   "by": "Википедия",
+   "source": "en: Jeep Patriot — «The Patriot received minor interior and exterior upgrades for 2011.»",
+   "url": "https://en.wikipedia.org/wiki/Jeep_Patriot",
+   "note": "MODEL year 2011; de: «Für das Modelljahr 2011 wurde der Patriot überarbeitet.» No calendar date (≈2010, not verified). de also says German sales ended late 2010.",
+   "checked": "2026-12-08"
+  },
+  "Chevrolet|Spark|Spark II": {
+   "year": 2012,
+   "by": "Википедия",
+   "source": "en: Chevrolet Spark — «The first facelift was revealed at the 2012 Paris Motor Show.»",
+   "url": "https://en.wikipedia.org/wiki/Chevrolet_Spark",
+   "note": "Presentation year (Paris 2012); European market date not given. en Wikipedia calls M300 the third generation. Second facelift 2017 (MY2018) only for India/Colombia/developing markets — does not count.",
+   "checked": "2026-12-08"
+  },
+  "Chevrolet|Silverado|Silverado II": {
+   "year": "unclear",
+   "by": "пресса",
+   "source": "no non-Wikipedia source opened that states a facelift year",
+   "url": "",
+   "note": "Searches returned only parts shops and used-car listings (grilles fit 2007–2013 unchanged); no press/maker page found. GMT900 Silverado not sold in Europe.",
+   "checked": "2026-12-08"
+  },
+  "Subaru|BRZ|BRZ I": {
+   "year": 2016,
+   "by": "Википедия",
+   "source": "de: Subaru BRZ — «Auf der New York International Auto Show 2016 wurde die eigentliche Modellpflege … vorgestellt»",
+   "url": "https://de.wikipedia.org/wiki/Subaru_BRZ",
+   "note": "Same joint article as Toyota GT86; presentation NY 2016 for model year 2017; European market date not given. Minor update April 2014 (MY2014).",
+   "checked": "2026-12-08"
+  },
+  "Subaru|Outback|Outback V": {
+   "year": 2018,
+   "by": "Википедия",
+   "source": "de: Subaru Outback — fünfte Generation erhielt «Anfang 2018» ein Facelift",
+   "url": "https://de.wikipedia.org/wiki/Subaru_Outback",
+   "note": "No exact date; en Wikipedia caption «2018 facelift». No separate European date. (US: shown NY 2017 for MY2018 — not read on a page.)",
+   "checked": "2026-12-08"
+  },
+  "Subaru|Impreza|Impreza IV": {
+   "year": 2020,
+   "by": "пресса",
+   "source": "auto-motor-und-sport.de: Subaru Impreza 2020: Facelift und e-Boxer — «Bereits im Herbst 2019 zeigte Subaru auf der Tokyo Motor Show das Facelift»",
+   "url": "https://www.auto-motor-und-sport.de/kompaktklasse/subaru-impreza-e-boxer-facelift-2020/",
+   "note": "Wikipedia (en/de) no facelift statement. Press: presented Tokyo autumn 2019, introduced in Europe together with e-Boxer (available since summer 2020): flatter grille, new bumper. Generation = GT/GK 2016/2017–2023, which Wikipedia calls the FIFTH generation.",
+   "checked": "2026-12-08"
+  },
+  "Toyota|Mirai|Mirai II": {
+   "year": "unclear",
+   "by": "Википедия",
+   "source": "en: Toyota Mirai — «In March 2023, the Mirai received a new infotainment system.»",
+   "url": "https://en.wikipedia.org/wiki/Toyota_Mirai",
+   "note": "en and de Wikipedia mention no facelift for the second generation (only Teammate ADAS 2021, infotainment 2023). No explicit 'no facelift' statement.",
+   "checked": "2026-12-08"
+  },
+  "Subaru|Uncharted|Uncharted I": {
+   "year": "unclear",
+   "by": "Википедия",
+   "source": "en: Subaru Uncharted — no facelift mentioned; «It was released in Europe in October 2025.» (C-HR+ twin)",
+   "url": "https://en.wikipedia.org/wiki/Subaru_Uncharted",
+   "note": "New model (2025/2026); no facelift yet mentioned.",
+   "checked": "2026-12-08"
+  },
+  "Mercedes-Benz|GLC|X540 (электро)": {
+   "year": "unclear",
+   "by": "Википедия",
+   "source": "en: Mercedes-Benz GLC — electric GLC «was unveiled at the 2025 Munich Motor Show»",
+   "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLC",
+   "note": "New model; no facelift mentioned (the 'Facelift 2020' section is the X253 combustion GLC).",
+   "checked": "2026-12-08"
+  },
+  "BMW|i7|i7": {
+   "year": 2026,
+   "by": "Википедия",
+   "source": "en: BMW 7 Series (G70) — «The facelifted version for the G70 7-Series (and i7) was unveiled on 22 April 2026»",
+   "url": "https://en.wikipedia.org/wiki/BMW_7_Series_(G70)",
+   "note": "Presentation date; for model year 2027; market launch date of the facelift not given.",
+   "checked": "2026-12-08"
+  },
+  "Peugeot|408|408 II": {
+   "year": 2026,
+   "by": "Википедия",
+   "source": "en: Peugeot 408 (crossover) — «On 9 January 2026, Peugeot unveiled a facelifted 408»",
+   "url": "https://en.wikipedia.org/wiki/Peugeot_408_(crossover)",
+   "note": "Generation started 2022 (our row covers only part). Presentation date; market launch not given.",
+   "checked": "2026-12-08"
+  },
+  "Toyota|Corolla Cross|Corolla Cross I": {
+   "year": 2025,
+   "by": "Википедия",
+   "source": "en: Toyota Corolla Cross — «The facelifted Corolla Cross debuted in Europe in May 2025»",
+   "url": "https://en.wikipedia.org/wiki/Toyota_Corolla_Cross",
+   "note": "European facelift. Japan got a facelift earlier (18 Oct 2023), Thailand Feb 2024 — not European, not counted.",
+   "checked": "2026-12-08"
+  },
+  "Toyota|Highlander|Highlander II": {
+   "year": 2010,
+   "by": "производитель",
+   "source": "pressroom.toyota.com: Toyota Highlander Crossover Gets Major Revision for 2011 — «gets a sophisticated design update for 2011 featuring a new front fascia»",
+   "url": "https://pressroom.toyota.com/toyota-highlander-crossover-gets-major-revision-for-2011/",
+   "note": "Release dated 23 Sept 2010, model year 2011; on-sale date not given. North American model (no European version) — this is the US-market facelift; decide whether it counts.",
+   "checked": "2026-12-08"
+  },
+  "Toyota|Prius|Prius IV": {
+   "year": 2019,
+   "by": "Википедия",
+   "source": "de: Toyota Prius IV — «Für das Modelljahr 2019 (ab 14. März) erhielt der Prius IV ein Facelift»",
+   "url": "https://de.wikipedia.org/wiki/Toyota_Prius_IV",
+   "note": "Japan release 17 Dec 2018 (en: Toyota Prius (XW50)). Our table split 2016–2020 / 2020–2023 does not match the facelift.",
+   "checked": "2026-12-08"
+  },
+  "Toyota|Sienna|Sienna III": {
+   "year": 2014,
+   "also": [
+    2017
+   ],
+   "by": "производитель",
+   "source": "pressroom.toyota.com: Redesigned 2015 Toyota Sienna Fact Sheet — dated «July 21, 2014»; new grille, LED DRL, restyled taillights",
+   "url": "https://pressroom.toyota.com/redesigned-2015-toyota-sienna-fact-sheet-updates/",
+   "note": "2014 = model year 2015 update (grille, LED DRL, taillights). 2017 = model year 2018: «Exterior styling is updated with a redesigned front fascia», «reaching Toyota dealerships in the fall of 2017» (pressroom.toyota.com/toyota-debut-changes-2018-sienna-yaris-new-york-international-auto-show/). Generation ran to 2020, our table ends 2017. North American model, no European version.",
+   "checked": "2026-12-08"
+  },
+  "Kia|Magentis|Magentis II": {
+   "year": 2009,
+   "by": "Википедия",
+   "source": "de: Kia Magentis — «im Juni 2008 in Korea vorgestellte und ab Januar 2009 auch in Deutschland erhältlich»",
+   "url": "https://de.wikipedia.org/wiki/Kia_Magentis",
+   "note": "Presented June 2008 in Korea (en wiki: New York show 2008, model year 2009); Germany from January 2009. Our row 2009–2010 = facelift period only.",
+   "checked": "2026-12-08"
+  },
+  "Mazda|MX-5|MX-5 III": {
+   "year": 2009,
+   "also": [
+    2012
+   ],
+   "by": "Википедия",
+   "source": "de: Mazda MX-5 NC — «Der äußerlich und technisch leicht überarbeitete NC-FL ab Sommer 2009»",
+   "url": "https://de.wikipedia.org/wiki/Mazda_MX-5_NC",
+   "note": "Facelift presented at Paris show October 2008; Japan sale 9 Dec 2008. Second update: «Im Herbst 2012 wurde der MX-5 erneut überarbeitet» (article list says from spring 2013).",
+   "checked": "2026-12-08"
+  },
+  "Nissan|Skyline|V36": {
+   "year": 2010,
+   "by": "производитель",
+   "source": "global.nissannews.com: Nissan Releases Revised Skyline Sedan and Coupe — «In front are a new grille, bumper and headlamps.», on sale Jan. 6, 2010",
+   "url": "https://global.nissannews.com/en/releases/100106-02-e",
+   "note": "Japanese market (on sale 6 Jan 2010 in Japan); exterior revision is for the Sedan. Skyline not sold in Europe (Infiniti G there).",
+   "checked": "2026-12-08"
+  },
+  "Citroen|Xsara Picasso|Xsara Picasso I": {
+   "year": 2004,
+   "by": "Википедия",
+   "source": "de: Citroën Xsara Picasso — «Im Frühjahr 2004 erfuhr der Xsara Picasso kleine Änderungen im Rahmen einer Modellpflege»",
+   "url": "https://de.wikipedia.org/wiki/Citroën_Xsara_Picasso",
+   "note": "en wiki: «received a facelift in early 2004». A 2007 restyle was for China and South America (Brazil) only — not counted.",
+   "checked": "2026-12-08"
+  },
+  "Chevrolet|Trailblazer|Trailblazer I": {
+   "year": 2006,
+   "by": "пресса",
+   "source": "conceptcarz.com: New SS Model Highlights '06 TrailBlazer Lineup — «New front and rear fascias, grille, headlamps ... for uplevel LT models»",
+   "url": "https://www.conceptcarz.com/vehicle/z10646/view/eras.aspx?eraID=2",
+   "note": "Source gives model year '06 only, no calendar date (MY2006 likely launched 2005 — not confirmed). Change only on LT trims (+ new SS). US model. Our table 2000–2012 seems to mix generations — check.",
+   "checked": "2026-12-08"
+  },
+  "Chevrolet|Impala|Impala III": {
+   "year": "unclear",
+   "by": "пресса",
+   "source": "no opened non-Wikipedia page states a facelift of the 2006–2016 Impala",
+   "url": "",
+   "note": "GM Authority page 403; searches show only the 2014 rename to fleet-only 'Impala Limited', no styling change found.",
+   "checked": "2026-12-08"
+  },
+  "Subaru|Solterra|Solterra I": {
+   "year": 2025,
+   "by": "Википедия",
+   "source": "en: Subaru Solterra — «The facelifted Solterra was unveiled at the April 2025 New York Auto Show»",
+   "url": "https://en.wikipedia.org/wiki/Subaru_Solterra",
+   "note": "Presentation date (model year 2026); European on-sale date not given in en/de Wikipedia (de: Euro NCAP test of facelift autumn 2025).",
+   "checked": "2026-12-08"
+  },
+  "Jaguar|I-Pace|I-Pace": {
+   "year": 2023,
+   "by": "производитель",
+   "source": "media.jlr.com: The award-winning Jaguar I-Pace is now more distinctive — dated «11 January 2023»; «front grille now has a smooth form»",
+   "url": "https://media.jlr.com/archive-jaguar/news/2023/01/award-winning-jaguar-i-pace-now-more-distinctive-and-more-desirable",
+   "note": "Wikipedia unclear (only an image caption '2023 Facelift'). Model year 2024 update: new grille, body-colour bumper finishers. Earlier updates (Dec 2019 software, MY2021 11 kW charging) not visual.",
+   "checked": "2026-12-08"
+  },
+  "Hyundai|NEXO|NEXO I": {
+   "year": "unclear",
+   "by": "Википедия",
+   "source": "en/de: Hyundai Nexo — no facelift of the first generation mentioned",
+   "url": "https://en.wikipedia.org/wiki/Hyundai_Nexo",
+   "note": "Press search found only a 2023 Korean model-year update (new colour), no styling change.",
+   "checked": "2026-12-08"
+  },
+  "Hyundai|NEXO|NEXO II": {
+   "year": "unclear",
+   "by": "Википедия",
+   "source": "de: Hyundai Nexo — «In Europa kam das Modell im Januar 2026 in den Handel» (no facelift mentioned)",
+   "url": "https://de.wikipedia.org/wiki/Hyundai_Nexo",
+   "note": "New generation (revealed 3 April 2025); no facelift yet, but no source says so explicitly.",
+   "checked": "2026-12-08"
+  },
+  "Peugeot|4008|4008 I": {
+   "year": "unclear",
+   "by": "Википедия",
+   "source": "en/fr: Peugeot 4008 — no facelift mentioned",
+   "url": "https://en.wikipedia.org/wiki/Peugeot_4008",
+   "note": "Press search found no 4008 restyle either (only a new 1.8 HDi engine).",
+   "checked": "2026-12-08"
+  },
+  "Renault|Scenic|Scénic V (E-Tech, электро)": {
+   "year": "unclear",
+   "by": "Википедия",
+   "source": "fr: Renault Scénic V — no facelift; «En septembre 2026 Renault annonce une évolution de la gamme» (batteries)",
+   "url": "https://fr.wikipedia.org/wiki/Renault_Scénic_V",
+   "note": "Sold since 5 Jan 2024; Sept 2026 is a battery/range update, cited article says it comes before ('n'attend pas') the restyle.",
+   "checked": "2026-12-08"
+  },
+  "Toyota|Camry|XV70": {
+   "year": 2021,
+   "by": "производитель",
+   "source": "media.toyota.co.uk: 2021 Camry Hybrid upgrades (23 Nov 2020) — «The new 2021 Camry will reach showrooms in early spring next year»",
+   "url": "https://media.toyota.co.uk/toyota-adds-more-to-the-worlds-most-successful-saloon-with-styling-equipment-and-safety-upgrades-announced-for-the-2021-camry-hybrid/",
+   "note": "European facelift presented November 2020 (de wiki: «Eine überarbeitete Version des Camry wurde im November 2020 vorgestellt»); UK showrooms spring 2021. North America unveiled July 2020. Wikipedia gives no European market date.",
+   "checked": "2026-12-08"
+  },
+  "Audi|Q8|SQ8": {
+   "year": 2023,
+   "by": "Википедия",
+   "source": "en: Audi Q8 — «The facelifted Q8 and SQ8 were unveiled on 5 September 2023»",
+   "url": "https://en.wikipedia.org/wiki/Audi_Q8",
+   "note": "de wiki: production of facelift from September 2023; RS Q8 facelift June 2024. Market launch not given.",
+   "checked": "2026-12-08"
+  },
+  "Ford|Edge|Edge I": {
+   "year": 2010,
+   "by": "пресса",
+   "source": "autoguide.com: Chicago 2010: Facelifted 2011 Ford Edge — «Published February 10th, 2010»",
+   "url": "https://www.autoguide.com/auto-news/2010/02/chicago-2010-facelifted-2011-ford-edge-first-to-get-ecoboost-4-cylinder.html",
+   "note": "Presented Chicago show Feb 2010, model year 2011 (new grille, front fascia, hood). North American model; Edge sold in Europe only from 2nd gen.",
+   "checked": "2026-12-08"
+  },
+  "Ford|Ka/Ka+|Ka/Ka+ III": {
+   "year": "unclear",
+   "by": "пресса",
+   "source": "rac.co.uk: Ford KA (2009-2016) used car review — no facelift, only «The trim level range was realigned in 2010.»",
+   "url": "https://www.rac.co.uk/drive/car-reviews/ford/ka/ka-2009-2016/",
+   "note": "Autocar page paywalled (402); no dated facelift found. Our '2008–2016' row is the Fiat-500-based Ka (usually called Ka II) — check naming.",
+   "checked": "2026-12-08"
+  },
+  "Renault|Megane E-TECH|Megane E-TECH I": {
+   "year": 2026,
+   "also": [
+    2025
+   ],
+   "by": "Википедия",
+   "source": "en: Renault Megane E-Tech Electric — «On 22 June 2026, Renault unveiled a facelifted version.»",
+   "url": "https://en.wikipedia.org/wiki/Renault_Megane_E-Tech_Electric",
+   "note": "2026 — презентация 22.06.2026: новая передняя часть и батарея 67 кВт·ч; дата начала продаж в статье не названа. 2025 — в той же статье «In 2025, the Mégane E-Tech received a subtle facelift» (без ссылки на источник, по сути новая версия Esprit Alpine) — малое обновление. Продажи модели — с 02.2022.",
+   "checked": "2026-12-08"
+  },
+  "Toyota|Previa|Previa III": {
+   "year": 2009,
+   "also": [
+    2016
+   ],
+   "by": "пресса",
+   "source": "paultan.org: Toyota Estima receives a facelift in Japan — «Toyota Estima receives a facelift in Japan» (статья от 04.02.2009)",
+   "url": "https://paultan.org/2009/02/04/toyota-estima-receives-a-facelift-in-japan",
+   "note": "Рынок Японии / Азии (Estima/Previa XR50): 2009 — новые фары; 2016 — второй рестайлинг: «the official launch date of the new Estima/Previa is June 6, 2016» (paultan.org, 27.04.2016, https://paultan.org/2016/04/27/2016-toyota-estimaprevia-facelift-gets-leaked-early/). Европейского источника не нашёл — продавался ли XR50 в Европе, не проверено.",
+   "checked": "2026-12-08"
+  },
+  "Kia|Opirus|Opirus I": {
+   "year": 2007,
+   "by": "Википедия",
+   "source": "en: Kia Opirus — «A 2007 facelift, introduced at the 2006 Paris Auto Show»",
+   "url": "https://en.wikipedia.org/wiki/Kia_Opirus",
+   "note": "Показан на Парижском автосалоне 2006 года, рестайлинг 2007 года: новая решётка, капот, фары. Отдельной европейской даты в статье нет.",
+   "checked": "2026-12-08"
+  },
+  "Kia|Soul|Soul III": {
+   "year": 2022,
+   "by": "пресса",
+   "source": "autohaus.de: Facelift für den Kia e-Soul — «Kia überarbeitet den e-Soul zum Modelljahr 2023» (статья 05.08.2022)",
+   "url": "https://www.autohaus.de/nachrichten/autohersteller/facelift-fur-den-kia-e-soul-stromer-mit-etlichen-neuerungen-3210858",
+   "note": "Европа — только e-Soul; заказы «ab sofort» с 05.08.2022, модельный год 2023; лёгкая правка дизайна, логотип перенесён между фарами.",
+   "checked": "2026-12-08"
+  },
+  "Hyundai|Grand Santa Fe|Grand Santa Fe": {
+   "year": 2016,
+   "by": "производитель",
+   "source": "hyundai.news (DE): Hyundai Grand Santa Fe fährt nach Modellpflege sicherer in den Handel — «Hyundai bringt ab sofort seinen überarbeiteten Grand Santa Fe zu den Händlern» (11.07.2016)",
+   "url": "https://www.hyundai.news/de/articles/press-releases/hyundai-grand-santa-fe-faehrt-nach-modellpflege-sicherer-in-den-handel.html",
+   "note": "Википедия неясна: en — «For the 2017 model, both the LWB Santa Fe and Santa Fe Sport has received a facelift» (рынок США), de — только про обычный Santa Fe (конец 2015). Поэтому взят пресс-релиз Hyundai Германии.",
+   "checked": "2026-12-08"
+  },
+  "Mazda|Mazda 6|Mazda 6 IV": {
+   "year": "unclear",
+   "by": "Википедия",
+   "source": "en: Mazda 6e — «introduced in Europe at the Brussels Motor Show on 10 January 2025»",
+   "url": "https://en.wikipedia.org/wiki/Mazda_6e",
+   "note": "Это Mazda 6e (EZ-6). Рестайлинг в статье не упомянут; явной фразы «рестайлинга не было» тоже нет. Продажи в Европе — с середины 2025.",
+   "checked": "2026-12-08"
+  },
+  "Mazda|MPV|MPV III": {
+   "year": 2008,
+   "by": "производитель",
+   "source": "newsroom.mazda.com: Mazda Unveils Freshened MPV in Japan — «the freshened Mazda MPV is available from today» (15.01.2008)",
+   "url": "https://newsroom.mazda.com/en/publicity/release/2008/200801/080115.html",
+   "note": "Рынок Японии; третье поколение запущено в 02.2006. Изменены решётки, бампер, задние фонари, хром.",
+   "checked": "2026-12-08"
+  },
+  "Mazda|RX-8|RX-8 I": {
+   "year": 2008,
+   "by": "пресса",
+   "source": "de.motor1.com: Leichtes Facelift für den Mazda RX-8 — «RX-8-Freunde in Europa müssen sich noch bis zum Herbst 2008 gedulden»",
+   "url": "https://de.motor1.com/news/166500/wankel-verpflichtet-facelift-fur-den-mazda-rx-8/",
+   "note": "Премьера — Детройт, январь 2008 (статья 11.01.2008); в Европе — осень 2008. Новые фары, воздухозаборник, задние фонари.",
+   "checked": "2026-12-08"
+  },
+  "Nissan|Leaf|Leaf I": {
+   "year": 2013,
+   "by": "Википедия",
+   "source": "de: Nissan Leaf — «Mitte 2013 stellte Nissan die zweite Generation vor»",
+   "url": "https://de.wikipedia.org/wiki/Nissan_Leaf",
+   "note": "Сомнительно: обновление 2013 — «mehr als 100 kleine Verbesserungen», «Am Design hat sich nur wenig geändert» (новый салон). 2016 — батарея 30 кВт·ч («Ab Januar 2016 … der 30-kWh-Akku»), внешне без изменений — не рестайлинг. en-статья рестайлинга I поколения не упоминает. Классического визуального рестайлинга, похоже, не было.",
+   "checked": "2026-12-08"
+  },
+  "Nissan|Sentra|Sentra VI": {
+   "year": 2009,
+   "by": "производитель",
+   "source": "usa.nissannews.com: 2010 Nissan Sentra — «All 2010 Sentras receive revised headlights and taillights»",
+   "url": "https://usa.nissannews.com/en-US/releases/2010-nissan-sentra",
+   "note": "Только рынок США (модель в Европе не продавалась): модельный год 2010, на странице даты 12.08.2009 и 22.01.2010. По правилу «только США» решите сами — оставить год или «unclear».",
+   "checked": "2026-12-08"
+  },
+  "Nissan|Titan|Titan I": {
+   "year": 2007,
+   "by": "производитель",
+   "source": "usa.nissannews.com: 2008 Titan Press Kit — «The 2008 Titan also features freshened styling, with a revised front end»",
+   "url": "https://usa.nissannews.com/en-US/releases/2008-titan-press-kit",
+   "note": "Только рынок США (в Европе не продавался): модельный год 2008, в продаже «spring 2007». По правилу «только США» решите сами.",
+   "checked": "2026-12-08"
+  },
+  "Honda|Legend|Legend IV": {
+   "year": 2009,
+   "by": "пресса",
+   "source": "de.motor1.com: Legende frisch gemacht: Facelift für den großen Honda — «Der Marktstart der aufgefrischten Legende erfolgt im Frühjahr 2009»",
+   "url": "https://de.motor1.com/news/165490/legende-frisch-gemacht-facelift-fur-den-grossen-honda/",
+   "note": "Статья 16.09.2008 (показ для Европы — осень 2008); продажи в Германии — весна 2009. Мотор 3.7.",
+   "checked": "2026-12-08"
+  },
+  "Suzuki|Swace|Swace": {
+   "year": 2023,
+   "by": "Википедия",
+   "source": "en: Suzuki Swace — «In February 2023, the Suzuki Swace received power and technology upgrades»",
+   "url": "https://en.wikipedia.org/wiki/Suzuki_Swace",
+   "note": "Обновление вслед за рестайлингом Corolla Touring Sports; про внешние изменения Swace статья не пишет. Модель представлена 09.2020.",
+   "checked": "2026-12-08"
+  },
+  "Mitsubishi|Galant|Galant IX": {
+   "year": 2008,
+   "by": "пресса",
+   "source": "auto.cz: Mitsubishi Galant: facelift pro modelový rok 2009 — «Mitsubishi Galant: facelift pro modelový rok 2009» (статья 11.02.2008)",
+   "url": "https://www.auto.cz/mitsubishi-galant-facelift-pro-modelovy-rok-2009-8467",
+   "note": "Рынок Северной Америки (в статье: «určeného pro severoamerický trh»); показ — Чикаго, февраль 2008, продажи в США — конец февраля 2008. Новая передняя часть и задние фонари. Более ранних рестайлингов не проверял. По правилу «только США» решите сами.",
+   "checked": "2026-12-08"
+  },
+  "Subaru|Tribeca|Tribeca I": {
+   "year": 2007,
+   "by": "пресса",
+   "source": "de.motor1.com: Subaru B9 Tribeca (2005) Historie — «die große Modellpflege für das Modelljahr 2008»",
+   "url": "https://de.motor1.com/news/817245/subaru-b9-tribeca-2005-historie/",
+   "note": "Показ — Нью-Йорк, апрель 2007; модельный год 2008. Новая передняя часть. Продавался и в Европе (в Германии 2006–2009, в Европе продажи до осени 2010); отдельной даты европейского старта рестайлинга нет.",
+   "checked": "2026-12-08"
+  },
+  "Subaru|WRX STI|WRX STI": {
+   "year": 2017,
+   "by": "пресса",
+   "source": "auto-motor-und-sport.de: Subaru WRX STI Modelljahr 2018 — «mit leichten Retuschen an Frontschürze und Kühlergrill versehen» (статья 20.11.2017)",
+   "url": "https://www.auto-motor-und-sport.de/news/subaru-wrx-sti-modelljahr-2018-daten-infos-marktstart-preis/",
+   "note": "Википедия неясна (раздел Facelift пуст, «January 2017 for the North America market»). Показ — Детройт, январь 2017; для Европы модельный год 2018, статья от 20.11.2017; продажи в Европе до конца 2018. Новые LED-фары, 19-дюймовые диски.",
+   "checked": "2026-12-08"
+  },
+  "Ford|GT|GT II": {
+   "year": "unclear",
+   "by": "Википедия",
+   "source": "en: Ford GT — «For the 2020 model year, the Ford GT received an update»",
+   "url": "https://en.wikipedia.org/wiki/Ford_GT",
+   "note": "Обновление 2020 модельного года — в основном техника (мощность 660 л. с.) и спецверсии; слова «facelift» и описания внешних изменений нет.",
+   "checked": "2026-12-08"
+  },
+  "Hyundai|H350|H350 I": {
+   "year": "unclear",
+   "by": "Википедия",
+   "source": "de: Hyundai H350 — «Das Fahrzeug wird seit 2015 auf dem europäischen Markt angeboten.»",
+   "url": "https://de.wikipedia.org/wiki/Hyundai_H350",
+   "note": "Ни en (Hyundai Solati), ни de рестайлинг не упоминают; явной фразы «рестайлинга не было» нет.",
+   "checked": "2026-12-08"
+  },
+  "Honda|NSX|NSX III": {
+   "year": "unclear",
+   "by": "пресса",
+   "source": "evo.co.uk: Honda NSX gets upgraded for 2019 — «the revised NSXs can be identified by body-coloured grille trim instead of chrome» (24.08.2018)",
+   "url": "https://www.evo.co.uk/honda/nsx/21642/honda-nsx-gets-upgraded-for-2019",
+   "note": "Обновление 2019 модельного года (объявлено 08.2018) — только цвет накладки решётки, глянцевые вставки, новый цвет кузова и настройка шасси. Это не полноценный рестайлинг; если считать его рестайлингом — 2018 (в UK с начала 2019, по другим источникам, не открывал).",
+   "checked": "2026-12-08"
+  },
+  "Honda|Odyssey|Odyssey IV": {
+   "year": 2013,
+   "by": "производитель",
+   "source": "PR Newswire (American Honda): 2014 Honda Odyssey Arrives at Dealers July 2 — «cleaner front and rear exterior styling» (25.06.2013)",
+   "url": "https://prnewswire.com/news-releases/2014-honda-odyssey-arrives-at-dealers-july-2-delivering-more-value-to-customers-with-refreshed-styling-enhanced-safety-and-additional-standard-features-212882091.html",
+   "note": "Только рынок США: модельный год 2014, у дилеров с 02.07.2013 (показ — Нью-Йорк, март 2013, по поиску). По правилу «только США» решите сами.",
+   "checked": "2026-12-08"
+  },
+  "Dacia|Logan|Logan III": {
+   "year": 2025,
+   "by": "пресса",
+   "source": "auto-motor-und-sport.de: Dacia Logan Facelift — «Veröffentlicht am 09.10.2025»",
+   "url": "https://www.auto-motor-und-sport.de/neuheiten/dacia-logan-facelift-sieh-an-was-aus-dem-logan-geworden-ist/",
+   "note": "Представлен в октябре 2025: новая решётка и фары, подпись «перевёрнутая T». Седан продаётся в Восточной и Юго-Восточной Европе; заказы в Румынии — с 19.12.2025 (по поиску, страницу не открывал).",
+   "checked": "2026-12-08"
+  },
+  "Lexus|ES|ES V": {
+   "year": 2009,
+   "by": "производитель",
+   "source": "pressroom.lexus.com: 2010 Lexus ES 350 Debuts New Styling, Luxury Features and Electronics (30.09.2009) — «Revised headlamps, a new grille, new grille surround»",
+   "url": "https://pressroom.lexus.com/2010-lexus-es-350-debuts-new-styling-luxury-features-and-electronics/",
+   "note": "Рынок США, модельный год 2010. ES V в ЕС официально не продавался (не проверено). По правилу «только США» решите сами.",
+   "checked": "2026-12-08"
   }
  }
 }
