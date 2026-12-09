@@ -187,6 +187,13 @@ EU_NAMES = {("Hyundai", "Avante"): ["Elantra"], ("Hyundai", "Grand Starex"): ["H
             ("Renault Korea", "SM6"): ["Talisman"], ("Renault Korea", "QM3"): ["Captur"], ("Renault Korea", "Scenic E-Tech"): ["Scenic"],
             ("Chevrolet Korea", "Trax Crossover"): ["Trax"],
             # Renault Korea sold in Europe under Renault names: SM3 L38 = Fluence (with Fluence Z.E.), SM5 L43 = Latitude.
+            # Older generations added 09.12 under their export names: Forte = Cerato, Lotze = Magentis, Pride = Rio,
+            # Verna = Accent, Click = Getz, Gentra = Aveo, Tosca = Epica, Winstorm = Captiva, Super Rexton = Rexton.
+            ("Kia", "Forte"): ["Forte", "Cerato"], ("Kia", "Lotze"): ["Magentis"], ("Kia", "Pride"): ["Rio", "Pride"],
+            ("Hyundai", "Verna"): ["Accent"], ("Hyundai", "Click"): ["Getz"], ("Chevrolet Korea", "Gentra"): ["Aveo"],
+            ("Chevrolet Korea", "Tosca"): ["Epica"], ("Chevrolet Korea", "Winstorm"): ["Captiva"],
+            ("Chevrolet Korea", "Winstorm MAXX"): ["Captiva"], ("Chevrolet Korea", "Matiz"): ["Matiz", "Spark"],
+            ("KG Mobility", "Super Rexton"): ["Rexton"], ("KG Mobility", "Actyon Sports"): ["Actyon Sports", "Actyon"],
             ("Renault Korea", "SM3"): ["Fluence"], ("Renault Korea", "SM5"): ["Latitude"], ("Renault Korea", "Zoe"): ["ZOE"]}
 EU_BRAND = {"KG Mobility": ["KGM", "Ssangyong"], "Renault Korea": ["Renault"], "Chevrolet Korea": ["Chevrolet"]}
 EU_FUEL = {"petrol": {"p", "e85"}, "diesel": {"d"}, "hev": {"p_h", "d_h"}, "phev": {"phev", "dphev"}, "ev": {"ev"}, "lpg": {"lpg"}}

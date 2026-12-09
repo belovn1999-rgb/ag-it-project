@@ -231,10 +231,28 @@
   Европы (год или строка поколения, начатая в этот год, ± 1 год) или страница ultimatespecs, начатая в этот год; годы
   мотора — тот же мотор в EPA или реестрах ЕС начинается в пределах года; места — справочник Европы, «N인승» реестра
   Кореи, места в прайс-листе; комплектации — линии прайс-листа производителя (корейское или латинское название).
-- **Готово (Hyundai SUV, Kia — легковые и SUV)**: добавлены поколения Santa Fe CM, Kia Forte TD, Opirus GH, Lotze MG,
-  Pride JB, Morning SA, Soul AM, Sportage KM, Sorento XM, Carnival VQ, Carens UN — 164 поколения, 567 версий мотора.
-  Подтверждено вторым источником (Hyundai SUV / Kia): фазы 43 из 89 / 72 из 214, годы мотора 52 / 91, места 37 / 102,
-  комплектации 25 / 36 версий. Легковые Hyundai, Genesis и KGM, Renault Korea и Chevrolet Korea — собираются.
+- **Готово, все 6 групп (09.12)**: 132 модели, 186 поколений, 643 версии мотора (было 116 / 153 / 487). Добавлены
+  поколения, продававшиеся в Корее с 2010 года: Hyundai Grandeur TG, Sonata NF, Avante HD, i30 FD, Verna MC, Click,
+  Genesis BH, Genesis Coupe, Santa Fe CM; Kia Forte TD, Opirus, Lotze, Pride JB, Morning SA, Soul AM, Sportage KM,
+  Sorento XM, Carnival VQ, Carens UN; SsangYong Rodius, Super Rexton, Actyon, Actyon Sports, Kyron; Renault Samsung SM3 N17,
+  SM5 EX1, SM7 EX2; GM Daewoo Matiz, Gentra, Tosca, Veritas, Winstorm, Winstorm MAXX, Corvette C6. Экспортные имена для
+  сверки с Европой: Forte = Cerato, Lotze = Magentis, Pride = Rio, Verna = Accent, Click = Getz, Gentra = Aveo,
+  Tosca = Epica, Winstorm = Captiva, Super Rexton = Rexton.
+- **Статус Кореи 09.12, все поля** (% версий мотора с двумя источниками; `data/model-engines-kr.csv`):
+
+| Марка | Версий | мотор | мощность | коробка | привод | фазы | годы мотора | места | комплектации |
+|---|---|---|---|---|---|---|---|---|---|
+| Hyundai | 212 | 78 | 49 | 60 | 60 | 40 | 50 | 46 | 11 |
+| Kia | 214 | 75 | 44 | 53 | 60 | 36 | 47 | 55 | 17 |
+| Genesis | 36 | 86 | 75 | 69 | 81 | 47 | 53 | 33 | 33 |
+| KG Mobility | 60 | 77 | 52 | 55 | 55 | 27 | 45 | 57 | 7 |
+| Renault Korea | 52 | 77 | 58 | 48 | 52 | 46 | 44 | 60 | 4 |
+| Chevrolet Korea | 69 | 72 | 33 | 54 | 58 | 1 | 55 | 58 | 6 |
+| все | 643 | 77 | 48 | 56 | 60 | 34 | 49 | 52 | 13 |
+
+  Цель (≥ 90 % по каждому полю) не достигнута. Мотор чуть ниже прежних 80 %: добавлено 156 версий старых поколений
+  2005–2013, у которых вторых голосов меньше. Комплектации подтверждает только текущий прайс-лист — нужны архивные
+  листы (VIN Check, по «да» владельца).
 
 ## 6в. Корея — импорт корейского рынка (09.12, волна 1)
 

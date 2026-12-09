@@ -1,5 +1,5 @@
 {
- "source": "Wikipedia; second pass (phases, engine years, bodies, seats, trims) 2026-12-09; second pass (phases, engine years, bodies, seats, trims) 2026-12-09; second pass (phases, engine years, bodies, seats, trims) 2026-12-09",
+ "source": "Wikipedia; second pass (phases, engine years, bodies, seats, trims) 2026-12-09; second pass (phases, engine years, bodies, seats, trims) 2026-12-09; second pass (phases, engine years, bodies, seats, trims) 2026-12-09; second pass (phases, engine years, bodies, seats, trims) 2026-12-09",
  "rows": [
   {
    "brand": "Hyundai",
@@ -24453,7 +24453,13 @@
      "kw": null,
      "gearbox": "CVT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2012-08",
+     "to": "2019-09",
+     "phases": [
+      "рестайлинг",
+      "2-й рестайлинг"
+     ]
     },
     {
      "fuel": "diesel",
@@ -24463,7 +24469,12 @@
      "kw": null,
      "gearbox": "6DCT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2016-01",
+     "to": "2018",
+     "phases": [
+      "2-й рестайлинг"
+     ]
     },
     {
      "fuel": "electric",
@@ -24473,7 +24484,48 @@
      "kw": 70,
      "gearbox": "1-speed reduction",
      "drive": null,
-     "market": "global"
+     "market": "global",
+     "from": "2011-03",
+     "to": "2020-12",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг",
+      "2-й рестайлинг"
+     ]
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1598,
+     "name": "H4M 1.6",
+     "ps": 112,
+     "kw": null,
+     "gearbox": "5MT / CVT",
+     "drive": "FWD",
+     "market": "KR",
+     "from": "2009-07",
+     "to": "2012-08",
+     "phases": [
+      "до рестайлинга"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM3",
+     "added": true
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1998,
+     "name": "M4RK 2.0",
+     "ps": 141,
+     "kw": null,
+     "gearbox": "CVT",
+     "drive": "FWD",
+     "market": "KR",
+     "from": "2010-10",
+     "to": "2012-08",
+     "phases": [
+      "до рестайлинга"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM3",
+     "added": true
     }
    ],
    "sources": [
@@ -24481,7 +24533,94 @@
     "https://en.wikipedia.org/wiki/Renault_Samsung_SM3",
     "https://en.wikipedia.org/wiki/Renault_Fluence_Z.E."
    ],
-   "notes": "Sold under the Renault Samsung Motors brand (르노삼성) until 2022; company renamed Renault Korea Motors 2022 and Renault Korea 2024. Engines listed = SM3 Neo (Apr 2014–Dec 2019, sold 2015+). Diesel 1.5 added Jan 2016, dropped 2018; 1.6 gasoline ended Sep 2019. Pre-2014 L38 engines (H4M 1.6 112ps 5MT/CVT, M4RK 2.0 141ps CVT – 2.0 dropped in Korea Aug 2012) not listed. Z.E.: Busan-built from 2013, ended Dec 2020; 70 kW from Fluence Z.E. infobox (global); battery 22 kWh, 36 kWh from 2018 MY (Korea); drive not stated (FWD per SM3 infobox). Name in Korea: 르노삼성 SM3 / SM3 네오."
+   "notes": "Sold under the Renault Samsung Motors brand (르노삼성) until 2022; company renamed Renault Korea Motors 2022 and Renault Korea 2024. Engines listed = SM3 Neo (Apr 2014–Dec 2019, sold 2015+). Diesel 1.5 added Jan 2016, dropped 2018; 1.6 gasoline ended Sep 2019. Pre-2014 L38 engines (H4M 1.6 112ps 5MT/CVT, M4RK 2.0 141ps CVT – 2.0 dropped in Korea Aug 2012) not listed. Z.E.: Busan-built from 2013, ended Dec 2020; 70 kW from Fluence Z.E. infobox (global); battery 22 kWh, 36 kWh from 2018 MY (Korea); drive not stated (FWD per SM3 infobox). Name in Korea: 르노삼성 SM3 / SM3 네오. | Sold under the Renault Samsung Motors brand (르노삼성) until 2022; company renamed Renault Korea Motors 2022 and Renault Korea 2024. Engines listed = SM3 Neo (Apr 2014–Dec 2019, sold 2015+). Diesel 1.5 added Jan 2016, dropped 2018; 1.6 gasoline ended Sep 2019. Pre-2014 L38 engines (H4M 1.6 112ps 5MT/CVT, M4RK 2.0 141ps CVT – 2.0 dropped in Korea Aug 2012) not listed. Z.E.: Busan-built from 2013, ended Dec 2020; 70 kW from Fluence Z.E. infobox (global); battery 22 kWh, 36 kWh from 2018 MY (Korea); drive not stated (FWD per SM3 infobox). Name in Korea: 르노삼성 SM3 / SM3 네오. | ko: 5MT снята с рестайлингом 08.2012 (дальше только CVT). ДВС сняты с производства 09.2019, продажи до 12.2019; Z.E. — до 12.2020.",
+   "start": "2009-07",
+   "end": "2020-12",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "뉴 SM3 (전기형)",
+     "from": "2009-07",
+     "to": "2012-08",
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM3"
+    },
+    {
+     "name": "рестайлинг",
+     "native": "뉴 SM3 (후기형, 페이스리프트)",
+     "from": "2012-08",
+     "to": "2014-04",
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM3"
+    },
+    {
+     "name": "2-й рестайлинг",
+     "native": "SM3 네오",
+     "from": "2014-04",
+     "to": "2019-12",
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM3"
+    }
+   ],
+   "model_years": [
+    {
+     "year": 2011,
+     "from": "2010-05",
+     "changes": "боковые подушки 1-го ряда во всех комплектациях",
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM3"
+    },
+    {
+     "year": 2012,
+     "from": "2011-10",
+     "changes": "автоматическая блокировка дверей при отходе (워크 어웨이 클로징)",
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM3"
+    },
+    {
+     "year": 2014,
+     "from": "2013-06",
+     "changes": "новая комплектация XE, тройной поворотник во всех комплектациях",
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM3"
+    },
+    {
+     "year": 2016,
+     "from": "2015-04",
+     "changes": "добавлено и расширено оснащение",
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM3"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "sedan",
+     "doors": 4,
+     "seats": [
+      5
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM3"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "보스 스페셜 에디션",
+     "phase": "до рестайлинга",
+     "from": "2012-03",
+     "to": null,
+     "engines": [],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM3"
+    },
+    {
+     "name": "XE",
+     "phase": "рестайлинг",
+     "from": "2013-06",
+     "to": null,
+     "engines": [],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM3"
+    },
+    {
+     "name": "R4U(Red for You) 에디션",
+     "phase": "2-й рестайлинг",
+     "from": "2014-11",
+     "to": null,
+     "engines": [],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM3"
+    }
+   ]
   },
   {
    "brand": "Renault Korea",
@@ -24515,7 +24654,14 @@
      "kw": null,
      "gearbox": "CVT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2010-01",
+     "to": "2019-12",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг",
+      "2-й рестайлинг"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -24525,7 +24671,13 @@
      "kw": null,
      "gearbox": "6DCT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2013-05",
+     "to": "2016-04",
+     "phases": [
+      "рестайлинг",
+      "2-й рестайлинг"
+     ]
     },
     {
      "fuel": "diesel",
@@ -24535,7 +24687,13 @@
      "kw": null,
      "gearbox": "6DCT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2014-07",
+     "to": "2015",
+     "phases": [
+      "рестайлинг",
+      "2-й рестайлинг"
+     ]
     },
     {
      "fuel": "lpg",
@@ -24545,14 +24703,149 @@
      "kw": null,
      "gearbox": "CVT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "to": "2019",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг",
+      "2-й рестайлинг"
+     ]
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2495,
+     "name": "2ZV V6 2.5",
+     "ps": 178,
+     "kw": null,
+     "gearbox": "6AT",
+     "drive": "FWD",
+     "market": "KR",
+     "from": "2010-12",
+     "to": "2012-11",
+     "phases": [
+      "до рестайлинга"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM5",
+     "added": true
     }
    ],
    "sources": [
     "https://ko.wikipedia.org/wiki/르노삼성_SM5",
     "https://en.wikipedia.org/wiki/Renault_Samsung_SM5"
    ],
-   "notes": "Sold under the Renault Samsung Motors brand (르노삼성) until 2022; company renamed Renault Korea Motors 2022 and Renault Korea 2024. Engines = SM5 Platinum/Nova table (Nova Jan 2015–Dec 2019). From Apr 2016 only 2.0 M4RK gasoline (PE Plus, later 'Classic'); TCe and diesel moved to SM6; LPG also moved to SM6/SM7. Diesel trims D/D Premium ended 2015. Earlier V6 2.5 2ZV 178ps (pre-2012) not listed. English article names engines MR16DDT / MR20DD / K9K."
+   "notes": "Sold under the Renault Samsung Motors brand (르노삼성) until 2022; company renamed Renault Korea Motors 2022 and Renault Korea 2024. Engines = SM5 Platinum/Nova table (Nova Jan 2015–Dec 2019). From Apr 2016 only 2.0 M4RK gasoline (PE Plus, later 'Classic'); TCe and diesel moved to SM6; LPG also moved to SM6/SM7. Diesel trims D/D Premium ended 2015. Earlier V6 2.5 2ZV 178ps (pre-2012) not listed. English article names engines MR16DDT / MR20DD / K9K. | Sold under the Renault Samsung Motors brand (르노삼성) until 2022; company renamed Renault Korea Motors 2022 and Renault Korea 2024. Engines = SM5 Platinum/Nova table (Nova Jan 2015–Dec 2019). From Apr 2016 only 2.0 M4RK gasoline (PE Plus, later 'Classic'); TCe and diesel moved to SM6; LPG also moved to SM6/SM7. Diesel trims D/D Premium ended 2015. Earlier V6 2.5 2ZV 178ps (pre-2012) not listed. English article names engines MR16DDT / MR20DD / K9K. | ko: производство закончено 30.08.2019, остатки продавались до 31.12.2019. LPG M4RN позже перенесён в SM6 и SM7 (дата не указана).",
+   "start": "2010-01",
+   "end": "2019-12",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "뉴 SM5",
+     "from": "2010-01",
+     "to": "2012-11",
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM5"
+    },
+    {
+     "name": "рестайлинг",
+     "native": "뉴 SM5 플래티넘 (페이스리프트)",
+     "from": "2012-11",
+     "to": "2015-01",
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM5"
+    },
+    {
+     "name": "2-й рестайлинг",
+     "native": "SM5 노바 (페이스 리프트)",
+     "from": "2015-01",
+     "to": "2019-12",
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM5"
+    }
+   ],
+   "model_years": [
+    {
+     "year": 2011,
+     "from": "2010-09",
+     "changes": "боковые и шторковые подушки 1-го ряда, чёрные фары во всех комплектациях",
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM5"
+    },
+    {
+     "year": 2012,
+     "from": "2011-09",
+     "changes": "вернулась комплектация XE; с 01.2012 — новый CVT (뉴 엑스트로닉), лучше расход",
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM5"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "sedan",
+     "doors": 4,
+     "seats": [
+      5
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM5"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "XE",
+     "phase": "до рестайлинга",
+     "from": "2010-01",
+     "to": "2011-03",
+     "engines": [],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM5",
+     "note": "снята 03.2011, возвращена с 2012 MY (09.2011)"
+    },
+    {
+     "name": "SE 블랙",
+     "phase": "до рестайлинга",
+     "from": "2011-03",
+     "to": null,
+     "engines": [],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM5"
+    },
+    {
+     "name": "LE 익스클루시브",
+     "phase": "до рестайлинга",
+     "from": "2011-03",
+     "to": null,
+     "engines": [],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM5"
+    },
+    {
+     "name": "보스 스페셜 에디션",
+     "phase": "до рестайлинга",
+     "from": "2012-06",
+     "to": null,
+     "engines": [],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM5"
+    },
+    {
+     "name": "TCE (XE)",
+     "phase": "рестайлинг",
+     "from": "2013-05",
+     "to": "2016-04",
+     "engines": [
+      "M5M 1.6 TCe (MR190DDT)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM5"
+    },
+    {
+     "name": "PE 플러스 (이후 클래식)",
+     "phase": "2-й рестайлинг",
+     "from": "2016-04",
+     "to": "2019-12",
+     "engines": [
+      "M4RK 2.0"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM5"
+    },
+    {
+     "name": "SM5 아듀",
+     "phase": "2-й рестайлинг",
+     "from": "2019-06",
+     "to": "2019-12",
+     "engines": [],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM5"
+    }
+   ]
   },
   {
    "brand": "Renault Korea",
@@ -24581,7 +24874,12 @@
      "kw": null,
      "gearbox": "6DCT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2016-08",
+     "to": "2019",
+     "phases": [
+      "до рестайлинга"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -24591,7 +24889,12 @@
      "kw": null,
      "gearbox": "7DCT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2016-03",
+     "to": "2020-07",
+     "phases": [
+      "до рестайлинга"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -24601,7 +24904,12 @@
      "kw": null,
      "gearbox": "CVT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2018",
+     "to": "2020-07",
+     "phases": [
+      "до рестайлинга"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -24611,7 +24919,12 @@
      "kw": null,
      "gearbox": "7DCT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2016-03",
+     "to": "2020-07",
+     "phases": [
+      "до рестайлинга"
+     ]
     },
     {
      "fuel": "lpg",
@@ -24621,7 +24934,13 @@
      "kw": null,
      "gearbox": "CVT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2017",
+     "to": "2025-03",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -24631,7 +24950,12 @@
      "kw": null,
      "gearbox": "7DCT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2020-07",
+     "to": "2025-03",
+     "phases": [
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -24641,14 +24965,89 @@
      "kw": null,
      "gearbox": "7DCT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2020-07",
+     "to": "2025-03",
+     "phases": [
+      "рестайлинг"
+     ]
     }
    ],
    "sources": [
     "https://ko.wikipedia.org/wiki/르노_SM6",
     "https://en.wikipedia.org/wiki/Renault_Talisman"
    ],
-   "notes": "Sold under the Renault Samsung Motors brand (르노삼성) until 2022; company renamed Renault Korea Motors 2022 and Renault Korea 2024. Korean version of Renault Talisman (sedan only). Pre-facelift (2016–Jul 2020): 1.5 dCi (from Aug 2016, ended 2019), 1.6 TCe, 2.0 M4RK (Prime trim, 2018), 2.0 GDe, 2.0 LPe (general sale from Apr 2019). The New SM6 (Jul 2020–2025): 1.3 TCe 160ps, 1.8 TCe 220ps, 2.0 LPe; Korean article gives no cc/engine code for 1.3/1.8 (English Talisman table: TCe 160 1,330 cc, TCe 225 1,798 cc – global). 2018 = minor update (English article). Production ended Mar 2025, removed from sale Nov 2025."
+   "notes": "Sold under the Renault Samsung Motors brand (르노삼성) until 2022; company renamed Renault Korea Motors 2022 and Renault Korea 2024. Korean version of Renault Talisman (sedan only). Pre-facelift (2016–Jul 2020): 1.5 dCi (from Aug 2016, ended 2019), 1.6 TCe, 2.0 M4RK (Prime trim, 2018), 2.0 GDe, 2.0 LPe (general sale from Apr 2019). The New SM6 (Jul 2020–2025): 1.3 TCe 160ps, 1.8 TCe 220ps, 2.0 LPe; Korean article gives no cc/engine code for 1.3/1.8 (English Talisman table: TCe 160 1,330 cc, TCe 225 1,798 cc – global). 2018 = minor update (English article). Production ended Mar 2025, removed from sale Nov 2025. | Sold under the Renault Samsung Motors brand (르노삼성) until 2022; company renamed Renault Korea Motors 2022 and Renault Korea 2024. Korean version of Renault Talisman (sedan only). Pre-facelift (2016–Jul 2020): 1.5 dCi (from Aug 2016, ended 2019), 1.6 TCe, 2.0 M4RK (Prime trim, 2018), 2.0 GDe, 2.0 LPe (general sale from Apr 2019). The New SM6 (Jul 2020–2025): 1.3 TCe 160ps, 1.8 TCe 220ps, 2.0 LPe; Korean article gives no cc/engine code for 1.3/1.8 (English Talisman table: TCe 160 1,330 cc, TCe 225 1,798 cc – global). 2018 = minor update (English article). Production ended Mar 2025, removed from sale Nov 2025. | ko: производство полностью остановлено 13.03.2025, удалён с сайта 30.11.2025. LPG-такси у 더 뉴 SM6 не выпускалось (заявление Renault Korea).",
+   "start": "2016-03",
+   "end": "2025-11",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "SM6",
+     "from": "2016-03",
+     "to": "2020-07",
+     "source": "https://ko.wikipedia.org/wiki/르노_SM6"
+    },
+    {
+     "name": "рестайлинг",
+     "native": "더 뉴 SM6",
+     "from": "2020-07",
+     "to": "2025-11",
+     "source": "https://ko.wikipedia.org/wiki/르노_SM6"
+    }
+   ],
+   "model_years": [
+    {
+     "year": 2017,
+     "from": null,
+     "changes": "цвет Amethyst Black",
+     "source": "https://ko.wikipedia.org/wiki/르노_SM6"
+    },
+    {
+     "year": 2018,
+     "from": null,
+     "changes": "цвет Broad Red, комплектация 프라임 с 2.0 MPI (M4RK)",
+     "source": "https://ko.wikipedia.org/wiki/르노_SM6"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "sedan",
+     "doors": 4,
+     "seats": [
+      5
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노_SM6"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "프라임",
+     "phase": "до рестайлинга",
+     "from": "2018",
+     "to": "2020-07",
+     "engines": [
+      "M4RK 2.0"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노_SM6"
+    },
+    {
+     "name": "PE",
+     "phase": "до рестайлинга",
+     "from": "2016-03",
+     "to": "2020-07",
+     "engines": [],
+     "source": "https://ko.wikipedia.org/wiki/르노_SM6"
+    },
+    {
+     "name": "SE Plus",
+     "phase": "рестайлинг",
+     "from": "2020-07",
+     "to": null,
+     "engines": [],
+     "source": "https://ko.wikipedia.org/wiki/르노_SM6"
+    }
+   ]
   },
   {
    "brand": "Renault Korea",
@@ -24681,7 +25080,12 @@
      "kw": null,
      "gearbox": "CVT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2015-08",
+     "to": "2019-12",
+     "phases": [
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -24691,7 +25095,13 @@
      "kw": null,
      "gearbox": "6AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2011-08",
+     "to": "2019-12",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -24701,14 +25111,280 @@
      "kw": null,
      "gearbox": "6AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2011-08",
+     "to": "2019-12",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     }
    ],
    "sources": [
     "https://ko.wikipedia.org/wiki/르노삼성_SM7",
     "https://en.wikipedia.org/wiki/Renault_Samsung_SM7"
    ],
-   "notes": "Sold under the Renault Samsung Motors brand (르노삼성) until 2022; company renamed Renault Korea Motors 2022 and Renault Korea 2024. SM7 Nova facelift Sep 2014–Dec 2019. LPe (LPG) from Aug 2015 for disabled/rental, taxi/rental 2016, general sale from Mar 2019."
+   "notes": "Sold under the Renault Samsung Motors brand (르노삼성) until 2022; company renamed Renault Korea Motors 2022 and Renault Korea 2024. SM7 Nova facelift Sep 2014–Dec 2019. LPe (LPG) from Aug 2015 for disabled/rental, taxi/rental 2016, general sale from Mar 2019. | Sold under the Renault Samsung Motors brand (르노삼성) until 2022; company renamed Renault Korea Motors 2022 and Renault Korea 2024. SM7 Nova facelift Sep 2014–Dec 2019. LPe (LPG) from Aug 2015 for disabled/rental, taxi/rental 2016, general sale from Mar 2019. | ko: производство остановлено 10.09.2019, продажи до 12.2019. 2ZV в ko-таблице — 190 л.с. (у SM5 L43 тот же 2ZV указан 178 л.с.).",
+   "start": "2011-08",
+   "end": "2019-12",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "올 뉴 SM7",
+     "from": "2011-08",
+     "to": "2014-09",
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM7"
+    },
+    {
+     "name": "рестайлинг",
+     "native": "뉴 SM7 노바",
+     "from": "2014-09",
+     "to": "2019-12",
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM7"
+    }
+   ],
+   "model_years": [
+    {
+     "year": 2013,
+     "from": "2012-11",
+     "changes": "датчик давления в шинах стандартно, выбор окантовки фар, новая аудиосистема",
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM7"
+    },
+    {
+     "year": 2017,
+     "from": "2016-07",
+     "changes": "упрощена линейка, Smart Connect и отделка piano black стандартно, 2 вида 18-дюймовых дисков; LPG-такси",
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM7"
+    }
+   ],
+   "special_versions": [
+    {
+     "kind": "disabled",
+     "name": "LPe (장애인용)",
+     "engine": "M4RN 2.0",
+     "from": "2015-08",
+     "to": null,
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM7"
+    },
+    {
+     "kind": "rent",
+     "name": "LPe (렌터카)",
+     "engine": "M4RN 2.0",
+     "from": "2015-08",
+     "to": null,
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM7"
+    },
+    {
+     "kind": "taxi",
+     "name": "2.0 LPG 택시",
+     "engine": "M4RN 2.0",
+     "from": "2016-07",
+     "to": null,
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM7"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "sedan",
+     "doors": 4,
+     "seats": [
+      5
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM7"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "SE",
+     "phase": null,
+     "from": null,
+     "to": "2016",
+     "engines": [
+      "2ZV V6 2.5"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM7"
+    },
+    {
+     "name": "LE",
+     "phase": null,
+     "from": null,
+     "to": "2016",
+     "engines": [
+      "2ZV V6 2.5"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM7"
+    },
+    {
+     "name": "LE 아트 컬렉션",
+     "phase": "до рестайлинга",
+     "from": "2013",
+     "to": "2013",
+     "engines": [
+      "2ZV V6 2.5"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM7"
+    },
+    {
+     "name": "LE 아트 컬렉션 Ⅱ",
+     "phase": null,
+     "from": "2014",
+     "to": null,
+     "engines": [
+      "2ZV V6 2.5"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM7"
+    },
+    {
+     "name": "LE 파노라마",
+     "phase": null,
+     "from": "2014",
+     "to": "2014",
+     "engines": [
+      "2ZV V6 2.5"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM7"
+    },
+    {
+     "name": "LE S/S 컬렉션",
+     "phase": null,
+     "from": "2014",
+     "to": null,
+     "engines": [
+      "2ZV V6 2.5"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM7"
+    },
+    {
+     "name": "RE",
+     "phase": null,
+     "from": null,
+     "to": "2016",
+     "engines": [
+      "2ZV V6 2.5"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM7"
+    },
+    {
+     "name": "RE 아트 컬렉션 Ⅱ",
+     "phase": "рестайлинг",
+     "from": "2015",
+     "to": "2015",
+     "engines": [
+      "2ZV V6 2.5"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM7"
+    },
+    {
+     "name": "RE 파노라마",
+     "phase": null,
+     "from": "2014",
+     "to": "2014",
+     "engines": [
+      "2ZV V6 2.5"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM7"
+    },
+    {
+     "name": "RE S/S 컬렉션",
+     "phase": null,
+     "from": "2014",
+     "to": "2014",
+     "engines": [
+      "2ZV V6 2.5"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM7"
+    },
+    {
+     "name": "V6",
+     "phase": "рестайлинг",
+     "from": "2016",
+     "to": null,
+     "engines": [
+      "2ZV V6 2.5"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM7"
+    },
+    {
+     "name": "SE35",
+     "phase": "до рестайлинга",
+     "from": null,
+     "to": "2013",
+     "engines": [
+      "5ZV V6 3.5"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM7"
+    },
+    {
+     "name": "LE35",
+     "phase": null,
+     "from": null,
+     "to": "2016",
+     "engines": [
+      "5ZV V6 3.5"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM7"
+    },
+    {
+     "name": "RE35",
+     "phase": null,
+     "from": null,
+     "to": "2016",
+     "engines": [
+      "5ZV V6 3.5"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM7"
+    },
+    {
+     "name": "RE35 아트 컬렉션 Ⅱ",
+     "phase": "рестайлинг",
+     "from": "2015",
+     "to": "2015",
+     "engines": [
+      "5ZV V6 3.5"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM7"
+    },
+    {
+     "name": "V6 35",
+     "phase": "рестайлинг",
+     "from": "2016",
+     "to": null,
+     "engines": [
+      "5ZV V6 3.5"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM7"
+    },
+    {
+     "name": "LPe",
+     "phase": "рестайлинг",
+     "from": "2015-08",
+     "to": "2016",
+     "engines": [
+      "M4RN 2.0"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM7"
+    },
+    {
+     "name": "장애인용",
+     "phase": "рестайлинг",
+     "from": "2016",
+     "to": null,
+     "engines": [
+      "M4RN 2.0"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM7"
+    },
+    {
+     "name": "택시/렌터카",
+     "phase": "рестайлинг",
+     "from": "2016",
+     "to": null,
+     "engines": [
+      "M4RN 2.0"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM7"
+    }
+   ]
   },
   {
    "brand": "Renault Korea",
@@ -24735,14 +25411,84 @@
      "kw": null,
      "gearbox": "6DCT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2013-11",
+     "to": "2019-11",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     }
    ],
    "sources": [
     "https://ko.wikipedia.org/wiki/르노삼성_QM3",
     "https://en.wikipedia.org/wiki/Renault_Captur"
    ],
-   "notes": "Sold under the Renault Samsung Motors brand (르노삼성) until 2022; company renamed Renault Korea Motors 2022 and Renault Korea 2024. Badge-engineered Renault Captur I imported from Valladolid, Spain (counted as an import car). Facelift 'New QM3' Jul 2017; ended Nov 2019, replaced by Captur II (2020)."
+   "notes": "Sold under the Renault Samsung Motors brand (르노삼성) until 2022; company renamed Renault Korea Motors 2022 and Renault Korea 2024. Badge-engineered Renault Captur I imported from Valladolid, Spain (counted as an import car). Facelift 'New QM3' Jul 2017; ended Nov 2019, replaced by Captur II (2020). | Sold under the Renault Samsung Motors brand (르노삼성) until 2022; company renamed Renault Korea Motors 2022 and Renault Korea 2024. Badge-engineered Renault Captur I imported from Valladolid, Spain (counted as an import car). Facelift 'New QM3' Jul 2017; ended Nov 2019, replaced by Captur II (2020). | ko: первые 1000 машин — по предзаказу 11.2013; ввоз из Испании (импортная машина). Замена — Captur II с 13.05.2020.",
+   "start": "2013-11",
+   "end": "2019-11",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "QM3",
+     "from": "2013-11",
+     "to": "2017-07",
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_QM3"
+    },
+    {
+     "name": "рестайлинг",
+     "native": "뉴 QM3 (페이스리프트)",
+     "from": "2017-07",
+     "to": "2019-11",
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_QM3"
+    }
+   ],
+   "model_years": [
+    {
+     "year": 2015,
+     "from": "2014-12",
+     "changes": "съёмные чехлы из натуральной кожи, цвет Marine Blue, новые наклейки",
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_QM3"
+    },
+    {
+     "year": 2016,
+     "from": "2015-11",
+     "changes": "новая центральная консоль, рычаг наклона спинки, Евро-6",
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_QM3"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "suv",
+     "doors": 5,
+     "seats": [
+      5
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_QM3"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "RE 시그니처",
+     "phase": "до рестайлинга",
+     "from": "2015-03",
+     "to": null,
+     "engines": [
+      "K9K 1.5 dCi"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_QM3"
+    },
+    {
+     "name": "칸느 블루 스페셜 에디션 (500대 한정)",
+     "phase": "до рестайлинга",
+     "from": "2016-07",
+     "to": null,
+     "engines": [
+      "K9K 1.5 dCi"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_QM3"
+    }
+   ]
   },
   {
    "brand": "Renault Korea",
@@ -24772,7 +25518,13 @@
      "kw": null,
      "gearbox": "6AT",
      "drive": "FWD/AWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2011-06",
+     "to": "2015-11",
+     "phases": [
+      "рестайлинг",
+      "2-й рестайлинг"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -24782,14 +25534,405 @@
      "kw": null,
      "gearbox": "CVT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2013-04",
+     "to": "2016-12",
+     "phases": [
+      "рестайлинг",
+      "2-й рестайлинг"
+     ]
+    },
+    {
+     "fuel": "diesel",
+     "cc": 1995,
+     "name": "M9R 2.0 dCi 150",
+     "ps": 150,
+     "kw": null,
+     "gearbox": "6AT",
+     "drive": "FWD/AWD",
+     "market": "KR",
+     "from": "2007-12",
+     "to": "2013-04",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ],
+     "note": "FWD 150 л.с. — в таблице дорестайлинга; 4WD 6AT 150 л.с. до 2014 MY; 4WD 6MT 173 л.с. (스포티) — до 2009",
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_QM5",
+     "added": true
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2488,
+     "name": "2TR 2.5 CVTC",
+     "ps": 171,
+     "kw": null,
+     "gearbox": "CVT",
+     "drive": "FWD",
+     "market": "KR",
+     "from": "2008-07",
+     "to": "2013-04",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ],
+     "note": "код мотора — как в ko-таблице (2TR)",
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_QM5",
+     "added": true
     }
    ],
    "sources": [
     "https://ko.wikipedia.org/wiki/르노삼성_QM5",
     "https://en.wikipedia.org/wiki/Renault_Koleos"
    ],
-   "notes": "Sold under the Renault Samsung Motors brand (르노삼성) until 2022; company renamed Renault Korea Motors 2022 and Renault Korea 2024. Korean version of Renault Koleos I (Busan). Engines = QM5 Neo (Jan 2014–2016); 2.0 dCi diesel (2WD and 4WD) ended Nov 2015 (Euro 6), then gasoline only. Production ended Jul 2016, sold out Dec 2016."
+   "notes": "Sold under the Renault Samsung Motors brand (르노삼성) until 2022; company renamed Renault Korea Motors 2022 and Renault Korea 2024. Korean version of Renault Koleos I (Busan). Engines = QM5 Neo (Jan 2014–2016); 2.0 dCi diesel (2WD and 4WD) ended Nov 2015 (Euro 6), then gasoline only. Production ended Jul 2016, sold out Dec 2016. | Sold under the Renault Samsung Motors brand (르노삼성) until 2022; company renamed Renault Korea Motors 2022 and Renault Korea 2024. Korean version of Renault Koleos I (Busan). Engines = QM5 Neo (Jan 2014–2016); 2.0 dCi diesel (2WD and 4WD) ended Nov 2015 (Euro 6), then gasoline only. Production ended Jul 2016, sold out Dec 2016. | ko: производство закончено 07.2016, остатки продавались до 12.2016 (QM6 с 09.2016).",
+   "start": "2007-12",
+   "end": "2016-12",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "QM5",
+     "from": "2007-12",
+     "to": "2011-06",
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_QM5"
+    },
+    {
+     "name": "рестайлинг",
+     "native": "뉴 QM5 (페이스 리프트)",
+     "from": "2011-06",
+     "to": "2014-01",
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_QM5"
+    },
+    {
+     "name": "2-й рестайлинг",
+     "native": "QM5 네오",
+     "from": "2014-01",
+     "to": "2016-12",
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_QM5"
+    }
+   ],
+   "model_years": [
+    {
+     "year": 2010,
+     "from": "2010-01",
+     "changes": "Bluetooth, аудио с регулировкой громкости по скорости; лучше расход 2.5",
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_QM5"
+    },
+    {
+     "year": 2011,
+     "from": "2010-07",
+     "changes": "лучше расход 2.0 dCi, хромированная решётка, круиз-контроль с ограничителем стандартно; Bose Special Edition",
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_QM5"
+    },
+    {
+     "year": 2013,
+     "from": "2012-07",
+     "changes": "скид-накладки стандартно, боковые и шторковые подушки с LE, электросиденье пассажира на RE",
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_QM5"
+    },
+    {
+     "year": 2014,
+     "from": "2013-04",
+     "changes": "бензин 2.5 заменён на 2.0, контроль слепых зон, Smart Connect; 4WD дизель 150 → 173 л.с.",
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_QM5"
+    },
+    {
+     "year": 2015,
+     "from": "2015-03",
+     "changes": "QM5 네오: дополнительное оснащение, LED ДХО во всех комплектациях",
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_QM5"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "suv",
+     "doors": 5,
+     "seats": [
+      5
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_QM5"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "SE",
+     "phase": "до рестайлинга",
+     "from": "2010",
+     "to": null,
+     "engines": [
+      "M9R 2.0 dCi"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_QM5",
+     "note": "диз. FWD; снята 2009, вернулась 2010"
+    },
+    {
+     "name": "SE 프리미엄 패키지",
+     "phase": "до рестайлинга",
+     "from": "2011",
+     "to": null,
+     "engines": [
+      "M9R 2.0 dCi"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_QM5"
+    },
+    {
+     "name": "LE",
+     "phase": "до рестайлинга",
+     "from": null,
+     "to": null,
+     "engines": [
+      "M9R 2.0 dCi"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_QM5"
+    },
+    {
+     "name": "페어웨이",
+     "phase": "до рестайлинга",
+     "from": "2009-09",
+     "to": "2010",
+     "engines": [
+      "M9R 2.0 dCi",
+      "2TR 2.5 CVTC"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_QM5"
+    },
+    {
+     "name": "보스® 스페셜 에디션",
+     "phase": "до рестайлинга",
+     "from": "2010-07",
+     "to": null,
+     "engines": [
+      "M9R 2.0 dCi",
+      "2TR 2.5 CVTC"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_QM5"
+    },
+    {
+     "name": "RE",
+     "phase": "до рестайлинга",
+     "from": null,
+     "to": null,
+     "engines": [
+      "M9R 2.0 dCi"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_QM5"
+    },
+    {
+     "name": "4WD SE",
+     "phase": "до рестайлинга",
+     "from": "2010",
+     "to": null,
+     "engines": [
+      "M9R 2.0 dCi"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_QM5"
+    },
+    {
+     "name": "4WD LE",
+     "phase": "до рестайлинга",
+     "from": null,
+     "to": null,
+     "engines": [
+      "M9R 2.0 dCi"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_QM5"
+    },
+    {
+     "name": "4WD RE",
+     "phase": "до рестайлинга",
+     "from": null,
+     "to": null,
+     "engines": [
+      "M9R 2.0 dCi"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_QM5"
+    },
+    {
+     "name": "SE 25",
+     "phase": "до рестайлинга",
+     "from": "2010",
+     "to": null,
+     "engines": [
+      "2TR 2.5 CVTC"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_QM5"
+    },
+    {
+     "name": "SE 25 플러스",
+     "phase": "до рестайлинга",
+     "from": "2009",
+     "to": "2010",
+     "engines": [
+      "2TR 2.5 CVTC"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_QM5"
+    },
+    {
+     "name": "LE 25",
+     "phase": "до рестайлинга",
+     "from": "2009",
+     "to": null,
+     "engines": [
+      "2TR 2.5 CVTC"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_QM5"
+    },
+    {
+     "name": "RE 25",
+     "phase": "до рестайлинга",
+     "from": null,
+     "to": null,
+     "engines": [
+      "2TR 2.5 CVTC"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_QM5"
+    },
+    {
+     "name": "SE",
+     "phase": "рестайлинг",
+     "from": "2011-06",
+     "to": null,
+     "engines": [
+      "M9R 2.0 dCi"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_QM5"
+    },
+    {
+     "name": "LE",
+     "phase": "рестайлинг",
+     "from": "2011-06",
+     "to": null,
+     "engines": [
+      "M9R 2.0 dCi"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_QM5"
+    },
+    {
+     "name": "LE 플러스",
+     "phase": "рестайлинг",
+     "from": "2011-06",
+     "to": "2013",
+     "engines": [
+      "M9R 2.0 dCi"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_QM5"
+    },
+    {
+     "name": "살로몬 에디션 (320대 한정)",
+     "phase": "рестайлинг",
+     "from": "2012-11",
+     "to": "2013",
+     "engines": [
+      "M9R 2.0 dCi",
+      "2TR 2.5 CVTC"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_QM5"
+    },
+    {
+     "name": "RE",
+     "phase": "рестайлинг",
+     "from": "2011-06",
+     "to": null,
+     "engines": [
+      "M9R 2.0 dCi"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_QM5"
+    },
+    {
+     "name": "RE 아트 컬렉션",
+     "phase": "рестайлинг",
+     "from": "2013",
+     "to": "2013",
+     "engines": [
+      "M9R 2.0 dCi"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_QM5"
+    },
+    {
+     "name": "4WD SE / 4WD LE / 4WD RE",
+     "phase": "рестайлинг",
+     "from": "2011-06",
+     "to": null,
+     "engines": [
+      "M9R 2.0 dCi"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_QM5"
+    },
+    {
+     "name": "SE / LE (가솔린)",
+     "phase": "рестайлинг",
+     "from": "2013",
+     "to": null,
+     "engines": [
+      "M4RK 2.0 CVTC"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_QM5"
+    },
+    {
+     "name": "SE 25 / LE 25",
+     "phase": "рестайлинг",
+     "from": "2011-06",
+     "to": "2011",
+     "engines": [
+      "2TR 2.5 CVTC"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_QM5"
+    },
+    {
+     "name": "LE 25 플러스 / RE 25",
+     "phase": "рестайлинг",
+     "from": "2011-06",
+     "to": "2013",
+     "engines": [
+      "2TR 2.5 CVTC"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_QM5"
+    },
+    {
+     "name": "SE",
+     "phase": "2-й рестайлинг",
+     "from": "2014-01",
+     "to": null,
+     "engines": [
+      "M9R 2.0 dCi",
+      "M4RK 2.0 CVTC"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_QM5"
+    },
+    {
+     "name": "LE",
+     "phase": "2-й рестайлинг",
+     "from": "2014-01",
+     "to": null,
+     "engines": [
+      "M9R 2.0 dCi",
+      "M4RK 2.0 CVTC"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_QM5"
+    },
+    {
+     "name": "RE",
+     "phase": "2-й рестайлинг",
+     "from": "2014-01",
+     "to": null,
+     "engines": [
+      "M9R 2.0 dCi",
+      "M4RK 2.0 CVTC"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_QM5"
+    },
+    {
+     "name": "R4U(Red For You)",
+     "phase": "2-й рестайлинг",
+     "from": "2014-11",
+     "to": null,
+     "engines": [
+      "M9R 2.0 dCi",
+      "M4RK 2.0 CVTC"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_QM5"
+    }
+   ]
   },
   {
    "brand": "Renault Korea",
@@ -24826,7 +25969,15 @@
      "kw": null,
      "gearbox": "CVT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2016-09",
+     "to": "2025-12",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг",
+      "2-й рестайлинг",
+      "3-й рестайлинг"
+     ]
     },
     {
      "fuel": "diesel",
@@ -24836,7 +25987,12 @@
      "kw": null,
      "gearbox": "CVT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2019-09",
+     "to": "2020-11",
+     "phases": [
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "diesel",
@@ -24846,7 +26002,12 @@
      "kw": null,
      "gearbox": "CVT",
      "drive": "AWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2016-09",
+     "to": "2019-06",
+     "phases": [
+      "до рестайлинга"
+     ]
     },
     {
      "fuel": "lpg",
@@ -24856,14 +26017,83 @@
      "kw": null,
      "gearbox": "CVT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2019-06",
+     "to": "2025-12",
+     "phases": [
+      "рестайлинг",
+      "2-й рестайлинг",
+      "3-й рестайлинг"
+     ]
     }
    ],
    "sources": [
     "https://ko.wikipedia.org/wiki/르노_QM6",
     "https://en.wikipedia.org/wiki/Renault_Koleos"
    ],
-   "notes": "Sold under the Renault Samsung Motors brand (르노삼성) until 2022; company renamed Renault Korea Motors 2022 and Renault Korea 2024. Korean version of Renault Koleos II (HC in English article; code HZG in Korean article). 2016–2019: 2.0 dCi 177ps (2WD/4WD), 2.0 GDe. From Jun 2019: 2.0 LPe added; Sep 2019: 2.0 dCi 190ps 4WD and 1.7 dCi 2WD (1.7 dropped Nov 2020). From Mar 2023 only 2.0 gasoline and 2.0 LPG, FWD. QM6 Quest = 2-seat LPG cargo van (300 kg payload, 2023 facelift era). Renault logo from Apr 2024; production ended Nov 2025. Korean article lists 4WD as '4륜 구동'."
+   "notes": "Sold under the Renault Samsung Motors brand (르노삼성) until 2022; company renamed Renault Korea Motors 2022 and Renault Korea 2024. Korean version of Renault Koleos II (HC in English article; code HZG in Korean article). 2016–2019: 2.0 dCi 177ps (2WD/4WD), 2.0 GDe. From Jun 2019: 2.0 LPe added; Sep 2019: 2.0 dCi 190ps 4WD and 1.7 dCi 2WD (1.7 dropped Nov 2020). From Mar 2023 only 2.0 gasoline and 2.0 LPG, FWD. QM6 Quest = 2-seat LPG cargo van (300 kg payload, 2023 facelift era). Renault logo from Apr 2024; production ended Nov 2025. Korean article lists 4WD as '4륜 구동'. | Sold under the Renault Samsung Motors brand (르노삼성) until 2022; company renamed Renault Korea Motors 2022 and Renault Korea 2024. Korean version of Renault Koleos II (HC in English article; code HZG in Korean article). 2016–2019: 2.0 dCi 177ps (2WD/4WD), 2.0 GDe. From Jun 2019: 2.0 LPe added; Sep 2019: 2.0 dCi 190ps 4WD and 1.7 dCi 2WD (1.7 dropped Nov 2020). From Mar 2023 only 2.0 gasoline and 2.0 LPG, FWD. QM6 Quest = 2-seat LPG cargo van (300 kg payload, 2023 facelift era). Renault logo from Apr 2024; production ended Nov 2025. Korean article lists 4WD as '4륜 구동'. | ko: с 04.2024 логотип Renault; производство закончено 30.11.2025, снят с продажи 31.12.2025. Отдельной версии такси нет, LPG иногда берут под такси.",
+   "start": "2016-09",
+   "end": "2025-12",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "QM6",
+     "from": "2016-09",
+     "to": "2019-06",
+     "source": "https://ko.wikipedia.org/wiki/르노_QM6"
+    },
+    {
+     "name": "рестайлинг",
+     "native": "더 뉴 QM6 (첫 부분변경)",
+     "from": "2019-06",
+     "to": "2020-11",
+     "source": "https://ko.wikipedia.org/wiki/르노_QM6"
+    },
+    {
+     "name": "2-й рестайлинг",
+     "native": "뉴 QM6",
+     "from": "2020-11",
+     "to": "2023-03",
+     "source": "https://ko.wikipedia.org/wiki/르노_QM6"
+    },
+    {
+     "name": "3-й рестайлинг",
+     "native": "더 뉴 QM6",
+     "from": "2023-03",
+     "to": "2025-12",
+     "source": "https://ko.wikipedia.org/wiki/르노_QM6"
+    }
+   ],
+   "special_versions": [
+    {
+     "kind": "van",
+     "name": "더 뉴 QM6 퀘스트 (2인승 밴, 적재 300kg)",
+     "engine": "M4RV 2.0 LPe",
+     "from": null,
+     "to": "2025-12",
+     "source": "https://ko.wikipedia.org/wiki/르노_QM6",
+     "note": "дата начала в статье не указана, фаза 더 뉴 QM6 (2023–)"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "suv",
+     "doors": 5,
+     "seats": [
+      5
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노_QM6"
+    },
+    {
+     "body": "van",
+     "doors": 5,
+     "seats": [
+      2
+     ],
+     "note": "더 뉴 QM6 퀘스트 — грузовой фургон, 300 кг",
+     "source": "https://ko.wikipedia.org/wiki/르노_QM6"
+    }
+   ]
   },
   {
    "brand": "Renault Korea",
@@ -24888,7 +26118,13 @@
      "kw": null,
      "gearbox": "7DCT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2020-03",
+     "to": "2025-04",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -24898,7 +26134,12 @@
      "kw": null,
      "gearbox": "CVT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2020-03",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "hybrid",
@@ -24908,14 +26149,47 @@
      "kw": null,
      "gearbox": "6-speed multi-mode (4 ICE + 2 EV)",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2022-10",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     }
    ],
    "sources": [
     "https://ko.wikipedia.org/wiki/르노_아르카나",
     "https://en.wikipedia.org/wiki/Renault_Arkana"
    ],
-   "notes": "Sold under the Renault Samsung Motors brand (르노삼성) until 2022; company renamed Renault Korea Motors 2022 and Renault Korea 2024. Sold as Renault Samsung XM3 (Mar 2020), Renault Korea XM3, renamed Renault Arkana in Korea Apr 2024 (with facelift/logo change); exported as Arkana. Hybrid (Korea from 28 Oct 2022): ICE 86마력, system 143마력 (Korean article); English infobox (global) gives E-Tech Hybrid 105 kW. 1.3 TCe production stopped Apr 2025. No diesel in Korea. Engine codes from English article."
+   "notes": "Sold under the Renault Samsung Motors brand (르노삼성) until 2022; company renamed Renault Korea Motors 2022 and Renault Korea 2024. Sold as Renault Samsung XM3 (Mar 2020), Renault Korea XM3, renamed Renault Arkana in Korea Apr 2024 (with facelift/logo change); exported as Arkana. Hybrid (Korea from 28 Oct 2022): ICE 86마력, system 143마력 (Korean article); English infobox (global) gives E-Tech Hybrid 105 kW. 1.3 TCe production stopped Apr 2025. No diesel in Korea. Engine codes from English article.",
+   "start": "2020-03",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "XM3",
+     "from": "2020-03",
+     "to": "2024-04",
+     "source": "https://ko.wikipedia.org/wiki/르노_아르카나"
+    },
+    {
+     "name": "рестайлинг",
+     "native": "아르카나 (페이스리프트, 로장주 로고)",
+     "from": "2024-04",
+     "to": null,
+     "source": "https://ko.wikipedia.org/wiki/르노_아르카나"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "suv",
+     "doors": 5,
+     "seats": [
+      5
+     ],
+     "note": "купе-кроссовер",
+     "source": "https://ko.wikipedia.org/wiki/르노_아르카나"
+    }
+   ]
   },
   {
    "brand": "Renault Korea",
@@ -24941,7 +26215,11 @@
      "kw": null,
      "gearbox": "3-speed DHT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2024-09",
+     "phases": [
+      "до рестайлинга"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -24951,14 +26229,64 @@
      "kw": null,
      "gearbox": "7DCT (FWD) / 8AT (AWD)",
      "drive": "FWD/AWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2024-11",
+     "phases": [
+      "до рестайлинга"
+     ]
     }
    ],
    "sources": [
     "https://ko.wikipedia.org/wiki/르노_그랑_콜레오스",
     "https://en.wikipedia.org/wiki/Renault_Koleos"
    ],
-   "notes": "Renault-badged; built by Renault Korea in Busan, based on Geely Xingyue L (CMA). Hybrid on sale from 6 Sep 2024, 2.0 turbo from 1 Nov 2024; AWD only with 2.0 turbo. Hybrid 245 PS and 2.0T 211 PS from English Korea paragraph (Korean article: 211마력). Battery 1.64 kWh. Engine codes from English infobox. Exported as Renault Koleos."
+   "notes": "Renault-badged; built by Renault Korea in Busan, based on Geely Xingyue L (CMA). Hybrid on sale from 6 Sep 2024, 2.0 turbo from 1 Nov 2024; AWD only with 2.0 turbo. Hybrid 245 PS and 2.0T 211 PS from English Korea paragraph (Korean article: 211마력). Battery 1.64 kWh. Engine codes from English infobox. Exported as Renault Koleos. | Renault-badged; built by Renault Korea in Busan, based on Geely Xingyue L (CMA). Hybrid on sale from 6 Sep 2024, 2.0 turbo from 1 Nov 2024; AWD only with 2.0 turbo. Hybrid 245 PS and 2.0T 211 PS from English Korea paragraph (Korean article: 211마력). Battery 1.64 kWh. Engine codes from English infobox. Exported as Renault Koleos. | ko: у 2.0 турбо назван только 7DCT (8AT для AWD — из en).",
+   "start": "2024-09",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "그랑 콜레오스",
+     "from": "2024-09",
+     "to": null,
+     "source": "https://ko.wikipedia.org/wiki/르노_그랑_콜레오스"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "suv",
+     "doors": 5,
+     "seats": [
+      5
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노_그랑_콜레오스"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "테크닉",
+     "phase": "до рестайлинга",
+     "from": "2024-09",
+     "to": null,
+     "engines": [],
+     "source": "https://ko.wikipedia.org/wiki/르노_그랑_콜레오스"
+    },
+    {
+     "name": "아이코닉",
+     "phase": "до рестайлинга",
+     "from": "2024-09",
+     "to": null,
+     "engines": [],
+     "source": "https://ko.wikipedia.org/wiki/르노_그랑_콜레오스"
+    },
+    {
+     "name": "에스프리 알핀",
+     "phase": "до рестайлинга",
+     "from": "2024-09",
+     "to": null,
+     "engines": [],
+     "source": "https://ko.wikipedia.org/wiki/르노_그랑_콜레오스"
+    }
+   ]
   },
   {
    "brand": "Renault Korea",
@@ -24984,14 +26312,48 @@
      "kw": null,
      "gearbox": "3-speed DHT",
      "drive": "FWD",
-     "market": "global"
+     "market": "global",
+     "from": "2026-03",
+     "phases": [
+      "до рестайлинга"
+     ]
     }
    ],
    "sources": [
     "https://ko.wikipedia.org/wiki/르노_필랑트",
     "https://en.wikipedia.org/wiki/Renault_Filante_(crossover)"
    ],
-   "notes": "Renault Korea, Busan-built coupe-SUV successor to SM6/SM7; revealed 13 Jan 2026, sales from Mar 2026. Power not stated in either article. Trim name taken from photo caption of a Korean dealership car (English article)."
+   "notes": "Renault Korea, Busan-built coupe-SUV successor to SM6/SM7; revealed 13 Jan 2026, sales from Mar 2026. Power not stated in either article. Trim name taken from photo caption of a Korean dealership car (English article).",
+   "start": "2026-03",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "필랑트",
+     "from": "2026-03",
+     "to": null,
+     "source": "https://ko.wikipedia.org/wiki/르노_필랑트"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "suv",
+     "doors": 5,
+     "seats": [],
+     "note": "купе-SUV; число мест в статье нет",
+     "source": "https://ko.wikipedia.org/wiki/르노_필랑트"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "Esprit Alpine 1955",
+     "phase": null,
+     "from": null,
+     "to": null,
+     "engines": [],
+     "source": null,
+     "note": "из входного файла; фаза и даты в статье не указаны"
+    }
+   ]
   },
   {
    "brand": "Renault Korea",
@@ -25014,7 +26376,12 @@
      "kw": null,
      "gearbox": "7DCT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2020-05",
+     "to": "2022",
+     "phases": [
+      "до рестайлинга"
+     ]
     },
     {
      "fuel": "diesel",
@@ -25024,14 +26391,38 @@
      "kw": null,
      "gearbox": "7DCT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2020-05",
+     "to": "2022",
+     "phases": [
+      "до рестайлинга"
+     ]
     }
    ],
    "sources": [
     "https://ko.wikipedia.org/wiki/르노_캡쳐",
     "https://en.wikipedia.org/wiki/Renault_Captur"
    ],
-   "notes": "Imported by Renault Samsung from 13 May 2020 under Renault badge (successor of QM3); Korean article: 1.3 gasoline turbo 152마력 and 1.5 diesel 116마력, FWD only, 7-speed DCT (EDC). Imports stopped 2022."
+   "notes": "Imported by Renault Samsung from 13 May 2020 under Renault badge (successor of QM3); Korean article: 1.3 gasoline turbo 152마력 and 1.5 diesel 116마력, FWD only, 7-speed DCT (EDC). Imports stopped 2022.",
+   "start": "2020-05",
+   "end": "2022",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "캡쳐 (2세대)",
+     "from": "2020-05",
+     "to": "2022",
+     "source": "https://ko.wikipedia.org/wiki/르노_캡쳐"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "suv",
+     "doors": 5,
+     "seats": [],
+     "source": "https://ko.wikipedia.org/wiki/르노_캡쳐"
+    }
+   ]
   },
   {
    "brand": "Renault Korea",
@@ -25053,14 +26444,38 @@
      "kw": null,
      "gearbox": null,
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2018-05",
+     "to": "2019-12",
+     "phases": [
+      "рестайлинг"
+     ]
     }
    ],
    "sources": [
     "https://ko.wikipedia.org/wiki/르노_클리오",
     "https://en.wikipedia.org/wiki/Renault_Clio"
    ],
-   "notes": "Imported (Bursa, Turkey) by Renault Samsung from May 2018 with Renault badge; Korea got only the 1.5 dCi K9K diesel, 90마력 (Korean article). Sold until end 2019 (English: 2018–2020 South Korea). Gearbox not stated for Korea (English global list: 5MT/6MT/6EDC)."
+   "notes": "Imported (Bursa, Turkey) by Renault Samsung from May 2018 with Renault badge; Korea got only the 1.5 dCi K9K diesel, 90마력 (Korean article). Sold until end 2019 (English: 2018–2020 South Korea). Gearbox not stated for Korea (English global list: 5MT/6MT/6EDC). | Imported (Bursa, Turkey) by Renault Samsung from May 2018 with Renault badge; Korea got only the 1.5 dCi K9K diesel, 90마력 (Korean article). Sold until end 2019 (English: 2018–2020 South Korea). Gearbox not stated for Korea (English global list: 5MT/6MT/6EDC). | ko: «до конца 2019» (2019년 말) — месяц окончания 12 условно.",
+   "start": "2018-05",
+   "end": "2019-12",
+   "phases": [
+    {
+     "name": "рестайлинг",
+     "native": "4세대 페이스리프트",
+     "from": "2018-05",
+     "to": "2019-12",
+     "source": "https://ko.wikipedia.org/wiki/르노_클리오"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "hatchback",
+     "doors": 5,
+     "seats": [],
+     "source": "https://ko.wikipedia.org/wiki/르노_클리오"
+    }
+   ]
   },
   {
    "brand": "Renault Korea",
@@ -25090,14 +26505,163 @@
      "kw": null,
      "gearbox": "6MT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2018-10",
+     "to": "2024",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
+    },
+    {
+     "fuel": "diesel",
+     "cc": null,
+     "name": "2.3 dCi (밴)",
+     "ps": 145,
+     "kw": null,
+     "gearbox": "6MT",
+     "drive": "FWD",
+     "market": "KR",
+     "from": "2018-10",
+     "to": "2020-03",
+     "phases": [
+      "до рестайлинга"
+     ],
+     "special": "van",
+     "source": "https://ko.wikipedia.org/wiki/르노_마스터",
+     "added": true
+    },
+    {
+     "fuel": "diesel",
+     "cc": null,
+     "name": "2.3 dCi (밴, 페이스리프트)",
+     "ps": 150,
+     "kw": null,
+     "gearbox": "6MT",
+     "drive": "FWD",
+     "market": "KR",
+     "from": "2020-03",
+     "to": "2024",
+     "phases": [
+      "рестайлинг"
+     ],
+     "special": "van",
+     "source": "https://ko.wikipedia.org/wiki/르노_마스터",
+     "added": true
+    },
+    {
+     "fuel": "diesel",
+     "cc": null,
+     "name": "2.3 dCi (버스)",
+     "ps": 163,
+     "kw": null,
+     "gearbox": "6MT",
+     "drive": "FWD",
+     "market": "KR",
+     "from": "2019-06",
+     "to": "2022",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ],
+     "seats": [
+      13,
+      15
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노_마스터",
+     "added": true
     }
    ],
    "sources": [
     "https://ko.wikipedia.org/wiki/르노_마스터",
     "https://en.wikipedia.org/wiki/Renault_Master"
    ],
-   "notes": "Imported from France from 15 Oct 2018; bus (13/15 seats) from Jun 2019, bus imports stopped early 2022; facelift sold in Korea from Mar 2020; imports ended Jun 2024. Korean article: 2.3 common-rail diesel, 6MT; van 145마력 (150마력 after facelift), bus 163마력; no automatic/EV/chassis-cab in Korea. M9T code from English infobox. Generation code X62 not in articles — '3rd gen' per Korean article."
+   "notes": "Imported from France from 15 Oct 2018; bus (13/15 seats) from Jun 2019, bus imports stopped early 2022; facelift sold in Korea from Mar 2020; imports ended Jun 2024. Korean article: 2.3 common-rail diesel, 6MT; van 145마력 (150마력 after facelift), bus 163마력; no automatic/EV/chassis-cab in Korea. M9T code from English infobox. Generation code X62 not in articles — '3rd gen' per Korean article.",
+   "start": "2018-10",
+   "end": "2024",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "마스터",
+     "from": "2018-10",
+     "to": "2020-03",
+     "source": "https://ko.wikipedia.org/wiki/르노_마스터"
+    },
+    {
+     "name": "рестайлинг",
+     "native": "마스터 페이스리프트",
+     "from": "2020-03",
+     "to": "2024",
+     "source": "https://ko.wikipedia.org/wiki/르노_마스터"
+    }
+   ],
+   "special_versions": [
+    {
+     "kind": "van",
+     "name": "마스터 밴 (패널밴)",
+     "engine": "2.3 dCi",
+     "from": "2018-10",
+     "to": "2024",
+     "source": "https://ko.wikipedia.org/wiki/르노_마스터"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "van",
+     "doors": null,
+     "seats": [],
+     "note": "панельный фургон S (короткий, 1,3 т) и L (длинный, 1,2 т)",
+     "source": "https://ko.wikipedia.org/wiki/르노_마스터"
+    },
+    {
+     "body": "van",
+     "doors": null,
+     "seats": [
+      13,
+      15
+     ],
+     "note": "마스터 버스 (микроавтобус), 06.2019 – начало 2022",
+     "source": "https://ko.wikipedia.org/wiki/르노_마스터"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "마스터 밴 S (숏)",
+     "phase": null,
+     "from": "2018-10",
+     "to": null,
+     "engines": [],
+     "source": "https://ko.wikipedia.org/wiki/르노_마스터"
+    },
+    {
+     "name": "마스터 밴 L (롱)",
+     "phase": null,
+     "from": "2018-10",
+     "to": null,
+     "engines": [],
+     "source": "https://ko.wikipedia.org/wiki/르노_마스터"
+    },
+    {
+     "name": "마스터 버스 13인승",
+     "phase": null,
+     "from": "2019-06",
+     "to": "2022",
+     "engines": [
+      "2.3 dCi (버스)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노_마스터"
+    },
+    {
+     "name": "마스터 버스 15인승",
+     "phase": null,
+     "from": "2019-06",
+     "to": "2022",
+     "engines": [
+      "2.3 dCi (버스)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노_마스터"
+    }
+   ]
   },
   {
    "brand": "Renault Korea",
@@ -25122,14 +26686,69 @@
      "kw": 13,
      "gearbox": "1-speed reduction",
      "drive": "RWD",
-     "market": "global"
+     "market": "global",
+     "from": "2017",
+     "to": "2021",
+     "phases": [
+      "до рестайлинга"
+     ]
     }
    ],
    "sources": [
     "https://ko.wikipedia.org/wiki/르노_트위지",
     "https://en.wikipedia.org/wiki/Renault_Twizy"
    ],
-   "notes": "On Korean market from 2017; production moved to Dongshin Motech, Busan from Oct 2019 (Cargo dropped). Korean infobox: 5–17마력, 6.1 kWh battery, top speed 80 km/h; 13 kW = Urban 80 (English, global). Banned from expressways in Korea."
+   "notes": "On Korean market from 2017; production moved to Dongshin Motech, Busan from Oct 2019 (Cargo dropped). Korean infobox: 5–17마력, 6.1 kWh battery, top speed 80 km/h; 13 kW = Urban 80 (English, global). Banned from expressways in Korea. | On Korean market from 2017; production moved to Dongshin Motech, Busan from Oct 2019 (Cargo dropped). Korean infobox: 5–17마력, 6.1 kWh battery, top speed 80 km/h; 13 kW = Urban 80 (English, global). Banned from expressways in Korea. | ko: число дверей в статье не указано.",
+   "start": "2017",
+   "end": "2021",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "트위지",
+     "from": "2017",
+     "to": "2021",
+     "source": "https://ko.wikipedia.org/wiki/르노_트위지"
+    }
+   ],
+   "special_versions": [
+    {
+     "kind": "van",
+     "name": "카고 (1인승 화물형)",
+     "engine": null,
+     "from": "2017",
+     "to": "2019-10",
+     "source": "https://ko.wikipedia.org/wiki/르노_트위지"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "microcar",
+     "doors": null,
+     "seats": [
+      2
+     ],
+     "note": "Urban; Cargo — 1 место, до 10.2019",
+     "source": "https://ko.wikipedia.org/wiki/르노_트위지"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "어반 (2인승)",
+     "phase": "до рестайлинга",
+     "from": "2017",
+     "to": "2021",
+     "engines": [],
+     "source": "https://ko.wikipedia.org/wiki/르노_트위지"
+    },
+    {
+     "name": "카고 (1인승)",
+     "phase": "до рестайлинга",
+     "from": "2017",
+     "to": "2019-10",
+     "engines": [],
+     "source": "https://ko.wikipedia.org/wiki/르노_트위지"
+    }
+   ]
   },
   {
    "brand": "Renault Korea",
@@ -25151,7 +26770,12 @@
      "kw": 80,
      "gearbox": "1-speed reduction",
      "drive": "FWD",
-     "market": "global"
+     "market": "global",
+     "from": "2020-08",
+     "to": "2022",
+     "phases": [
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "electric",
@@ -25161,14 +26785,38 @@
      "kw": 100,
      "gearbox": "1-speed reduction",
      "drive": "FWD",
-     "market": "global"
+     "market": "global",
+     "from": "2020-08",
+     "to": "2022",
+     "phases": [
+      "рестайлинг"
+     ]
     }
    ],
    "sources": [
     "https://ko.wikipedia.org/wiki/르노_조에",
     "https://en.wikipedia.org/wiki/Renault_Zoe"
    ],
-   "notes": "Imported by Renault Samsung from 18 Aug 2020 (facelifted first generation), imports quietly stopped 2022; DC Combo-1 charging in Korea. Neither article states which motor variant Korea received — R110/R135 from English infobox (global, facelift era)."
+   "notes": "Imported by Renault Samsung from 18 Aug 2020 (facelifted first generation), imports quietly stopped 2022; DC Combo-1 charging in Korea. Neither article states which motor variant Korea received — R110/R135 from English infobox (global, facelift era).",
+   "start": "2020-08",
+   "end": "2022",
+   "phases": [
+    {
+     "name": "рестайлинг",
+     "native": "1세대 페이스리프트",
+     "from": "2020-08",
+     "to": "2022",
+     "source": "https://ko.wikipedia.org/wiki/르노_조에"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "hatchback",
+     "doors": null,
+     "seats": [],
+     "source": "https://ko.wikipedia.org/wiki/르노_조에"
+    }
+   ]
   },
   {
    "brand": "Renault Korea",
@@ -25191,7 +26839,12 @@
      "kw": 125,
      "gearbox": "1-speed reduction",
      "drive": "FWD",
-     "market": "global"
+     "market": "global",
+     "from": "2025-08",
+     "to": "2026-02",
+     "phases": [
+      "до рестайлинга"
+     ]
     },
     {
      "fuel": "electric",
@@ -25201,14 +26854,38 @@
      "kw": 160,
      "gearbox": "1-speed reduction",
      "drive": "FWD",
-     "market": "global"
+     "market": "global",
+     "from": "2025-08",
+     "to": "2026-02",
+     "phases": [
+      "до рестайлинга"
+     ]
     }
    ],
    "sources": [
     "https://ko.wikipedia.org/wiki/르노_세닉_E-테크",
     "https://en.wikipedia.org/wiki/Renault_Scenic_E-Tech"
    ],
-   "notes": "Launched in Korea 21 Aug 2025, imported from Douai, France; only initial 999 units, sold out Feb 2026 and imports stopped. Korean article: 168마력 (60 kWh) / 215마력 (87 kWh), global; which version Korea got is not stated."
+   "notes": "Launched in Korea 21 Aug 2025, imported from Douai, France; only initial 999 units, sold out Feb 2026 and imports stopped. Korean article: 168마력 (60 kWh) / 215마력 (87 kWh), global; which version Korea got is not stated. | Launched in Korea 21 Aug 2025, imported from Douai, France; only initial 999 units, sold out Feb 2026 and imports stopped. Korean article: 168마력 (60 kWh) / 215마력 (87 kWh), global; which version Korea got is not stated. | ko: ввезено 999 машин, распроданы 02.2026, ввоз прекращён.",
+   "start": "2025-08",
+   "end": "2026-02",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "세닉 E-테크",
+     "from": "2025-08",
+     "to": "2026-02",
+     "source": "https://ko.wikipedia.org/wiki/르노_세닉_E-테크"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "suv",
+     "doors": 5,
+     "seats": [],
+     "source": "https://ko.wikipedia.org/wiki/르노_세닉_E-테크"
+    }
+   ]
   },
   {
    "brand": "Chevrolet Korea",
@@ -25243,7 +26920,12 @@
      "kw": null,
      "gearbox": "CVT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2013-05",
+     "to": "2015-06",
+     "phases": [
+      "до рестайлинга"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -25253,7 +26935,12 @@
      "kw": null,
      "gearbox": "5MT / 4AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2009-08",
+     "to": "2015-01",
+     "phases": [
+      "до рестайлинга"
+     ]
     },
     {
      "fuel": "lpg",
@@ -25263,7 +26950,12 @@
      "kw": null,
      "gearbox": "5MT / 4AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2010-06",
+     "to": "2014",
+     "phases": [
+      "до рестайлинга"
+     ]
     },
     {
      "fuel": "electric",
@@ -25273,13 +26965,221 @@
      "kw": 105,
      "gearbox": null,
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2014-10",
+     "to": "2017-02",
+     "phases": [
+      "до рестайлинга"
+     ],
+     "seats": [
+      4
+     ]
     }
    ],
    "sources": [
-    "https://ko.wikipedia.org/wiki/쉐보레_스파크"
+    "https://ko.wikipedia.org/wiki/쉐보레_스파크",
+    "https://en.wikipedia.org/wiki/Chevrolet_Spark"
    ],
-   "notes": "Korean sale 2011-03 to 2015-06 (sold earlier as GM Daewoo Matiz Creative from 2009). 2015 model year (Jan 2015): Gen II engine + CVT across lineup, 4AT dropped, 5MT kept. Infobox: LPG 2011–2014; Spark EV sold in Korea 2014–2017 (4 seats, 135 km range). '2013년형' (Dec 2012) changed bumper/grille."
+   "notes": "Korean sale 2011-03 to 2015-06 (sold earlier as GM Daewoo Matiz Creative from 2009). 2015 model year (Jan 2015): Gen II engine + CVT across lineup, 4AT dropped, 5MT kept. Infobox: LPG 2011–2014; Spark EV sold in Korea 2014–2017 (4 seats, 135 km range). '2013년형' (Dec 2012) changed bumper/grille. | Korean sale 2011-03 to 2015-06 (sold earlier as GM Daewoo Matiz Creative from 2009). 2015 model year (Jan 2015): Gen II engine + CVT across lineup, 4AT dropped, 5MT kept. Infobox: LPG 2011–2014; Spark EV sold in Korea 2014–2017 (4 seats, 135 km range). '2013년형' (Dec 2012) changed bumper/grille. | ko: в Корее поколение M300 продавалось с 19.08.2009 как GM대우 마티즈 크리에이티브, с 03.2011 — Chevrolet Spark (строка-ключ оставлена «Spark M300»). Spark EV снят после 02.2017.",
+   "start": "2009-08",
+   "end": "2017-02",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "GM대우 마티즈 크리에이티브",
+     "from": "2009-08",
+     "to": "2011-03",
+     "source": "https://ko.wikipedia.org/wiki/GM대우_마티즈"
+    },
+    {
+     "name": "до рестайлинга",
+     "native": "쉐보레 스파크 (смена названия и решётки, не рестайлинг)",
+     "from": "2011-03",
+     "to": "2015-06",
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_스파크"
+    }
+   ],
+   "model_years": [
+    {
+     "year": 2013,
+     "from": "2012-12",
+     "changes": "изменены бампер и решётка, повторители в зеркалах LED, 3-точечный ремень в центре сзади",
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_스파크"
+    },
+    {
+     "year": 2014,
+     "from": "2013-05",
+     "changes": "CVT JATCO (C-TECH) и мотор Gen II у Spark S; Bluetooth, новая приборная панель, складной ключ",
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_스파크"
+    },
+    {
+     "year": 2015,
+     "from": "2015-01",
+     "changes": "Gen II + CVT на всю линейку (4AT JF405E снят, 5MT остался); ESC и TPMS стандартно",
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_스파크"
+    }
+   ],
+   "special_versions": [
+    {
+     "kind": "van",
+     "name": "승용 밴 (2인승)",
+     "engine": "1.0 가솔린",
+     "from": "2009-08",
+     "to": "2015-06",
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_스파크"
+    },
+    {
+     "kind": "van",
+     "name": "승용 밴 1.0 LPGi (2인승)",
+     "engine": "LB10D1 1.0 LPGi",
+     "from": "2014-01",
+     "to": null,
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_스파크"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "hatchback",
+     "doors": 5,
+     "seats": [
+      5
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_스파크"
+    },
+    {
+     "body": "van",
+     "doors": 5,
+     "seats": [
+      2
+     ],
+     "note": "승용 밴",
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_스파크"
+    },
+    {
+     "body": "hatchback",
+     "doors": 5,
+     "seats": [
+      4
+     ],
+     "note": "Spark EV",
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_스파크"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "밴 / Pop / Jazz / Groove",
+     "phase": "до рестайлинга",
+     "from": "2009-08",
+     "to": "2011-03",
+     "engines": [
+      "B10D1 1.0",
+      "LB10D1 1.0 LPGi"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/GM대우_마티즈",
+     "note": "комплектации 마티즈 크리에이티브"
+    },
+    {
+     "name": "승용 밴",
+     "phase": "до рестайлинга",
+     "from": "2011-03",
+     "to": null,
+     "engines": [
+      "B10D1 1.0",
+      "LB10D1 1.0 LPGi"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_스파크"
+    },
+    {
+     "name": "L / LS / LS 스타(LS+) / LT",
+     "phase": "до рестайлинга",
+     "from": "2011-03",
+     "to": null,
+     "engines": [
+      "B10D1 1.0",
+      "LB10D1 1.0 LPGi"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_스파크"
+    },
+    {
+     "name": "LT 스페셜 에디션",
+     "phase": "до рестайлинга",
+     "from": null,
+     "to": null,
+     "engines": [
+      "B10D1 1.0",
+      "LB10D1 1.0 LPGi"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_스파크"
+    },
+    {
+     "name": "트랜스포머 에디션 (1,000대 한정)",
+     "phase": "до рестайлинга",
+     "from": "2011-07",
+     "to": null,
+     "engines": [],
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_스파크"
+    },
+    {
+     "name": "타투 스페셜 에디션",
+     "phase": "до рестайлинга",
+     "from": "2012-03",
+     "to": null,
+     "engines": [
+      "B10D1 1.0"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_스파크"
+    },
+    {
+     "name": "스트라이프 스페셜 에디션",
+     "phase": "до рестайлинга",
+     "from": "2012-03",
+     "to": null,
+     "engines": [
+      "B10D1 1.0"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_스파크"
+    },
+    {
+     "name": "씨티런 스페셜 에디션",
+     "phase": "до рестайлинга",
+     "from": null,
+     "to": null,
+     "engines": [
+      "B10D1 1.0"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_스파크"
+    },
+    {
+     "name": "비트 스페셜 에디션 / 팝 스페셜 에디션",
+     "phase": "до рестайлинга",
+     "from": "2014-02",
+     "to": null,
+     "engines": [
+      "B10D1 1.0"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_스파크"
+    },
+    {
+     "name": "스파크 S LS(LS+) / LT",
+     "phase": "до рестайлинга",
+     "from": "2013-05",
+     "to": null,
+     "engines": [
+      "B10D2 1.0 (Gen II)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_스파크"
+    },
+    {
+     "name": "EV",
+     "phase": "до рестайлинга",
+     "from": "2014-10",
+     "to": "2017-02",
+     "engines": [
+      "Spark EV (213TZ)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_스파크"
+    }
+   ]
   },
   {
    "brand": "Chevrolet Korea",
@@ -25318,13 +27218,143 @@
      "kw": null,
      "gearbox": "5MT / CVT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2015-08",
+     "to": "2023-05",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     }
    ],
    "sources": [
     "https://ko.wikipedia.org/wiki/쉐보레_스파크"
    ],
-   "notes": "'더 넥스트 스파크' launched 2015-07 (sales from 2015-08); facelift '더 뉴 스파크' 2018-05; production ended 2022-09-08, sold until 2023-05-13. 'Eco' version CVT only. Easytronic automated manual added 2016-06 (2017MY), dropped 2018-02."
+   "notes": "'더 넥스트 스파크' launched 2015-07 (sales from 2015-08); facelift '더 뉴 스파크' 2018-05; production ended 2022-09-08, sold until 2023-05-13. 'Eco' version CVT only. Easytronic automated manual added 2016-06 (2017MY), dropped 2018-02.",
+   "start": "2015-08",
+   "end": "2023-05",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "더 넥스트 스파크",
+     "from": "2015-08",
+     "to": "2018-05",
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_스파크"
+    },
+    {
+     "name": "рестайлинг",
+     "native": "더 뉴 스파크 (페이스리프트)",
+     "from": "2018-05",
+     "to": "2023-05",
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_스파크"
+    }
+   ],
+   "model_years": [
+    {
+     "year": 2017,
+     "from": "2016-06",
+     "changes": "боковые подушки 2-го ряда, робот Easytronic (снят 02.2018), комплектации 밴 베이직, LS 베이직, 퍼펙트 블랙",
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_스파크"
+    },
+    {
+     "year": 2018,
+     "from": "2017-07",
+     "changes": "новый цвет Coral Pink",
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_스파크"
+    }
+   ],
+   "special_versions": [
+    {
+     "kind": "van",
+     "name": "승용 밴 / 승용 밴 베이직 (2인승)",
+     "engine": "L5Q 1.0",
+     "from": "2015-08",
+     "to": "2023-05",
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_스파크"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "hatchback",
+     "doors": 5,
+     "seats": [
+      5
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_스파크"
+    },
+    {
+     "body": "van",
+     "doors": 5,
+     "seats": [
+      2
+     ],
+     "note": "승용 밴",
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_스파크"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "승용 밴 / LS / LT / LT + / LTZ",
+     "phase": "до рестайлинга",
+     "from": "2015-08",
+     "to": "2018-05",
+     "engines": [
+      "L5Q 1.0"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_스파크"
+    },
+    {
+     "name": "패션 에디션",
+     "phase": "до рестайлинга",
+     "from": "2016-01",
+     "to": null,
+     "engines": [
+      "L5Q 1.0"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_스파크"
+    },
+    {
+     "name": "승용 밴 베이직 / LS 베이직 / 퍼펙트 블랙",
+     "phase": "до рестайлинга",
+     "from": "2016-06",
+     "to": "2018-05",
+     "engines": [
+      "L5Q 1.0"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_스파크"
+    },
+    {
+     "name": "에코 (LS 베이직 / LS / LT / LT + / LTZ)",
+     "phase": "до рестайлинга",
+     "from": null,
+     "to": "2018-05",
+     "engines": [
+      "L5Q 1.0"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_스파크",
+     "note": "только CVT"
+    },
+    {
+     "name": "승용 밴 베이직 / 승용 밴 / LS 베이직 / LS / LT / 프리미어",
+     "phase": "рестайлинг",
+     "from": "2018-05",
+     "to": "2023-05",
+     "engines": [
+      "L5Q 1.0"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_스파크"
+    },
+    {
+     "name": "마이핏 LT / 마이핏 프리미어",
+     "phase": "рестайлинг",
+     "from": null,
+     "to": null,
+     "engines": [
+      "L5Q 1.0"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_스파크"
+    }
+   ]
   },
   {
    "brand": "Chevrolet Korea",
@@ -25363,7 +27393,13 @@
      "kw": null,
      "gearbox": "6AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2013-10",
+     "to": "2017-01",
+     "phases": [
+      "рестайлинг",
+      "2-й рестайлинг"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -25373,7 +27409,14 @@
      "kw": null,
      "gearbox": "6AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2009-11",
+     "to": "2017-01",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг",
+      "2-й рестайлинг"
+     ]
     },
     {
      "fuel": "diesel",
@@ -25383,7 +27426,12 @@
      "kw": null,
      "gearbox": "6AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2016-02",
+     "to": "2017-01",
+     "phases": [
+      "2-й рестайлинг"
+     ]
     },
     {
      "fuel": "diesel",
@@ -25393,13 +27441,232 @@
      "kw": null,
      "gearbox": "6AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2010-11",
+     "to": "2015-07",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг",
+      "2-й рестайлинг"
+     ]
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1598,
+     "name": "F16D4 1.6",
+     "ps": 124,
+     "kw": null,
+     "gearbox": "5MT / 6AT",
+     "drive": "FWD",
+     "market": "KR",
+     "from": "2010-09",
+     "to": "2012-06",
+     "phases": [
+      "до рестайлинга"
+     ],
+     "note": "до 2011 MY — 114 л.с. (с 2008-11); снят с 더 퍼펙트 크루즈",
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_크루즈",
+     "added": true
+    },
+    {
+     "fuel": "diesel",
+     "cc": 1998,
+     "name": "Z20D1 2.0 VCDi 150",
+     "ps": 150,
+     "kw": null,
+     "gearbox": "6MT / 6AT",
+     "drive": "FWD",
+     "market": "KR",
+     "from": "2009-02",
+     "to": "2010-09",
+     "phases": [
+      "до рестайлинга"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/GM대우_라세티",
+     "added": true
     }
    ],
    "sources": [
-    "https://ko.wikipedia.org/wiki/쉐보레_크루즈"
+    "https://ko.wikipedia.org/wiki/쉐보레_크루즈",
+    "https://en.wikipedia.org/wiki/Chevrolet_Cruze",
+    "https://ko.wikipedia.org/wiki/GM대우_라세티"
    ],
-   "notes": "Engines = Korean spec table of facelift '어메이징 뉴 크루즈' (2015-01 to 2017-01); sedan and '크루즈 5' hatchback (hatchback 1.4T and 1.8 only). 2.0 diesel dropped with 2016MY (2015-07); 1.6 diesel (Euro 6) added 2016-02. Earlier facelift '더 퍼팩트 크루즈' 2012-06."
+   "notes": "Engines = Korean spec table of facelift '어메이징 뉴 크루즈' (2015-01 to 2017-01); sedan and '크루즈 5' hatchback (hatchback 1.4T and 1.8 only). 2.0 diesel dropped with 2016MY (2015-07); 1.6 diesel (Euro 6) added 2016-02. Earlier facelift '더 퍼팩트 크루즈' 2012-06. | Engines = Korean spec table of facelift '어메이징 뉴 크루즈' (2015-01 to 2017-01); sedan and '크루즈 5' hatchback (hatchback 1.4T and 1.8 only). 2.0 diesel dropped with 2016MY (2015-07); 1.6 diesel (Euro 6) added 2016-02. Earlier facelift '더 퍼팩트 크루즈' 2012-06. | ko: в Корее J300 с 07.11.2008 продавался как GM대우 라세티 프리미어, с 01.03.2011 — Chevrolet Cruze. «더 퍼펙트 크루즈» в статье не назван 페이스리프트(меняли бампер и решётку) — отнесён к рестайлингу условно. 14.10.2014 — исправлен заявленный расход 1.8.",
+   "start": "2008-11",
+   "end": "2017-01",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "GM대우 라세티 프리미어",
+     "from": "2008-11",
+     "to": "2011-03",
+     "source": "https://ko.wikipedia.org/wiki/GM대우_라세티"
+    },
+    {
+     "name": "до рестайлинга",
+     "native": "쉐보레 크루즈 (смена названия, не рестайлинг)",
+     "from": "2011-03",
+     "to": "2012-06",
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_크루즈"
+    },
+    {
+     "name": "рестайлинг",
+     "native": "더 퍼펙트 크루즈 (бампер, решётка)",
+     "from": "2012-06",
+     "to": "2015-01",
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_크루즈"
+    },
+    {
+     "name": "2-й рестайлинг",
+     "native": "어메이징 뉴 크루즈 (페이스 리프트)",
+     "from": "2015-01",
+     "to": "2017-01",
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_크루즈"
+    }
+   ],
+   "model_years": [
+    {
+     "year": 2011,
+     "from": "2010-09",
+     "changes": "1.6 114 → 124 л.с., лучше расход 1.8, круиз-контроль; дизель временно снят, вернулся 11.2010 (Евро-5, 163 л.с.)",
+     "source": "https://ko.wikipedia.org/wiki/GM대우_라세티"
+    },
+    {
+     "year": 2014,
+     "from": "2013-04",
+     "changes": "6AT GEN II, повторители в зеркалах",
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_크루즈"
+    },
+    {
+     "year": 2016,
+     "from": "2015-07",
+     "changes": "проекционные фары, новые цвета; дизель 2.0 исключён",
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_크루즈"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "sedan",
+     "doors": 4,
+     "seats": [
+      5
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_크루즈"
+    },
+    {
+     "body": "hatchback",
+     "doors": 5,
+     "seats": [
+      5
+     ],
+     "note": "크루즈 5, с 2011-06",
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_크루즈"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "아이덴티티",
+     "phase": "до рестайлинга",
+     "from": "2009-11",
+     "to": null,
+     "engines": [
+      "F18D4 1.8"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/GM대우_라세티"
+    },
+    {
+     "name": "LS+ / LT / LT+ / LTZ / LTZ+",
+     "phase": null,
+     "from": "2011-03",
+     "to": "2015-01",
+     "engines": [
+      "F18D4 1.8",
+      "F16D4 1.6",
+      "Z20D1 2.0 diesel",
+      "A14NET 1.4 turbo"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_크루즈"
+    },
+    {
+     "name": "더 퍼펙트 블랙",
+     "phase": "до рестайлинга",
+     "from": "2012-02",
+     "to": null,
+     "engines": [
+      "F18D4 1.8",
+      "F16D4 1.6",
+      "Z20D1 2.0 diesel"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_크루즈"
+    },
+    {
+     "name": "크루즈 터보",
+     "phase": "рестайлинг",
+     "from": "2013-10",
+     "to": null,
+     "engines": [
+      "A14NET 1.4 turbo"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_크루즈"
+    },
+    {
+     "name": "스타일 패키지",
+     "phase": "рестайлинг",
+     "from": "2014-04",
+     "to": null,
+     "engines": [
+      "A14NET 1.4 turbo",
+      "F18D4 1.8"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_크루즈"
+    },
+    {
+     "name": "래더패키지",
+     "phase": null,
+     "from": null,
+     "to": null,
+     "engines": [
+      "A14NET 1.4 turbo",
+      "F18D4 1.8",
+      "Z20D1 2.0 diesel"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_크루즈"
+    },
+    {
+     "name": "LS / LT / LT 디럭스팩 / LTZ",
+     "phase": "2-й рестайлинг",
+     "from": "2015-01",
+     "to": "2017-01",
+     "engines": [
+      "A14NET 1.4 turbo",
+      "F18D4 1.8",
+      "LVL 1.6 diesel"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_크루즈"
+    },
+    {
+     "name": "퍼펙트 블랙 에디션",
+     "phase": "2-й рестайлинг",
+     "from": "2015-10",
+     "to": null,
+     "engines": [
+      "A14NET 1.4 turbo",
+      "F18D4 1.8"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_크루즈"
+    },
+    {
+     "name": "크루즈 5 1.4 LTZ / 1.8 LTZ",
+     "phase": "2-й рестайлинг",
+     "from": "2015-01",
+     "to": "2017-01",
+     "engines": [
+      "A14NET 1.4 turbo",
+      "F18D4 1.8"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_크루즈"
+    }
+   ]
   },
   {
    "brand": "Chevrolet Korea",
@@ -25428,7 +27695,12 @@
      "kw": null,
      "gearbox": "6AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2017-01",
+     "to": "2018-07",
+     "phases": [
+      "до рестайлинга"
+     ]
     },
     {
      "fuel": "diesel",
@@ -25438,13 +27710,61 @@
      "kw": null,
      "gearbox": "6AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2017-01",
+     "to": "2018-07",
+     "phases": [
+      "до рестайлинга"
+     ]
     }
    ],
    "sources": [
     "https://ko.wikipedia.org/wiki/쉐보레_크루즈"
    ],
-   "notes": "'올 뉴 크루즈' launched 2017-01-17; Gunsan plant closure — production ended 2018-07 (domestic). Lineup lists sedan and hatchback, each 1.4T gasoline and 1.6 diesel trims. Korean table names the 1.4T engine 'A14NET' but gives 1,399 cc."
+   "notes": "'올 뉴 크루즈' launched 2017-01-17; Gunsan plant closure — production ended 2018-07 (domestic). Lineup lists sedan and hatchback, each 1.4T gasoline and 1.6 diesel trims. Korean table names the 1.4T engine 'A14NET' but gives 1,399 cc. | '올 뉴 크루즈' launched 2017-01-17; Gunsan plant closure — production ended 2018-07 (domestic). Lineup lists sedan and hatchback, each 1.4T gasoline and 1.6 diesel trims. Korean table names the 1.4T engine 'A14NET' but gives 1,399 cc. | ko: 2018-07 — конец производства (Кунсан закрыт), потом распродажа остатков (месяц не указан). Цены снижены с 08.03.2017.",
+   "start": "2017-01",
+   "end": "2018-07",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "올 뉴 크루즈",
+     "from": "2017-01",
+     "to": "2018-07",
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_크루즈"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "sedan",
+     "doors": 4,
+     "seats": [
+      5
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_크루즈"
+    },
+    {
+     "body": "hatchback",
+     "doors": 5,
+     "seats": [
+      5
+     ],
+     "note": "только в списке комплектаций",
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_크루즈"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "LS / LT / LT 디럭스 / LTZ / LTZ 디럭스",
+     "phase": "до рестайлинга",
+     "from": "2017-01",
+     "to": "2018-07",
+     "engines": [
+      "1.4 turbo (article: A14NET)",
+      "LVL 1.6 diesel"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_크루즈"
+    }
+   ]
   },
   {
    "brand": "Chevrolet Korea",
@@ -25466,7 +27786,12 @@
      "kw": null,
      "gearbox": "6AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2014-01",
+     "phases": [
+      "до рестайлинга"
+     ],
+     "special": "rent, disabled"
     },
     {
      "fuel": "diesel",
@@ -25476,7 +27801,12 @@
      "kw": null,
      "gearbox": "6AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2014-03",
+     "to": "2015-08",
+     "phases": [
+      "до рестайлинга"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -25486,7 +27816,12 @@
      "kw": null,
      "gearbox": "6AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2011-11",
+     "to": "2016-04",
+     "phases": [
+      "до рестайлинга"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -25496,13 +27831,71 @@
      "kw": null,
      "gearbox": "6AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2011-11",
+     "to": "2016-04",
+     "phases": [
+      "до рестайлинга"
+     ]
     }
    ],
    "sources": [
     "https://ko.wikipedia.org/wiki/쉐보레_말리부"
    ],
-   "notes": "Korean sale 2011-11 to 2016-04 (no facelift in Korea). 2.0 LPG only for rental and disabled-person versions (no taxi). 2.0 diesel (Aisin 6AT) added 2014-03, production stopped 2015-08 (Euro 6). Gen II 6AT from 2013MY."
+   "notes": "Korean sale 2011-11 to 2016-04 (no facelift in Korea). 2.0 LPG only for rental and disabled-person versions (no taxi). 2.0 diesel (Aisin 6AT) added 2014-03, production stopped 2015-08 (Euro 6). Gen II 6AT from 2013MY. | Korean sale 2011-11 to 2016-04 (no facelift in Korea). 2.0 LPG only for rental and disabled-person versions (no taxi). 2.0 diesel (Aisin 6AT) added 2014-03, production stopped 2015-08 (Euro 6). Gen II 6AT from 2013MY. | ko: в Корее показан 04.10.2011, продажи с 10.11.2011; рестайлинга 2013 (США, Китай) в Корее не было.",
+   "start": "2011-11",
+   "end": "2016-04",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "말리부",
+     "from": "2011-11",
+     "to": "2016-04",
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_말리부"
+    }
+   ],
+   "model_years": [
+    {
+     "year": 2013,
+     "from": "2012-09",
+     "changes": "6AT Gen II",
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_말리부"
+    },
+    {
+     "year": 2014,
+     "from": "2013-11",
+     "changes": "контроль слепых зон, MyLink с камерой и голосом, дефлекторы 2-го ряда",
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_말리부"
+    }
+   ],
+   "special_versions": [
+    {
+     "kind": "rent",
+     "name": "2.0 LPG 렌터카",
+     "engine": "LBN 2.0 LPG",
+     "from": "2014-01",
+     "to": null,
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_말리부"
+    },
+    {
+     "kind": "disabled",
+     "name": "2.0 LPG 장애인용",
+     "engine": "LBN 2.0 LPG",
+     "from": "2014-01",
+     "to": null,
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_말리부"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "sedan",
+     "doors": 4,
+     "seats": [
+      5
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_말리부"
+    }
+   ]
   },
   {
    "brand": "Chevrolet Korea",
@@ -25526,7 +27919,12 @@
      "kw": null,
      "gearbox": "6AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2016-05",
+     "to": "2018-11",
+     "phases": [
+      "до рестайлинга"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -25536,7 +27934,12 @@
      "kw": null,
      "gearbox": "6AT (as stated in Korean table)",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2018-11",
+     "to": "2023-05",
+     "phases": [
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "diesel",
@@ -25546,7 +27949,12 @@
      "kw": null,
      "gearbox": "6AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2018-11",
+     "to": "2020-06",
+     "phases": [
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "hybrid",
@@ -25556,7 +27964,13 @@
      "kw": null,
      "gearbox": "6AT (as stated in Korean table)",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2016-07",
+     "to": "2019-11",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -25566,13 +27980,48 @@
      "kw": null,
      "gearbox": "6AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2016-05",
+     "to": "2023-05",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     }
    ],
    "sources": [
-    "https://ko.wikipedia.org/wiki/쉐보레_말리부"
+    "https://ko.wikipedia.org/wiki/쉐보레_말리부",
+    "https://en.wikipedia.org/wiki/Chevrolet_Malibu"
    ],
-   "notes": "'올 뉴 말리부' launched 2016-05-23 (1.5T, 2.0T; 1.8 hybrid added 2016-07; hybrid motors 69 kW + 78 kW). Facelift '더 뉴 말리부' 2018-11-26: 1.5T replaced by 1.35T (L3T), 1.6 diesel added (dropped 2020-06), hybrid re-launched 2019-04 and dropped 2019-11. Production ended 2022-10, sold until 2023-05-13. Korean table gives 6AT for every version."
+   "notes": "'올 뉴 말리부' launched 2016-05-23 (1.5T, 2.0T; 1.8 hybrid added 2016-07; hybrid motors 69 kW + 78 kW). Facelift '더 뉴 말리부' 2018-11-26: 1.5T replaced by 1.35T (L3T), 1.6 diesel added (dropped 2020-06), hybrid re-launched 2019-04 and dropped 2019-11. Production ended 2022-10, sold until 2023-05-13. Korean table gives 6AT for every version. | '올 뉴 말리부' launched 2016-05-23 (1.5T, 2.0T; 1.8 hybrid added 2016-07; hybrid motors 69 kW + 78 kW). Facelift '더 뉴 말리부' 2018-11-26: 1.5T replaced by 1.35T (L3T), 1.6 diesel added (dropped 2020-06), hybrid re-launched 2019-04 and dropped 2019-11. Production ended 2022-10, sold until 2023-05-13. Korean table gives 6AT for every version. | ko: предзаказ 27.04.2016, продажи 23.05.2016; производство закончено 10.2022 (Пупхён-2), остатки до 13.05.2023.",
+   "start": "2016-05",
+   "end": "2023-05",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "올 뉴 말리부",
+     "from": "2016-05",
+     "to": "2018-11",
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_말리부"
+    },
+    {
+     "name": "рестайлинг",
+     "native": "더 뉴 말리부",
+     "from": "2018-11",
+     "to": "2023-05",
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_말리부"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "sedan",
+     "doors": 4,
+     "seats": [
+      5
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_말리부"
+    }
+   ]
   },
   {
    "brand": "Chevrolet Korea",
@@ -25597,13 +28046,152 @@
      "kw": null,
      "gearbox": "6MT / 6AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2013-11",
+     "to": "2019-03",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1598,
+     "name": "F16D4 1.6",
+     "ps": 114,
+     "kw": null,
+     "gearbox": "5MT / 6AT",
+     "drive": "FWD",
+     "market": "KR",
+     "from": "2011-02",
+     "to": "2014-10",
+     "phases": [
+      "до рестайлинга"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_아베오",
+     "added": true
     }
    ],
    "sources": [
     "https://ko.wikipedia.org/wiki/쉐보레_아베오"
    ],
-   "notes": "Korean launch 2011-02 (hatchback), sedan 2011-05. 2015MY (2014-10): 1.4 turbo applied to all trims (earlier 1.6 F16D4 114 PS 5MT/6AT; RS turbo hatchback 130 PS from 2013-11). Facelift '더 뉴 아베오' 2016-09; Korean sales ended 2019-03 (export production to 2019-06). Perfect Black edition 2015-10."
+   "notes": "Korean launch 2011-02 (hatchback), sedan 2011-05. 2015MY (2014-10): 1.4 turbo applied to all trims (earlier 1.6 F16D4 114 PS 5MT/6AT; RS turbo hatchback 130 PS from 2013-11). Facelift '더 뉴 아베오' 2016-09; Korean sales ended 2019-03 (export production to 2019-06). Perfect Black edition 2015-10. | Korean launch 2011-02 (hatchback), sedan 2011-05. 2015MY (2014-10): 1.4 turbo applied to all trims (earlier 1.6 F16D4 114 PS 5MT/6AT; RS turbo hatchback 130 PS from 2013-11). Facelift '더 뉴 아베오' 2016-09; Korean sales ended 2019-03 (export production to 2019-06). Perfect Black edition 2015-10. | ko: предзаказ 더 뉴 아베오 с 06.09.2016; продажи в Корее закончены 03.2019.",
+   "start": "2011-02",
+   "end": "2019-03",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "아베오",
+     "from": "2011-02",
+     "to": "2016-09",
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_아베오"
+    },
+    {
+     "name": "рестайлинг",
+     "native": "더 뉴 아베오 (페이스 리프트)",
+     "from": "2016-09",
+     "to": "2019-03",
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_아베오"
+    }
+   ],
+   "model_years": [
+    {
+     "year": 2013,
+     "from": "2012-08",
+     "changes": "MyLink, 6AT Gen2, ABS и шторки стандартно",
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_아베오"
+    },
+    {
+     "year": 2014,
+     "from": "2013-06",
+     "changes": "повторители в зеркалах; у хэтчбека Fun Edition и LS 스탠다드 (вместо L 스타 и LS 고급형)",
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_아베오"
+    },
+    {
+     "year": 2015,
+     "from": "2014-10",
+     "changes": "1.4 турбо во всех комплектациях; ESC, TPMS, HSA, круиз стандартно",
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_아베오"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "hatchback",
+     "doors": 5,
+     "seats": [
+      5
+     ],
+     "note": "с 2011-02",
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_아베오"
+    },
+    {
+     "body": "sedan",
+     "doors": 4,
+     "seats": [
+      5
+     ],
+     "note": "с 2011-05",
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_아베오"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "L 스타 / LS 고급형 (해치백)",
+     "phase": "до рестайлинга",
+     "from": "2011-02",
+     "to": "2013-06",
+     "engines": [
+      "F16D4 1.6"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_아베오"
+    },
+    {
+     "name": "LS 스탠다드 (해치백)",
+     "phase": "до рестайлинга",
+     "from": "2013-06",
+     "to": null,
+     "engines": [
+      "F16D4 1.6"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_아베오"
+    },
+    {
+     "name": "펀 에디션 (해치백)",
+     "phase": "до рестайлинга",
+     "from": "2013-06",
+     "to": null,
+     "engines": [],
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_아베오"
+    },
+    {
+     "name": "RS 터보 (해치백)",
+     "phase": "до рестайлинга",
+     "from": "2013-11",
+     "to": null,
+     "engines": [
+      "U14NFT 1.4 Ecotec turbo"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_아베오"
+    },
+    {
+     "name": "스포츠 패키지 (세단)",
+     "phase": "до рестайлинга",
+     "from": "2014-06",
+     "to": null,
+     "engines": [],
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_아베오"
+    },
+    {
+     "name": "퍼펙트 블랙 에디션",
+     "phase": "до рестайлинга",
+     "from": "2015-10",
+     "to": null,
+     "engines": [
+      "U14NFT 1.4 Ecotec turbo"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_아베오"
+    }
+   ]
   },
   {
    "brand": "Chevrolet Korea",
@@ -25625,7 +28213,12 @@
      "kw": null,
      "gearbox": "6AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2015-08",
+     "to": "2020-02",
+     "phases": [
+      "до рестайлинга"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -25635,14 +28228,53 @@
      "kw": null,
      "gearbox": "6AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2015-08",
+     "to": "2020-02",
+     "phases": [
+      "до рестайлинга"
+     ]
     }
    ],
    "sources": [
     "https://ko.wikipedia.org/wiki/쉐보레_임팔라",
     "https://en.wikipedia.org/wiki/Chevrolet_Impala"
    ],
-   "notes": "Imported from the USA as an export vehicle (2016 MY in Korea); Korean pre-orders 2015-07-31, sales from 2015-08 (KO). EN infobox: model years 2015–2020 (South Korea). Korean article does not give the end of Korean sales."
+   "notes": "Imported from the USA as an export vehicle (2016 MY in Korea); Korean pre-orders 2015-07-31, sales from 2015-08 (KO). EN infobox: model years 2015–2020 (South Korea). Korean article does not give the end of Korean sales. | Imported from the USA as an export vehicle (2016 MY in Korea); Korean pre-orders 2015-07-31, sales from 2015-08 (KO). EN infobox: model years 2015–2020 (South Korea). Korean article does not give the end of Korean sales. | ko: предзаказ с 31.07.2015, продажи с 08.2015; в 2020 удалён с сайта, снят 27.02.2020 (одна машина продана в 11.2023).",
+   "start": "2015-08",
+   "end": "2020-02",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "임팔라 (10세대)",
+     "from": "2015-08",
+     "to": "2020-02",
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_임팔라"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "sedan",
+     "doors": 4,
+     "seats": [
+      5
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_임팔라"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "3.6 LTZ",
+     "phase": "до рестайлинга",
+     "from": null,
+     "to": null,
+     "engines": [
+      "LFX 3.6 V6"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_임팔라",
+     "note": "упомянута только в разделе о сериалах"
+    }
+   ]
   },
   {
    "brand": "Chevrolet Korea",
@@ -25679,7 +28311,13 @@
      "kw": null,
      "gearbox": "6AT (6MT also after 2016 facelift)",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2013-02",
+     "to": "2021-01",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "diesel",
@@ -25689,13 +28327,157 @@
      "kw": null,
      "gearbox": "6AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2015-09",
+     "to": "2020-12",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.4 turbo (직분사, 155마력)",
+     "ps": null,
+     "hp_ko": 155,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "KR",
+     "from": "2021-01",
+     "to": "2022-10",
+     "phases": [
+      "рестайлинг"
+     ],
+     "note": "в ko «155마력» без кода и объёма",
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_트랙스",
+     "added": true
     }
    ],
    "sources": [
     "https://ko.wikipedia.org/wiki/쉐보레_트랙스"
    ],
-   "notes": "Korean sales from 2013-02-25; 1.6 diesel from 2015-09 (pre-orders 2015-07); facelift '더 뉴 트랙스' 2016-10-17; diesel dropped 2020-12; 2021-01 the 140 PS MPI 1.4T was replaced by a 155 hp direct-injection 1.4 turbo (hp only, no PS/cc given). Domestic version FWD only (no AWD). Production ended 2022-10, removed from GM Korea website 2022-11."
+   "notes": "Korean sales from 2013-02-25; 1.6 diesel from 2015-09 (pre-orders 2015-07); facelift '더 뉴 트랙스' 2016-10-17; diesel dropped 2020-12; 2021-01 the 140 PS MPI 1.4T was replaced by a 155 hp direct-injection 1.4 turbo (hp only, no PS/cc given). Domestic version FWD only (no AWD). Production ended 2022-10, removed from GM Korea website 2022-11. | Korean sales from 2013-02-25; 1.6 diesel from 2015-09 (pre-orders 2015-07); facelift '더 뉴 트랙스' 2016-10-17; diesel dropped 2020-12; 2021-01 the 140 PS MPI 1.4T was replaced by a 155 hp direct-injection 1.4 turbo (hp only, no PS/cc given). Domestic version FWD only (no AWD). Production ended 2022-10, removed from GM Korea website 2022-11. | ko: продажи с 25.02.2013; производство закончено 10.2022, удалён с сайта 11.2022. В Корее только FWD.",
+   "start": "2013-02",
+   "end": "2022-11",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "트랙스",
+     "from": "2013-02",
+     "to": "2016-10",
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_트랙스"
+    },
+    {
+     "name": "рестайлинг",
+     "native": "더 뉴 트랙스 (페이스리프트)",
+     "from": "2016-10",
+     "to": "2022-11",
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_트랙스"
+    }
+   ],
+   "model_years": [
+    {
+     "year": 2015,
+     "from": "2014-07",
+     "changes": "новые 18-дюймовые диски, комплектация LT 레더 패키지",
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_트랙스"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "suv",
+     "doors": 5,
+     "seats": [
+      5
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_트랙스"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "LS / LS 디럭스 / LT / LTZ",
+     "phase": "до рестайлинга",
+     "from": "2013-02",
+     "to": "2016-10",
+     "engines": [
+      "K14NET 1.4 turbo (MPI)",
+      "LVL 1.6 diesel"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_트랙스"
+    },
+    {
+     "name": "LT 디럭스 (→ LT 레더 패키지)",
+     "phase": "до рестайлинга",
+     "from": null,
+     "to": "2016-10",
+     "engines": [
+      "K14NET 1.4 turbo (MPI)",
+      "LVL 1.6 diesel"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_트랙스"
+    },
+    {
+     "name": "프리미엄 에디션",
+     "phase": "до рестайлинга",
+     "from": "2015-04",
+     "to": null,
+     "engines": [
+      "K14NET 1.4 turbo (MPI)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_트랙스"
+    },
+    {
+     "name": "퍼펙트 블랙 에디션",
+     "phase": "до рестайлинга",
+     "from": "2015-10",
+     "to": null,
+     "engines": [
+      "K14NET 1.4 turbo (MPI)",
+      "LVL 1.6 diesel"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_트랙스"
+    },
+    {
+     "name": "LS / LS 디럭스 / LT / LT 디럭스 / LT 코어",
+     "phase": "рестайлинг",
+     "from": "2016-10",
+     "to": "2022-11",
+     "engines": [
+      "K14NET 1.4 turbo (MPI)",
+      "LVL 1.6 diesel"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_트랙스"
+    },
+    {
+     "name": "LTZ (→ 프리미어)",
+     "phase": "рестайлинг",
+     "from": "2016-10",
+     "to": "2022-11",
+     "engines": [
+      "K14NET 1.4 turbo (MPI)",
+      "LVL 1.6 diesel"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_트랙스"
+    },
+    {
+     "name": "퍼펙트 블랙",
+     "phase": "рестайлинг",
+     "from": null,
+     "to": null,
+     "engines": [],
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_트랙스"
+    },
+    {
+     "name": "블레이드 에디션",
+     "phase": "рестайлинг",
+     "from": null,
+     "to": null,
+     "engines": [],
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_트랙스"
+    }
+   ]
   },
   {
    "brand": "Chevrolet Korea",
@@ -25719,14 +28501,47 @@
      "kw": null,
      "gearbox": "8AT",
      "drive": null,
-     "market": "KR"
+     "market": "KR",
+     "from": "2019-08",
+     "to": "2024",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     }
    ],
    "sources": [
     "https://ko.wikipedia.org/wiki/쉐보레_콜로라도",
     "https://en.wikipedia.org/wiki/Chevrolet_Colorado"
    ],
-   "notes": "Imported from USA; Korean launch 2019-08-26 (pre-orders), deliveries from 2019-11; registered as a truck. Engine 312마력 (unit not specified), Korean combined 8.3 km/L. Facelift launched in Korea 2020-09-15. EN infobox: 2019–2024 (South Korea)."
+   "notes": "Imported from USA; Korean launch 2019-08-26 (pre-orders), deliveries from 2019-11; registered as a truck. Engine 312마력 (unit not specified), Korean combined 8.3 km/L. Facelift launched in Korea 2020-09-15. EN infobox: 2019–2024 (South Korea). | Imported from USA; Korean launch 2019-08-26 (pre-orders), deliveries from 2019-11; registered as a truck. Engine 312마력 (unit not specified), Korean combined 8.3 km/L. Facelift launched in Korea 2020-09-15. EN infobox: 2019–2024 (South Korea). | ko: рестайлинг — предзаказ с 24.08.2020, продажи с 15.09.2020.",
+   "start": "2019-08",
+   "end": "2024",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "콜로라도",
+     "from": "2019-08",
+     "to": "2020-09",
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_콜로라도"
+    },
+    {
+     "name": "рестайлинг",
+     "native": "콜로라도 페이스리프트 (앞 범퍼 변경)",
+     "from": "2020-09",
+     "to": "2024",
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_콜로라도"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "pickup",
+     "doors": null,
+     "seats": [],
+     "note": "омологирован как грузовик (화물차)",
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_콜로라도"
+    }
+   ]
   },
   {
    "brand": "Chevrolet Korea",
@@ -25748,14 +28563,38 @@
      "kw": null,
      "gearbox": "8AT",
      "drive": null,
-     "market": "KR"
+     "market": "KR",
+     "from": "2024-07",
+     "to": "2026-05",
+     "phases": [
+      "до рестайлинга"
+     ]
     }
    ],
    "sources": [
     "https://ko.wikipedia.org/wiki/쉐보레_콜로라도",
     "https://en.wikipedia.org/wiki/Chevrolet_Colorado"
    ],
-   "notes": "Korean launch 2024-07-15, combined 8.1 km/L; L3B 314마력/54 kg·m version for Korea; imports stopped 2026-05, replaced by GMC Canyon. From 2026 MY L4B 310마력 (global). EN infobox: 2024–2026 (South Korea), 8-speed 8L80; 2026– GMC Canyon in Korea."
+   "notes": "Korean launch 2024-07-15, combined 8.1 km/L; L3B 314마력/54 kg·m version for Korea; imports stopped 2026-05, replaced by GMC Canyon. From 2026 MY L4B 310마력 (global). EN infobox: 2024–2026 (South Korea), 8-speed 8L80; 2026– GMC Canyon in Korea. | Korean launch 2024-07-15, combined 8.1 km/L; L3B 314마력/54 kg·m version for Korea; imports stopped 2026-05, replaced by GMC Canyon. From 2026 MY L4B 310마력 (global). EN infobox: 2024–2026 (South Korea), 8-speed 8L80; 2026– GMC Canyon in Korea. | ko: ввоз прекращён 05.2026 после распродажи первых 400 машин; замена — GMC Canyon (в Корее с 27.01.2026).",
+   "start": "2024-07",
+   "end": "2026-05",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "콜로라도 (3세대)",
+     "from": "2024-07",
+     "to": "2026-05",
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_콜로라도"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "pickup",
+     "doors": null,
+     "seats": [],
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_콜로라도"
+    }
+   ]
   },
   {
    "brand": "Chevrolet Korea",
@@ -25779,14 +28618,54 @@
      "kw": 150,
      "gearbox": null,
      "drive": "FWD",
-     "market": "global"
+     "market": "global",
+     "from": "2017-04",
+     "to": "2023-12",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     }
    ],
    "sources": [
     "https://ko.wikipedia.org/wiki/쉐보레_볼트",
     "https://en.wikipedia.org/wiki/Chevrolet_Bolt"
    ],
-   "notes": "Imported from USA; Korean launch 2017-04; Korean certified range 383 km (2017–2019 MY) / 414 km (2020–2023 MY); facelift 2021-02; Korean sales ended 2023-12. Motor 150 kW (200 hp) from infobox (global). EN: Korean order books opened 2017-03-18, first 400 units sold out in 2 hours; battery 60 kWh (2017–2019) / 66 kWh (2020–2023). 2nd-gen Bolt (2026–) — Korean sale not stated in either article."
+   "notes": "Imported from USA; Korean launch 2017-04; Korean certified range 383 km (2017–2019 MY) / 414 km (2020–2023 MY); facelift 2021-02; Korean sales ended 2023-12. Motor 150 kW (200 hp) from infobox (global). EN: Korean order books opened 2017-03-18, first 400 units sold out in 2 hours; battery 60 kWh (2017–2019) / 66 kWh (2020–2023). 2nd-gen Bolt (2026–) — Korean sale not stated in either article. | Imported from USA; Korean launch 2017-04; Korean certified range 383 km (2017–2019 MY) / 414 km (2020–2023 MY); facelift 2021-02; Korean sales ended 2023-12. Motor 150 kW (200 hp) from infobox (global). EN: Korean order books opened 2017-03-18, first 400 units sold out in 2 hours; battery 60 kWh (2017–2019) / 66 kWh (2020–2023). 2nd-gen Bolt (2026–) — Korean sale not stated in either article. | ko: производство закончено 20.12.2023, в Корее снят 12.2023.",
+   "start": "2017-04",
+   "end": "2023-12",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "볼트 EV",
+     "from": "2017-04",
+     "to": "2021-02",
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_볼트"
+    },
+    {
+     "name": "рестайлинг",
+     "native": "볼트 EV 페이스리프트",
+     "from": "2021-02",
+     "to": "2023-12",
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_볼트"
+    }
+   ],
+   "model_years": [
+    {
+     "year": 2020,
+     "from": null,
+     "changes": "запас хода по корейскому стандарту 383 → 414 км (2020–2023 MY)",
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_볼트"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "hatchback",
+     "doors": 5,
+     "seats": [],
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_볼트"
+    }
+   ]
   },
   {
    "brand": "Chevrolet Korea",
@@ -25810,7 +28689,12 @@
      "kw": null,
      "gearbox": "6AT",
      "drive": "FWD/AWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2018-06",
+     "to": "2021-03",
+     "phases": [
+      "до рестайлинга"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -25820,14 +28704,47 @@
      "kw": null,
      "gearbox": "6AT",
      "drive": "FWD/AWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2022-06",
+     "to": "2024",
+     "phases": [
+      "рестайлинг"
+     ]
     }
    ],
    "sources": [
     "https://ko.wikipedia.org/wiki/쉐보레_이쿼녹스",
     "https://en.wikipedia.org/wiki/Chevrolet_Equinox"
    ],
-   "notes": "Imported from Mexico to replace Captiva. Korean launch 2018-06-07 with Opel 1.6 diesel (2WD and 4WD per Korean table); diesel imports stopped 2021-03. Facelift with 172마력 1.5 turbo (unit not specified) launched in Korea 2022-06; 6AT for Korea throughout; both FWD and 4WD sold. Imports stopped 2024 before 4th gen. EN infobox: model years 2018–2024 (South Korea). 4th gen (2024–) not listed for Korea in either article."
+   "notes": "Imported from Mexico to replace Captiva. Korean launch 2018-06-07 with Opel 1.6 diesel (2WD and 4WD per Korean table); diesel imports stopped 2021-03. Facelift with 172마력 1.5 turbo (unit not specified) launched in Korea 2022-06; 6AT for Korea throughout; both FWD and 4WD sold. Imports stopped 2024 before 4th gen. EN infobox: model years 2018–2024 (South Korea). 4th gen (2024–) not listed for Korea in either article. | Imported from Mexico to replace Captiva. Korean launch 2018-06-07 with Opel 1.6 diesel (2WD and 4WD per Korean table); diesel imports stopped 2021-03. Facelift with 172마력 1.5 turbo (unit not specified) launched in Korea 2022-06; 6AT for Korea throughout; both FWD and 4WD sold. Imports stopped 2024 before 4th gen. EN infobox: model years 2018–2024 (South Korea). 4th gen (2024–) not listed for Korea in either article. | ko: перерыв в продажах 03.2021 – 06.2022 (ввоз дизеля прекращён, бензин ждал сертификации). Ввоз прекращён в 2024 (месяц не указан).",
+   "start": "2018-06",
+   "end": "2024",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "이쿼녹스",
+     "from": "2018-06",
+     "to": "2021-03",
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_이쿼녹스"
+    },
+    {
+     "name": "рестайлинг",
+     "native": "이쿼녹스 페이스리프트",
+     "from": "2022-06",
+     "to": "2024",
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_이쿼녹스"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "suv",
+     "doors": 5,
+     "seats": [
+      5
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_이쿼녹스"
+    }
+   ]
   },
   {
    "brand": "Chevrolet Korea",
@@ -25851,14 +28768,46 @@
      "kw": null,
      "gearbox": "9AT",
      "drive": null,
-     "market": "KR"
+     "market": "KR",
+     "from": "2019-09",
+     "to": "2025-03",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     }
    ],
    "sources": [
     "https://ko.wikipedia.org/wiki/쉐보레_트래버스",
     "https://en.wikipedia.org/wiki/Chevrolet_Traverse"
    ],
-   "notes": "Imported from USA; Korean launch 2019-09-03, only the V6 3.6 (314마력, unit not specified; 9AT per gen description) came to Korea. Hexagonal-grille facelift launched in Korea 2022-01-26, powertrain unchanged. Korean sales ended 2025-03; 3rd gen not sold in Korea (GMC Acadia instead). EN infobox: model years 2019–2025 (South Korea); 9-speed 9T65 automatic."
+   "notes": "Imported from USA; Korean launch 2019-09-03, only the V6 3.6 (314마력, unit not specified; 9AT per gen description) came to Korea. Hexagonal-grille facelift launched in Korea 2022-01-26, powertrain unchanged. Korean sales ended 2025-03; 3rd gen not sold in Korea (GMC Acadia instead). EN infobox: model years 2019–2025 (South Korea); 9-speed 9T65 automatic.",
+   "start": "2019-09",
+   "end": "2025-03",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "트래버스",
+     "from": "2019-09",
+     "to": "2022-01",
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_트래버스"
+    },
+    {
+     "name": "рестайлинг",
+     "native": "트래버스 페이스리프트 (육각 그릴)",
+     "from": "2022-01",
+     "to": "2025-03",
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_트래버스"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "suv",
+     "doors": 5,
+     "seats": [],
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_트래버스"
+    }
+   ]
   },
   {
    "brand": "Chevrolet Korea",
@@ -25883,14 +28832,58 @@
      "kw": null,
      "gearbox": "10AT",
      "drive": null,
-     "market": "KR"
+     "market": "KR",
+     "from": "2022-01",
+     "to": "2025-03",
+     "phases": [
+      "до рестайлинга"
+     ]
     }
    ],
    "sources": [
     "https://ko.wikipedia.org/wiki/쉐보레_타호",
     "https://en.wikipedia.org/wiki/Chevrolet_Tahoe"
    ],
-   "notes": "First Tahoe officially sold in Korea; pre-orders from 2022-01-12. Only the 426마력 (unit not specified) V8 6.2 came to Korea (no diesel), Korean combined 6.4 km/L; 10AT per gen description. Korean sales of the pre-facelift ended 2025-03-02; facelift not sold in Korea. EN: Korean-spec only High Country and Dark Night Edition, L87 6.2 V8, built in Arlington; Korean sales began 2022-04-18; withdrawn 2024 (EN) / 2025-03 (KO)."
+   "notes": "First Tahoe officially sold in Korea; pre-orders from 2022-01-12. Only the 426마력 (unit not specified) V8 6.2 came to Korea (no diesel), Korean combined 6.4 km/L; 10AT per gen description. Korean sales of the pre-facelift ended 2025-03-02; facelift not sold in Korea. EN: Korean-spec only High Country and Dark Night Edition, L87 6.2 V8, built in Arlington; Korean sales began 2022-04-18; withdrawn 2024 (EN) / 2025-03 (KO). | First Tahoe officially sold in Korea; pre-orders from 2022-01-12. Only the 426마력 (unit not specified) V8 6.2 came to Korea (no diesel), Korean combined 6.4 km/L; 10AT per gen description. Korean sales of the pre-facelift ended 2025-03-02; facelift not sold in Korea. EN: Korean-spec only High Country and Dark Night Edition, L87 6.2 V8, built in Arlington; Korean sales began 2022-04-18; withdrawn 2024 (EN) / 2025-03 (KO). | ko: продажи закончены 02.03.2025; рестайлинг (показан в США 29.11.2023) в Корее не продавался.",
+   "start": "2022-01",
+   "end": "2025-03",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "타호 (5세대 초기형)",
+     "from": "2022-01",
+     "to": "2025-03",
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_타호"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "suv",
+     "doors": 5,
+     "seats": [],
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_타호"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "High Country",
+     "phase": null,
+     "from": null,
+     "to": null,
+     "engines": [],
+     "source": null,
+     "note": "из входного файла; фаза и даты в статье не указаны"
+    },
+    {
+     "name": "Dark Night Edition",
+     "phase": null,
+     "from": null,
+     "to": null,
+     "engines": [],
+     "source": null,
+     "note": "из входного файла; фаза и даты в статье не указаны"
+    }
+   ]
   },
   {
    "brand": "Chevrolet Korea",
@@ -25920,7 +28913,12 @@
      "kw": null,
      "gearbox": "6AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2015-09",
+     "to": "2018-12",
+     "phases": [
+      "до рестайлинга"
+     ]
     },
     {
      "fuel": "diesel",
@@ -25930,7 +28928,11 @@
      "kw": null,
      "gearbox": "6MT / 6AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2011-02",
+     "phases": [
+      "до рестайлинга"
+     ]
     },
     {
      "fuel": "lpg",
@@ -25940,14 +28942,116 @@
      "kw": null,
      "gearbox": "6AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2011-07",
+     "to": "2018-12",
+     "phases": [
+      "до рестайлинга"
+     ]
     }
    ],
    "sources": [
     "https://ko.wikipedia.org/wiki/쉐보레_올란도",
     "https://en.wikipedia.org/wiki/Chevrolet_Orlando"
    ],
-   "notes": "Built in Gunsan; launched 2011-02-09 (5/7 seats). 2.0 diesel 6MT dropped early for low sales. 2.0 LPGi from 2011-07 (also LPG taxi, 5 seats, from 2012). 2016MY (2015-09-01): Euro 6 1.6 diesel added. Production ended 2018-07, sold out by end of 2018. Article does not say exactly when the 2.0 diesel ended. EN: Korean-market diesel updated in 2015 for Euro 6 to the Opel 1.6 CDTi (EN claims all Korean diesel Orlandos used it, which conflicts with the Korean article's 2.0 Z20D1 entry)."
+   "notes": "Built in Gunsan; launched 2011-02-09 (5/7 seats). 2.0 diesel 6MT dropped early for low sales. 2.0 LPGi from 2011-07 (also LPG taxi, 5 seats, from 2012). 2016MY (2015-09-01): Euro 6 1.6 diesel added. Production ended 2018-07, sold out by end of 2018. Article does not say exactly when the 2.0 diesel ended. EN: Korean-market diesel updated in 2015 for Euro 6 to the Opel 1.6 CDTi (EN claims all Korean diesel Orlandos used it, which conflicts with the Korean article's 2.0 Z20D1 entry). | Built in Gunsan; launched 2011-02-09 (5/7 seats). 2.0 diesel 6MT dropped early for low sales. 2.0 LPGi from 2011-07 (also LPG taxi, 5 seats, from 2012). 2016MY (2015-09-01): Euro 6 1.6 diesel added. Production ended 2018-07, sold out by end of 2018. Article does not say exactly when the 2.0 diesel ended. EN: Korean-market diesel updated in 2015 for Euro 6 to the Opel 1.6 CDTi (EN claims all Korean diesel Orlandos used it, which conflicts with the Korean article's 2.0 Z20D1 entry). | ko: показ 09.02.2011, продажи с 02.03.2011; производство закончено 07.2018 (Кунсан), остатки распроданы к концу 2018 (месяц 12 — условно).",
+   "start": "2011-02",
+   "end": "2018-12",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "올란도",
+     "from": "2011-02",
+     "to": "2018-12",
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_올란도"
+    }
+   ],
+   "model_years": [
+    {
+     "year": 2013,
+     "from": "2012-07",
+     "changes": "6-позиционное электросиденье водителя, TPMS",
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_올란도"
+    },
+    {
+     "year": 2014,
+     "from": "2013-07",
+     "changes": "6AT GEN II (у LPG — с 10.10.2013), повторители в зеркалах",
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_올란도"
+    },
+    {
+     "year": 2016,
+     "from": "2015-09",
+     "changes": "дизель 1.6 (Евро-6), комплектации LT 컨비니언스 и 다이나믹",
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_올란도"
+    }
+   ],
+   "special_versions": [
+    {
+     "kind": "taxi",
+     "name": "올란도 LPG 택시 (5인승)",
+     "engine": "LBN 2.0 LPGi",
+     "from": "2012-10",
+     "to": "2018-12",
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_올란도",
+     "note": "предзаказ с 29.10.2012"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "mpv",
+     "doors": 5,
+     "seats": [
+      5,
+      7
+     ],
+     "note": "такси — 5 мест",
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_올란도"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "LS / LT / LTZ",
+     "phase": "до рестайлинга",
+     "from": "2011-02",
+     "to": null,
+     "engines": [],
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_올란도"
+    },
+    {
+     "name": "캠퍼 패키지",
+     "phase": "до рестайлинга",
+     "from": "2014-01",
+     "to": null,
+     "engines": [],
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_올란도",
+     "note": "предзаказ с 26.01.2014"
+    },
+    {
+     "name": "LT 컨비니언스",
+     "phase": "до рестайлинга",
+     "from": "2015-09",
+     "to": null,
+     "engines": [],
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_올란도"
+    },
+    {
+     "name": "다이나믹",
+     "phase": "до рестайлинга",
+     "from": "2015-09",
+     "to": null,
+     "engines": [],
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_올란도"
+    },
+    {
+     "name": "퍼펙트 블랙 에디션",
+     "phase": "до рестайлинга",
+     "from": "2015-10",
+     "to": null,
+     "engines": [],
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_올란도"
+    }
+   ]
   },
   {
    "brand": "Chevrolet Korea",
@@ -25975,7 +29079,12 @@
      "kw": null,
      "gearbox": "6AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2011-12",
+     "to": "2016-03",
+     "phases": [
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "diesel",
@@ -25985,7 +29094,12 @@
      "kw": null,
      "gearbox": "6AT (Aisin)",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2016-03",
+     "to": "2018-09",
+     "phases": [
+      "2-й рестайлинг"
+     ]
     },
     {
      "fuel": "diesel",
@@ -25995,7 +29109,12 @@
      "kw": null,
      "gearbox": "6MT / 6AT",
      "drive": "FWD/AWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2011-04",
+     "to": "2016-03",
+     "phases": [
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -26012,7 +29131,84 @@
     "https://ko.wikipedia.org/wiki/쉐보레_캡티바",
     "https://en.wikipedia.org/wiki/Chevrolet_Captiva"
    ],
-   "notes": "Korean name changed from GM Daewoo Winstorm to Captiva 2011-04-18 (5/7 seats). 2016-03-21 facelift: Euro 6 2.0 diesel (A20DTH) with Aisin 6AT, AWD dropped. Korean table lists all Euro 5/6 versions without exact years for each. Production ended 2018-05, sold out 2018-09 (replaced by Equinox). EN: replaced in South Korea by Equinox in August 2018; 2.0 turbo-diesel supplied by VM Motori."
+   "notes": "Korean name changed from GM Daewoo Winstorm to Captiva 2011-04-18 (5/7 seats). 2016-03-21 facelift: Euro 6 2.0 diesel (A20DTH) with Aisin 6AT, AWD dropped. Korean table lists all Euro 5/6 versions without exact years for each. Production ended 2018-05, sold out 2018-09 (replaced by Equinox). EN: replaced in South Korea by Equinox in August 2018; 2.0 turbo-diesel supplied by VM Motori. | Korean name changed from GM Daewoo Winstorm to Captiva 2011-04-18 (5/7 seats). 2016-03-21 facelift: Euro 6 2.0 diesel (A20DTH) with Aisin 6AT, AWD dropped. Korean table lists all Euro 5/6 versions without exact years for each. Production ended 2018-05, sold out 2018-09 (replaced by Equinox). EN: replaced in South Korea by Equinox in August 2018; 2.0 turbo-diesel supplied by VM Motori. | ko: с 25.12.2011 — дизель 2.0 и боковые/шторковые подушки во всех комплектациях. Производство закончено 05.2018, остатки до 09.2018.",
+   "start": "2011-04",
+   "end": "2018-09",
+   "phases": [
+    {
+     "name": "рестайлинг",
+     "native": "캡티바 (윈스톰의 페이스 리프트)",
+     "from": "2011-04",
+     "to": "2016-03",
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_캡티바"
+    },
+    {
+     "name": "2-й рестайлинг",
+     "native": "캡티바 페이스 리프트 (유로 6)",
+     "from": "2016-03",
+     "to": "2018-09",
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_캡티바"
+    }
+   ],
+   "model_years": [
+    {
+     "year": 2013,
+     "from": "2013-02",
+     "changes": "6AT GEN II, LED задние фонари, подсветка порогов, сдвоенные квадратные патрубки",
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_캡티바"
+    },
+    {
+     "year": 2014,
+     "from": "2013-12",
+     "changes": "комплектация LT 스마트 (2.2), цвета Dark Burgundy и Espresso Brown",
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_캡티바"
+    },
+    {
+     "year": 2015,
+     "from": "2014-07",
+     "changes": "пакет 어드벤처 (рейлинги-поперечины, подножки), ЖК-панель приборов во всех комплектациях",
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_캡티바"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "suv",
+     "doors": 5,
+     "seats": [
+      5,
+      7
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_캡티바"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "다이나믹 레드 에디션",
+     "phase": "рестайлинг",
+     "from": "2013-06",
+     "to": null,
+     "engines": [],
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_캡티바"
+    },
+    {
+     "name": "LT 스마트",
+     "phase": "рестайлинг",
+     "from": "2013-12",
+     "to": null,
+     "engines": [
+      "Z22D1 2.2 diesel (Euro 5)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_캡티바"
+    },
+    {
+     "name": "어드벤처 패키지",
+     "phase": "рестайлинг",
+     "from": "2014-07",
+     "to": null,
+     "engines": [],
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_캡티바"
+    }
+   ]
   },
   {
    "brand": "Chevrolet Korea",
@@ -26038,13 +29234,92 @@
      "kw": null,
      "gearbox": "5MT",
      "drive": "RWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2008-06",
+     "to": "2021-06",
+     "phases": [
+      "2-й рестайлинг"
+     ]
     }
    ],
    "sources": [
     "https://ko.wikipedia.org/wiki/한국GM_다마스"
    ],
-   "notes": "Light commercial van based on Suzuki Every; built in Changwon. Sold without any brand emblem from 2011 (bought at Chevrolet dealers). Production paused, resumed 2014-08-27 under safety/emission deferrals; production ended 2021 Q1, sold out by 2021-06."
+   "notes": "Light commercial van based on Suzuki Every; built in Changwon. Sold without any brand emblem from 2011 (bought at Chevrolet dealers). Production paused, resumed 2014-08-27 under safety/emission deferrals; production ended 2021 Q1, sold out by 2021-06. | Light commercial van based on Suzuki Every; built in Changwon. Sold without any brand emblem from 2011 (bought at Chevrolet dealers). Production paused, resumed 2014-08-27 under safety/emission deferrals; production ended 2021 Q1, sold out by 2021-06. | ko: с 03.2011 продаётся без эмблемы у дилеров Chevrolet. Фаза названа «2-й рестайлинг» по истории модели (1995 и 2003 — рестайлинги до 2010).",
+   "start": "2008-06",
+   "end": "2021-06",
+   "phases": [
+    {
+     "name": "2-й рестайлинг",
+     "native": "뉴 다마스 (재생산, 다마스 → 1995 페이스리프트 → 다마스 Ⅱ 2003 → 뉴 다마스)",
+     "from": "2008-06",
+     "to": "2021-06",
+     "source": "https://ko.wikipedia.org/wiki/한국GM_다마스"
+    }
+   ],
+   "special_versions": [
+    {
+     "kind": "van",
+     "name": "2인승 밴",
+     "engine": "0.8 M-TEC LPGi",
+     "from": "2008-06",
+     "to": "2021-06",
+     "source": "https://ko.wikipedia.org/wiki/한국GM_다마스"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "van",
+     "doors": null,
+     "seats": [
+      2
+     ],
+     "note": "2인승 밴",
+     "source": "https://ko.wikipedia.org/wiki/한국GM_다마스"
+    },
+    {
+     "body": "van",
+     "doors": null,
+     "seats": [
+      5,
+      7
+     ],
+     "note": "코치 (пассажирский)",
+     "source": "https://ko.wikipedia.org/wiki/한국GM_다마스"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "2인승 밴",
+     "phase": "2-й рестайлинг",
+     "from": "2008-06",
+     "to": "2021-06",
+     "engines": [
+      "0.8 M-TEC LPGi"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/한국GM_다마스"
+    },
+    {
+     "name": "5인승 코치",
+     "phase": "2-й рестайлинг",
+     "from": "2008-06",
+     "to": "2021-06",
+     "engines": [
+      "0.8 M-TEC LPGi"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/한국GM_다마스"
+    },
+    {
+     "name": "7인승 코치",
+     "phase": "2-й рестайлинг",
+     "from": "2008-06",
+     "to": "2021-06",
+     "engines": [
+      "0.8 M-TEC LPGi"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/한국GM_다마스"
+    }
+   ]
   },
   {
    "brand": "Chevrolet Korea",
@@ -26066,13 +29341,60 @@
      "kw": null,
      "gearbox": null,
      "drive": "RWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2008-06",
+     "to": "2021-05",
+     "phases": [
+      "рестайлинг"
+     ]
     }
    ],
    "sources": [
     "https://ko.wikipedia.org/wiki/한국GM_라보"
    ],
-   "notes": "Light pickup truck based on Suzuki Carry; built in Changwon; LPGi engine from 2008-06 (Korean article gives no displacement/power for this version; sister Damas article: 0.8 M-TEC LPGi 41 PS 5MT). Sold without emblem from 2011 at Chevrolet dealers; production resumed 2014-08; ended 2021 Q1, sold out 2021-05."
+   "notes": "Light pickup truck based on Suzuki Carry; built in Changwon; LPGi engine from 2008-06 (Korean article gives no displacement/power for this version; sister Damas article: 0.8 M-TEC LPGi 41 PS 5MT). Sold without emblem from 2011 at Chevrolet dealers; production resumed 2014-08; ended 2021 Q1, sold out 2021-05.",
+   "start": "2008-06",
+   "end": "2021-05",
+   "phases": [
+    {
+     "name": "рестайлинг",
+     "native": "뉴 라보 (재생산, 1995 페이스 리프트 이후)",
+     "from": "2008-06",
+     "to": "2021-05",
+     "source": "https://ko.wikipedia.org/wiki/한국GM_라보"
+    }
+   ],
+   "special_versions": [
+    {
+     "kind": "van",
+     "name": "라보 (경트럭)",
+     "engine": "LPGi",
+     "from": "2008-06",
+     "to": "2021-05",
+     "source": "https://ko.wikipedia.org/wiki/한국GM_라보",
+     "note": "вся модель — грузовик"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "pickup",
+     "doors": null,
+     "seats": [],
+     "note": "лёгкий грузовик на базе Suzuki Carry",
+     "source": "https://ko.wikipedia.org/wiki/한국GM_라보"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "롱카고",
+     "phase": null,
+     "from": null,
+     "to": null,
+     "engines": [],
+     "source": "https://ko.wikipedia.org/wiki/한국GM_라보",
+     "note": "упомянута только в разделе о сериалах"
+    }
+   ]
   },
   {
    "brand": "Chevrolet Korea",
@@ -26102,7 +29424,12 @@
      "kw": null,
      "gearbox": "CVT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2020-01",
+     "to": "2021",
+     "phases": [
+      "до рестайлинга"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -26122,14 +29449,83 @@
      "kw": null,
      "gearbox": "9AT",
      "drive": "AWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2020-01",
+     "phases": [
+      "до рестайлинга"
+     ]
     }
    ],
    "sources": [
     "https://ko.wikipedia.org/wiki/쉐보레_트레일블레이저_(크로스오버)",
     "https://en.wikipedia.org/wiki/Chevrolet_Trailblazer_(crossover)"
    ],
-   "notes": "Developed by GM Korea, built in Bupyeong; Korean launch 2020-01-16. AWD only with 1.3T (9AT), FWD with CVT. 1.2T dropped from lineup in H2 2021 for low demand. Trim mapping from Korean table: 1.2T — LS, LT; 1.3T FWD — LT/Premier, ACTIV, RS; 1.3T AWD — Premier, ACTIV, RS. EN: facelift February 2024 (2024 MY, global; Korean-built model sold in Korea, Korean sales figures listed through 2025)."
+   "notes": "Developed by GM Korea, built in Bupyeong; Korean launch 2020-01-16. AWD only with 1.3T (9AT), FWD with CVT. 1.2T dropped from lineup in H2 2021 for low demand. Trim mapping from Korean table: 1.2T — LS, LT; 1.3T FWD — LT/Premier, ACTIV, RS; 1.3T AWD — Premier, ACTIV, RS. EN: facelift February 2024 (2024 MY, global; Korean-built model sold in Korea, Korean sales figures listed through 2025). | Developed by GM Korea, built in Bupyeong; Korean launch 2020-01-16. AWD only with 1.3T (9AT), FWD with CVT. 1.2T dropped from lineup in H2 2021 for low demand. Trim mapping from Korean table: 1.2T — LS, LT; 1.3T FWD — LT/Premier, ACTIV, RS; 1.3T AWD — Premier, ACTIV, RS. EN: facelift February 2024 (2024 MY, global; Korean-built model sold in Korea, Korean sales figures listed through 2025). | ko: рестайлинг для Кореи не описан (в en — рестайлинг 02.2024, глобально); фаза оставлена одна.",
+   "start": "2020-01",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "트레일블레이저",
+     "from": "2020-01",
+     "to": null,
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_트레일블레이저_(크로스오버)"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "suv",
+     "doors": 5,
+     "seats": [],
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_트레일블레이저_(크로스오버)"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "LS",
+     "phase": null,
+     "from": null,
+     "to": null,
+     "engines": [],
+     "source": null,
+     "note": "из входного файла; фаза и даты в статье не указаны"
+    },
+    {
+     "name": "LT",
+     "phase": null,
+     "from": null,
+     "to": null,
+     "engines": [],
+     "source": null,
+     "note": "из входного файла; фаза и даты в статье не указаны"
+    },
+    {
+     "name": "Premier",
+     "phase": null,
+     "from": null,
+     "to": null,
+     "engines": [],
+     "source": null,
+     "note": "из входного файла; фаза и даты в статье не указаны"
+    },
+    {
+     "name": "ACTIV",
+     "phase": null,
+     "from": null,
+     "to": null,
+     "engines": [],
+     "source": null,
+     "note": "из входного файла; фаза и даты в статье не указаны"
+    },
+    {
+     "name": "RS",
+     "phase": null,
+     "from": null,
+     "to": null,
+     "engines": [],
+     "source": null,
+     "note": "из входного файла; фаза и даты в статье не указаны"
+    }
+   ]
   },
   {
    "brand": "Chevrolet Korea",
@@ -26157,7 +29553,11 @@
      "kw": null,
      "gearbox": "6AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2023-03",
+     "phases": [
+      "до рестайлинга"
+     ]
     }
    ],
    "sources": [
@@ -26165,7 +29565,63 @@
     "https://ko.wikipedia.org/wiki/쉐보레_트레일블레이저_(크로스오버)",
     "https://en.wikipedia.org/wiki/Chevrolet_Trax"
    ],
-   "notes": "Built in Changwon; Korean launch 2023-03-22 (KINTEX), trims RS, Activ, LT, LS (en article). Korean article: 139마력 1.2 turbo I3; Korean Trailblazer article: Trax 2nd gen 1.2T uses 6AT. Engine code LIH and FWD-only from English infobox (global). Facelift (2027 MY) unveiled 2026-10-09 (global; Korean launch not stated)."
+   "notes": "Built in Changwon; Korean launch 2023-03-22 (KINTEX), trims RS, Activ, LT, LS (en article). Korean article: 139마력 1.2 turbo I3; Korean Trailblazer article: Trax 2nd gen 1.2T uses 6AT. Engine code LIH and FWD-only from English infobox (global). Facelift (2027 MY) unveiled 2026-10-09 (global; Korean launch not stated). | Built in Changwon; Korean launch 2023-03-22 (KINTEX), trims RS, Activ, LT, LS (en article). Korean article: 139마력 1.2 turbo I3; Korean Trailblazer article: Trax 2nd gen 1.2T uses 6AT. Engine code LIH and FWD-only from English infobox (global). Facelift (2027 MY) unveiled 2026-10-09 (global; Korean launch not stated). | ko: презентация и старт продаж 22.03.2023 (KINTEX); производство Чханвон, только FWD.",
+   "start": "2023-03",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "트랙스 크로스오버",
+     "from": "2023-03",
+     "to": null,
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_트랙스"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "suv",
+     "doors": 5,
+     "seats": [],
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_트랙스"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "LS",
+     "phase": null,
+     "from": null,
+     "to": null,
+     "engines": [],
+     "source": null,
+     "note": "из входного файла; фаза и даты в статье не указаны"
+    },
+    {
+     "name": "LT",
+     "phase": null,
+     "from": null,
+     "to": null,
+     "engines": [],
+     "source": null,
+     "note": "из входного файла; фаза и даты в статье не указаны"
+    },
+    {
+     "name": "ACTIV",
+     "phase": null,
+     "from": null,
+     "to": null,
+     "engines": [],
+     "source": null,
+     "note": "из входного файла; фаза и даты в статье не указаны"
+    },
+    {
+     "name": "RS",
+     "phase": null,
+     "from": null,
+     "to": null,
+     "engines": [],
+     "source": null,
+     "note": "из входного файла; фаза и даты в статье не указаны"
+    }
+   ]
   },
   {
    "brand": "Chevrolet Korea",
@@ -26188,7 +29644,12 @@
      "kw": null,
      "gearbox": "1-speed reduction",
      "drive": "FWD",
-     "market": "global"
+     "market": "global",
+     "from": "2022-04",
+     "to": "2023-12",
+     "phases": [
+      "до рестайлинга"
+     ]
     }
    ],
    "sources": [
@@ -26196,7 +29657,26 @@
     "https://ko.wikipedia.org/wiki/쉐보레_볼트",
     "https://en.wikipedia.org/wiki/Chevrolet_Bolt"
    ],
-   "notes": "Imported from USA (Orion). Korean online orders opened 2021, deliveries delayed by battery-fire recall; launched in Korea 2022-04; Korean sales ended 2023-12 (production end 2023-12-20). Motor 200 hp / 266 lb-ft (EN infobox, global; hp only), 65 kWh battery, front-motor FWD, 1-speed (KO infobox)."
+   "notes": "Imported from USA (Orion). Korean online orders opened 2021, deliveries delayed by battery-fire recall; launched in Korea 2022-04; Korean sales ended 2023-12 (production end 2023-12-20). Motor 200 hp / 266 lb-ft (EN infobox, global; hp only), 65 kWh battery, front-motor FWD, 1-speed (KO infobox).",
+   "start": "2022-04",
+   "end": "2023-12",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "볼트 EUV",
+     "from": "2022-04",
+     "to": "2023-12",
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_볼트"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "suv",
+     "doors": 5,
+     "seats": [],
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_볼트"
+    }
+   ]
   },
   {
    "brand": "Chevrolet Korea",
@@ -26218,14 +29698,39 @@
      "kw": null,
      "gearbox": "AT",
      "drive": "RWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2011",
+     "phases": [
+      "до рестайлинга"
+     ]
     }
    ],
    "sources": [
     "https://ko.wikipedia.org/wiki/쉐보레_카마로",
     "https://en.wikipedia.org/wiki/Chevrolet_Camaro_(sixth_generation)"
    ],
-   "notes": "Imported from Oshawa (Canada) after GM Korea launch (2011); only the 323마력 (unit not specified) V6 3.6 with automatic came to Korea. End year in Korea not stated; inferred only from the 6th gen starting 2017 MY in Korea (EN infobox)."
+   "notes": "Imported from Oshawa (Canada) after GM Korea launch (2011); only the 323마력 (unit not specified) V6 3.6 with automatic came to Korea. End year in Korea not stated; inferred only from the 6th gen starting 2017 MY in Korea (EN infobox).",
+   "start": "2011",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "카마로 (5세대)",
+     "from": "2011",
+     "to": null,
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_카마로"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "coupe",
+     "doors": 2,
+     "seats": [
+      4
+     ],
+     "note": "двери и места — из описания поколения в целом",
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_카마로"
+    }
+   ]
   },
   {
    "brand": "Chevrolet Korea",
@@ -26251,14 +29756,56 @@
      "kw": null,
      "gearbox": "8AT (8L90)",
      "drive": "RWD",
-     "market": "KR"
+     "market": "KR",
+     "to": "2022-05",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     }
    ],
    "sources": [
     "https://ko.wikipedia.org/wiki/쉐보레_카마로",
     "https://en.wikipedia.org/wiki/Chevrolet_Camaro_(sixth_generation)"
    ],
-   "notes": "Only the SS with 453마력 (unit not specified) V8 6.2 + 8L90 8AT sold in Korea, without the variable exhaust mode; 700 pre-orders. EN infobox: model years 2017–2022 (South Korea). Facelift 2018; Korean imports stopped 2022-05-31. Korean launch date not stated (years start given as 2016 for 2017 MY)."
+   "notes": "Only the SS with 453마력 (unit not specified) V8 6.2 + 8L90 8AT sold in Korea, without the variable exhaust mode; 700 pre-orders. EN infobox: model years 2017–2022 (South Korea). Facelift 2018; Korean imports stopped 2022-05-31. Korean launch date not stated (years start given as 2016 for 2017 MY). | Only the SS with 453마력 (unit not specified) V8 6.2 + 8L90 8AT sold in Korea, without the variable exhaust mode; 700 pre-orders. EN infobox: model years 2017–2022 (South Korea). Facelift 2018; Korean imports stopped 2022-05-31. Korean launch date not stated (years start given as 2016 for 2017 MY). | ko: рестайлинг — «в 2018» без привязки к Корее.",
+   "end": "2022-05",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "카마로 SS (6세대)",
+     "from": null,
+     "to": "2018",
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_카마로"
+    },
+    {
+     "name": "рестайлинг",
+     "native": "카마로 SS 페이스리프트",
+     "from": "2018",
+     "to": "2022-05",
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_카마로"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "coupe",
+     "doors": null,
+     "seats": [],
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_카마로"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "SS",
+     "phase": null,
+     "from": null,
+     "to": "2022-05",
+     "engines": [
+      "6.2 V8 OHV direct injection (SS)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_카마로"
+    }
+   ]
   },
   {
    "brand": "Chevrolet Korea",
@@ -26280,7 +29827,12 @@
      "kw": null,
      "gearbox": "6AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2011-10",
+     "to": "2015-08",
+     "phases": [
+      "до рестайлинга"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -26290,7 +29842,12 @@
      "kw": null,
      "gearbox": "6AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2010-09",
+     "to": "2015-08",
+     "phases": [
+      "до рестайлинга"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -26300,14 +29857,60 @@
      "kw": null,
      "gearbox": "6AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2010-09",
+     "to": "2015-08",
+     "phases": [
+      "до рестайлинга"
+     ]
     }
    ],
    "sources": [
     "https://ko.wikipedia.org/wiki/알페온",
     "https://en.wikipedia.org/wiki/Buick_LaCrosse"
    ],
-   "notes": "GM Korea's own 'Alpheon' badge (Buick LaCrosse-based, no Chevrolet emblem), built in Bupyeong. Production ended 2015-08, stock sold until 2016-12. 3.0 engine changed LF1 → LFW from 2011-09. e-Assist is a mild hybrid. EN: Alpheon was a standalone GM Korea brand (South Korea, 2010–2015); succeeded in Korea by Chevrolet Impala."
+   "notes": "GM Korea's own 'Alpheon' badge (Buick LaCrosse-based, no Chevrolet emblem), built in Bupyeong. Production ended 2015-08, stock sold until 2016-12. 3.0 engine changed LF1 → LFW from 2011-09. e-Assist is a mild hybrid. EN: Alpheon was a standalone GM Korea brand (South Korea, 2010–2015); succeeded in Korea by Chevrolet Impala. | GM Korea's own 'Alpheon' badge (Buick LaCrosse-based, no Chevrolet emblem), built in Bupyeong. Production ended 2015-08, stock sold until 2016-12. 3.0 engine changed LF1 → LFW from 2011-09. e-Assist is a mild hybrid. EN: Alpheon was a standalone GM Korea brand (South Korea, 2010–2015); succeeded in Korea by Chevrolet Impala. | ko: продажи с 07.09.2010 (GM Daewoo, отдельный бренд Alpheon); производство закончено 08.2015, остатки — до 12.2016.",
+   "start": "2010-09",
+   "end": "2016-12",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "알페온",
+     "from": "2010-09",
+     "to": "2016-12",
+     "source": "https://ko.wikipedia.org/wiki/알페온"
+    }
+   ],
+   "model_years": [
+    {
+     "year": 2013,
+     "from": "2012-10",
+     "changes": "новое поколение 6AT, лучше динамика и расход",
+     "source": "https://ko.wikipedia.org/wiki/알페온"
+    },
+    {
+     "year": 2014,
+     "from": "2014-01",
+     "changes": "новая мультимедиа с голосовым управлением, чтение SMS",
+     "source": "https://ko.wikipedia.org/wiki/알페온"
+    },
+    {
+     "year": 2015,
+     "from": "2014-08",
+     "changes": "круиз-контроль, динамическая разметка камеры, TPMS во всех комплектациях",
+     "source": "https://ko.wikipedia.org/wiki/알페온"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "sedan",
+     "doors": 4,
+     "seats": [
+      5
+     ],
+     "source": "https://ko.wikipedia.org/wiki/알페온"
+    }
+   ]
   },
   {
    "brand": "Hyundai",
@@ -31943,6 +35546,1035 @@
      "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
     }
    ]
+  },
+  {
+   "brand": "Renault Korea",
+   "model": "SM3",
+   "native_name": "SM3 CE 시리즈 (르노삼성 SM3 1세대)",
+   "generation": "N17",
+   "years": "2002–2011",
+   "facelifts": [],
+   "bodies": [
+    "sedan"
+   ],
+   "trims": [
+    "네오"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1596,
+     "name": "QG16",
+     "ps": 107,
+     "kw": null,
+     "gearbox": "5MT / 4AT",
+     "drive": "FWD",
+     "market": "KR",
+     "from": "2009-06",
+     "to": "2011-03",
+     "phases": [
+      "CE-серия (упрощённая версия, не рестайлинг)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM3",
+     "added": true
+    }
+   ],
+   "sources": [
+    "https://ko.wikipedia.org/wiki/르노삼성_SM3"
+   ],
+   "notes": "Новая строка: 1-е поколение (база Nissan Bluebird Sylphy G10) продавалось с 2010 как SM3 CE (с 30.06.2009, упрощённое оснащение) параллельно с L38, снято 31.03.2011. Мотор с 2010 — только QG16 1.6 (CE). Ранее: QG15 1.5 100 л.с. (2002–2009), QG16 105/107 л.с.",
+   "new_model": true,
+   "start": "2002-09",
+   "end": "2011-03",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "SM3",
+     "from": "2002-09",
+     "to": "2005-08",
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM3"
+    },
+    {
+     "name": "рестайлинг",
+     "native": "SM3 뉴 제너레이션 (페이스리프트)",
+     "from": "2005-08",
+     "to": "2009-06",
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM3"
+    },
+    {
+     "name": "CE-серия (упрощённая версия, не рестайлинг)",
+     "native": "SM3 CE 시리즈",
+     "from": "2009-06",
+     "to": "2011-03",
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM3"
+    }
+   ],
+   "model_years": [
+    {
+     "year": 2008,
+     "from": "2007-06",
+     "changes": "длинный задний номер, новая решётка",
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM3"
+    }
+   ],
+   "special_versions": [],
+   "bodies_detail": [
+    {
+     "body": "sedan",
+     "doors": 4,
+     "seats": [
+      5
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM3"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "네오",
+     "phase": "рестайлинг",
+     "from": "2008-02",
+     "to": null,
+     "engines": [],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM3"
+    }
+   ]
+  },
+  {
+   "brand": "Renault Korea",
+   "model": "SM5",
+   "native_name": "SM5 뉴 임프레션 (르노삼성 SM5 2세대)",
+   "generation": "EX1/DF",
+   "years": "2005–2010",
+   "facelifts": [],
+   "bodies": [
+    "sedan"
+   ],
+   "trims": [
+    "LE 엑스클루시브"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1998,
+     "name": "MG20 2.0",
+     "ps": 143,
+     "kw": null,
+     "gearbox": "4AT",
+     "drive": "FWD",
+     "market": "KR",
+     "from": "2007-07",
+     "to": "2010-11",
+     "phases": [
+      "рестайлинг"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM5",
+     "added": true
+    }
+   ],
+   "sources": [
+    "https://ko.wikipedia.org/wiki/르노삼성_SM5"
+   ],
+   "notes": "Новая строка: 2-е поколение (база Nissan Teana J31) продавалось параллельно с L43 после 18.01.2010; последняя машина продана 25.11.2010. До рестайлинга (2005–2007) — SR20 2.0 140 л.с. 5MT/4AT.",
+   "new_model": true,
+   "start": "2005-01",
+   "end": "2010-11",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "뉴 SM5",
+     "from": "2005-01",
+     "to": "2007-07",
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM5"
+    },
+    {
+     "name": "рестайлинг",
+     "native": "SM5 뉴 임프레션 (페이스리프트)",
+     "from": "2007-07",
+     "to": "2010-11",
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM5"
+    }
+   ],
+   "model_years": [
+    {
+     "year": 2006,
+     "from": "2006-01",
+     "changes": "новые литые диски, подогрев передних сидений во всех комплектациях",
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM5"
+    },
+    {
+     "year": 2009,
+     "from": "2008-10",
+     "changes": "LE 엑스클루시브: 17-дюймовые диски, ксенон, чёрная кожа",
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM5"
+    }
+   ],
+   "special_versions": [],
+   "bodies_detail": [
+    {
+     "body": "sedan",
+     "doors": 4,
+     "seats": [
+      5
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM5"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "LE 엑스클루시브",
+     "phase": "рестайлинг",
+     "from": "2008-10",
+     "to": null,
+     "engines": [
+      "MG20 2.0"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM5"
+    }
+   ]
+  },
+  {
+   "brand": "Renault Korea",
+   "model": "SM7",
+   "native_name": "SM7 뉴 아트 (르노삼성 SM7 1세대)",
+   "generation": "EX2/LF",
+   "years": "2004–2011",
+   "facelifts": [],
+   "bodies": [
+    "sedan"
+   ],
+   "trims": [
+    "SE",
+    "SE 플레저",
+    "LE",
+    "프레스티지",
+    "RE",
+    "RE35"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 2349,
+     "name": "VQ23 V6 2.3",
+     "ps": 170,
+     "kw": null,
+     "gearbox": "5AT (до 09.2006 — 4AT/5AT)",
+     "drive": "FWD",
+     "market": "KR",
+     "from": "2004-12",
+     "to": "2011-08",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM7",
+     "added": true
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 3498,
+     "name": "VQ35 V6 3.5",
+     "ps": 217,
+     "kw": null,
+     "gearbox": "5AT",
+     "drive": "FWD",
+     "market": "KR",
+     "from": "2004-12",
+     "to": "2011-08",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM7",
+     "added": true
+    }
+   ],
+   "sources": [
+    "https://ko.wikipedia.org/wiki/르노삼성_SM7"
+   ],
+   "notes": "Новая строка: 1-е поколение (база Nissan Teana J31) продавалось до 08.2011 (смена на L47). Комплектации — те, что в статье без даты снятия или введены с 2009 (XE, LE35, XE35, RE35 블랙 сняты до 2010).",
+   "new_model": true,
+   "start": "2004-12",
+   "end": "2011-08",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "SM7",
+     "from": "2004-12",
+     "to": "2008-01",
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM7"
+    },
+    {
+     "name": "рестайлинг",
+     "native": "SM7 뉴 아트 (페이스 리프트)",
+     "from": "2008-01",
+     "to": "2011-08",
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM7"
+    }
+   ],
+   "model_years": [],
+   "special_versions": [],
+   "bodies_detail": [
+    {
+     "body": "sedan",
+     "doors": 4,
+     "seats": [
+      5
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM7"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "SE",
+     "phase": null,
+     "from": null,
+     "to": null,
+     "engines": [
+      "VQ23 V6 2.3"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM7"
+    },
+    {
+     "name": "SE 플레저",
+     "phase": "рестайлинг",
+     "from": "2009",
+     "to": null,
+     "engines": [
+      "VQ23 V6 2.3"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM7"
+    },
+    {
+     "name": "LE",
+     "phase": null,
+     "from": null,
+     "to": null,
+     "engines": [
+      "VQ23 V6 2.3"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM7"
+    },
+    {
+     "name": "프레스티지",
+     "phase": "рестайлинг",
+     "from": "2009-04",
+     "to": "2010",
+     "engines": [
+      "VQ23 V6 2.3"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM7"
+    },
+    {
+     "name": "RE",
+     "phase": "рестайлинг",
+     "from": "2009",
+     "to": null,
+     "engines": [
+      "VQ23 V6 2.3"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM7"
+    },
+    {
+     "name": "RE35",
+     "phase": null,
+     "from": null,
+     "to": null,
+     "engines": [
+      "VQ35 V6 3.5"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/르노삼성_SM7"
+    }
+   ]
+  },
+  {
+   "brand": "Chevrolet Korea",
+   "model": "Matiz",
+   "native_name": "GM대우 마티즈 클래식",
+   "generation": "M200/M250 (마티즈 클래식)",
+   "years": "2005–2011",
+   "facelifts": [],
+   "bodies": [
+    "hatchback",
+    "van"
+   ],
+   "trims": [
+    "밴",
+    "일반형",
+    "고급형"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 796,
+     "name": "A08S3 0.8",
+     "ps": null,
+     "kw": null,
+     "gearbox": "5MT / 4AT",
+     "drive": "FWD",
+     "market": "KR",
+     "from": "2005-02",
+     "to": "2011-01",
+     "phases": [
+      "до рестайлинга",
+      "удешевлённая версия (не рестайлинг)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/GM대우_마티즈",
+     "added": true
+    }
+   ],
+   "sources": [
+    "https://ko.wikipedia.org/wiki/GM대우_마티즈"
+   ],
+   "notes": "Новая строка: GM Daewoo Matiz 2-го поколения продавался с 2010 как дешёвая 마티즈 클래식 параллельно с 마티즈 크리에이티브; фургон снят 30.09.2010, легковой — 31.01.2011. Мощность в ko не указана. Марка Chevrolet в Корее появилась только в 03.2011 — модель продавалась под GM대우.",
+   "new_model": true,
+   "start": "2005-02",
+   "end": "2011-01",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "GM대우 올 뉴 마티즈",
+     "from": "2005-02",
+     "to": "2009-08",
+     "source": "https://ko.wikipedia.org/wiki/GM대우_마티즈"
+    },
+    {
+     "name": "удешевлённая версия (не рестайлинг)",
+     "native": "GM대우 마티즈 클래식",
+     "from": "2009-08",
+     "to": "2011-01",
+     "source": "https://ko.wikipedia.org/wiki/GM대우_마티즈"
+    }
+   ],
+   "model_years": [],
+   "special_versions": [
+    {
+     "kind": "van",
+     "name": "마티즈 클래식 밴",
+     "engine": "A08S3 0.8",
+     "from": "2009-08",
+     "to": "2010-09",
+     "source": "https://ko.wikipedia.org/wiki/GM대우_마티즈"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "hatchback",
+     "doors": 5,
+     "seats": [
+      5
+     ],
+     "source": "https://ko.wikipedia.org/wiki/GM대우_마티즈"
+    },
+    {
+     "body": "van",
+     "doors": 5,
+     "seats": [
+      2
+     ],
+     "source": "https://ko.wikipedia.org/wiki/GM대우_마티즈"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "밴",
+     "phase": null,
+     "from": "2009-08",
+     "to": "2010-09",
+     "engines": [],
+     "source": "https://ko.wikipedia.org/wiki/GM대우_마티즈"
+    },
+    {
+     "name": "일반형",
+     "phase": null,
+     "from": "2009-08",
+     "to": "2011-01",
+     "engines": [],
+     "source": "https://ko.wikipedia.org/wiki/GM대우_마티즈"
+    },
+    {
+     "name": "고급형",
+     "phase": null,
+     "from": "2009-08",
+     "to": "2011-01",
+     "engines": [],
+     "source": "https://ko.wikipedia.org/wiki/GM대우_마티즈"
+    }
+   ]
+  },
+  {
+   "brand": "Chevrolet Korea",
+   "model": "Gentra",
+   "native_name": "GM대우 젠트라 / 젠트라 X",
+   "generation": "T250/T255",
+   "years": "2005–2011",
+   "facelifts": [],
+   "bodies": [
+    "sedan",
+    "hatchback"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1206,
+     "name": "B12D1 1.2 DOHC",
+     "ps": null,
+     "kw": null,
+     "gearbox": "5MT / 4AT",
+     "drive": "FWD",
+     "market": "KR",
+     "from": "2007-10",
+     "to": "2011-05",
+     "source": "https://ko.wikipedia.org/wiki/GM대우_젠트라",
+     "added": true
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1498,
+     "name": "F15S3 1.5 SOHC",
+     "ps": null,
+     "kw": null,
+     "gearbox": "5MT / 4AT",
+     "drive": "FWD",
+     "market": "KR",
+     "from": "2005-09",
+     "to": "2011-05",
+     "source": "https://ko.wikipedia.org/wiki/GM대우_젠트라",
+     "added": true
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1598,
+     "name": "F16D4 1.6 DOHC",
+     "ps": null,
+     "kw": null,
+     "gearbox": "5MT / 4AT",
+     "drive": "FWD",
+     "market": "KR",
+     "from": "2006",
+     "to": "2011-05",
+     "source": "https://ko.wikipedia.org/wiki/GM대우_젠트라",
+     "added": true
+    }
+   ],
+   "sources": [
+    "https://ko.wikipedia.org/wiki/GM대우_젠트라",
+    "https://ko.wikipedia.org/wiki/쉐보레_아베오"
+   ],
+   "notes": "Новая строка (GM Daewoo, Chevrolet в Корее с 2011). Седан Gentra снят 05.2011 (замена — Aveo T300 седан), хэтчбек Gentra X — 02.2011. Мощность моторов в ko не указана; 1.2 введён с Gentra X (2007-10) — для седана дата не указана; моторы приписаны обоим кузовам по общей таблице статьи.",
+   "new_model": true,
+   "start": "2005-09",
+   "end": "2011-05",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "젠트라 (세단, 칼로스 마이너 체인지)",
+     "from": "2005-09",
+     "to": "2011-05",
+     "source": "https://ko.wikipedia.org/wiki/GM대우_젠트라"
+    },
+    {
+     "name": "до рестайлинга",
+     "native": "젠트라 X (해치백, 칼로스 5도어 페이스 리프트)",
+     "from": "2007-10",
+     "to": "2011-02",
+     "source": "https://ko.wikipedia.org/wiki/GM대우_젠트라"
+    }
+   ],
+   "model_years": [],
+   "special_versions": [],
+   "bodies_detail": [
+    {
+     "body": "sedan",
+     "doors": 4,
+     "seats": [
+      5
+     ],
+     "source": "https://ko.wikipedia.org/wiki/GM대우_젠트라"
+    },
+    {
+     "body": "hatchback",
+     "doors": 5,
+     "seats": [
+      5
+     ],
+     "note": "젠트라 X",
+     "source": "https://ko.wikipedia.org/wiki/GM대우_젠트라"
+    },
+    {
+     "body": "hatchback",
+     "doors": 3,
+     "seats": [
+      5
+     ],
+     "note": "젠트라 X 3도어 с 2008-02",
+     "source": "https://ko.wikipedia.org/wiki/GM대우_젠트라"
+    }
+   ]
+  },
+  {
+   "brand": "Chevrolet Korea",
+   "model": "Tosca",
+   "native_name": "GM대우 토스카",
+   "generation": "V250",
+   "years": "2006–2011",
+   "facelifts": [],
+   "bodies": [
+    "sedan"
+   ],
+   "trims": [
+    "익스클루시브"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1993,
+     "name": "X20D1 2.0 L6 XK",
+     "ps": null,
+     "kw": null,
+     "gearbox": "5MT / 6AT",
+     "drive": "FWD",
+     "market": "KR",
+     "from": "2006-01",
+     "to": "2011-11",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг (условно: 프리미엄 6 — новая АКПП и подназвание)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/GM대우_토스카",
+     "note": "с 01.2008 — 6AT (до этого 5AT)",
+     "added": true
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2492,
+     "name": "X25D1 2.5 L6 XK",
+     "ps": null,
+     "kw": null,
+     "gearbox": "6AT",
+     "drive": "FWD",
+     "market": "KR",
+     "from": "2006-01",
+     "to": "2011-11",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг (условно: 프리미엄 6 — новая АКПП и подназвание)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/GM대우_토스카",
+     "added": true
+    },
+    {
+     "fuel": "lpg",
+     "cc": 1993,
+     "name": "LX20D1 2.0 L6 XK LPG",
+     "ps": null,
+     "kw": null,
+     "gearbox": "5MT / 4AT → 6AT (2009 MY)",
+     "drive": "FWD",
+     "market": "KR",
+     "from": null,
+     "to": "2011-11",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг (условно: 프리미엄 6 — новая АКПП и подназвание)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/GM대우_토스카",
+     "note": "дата появления не указана",
+     "added": true
+    },
+    {
+     "fuel": "diesel",
+     "cc": 1991,
+     "name": "Z20S 2.0 I4 VCDi",
+     "ps": null,
+     "kw": null,
+     "gearbox": "6AT",
+     "drive": "FWD",
+     "market": "KR",
+     "from": null,
+     "to": "2011-11",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг (условно: 프리미엄 6 — новая АКПП и подназвание)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/GM대우_토스카",
+     "note": "только АКПП; дата появления не указана",
+     "added": true
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1796,
+     "name": "F18D3 1.8 I4 E-TEC Ⅱ",
+     "ps": null,
+     "kw": null,
+     "gearbox": "5MT / 4AT",
+     "drive": "FWD",
+     "market": "KR",
+     "from": null,
+     "to": "2009-11",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг (условно: 프리미엄 6 — новая АКПП и подназвание)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/GM대우_토스카",
+     "note": "снят с появлением 1.8 у 라세티 프리미어 (11.2009)",
+     "added": true
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Daewoo_Tosca",
+    "https://ko.wikipedia.org/wiki/GM대우_토스카"
+   ],
+   "notes": "Новая строка (GM Daewoo). Производство остановлено 12.2010, заголовок раздела — до 11.2011 (замена — Malibu V300 с 11.2011); машины для коммерческой эксплуатации продавались до 12.2013. Мощность моторов в ko не указана.",
+   "new_model": true,
+   "start": "2006-01",
+   "end": "2011-11",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "토스카",
+     "from": "2006-01",
+     "to": "2008-01",
+     "source": "https://ko.wikipedia.org/wiki/GM대우_토스카"
+    },
+    {
+     "name": "рестайлинг (условно: 프리미엄 6 — новая АКПП и подназвание)",
+     "native": "토스카 프리미엄 6",
+     "from": "2008-01",
+     "to": "2011-11",
+     "source": "https://ko.wikipedia.org/wiki/GM대우_토스카"
+    }
+   ],
+   "model_years": [
+    {
+     "year": 2009,
+     "from": null,
+     "changes": "6AT и для 2.0 LPG",
+     "source": "https://ko.wikipedia.org/wiki/GM대우_토스카"
+    }
+   ],
+   "special_versions": [
+    {
+     "kind": "taxi",
+     "name": "영업용 (оставшиеся машины)",
+     "engine": null,
+     "from": null,
+     "to": "2013-12",
+     "source": "https://ko.wikipedia.org/wiki/GM대우_토스카",
+     "note": "«영업용» = такси/прокат; мотор не указан"
+    }
+   ],
+   "notes_en": "en: производство в Корее закончено в начале 2011 (https://en.wikipedia.org/wiki/Daewoo_Tosca); ko: производство остановлено 12.2010, продажи до 11.2011 (영업용 — до 12.2013). Значения — по ko.",
+   "bodies_detail": [
+    {
+     "body": "sedan",
+     "doors": 4,
+     "seats": [
+      5
+     ],
+     "source": "https://ko.wikipedia.org/wiki/GM대우_토스카"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "익스클루시브",
+     "phase": "рестайлинг (условно: 프리미엄 6 — новая АКПП и подназвание)",
+     "from": "2009-11",
+     "to": null,
+     "engines": [],
+     "source": "https://ko.wikipedia.org/wiki/GM대우_토스카"
+    }
+   ]
+  },
+  {
+   "brand": "Chevrolet Korea",
+   "model": "Veritas",
+   "native_name": "GM대우 베리타스",
+   "generation": "WM (Holden Statesman / Chevrolet Caprice)",
+   "years": "2008–2010",
+   "facelifts": [],
+   "bodies": [
+    "sedan"
+   ],
+   "trims": [
+    "디럭스",
+    "프리미엄",
+    "럭셔리"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 3564,
+     "name": "LY7 3.6 V6 MPFI",
+     "ps": 252,
+     "kw": null,
+     "gearbox": "5AT",
+     "drive": "RWD",
+     "market": "KR",
+     "from": "2008-09",
+     "to": "2009-03",
+     "phases": [
+      "до рестайлинга"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/GM대우_베리타스",
+     "added": true
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 3564,
+     "name": "LLT 3.6 V6 SIDI",
+     "ps": 277,
+     "kw": null,
+     "gearbox": "6AT",
+     "drive": "RWD",
+     "market": "KR",
+     "from": "2009-03",
+     "to": "2010-09",
+     "phases": [
+      "до рестайлинга"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/GM대우_베리타스",
+     "added": true
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Holden_Caprice_(WM",
+    "https://ko.wikipedia.org/wiki/GM대우_베리타스"
+   ],
+   "notes": "Новая строка (GM Daewoo, ввоз из Австралии, Holden Statesman WM). Ввоз прекращён 08.2010, раздел — до 09.2010.",
+   "new_model": true,
+   "start": "2008-09",
+   "end": "2010-09",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "베리타스",
+     "from": "2008-09",
+     "to": "2010-09",
+     "source": "https://ko.wikipedia.org/wiki/GM대우_베리타스"
+    }
+   ],
+   "model_years": [],
+   "special_versions": [],
+   "notes_en": "en: снят в 2011 с закрытием марки Daewoo в Корее (https://en.wikipedia.org/wiki/Holden_Caprice_(WM)); ko: ввоз прекращён 08.2010, раздел до 09.2010. Конец — по ko.",
+   "bodies_detail": [
+    {
+     "body": "sedan",
+     "doors": 4,
+     "seats": [
+      5
+     ],
+     "source": "https://ko.wikipedia.org/wiki/GM대우_베리타스"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "디럭스",
+     "phase": "до рестайлинга",
+     "from": "2008-09",
+     "to": "2010-09",
+     "engines": [],
+     "source": "https://ko.wikipedia.org/wiki/GM대우_베리타스"
+    },
+    {
+     "name": "프리미엄",
+     "phase": "до рестайлинга",
+     "from": "2008-09",
+     "to": "2010-09",
+     "engines": [],
+     "source": "https://ko.wikipedia.org/wiki/GM대우_베리타스"
+    },
+    {
+     "name": "럭셔리",
+     "phase": "до рестайлинга",
+     "from": "2008-09",
+     "to": "2010-09",
+     "engines": [],
+     "source": "https://ko.wikipedia.org/wiki/GM대우_베리타스"
+    }
+   ]
+  },
+  {
+   "brand": "Chevrolet Korea",
+   "model": "Winstorm",
+   "native_name": "GM대우 윈스톰",
+   "generation": "C100",
+   "years": "2006–2011",
+   "facelifts": [],
+   "bodies": [
+    "suv"
+   ],
+   "trims": [
+    "익스트림"
+   ],
+   "engines": [
+    {
+     "fuel": "diesel",
+     "cc": 1991,
+     "name": "Z20S 2.0 VCDi",
+     "ps": 150,
+     "kw": null,
+     "gearbox": "5MT / 5AT",
+     "drive": "FWD/AWD",
+     "market": "KR",
+     "from": "2006-07",
+     "to": "2011-04",
+     "phases": [
+      "до рестайлинга"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/GM대우_윈스톰",
+     "note": "в тексте 150마력",
+     "added": true
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2405,
+     "name": "Z24SED 2.4",
+     "ps": null,
+     "kw": null,
+     "gearbox": "5MT / 5AT",
+     "drive": "FWD/AWD",
+     "market": "KR",
+     "from": "2009-02",
+     "to": "2011-04",
+     "phases": [
+      "до рестайлинга"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/GM대우_윈스톰",
+     "note": "привод для 2.4 отдельно не указан",
+     "added": true
+    }
+   ],
+   "sources": [
+    "https://ko.wikipedia.org/wiki/GM대우_윈스톰",
+    "https://ko.wikipedia.org/wiki/쉐보레_캡티바"
+   ],
+   "notes": "Новая строка (GM Daewoo). Корейское название 1-го поколения Captiva до рестайлинга; с 18.04.2011 — Chevrolet Captiva (строка C140). Расхождение внутри ko: статья 쉐보레 캡티바 — «윈스톰 снят 12.2010 перед рестайлингом», статья GM대우 윈스톰 — раздел до 04.2011.",
+   "new_model": true,
+   "start": "2006-07",
+   "end": "2011-04",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "윈스톰",
+     "from": "2006-07",
+     "to": "2011-04",
+     "source": "https://ko.wikipedia.org/wiki/GM대우_윈스톰"
+    }
+   ],
+   "model_years": [],
+   "special_versions": [],
+   "bodies_detail": [
+    {
+     "body": "suv",
+     "doors": 5,
+     "seats": [
+      5,
+      7
+     ],
+     "source": "https://ko.wikipedia.org/wiki/GM대우_윈스톰"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "익스트림",
+     "phase": "до рестайлинга",
+     "from": "2007-08",
+     "to": null,
+     "engines": [],
+     "source": "https://ko.wikipedia.org/wiki/GM대우_윈스톰"
+    }
+   ]
+  },
+  {
+   "brand": "Chevrolet Korea",
+   "model": "Winstorm MAXX",
+   "native_name": "GM대우 윈스톰 맥스",
+   "generation": "C105",
+   "years": "2008–2010",
+   "facelifts": [],
+   "bodies": [
+    "suv"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "diesel",
+     "cc": 1991,
+     "name": "Z20S 2.0 VCDi",
+     "ps": null,
+     "kw": null,
+     "gearbox": "5AT",
+     "drive": "AWD",
+     "market": "KR",
+     "from": "2008-06",
+     "to": "2010-12",
+     "phases": [
+      "до рестайлинга"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/GM대우_윈스톰",
+     "added": true
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Opel_Antara",
+    "https://ko.wikipedia.org/wiki/GM대우_윈스톰"
+   ],
+   "notes": "Новая строка (GM Daewoo). Корейская версия Opel Antara (короче Winstorm, только 5 мест и 4WD).",
+   "new_model": true,
+   "start": "2008-06",
+   "end": "2010-12",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "윈스톰 맥스",
+     "from": "2008-06",
+     "to": "2010-12",
+     "source": "https://ko.wikipedia.org/wiki/GM대우_윈스톰"
+    }
+   ],
+   "model_years": [],
+   "special_versions": [],
+   "notes_en": "en: Daewoo Winstorm MaXX (Корея, 2008–2011) (https://en.wikipedia.org/wiki/Opel_Antara); ko: снят 12.2010. Конец — по ko.",
+   "bodies_detail": [
+    {
+     "body": "suv",
+     "doors": 5,
+     "seats": [
+      5
+     ],
+     "source": "https://ko.wikipedia.org/wiki/GM대우_윈스톰"
+    }
+   ]
+  },
+  {
+   "brand": "Chevrolet Korea",
+   "model": "Corvette",
+   "native_name": "쉐보레 콜벳",
+   "generation": "C6",
+   "years": "2012–?",
+   "facelifts": [],
+   "bodies": [],
+   "trims": [],
+   "engines": [],
+   "sources": [
+    "https://ko.wikipedia.org/wiki/쉐보레_콜벳"
+   ],
+   "notes": "Новая строка. ko: «с 2012 продавался и в Корее, но из-за слабых продаж прекращён» — без дат конца, мотора и кузова. Данных для заполнения нет.",
+   "new_model": true,
+   "start": "2012",
+   "end": null,
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "콜벳 (6세대)",
+     "from": "2012",
+     "to": null,
+     "source": "https://ko.wikipedia.org/wiki/쉐보레_콜벳"
+    }
+   ],
+   "model_years": [],
+   "special_versions": []
   }
  ]
 }
