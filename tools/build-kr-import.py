@@ -109,7 +109,8 @@ def designation(brand, text):
         for m in re.finditer(r"(?:^|[^a-z])([btdp]\d)(?![0-9])", t):
             keys.add(m.group(1))
     elif brand == "Lexus":
-        for m in re.finditer(r"\b(?:[a-z]{2})\s?(\d{3})\s?(h\+?|e|t)?\b", t):
+        # «ES300h», «ES 300h», and the catalog's «ES Sedan 300h» / «NX SUV 2.5 350h» (the number alone).
+        for m in re.finditer(r"(?:\b[a-z]{2}\s?|\s|^)(\d{3})\s?(h\+?|e|t)?\b", t):
             keys.add(f"{m.group(1)}{m.group(2) or ''}")
     return keys
 
