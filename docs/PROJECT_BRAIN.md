@@ -106,6 +106,7 @@
 
 ## 8. Журнал
 
+- 2026-12-09 — B61-ASIA, Корея доводится до уровня базы Европы (решение владельца 09.12: сначала Корея, с импортом корейского рынка, все поля Европы + корейские особенности): волна 1 — импорт, `data/model-engines-kr-import.csv` — 1 003 версии, 30 марок, 194 модели, 68 % с проверенными характеристиками справочника Европы / EPA — `docs/MODEL-ASIA.md` §6в (Claude).
 - 2026-12-08 — B61-ASIA, Китай: американский реестр EPA (модели совместных заводов: RAV4 / Wildlander, CR-V / Breeze, Sylphy = Sentra, Sagitar = Jetta…) и тип коробки реестров ЕС — топ-30 мотор 29, коробка 13 % (было 24 / 0); исправлено чтение строки EPA с одним годом — `docs/MODEL-ASIA.md` §6б (Claude).
 - 2026-12-08 — B61-ASIA, Корея: прайс-листы Renault Korea и Chevrolet Korea от VIN Check (`52000a39`), SM3 = Fluence и SM5 = Latitude в реестрах ЕС — Renault Korea мотор 48 → 80 %, вся Корея: мотор 80, мощность 51, коробка 56, привод 61 % — `docs/MODEL-ASIA.md` §6а (Claude).
 - 2026-12-08 — платформа, «VIN Check», 7.77.6 по «давай» владельца (Renault и Chevrolet): прайс-листы Кореи для каталога машин в Беларусь — Renault Korea (Grand Koleos 27MY гибрид и бензин 2WD / 4WD + étoile, Filante + Noir Edition, Arkana 1.6 GTe; листы renault.co.kr 12.2026) и Chevrolet Korea (Trax Crossover, Trailblazer + RS AWD; листы chevrolet.co.kr 07.2026 — текущие, цены совпали с меню сайта 08.12); Scenic E-Tech и разделы 26MY не собраны; ветка `vin-option-lists` (`52000a39`), **не выложено** — доска `docs/board.md` платформы (Claude).
