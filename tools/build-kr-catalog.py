@@ -593,6 +593,14 @@ def phase_status(gen, b61g, specs_pages):
     if not later:
         return "одна база: Википедия (без рестайлинга)"
     eu_years = {y for g in europe_gens(b61g, gen["brand"], gen["model"], gen.get("years")) for y in g["facelifts"]}
+    # The European catalog often keeps a facelift as its own generation row starting that year (Sportage QL
+    # 2018–2021 after 2014–2016): a European generation of the model starting inside ours, not at its start.
+    ours = span(gen.get("years"))
+    for make in EU_BRAND.get(gen["brand"], [gen["brand"]]):
+        for name in EU_NAMES.get((gen["brand"], gen["model"]), [gen["model"]]):
+            for g in b61g.get((make, name), []):
+                if ours and ours[0] + 1 < g["years"][0] <= ours[1] + 1:
+                    eu_years.add(g["years"][0])
     names = {n.lower() for n in [gen["model"]] + US_NAMES.get((gen["brand"], gen["model"]), []) + EU_NAMES.get((gen["brand"], gen["model"]), [])}
     starts = {p["years"][0] for make in US_BRANDS.get(gen["brand"], [gen["brand"]]) for p in specs_pages.get(make, [])
               if any(p["name"] == n or p["name"].startswith(n + " ") for n in names)}

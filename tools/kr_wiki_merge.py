@@ -37,6 +37,13 @@ def main():
         for new in data["rows"] if isinstance(data, dict) else data:
             mine = index.get(key(new))
             if not mine:
+                # A new generation: the detailed bodies and trims go to *_detail, the plain lists stay names.
+                if new.get("bodies") and isinstance(new["bodies"][0], dict):
+                    new["bodies_detail"] = new["bodies"]
+                    new["bodies"] = list(dict.fromkeys(b.get("body", "") for b in new["bodies_detail"] if b.get("body")))
+                if new.get("trims") and isinstance(new["trims"][0], dict):
+                    new["trims_detail"] = new["trims"]
+                    new["trims"] = list(dict.fromkeys(t.get("name", "") for t in new["trims_detail"] if t.get("name")))
                 rows.append(new)
                 index[key(new)] = new
                 added_gens += 1
