@@ -34,7 +34,11 @@ ELECTRIC = {"hybrid": "HEV", "plug-in hybrid": "PHEV", "electric": "EV", "hydrog
 COLUMNS = ["Марка", "Модель", "Название (родное)", "Поколение", "Годы", "Рестайлинг, год", "Кузов", "Версия", "Топливо",
            "Электрификация", "Объём, см³", "Мощность, л.с.", "Мощность, кВт", "Коробка", "Привод", "Рынок",
            "Линии (комплектации)", "Место по продажам в Корее", "Продажи в Корее 2015–2025", "Подтверждение: мотор", "Подтверждение: мощность", "Подтверждение: коробка",
-           "Подтверждение: привод", "Второй источник", "Примечание", "Источник"]
+           "Подтверждение: привод", "Второй источник", "Примечание", "Источник",
+           # The second pass (2026-12-09): the structure of the European catalog.
+           "Продажи в Корее с", "Продажи в Корее по", "Фазы (рестайлинги)", "Фаза версии", "Годы мотора", "Кузов, двери, места",
+           "Места версии", "Комплектации по фазам", "Особые версии", "Модельные годы",
+           "Подтверждение: фазы", "Подтверждение: годы мотора", "Подтверждение: места", "Подтверждение: комплектации"]
 
 
 def fuel_family(text):
@@ -540,6 +544,87 @@ def load_lists(folder):
     return lists
 
 
+def ym(text):
+    """«2019-03» -> (2019, 3); «2019» -> (2019, None); else None."""
+    m = re.match(r"\s*((?:19|20)\d\d)(?:[-.](\d{1,2}))?", str(text or ""))
+    return (int(m.group(1)), int(m.group(2)) if m.group(2) else None) if m else None
+
+
+def phases_text(gen):
+    out = []
+    for ph in gen.get("phases") or []:
+        out.append(f"{ph.get('name', '')} {ph.get('from') or '?'} – {ph.get('to') or 'н. в.'}")
+    return "; ".join(out)
+
+
+def load_b61_gens():
+    """{(make, model): [{years, facelifts, seats, doors}]} — the European catalog by generation (B61)."""
+    out = collections.defaultdict(dict)
+    for row in csv.DictReader(open(os.path.join(ROOT, "data", "model-engines.csv"), encoding="utf-8-sig"), delimiter=";"):
+        years = span(row.get("Годы (проверено)") or row.get("Годы (источник)"))
+        if not years:
+            continue
+        g = out[(row["Марка"], row["Модель"])].setdefault(row["Поколение"], {"years": years, "facelifts": set(), "seats": set(),
+                                                                            "doors": set()})
+        g["facelifts"] |= {int(y) for y in re.findall(r"(?:19|20)\d\d", row.get("Рестайлинг, год") or "")}
+        g["seats"] |= {int(x) for x in re.findall(r"\d+", row.get("Места") or "") if 1 < int(x) < 20}
+        g["doors"] |= {int(x) for x in re.findall(r"\d", row.get("Двери") or "")}
+    return {k: list(v.values()) for k, v in out.items()}
+
+
+def europe_gens(b61g, brand, model, years):
+    gen = span(years)
+    found = []
+    for make in EU_BRAND.get(brand, [brand]):
+        for name in EU_NAMES.get((brand, model), [model]):
+            for g in b61g.get((make, name), []):
+                if gen and overlap_years(g["years"], gen) >= 2:
+                    found.append(g)
+    return found
+
+
+def phase_status(gen, b61g, specs_pages):
+    """Each facelift of the Korean phases — confirmed if the European catalog has a facelift of the same generation
+    within a year, or an ultimatespecs page of the model starts within a year (its pages split at facelifts)."""
+    phases = gen.get("phases") or []
+    later = [ym(p.get("from")) for p in phases[1:]]
+    if not phases:
+        return ""
+    if not later:
+        return "одна база: Википедия (без рестайлинга)"
+    eu_years = {y for g in europe_gens(b61g, gen["brand"], gen["model"], gen.get("years")) for y in g["facelifts"]}
+    names = {n.lower() for n in [gen["model"]] + US_NAMES.get((gen["brand"], gen["model"]), []) + EU_NAMES.get((gen["brand"], gen["model"]), [])}
+    starts = {p["years"][0] for make in US_BRANDS.get(gen["brand"], [gen["brand"]]) for p in specs_pages.get(make, [])
+              if any(p["name"] == n or p["name"].startswith(n + " ") for n in names)}
+    voices = []
+    for y in later:
+        if not y:
+            return "одна база: Википедия"
+        v = set()
+        if any(abs(y[0] - e) <= 1 for e in eu_years):
+            v.add("справочник Европы")
+        if any(abs(y[0] - st) <= 1 for st in starts) and span(gen.get("years")) and y[0] > span(gen.get("years"))[0] + 1:
+            v.add("ultimatespecs")
+        if not v:
+            return "одна база: Википедия"
+        voices.append(v)
+    common = set.union(*voices)
+    return "подтверждено: Википедия + " + " + ".join(sorted(common))
+
+
+def trims_status(gen, listed_files):
+    """Trims of Wikipedia (by phase) that the maker's price list of the generation names too (Korean or Latin)."""
+    ours = [t.get("name") or "" for t in gen.get("trims_detail") or []] or list(gen.get("trims") or [])
+    if not ours:
+        return ""
+    theirs = {re.sub(r"\s+", "", str(x)).lower() for f in listed_files for t in f.get("trims") or []
+              for x in (t.get("line_native"), t.get("line"), t.get("name_native"), t.get("name")) if x}
+    if not theirs:
+        return "одна база: Википедия"
+    hit = [t for t in ours if re.sub(r"\s+", "", re.sub(r"\(.*?\)", "", t)).lower() in theirs]
+    return f"подтверждено: Википедия + прайс-лист ({len(hit)} из {len(ours)} линий)" if hit else "одна база: Википедия"
+
+
 def match(engine, listed):
     """The price list's engine of the same fuel family and displacement. Several engines of one size (Morning 1.0 MPI
     76 PS and 1.0 T-GDi 100 PS): the closest power; more than 10 % apart — not this engine (a version the current list
@@ -580,6 +665,7 @@ def main():
     ranks = sales_rank(wiki)
     b61 = load_b61()
     label = load_label(wiki)
+    b61g = load_b61_gens()
     specs_pages = load_specs_pages()
     label_disputes = []
     official = {}
@@ -694,7 +780,55 @@ def main():
             for name, value in status.items():
                 if value:
                     counts[(name, value.split(":")[0])] += 1
-            rows.append({
+            # Engine years: the Korean article's «from – to» of this engine, else of the generation; a second voice when
+            # the same engine (as matched above) starts within a year in the US (EPA) or European registers.
+            e_from = ym(engine.get("from")) or ym(gen.get("start"))
+            e_to = engine.get("to") or gen.get("end")
+            years_status = ""
+            if engine.get("from"):
+                firsts = {}
+                for r in us:
+                    sp = span(r["Годы"])
+                    if sp:
+                        firsts.setdefault("EPA", set()).add(sp[0])
+                for r in europe:
+                    firsts.setdefault(r["src"], set()).add(r["years"][0])
+                hits = sorted(src for src, ys in firsts.items() if e_from and any(abs(e_from[0] - y) <= 1 for y in ys))
+                years_status = ("подтверждено: Википедия + " + " + ".join(hits)) if hits else "одна база: Википедия"
+            bodies = gen.get("bodies_detail") or []
+            seats_ours = set(engine.get("seats") or []) or {x for b in bodies for x in (b.get("seats") or [])}
+            seats_status = ""
+            if seats_ours:
+                voices = set()
+                if any(g["seats"] & seats_ours for g in europe_gens(b61g, gen["brand"], gen["model"], gen.get("years"))):
+                    voices.add("справочник Европы")
+                reg_seats = {int(x) for r in label.get((gen["brand"], gen["model"], gen.get("generation", "")), [])
+                             for x in re.findall(r"(\d+)인승", r.get("name", ""))}
+                if reg_seats & seats_ours:
+                    voices.add("реестр Кореи")
+                list_seats = {int(x) for f in listed_files for t in f.get("trims") or [] for x in re.findall(r"\d+", str(t.get("seats") or ""))}
+                if list_seats & seats_ours:
+                    voices.add("прайс-лист")
+                seats_status = ("подтверждено: Википедия + " + " + ".join(sorted(voices))) if voices else "одна база: Википедия"
+            structure = {
+                "Продажи в Корее с": gen.get("start") or "", "Продажи в Корее по": gen.get("end") or ("н. в." if gen.get("start") else ""),
+                "Фазы (рестайлинги)": phases_text(gen), "Фаза версии": ", ".join(engine.get("phases") or []),
+                "Годы мотора": (f"{engine.get('from') or gen.get('start') or '?'} – {e_to or 'н. в.'}") if (engine.get("from") or gen.get("start")) else "",
+                "Кузов, двери, места": "; ".join(f"{b.get('body', '')} {b.get('doors') or '?'} дв., {'/'.join(map(str, b.get('seats') or [])) or '?'} мест"
+                                                  for b in bodies),
+                "Места версии": "/".join(map(str, sorted(seats_ours))),
+                "Комплектации по фазам": "; ".join(f"{t.get('name')} ({t.get('phase') or ''} {t.get('from') or ''}–{t.get('to') or ''})".replace(" ()", "")
+                                                   for t in gen.get("trims_detail") or []),
+                "Особые версии": ("; ".join(f"{v.get('kind')}: {v.get('name') or ''} {v.get('engine') or ''}".strip()
+                                            for v in gen.get("special_versions") or []) + ("; " if engine.get("special") else "")
+                                  + (f"эта версия: {engine['special']}" if engine.get("special") else "")).strip("; "),
+                "Модельные годы": "; ".join(f"{m.get('year')}: {m.get('changes') or ''}" for m in gen.get("model_years") or []),
+                "Подтверждение: фазы": phase_status(gen, b61g, specs_pages),
+                "Подтверждение: годы мотора": years_status,
+                "Подтверждение: места": seats_status,
+                "Подтверждение: комплектации": trims_status(gen, listed_files),
+            }
+            rows.append({**structure,
                 "Марка": gen["brand"], "Модель": gen["model"], "Название (родное)": gen.get("native_name", ""),
                 "Поколение": gen.get("generation", ""), "Годы": gen.get("years", ""),
                 "Рестайлинг, год": ", ".join(map(str, gen.get("facelifts") or [])), "Кузов": ", ".join(gen.get("bodies") or []),
