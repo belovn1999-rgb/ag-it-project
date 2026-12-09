@@ -288,7 +288,7 @@ def table_same(t, engine, kw):
     if engine.get("cc") and t.get("cc") and abs(engine["cc"] - t["cc"]) > 60:
         return False
     ps = engine.get("ps")
-    if not kw and not ps and fam == "ice":
+    if not kw and not ps and fam in ("ice", "hev", "phev"):
         # No power in the catalog: the same displacement (cc, or litres in the name «1.5 TSI») is enough for «мотор».
         cc = engine.get("cc")
         if not cc:
@@ -390,7 +390,7 @@ def main():
             used_t.update(id(t) for t in theirs_t)
             if theirs_t:
                 status["мотор"] = kr.add_voice(status["мотор"], src_t)
-                if fam_of(engine) in ("ice", "ev", "phev") and (kw or engine.get("ps")):
+                if fam_of(engine) in ("ice", "ev", "phev", "hev") and (kw or engine.get("ps")):
                     status["мощность"] = kr.add_voice(status["мощность"] or "одна база: Википедия", src_t)
                 ours = box_type(engine.get("gearbox"))
                 if "E-CVT" in (engine.get("gearbox") or "").upper():
