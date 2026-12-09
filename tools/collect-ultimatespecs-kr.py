@@ -106,6 +106,10 @@ def main():
         brand = fam.split("-models")[0]
         pages |= set(re.findall(rf'href="/car-specs/({brand}/M\d+/[^"#?]+)"', text))
     todo = []
+    # Classics (Camaro 1969, Impala 1976 …) are no part of the Korean or Chinese market of 2000+: a year 19xx in the page
+    # name or an early generation of the US families is skipped.
+    old = re.compile(r"19\d\d|Camaro-[1-4](st|nd|rd|th)-Gen|Impala-[1-8]-|Corvette-C[1-5]|Tahoe-(1st|2nd)", re.I)
+    pages = {p for p in pages if not old.search(p)}
     for page in sorted(pages):
         brand, mid, name = page.split("/")
         path = os.path.join(CACHE, f"{brand}_{mid}_{name.replace('(', '_').replace(')', '_')}.html")

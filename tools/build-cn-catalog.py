@@ -21,6 +21,7 @@ Popularity: data/cn-sales.json — CPCA retail figures as republished by CarNews
 import collections
 import csv
 import importlib.util
+import glob
 import json
 import os
 import re
@@ -253,6 +254,58 @@ def specs_ev(pages, brand, model, years, kw, siblings=()):
     return found
 
 
+TABLES = os.path.expanduser("~/.cache/autogood/vin-china/china-cn")
+
+
+def load_tables(path=TABLES):
+    """Makers' spec tables (配置表) collected by the VIN Check chat (mantexlab-tools, branch vin-option-lists,
+    platform/resources/data/vin-options/china-cn; copy in ~/.cache/autogood/vin-china): {(brand, model, generation): [table]}.
+    Key «Марка|Модель|Поколение» is the same as in model-cn-wiki.json."""
+    out = collections.defaultdict(list)
+    for f in sorted(glob.glob(os.path.join(path, "*", "*.json"))):
+        d = json.load(open(f, encoding="utf8"))
+        if d.get("key") and d.get("engines"):
+            out[tuple(d["key"].split("|", 2))].append({**d, "file": os.path.relpath(f, path)})
+    return out
+
+
+def table_box(text):
+    text = text or ""
+    if "EHS" in text or "电混" in text or "DHT" in text.upper():
+        return "dht"
+    return box_type(text)
+
+
+def table_same(t, engine, kw):
+    """The table's engine is this catalog engine: same kind, cc ± 60, ICE power ± 2 kW (EV — motor ± 2 kW); a PHEV whose
+    name lists the motor kW must have the table's motor among them."""
+    fam = fam_of(engine)
+    kind = {"PHEV": "phev", "EREV": "phev", "EV": "ev", "HEV": "hev"}.get(t.get("electrification") or "", "ice")
+    if kind != fam:
+        return False
+    if fam == "ev":
+        return bool(kw and t.get("motor_kw") and abs(t["motor_kw"] - kw) <= 2)
+    if engine.get("cc") and t.get("cc") and abs(engine["cc"] - t["cc"]) > 60:
+        return False
+    ps = engine.get("ps")
+    if not kw and not ps and fam == "ice":
+        # No power in the catalog: the same displacement (cc, or litres in the name «1.5 TSI») is enough for «мотор».
+        cc = engine.get("cc")
+        if not cc:
+            m = re.search(r"(?<![\d.])([0-4]\.\d)\s?(?:L|T|TSI|TFSI)?\b", engine.get("name") or "")
+            cc = round(float(m.group(1)) * 1000) if m else None
+        return bool(cc and t.get("cc") and abs(cc - t["cc"]) <= 60)
+    power = (kw and t.get("power_kw") and abs(t["power_kw"] - kw) <= 2) or (ps and t.get("power_ps") and abs(t["power_ps"] - ps) <= 3)
+    if not power:
+        return False
+    if fam == "phev":
+        motors = {int(m) for m in re.findall(r"(\d{2,3}) ?kW (?:motor|PMSM|front|rear)", engine.get("name") or "")}
+        motors |= {int(m) for m in re.findall(r"motor (\d{2,3}) ?kW", engine.get("name") or "")}
+        if motors and t.get("motor_kw") and t["motor_kw"] not in motors:
+            return False
+    return True
+
+
 def main():
     wiki = json.load(open(WIKI, encoding="utf8"))["rows"]
     miit = load_miit(wiki)
@@ -268,7 +321,9 @@ def main():
     for gen in wiki:
         if kr.span(gen.get("years")):
             spans[(gen["brand"], gen["model"])].append(kr.span(gen.get("years")))
+    tables = load_tables()
     rows, counts = [], collections.Counter()
+    used_t = set()
     for gen in wiki:
         recs = miit.get((gen["brand"], gen["model"], gen.get("generation", "")), [])
         for engine in gen.get("engines") or []:
@@ -329,6 +384,21 @@ def main():
                 status["мотор"] = kr.add_voice(status["мотор"], "ultimatespecs")
                 if ps and any(abs(v["ps"] - ps) <= 0.03 * ps for v in spec):
                     status["мощность"] = kr.add_voice(status["мощность"] or "одна база: Википедия", "ultimatespecs")
+            src_t = "таблица производителя (配置表)"
+            theirs_t = [t for tab in tables.get((gen["brand"], gen["model"], gen.get("generation", "")), [])
+                        for t in tab["engines"] if table_same(t, engine, kw)]
+            used_t.update(id(t) for t in theirs_t)
+            if theirs_t:
+                status["мотор"] = kr.add_voice(status["мотор"], src_t)
+                if fam_of(engine) in ("ice", "ev", "phev") and (kw or engine.get("ps")):
+                    status["мощность"] = kr.add_voice(status["мощность"] or "одна база: Википедия", src_t)
+                ours = box_type(engine.get("gearbox"))
+                if "E-CVT" in (engine.get("gearbox") or "").upper():
+                    ours = "dht"
+                if ours and ours in {table_box(t.get("transmission_native")) for t in theirs_t}:
+                    status["коробка"] = kr.add_voice(status["коробка"] or "одна база: Википедия", src_t)
+                if kr.drives(engine.get("drive")) & {t.get("drive") for t in theirs_t}:
+                    status["привод"] = kr.add_voice(status["привод"] or "одна база: Википедия", src_t)
             for name, value in status.items():
                 if value:
                     counts[(name, value.split(":")[0])] += 1
@@ -350,6 +420,49 @@ def main():
                 "Второй источник": "реестр MIIT: " + ", ".join(sorted({r.get("vehicleNumber") or r.get("vehicleModel") or "" for r in mine})[:3]) if mine else "",
                 "Примечание": gen.get("notes", ""), "Источник": " ".join(gen.get("sources") or []),
             })
+    # Engines of the makers' tables that no Wikipedia engine matched: new versions (2026–2027 model years) or other
+    # power figures — their own rows, one source, so nothing the maker publishes is lost.
+    wiki_gen = {(g["brand"], g["model"], g.get("generation", "")): g for g in wiki}
+    for key, tabs in sorted(tables.items()):
+        gen = wiki_gen.get(key)
+        if not gen:
+            continue
+        seen = set()
+        for tab in tabs:
+            for t in tab["engines"]:
+                sig = (t.get("cc"), t.get("power_kw"), t.get("motor_kw"), t.get("drive"), t.get("transmission_native"))
+                if id(t) in used_t or sig in seen:
+                    continue
+                seen.add(sig)
+                kind = t.get("electrification") or "ICE"
+                kw = t.get("motor_kw") if kind == "EV" else t.get("power_kw")
+                ps = t.get("power_ps") or (round(kw * 1.36) if kw else "")
+                name = t.get("name") or ""
+                if t.get("engine_native"):
+                    name += f" ({t['engine_native']})"
+                if kind == "PHEV" and t.get("motor_kw") and "kW +" not in name:
+                    name += f" + motor {t['motor_kw']} kW"
+                one = "одна база: таблица производителя (配置表)"
+                rank = ranks.get((gen["brand"], gen["model"]), ("", ""))
+                rows.append({
+                    "Марка": gen["brand"], "Модель": gen["model"], "Название (родное)": gen.get("native_name", ""),
+                    "Поколение": gen.get("generation", ""), "Годы": gen.get("years", ""),
+                    "Рестайлинг, год": ", ".join(map(str, gen.get("facelifts") or [])), "Кузов": ", ".join(gen.get("bodies") or []),
+                    "Версия": name, "Топливо": FUEL.get((t.get("fuel") or "").lower(), t.get("fuel") or ""),
+                    "Электрификация": {"PHEV": "PHEV", "EV": "EV", "HEV": "HEV", "EREV": "EREV"}.get(kind, ""),
+                    "Объём, см³": t.get("cc") or "", "Мощность, л.с.": ps, "Мощность, кВт": kw or "",
+                    "Коробка": t.get("transmission_native") or "", "Привод": t.get("drive") or "", "Рынок": "CN",
+                    "Линии (комплектации)": "; ".join(tr.get("name_native") or tr.get("name") or "" for tr in tab.get("trims") or []
+                                                      if (tr.get("engine") or "") == t.get("name")),
+                    "Место по продажам в Китае (оценка)": rank[0], "Продажи в Китае, шт. (оценка)": rank[1],
+                    "Подтверждение: мотор": one, "Подтверждение: мощность": one if kw else "",
+                    "Подтверждение: коробка": one if t.get("transmission_native") else "",
+                    "Подтверждение: привод": one if t.get("drive") else "",
+                    "Второй источник": "", "Примечание": f"Только в таблице производителя ({tab.get('title_native', '')}, "
+                    f"модельный год {tab.get('model_year') or '—'}); в Википедии такой версии нет или мощность другая.",
+                    "Источник": tab.get("source", ""),
+                })
+                counts[("таблица производителя", "новая версия")] += 1
     with open(OUT, "w", encoding="utf-8-sig", newline="") as handle:
         writer = csv.DictWriter(handle, COLUMNS, delimiter=";", lineterminator="\n")
         writer.writeheader()
