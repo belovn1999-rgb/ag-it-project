@@ -2,43 +2,43 @@
   "source": "Walutomat - kurs sprzedaży",
   "sourceUrl": "https://www.walutomat.pl/kursy-walut/",
   "providerApiUrl": "https://api.walutomat.pl/api/v2.0.0/market_fx/best_offers",
-  "updatedAt": "2026-12-08T15:31:19.703Z",
-  "effectiveDate": "2026-12-08",
+  "updatedAt": "2026-12-09T17:56:02.690Z",
+  "effectiveDate": "2026-12-09",
   "rates": {
     "EUR_PLN": {
       "label": "EUR - PLN",
-      "value": 4.4539,
+      "value": 4.4465,
       "unit": "PLN"
     },
     "SEK_PLN": {
       "label": "SEK - PLN",
-      "value": 0.397,
+      "value": 0.395,
       "unit": "PLN"
     },
     "USD_PLN": {
       "label": "USD - PLN",
-      "value": 4.1056,
+      "value": 4.0929,
       "unit": "PLN"
     }
   },
   "nbrb": {
     "source": "NBRB - kurs oficjalny",
     "sourceUrl": "https://www.nbrb.by/statistics/rates/ratesdaily",
-    "effectiveDate": "2026-12-08",
+    "effectiveDate": "2026-12-09",
     "rates": {
       "EUR_BYN": {
         "label": "EUR - BYN",
-        "value": 3.2913,
+        "value": 3.3066,
         "unit": "BYN"
       },
       "USD_BYN": {
         "label": "USD - BYN",
-        "value": 3.0338,
+        "value": 3.0482,
         "unit": "BYN"
       },
       "PLN_BYN": {
         "label": "PLN - BYN",
-        "value": 0.742,
+        "value": 0.745,
         "unit": "BYN"
       }
     }
