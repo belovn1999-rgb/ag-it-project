@@ -36,6 +36,25 @@ SINGLE = ["Hyundai/M11062/Palisade", "Hyundai/M3621/Veloster", "Hyundai/M4534/Ve
 CN_FAMILIES = ["Volkswagen-models/Volkswagen-Tayron"]
 CN_SINGLE_BRANDS = {"BYD": ["Han", "Dolphin", "Seal-U", "Atto-3", "Atto-2", "Dolphin-Surf-(EQE)", "Sealion-7", "BYD-Tang-(EU-Market)", "Seal"],
                     "Volkswagen": ["Magotan", "Lavida"], "Leapmotor": ["C10"], "Honda": ["Elysion"], "XPeng": ["XPeng-G9"]}
+# Korea wave 2 (2026-12-09): older and export generations of the Korean catalog (Cerato = Forte, Magentis = Lotze,
+# Getz = Click, Epica = Tosca, Captiva = Winstorm …) and the GM / Renault / SsangYong families.
+KR2_FAMILIES = ["Chevrolet-models/Chevrolet-Aveo", "Chevrolet-models/Chevrolet-Matiz", "Chevrolet-models/Chevrolet-Malibu",
+                "Chevrolet-models/Chevrolet-Trax", "Chevrolet-models/Chevrolet-Equinox", "Chevrolet-models/Chevrolet-Traverse",
+                "Chevrolet-models/Chevrolet-Camaro", "Chevrolet-models/Chevrolet-Impala", "Chevrolet-models/Chevrolet-Tahoe",
+                "Renault-models/Renault-Koleos", "Renault-models/Renault-Fluence", "Renault-models/Renault-Latitude",
+                "Renault-models/Renault-Talisman", "Renault-models/Renault-Captur", "Renault-models/Renault-Arkana",
+                "Renault-models/Renault-Zoe", "Renault-models/Renault-Clio", "Renault-models/Renault-Master",
+                "Ssangyong-models/Ssangyong-Korando", "Ssangyong-models/Ssangyong-Tivoli", "Hyundai-models/Hyundai-Coupe"]
+KR2_SINGLE = ["Kia/M651/Cerato-II", "Kia/M657/Opirus", "Kia/M659/Pride", "Hyundai/M677/Getz", "Hyundai/M678/Grandeur-IV",
+              "Hyundai/M3544/Genesis-Coupe", "Hyundai/M13202/Staria", "Hyundai/M10005/Nexo", "Hyundai/M688/H-1",
+              "Hyundai/M7518/Grand-Santa-Fe", "Hyundai/M1416/ix35", "Chevrolet/M1357/Cruze", "Chevrolet/M1405/Spark",
+              "Chevrolet/M3495/Orlando", "Chevrolet/M739/Captiva", "Chevrolet/M743/Epica", "Chevrolet/M745/Kalos",
+              "Chevrolet/M746/Lacetti", "Chevrolet/M756/Trailblazer", "Chevrolet/M4477/Volt",
+              "Ssangyong/M13673/Torres", "Ssangyong/M1496/Actyon-Sports-Pick-Up", "Ssangyong/M6847/Rodius-II",
+              "Ssangyong/M8465/Musso-Sports-Pick-Up", "Ssangyong/M8692/Tivoli-XLV", "Ssangyong/M8709/Rexton-W",
+              "Ssangyong/M952/Actyon", "Ssangyong/M954/Kyron", "Ssangyong/M956/Rexton-I", "Ssangyong/M957/Rexton-II",
+              "Ssangyong/M958/Rodius", "KGM/M15145/Rexton-(YK)", "KGM/M15151/Korando-(CW)", "KGM/M15160/Tivoli-(XK)",
+              "KGM/M15165/Actyon", "KGM/M7004/Torres", "Renault/M9194/Twizy"]
 _last = [0.0]
 
 
@@ -76,6 +95,9 @@ def main():
     if "--cn" in sys.argv:
         pages = cn_pages()
         families = CN_FAMILIES
+    elif "--kr2" in sys.argv:
+        pages = set(KR2_SINGLE)
+        families = KR2_FAMILIES
     else:
         pages = set(SINGLE)
         families = FAMILIES

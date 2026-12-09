@@ -557,6 +557,33 @@ def ym(text):
     return (int(m.group(1)), int(m.group(2)) if m.group(2) else None) if m else None
 
 
+SEOUL_FUEL = {"휘발유": "petrol", "휘발유(무연)": "petrol", "휘발유(유연)": "petrol", "경유": "diesel", "엘피지": "lpg",
+              "하이브리드(휘발유+전기)": "hev", "하이브리드(경유+전기)": "hev", "전기": "ev", "수소": "fcev"}
+
+
+def load_seoul():
+    """New-car registrations in Seoul 2016–2021 (tools/kr_seoul_import.py): {normalized model name: rows}."""
+    path = os.path.join(ROOT, "data", "kr-seoul-registrations.json")
+    out = collections.defaultdict(list)
+    if os.path.exists(path):
+        for r in json.load(open(path, encoding="utf8"))["rows"]:
+            name = re.sub(r"\(.*?\)|\s+", "", r["name"]).replace("Ⅱ", "2").replace("Ⅲ", "3")
+            out[name].append({**r, "fam": SEOUL_FUEL.get(r["fuel"], "")})
+    return out
+
+
+def seoul_for(seoul, gen, engine):
+    """Seoul registrations of the model (Korean name) and the engine's fuel."""
+    keys = {k.replace("Ⅲ", "3") for k in label_keys(gen.get("native_name"))} | set(LABEL_ALIAS.get((gen["brand"], gen["model"]), set()))
+    fam = fuel_family(engine.get("fuel"))
+    fam = "hev" if fam == "phev" else fam
+    found = []
+    for name, rows in seoul.items():
+        if any(name == k or (name.startswith(k) and not re.match(r"[가-힣]", name[len(k):len(k) + 1] or "x")) for k in keys if k):
+            found += [r for r in rows if r["fam"] == fam]
+    return found
+
+
 def phases_text(gen):
     out = []
     for ph in gen.get("phases") or []:
@@ -701,6 +728,7 @@ def main():
     b61 = load_b61()
     label = load_label(wiki)
     b61g = load_b61_gens()
+    seoul = load_seoul()
     specs_pages = load_specs_pages()
     label_disputes = []
     official = {}
@@ -828,6 +856,11 @@ def main():
                         firsts.setdefault("EPA", set()).add(sp[0])
                 for r in europe:
                     firsts.setdefault(r["src"], set()).add(r["years"][0])
+                # Seoul registrations start in 2016-01 and end in 2021-12: only a first month after the start (and a
+                # last before the end) says when this fuel of the model came (left).
+                for r in seoul_for(seoul, gen, engine):
+                    if r["first"] > "2016-02":
+                        firsts.setdefault("регистрации Сеула", set()).add(int(r["first"][:4]))
                 hits = sorted(src for src, ys in firsts.items() if e_from and any(abs(e_from[0] - y) <= 1 for y in ys))
                 years_status = ("подтверждено: Википедия + " + " + ".join(hits)) if hits else "одна база: Википедия"
             bodies = gen.get("bodies_detail") or []

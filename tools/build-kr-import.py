@@ -36,7 +36,7 @@ MAKER = {"벤츠": "Mercedes-Benz", "BMW": "BMW", "아우디": "Audi", "포르�
          "미쓰비시": "Mitsubishi", "마세라티": "Maserati", "폴스타": "Polestar", "BYD": "BYD", "스바루": "Subaru",
          "INEOS Automotive": "INEOS", "렉서스": "Lexus"}
 # A maker that imports several brands: the brand by a word of the name.
-NAME_BRAND = [("렉서스", "Lexus"), ("Lexus", "Lexus"), ("짚", "Jeep"), ("Jeep", "Jeep"), ("피아트", "Fiat"), ("크라이슬러", "Chrysler"),
+NAME_BRAND = [("MINI ", "Mini"), ("렉서스", "Lexus"), ("Lexus", "Lexus"), ("짚", "Jeep"), ("Jeep", "Jeep"), ("피아트", "Fiat"), ("크라이슬러", "Chrysler"),
               ("Chrysler", "Chrysler"), ("닷지", "Dodge"), ("Lincoln", "Lincoln"), ("링컨", "Lincoln"), ("인피니티", "Infiniti"),
               ("Infiniti", "Infiniti"), ("Citroen", "Citroen"), ("시트로엥", "Citroen"), ("DS ", "DS"), ("CHEVROLET", "Chevrolet"),
               ("쉐보레", "Chevrolet"), ("지엠씨", "GMC"), ("GMC", "GMC"), ("캐딜락", "Cadillac"), ("Cadillac", "Cadillac")]
@@ -48,12 +48,36 @@ HANGUL = {"카이엔": "Cayenne", "파나메라": "Panamera", "마칸": "Macan",
           "그랜드체로키": "Grand Cherokee", "체로키": "Cherokee", "컴패스": "Compass", "레니게이드": "Renegade", "기블리": "Ghibli",
           "르반떼": "Levante", "콰트로포르테": "Quattroporte", "그레칼레": "Grecale", "그란투리스모": "Granturismo",
           "그란카브리오": "GranCabrio", "아웃랜더": "Outlander", "파제로": "Pajero", "랜서": "Lancer", "그레나디어": "Grenadier",
-          "그랜드보이저": "Grand Voyager", "500C": "500", "리릭": "LYRIQ", "이보크": "Range Rover Evoque"}
+          "그랜드보이저": "Grand Voyager", "익스플로러": "Explorer", "토러스": "Taurus", "글래디에이터": "Gladiator",
+          "머스탱": "Mustang", "몬데오": "Mondeo", "쿠가": "Kuga", "올란도": "Orlando", "500C": "500", "리릭": "LYRIQ", "이보크": "Range Rover Evoque"}
 # European catalog names that differ from the importer's («C 220 d» is the C-Class: «Klasa C» in B61).
 MB_CLASS = {"a": "Klasa A", "b": "Klasa B", "c": "Klasa C", "e": "Klasa E", "s": "Klasa S", "g": "Klasa G", "v": "Klasa V",
             "cla": "CLA", "cle": "CLE", "cls": "CLS", "gla": "GLA", "glb": "GLB", "glc": "GLC", "gle": "GLE", "gls": "GLS",
             "sl": "SL", "slc": "SLC", "eqa": "EQA", "eqb": "EQB", "eqc": "EQC", "eqe": "EQE", "eqs": "EQS", "amg gt": "AMG GT"}
 FUEL = {"бензин": "petrol", "дизель": "diesel", "гибрид": "hev", "плагин-гибрид": "phev", "электро": "ev", "газ (LPG)": "lpg"}
+
+
+SEOUL = os.path.join(ROOT, "data", "kr-seoul-registrations.json")
+SEOUL_MAKER = {"메르세데스벤츠코리아(주)": "Mercedes-Benz", "비엠더블유코리아(주)": "BMW", "한국토요타자동차(주)": "Toyota",
+               "폭스바겐그룹코리아 주식회사": "Volkswagen", "(주)볼보자동차코리아": "Volvo", "테슬라코리아 유한회사": "Tesla",
+               "(주)재규어랜드로버코리아": "Land Rover", "포드세일즈서비스코리아(유)": "Ford", "혼다코리아(주)": "Honda",
+               "스텔란티스코리아 주식회사": "Jeep", "한국닛산(주)": "Nissan", "포르쉐코리아 주식회사": "Porsche",
+               "한불모터스(주)": "Peugeot", "지엠아시아퍼시픽지역본부 주식회사": "Cadillac"}
+SEOUL_FUEL = {"휘발유": "petrol", "휘발유(무연)": "petrol", "경유": "diesel", "엘피지": "lpg", "하이브리드(휘발유+전기)": "hev",
+              "하이브리드(경유+전기)": "hev", "전기": "ev", "수소": "fcev"}
+
+
+def load_seoul():
+    """Imported cars registered new in Seoul 2016–2021 (tools/kr_seoul_import.py): name, fuel, first and last month, cars.
+    VW group importer sells Audi too, Jaguar Land Rover both brands, Stellantis Jeep, Peugeot … — the name decides."""
+    if not os.path.exists(SEOUL):
+        return []
+    out = []
+    for r in json.load(open(SEOUL, encoding="utf8"))["rows"]:
+        if r["maker"] in SEOUL_MAKER and r["cars"] >= 1:
+            out.append({"maker": r["maker"], "name": r["name"], "class": "승용차", "fuel": SEOUL_FUEL.get(r["fuel"]),
+                        "seoul": (r["first"], r["last"], r["cars"])})
+    return out
 
 
 def norm(text):
@@ -72,7 +96,7 @@ def designation(brand, text):
     elif brand in ("BMW", "Mini"):
         for m in re.finditer(r"\b[msx]?drive\s?(\d{2})(i|d|e)\b", t):
             keys.add(f"drive{m.group(1)}{m.group(2)}")
-        for m in re.finditer(r"\b(m?\d{3})(i|d|e)\b", t):
+        for m in re.finditer(r"\b(m?\d{3})l?(i|d|e)\b", t):
             keys.add(f"{m.group(1)}{m.group(2)}")
         for m in re.finditer(r"\b(m\d{1,2}i?|m\d0[id])\b", t):
             keys.add(m.group(1))
@@ -145,8 +169,38 @@ def load_b61():
     return out
 
 
+AUDI_WORDS = re.compile(r"\b(a[1-8]|q[2-8]|s[3-8]|rs ?\d|r8|tt|e-tron|sq\d)\b", re.I)
+
+
 def brand_of(row):
     name = row["name"]
+    if row.get("seoul"):
+        if row["maker"] == "폭스바겐그룹코리아 주식회사" and (AUDI_WORDS.search(name) or "아우디" in name or "audi" in name.lower()):
+            return "Audi"
+        if row["maker"] == "(주)재규어랜드로버코리아" and ("재규어" in name or "jaguar" in name.lower() or re.search(r"\b[xef]-?pace|xe|xf|xj|f-type", name.lower())):
+            return "Jaguar"
+        if row["maker"] == "포드세일즈서비스코리아(유)" and ("링컨" in name or "lincoln" in name.lower()):
+            return "Lincoln"
+        if row["maker"] == "한국토요타자동차(주)" and ("렉서스" in name or "lexus" in name.lower() or re.match(r"\s*(ES|NX|RX|UX|LS|IS|LC|RC|LX|GS|CT)\s?\d", name)):
+            return "Lexus"
+        if row["maker"] == "한국닛산(주)" and ("인피니티" in name or "infiniti" in name.lower() or re.match(r"\s*Q[X\d]", name)):
+            return "Infiniti"
+        if row["maker"] == "스텔란티스코리아 주식회사":
+            for word, brand in NAME_BRAND:
+                if word.lower() in name.lower():
+                    return brand
+            if re.search(r"peugeot|푸조|\b[2-5]008\b|\b[23]08\b|\b508\b", name, re.I):
+                return "Peugeot"
+            return "Jeep"
+        if row["maker"] == "한불모터스(주)":
+            if re.search(r"\bds\s?\d|citro", name, re.I):
+                return "DS" if re.search(r"\bds\s?\d", name, re.I) else "Citroen"
+            return "Peugeot"
+    for word, brand in NAME_BRAND:
+        if word.lower() in name.lower():
+            return brand
+    if row.get("seoul"):
+        return SEOUL_MAKER.get(row["maker"])
     for word, brand in NAME_BRAND:
         if word.lower() in name.lower():
             return brand
@@ -171,7 +225,7 @@ def model_of(brand, name, models):
             key = {"I4": "i4", "I5": "i5", "I7": "i7"}.get(key, key)
             if key in models:
                 return key
-        m = re.search(r"\bm?(\d)\d{2}[ide]\b|\bm(\d)\b", low)
+        m = re.search(r"\bm?(\d)\d{2}l?[ide]\b|\bm(\d)\b", low)
         if m:
             series = f"Seria {m.group(1) or m.group(2)}"
             if series in models:
@@ -253,7 +307,7 @@ def main():
     for brand, model in b61:
         by_brand[brand].add(model)
     rows, counts = [], collections.Counter()
-    for reg in label:
+    for reg in label + load_seoul():
         if reg["maker"] in KOREAN or reg["class"] != "승용차":
             continue
         brand = brand_of(reg)
@@ -272,7 +326,7 @@ def main():
             rows.append({"brand": brand, "reg": reg, "model": "", "match": "нет модели в справочнике Европы", "versions": []})
             continue
         versions = b61[(brand, model)]
-        fuel = fuel_of(reg["name"])
+        fuel = fuel_of(reg["name"]) or (reg.get("fuel") if reg.get("seoul") and reg.get("fuel") != "hev" else None)
         if fuel:
             # «Plug-in» and «hybrid» of the register are what the catalog calls «плагин-гибрид» / «гибрид»; a petrol
             # mild hybrid is «бензин» in the catalog.
@@ -301,36 +355,52 @@ def main():
         if not how:
             hit = []
             how = "только модель"
+        if reg.get("seoul") and hit:
+            # A Seoul registration has its months: only the catalog versions on sale then (± 1 year).
+            first, last = int(reg["seoul"][0][:4]), int(reg["seoul"][1][:4])
+
+            def years_of(v):
+                ys = [int(y) for y in re.findall(r"(?:19|20)\d\d", v.get("Годы версии") or v.get("Годы (проверено)") or "")]
+                return (ys[0], ys[-1] if len(ys) > 1 else 2026) if ys else None
+            dated = [v for v in hit if years_of(v) and years_of(v)[0] <= last + 1 and years_of(v)[1] >= first - 1]
+            if dated:
+                hit = dated
+            else:
+                hit, how = [], "только модель"
         counts[how] += 1
         rows.append({"brand": brand, "reg": reg, "model": model, "match": how, "versions": hit})
     with open(OUT, "w", encoding="utf-8-sig", newline="") as handle:
         cols = ["Марка", "Модель", "Название в Корее (реестр)", "Сопоставление", "Поколение", "Версия Европы", "Топливо",
                 "Объём, см³", "Мощность, кВт", "Мощность, л.с.", "Коробка", "Привод", "Годы версии", "Места в Корее",
-                "Подтверждение: мотор", "Подтверждение: коробка", "Подтверждение: привод", "Источник"]
+                "Подтверждение: мотор", "Подтверждение: коробка", "Подтверждение: привод", "Регистрации в Сеуле с",
+                "Регистрации в Сеуле по", "Машин в Сеуле 2016–2021", "Источник"]
         writer = csv.DictWriter(handle, cols, delimiter=";", lineterminator="\n")
         writer.writeheader()
         seen = set()
         for r in rows:
             seats = re.search(r"(\d(?:/\d)*)인승", r["reg"]["name"])
+            se = r["reg"].get("seoul")
             base = {"Марка": r["brand"], "Модель": r["model"], "Название в Корее (реестр)": r["reg"]["name"],
                     "Сопоставление": r["match"], "Места в Корее": seats.group(1) if seats else "",
-                    "Источник": "реестр Кореи KEA (data.go.kr 15083023)"}
+                    "Регистрации в Сеуле с": se[0] if se else "", "Регистрации в Сеуле по": se[1] if se else "",
+                    "Машин в Сеуле 2016–2021": se[2] if se else "",
+                    "Источник": "регистрации Сеула (data.seoul.go.kr OA-22359)" if se else "реестр Кореи KEA (data.go.kr 15083023)"}
             for u in r.get("us", []):
-                key = (r["reg"]["name"], u["Версия"], u["Годы"])
+                key = (r["reg"]["name"], bool(se), u["Версия"], u["Годы"])
                 if key in seen:
                     continue
                 seen.add(key)
                 writer.writerow({**base, "Версия Европы": "США: " + u["Версия"], "Топливо": u["Топливо"],
                                  "Объём, см³": round(float(u["Объём, л"]) * 1000) if u["Объём, л"] else "",
                                  "Коробка": u["Коробка"], "Привод": u["Привод"], "Годы версии": u["Годы"],
-                                 "Подтверждение: мотор": "подтверждено: EPA + реестр Кореи (продаётся)",
+                                 "Подтверждение: мотор": "подтверждено: EPA + " + ("регистрации Сеула" if se else "реестр Кореи") + " (продаётся)",
                                  "Подтверждение: коробка": "одна база: EPA", "Подтверждение: привод": "одна база: EPA",
                                  "Источник": base["Источник"] + "; EPA fueleconomy.gov (data/model-engines-us.csv)"})
             if not r["versions"] and not r.get("us"):
                 writer.writerow(base)
                 continue
             for v in r["versions"]:
-                key = (r["reg"]["name"], v["Поколение"], v["Версия"], v["Мощность, кВт"])
+                key = (r["reg"]["name"], bool(se), v["Поколение"], v["Версия"], v["Мощность, кВт"])
                 if key in seen:
                     continue
                 seen.add(key)
@@ -338,7 +408,7 @@ def main():
                                  "Объём, см³": v["Объём, см³"], "Мощность, кВт": v["Мощность, кВт"],
                                  "Мощность, л.с.": v["Мощность, л.с."], "Коробка": v["Коробка"], "Привод": v["Привод"],
                                  "Годы версии": v["Годы версии"],
-                                 "Подтверждение: мотор": v["Подтверждение: мотор"] + " + реестр Кореи (продаётся)",
+                                 "Подтверждение: мотор": v["Подтверждение: мотор"] + " + " + ("регистрации Сеула" if se else "реестр Кореи") + " (продаётся)",
                                  "Подтверждение: коробка": v["Подтверждение: коробка"],
                                  "Подтверждение: привод": v["Подтверждение: привод"],
                                  "Источник": base["Источник"] + "; справочник Европы: " + v["Источник"]})
