@@ -620,16 +620,36 @@ def phase_status(gen, b61g, specs_pages):
     return "подтверждено: Википедия + " + " + ".join(sorted(common))
 
 
+# Korean trim words and their Latin spelling in price lists («G90 블랙» = «Black»).
+TRIM_WORDS = {"블랙": "black", "롱휠베이스": "longwheelbase", "그래파이트": "graphite", "에디션": "edition", "스포츠": "sport",
+              "프레스티지": "prestige", "럭셔리": "luxury", "프리미엄": "premium", "익스클루시브": "exclusive",
+              "캘리그래피": "calligraphy", "인스퍼레이션": "inspiration", "노블레스": "noblesse", "시그니처": "signature",
+              "트렌디": "trendy", "모던": "modern", "스마트": "smart", "베스트셀렉션": "bestselection", "어드밴스드": "advanced",
+              "슈프림": "supreme", "엘리트": "elite", "스탠다드": "standard", "퍼포먼스": "performance", "마그마": "magma",
+              "그래비티": "gravity", "프레스티지블랙": "prestigeblack", "테크노": "techno", "아이코닉": "iconic",
+              "에뚜알": "etoile", "에스프리알핀": "espritalpine", "레이싱": "racing", "액티브": "active", "쿠페": "coupe"}
+
+
+def trim_key(text, model=""):
+    t = re.sub(r"\(.*?\)", "", str(text or "")).lower()
+    if model:
+        t = re.sub(r"^\s*" + re.escape(model.lower()) + r"\s*", "", t)
+    t = re.sub(r"\s+", "", t)
+    for k, v in sorted(TRIM_WORDS.items(), key=lambda kv: -len(kv[0])):
+        t = t.replace(k, v)
+    return t
+
+
 def trims_status(gen, listed_files):
     """Trims of Wikipedia (by phase) that the maker's price list of the generation names too (Korean or Latin)."""
     ours = [t.get("name") or "" for t in gen.get("trims_detail") or []] or list(gen.get("trims") or [])
     if not ours:
         return ""
-    theirs = {re.sub(r"\s+", "", str(x)).lower() for f in listed_files for t in f.get("trims") or []
-              for x in (t.get("line_native"), t.get("line"), t.get("name_native"), t.get("name")) if x}
+    theirs = {trim_key(x, gen["model"]) for f in listed_files for t in f.get("trims") or []
+              for x in (t.get("line_native"), t.get("line"), t.get("name_native"), t.get("name")) if x} - {""}
     if not theirs:
         return "одна база: Википедия"
-    hit = [t for t in ours if re.sub(r"\s+", "", re.sub(r"\(.*?\)", "", t)).lower() in theirs]
+    hit = [t for t in ours if trim_key(t, gen["model"]) in theirs]
     return f"подтверждено: Википедия + прайс-лист ({len(hit)} из {len(ours)} линий)" if hit else "одна база: Википедия"
 
 
@@ -829,7 +849,7 @@ def main():
                                                    for t in gen.get("trims_detail") or []),
                 "Особые версии": ("; ".join(f"{v.get('kind')}: {v.get('name') or ''} {v.get('engine') or ''}".strip()
                                             for v in gen.get("special_versions") or []) + ("; " if engine.get("special") else "")
-                                  + (f"эта версия: {engine['special']}" if engine.get("special") else "")).strip("; "),
+                                  + (f"эта версия: {', '.join(engine['special']) if isinstance(engine['special'], list) else engine['special']}" if engine.get("special") else "")).strip("; "),
                 "Модельные годы": "; ".join(f"{m.get('year')}: {m.get('changes') or ''}" for m in gen.get("model_years") or []),
                 "Подтверждение: фазы": phase_status(gen, b61g, specs_pages),
                 "Подтверждение: годы мотора": years_status,

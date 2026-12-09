@@ -1,5 +1,5 @@
 {
- "source": "Wikipedia; second pass (phases, engine years, bodies, seats, trims) 2026-12-09; second pass (phases, engine years, bodies, seats, trims) 2026-12-09",
+ "source": "Wikipedia; second pass (phases, engine years, bodies, seats, trims) 2026-12-09; second pass (phases, engine years, bodies, seats, trims) 2026-12-09; second pass (phases, engine years, bodies, seats, trims) 2026-12-09",
  "rows": [
   {
    "brand": "Hyundai",
@@ -36,7 +36,12 @@
      "kw": null,
      "gearbox": "6AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2014-06",
+     "to": "2016-11",
+     "phases": [
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -46,7 +51,13 @@
      "kw": null,
      "gearbox": "6AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2011-01",
+     "to": "2016-11",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -56,7 +67,13 @@
      "kw": null,
      "gearbox": "6AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2011-01",
+     "to": "2016-11",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -66,7 +83,12 @@
      "kw": null,
      "gearbox": "6AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2011-08",
+     "to": "2014-06",
+     "phases": [
+      "до рестайлинга"
+     ]
     },
     {
      "fuel": "lpg",
@@ -76,7 +98,18 @@
      "kw": null,
      "gearbox": "6AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2011-01",
+     "to": "2016-11",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ],
+     "special": [
+      "disabled",
+      "taxi",
+      "rent"
+     ]
     },
     {
      "fuel": "hybrid",
@@ -86,14 +119,192 @@
      "kw": null,
      "gearbox": "6AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2013-12",
+     "to": "2017-03",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     }
    ],
    "sources": [
     "https://ko.wikipedia.org/wiki/현대_그랜저",
     "https://en.wikipedia.org/wiki/Hyundai_Grandeur"
    ],
-   "notes": "KR sale 2011.01–2016.11; Grandeur Hybrid 2013.12–2017.03. Korean article shows 전기형/중기형/후기형 photos but gives no facelift dates; English article mentions a 2014 model-year update and a facelift photo. Trims from KR lineup table (with HG220/HG240/HG300/HG330 engine prefixes). EN table also lists 3.0 MPi and 2.4 MPi (global). Engine notes — 2.4 Theta II GDI (G4KJ): later 190 ps; 3.0 V6 Lambda II LPI (L6DB): LPI for disabled/taxi/rental; 2.4 Theta II MPI hybrid (G4KK): engine 159 ps + motor 35 kW; sold 2013.12–2017.03."
+   "notes": "KR sale 2011.01–2016.11; Grandeur Hybrid 2013.12–2017.03. Korean article shows 전기형/중기형/후기형 photos but gives no facelift dates; English article mentions a 2014 model-year update and a facelift photo. Trims from KR lineup table (with HG220/HG240/HG300/HG330 engine prefixes). EN table also lists 3.0 MPi and 2.4 MPi (global). Engine notes — 2.4 Theta II GDI (G4KJ): later 190 ps; 3.0 V6 Lambda II LPI (L6DB): LPI for disabled/taxi/rental; 2.4 Theta II MPI hybrid (G4KK): engine 159 ps + motor 35 kW; sold 2013.12–2017.03. | KR sale 2011.01–2016.11; Grandeur Hybrid 2013.12–2017.03. Korean article shows 전기형/중기형/후기형 photos but gives no facelift dates; English article mentions a 2014 model-year update and a facelift photo. Trims from KR lineup table (with HG220/HG240/HG300/HG330 engine prefixes). EN table also lists 3.0 MPi and 2.4 MPi (global). Engine notes — 2.4 Theta II GDI (G4KJ): later 190 ps; 3.0 V6 Lambda II LPI (L6DB): LPI for disabled/taxi/rental; 2.4 Theta II MPI hybrid (G4KK): engine 159 ps + motor 35 kW; sold 2013.12–2017.03. | KR-struct: ko-статья даёт одну секцию «그랜저 HG (2011.01–2016.11)»; фаза «рестайлинг» = 2015년형 «뉴 그랜저HG» 2014-06-23 (решётка и бамперы, текст ko), фото в ko подписаны 전기형/중기형/후기형 — средняя ступень, вероятно, 2013MY (2012-12, новая решётка), отдельной фазой не выделена. LPI — только 장애인용/택시/렌터카 (столбцы таблицы). Гибрид 2013-12-16 … 2017-03-30, только Корея.",
+   "start": "2011-01",
+   "end": "2016-11",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "그랜저 HG",
+     "from": "2011-01",
+     "to": "2014-06",
+     "source": "https://ko.wikipedia.org/wiki/현대_그랜저"
+    },
+    {
+     "name": "рестайлинг",
+     "native": "2015년형 뉴 그랜저HG",
+     "from": "2014-06",
+     "to": "2016-11",
+     "source": "https://ko.wikipedia.org/wiki/현대_그랜저"
+    }
+   ],
+   "model_years": [
+    {
+     "year": 2013,
+     "from": "2012-12",
+     "changes": "изменён дизайн решётки радиатора",
+     "source": "https://ko.wikipedia.org/wiki/현대_그랜저"
+    },
+    {
+     "year": 2015,
+     "from": "2014-06",
+     "changes": "«뉴 그랜저HG»: новые решётка и бамперы (кроме гибрида), добавлен дизель 2.2 R VGT (Euro 6), снят V6 3.3",
+     "source": "https://ko.wikipedia.org/wiki/현대_그랜저"
+    },
+    {
+     "year": 2015,
+     "from": "2014-12",
+     "changes": "гибрид: 2015년형 뉴 그랜저HG 하이브리드 — новый бампер, умный багажник, подушки с датчиком опрокидывания",
+     "source": "https://ko.wikipedia.org/wiki/현대_그랜저"
+    },
+    {
+     "year": 2016,
+     "from": "2016-03",
+     "changes": "к 30-летию — комплектации «컬렉션» с 8-дюймовой навигацией и Blue Link 2.0",
+     "source": "https://ko.wikipedia.org/wiki/현대_그랜저"
+    }
+   ],
+   "special_versions": [
+    {
+     "kind": "disabled",
+     "name": "HG300 LPI 장애인용",
+     "engine": "3.0 V6 Lambda II LPI (L6DB)",
+     "from": "2011-01",
+     "to": "2016-11",
+     "source": "https://ko.wikipedia.org/wiki/현대_그랜저"
+    },
+    {
+     "kind": "taxi",
+     "name": "HG300 개인형/모범형 택시",
+     "engine": "3.0 V6 Lambda II LPI (L6DB)",
+     "from": "2011-01",
+     "to": "2016-11",
+     "source": "https://ko.wikipedia.org/wiki/현대_그랜저"
+    },
+    {
+     "kind": "rent",
+     "name": "HG300 LPI 렌터카",
+     "engine": "3.0 V6 Lambda II LPI (L6DB)",
+     "from": "2011-01",
+     "to": "2016-11",
+     "source": "https://ko.wikipedia.org/wiki/현대_그랜저"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "sedan",
+     "doors": 4,
+     "seats": [
+      5
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_그랜저"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "HG220 모던 / 모던 컬렉션 / 프리미엄 / 프리미엄 컬렉션",
+     "phase": "рестайлинг",
+     "from": "2014-06",
+     "to": "2016-11",
+     "engines": [
+      "2.2 R e-VGT (D4HB)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_그랜저"
+    },
+    {
+     "name": "HG240 럭셔리 (이후 모던) / 모던 컬렉션",
+     "phase": null,
+     "from": "2011-01",
+     "to": "2016-11",
+     "engines": [
+      "2.4 Theta II GDI (G4KJ)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_그랜저"
+    },
+    {
+     "name": "HG300 프라임 (이후 프리미엄) / 프리미엄 컬렉션 / 노블 (이후 익스클루시브) / 익스클루시브 컬렉션 / 로얄 (이후 익스클루시브 스페셜)",
+     "phase": null,
+     "from": "2011-01",
+     "to": "2016-11",
+     "engines": [
+      "3.0 V6 Lambda II GDI (G6DG)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_그랜저"
+    },
+    {
+     "name": "HG300 더 타임리스 (500대 한정)",
+     "phase": "рестайлинг",
+     "from": "2016-05",
+     "to": "2016-11",
+     "engines": [
+      "3.0 V6 Lambda II GDI (G6DG)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_그랜저"
+    },
+    {
+     "name": "HG330 셀러브리티",
+     "phase": "до рестайлинга",
+     "from": "2011-08",
+     "to": "2014-06",
+     "engines": [
+      "3.3 V6 Lambda GDI (G6DH)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_그랜저"
+    },
+    {
+     "name": "HG300 (장애인용; 이후 프리미엄 스페셜)",
+     "phase": null,
+     "from": null,
+     "to": null,
+     "engines": [
+      "3.0 V6 Lambda II LPI (L6DB)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_그랜저"
+    },
+    {
+     "name": "HG300 개인형 / 모범형 / 모범형 VIP 패키지 (택시)",
+     "phase": null,
+     "from": null,
+     "to": null,
+     "engines": [
+      "3.0 V6 Lambda II LPI (L6DB)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_그랜저"
+    },
+    {
+     "name": "HG300 프라임 (이후 모던) / 이그제큐티브 (이후 프리미엄) / 익스클루시브 (렌터카)",
+     "phase": null,
+     "from": null,
+     "to": null,
+     "engines": [
+      "3.0 V6 Lambda II LPI (L6DB)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_그랜저"
+    },
+    {
+     "name": "하이브리드 프리미엄",
+     "phase": null,
+     "from": "2013-12",
+     "to": "2017-03",
+     "engines": [
+      "2.4 Theta II MPI hybrid (G4KK)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_그랜저"
+    }
+   ]
   },
   {
    "brand": "Hyundai",
@@ -130,7 +341,12 @@
      "kw": null,
      "gearbox": "8AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2016-11",
+     "to": "2019-11",
+     "phases": [
+      "до рестайлинга"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -140,7 +356,12 @@
      "kw": null,
      "gearbox": "6AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2016-11",
+     "to": "2019-11",
+     "phases": [
+      "до рестайлинга"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -150,7 +371,12 @@
      "kw": null,
      "gearbox": "8AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2016-11",
+     "to": "2019-11",
+     "phases": [
+      "до рестайлинга"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -160,7 +386,13 @@
      "kw": null,
      "gearbox": "8AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2016-11",
+     "to": "2022-11",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "lpg",
@@ -170,7 +402,13 @@
      "kw": null,
      "gearbox": "6AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2016-11",
+     "to": "2022-11",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -180,7 +418,12 @@
      "kw": null,
      "gearbox": "8AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2019-11",
+     "to": "2022-11",
+     "phases": [
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "hybrid",
@@ -190,14 +433,216 @@
      "kw": null,
      "gearbox": "6AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2017-03",
+     "to": "2022-11",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     }
    ],
    "sources": [
     "https://ko.wikipedia.org/wiki/현대_그랜저",
     "https://en.wikipedia.org/wiki/Hyundai_Grandeur"
    ],
-   "notes": "Pre-facelift 2016.11–2019.11, 더 뉴 그랜저 (facelift) 2019.11–2022.11. EN table additionally lists Lambda II 3.0 MPi 6AT (2017–2019) and 3.5 MPi (not in KR lineup). Engine notes — 2.2 R e-VGT (D4HB): pre-facelift only (dropped 2019); 2.4 Theta II GDI (G4KJ): pre-facelift 2016–2019; 3.0 V6 Lambda II GDI (G6DG): pre-facelift; rental lineup; 3.0 V6 Lambda II LPI (L6DB): disabled/taxi/rental and general; Smartstream G2.5 GDI (G4KN): facelift 2019–2022, replaces 2.4; 2.4 Theta II MPI hybrid (G4KK): engine 159 ps + motor 38 kW; 2017.03–2022.11."
+   "notes": "Pre-facelift 2016.11–2019.11, 더 뉴 그랜저 (facelift) 2019.11–2022.11. EN table additionally lists Lambda II 3.0 MPi 6AT (2017–2019) and 3.5 MPi (not in KR lineup). Engine notes — 2.2 R e-VGT (D4HB): pre-facelift only (dropped 2019); 2.4 Theta II GDI (G4KJ): pre-facelift 2016–2019; 3.0 V6 Lambda II GDI (G6DG): pre-facelift; rental lineup; 3.0 V6 Lambda II LPI (L6DB): disabled/taxi/rental and general; Smartstream G2.5 GDI (G4KN): facelift 2019–2022, replaces 2.4; 2.4 Theta II MPI hybrid (G4KK): engine 159 ps + motor 38 kW; 2017.03–2022.11. | Pre-facelift 2016.11–2019.11, 더 뉴 그랜저 (facelift) 2019.11–2022.11. EN table additionally lists Lambda II 3.0 MPi 6AT (2017–2019) and 3.5 MPi (not in KR lineup). Engine notes — 2.2 R e-VGT (D4HB): pre-facelift only (dropped 2019); 2.4 Theta II GDI (G4KJ): pre-facelift 2016–2019; 3.0 V6 Lambda II GDI (G6DG): pre-facelift; rental lineup; 3.0 V6 Lambda II LPI (L6DB): disabled/taxi/rental and general; Smartstream G2.5 GDI (G4KN): facelift 2019–2022, replaces 2.4; 2.4 Theta II MPI hybrid (G4KK): engine 159 ps + motor 38 kW; 2017.03–2022.11. | KR-struct: До рестайлинга LPI 3.0 только 장애인용/택시 (в таблице ko столбец «V6 3.0 가솔린 (렌터카)» — так в статье); в рестайлинге LPI есть и общей продажей (столбец без пометки), и 장애인용/택시/렌터카. Гибрид IG: 2017-03-30…2019-11; 더 뉴 그랜저 하이브리드 2019-12…2022-11.",
+   "start": "2016-11",
+   "end": "2022-11",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "그랜저 (IG)",
+     "from": "2016-11",
+     "to": "2019-11",
+     "source": "https://ko.wikipedia.org/wiki/현대_그랜저"
+    },
+    {
+     "name": "рестайлинг",
+     "native": "더 뉴 그랜저",
+     "from": "2019-11",
+     "to": "2022-11",
+     "source": "https://ko.wikipedia.org/wiki/현대_그랜저"
+    }
+   ],
+   "special_versions": [
+    {
+     "kind": "disabled",
+     "name": "3.0 LPI 장애인용",
+     "engine": "3.0 V6 Lambda II LPI (L6DB)",
+     "from": "2016-11",
+     "to": "2022-11",
+     "source": "https://ko.wikipedia.org/wiki/현대_그랜저"
+    },
+    {
+     "kind": "taxi",
+     "name": "3.0 LPI 택시 (개인형/모범형, 고급형)",
+     "engine": "3.0 V6 Lambda II LPI (L6DB)",
+     "from": "2016-11",
+     "to": "2022-11",
+     "source": "https://ko.wikipedia.org/wiki/현대_그랜저"
+    },
+    {
+     "kind": "rent",
+     "name": "3.0 LPI 렌터카",
+     "engine": "3.0 V6 Lambda II LPI (L6DB)",
+     "from": "2019-11",
+     "to": "2022-11",
+     "source": "https://ko.wikipedia.org/wiki/현대_그랜저"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "sedan",
+     "doors": 4,
+     "seats": [
+      5
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_그랜저"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "모던 / 프리미엄 / 프리미엄 스페셜",
+     "phase": "до рестайлинга",
+     "from": "2016-11",
+     "to": "2019-11",
+     "engines": [
+      "2.2 R e-VGT (D4HB)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_그랜저"
+    },
+    {
+     "name": "모던 / 프리미엄 / 프리미엄 스페셜",
+     "phase": "до рестайлинга",
+     "from": "2016-11",
+     "to": "2019-11",
+     "engines": [
+      "2.4 Theta II GDI (G4KJ)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_그랜저"
+    },
+    {
+     "name": "프리미엄 스페셜 / 익스클루시브 스페셜 (장애인용)",
+     "phase": "до рестайлинга",
+     "from": "2016-11",
+     "to": "2019-11",
+     "engines": [
+      "3.0 V6 Lambda II LPI (L6DB)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_그랜저"
+    },
+    {
+     "name": "개인형 / 모범형 / 모범형 VIP 패키지 (택시)",
+     "phase": "до рестайлинга",
+     "from": "2016-11",
+     "to": "2019-11",
+     "engines": [
+      "3.0 V6 Lambda II LPI (L6DB)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_그랜저"
+    },
+    {
+     "name": "모던 베이직 / 프리미엄 / 프리미엄 스페셜 / 익스클루시브 / 익스클루시브 스페셜",
+     "phase": "до рестайлинга",
+     "from": "2016-11",
+     "to": "2019-11",
+     "engines": [
+      "3.0 V6 Lambda II GDI (G6DG)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_그랜저"
+    },
+    {
+     "name": "셀러브리티",
+     "phase": "до рестайлинга",
+     "from": "2016-11",
+     "to": "2019-11",
+     "engines": [
+      "3.3 V6 Lambda II GDI (G6DH)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_그랜저"
+    },
+    {
+     "name": "하이브리드 프리미엄 / 익스클루시브 / 익스클루시브 스페셜",
+     "phase": "до рестайлинга",
+     "from": "2017-03",
+     "to": "2019-11",
+     "engines": [
+      "2.4 Theta II MPI hybrid (G4KK)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_그랜저"
+    },
+    {
+     "name": "프리미엄 / 프리미엄 초이스 / 익스클루시브 (LPI 일반)",
+     "phase": "рестайлинг",
+     "from": "2019-11",
+     "to": "2022-11",
+     "engines": [
+      "3.0 V6 Lambda II LPI (L6DB)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_그랜저"
+    },
+    {
+     "name": "프리미엄 / 익스클루시브 (LPI 장애인용)",
+     "phase": "рестайлинг",
+     "from": "2019-11",
+     "to": "2022-11",
+     "engines": [
+      "3.0 V6 Lambda II LPI (L6DB)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_그랜저"
+    },
+    {
+     "name": "모범형(모던) / 고급형(프리미엄) / 고급형 VIP 패키지(익스클루시브) (택시)",
+     "phase": "рестайлинг",
+     "from": "2019-11",
+     "to": "2022-11",
+     "engines": [
+      "3.0 V6 Lambda II LPI (L6DB)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_그랜저"
+    },
+    {
+     "name": "모던 / 프리미엄 / 익스클루시브 (LPI 렌터카)",
+     "phase": "рестайлинг",
+     "from": "2019-11",
+     "to": "2022-11",
+     "engines": [
+      "3.0 V6 Lambda II LPI (L6DB)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_그랜저"
+    },
+    {
+     "name": "프리미엄 / 프리미엄 초이스 / 익스클루시브 / 캘리그래피",
+     "phase": "рестайлинг",
+     "from": "2019-11",
+     "to": "2022-11",
+     "engines": [
+      "Smartstream G2.5 GDI (G4KN)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_그랜저"
+    },
+    {
+     "name": "프리미엄 / 프리미엄 초이스 / 익스클루시브 / 캘리그래피",
+     "phase": "рестайлинг",
+     "from": "2019-11",
+     "to": "2022-11",
+     "engines": [
+      "3.3 V6 Lambda II GDI (G6DH)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_그랜저"
+    },
+    {
+     "name": "하이브리드 프리미엄 / 르블랑 / 익스클루시브 / 캘리그래피",
+     "phase": "рестайлинг",
+     "from": "2019-12",
+     "to": "2022-11",
+     "engines": [
+      "2.4 Theta II MPI hybrid (G4KK)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_그랜저"
+    }
+   ]
   },
   {
    "brand": "Hyundai",
@@ -229,7 +674,12 @@
      "kw": null,
      "gearbox": "8AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2022-11",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -239,7 +689,12 @@
      "kw": null,
      "gearbox": "8AT",
      "drive": "FWD/AWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2022-11",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "lpg",
@@ -249,7 +704,12 @@
      "kw": null,
      "gearbox": "8AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2022-11",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "hybrid",
@@ -259,14 +719,149 @@
      "kw": null,
      "gearbox": "6AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2022-11",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     }
    ],
    "sources": [
     "https://ko.wikipedia.org/wiki/현대_그랜저",
     "https://en.wikipedia.org/wiki/Hyundai_Grandeur"
    ],
-   "notes": "디 올 뉴 그랜저 2022.11–2026.04; 더 뉴 그랜저 (facelift) from 2026.05 (KR) — EN says April 2026; facelift keeps 2.5 / 1.6T hybrid / V6 3.5 / V6 3.5 LPI; taxi added 2026.07. AWD only with V6 3.5 gasoline (KR text). Gearboxes from EN powertrain table. Engine notes — Smartstream G1.6 T-GDI hybrid: 230 ps system output (EN table); KR text: 230마력 1.6 turbo hybrid."
+   "notes": "디 올 뉴 그랜저 2022.11–2026.04; 더 뉴 그랜저 (facelift) from 2026.05 (KR) — EN says April 2026; facelift keeps 2.5 / 1.6T hybrid / V6 3.5 / V6 3.5 LPI; taxi added 2026.07. AWD only with V6 3.5 gasoline (KR text). Gearboxes from EN powertrain table. Engine notes — Smartstream G1.6 T-GDI hybrid: 230 ps system output (EN table); KR text: 230마력 1.6 turbo hybrid. | 디 올 뉴 그랜저 2022.11–2026.04; 더 뉴 그랜저 (facelift) from 2026.05 (KR) — EN says April 2026; facelift keeps 2.5 / 1.6T hybrid / V6 3.5 / V6 3.5 LPI; taxi added 2026.07. AWD only with V6 3.5 gasoline (KR text). Gearboxes from EN powertrain table. Engine notes — Smartstream G1.6 T-GDI hybrid: 230 ps system output (EN table); KR text: 230마력 1.6 turbo hybrid. | KR-struct: Запуск 2022-11-14; рестайлинг показан 2026-04-28, продажи с 2026-05-14 (ko). Гибрид в таблице комплектаций ko не разложен — комплектации гибрида до рестайлинга не указаны. Такси: ko — после ухода такси Sonata (2023-06) Grandeur LPG такси продавался как личное и частично корпоративное такси; для рестайлинга такси добавлено с 2026-07. | KR-struct: Сверка ko/en: en — «facelifted seventh-generation Grandeur was launched in April 2026»; ko — показ 2026-04-28, продажи 2026-05-14. Взято ko (фаза с 2026-05).",
+   "start": "2022-11",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "디 올 뉴 그랜저",
+     "from": "2022-11",
+     "to": "2026-04",
+     "source": "https://ko.wikipedia.org/wiki/현대_그랜저"
+    },
+    {
+     "name": "рестайлинг",
+     "native": "더 뉴 그랜저",
+     "from": "2026-05",
+     "to": null,
+     "source": "https://ko.wikipedia.org/wiki/현대_그랜저"
+    }
+   ],
+   "model_years": [
+    {
+     "year": 2025,
+     "from": "2024-06",
+     "changes": "2025 그랜저: пакет Black Exterior, LKA 2, датчик хвата руля, огнетушитель в салоне по закону, AR-навигация с Built-in Cam 2",
+     "source": "https://ko.wikipedia.org/wiki/현대_그랜저"
+    },
+    {
+     "year": 2026,
+     "from": "2025-05",
+     "changes": "2026 그랜저: новая особая комплектация 아너스 (Honors), доп. оснащение 캘리그래피/익스클루시브/프리미엄",
+     "source": "https://ko.wikipedia.org/wiki/현대_그랜저"
+    }
+   ],
+   "special_versions": [
+    {
+     "kind": "disabled",
+     "name": "LPG V6 3.5 장애인용 (프리미엄 플러스 / 익스클루시브 플러스)",
+     "engine": "Smartstream L3.5 LPi V6",
+     "from": "2022-11",
+     "to": null,
+     "source": "https://ko.wikipedia.org/wiki/현대_그랜저"
+    },
+    {
+     "kind": "taxi",
+     "name": "그랜저 LPG 택시 (개인택시, 일부 법인택시)",
+     "engine": "Smartstream L3.5 LPi V6",
+     "from": null,
+     "to": null,
+     "source": "https://ko.wikipedia.org/wiki/현대_그랜저"
+    },
+    {
+     "kind": "taxi",
+     "name": "더 뉴 그랜저 택시",
+     "engine": "Smartstream L3.5 LPi V6",
+     "from": "2026-07",
+     "to": null,
+     "source": "https://ko.wikipedia.org/wiki/현대_그랜저"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "sedan",
+     "doors": 4,
+     "seats": [
+      5
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_그랜저"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "프리미엄 / 익스클루시브 / 캘리그래피",
+     "phase": "до рестайлинга",
+     "from": "2022-11",
+     "to": "2026-04",
+     "engines": [
+      "Smartstream G2.5 GDI"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_그랜저"
+    },
+    {
+     "name": "프리미엄 / 익스클루시브 / 캘리그래피",
+     "phase": "до рестайлинга",
+     "from": "2022-11",
+     "to": "2026-04",
+     "engines": [
+      "Smartstream G3.5 GDI V6"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_그랜저"
+    },
+    {
+     "name": "프리미엄 / 익스클루시브",
+     "phase": "до рестайлинга",
+     "from": "2022-11",
+     "to": "2026-04",
+     "engines": [
+      "Smartstream L3.5 LPi V6"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_그랜저"
+    },
+    {
+     "name": "프리미엄 플러스 / 익스클루시브 플러스 (LPG 장애인용)",
+     "phase": "до рестайлинга",
+     "from": "2022-11",
+     "to": "2026-04",
+     "engines": [
+      "Smartstream L3.5 LPi V6"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_그랜저"
+    },
+    {
+     "name": "아너스 (Honors)",
+     "phase": "до рестайлинга",
+     "from": "2025-05",
+     "to": "2026-04",
+     "engines": [],
+     "source": "https://ko.wikipedia.org/wiki/현대_그랜저"
+    },
+    {
+     "name": "프리미엄 / 익스클루시브 / 캘리그래피 / 캘리그래피 블랙 잉크",
+     "phase": "рестайлинг",
+     "from": "2026-05",
+     "to": null,
+     "engines": [
+      "Smartstream G2.5 GDI",
+      "Smartstream G1.6 T-GDI hybrid",
+      "Smartstream G3.5 GDI V6",
+      "Smartstream L3.5 LPi V6"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_그랜저"
+    }
+   ]
   },
   {
    "brand": "Hyundai",
@@ -308,7 +903,12 @@
      "kw": null,
      "gearbox": "6MT / 6AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2012-02",
+     "to": "2014-03",
+     "phases": [
+      "без рестайлинга"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -318,7 +918,12 @@
      "kw": null,
      "gearbox": "6AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2011-07",
+     "to": "2014-03",
+     "phases": [
+      "без рестайлинга"
+     ]
     },
     {
      "fuel": "lpg",
@@ -328,7 +933,17 @@
      "kw": null,
      "gearbox": null,
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2009-09",
+     "to": "2016-01",
+     "phases": [
+      "без рестайлинга"
+     ],
+     "special": [
+      "disabled",
+      "rent",
+      "taxi"
+     ]
     },
     {
      "fuel": "hybrid",
@@ -338,13 +953,227 @@
      "kw": null,
      "gearbox": "6AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2011-05",
+     "to": "2014-12",
+     "phases": [
+      "без рестайлинга"
+     ]
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1998,
+     "name": "2.0 Theta II MPI (G4KD)",
+     "ps": 165,
+     "kw": null,
+     "gearbox": "6MT / 6AT",
+     "drive": "FWD",
+     "market": "KR",
+     "from": "2009-09",
+     "to": "2012-02",
+     "phases": [
+      "без рестайлинга"
+     ]
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2359,
+     "name": "2.4 Theta II GDI (G4KJ)",
+     "ps": 201,
+     "kw": null,
+     "gearbox": "6AT",
+     "drive": "FWD",
+     "market": "KR",
+     "from": "2010-01",
+     "to": "2011-07",
+     "phases": [
+      "без рестайлинга"
+     ]
     }
    ],
    "sources": [
-    "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    "https://ko.wikipedia.org/wiki/현대_쏘나타",
+    "https://en.wikipedia.org/wiki/Hyundai_Sonata"
    ],
-   "notes": "Row covers 쏘나타 더 브릴리언트 (facelift 2012.07–2016.01), the YF version still sold in 2015; engines from the facelift spec table. Original YF 2009.09–2012.07. Engine notes — 2.0 LPI: LPI in lineup (disabled/rental/taxi); no spec column in KR table; 2.0 Nu MPI hybrid (G4NE): engine 150 ps + motor 30 (later 35) kW; Sonata Hybrid 2011.05–2014.12."
+   "notes": "Row covers 쏘나타 더 브릴리언트 (facelift 2012.07–2016.01), the YF version still sold in 2015; engines from the facelift spec table. Original YF 2009.09–2012.07. Engine notes — 2.0 LPI: LPI in lineup (disabled/rental/taxi); no spec column in KR table; 2.0 Nu MPI hybrid (G4NE): engine 150 ps + motor 30 (later 35) kW; Sonata Hybrid 2011.05–2014.12. | Row covers 쏘나타 더 브릴리언트 (facelift 2012.07–2016.01), the YF version still sold in 2015; engines from the facelift spec table. Original YF 2009.09–2012.07. Engine notes — 2.0 LPI: LPI in lineup (disabled/rental/taxi); no spec column in KR table; 2.0 Nu MPI hybrid (G4NE): engine 150 ps + motor 30 (later 35) kW; Sonata Hybrid 2011.05–2014.12. | KR-struct: ko прямо пишет: «쏘나타 더 브릴리언트» (2012-07-05) — «페이스 리프트가 아닌 이어 모델», т.е. смена модельного года, поэтому фаза одна (во входном файле facelifts=[2012] — по en). Частные продажи закончились 2014-03, коммерческие (LPI) — 2016-01. Гибрид 2011-05-02…2014-12. Добавлены моторы из таблицы ko: 2.0 Theta II MPI (G4KD, до замены на Nu 2012-02) и 2.4 Theta II GDI (G4KJ, 2010-01-18 … замена на 2.0 turbo 2011-07-11). | KR-struct: Сверка ko/en: en — «In 2012, the Korean-produced Sonata received a mild mid-life facelift» (Hyundai_Sonata); ko — «페이스 리프트가 아닌 이어 모델». Взято ko (фаза одна).",
+   "start": "2009-09",
+   "end": "2016-01",
+   "phases": [
+    {
+     "name": "без рестайлинга",
+     "native": "쏘나타 (YF) / 쏘나타 더 브릴리언트",
+     "from": "2009-09",
+     "to": "2016-01",
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    }
+   ],
+   "model_years": [
+    {
+     "year": 2011,
+     "from": "2010-06",
+     "changes": "2011년형: улучшены NVH и расход, вентиляция сидений",
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    },
+    {
+     "year": 2012,
+     "from": "2011-07",
+     "changes": "2012년형: 2.0 Nu LPI вместо 2.0 Theta II LPI, более простая решётка, рычаг-чехол",
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    },
+    {
+     "year": 2013,
+     "from": "2012-07",
+     "changes": "«쏘나타 더 브릴리언트» — по ko не рестайлинг, а модельный год: новая решётка, LED-огни, Blue Link",
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    },
+    {
+     "year": 2014,
+     "from": "2013-06",
+     "changes": "2014년형: комплектация 어트랙션, недорогая 터보 스마트",
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    },
+    {
+     "year": 2013,
+     "from": "2013-01",
+     "changes": "гибрид 2013년형: 8-дюймовая навигация, багажник +40 л",
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    },
+    {
+     "year": 2014,
+     "from": "2013-12",
+     "changes": "гибрид 2014년형: новые LED-фонари",
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    }
+   ],
+   "special_versions": [
+    {
+     "kind": "disabled",
+     "name": "LPI 장애인용",
+     "engine": "2.0 LPI",
+     "from": "2009-09",
+     "to": "2016-01",
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    },
+    {
+     "kind": "rent",
+     "name": "LPI 렌터카",
+     "engine": "2.0 LPI",
+     "from": "2009-09",
+     "to": "2016-01",
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    },
+    {
+     "kind": "taxi",
+     "name": "LPI 택시 (DTX/LTX/PTX, 이후 스타일/모던/프리미엄)",
+     "engine": "2.0 LPI",
+     "from": "2009-09",
+     "to": "2016-01",
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "sedan",
+     "doors": 4,
+     "seats": [
+      5
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "Y20 그랜드 / 프라임 / 프리미어 / 탑 / 스포츠 → CVVL 그랜드 / 블루 세이버 / 프라임 / 럭셔리 / 프리미어 / 탑 / 로얄",
+     "phase": null,
+     "from": "2009-09",
+     "to": "2012-07",
+     "engines": [
+      "2.0 Theta II MPI (G4KD)",
+      "2.0 Nu MPI CVVL (G4ND)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    },
+    {
+     "name": "F20 터보 고급형 / 최고급형",
+     "phase": null,
+     "from": "2011-07",
+     "to": "2012-07",
+     "engines": [
+      "2.0 Theta II GDI turbo (G4KH)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    },
+    {
+     "name": "F24 GDI 고급형 / 최고급형",
+     "phase": null,
+     "from": "2010-01",
+     "to": "2011-07",
+     "engines": [
+      "2.4 Theta II GDI (G4KJ)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    },
+    {
+     "name": "CVVL 스타일 / 블루 세이버 / 스마트 / 어트랙션 / 모던 / 프리미엄",
+     "phase": null,
+     "from": "2012-07",
+     "to": "2014-03",
+     "engines": [
+      "2.0 Nu MPI CVVL (G4ND)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    },
+    {
+     "name": "터보 스마트 / 터보 모던 / 터보 프리미엄",
+     "phase": null,
+     "from": "2012-07",
+     "to": "2014-03",
+     "engines": [
+      "2.0 Theta II GDI turbo (G4KH)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    },
+    {
+     "name": "Y20 럭셔리 / 프리미어 → LPI 스마트 / 모던 (장애인용)",
+     "phase": null,
+     "from": null,
+     "to": null,
+     "engines": [
+      "2.0 LPI"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    },
+    {
+     "name": "Y20 디럭스 / 럭셔리 / 프리미어 / 탑 → LPI 스타일 / 스마트 / 모던 / 프리미엄 / 프리미엄 스페셜 (렌터카)",
+     "phase": null,
+     "from": null,
+     "to": null,
+     "engines": [
+      "2.0 LPI"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    },
+    {
+     "name": "Y20 DTX / LTX / PTX → LPI 스타일 / 모던 / 프리미엄 (택시)",
+     "phase": null,
+     "from": null,
+     "to": null,
+     "engines": [
+      "2.0 LPI"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    },
+    {
+     "name": "하이브리드 스마트 / 프리미어 (이후 모던) / 로얄 (이후 프리미엄)",
+     "phase": null,
+     "from": "2011-05",
+     "to": "2014-12",
+     "engines": [
+      "2.0 Nu MPI hybrid (G4NE)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    }
+   ]
   },
   {
    "brand": "Hyundai",
@@ -386,7 +1215,13 @@
      "kw": null,
      "gearbox": "6AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2014-03",
+     "to": "2019-03",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -396,7 +1231,13 @@
      "kw": null,
      "gearbox": "7DCT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2015-07",
+     "to": "2019-03",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -406,7 +1247,13 @@
      "kw": null,
      "gearbox": "6AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2015-02",
+     "to": "2019-03",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -416,7 +1263,12 @@
      "kw": null,
      "gearbox": "6AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2014-03",
+     "to": "2015-07",
+     "phases": [
+      "до рестайлинга"
+     ]
     },
     {
      "fuel": "diesel",
@@ -426,7 +1278,13 @@
      "kw": null,
      "gearbox": "7DCT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2015-07",
+     "to": "2018-08",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "lpg",
@@ -436,7 +1294,18 @@
      "kw": null,
      "gearbox": "6MT / 6AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2014-03",
+     "to": "2024-01",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ],
+     "special": [
+      "disabled",
+      "rent",
+      "taxi"
+     ]
     },
     {
      "fuel": "hybrid",
@@ -446,7 +1315,13 @@
      "kw": null,
      "gearbox": "6AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2014-12",
+     "to": "2019-05",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "plug-in hybrid",
@@ -456,13 +1331,259 @@
      "kw": null,
      "gearbox": "6AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2015-07",
+     "to": "2019-04",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     }
    ],
    "sources": [
     "https://ko.wikipedia.org/wiki/현대_쏘나타"
    ],
-   "notes": "LF 2014.03–2017.03; 쏘나타 뉴 라이즈 (facelift) 2017.03–2024.01 (LPG taxi production at Asan ended 2023.07 per text). Hybrid and PHEV are separate sub-models in the KR article. Engine notes — 2.0 Nu MPI CVVL (G4ND): 163 ps after 2017 facelift (뉴 라이즈); 2.0 Theta II GDI turbo (G4KH): 8AT after 2017 facelift; 2.4 Theta II GDI (G4KJ): pre-facelift only; 2.0 Nu LPI (L4NA): 153 ps with 6MT, 151 ps with 6AT; disabled/rental/taxi; 2.0 Nu GDI hybrid (G4NG): engine 156 ps + motor 38 kW (51 ps); 2014.12–2019.05; 2.0 Nu GDI plug-in hybrid (G4NG): engine 156 ps + motor 50 kW (68 ps); 2015.07–2019.04."
+   "notes": "LF 2014.03–2017.03; 쏘나타 뉴 라이즈 (facelift) 2017.03–2024.01 (LPG taxi production at Asan ended 2023.07 per text). Hybrid and PHEV are separate sub-models in the KR article. Engine notes — 2.0 Nu MPI CVVL (G4ND): 163 ps after 2017 facelift (뉴 라이즈); 2.0 Theta II GDI turbo (G4KH): 8AT after 2017 facelift; 2.4 Theta II GDI (G4KJ): pre-facelift only; 2.0 Nu LPI (L4NA): 153 ps with 6MT, 151 ps with 6AT; disabled/rental/taxi; 2.0 Nu GDI hybrid (G4NG): engine 156 ps + motor 38 kW (51 ps); 2014.12–2019.05; 2.0 Nu GDI plug-in hybrid (G4NG): engine 156 ps + motor 50 kW (68 ps); 2015.07–2019.04. | LF 2014.03–2017.03; 쏘나타 뉴 라이즈 (facelift) 2017.03–2024.01 (LPG taxi production at Asan ended 2023.07 per text). Hybrid and PHEV are separate sub-models in the KR article. Engine notes — 2.0 Nu MPI CVVL (G4ND): 163 ps after 2017 facelift (뉴 라이즈); 2.0 Theta II GDI turbo (G4KH): 8AT after 2017 facelift; 2.4 Theta II GDI (G4KJ): pre-facelift only; 2.0 Nu LPI (L4NA): 153 ps with 6MT, 151 ps with 6AT; disabled/rental/taxi; 2.0 Nu GDI hybrid (G4NG): engine 156 ps + motor 38 kW (51 ps); 2014.12–2019.05; 2.0 Nu GDI plug-in hybrid (G4NG): engine 156 ps + motor 50 kW (68 ps); 2015.07–2019.04. | KR-struct: Даты: LF 2014-03-24; 뉴 라이즈 2017-03-08; гибрид 2014-12-16…2017-05, 뉴 라이즈 гибрид 2017-05-18…2019-05; PHEV 2015-07-02…2017-07, 뉴 라이즈 PHEV 2017-07…2019-04. Конец бензиновых версий 2019-03 — выход DN8 («после 8-го поколения выпускался только как такси», ko). Конец такси в ko противоречив: в разделе LF «택시는 2019년 1월에 단종», в заголовке 뉴 라이즈 — до 2024-01 (снято на заводе Асан в 2024-01), в разделе такси DN8 — «2023년 7월 아산공장에서 단산»; взято 2024-01 (заголовок). Дизель снят 2018-08.",
+   "start": "2014-03",
+   "end": "2024-01",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "쏘나타 (LF)",
+     "from": "2014-03",
+     "to": "2017-03",
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    },
+    {
+     "name": "рестайлинг",
+     "native": "쏘나타 뉴 라이즈",
+     "from": "2017-03",
+     "to": "2024-01",
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    }
+   ],
+   "model_years": [
+    {
+     "year": 2016,
+     "from": "2015-07",
+     "changes": "2016년형: добавлены 1.6 T-GDI и 1.7 дизель Euro 6, LED ДХО, снят 2.4 GDI",
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    },
+    {
+     "year": 2017,
+     "from": "2016-04",
+     "changes": "2017년형: комплектация 케어 플러스, спорт-пакет для 1.6T; гибрид — 모던/프리미엄 스페셜",
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    }
+   ],
+   "special_versions": [
+    {
+     "kind": "disabled",
+     "name": "LPI 장애인용",
+     "engine": "2.0 Nu LPI (L4NA)",
+     "from": "2014-03",
+     "to": "2024-01",
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    },
+    {
+     "kind": "rent",
+     "name": "LPI 렌터카",
+     "engine": "2.0 Nu LPI (L4NA)",
+     "from": "2014-03",
+     "to": "2024-01",
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    },
+    {
+     "kind": "taxi",
+     "name": "LPI 택시 (뉴 라이즈 택시 — после выхода DN8 выпускался только он, до снятия на заводе Асан)",
+     "engine": "2.0 Nu LPI (L4NA)",
+     "from": "2014-03",
+     "to": "2024-01",
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "sedan",
+     "doors": 4,
+     "seats": [
+      5
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "CVVL 스타일 / 스타일 스페셜 / 케어 플러스 / 스마트 / 스마트 스페셜 / 프리미엄 / 프리미엄 스페셜",
+     "phase": "до рестайлинга",
+     "from": "2014-03",
+     "to": "2017-03",
+     "engines": [
+      "2.0 Nu MPI CVVL (G4ND)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    },
+    {
+     "name": "T-GDI 스타일 / 썸머 스페셜 / 윈터 스페셜 / 스마트 / 스마트 스페셜 / 와일드 버건디 (300대 한정)",
+     "phase": "до рестайлинга",
+     "from": "2015-07",
+     "to": "2017-03",
+     "engines": [
+      "1.6 Gamma GDI turbo (G4FJ)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    },
+    {
+     "name": "T-GDI 스마트 / 익스클루시브 (2.0 터보)",
+     "phase": "до рестайлинга",
+     "from": "2015-02",
+     "to": "2017-03",
+     "engines": [
+      "2.0 Theta II GDI turbo (G4KH)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    },
+    {
+     "name": "GDI 스타일 / 익스클루시브",
+     "phase": "до рестайлинга",
+     "from": "2014-03",
+     "to": "2015-07",
+     "engines": [
+      "2.4 Theta II GDI (G4KJ)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    },
+    {
+     "name": "e-VGT 스타일 / 케어 플러스 / 스마트 / 스마트 스페셜",
+     "phase": "до рестайлинга",
+     "from": "2015-07",
+     "to": "2017-03",
+     "engines": [
+      "1.7 U II VGT (D4FD)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    },
+    {
+     "name": "LPI 스마트 / 모던 (장애인용)",
+     "phase": "до рестайлинга",
+     "from": null,
+     "to": null,
+     "engines": [
+      "2.0 Nu LPI (L4NA)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    },
+    {
+     "name": "LPI 스마트 / 모던 / 프리미엄 / 프리미엄 스페셜 (렌터카)",
+     "phase": "до рестайлинга",
+     "from": null,
+     "to": null,
+     "engines": [
+      "2.0 Nu LPI (L4NA)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    },
+    {
+     "name": "LPI 스타일 / 모던 / 프리미엄 (택시)",
+     "phase": "до рестайлинга",
+     "from": null,
+     "to": null,
+     "engines": [
+      "2.0 Nu LPI (L4NA)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    },
+    {
+     "name": "하이브리드 스마트 / 모던 / 모던 스페셜 / 프리미엄 / 프리미엄 스페셜",
+     "phase": "до рестайлинга",
+     "from": "2014-12",
+     "to": "2017-05",
+     "engines": [
+      "2.0 Nu GDI hybrid (G4NG)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    },
+    {
+     "name": "플러그인 하이브리드 프리미엄 / 익스클루시브",
+     "phase": null,
+     "from": "2015-07",
+     "to": "2019-04",
+     "engines": [
+      "2.0 Nu GDI plug-in hybrid (G4NG)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    },
+    {
+     "name": "스마트 / 모던 (LPI 장애인용)",
+     "phase": "рестайлинг",
+     "from": null,
+     "to": null,
+     "engines": [
+      "2.0 Nu LPI (L4NA)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    },
+    {
+     "name": "스타일 / 모던 / 프리미엄 (LPI 렌터카, 택시)",
+     "phase": "рестайлинг",
+     "from": null,
+     "to": null,
+     "engines": [
+      "2.0 Nu LPI (L4NA)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    },
+    {
+     "name": "스타일 / 스마트 / 모던 / 프리미엄",
+     "phase": "рестайлинг",
+     "from": "2017-03",
+     "to": "2018-08",
+     "engines": [
+      "1.7 U II VGT (D4FD)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    },
+    {
+     "name": "스타일 / 마이 시티 에디션 / 마이 트립 에디션 / 스마트 / 모던 / 프리미엄",
+     "phase": "рестайлинг",
+     "from": "2017-03",
+     "to": null,
+     "engines": [
+      "1.6 Gamma GDI turbo (G4FJ)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    },
+    {
+     "name": "스타일 / 스마트 / 모던 / 프리미엄 스페셜",
+     "phase": "рестайлинг",
+     "from": "2017-03",
+     "to": null,
+     "engines": [
+      "2.0 Nu MPI CVVL (G4ND)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    },
+    {
+     "name": "스마트 / 익스클루시브 (2.0 터보)",
+     "phase": "рестайлинг",
+     "from": "2017-03",
+     "to": null,
+     "engines": [
+      "2.0 Theta II GDI turbo (G4KH)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    },
+    {
+     "name": "하이브리드 스마트 / 모던 / 프리미엄 / 프리미엄 스페셜",
+     "phase": "рестайлинг",
+     "from": "2017-05",
+     "to": "2019-05",
+     "engines": [
+      "2.0 Nu GDI hybrid (G4NG)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    }
+   ]
   },
   {
    "brand": "Hyundai",
@@ -500,7 +1621,12 @@
      "kw": null,
      "gearbox": "6AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2019-03",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -510,7 +1636,12 @@
      "kw": null,
      "gearbox": "8AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2019-09",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -520,7 +1651,12 @@
      "kw": null,
      "gearbox": "8DCT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2020-11",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "lpg",
@@ -530,7 +1666,12 @@
      "kw": null,
      "gearbox": "6AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2019-03",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "hybrid",
@@ -540,14 +1681,255 @@
      "kw": null,
      "gearbox": "6AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2019-07",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     }
    ],
    "sources": [
     "https://ko.wikipedia.org/wiki/현대_쏘나타",
     "https://en.wikipedia.org/wiki/Hyundai_Sonata"
    ],
-   "notes": "EN 'South Korea' section: DN8 offered with 2.0 gasoline, 1.6 turbo, 2.0 LPi and 2.0 hybrid, 2.5 turbo N Line on top; taxi (China-built since 2024.04) uses Smartstream LPG 2.0 with a 6-speed transmission. Gearboxes as in KR spec table / EN global table (hybrid combined 195 PS per EN). DN8 2019.03–2023.04 (incl. 센슈어스 1.6T, N 라인 2.5T); 쏘나타 디 엣지 (facelift) from 2023.04 with G2.5T, G1.6T, G2.0, 2.0 hybrid, LPG 2.0. Taxi: Asan-built LF taxi ended 2023; 쏘나타 디 엣지 택시 (China-built DN8C, LPG 2.0, column 6AT) from 2024.04, 2025 쏘나타 택시 from 2025.03. Engine notes — Smartstream G2.5 T-GDi: N Line from 2020.11; wet 8-speed DCT; Smartstream G2.0 GDi hybrid (G4NR): engine 152 ps + motor 38 kW (51 ps)."
+   "notes": "EN 'South Korea' section: DN8 offered with 2.0 gasoline, 1.6 turbo, 2.0 LPi and 2.0 hybrid, 2.5 turbo N Line on top; taxi (China-built since 2024.04) uses Smartstream LPG 2.0 with a 6-speed transmission. Gearboxes as in KR spec table / EN global table (hybrid combined 195 PS per EN). DN8 2019.03–2023.04 (incl. 센슈어스 1.6T, N 라인 2.5T); 쏘나타 디 엣지 (facelift) from 2023.04 with G2.5T, G1.6T, G2.0, 2.0 hybrid, LPG 2.0. Taxi: Asan-built LF taxi ended 2023; 쏘나타 디 엣지 택시 (China-built DN8C, LPG 2.0, column 6AT) from 2024.04, 2025 쏘나타 택시 from 2025.03. Engine notes — Smartstream G2.5 T-GDi: N Line from 2020.11; wet 8-speed DCT; Smartstream G2.0 GDi hybrid (G4NR): engine 152 ps + motor 38 kW (51 ps). | EN 'South Korea' section: DN8 offered with 2.0 gasoline, 1.6 turbo, 2.0 LPi and 2.0 hybrid, 2.5 turbo N Line on top; taxi (China-built since 2024.04) uses Smartstream LPG 2.0 with a 6-speed transmission. Gearboxes as in KR spec table / EN global table (hybrid combined 195 PS per EN). DN8 2019.03–2023.04 (incl. 센슈어스 1.6T, N 라인 2.5T); 쏘나타 디 엣지 (facelift) from 2023.04 with G2.5T, G1.6T, G2.0, 2.0 hybrid, LPG 2.0. Taxi: Asan-built LF taxi ended 2023; 쏘나타 디 엣지 택시 (China-built DN8C, LPG 2.0, column 6AT) from 2024.04, 2025 쏘나타 택시 from 2025.03. Engine notes — Smartstream G2.5 T-GDi: N Line from 2020.11; wet 8-speed DCT; Smartstream G2.0 GDi hybrid (G4NR): engine 152 ps + motor 38 kW (51 ps). | KR-struct: DN8 2019-03-21; 센슈어스 1.6T 2019-09-20; гибрид 2019-07-22; N 라인 2.5T 2020-11-12; 센슈어스 2.0 2021-04-21; 디 엣지 показан 2023-03-27, продажи 2023-04. Отдельного такси DN8 до рестайлинга не было (ko); такси DN8C из Китая — 2024-04-04 (146 ps, колонный 6AT), 2025 쏘나타 택시 — 2025-03-25. Таблица комплектаций DN8 в ko сдвинута (5 значений на 6 столбцов) — распределено по смыслу.",
+   "start": "2019-03",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "쏘나타 (DN8)",
+     "from": "2019-03",
+     "to": "2023-04",
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    },
+    {
+     "name": "рестайлинг",
+     "native": "쏘나타 디 엣지",
+     "from": "2023-04",
+     "to": null,
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    }
+   ],
+   "model_years": [
+    {
+     "year": 2021,
+     "from": "2021-04",
+     "changes": "2021년형: «센슈어스» и для 2.0 (센슈어스 2.0)",
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    },
+    {
+     "year": 2025,
+     "from": "2025-03",
+     "changes": "2025 쏘나타 택시: единый терминал такси на 12.3\" экране, TMAP, Hyundai TV+",
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    },
+    {
+     "year": 2026,
+     "from": "2025-09",
+     "changes": "2026 쏘나타 디 엣지: комплектация S, расширено базовое оснащение",
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    },
+    {
+     "year": 2027,
+     "from": "2026-10",
+     "changes": "2027 쏘나타 디 엣지: комплектация 블랙 N Line",
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    }
+   ],
+   "special_versions": [
+    {
+     "kind": "disabled",
+     "name": "LPG 2.0 장애인용",
+     "engine": "Smartstream L2.0 LPI (L4NB)",
+     "from": "2019-03",
+     "to": null,
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    },
+    {
+     "kind": "rent",
+     "name": "LPG 2.0 렌터카 (스타일/스마트; после рестайлинга 비즈니스 1/2)",
+     "engine": "Smartstream L2.0 LPI (L4NB)",
+     "from": "2019-03",
+     "to": null,
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    },
+    {
+     "kind": "taxi",
+     "name": "쏘나타 디 엣지 택시 (DN8C, Китай, DT23)",
+     "engine": "Smartstream L2.0 LPI (L4NB)",
+     "from": "2024-04",
+     "to": "2025-03",
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    },
+    {
+     "kind": "taxi",
+     "name": "2025 쏘나타 택시",
+     "engine": "Smartstream L2.0 LPI (L4NB)",
+     "from": "2025-03",
+     "to": null,
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "sedan",
+     "doors": 4,
+     "seats": [
+      5
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "스마트 / 프리미엄 / 프리미엄 패밀리 / 프리미엄 밀레니얼 / 인스퍼레이션",
+     "phase": "до рестайлинга",
+     "from": "2019-03",
+     "to": "2023-04",
+     "engines": [
+      "Smartstream G2.0 MPI (G4NM)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    },
+    {
+     "name": "스마트 / 프리미엄 / 프리미엄 패밀리 / 프리미엄 밀레니얼 / 인스퍼레이션 (센슈어스 1.6T)",
+     "phase": "до рестайлинга",
+     "from": "2019-09",
+     "to": "2023-04",
+     "engines": [
+      "Smartstream G1.6 T-GDI (G4FP)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    },
+    {
+     "name": "센슈어스 2.0 모던 / 프리미엄 플러스 / 인스퍼레이션",
+     "phase": "до рестайлинга",
+     "from": "2021-04",
+     "to": "2023-04",
+     "engines": [
+      "Smartstream G2.0 MPI (G4NM)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    },
+    {
+     "name": "N 라인 프리미엄 / 익스클루시브 / 인스퍼레이션",
+     "phase": "до рестайлинга",
+     "from": "2020-11",
+     "to": "2023-04",
+     "engines": [
+      "Smartstream G2.5 T-GDi"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    },
+    {
+     "name": "LPG 스마트 / 모던 / 프리미엄 / 인스퍼레이션",
+     "phase": "до рестайлинга",
+     "from": null,
+     "to": "2023-04",
+     "engines": [
+      "Smartstream L2.0 LPI (L4NB)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    },
+    {
+     "name": "LPG 모던 / 프리미엄 / 인스퍼레이션 (장애인용)",
+     "phase": "до рестайлинга",
+     "from": null,
+     "to": "2023-04",
+     "engines": [
+      "Smartstream L2.0 LPI (L4NB)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    },
+    {
+     "name": "LPG 스타일 / 스마트 (렌터카)",
+     "phase": "до рестайлинга",
+     "from": null,
+     "to": "2023-04",
+     "engines": [
+      "Smartstream L2.0 LPI (L4NB)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    },
+    {
+     "name": "하이브리드 스마트 / 프리미엄 / 프리미엄 패밀리 / 프리미엄 밀레니얼 / 인스퍼레이션",
+     "phase": "до рестайлинга",
+     "from": "2019-07",
+     "to": "2023-04",
+     "engines": [
+      "Smartstream G2.0 GDi hybrid (G4NR)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    },
+    {
+     "name": "프리미엄 / 익스클루시브 / 인스퍼레이션",
+     "phase": "рестайлинг",
+     "from": "2023-04",
+     "to": null,
+     "engines": [
+      "Smartstream G2.0 MPI (G4NM)",
+      "Smartstream G1.6 T-GDI (G4FP)",
+      "Smartstream G2.0 GDi hybrid (G4NR)",
+      "Smartstream L2.0 LPI (L4NB)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    },
+    {
+     "name": "N 라인",
+     "phase": "рестайлинг",
+     "from": "2023-04",
+     "to": null,
+     "engines": [
+      "Smartstream G2.5 T-GDi",
+      "Smartstream G1.6 T-GDI (G4FP)",
+      "Smartstream G2.0 MPI (G4NM)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    },
+    {
+     "name": "S",
+     "phase": "рестайлинг",
+     "from": "2025-09",
+     "to": null,
+     "engines": [
+      "Smartstream G2.0 MPI (G4NM)",
+      "Smartstream G1.6 T-GDI (G4FP)",
+      "Smartstream G2.0 GDi hybrid (G4NR)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    },
+    {
+     "name": "블랙 N Line",
+     "phase": "рестайлинг",
+     "from": "2026-10",
+     "to": null,
+     "engines": [
+      "Smartstream G2.0 MPI (G4NM)",
+      "Smartstream G1.6 T-GDI (G4FP)",
+      "Smartstream G2.0 GDi hybrid (G4NR)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    },
+    {
+     "name": "비즈니스 1 / 비즈니스 2 (렌터카)",
+     "phase": "рестайлинг",
+     "from": "2023-04",
+     "to": null,
+     "engines": [],
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    },
+    {
+     "name": "모빌리티 (택시, DN8C)",
+     "phase": "рестайлинг",
+     "from": "2024-04",
+     "to": null,
+     "engines": [
+      "Smartstream L2.0 LPI (L4NB)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    }
+   ]
   },
   {
    "brand": "Hyundai",
@@ -585,7 +1967,13 @@
      "kw": null,
      "gearbox": "6MT / 6AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2010-08",
+     "to": "2015-09",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "lpg",
@@ -595,7 +1983,17 @@
      "kw": null,
      "gearbox": "6MT / 6AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2010-08",
+     "to": "2015-09",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ],
+     "special": [
+      "disabled",
+      "rent"
+     ]
     },
     {
      "fuel": "diesel",
@@ -605,7 +2003,12 @@
      "kw": null,
      "gearbox": "6MT / 6AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2013-08",
+     "to": "2015-09",
+     "phases": [
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -615,14 +2018,173 @@
      "kw": null,
      "gearbox": "6MT / 6AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2013-04",
+     "to": "2015-04",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     }
    ],
    "sources": [
     "https://ko.wikipedia.org/wiki/현대_아반떼",
     "https://en.wikipedia.org/wiki/Hyundai_Elantra"
    ],
-   "notes": "MD 2010.08–2013.08; 더 뉴 아반떼 (facelift) 2013.08–2015.09; 아반떼 쿠페 2013.04–2015.04. Engine data from the facelift and coupe spec tables. Avante LPi Hybrid (HD-based) ended 2013, not included. Engine notes — 1.6 Gamma LPI (L4FA): disabled/rental; 1.6 U II VGT (D4FB): facelift 더 뉴 아반떼 (2013–2015); 2.0 Nu GDI (G4NC): 아반떼 쿠페 (JK) 2013.04–2015.04."
+   "notes": "MD 2010.08–2013.08; 더 뉴 아반떼 (facelift) 2013.08–2015.09; 아반떼 쿠페 2013.04–2015.04. Engine data from the facelift and coupe spec tables. Avante LPi Hybrid (HD-based) ended 2013, not included. Engine notes — 1.6 Gamma LPI (L4FA): disabled/rental; 1.6 U II VGT (D4FB): facelift 더 뉴 아반떼 (2013–2015); 2.0 Nu GDI (G4NC): 아반떼 쿠페 (JK) 2013.04–2015.04. | MD 2010.08–2013.08; 더 뉴 아반떼 (facelift) 2013.08–2015.09; 아반떼 쿠페 2013.04–2015.04. Engine data from the facelift and coupe spec tables. Avante LPi Hybrid (HD-based) ended 2013, not included. Engine notes — 1.6 Gamma LPI (L4FA): disabled/rental; 1.6 U II VGT (D4FB): facelift 더 뉴 아반떼 (2013–2015); 2.0 Nu GDI (G4NC): 아반떼 쿠페 (JK) 2013.04–2015.04. | KR-struct: MD 2010-08-02; 더 뉴 아반떼 2013-08-13 — ko оговаривает, что изменения внешности так малы, что это «по сути 2014년형 이어 모델», но по названию «더 뉴» отнесено к рестайлингу. Купе (JK) 2013-04-02…2015-04, мотор только 2.0 Nu GDI. LPG — только 장애인용 и 렌터카 (таблица комплектаций ko).",
+   "start": "2010-08",
+   "end": "2015-09",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "아반떼 (MD)",
+     "from": "2010-08",
+     "to": "2013-08",
+     "source": "https://ko.wikipedia.org/wiki/현대_아반떼"
+    },
+    {
+     "name": "рестайлинг",
+     "native": "더 뉴 아반떼",
+     "from": "2013-08",
+     "to": "2015-09",
+     "source": "https://ko.wikipedia.org/wiki/현대_아반떼"
+    }
+   ],
+   "model_years": [
+    {
+     "year": 2013,
+     "from": "2012-08",
+     "changes": "2013년형: LED-фонари, 17\" диски, вентиляция сидений, подогрев руля, ESC во всех комплектациях",
+     "source": "https://ko.wikipedia.org/wiki/현대_아반떼"
+    },
+    {
+     "year": 2013,
+     "from": "2013-01",
+     "changes": "новые нормы расхода, снят 블루 세이버, Blue Link, комплектация 에비뉴",
+     "source": "https://ko.wikipedia.org/wiki/현대_아반떼"
+    },
+    {
+     "year": 2014,
+     "from": "2014-02",
+     "changes": "купе 2014년형: дефлекторы выше, Flex Steer",
+     "source": "https://ko.wikipedia.org/wiki/현대_아반떼"
+    },
+    {
+     "year": 2015,
+     "from": "2014-11",
+     "changes": "2015년형: TPMS, сквозной люк и подлокотник сзади во всех комплектациях",
+     "source": "https://ko.wikipedia.org/wiki/현대_아반떼"
+    }
+   ],
+   "special_versions": [
+    {
+     "kind": "disabled",
+     "name": "1.6 LPG 장애인용",
+     "engine": "1.6 Gamma LPI (L4FA)",
+     "from": "2010-08",
+     "to": "2015-09",
+     "source": "https://ko.wikipedia.org/wiki/현대_아반떼"
+    },
+    {
+     "kind": "rent",
+     "name": "1.6 LPG 렌터카",
+     "engine": "1.6 Gamma LPI (L4FA)",
+     "from": "2010-08",
+     "to": "2015-09",
+     "source": "https://ko.wikipedia.org/wiki/현대_아반떼"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "sedan",
+     "doors": 4,
+     "seats": [
+      5
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_아반떼"
+    },
+    {
+     "body": "coupe",
+     "doors": 2,
+     "seats": [
+      5
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_아반떼"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "M16 디럭스 (이후 스타일) / M16 럭셔리 (이후 스마트) / M16 블루 세이버 / 에비뉴 / M16 프리미어 (이후 모던) / M16 탑 (이후 프리미엄)",
+     "phase": "до рестайлинга",
+     "from": "2010-08",
+     "to": "2013-08",
+     "engines": [
+      "1.6 Gamma GDI (G4FD)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_아반떼"
+    },
+    {
+     "name": "M16 디럭스 (이후 스타일) / M16 럭셔리 (이후 스마트) (LPG 장애인용)",
+     "phase": "до рестайлинга",
+     "from": "2010-08",
+     "to": "2013-08",
+     "engines": [
+      "1.6 Gamma LPI (L4FA)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_아반떼"
+    },
+    {
+     "name": "M16 프리미어 (이후 모던) (LPG 렌터카)",
+     "phase": "до рестайлинга",
+     "from": "2010-08",
+     "to": "2013-08",
+     "engines": [
+      "1.6 Gamma LPI (L4FA)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_아반떼"
+    },
+    {
+     "name": "쿠페 스마트 / 프리미엄",
+     "phase": null,
+     "from": "2013-04",
+     "to": "2015-04",
+     "engines": [
+      "2.0 Nu GDI (G4NC)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_아반떼"
+    },
+    {
+     "name": "스타일 / 스마트 / 스마트 튜익스 에디션 Ⅰ / 월드컵 에디션 / 모던 / 모던 튜익스 에디션 Ⅱ / 프리미엄 (이후 텐 밀리언 리미티드) / 프리미엄 튜익스 에디션 Ⅱ (이후 텐 밀리언 리미티드 튜익스 에디션 Ⅱ)",
+     "phase": "рестайлинг",
+     "from": "2013-08",
+     "to": "2015-09",
+     "engines": [
+      "1.6 Gamma GDI (G4FD)",
+      "1.6 U II VGT (D4FB)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_아반떼"
+    },
+    {
+     "name": "스타일 / 스마트 (LPG 장애인용)",
+     "phase": "рестайлинг",
+     "from": "2013-08",
+     "to": "2015-09",
+     "engines": [
+      "1.6 Gamma LPI (L4FA)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_아반떼"
+    },
+    {
+     "name": "모던 (LPG 렌터카)",
+     "phase": "рестайлинг",
+     "from": "2013-08",
+     "to": "2015-09",
+     "engines": [
+      "1.6 Gamma LPI (L4FA)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_아반떼"
+    }
+   ]
   },
   {
    "brand": "Hyundai",
@@ -661,7 +2223,12 @@
      "kw": null,
      "gearbox": "6MT / 6AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2015-09",
+     "to": "2018-09",
+     "phases": [
+      "до рестайлинга"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -671,7 +2238,13 @@
      "kw": null,
      "gearbox": "6MT / 7DCT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2016-04",
+     "to": "2020-04",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -681,7 +2254,11 @@
      "kw": null,
      "gearbox": "6AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2015-11",
+     "phases": [
+      "до рестайлинга"
+     ]
     },
     {
      "fuel": "lpg",
@@ -691,7 +2268,13 @@
      "kw": null,
      "gearbox": "6AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2015-09",
+     "to": "2020-04",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "diesel",
@@ -701,7 +2284,12 @@
      "kw": null,
      "gearbox": "6MT / 7DCT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2015-09",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -711,14 +2299,195 @@
      "kw": null,
      "gearbox": "6MT / IVT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2018-09",
+     "to": "2020-04",
+     "phases": [
+      "рестайлинг"
+     ]
     }
    ],
    "sources": [
     "https://ko.wikipedia.org/wiki/현대_아반떼",
     "https://en.wikipedia.org/wiki/Hyundai_Elantra"
    ],
-   "notes": "아반떼 AD 2015.09–2018.09; 더 뉴 아반떼 (facelift) 2018.09–2020.04. EN article also lists 1.4 Kappa T-GDi (global). Engine notes — 1.6 Gamma GDI (G4FD): pre-facelift; KR spec table gives 204 ps in the G4FD columns, which conflicts with the turbo column — ps left empty; 1.6 Gamma GDI turbo (G4FJ): Avante Sport; 2.0 Nu MPI (G4NH): pre-facelift; KR table labels fuel 가솔린 터보 by mistake; 1.6 U II VGT (D4FB): dropped months before the 2020 model change; Smartstream G1.6 MPi (G4FM): facelift 2018–2020."
+   "notes": "아반떼 AD 2015.09–2018.09; 더 뉴 아반떼 (facelift) 2018.09–2020.04. EN article also lists 1.4 Kappa T-GDi (global). Engine notes — 1.6 Gamma GDI (G4FD): pre-facelift; KR spec table gives 204 ps in the G4FD columns, which conflicts with the turbo column — ps left empty; 1.6 Gamma GDI turbo (G4FJ): Avante Sport; 2.0 Nu MPI (G4NH): pre-facelift; KR table labels fuel 가솔린 터보 by mistake; 1.6 U II VGT (D4FB): dropped months before the 2020 model change; Smartstream G1.6 MPi (G4FM): facelift 2018–2020. | 아반떼 AD 2015.09–2018.09; 더 뉴 아반떼 (facelift) 2018.09–2020.04. EN article also lists 1.4 Kappa T-GDi (global). Engine notes — 1.6 Gamma GDI (G4FD): pre-facelift; KR spec table gives 204 ps in the G4FD columns, which conflicts with the turbo column — ps left empty; 1.6 Gamma GDI turbo (G4FJ): Avante Sport; 2.0 Nu MPI (G4NH): pre-facelift; KR table labels fuel 가솔린 터보 by mistake; 1.6 U II VGT (D4FB): dropped months before the 2020 model change; Smartstream G1.6 MPi (G4FM): facelift 2018–2020. | KR-struct: AD 2015-09-09; 2.0 Nu MPI (Atkinson, пакет 하이테크) добавлен 2015-11-16 и «быстро снят» (дата не указана); 아반떼 스포츠 1.6T 2016-04-28, спорт после рестайлинга 2018-11-01; 더 뉴 아반떼 2018-09-06; дизель снят «за несколько месяцев до смены поколения» (дата не указана). ko в тексте: 1.6 GDI дефорсирован со 140 до 132 л.с. (поле ps_text). LPG в рестайлинге есть и в общей продаже.",
+   "start": "2015-09",
+   "end": "2020-04",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "아반떼 AD",
+     "from": "2015-09",
+     "to": "2018-09",
+     "source": "https://ko.wikipedia.org/wiki/현대_아반떼"
+    },
+    {
+     "name": "рестайлинг",
+     "native": "더 뉴 아반떼",
+     "from": "2018-09",
+     "to": "2020-04",
+     "source": "https://ko.wikipedia.org/wiki/현대_아반떼"
+    }
+   ],
+   "model_years": [
+    {
+     "year": 2017,
+     "from": "2017-04",
+     "changes": "2017년형: память сиденья водителя и др.",
+     "source": "https://ko.wikipedia.org/wiki/현대_아반떼"
+    }
+   ],
+   "special_versions": [
+    {
+     "kind": "disabled",
+     "name": "1.6 LPG 장애인용",
+     "engine": "1.6 Gamma LPI (L4FA)",
+     "from": "2015-09",
+     "to": "2020-04",
+     "source": "https://ko.wikipedia.org/wiki/현대_아반떼"
+    },
+    {
+     "kind": "rent",
+     "name": "1.6 LPG 렌터카",
+     "engine": "1.6 Gamma LPI (L4FA)",
+     "from": "2015-09",
+     "to": "2020-04",
+     "source": "https://ko.wikipedia.org/wiki/현대_아반떼"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "sedan",
+     "doors": 4,
+     "seats": [
+      5
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_아반떼"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "스타일 / 밸류 플러스 / 스마트 / 스마트 스페셜 / 모던 / 모던 스페셜 / 프리미엄",
+     "phase": "до рестайлинга",
+     "from": "2015-09",
+     "to": "2018-09",
+     "engines": [
+      "1.6 Gamma GDI (G4FD)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_아반떼"
+    },
+    {
+     "name": "스타일 / 스마트 / 스마트 스페셜 / 프리미엄 (디젤)",
+     "phase": "до рестайлинга",
+     "from": "2015-09",
+     "to": "2018-09",
+     "engines": [
+      "1.6 U II VGT (D4FB)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_아반떼"
+    },
+    {
+     "name": "스마트 / 프리미엄 (2.0)",
+     "phase": "до рестайлинга",
+     "from": "2015-11",
+     "to": null,
+     "engines": [
+      "2.0 Nu MPI (G4NH)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_아반떼"
+    },
+    {
+     "name": "스포츠 / 스포츠 익스트림 셀렉션 / 스포츠 오리지널",
+     "phase": "до рестайлинга",
+     "from": "2016-04",
+     "to": "2018-09",
+     "engines": [
+      "1.6 Gamma GDI turbo (G4FJ)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_아반떼"
+    },
+    {
+     "name": "모던 (LPG 장애인용)",
+     "phase": "до рестайлинга",
+     "from": "2015-09",
+     "to": "2018-09",
+     "engines": [
+      "1.6 Gamma LPI (L4FA)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_아반떼"
+    },
+    {
+     "name": "스타일 / 스마트 (LPG 렌터카)",
+     "phase": "до рестайлинга",
+     "from": "2015-09",
+     "to": "2018-09",
+     "engines": [
+      "1.6 Gamma LPI (L4FA)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_아반떼"
+    },
+    {
+     "name": "스타일 / 스마트 초이스 / 스마트 / 베스트 초이스 패키지 / 프리미엄",
+     "phase": "рестайлинг",
+     "from": "2018-09",
+     "to": "2020-04",
+     "engines": [
+      "Smartstream G1.6 MPi (G4FM)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_아반떼"
+    },
+    {
+     "name": "스타일 / 스마트 / 프리미엄 (디젤)",
+     "phase": "рестайлинг",
+     "from": "2018-09",
+     "to": null,
+     "engines": [
+      "1.6 U II VGT (D4FB)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_아반떼"
+    },
+    {
+     "name": "스포츠 모던 M/T / 스포츠 모던 7DCT / 스포츠 프리미엄",
+     "phase": "рестайлинг",
+     "from": "2018-11",
+     "to": "2020-04",
+     "engines": [
+      "1.6 Gamma GDI turbo (G4FJ)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_아반떼"
+    },
+    {
+     "name": "스타일 / 스마트 / 모던 (LPG 일반)",
+     "phase": "рестайлинг",
+     "from": "2018-09",
+     "to": "2020-04",
+     "engines": [
+      "1.6 Gamma LPI (L4FA)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_아반떼"
+    },
+    {
+     "name": "모던 (LPG 장애인용)",
+     "phase": "рестайлинг",
+     "from": "2018-09",
+     "to": "2020-04",
+     "engines": [
+      "1.6 Gamma LPI (L4FA)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_아반떼"
+    },
+    {
+     "name": "스타일 / 스마트 (LPG 렌터카)",
+     "phase": "рестайлинг",
+     "from": "2018-09",
+     "to": "2020-04",
+     "engines": [
+      "1.6 Gamma LPI (L4FA)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_아반떼"
+    }
+   ]
   },
   {
    "brand": "Hyundai",
@@ -752,7 +2521,13 @@
      "kw": null,
      "gearbox": "6MT / IVT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2020-04",
+     "to": "2026-05",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "lpg",
@@ -762,7 +2537,13 @@
      "kw": null,
      "gearbox": "6AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2020-04",
+     "to": "2026-05",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "hybrid",
@@ -772,7 +2553,13 @@
      "kw": null,
      "gearbox": "6DCT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2020-08",
+     "to": "2026-05",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -782,7 +2569,12 @@
      "kw": null,
      "gearbox": "6MT / 7DCT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2020-08",
+     "to": "2023-03",
+     "phases": [
+      "до рестайлинга"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -792,14 +2584,194 @@
      "kw": null,
      "gearbox": "6MT / 8DCT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2021-07",
+     "to": "2026-05",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     }
    ],
    "sources": [
     "https://ko.wikipedia.org/wiki/현대_아반떼",
     "https://en.wikipedia.org/wiki/Hyundai_Elantra"
    ],
-   "notes": "올 뉴 아반떼 2020.04–2023.03; 더 뉴 아반떼 (facelift) 2023.03 (N facelift 2023.07); production ended 2026.05.11. Domestic market got the 1.6 MPI and 1.6 LPG (US used 2.0 MPI). Engine notes — 1.6 Kappa GDI hybrid (G4LE): engine 105 ps + motor 32 kW (43.5 ps); 2020.08–; Smartstream G1.6 T-GDI (G4FP): N 라인 2020.08–2023.03, dropped at facelift; 2.0 T-GDI (Avante N, flat power): Avante N from 2021.07; 290 ps with NGS (table); KR text says 275마력."
+   "notes": "올 뉴 아반떼 2020.04–2023.03; 더 뉴 아반떼 (facelift) 2023.03 (N facelift 2023.07); production ended 2026.05.11. Domestic market got the 1.6 MPI and 1.6 LPG (US used 2.0 MPI). Engine notes — 1.6 Kappa GDI hybrid (G4LE): engine 105 ps + motor 32 kW (43.5 ps); 2020.08–; Smartstream G1.6 T-GDI (G4FP): N 라인 2020.08–2023.03, dropped at facelift; 2.0 T-GDI (Avante N, flat power): Avante N from 2021.07; 290 ps with NGS (table); KR text says 275마력. | 올 뉴 아반떼 2020.04–2023.03; 더 뉴 아반떼 (facelift) 2023.03 (N facelift 2023.07); production ended 2026.05.11. Domestic market got the 1.6 MPI and 1.6 LPG (US used 2.0 MPI). Engine notes — 1.6 Kappa GDI hybrid (G4LE): engine 105 ps + motor 32 kW (43.5 ps); 2020.08–; Smartstream G1.6 T-GDI (G4FP): N 라인 2020.08–2023.03, dropped at facelift; 2.0 T-GDI (Avante N, flat power): Avante N from 2021.07; 290 ps with NGS (table); KR text says 275마력. | KR-struct: Заголовки ko: 올 뉴 아반떼 2020-04…2023-03, гибрид 2020-08-13…2024-06, N 라인 1.6T 2020-08-13…2023-03 (снят перед рестайлингом, далее N 라인 — пакет), N 2021-07-14…2023-03 (рестайлинг N 2023-07-26), 더 뉴 아반떼 2023-03-13…2024-06, «2025 아반떼» 2024-06…2025-04 и «2026 아반떼» 2025-04…2026-05 — это смены модельного года (model_years), не фазы. Выпуск закончен 2026-05-11. Мощность N в ko: 280 л.с. (290 с NGS), в тексте — 275. | KR-struct: Сверка ko/en: en — рестайлинг «revealed in South Korea on 27 February 2023», ko — продажи 2023-03-13; не противоречат.",
+   "start": "2020-04",
+   "end": "2026-05",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "올 뉴 아반떼",
+     "from": "2020-04",
+     "to": "2023-03",
+     "source": "https://ko.wikipedia.org/wiki/현대_아반떼"
+    },
+    {
+     "name": "рестайлинг",
+     "native": "더 뉴 아반떼",
+     "from": "2023-03",
+     "to": "2026-05",
+     "source": "https://ko.wikipedia.org/wiki/현대_아반떼"
+    }
+   ],
+   "model_years": [
+    {
+     "year": 2025,
+     "from": "2024-06",
+     "changes": "2025 아반떼: электронное зеркало, Hi-pass, вентиляция 2-го ряда, огнетушитель, цвет Mirage Green",
+     "source": "https://ko.wikipedia.org/wiki/현대_아반떼"
+    },
+    {
+     "year": 2026,
+     "from": "2025-04",
+     "changes": "2026 아반떼: кнопочный запуск и smart key в базе, круиз и HDA в 모던, 17\" в 인스퍼레이션; гибрид — 모던 라이트",
+     "source": "https://ko.wikipedia.org/wiki/현대_아반떼"
+    }
+   ],
+   "special_versions": [
+    {
+     "kind": "disabled",
+     "name": "1.6 LPG 장애인용",
+     "engine": "1.6 Gamma LPI (L4FA)",
+     "from": "2020-04",
+     "to": "2026-05",
+     "source": "https://ko.wikipedia.org/wiki/현대_아반떼"
+    },
+    {
+     "kind": "rent",
+     "name": "1.6 LPG 렌터카",
+     "engine": "1.6 Gamma LPI (L4FA)",
+     "from": "2020-04",
+     "to": "2026-05",
+     "source": "https://ko.wikipedia.org/wiki/현대_아반떼"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "sedan",
+     "doors": 4,
+     "seats": [
+      5
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_아반떼"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "스마트 / 모던 / 인스퍼레이션",
+     "phase": "до рестайлинга",
+     "from": "2020-04",
+     "to": "2023-03",
+     "engines": [
+      "Smartstream G1.6 MPi (G4FM)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_아반떼"
+    },
+    {
+     "name": "스마트 / 모던 / 인스퍼레이션 (하이브리드)",
+     "phase": "до рестайлинга",
+     "from": "2020-08",
+     "to": "2023-03",
+     "engines": [
+      "1.6 Kappa GDI hybrid (G4LE)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_아반떼"
+    },
+    {
+     "name": "스타일 / 스마트 / 모던 (LPG)",
+     "phase": "до рестайлинга",
+     "from": "2020-04",
+     "to": "2023-03",
+     "engines": [
+      "1.6 Gamma LPI (L4FA)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_아반떼"
+    },
+    {
+     "name": "모던 (LPG 장애인용)",
+     "phase": "до рестайлинга",
+     "from": "2020-04",
+     "to": "2023-03",
+     "engines": [
+      "1.6 Gamma LPI (L4FA)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_아반떼"
+    },
+    {
+     "name": "스타일 / 스마트 (LPG 렌터카)",
+     "phase": "до рестайлинга",
+     "from": "2020-04",
+     "to": "2023-03",
+     "engines": [
+      "1.6 Gamma LPI (L4FA)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_아반떼"
+    },
+    {
+     "name": "N 라인 (в таблице ko: N / 스포츠 / 인스퍼레이션)",
+     "phase": "до рестайлинга",
+     "from": "2020-08",
+     "to": "2023-03",
+     "engines": [
+      "Smartstream G1.6 T-GDI (G4FP)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_아반떼"
+    },
+    {
+     "name": "아반떼 N",
+     "phase": null,
+     "from": "2021-07",
+     "to": "2026-05",
+     "engines": [
+      "2.0 T-GDI (Avante N, flat power)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_아반떼"
+    },
+    {
+     "name": "TCR 에디션 (N 패키지)",
+     "phase": "рестайлинг",
+     "from": "2024-12",
+     "to": "2026-05",
+     "engines": [
+      "2.0 T-GDI (Avante N, flat power)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_아반떼"
+    },
+    {
+     "name": "스마트 / 모던 / 인스퍼레이션",
+     "phase": "рестайлинг",
+     "from": "2023-03",
+     "to": "2026-05",
+     "engines": [
+      "Smartstream G1.6 MPi (G4FM)",
+      "1.6 Kappa GDI hybrid (G4LE)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_아반떼"
+    },
+    {
+     "name": "모던 라이트 (하이브리드)",
+     "phase": "рестайлинг",
+     "from": "2025-04",
+     "to": "2026-05",
+     "engines": [
+      "1.6 Kappa GDI hybrid (G4LE)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_아반떼"
+    },
+    {
+     "name": "N 라인 (пакет оформления)",
+     "phase": "рестайлинг",
+     "from": "2023-03",
+     "to": "2026-05",
+     "engines": [
+      "Smartstream G1.6 MPi (G4FM)",
+      "1.6 Kappa GDI hybrid (G4LE)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_아반떼"
+    }
+   ]
   },
   {
    "brand": "Hyundai",
@@ -825,7 +2797,11 @@
      "kw": null,
      "gearbox": "CVT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2026-08",
+     "phases": [
+      "без рестайлинга"
+     ]
     },
     {
      "fuel": "hybrid",
@@ -835,14 +2811,51 @@
      "kw": null,
      "gearbox": "6DCT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2026-08",
+     "phases": [
+      "без рестайлинга"
+     ]
     }
    ],
    "sources": [
     "https://ko.wikipedia.org/wiki/현대_아반떼",
     "https://en.wikipedia.org/wiki/Hyundai_Elantra"
    ],
-   "notes": "디 올 뉴 아반떼 launched 2026.08.05 (revealed 2026.06.26 Busan). 1.6 MPI and 1.6 LPG dropped. Engine notes — 2.0 Nu (improved) Atkinson MPI: 149마력 per KR text; 1.6 Kappa hybrid: 157 PS system output per KR text; deliveries from 2026.10."
+   "notes": "디 올 뉴 아반떼 launched 2026.08.05 (revealed 2026.06.26 Busan). 1.6 MPI and 1.6 LPG dropped. Engine notes — 2.0 Nu (improved) Atkinson MPI: 149마력 per KR text; 1.6 Kappa hybrid: 157 PS system output per KR text; deliveries from 2026.10. | 디 올 뉴 아반떼 launched 2026.08.05 (revealed 2026.06.26 Busan). 1.6 MPI and 1.6 LPG dropped. Engine notes — 2.0 Nu (improved) Atkinson MPI: 149마력 per KR text; 1.6 Kappa hybrid: 157 PS system output per KR text; deliveries from 2026.10. | KR-struct: Показ 2026-06-26 (Пусан), продажи 2026-08-05. LPG и 1.6 MPI в CN8 нет — версий для такси/инвалидов/проката ko не называет. Колонный селектор — только 인스퍼레이션.",
+   "start": "2026-08",
+   "phases": [
+    {
+     "name": "без рестайлинга",
+     "native": "디 올 뉴 아반떼",
+     "from": "2026-08",
+     "to": null,
+     "source": "https://ko.wikipedia.org/wiki/현대_아반떼"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "sedan",
+     "doors": 4,
+     "seats": [
+      5
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_아반떼"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "모던 / 프리미엄 / 인스퍼레이션",
+     "phase": "без рестайлинга",
+     "from": "2026-08",
+     "to": null,
+     "engines": [
+      "2.0 Nu (improved) Atkinson MPI",
+      "1.6 Kappa hybrid"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_아반떼"
+    }
+   ]
   },
   {
    "brand": "Hyundai",
@@ -874,7 +2887,12 @@
      "kw": null,
      "gearbox": "6AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2011-10",
+     "to": "2015-01",
+     "phases": [
+      "до рестайлинга"
+     ]
     },
     {
      "fuel": "diesel",
@@ -884,7 +2902,13 @@
      "kw": null,
      "gearbox": "6MT / 6AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2011-10",
+     "to": "2016-09",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -894,13 +2918,98 @@
      "kw": null,
      "gearbox": "6MT / 6AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2014-04",
+     "to": "2016-09",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     }
    ],
    "sources": [
     "https://ko.wikipedia.org/wiki/현대_i30"
    ],
-   "notes": "올 뉴 i30 2011.10–2015.01; 더 뉴 i30 (facelift) 2015.01–2016.09. KR article: Korea got mainly the 5-door hatchback; wagon (CW) sold in Korea only in the 1st generation. Engine notes — 1.6 Gamma GDi (G4FD): dropped at 2015 facelift; 1.6 U II VGT (D4FB): 136 ps with 7DCT after 2015 facelift (더 뉴 i30)."
+   "notes": "올 뉴 i30 2011.10–2015.01; 더 뉴 i30 (facelift) 2015.01–2016.09. KR article: Korea got mainly the 5-door hatchback; wagon (CW) sold in Korea only in the 1st generation. Engine notes — 1.6 Gamma GDi (G4FD): dropped at 2015 facelift; 1.6 U II VGT (D4FB): 136 ps with 7DCT after 2015 facelift (더 뉴 i30). | 올 뉴 i30 2011.10–2015.01; 더 뉴 i30 (facelift) 2015.01–2016.09. KR article: Korea got mainly the 5-door hatchback; wagon (CW) sold in Korea only in the 1st generation. Engine notes — 1.6 Gamma GDi (G4FD): dropped at 2015 facelift; 1.6 U II VGT (D4FB): 136 ps with 7DCT after 2015 facelift (더 뉴 i30). | KR-struct: 올 뉴 i30 2011-10-20; D-스펙 с 2.0 GDi 2014-04-15; 더 뉴 i30 2015-01-21 (дизель Euro 6 + 7DCT, снят 1.6 GDI). В Корее только 5-дверный хэтчбек (3-дверка и универсал — Европа).",
+   "start": "2011-10",
+   "end": "2016-09",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "올 뉴 i30",
+     "from": "2011-10",
+     "to": "2015-01",
+     "source": "https://ko.wikipedia.org/wiki/현대_i30"
+    },
+    {
+     "name": "рестайлинг",
+     "native": "더 뉴 i30",
+     "from": "2015-01",
+     "to": "2016-09",
+     "source": "https://ko.wikipedia.org/wiki/현대_i30"
+    }
+   ],
+   "model_years": [
+    {
+     "year": 2013,
+     "from": "2013-03",
+     "changes": "2013년형: дешевле 유니크, PYL вместо 익스트림",
+     "source": "https://ko.wikipedia.org/wiki/현대_i30"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "hatchback",
+     "doors": 5,
+     "seats": [
+      5
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_i30"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "유니크 / 블루 세이버 (2013년 단종) / 익스트림 (2013년 → PYL, PYL 튜익스 크래용, PYL 튜익스 블랙 라이트)",
+     "phase": "до рестайлинга",
+     "from": "2011-10",
+     "to": "2015-01",
+     "engines": [
+      "1.6 Gamma GDi (G4FD)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_i30"
+    },
+    {
+     "name": "유니크 / 익스트림 (2013년 → PYL 등)",
+     "phase": "до рестайлинга",
+     "from": "2011-10",
+     "to": "2015-01",
+     "engines": [
+      "1.6 U II VGT (D4FB)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_i30"
+    },
+    {
+     "name": "D 스펙",
+     "phase": null,
+     "from": "2014-04",
+     "to": "2016-09",
+     "engines": [
+      "2.0 Nu GDi (G4NC)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_i30"
+    },
+    {
+     "name": "유니크 / PYL / PYL 튜익스 블랙 라이트",
+     "phase": "рестайлинг",
+     "from": "2015-01",
+     "to": "2016-09",
+     "engines": [
+      "1.6 U II VGT (D4FB)",
+      "2.0 Nu GDi (G4NC)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_i30"
+    }
+   ]
   },
   {
    "brand": "Hyundai",
@@ -931,7 +3040,12 @@
      "kw": null,
      "gearbox": "7DCT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2016-09",
+     "to": "2019-10",
+     "phases": [
+      "без рестайлинга"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -941,7 +3055,12 @@
      "kw": null,
      "gearbox": "7DCT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2016-09",
+     "to": "2020-05",
+     "phases": [
+      "без рестайлинга"
+     ]
     },
     {
      "fuel": "diesel",
@@ -951,13 +3070,71 @@
      "kw": null,
      "gearbox": "7DCT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2016-09",
+     "to": "2020-05",
+     "phases": [
+      "без рестайлинга"
+     ]
     }
    ],
    "sources": [
     "https://ko.wikipedia.org/wiki/현대_i30"
    ],
-   "notes": "Launched in Korea 2016.09; domestic sales stopped end of May 2020 (2020 facelift not offered in Korea); production continued abroad until 2026. i30 N (2017–2022) is in the article but Korean domestic sale is not stated, so not included. Engine notes — 1.4 Kappa GDi turbo (G4LD): KR sales ended 2019.10 (emissions)."
+   "notes": "Launched in Korea 2016.09; domestic sales stopped end of May 2020 (2020 facelift not offered in Korea); production continued abroad until 2026. i30 N (2017–2022) is in the article but Korean domestic sale is not stated, so not included. Engine notes — 1.4 Kappa GDi turbo (G4LD): KR sales ended 2019.10 (emissions). | Launched in Korea 2016.09; domestic sales stopped end of May 2020 (2020 facelift not offered in Korea); production continued abroad until 2026. i30 N (2017–2022) is in the article but Korean domestic sale is not stated, so not included. Engine notes — 1.4 Kappa GDi turbo (G4LD): KR sales ended 2019.10 (emissions). | KR-struct: Рестайлинг 2020-02 (и 2-й, 2024) в Корею не поставлялся: продажи в Корее прекращены в конце 2020-05, поэтому для Кореи одна фаза. Дата появления N 라인 в ko не указана.",
+   "start": "2016-09",
+   "end": "2020-05",
+   "phases": [
+    {
+     "name": "без рестайлинга",
+     "native": "i30 (PD)",
+     "from": "2016-09",
+     "to": "2020-05",
+     "source": "https://ko.wikipedia.org/wiki/현대_i30"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "hatchback",
+     "doors": 5,
+     "seats": [
+      5
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_i30"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "스타일 / 튜너 패키지 / 스마트 / 모던 / 프리미엄",
+     "phase": null,
+     "from": "2016-09",
+     "to": "2019-10",
+     "engines": [
+      "1.4 Kappa GDi turbo (G4LD)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_i30"
+    },
+    {
+     "name": "스포츠 / 스포츠 프리미엄 / N 라인",
+     "phase": null,
+     "from": "2016-09",
+     "to": "2020-05",
+     "engines": [
+      "1.6 Gamma GDi turbo (G4FJ)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_i30"
+    },
+    {
+     "name": "스마트 / 모던 / 프리미엄 (디젤)",
+     "phase": null,
+     "from": "2016-09",
+     "to": "2020-05",
+     "engines": [
+      "1.6 U II VGT (D4FB)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_i30"
+    }
+   ]
   },
   {
    "brand": "Hyundai",
@@ -989,7 +3166,13 @@
      "kw": null,
      "gearbox": "7DCT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2011-09",
+     "to": "2018-06",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -999,13 +3182,111 @@
      "kw": null,
      "gearbox": "6AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2011-09",
+     "to": "2019-05",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг",
+      "2-й рестайлинг"
+     ]
     }
    ],
    "sources": [
     "https://ko.wikipedia.org/wiki/현대_i40"
    ],
-   "notes": "i40 2011.09–2015.01; 더 뉴 i40 (facelift) 2015.01–2018.06; 2018 i40 2018.06–2020.01 (2.0 GDI only). Sedan sold as 'i40 살룬'. Engine notes — 1.7 U II VGT (D4FD): 140 ps with 6AT before 2015 facelift; diesel dropped with 2018 i40; 2.0 Nu GDI (G4NC): 178 ps before 2015 facelift."
+   "notes": "i40 2011.09–2015.01; 더 뉴 i40 (facelift) 2015.01–2018.06; 2018 i40 2018.06–2020.01 (2.0 GDI only). Sedan sold as 'i40 살룬'. Engine notes — 1.7 U II VGT (D4FD): 140 ps with 6AT before 2015 facelift; diesel dropped with 2018 i40; 2.0 Nu GDI (G4NC): 178 ps before 2015 facelift. | i40 2011.09–2015.01; 더 뉴 i40 (facelift) 2015.01–2018.06; 2018 i40 2018.06–2020.01 (2.0 GDI only). Sedan sold as 'i40 살룬'. Engine notes — 1.7 U II VGT (D4FD): 140 ps with 6AT before 2015 facelift; diesel dropped with 2018 i40; 2.0 Nu GDI (G4NC): 178 ps before 2015 facelift. | KR-struct: Универсал 2011-09-01, седан i40 살룬 2012-01-17. ko во вводной: «2015 и 2018 — два 부분변경»; текст о 더 뉴 i40 (2015-01-26) говорит «이어 모델을 통해» — оставлено фазой по заголовку и вводной. 2018 i40 — 2018-06-01, дизель в Корее снят. Конец в Корее — 2019-05 (распродан склад), в заголовке ko «~2020-01» — это Европа; во входном файле «2011–2020». | KR-struct: Сверка ko/en: en — универсал 2011-09, седан 2012-01 — совпадает.",
+   "start": "2011-09",
+   "end": "2019-05",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "i40",
+     "from": "2011-09",
+     "to": "2015-01",
+     "source": "https://ko.wikipedia.org/wiki/현대_i40"
+    },
+    {
+     "name": "рестайлинг",
+     "native": "더 뉴 i40",
+     "from": "2015-01",
+     "to": "2018-06",
+     "source": "https://ko.wikipedia.org/wiki/현대_i40"
+    },
+    {
+     "name": "2-й рестайлинг",
+     "native": "2018 i40",
+     "from": "2018-06",
+     "to": "2019-05",
+     "source": "https://ko.wikipedia.org/wiki/현대_i40"
+    }
+   ],
+   "model_years": [
+    {
+     "year": 2014,
+     "from": "2013-11",
+     "changes": "2014년형: боковые подушки 2-го ряда, режимы движения; у универсала — умная дверь багажника и складывание 2-го ряда кнопкой",
+     "source": "https://ko.wikipedia.org/wiki/현대_i40"
+    },
+    {
+     "year": 2017,
+     "from": "2017-04",
+     "changes": "2017년형: снижены цены, кожа и 17\" в комплектации 스마트",
+     "source": "https://ko.wikipedia.org/wiki/현대_i40"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "wagon",
+     "doors": 5,
+     "seats": [
+      5
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_i40"
+    },
+    {
+     "body": "sedan",
+     "doors": 4,
+     "seats": [
+      5
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_i40"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "스마트 (이후 유니크) / 모던 (이후 PYL) / 프리미엄 (이후 D 스펙) — универсал и 살룬",
+     "phase": "до рестайлинга",
+     "from": "2011-09",
+     "to": "2015-01",
+     "engines": [
+      "1.7 U II VGT (D4FD)",
+      "2.0 Nu GDI (G4NC)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_i40"
+    },
+    {
+     "name": "유니크 (이후 스마트) / PYL (이후 프리미엄) / D 스펙 — универсал и 살룬",
+     "phase": "рестайлинг",
+     "from": "2015-01",
+     "to": "2018-06",
+     "engines": [
+      "1.7 U II VGT (D4FD)",
+      "2.0 Nu GDI (G4NC)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_i40"
+    },
+    {
+     "name": "스마트 / 프리미엄 — универсал и 살룬",
+     "phase": "2-й рестайлинг",
+     "from": "2018-06",
+     "to": "2019-05",
+     "engines": [
+      "2.0 Nu GDI (G4NC)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_i40"
+    }
+   ]
   },
   {
    "brand": "Hyundai",
@@ -1038,7 +3319,12 @@
      "kw": null,
      "gearbox": "6MT / CVT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2013-03",
+     "to": "2019-12",
+     "phases": [
+      "без рестайлинга"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -1048,7 +3334,12 @@
      "kw": null,
      "gearbox": "5MT / 4AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2010-11",
+     "to": "2013-10",
+     "phases": [
+      "без рестайлинга"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -1058,7 +3349,12 @@
      "kw": null,
      "gearbox": "6MT / 6AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2010-11",
+     "to": "2017-05",
+     "phases": [
+      "без рестайлинга"
+     ]
     },
     {
      "fuel": "diesel",
@@ -1068,7 +3364,12 @@
      "kw": null,
      "gearbox": "6MT / 4AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2011-03",
+     "to": "2015-01",
+     "phases": [
+      "без рестайлинга"
+     ]
     },
     {
      "fuel": "diesel",
@@ -1078,13 +3379,139 @@
      "kw": null,
      "gearbox": "6MT / 7DCT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2015-01",
+     "to": "2018-08",
+     "phases": [
+      "без рестайлинга"
+     ]
     }
    ],
    "sources": [
     "https://ko.wikipedia.org/wiki/현대_엑센트"
    ],
-   "notes": "Sedan 2010.11–2019.07; 5-door hatchback '엑센트 위트' 2011.03–2019.07; last stock sold 2019.12. Trims listed with 1.4/1.6 prefixes in the KR article (럭셔리→스마트, 프리미어→모던, 탑→프리미엄 renamings). 5th gen (HC) and 6th gen (BN7) were not sold in Korea per KR article. Engine notes — 1.4 Kappa MPI (G4LC): 2013.03–2019.12; 1.4 Gamma MPI (G4FA): 2010.11–2013.10; 1.6 Gamma GDI (G4FD): 2010.11–2017.05; 1.6 U II VGT Euro 5 (D4FB): 2011.03–2015.01; 1.6 U II VGT Euro 6 (D4FB): 2015.01–2018.08."
+   "notes": "Sedan 2010.11–2019.07; 5-door hatchback '엑센트 위트' 2011.03–2019.07; last stock sold 2019.12. Trims listed with 1.4/1.6 prefixes in the KR article (럭셔리→스마트, 프리미어→모던, 탑→프리미엄 renamings). 5th gen (HC) and 6th gen (BN7) were not sold in Korea per KR article. Engine notes — 1.4 Kappa MPI (G4LC): 2013.03–2019.12; 1.4 Gamma MPI (G4FA): 2010.11–2013.10; 1.6 Gamma GDI (G4FD): 2010.11–2017.05; 1.6 U II VGT Euro 5 (D4FB): 2011.03–2015.01; 1.6 U II VGT Euro 6 (D4FB): 2015.01–2018.08. | Sedan 2010.11–2019.07; 5-door hatchback '엑센트 위트' 2011.03–2019.07; last stock sold 2019.12. Trims listed with 1.4/1.6 prefixes in the KR article (럭셔리→스마트, 프리미어→모던, 탑→프리미엄 renamings). 5th gen (HC) and 6th gen (BN7) were not sold in Korea per KR article. Engine notes — 1.4 Kappa MPI (G4LC): 2013.03–2019.12; 1.4 Gamma MPI (G4FA): 2010.11–2013.10; 1.6 Gamma GDI (G4FD): 2010.11–2017.05; 1.6 U II VGT Euro 5 (D4FB): 2011.03–2015.01; 1.6 U II VGT Euro 6 (D4FB): 2015.01–2018.08. | KR-struct: Седан 2010-11-02, хэтчбек «엑센트 위트» 2011-03-02; выпуск остановлен 2019-07, последние 103 машины проданы 2019-12. ko не называет рестайлинга (только модельные годы) — одна фаза. Блу-сейвер (1.6 GDI с ISG) 2011-09…2017-05. Мощность U II Euro 5: в тексте ko «136마력», в таблице 128 ps. | KR-struct: Сверка ko/en: en — «released the Korean version of the Accent (RB series) in November 2010» — совпадает.",
+   "start": "2010-11",
+   "end": "2019-07",
+   "phases": [
+    {
+     "name": "без рестайлинга",
+     "native": "엑센트 (RB)",
+     "from": "2010-11",
+     "to": "2019-07",
+     "source": "https://ko.wikipedia.org/wiki/현대_엑센트"
+    }
+   ],
+   "model_years": [
+    {
+     "year": 2013,
+     "from": "2013-03",
+     "changes": "2013년형: ESC в базе, обогрев зеркал, проекционные фары; новый 1.4 Kappa с 6MT; у 1.6 GDI снята МКПП",
+     "source": "https://ko.wikipedia.org/wiki/현대_엑센트"
+    },
+    {
+     "year": 2014,
+     "from": "2013-10",
+     "changes": "2014년형: 1.4 Gamma полностью заменён на 1.4 Kappa, 4AT → CVT",
+     "source": "https://ko.wikipedia.org/wiki/현대_엑센트"
+    },
+    {
+     "year": 2015,
+     "from": "2014-09",
+     "changes": "2015년형: TPMS в базе, подушки с датчиком опрокидывания",
+     "source": "https://ko.wikipedia.org/wiki/현대_엑센트"
+    },
+    {
+     "year": 2015,
+     "from": "2015-01",
+     "changes": "дизель Euro 6, 4AT → 7DCT",
+     "source": "https://ko.wikipedia.org/wiki/현대_엑센트"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "sedan",
+     "doors": 4,
+     "seats": [
+      5
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_엑센트"
+    },
+    {
+     "body": "hatchback",
+     "doors": 5,
+     "seats": [
+      5
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_엑센트"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "1.4L 스타일 / 럭셔리 (이후 스마트) / 스마트 스페셜 / 프리미어 (이후 모던) / 프리미엄",
+     "phase": null,
+     "from": "2010-11",
+     "to": "2019-07",
+     "engines": [
+      "1.4 Kappa MPI (G4LC)",
+      "1.4 Gamma MPI (G4FA)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_엑센트"
+    },
+    {
+     "name": "1.6L 가솔린 프리미어 (이후 모던) / 탑 (이후 프리미엄) / 블루 세이버",
+     "phase": null,
+     "from": "2010-11",
+     "to": "2017-05",
+     "engines": [
+      "1.6 Gamma GDI (G4FD)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_엑센트"
+    },
+    {
+     "name": "1.6L 디젤 스타일 / 스타일 플러스 / 럭셔리 (이후 스마트) / 스마트 스페셜 / 프리미어 (이후 모던) / 프리미엄",
+     "phase": null,
+     "from": "2011-03",
+     "to": "2018-08",
+     "engines": [
+      "1.6 U II VGT Euro 5 (D4FB)",
+      "1.6 U II VGT Euro 6 (D4FB)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_엑센트"
+    },
+    {
+     "name": "엑센트 위트 1.4L 스마트 / 프리미어 (이후 모던) / 모던 스페셜 / 모던 스페셜 튜익스 크래용 / 프리미엄 / 프리미엄 튜익스 크래용",
+     "phase": null,
+     "from": "2011-03",
+     "to": "2019-07",
+     "engines": [
+      "1.4 Kappa MPI (G4LC)",
+      "1.4 Gamma MPI (G4FA)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_엑센트"
+    },
+    {
+     "name": "엑센트 위트 1.6L 가솔린 탑 (이후 프리미엄) / 프리미엄 튜익스 크래용 / 블루 세이버",
+     "phase": null,
+     "from": "2011-03",
+     "to": "2017-05",
+     "engines": [
+      "1.6 Gamma GDI (G4FD)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_엑센트"
+    },
+    {
+     "name": "엑센트 위트 1.6L 디젤 스마트 / 프리미어 (이후 모던) / 모던 스페셜 / 모던 스페셜 튜익스 크래용 / 프리미엄 / 프리미엄 튜익스 크래용",
+     "phase": null,
+     "from": "2011-03",
+     "to": "2018-08",
+     "engines": [
+      "1.6 U II VGT Euro 5 (D4FB)",
+      "1.6 U II VGT Euro 6 (D4FB)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_엑센트"
+    }
+   ]
   },
   {
    "brand": "Hyundai",
@@ -1112,7 +3539,12 @@
      "kw": null,
      "gearbox": "6AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2014-10",
+     "to": "2017-12",
+     "phases": [
+      "без рестайлинга"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -1122,13 +3554,96 @@
      "kw": null,
      "gearbox": "6AT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2014-10",
+     "to": "2017-12",
+     "phases": [
+      "без рестайлинга"
+     ]
     }
    ],
    "sources": [
     "https://ko.wikipedia.org/wiki/현대_아슬란"
    ],
-   "notes": "Korea-only model derived from Grandeur HG; 2014.10–2017.12. Infobox says 6AT (2014–2016) then 8AT (2016–2017). KR infobox oddly lists '5도어 해치백' but the text and category say sedan. Engine notes — 3.0 V6 GDI (G6DG): later 266 ps and 8AT; 3.3 V6 GDI (G6DH): later 290 ps and 8AT."
+   "notes": "Korea-only model derived from Grandeur HG; 2014.10–2017.12. Infobox says 6AT (2014–2016) then 8AT (2016–2017). KR infobox oddly lists '5도어 해치백' but the text and category say sedan. Engine notes — 3.0 V6 GDI (G6DG): later 266 ps and 8AT; 3.3 V6 GDI (G6DH): later 290 ps and 8AT. | Korea-only model derived from Grandeur HG; 2014.10–2017.12. Infobox says 6AT (2014–2016) then 8AT (2016–2017). KR infobox oddly lists '5도어 해치백' but the text and category say sedan. Engine notes — 3.0 V6 GDI (G6DG): later 266 ps and 8AT; 3.3 V6 GDI (G6DH): later 290 ps and 8AT. | KR-struct: Запуск 2014-10-30, выпуск остановлен 2017-12. Таблица комплектаций ko — по периодам (2014-10…2015-05, 2015-05…2015-12, 2015-12…2017-12). 8AT — с 2017년형 (2016-09-20); мощность после этого 266 / 290 л.с.",
+   "start": "2014-10",
+   "end": "2017-12",
+   "phases": [
+    {
+     "name": "без рестайлинга",
+     "native": "아슬란",
+     "from": "2014-10",
+     "to": "2017-12",
+     "source": "https://ko.wikipedia.org/wiki/현대_아슬란"
+    }
+   ],
+   "model_years": [
+    {
+     "year": 2016,
+     "from": "2015-12",
+     "changes": "2016년형: пересобраны комплектации, снижены цены",
+     "source": "https://ko.wikipedia.org/wiki/현대_아슬란"
+    },
+    {
+     "year": 2017,
+     "from": "2016-09",
+     "changes": "2017년형: 8-ступенчатый автомат",
+     "source": "https://ko.wikipedia.org/wiki/현대_아슬란"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "sedan",
+     "doors": 4,
+     "seats": [
+      5
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_아슬란"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "모던",
+     "phase": null,
+     "from": "2014-10",
+     "to": "2015-05",
+     "engines": [
+      "3.0 V6 GDI (G6DG)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_아슬란"
+    },
+    {
+     "name": "프리미엄 / 익스클루시브",
+     "phase": null,
+     "from": "2014-10",
+     "to": "2015-12",
+     "engines": [
+      "3.3 V6 GDI (G6DH)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_아슬란"
+    },
+    {
+     "name": "모던 베이직 / 모던 스페셜",
+     "phase": null,
+     "from": "2015-05",
+     "to": "2015-12",
+     "engines": [
+      "3.0 V6 GDI (G6DG)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_아슬란"
+    },
+    {
+     "name": "모던 / 익스클루시브",
+     "phase": null,
+     "from": "2015-12",
+     "to": "2017-12",
+     "engines": [
+      "3.0 V6 GDI (G6DG)",
+      "3.3 V6 GDI (G6DH)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_아슬란"
+    }
+   ]
   },
   {
    "brand": "Hyundai",
@@ -1156,7 +3671,13 @@
      "kw": null,
      "gearbox": "6MT / 6AT / 6DCT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2011-03",
+     "to": "2018-02",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -1166,13 +3687,106 @@
      "kw": null,
      "gearbox": "6MT / 7DCT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "to": "2018-02",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     }
    ],
    "sources": [
     "https://ko.wikipedia.org/wiki/현대_벨로스터"
    ],
-   "notes": "벨로스터 2011.03–2015.01; 더 뉴 벨로스터 (facelift) 2015.01–2018.02. Asymmetric 1+2 door hatchback. Engine data from the facelift spec table. Engine notes — 1.6 Gamma turbo GDi (G4FJ): 7DCT replaced 6AT from 2015 (더 뉴 벨로스터)."
+   "notes": "벨로스터 2011.03–2015.01; 더 뉴 벨로스터 (facelift) 2015.01–2018.02. Asymmetric 1+2 door hatchback. Engine data from the facelift spec table. Engine notes — 1.6 Gamma turbo GDi (G4FJ): 7DCT replaced 6AT from 2015 (더 뉴 벨로스터). | 벨로스터 2011.03–2015.01; 더 뉴 벨로스터 (facelift) 2015.01–2018.02. Asymmetric 1+2 door hatchback. Engine data from the facelift spec table. Engine notes — 1.6 Gamma turbo GDi (G4FJ): 7DCT replaced 6AT from 2015 (더 뉴 벨로스터). | KR-struct: Запуск 2011-03-10; 더 뉴 벨로스터 2015-01-16 (по ko внешне изменились почти только диски). Дата начала турбо-версии в ko не названа. Двери: 1 слева + 2 справа + дверь багажа; мест 4 (таблица ko). В ko «승차 정원 4명» — во входном файле мест не было.",
+   "start": "2011-03",
+   "end": "2018-02",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "벨로스터",
+     "from": "2011-03",
+     "to": "2015-01",
+     "source": "https://ko.wikipedia.org/wiki/현대_벨로스터"
+    },
+    {
+     "name": "рестайлинг",
+     "native": "더 뉴 벨로스터",
+     "from": "2015-01",
+     "to": "2018-02",
+     "source": "https://ko.wikipedia.org/wiki/현대_벨로스터"
+    }
+   ],
+   "model_years": [
+    {
+     "year": 2013,
+     "from": "2013-03",
+     "changes": "2013년형: аудио Beats, Flex Steer, газовые упоры капота",
+     "source": "https://ko.wikipedia.org/wiki/현대_벨로스터"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "hatchback",
+     "doors": 4,
+     "seats": [
+      4
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_벨로스터"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "유니크 / 익스트림 (2013년 → PYL)",
+     "phase": "до рестайлинга",
+     "from": "2011-03",
+     "to": "2015-01",
+     "engines": [
+      "1.6 Gamma GDi (G4FD)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_벨로스터"
+    },
+    {
+     "name": "익스트림 (2013년 → D 스펙)",
+     "phase": "до рестайлинга",
+     "from": null,
+     "to": "2015-01",
+     "engines": [
+      "1.6 Gamma turbo GDi (G4FJ)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_벨로스터"
+    },
+    {
+     "name": "튜익스 레이싱 (터보)",
+     "phase": "до рестайлинга",
+     "from": "2013-12",
+     "to": "2015-01",
+     "engines": [
+      "1.6 Gamma turbo GDi (G4FJ)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_벨로스터"
+    },
+    {
+     "name": "유니크 / PYL",
+     "phase": "рестайлинг",
+     "from": "2015-01",
+     "to": "2018-02",
+     "engines": [
+      "1.6 Gamma GDi (G4FD)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_벨로스터"
+    },
+    {
+     "name": "D 스펙",
+     "phase": "рестайлинг",
+     "from": "2015-01",
+     "to": "2018-02",
+     "engines": [
+      "1.6 Gamma turbo GDi (G4FJ)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_벨로스터"
+    }
+   ]
   },
   {
    "brand": "Hyundai",
@@ -1201,7 +3815,12 @@
      "kw": null,
      "gearbox": "7DCT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2018-02",
+     "to": "2020-11",
+     "phases": [
+      "без рестайлинга"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -1211,7 +3830,12 @@
      "kw": null,
      "gearbox": "6MT / 7DCT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2018-02",
+     "to": "2020-11",
+     "phases": [
+      "без рестайлинга"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -1221,13 +3845,71 @@
      "kw": null,
      "gearbox": "6MT / 8DCT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2018-06",
+     "to": "2022-06",
+     "phases": [
+      "без рестайлинга"
+     ]
     }
    ],
    "sources": [
     "https://ko.wikipedia.org/wiki/현대_벨로스터"
    ],
-   "notes": "더 올 뉴 벨로스터 2018.02–2020.11; from end of 2020 only Veloster N (built to order) until 2022.06. Engine notes — 1.4 Kappa turbo GDi (G4LD): ended end of 2020; 1.6 Gamma turbo GDi (G4FJ): ended end of 2020; 2.0 Theta II turbo GDi (G4KH), Veloster N: Veloster N 2018.06–2022.06; 275 ps with Performance Package; wet 8DCT added 2020."
+   "notes": "더 올 뉴 벨로스터 2018.02–2020.11; from end of 2020 only Veloster N (built to order) until 2022.06. Engine notes — 1.4 Kappa turbo GDi (G4LD): ended end of 2020; 1.6 Gamma turbo GDi (G4FJ): ended end of 2020; 2.0 Theta II turbo GDi (G4KH), Veloster N: Veloster N 2018.06–2022.06; 275 ps with Performance Package; wet 8DCT added 2020. | 더 올 뉴 벨로스터 2018.02–2020.11; from end of 2020 only Veloster N (built to order) until 2022.06. Engine notes — 1.4 Kappa turbo GDi (G4LD): ended end of 2020; 1.6 Gamma turbo GDi (G4FJ): ended end of 2020; 2.0 Theta II turbo GDi (G4KH), Veloster N: Veloster N 2018.06–2022.06; 275 ps with Performance Package; wet 8DCT added 2020. | KR-struct: 더 올 뉴 벨로스터 2018-02…2020-11 (1.4T и 1.6T сняты в конце 2020), Veloster N 2018-06…2022-06 (на заказ; 8DCT с 2020). Рестайлинга ko не называет. Мест 4.",
+   "start": "2018-02",
+   "end": "2022-06",
+   "phases": [
+    {
+     "name": "без рестайлинга",
+     "native": "더 올 뉴 벨로스터 / 벨로스터 N",
+     "from": "2018-02",
+     "to": "2022-06",
+     "source": "https://ko.wikipedia.org/wiki/현대_벨로스터"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "hatchback",
+     "doors": 4,
+     "seats": [
+      4
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_벨로스터"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "모던 / 모던 코어",
+     "phase": null,
+     "from": "2018-02",
+     "to": "2020-11",
+     "engines": [
+      "1.4 Kappa turbo GDi (G4LD)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_벨로스터"
+    },
+    {
+     "name": "스포츠 / 스포츠 코어 / JBL 익스트림 사운드 에디션",
+     "phase": null,
+     "from": "2018-02",
+     "to": "2020-11",
+     "engines": [
+      "1.6 Gamma turbo GDi (G4FJ)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_벨로스터"
+    },
+    {
+     "name": "벨로스터 N (단일 트림)",
+     "phase": null,
+     "from": "2018-06",
+     "to": "2022-06",
+     "engines": [
+      "2.0 Theta II turbo GDi (G4KH), Veloster N"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_벨로스터"
+    }
+   ]
   },
   {
    "brand": "Hyundai",
@@ -1258,7 +3940,13 @@
      "kw": null,
      "gearbox": "6DCT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2016-01",
+     "to": "2020-03",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "plug-in hybrid",
@@ -1268,7 +3956,13 @@
      "kw": null,
      "gearbox": "6DCT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2017-02",
+     "to": "2020-03",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "electric",
@@ -1278,13 +3972,117 @@
      "kw": 88,
      "gearbox": null,
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "to": "2020-12",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     }
    ],
    "sources": [
-    "https://ko.wikipedia.org/wiki/현대_아이오닉"
+    "https://ko.wikipedia.org/wiki/현대_아이오닉",
+    "https://en.wikipedia.org/wiki/Hyundai_Ioniq"
    ],
-   "notes": "아이오닉 2016.01–2019.01; 더 뉴 아이오닉 (facelift) 2019.01–2020.12. Hybrid first, PHEV 2017.02, Electric added later. Trims: hybrid I/밸류 플러스/I+/N/N+/Q; PHEV and EV N/Q. Engine notes — 1.6 Kappa GDI hybrid (G4LE): engine 105 ps + motor 32 kW (43.5 ps); from 2016.01; 1.6 Kappa GDI plug-in hybrid (G4LE): engine 105 ps + motor 44.5 kW (60.5 ps); from 2017.02, 46 km EV range; Ioniq Electric motor: 88 kW (119.6 ps) until 2019; 100 kW (136 ps) after 2019 facelift; KR table gives no gearbox (—)."
+   "notes": "아이오닉 2016.01–2019.01; 더 뉴 아이오닉 (facelift) 2019.01–2020.12. Hybrid first, PHEV 2017.02, Electric added later. Trims: hybrid I/밸류 플러스/I+/N/N+/Q; PHEV and EV N/Q. Engine notes — 1.6 Kappa GDI hybrid (G4LE): engine 105 ps + motor 32 kW (43.5 ps); from 2016.01; 1.6 Kappa GDI plug-in hybrid (G4LE): engine 105 ps + motor 44.5 kW (60.5 ps); from 2017.02, 46 km EV range; Ioniq Electric motor: 88 kW (119.6 ps) until 2019; 100 kW (136 ps) after 2019 facelift; KR table gives no gearbox (—). | 아이오닉 2016.01–2019.01; 더 뉴 아이오닉 (facelift) 2019.01–2020.12. Hybrid first, PHEV 2017.02, Electric added later. Trims: hybrid I/밸류 플러스/I+/N/N+/Q; PHEV and EV N/Q. Engine notes — 1.6 Kappa GDI hybrid (G4LE): engine 105 ps + motor 32 kW (43.5 ps); from 2016.01; 1.6 Kappa GDI plug-in hybrid (G4LE): engine 105 ps + motor 44.5 kW (60.5 ps); from 2017.02, 46 km EV range; Ioniq Electric motor: 88 kW (119.6 ps) until 2019; 100 kW (136 ps) after 2019 facelift; KR table gives no gearbox (—). | KR-struct: 더 뉴 아이오닉 2019-01-17 (EV после рестайлинга — 2019-05-03). Гибрид и PHEV сняты с продажи в Корее 2020-03-27, EV — к концу 2020. Дата начала EV в ko не указана. | KR-struct: Сверка ko/en: en — Ioniq Hybrid «debuted in South Korea in January 2016» и «released in South Korea in February 2016»; ko — заголовок с 2016-01. Взято 2016-01.",
+   "start": "2016-01",
+   "end": "2020-12",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "아이오닉",
+     "from": "2016-01",
+     "to": "2019-01",
+     "source": "https://ko.wikipedia.org/wiki/현대_아이오닉"
+    },
+    {
+     "name": "рестайлинг",
+     "native": "더 뉴 아이오닉",
+     "from": "2019-01",
+     "to": "2020-12",
+     "source": "https://ko.wikipedia.org/wiki/현대_아이오닉"
+    }
+   ],
+   "model_years": [
+    {
+     "year": 2017,
+     "from": "2017-02",
+     "changes": "2017년형: больше места над головой сзади, CarPlay, Smart Sense; у EV разъём DC Combo вместо CHAdeMO, пожизненная гарантия батареи",
+     "source": "https://ko.wikipedia.org/wiki/현대_아이오닉"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "hatchback",
+     "doors": 5,
+     "seats": [
+      5
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_아이오닉"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "I / 밸류 플러스 / I + / N / N + / Q",
+     "phase": "до рестайлинга",
+     "from": "2016-01",
+     "to": "2019-01",
+     "engines": [
+      "1.6 Kappa GDI hybrid (G4LE)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_아이오닉"
+    },
+    {
+     "name": "N / Q",
+     "phase": "до рестайлинга",
+     "from": "2017-02",
+     "to": "2019-01",
+     "engines": [
+      "1.6 Kappa GDI plug-in hybrid (G4LE)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_아이오닉"
+    },
+    {
+     "name": "N / Q",
+     "phase": "до рестайлинга",
+     "from": null,
+     "to": "2019-01",
+     "engines": [
+      "Ioniq Electric motor"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_아이오닉"
+    },
+    {
+     "name": "I / N / Q",
+     "phase": "рестайлинг",
+     "from": "2019-01",
+     "to": "2020-03",
+     "engines": [
+      "1.6 Kappa GDI hybrid (G4LE)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_아이오닉"
+    },
+    {
+     "name": "N / Q",
+     "phase": "рестайлинг",
+     "from": "2019-01",
+     "to": "2020-03",
+     "engines": [
+      "1.6 Kappa GDI plug-in hybrid (G4LE)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_아이오닉"
+    },
+    {
+     "name": "N / Q",
+     "phase": "рестайлинг",
+     "from": "2019-05",
+     "to": "2020-12",
+     "engines": [
+      "Ioniq Electric motor"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_아이오닉"
+    }
+   ]
   },
   {
    "brand": "Hyundai",
@@ -1568,7 +4366,12 @@
      "kw": 111,
      "gearbox": null,
      "drive": "RWD",
-     "market": "global"
+     "market": "global",
+     "from": "2022-09",
+     "to": "2025-07",
+     "phases": [
+      "до рестайлинга"
+     ]
     },
     {
      "fuel": "electric",
@@ -1578,7 +4381,12 @@
      "kw": 168,
      "gearbox": null,
      "drive": "RWD",
-     "market": "global"
+     "market": "global",
+     "from": "2022-09",
+     "to": "2025-07",
+     "phases": [
+      "до рестайлинга"
+     ]
     },
     {
      "fuel": "electric",
@@ -1588,7 +4396,12 @@
      "kw": 239,
      "gearbox": null,
      "drive": "AWD",
-     "market": "global"
+     "market": "global",
+     "from": "2022-09",
+     "to": "2025-07",
+     "phases": [
+      "до рестайлинга"
+     ]
     },
     {
      "fuel": "electric",
@@ -1598,7 +4411,11 @@
      "kw": 125,
      "gearbox": null,
      "drive": "RWD",
-     "market": "global"
+     "market": "global",
+     "from": "2025-07",
+     "phases": [
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "electric",
@@ -1608,7 +4425,11 @@
      "kw": 168,
      "gearbox": null,
      "drive": "RWD",
-     "market": "global"
+     "market": "global",
+     "from": "2025-07",
+     "phases": [
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "electric",
@@ -1618,7 +4439,11 @@
      "kw": 239,
      "gearbox": null,
      "drive": "AWD",
-     "market": "global"
+     "market": "global",
+     "from": "2025-07",
+     "phases": [
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "electric",
@@ -1628,14 +4453,85 @@
      "kw": 448,
      "gearbox": null,
      "drive": "AWD",
-     "market": "global"
+     "market": "global",
+     "from": "2025-10",
+     "phases": [
+      "рестайлинг"
+     ]
     }
    ],
    "sources": [
     "https://ko.wikipedia.org/wiki/아이오닉_6",
     "https://en.wikipedia.org/wiki/Hyundai_Ioniq_6"
    ],
-   "notes": "Korea launch 2022.09.15 (Asan); 더 뉴 아이오닉 6 (facelift) launched 2025.07.28 with 84 kWh battery (KR). KR article gives no powertrain table; engines from EN global powertrain table. KR text names 스탠다드 and 롱레인지 2WD models. Also used as taxi in Korea. Engine notes — Ioniq 6 N, 84.0 kWh dual motor: 478 kW (650 PS) with N Grin Boost; on sale in South Korea from 2025-10-01 (EN)."
+   "notes": "Korea launch 2022.09.15 (Asan); 더 뉴 아이오닉 6 (facelift) launched 2025.07.28 with 84 kWh battery (KR). KR article gives no powertrain table; engines from EN global powertrain table. KR text names 스탠다드 and 롱레인지 2WD models. Also used as taxi in Korea. Engine notes — Ioniq 6 N, 84.0 kWh dual motor: 478 kW (650 PS) with N Grin Boost; on sale in South Korea from 2025-10-01 (EN). | Korea launch 2022.09.15 (Asan); 더 뉴 아이오닉 6 (facelift) launched 2025.07.28 with 84 kWh battery (KR). KR article gives no powertrain table; engines from EN global powertrain table. KR text names 스탠다드 and 롱레인지 2WD models. Also used as taxi in Korea. Engine notes — Ioniq 6 N, 84.0 kWh dual motor: 478 kW (650 PS) with N Grin Boost; on sale in South Korea from 2025-10-01 (EN). | KR-struct: ko: 아이오닉 6 2022-09-15 (Асан); 더 뉴 아이오닉 6 показан 2025-04-03, продажи 2025-07-28 (84 кВт·ч, до 562 км). Особой такси-версии нет («택시 전용 사양이 없음»), хотя машину берут в такси. Годы моторов pre/post — по фазам ko (в ko нет таблицы моторов; моторы во входном файле — из en). Пакет Black Edition — 2024-03-04. Ioniq 6 N в Корее — с 2025-10-01 по en.",
+   "start": "2022-09",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "아이오닉 6",
+     "from": "2022-09",
+     "to": "2025-07",
+     "source": "https://ko.wikipedia.org/wiki/아이오닉_6"
+    },
+    {
+     "name": "рестайлинг",
+     "native": "더 뉴 아이오닉 6",
+     "from": "2025-07",
+     "to": null,
+     "source": "https://ko.wikipedia.org/wiki/아이오닉_6"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "sedan",
+     "doors": 4,
+     "seats": [
+      5
+     ],
+     "source": "https://ko.wikipedia.org/wiki/아이오닉_6"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "블랙 에디션 (от 익스클루시브 플러스)",
+     "phase": "до рестайлинга",
+     "from": "2024-03",
+     "to": "2025-07",
+     "engines": [],
+     "source": "https://ko.wikipedia.org/wiki/아이오닉_6"
+    },
+    {
+     "name": "E-Value+ / 익스클루시브 / 프레스티지 (스탠다드)",
+     "phase": "рестайлинг",
+     "from": "2025-07",
+     "to": null,
+     "engines": [
+      "Standard Range 63.0 kWh (facelift)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/아이오닉_6"
+    },
+    {
+     "name": "E-Lite / 익스클루시브 / 익스클루시브 N 라인 / 프레스티지 / 프레스티지 N 라인 (롱레인지 2WD)",
+     "phase": "рестайлинг",
+     "from": "2025-07",
+     "to": null,
+     "engines": [
+      "Long Range 84.0 kWh (facelift)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/아이오닉_6"
+    },
+    {
+     "name": "Ioniq 6 N",
+     "phase": "рестайлинг",
+     "from": "2025-10",
+     "to": null,
+     "engines": [
+      "Ioniq 6 N, 84.0 kWh dual motor"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Hyundai_Ioniq_6"
+    }
+   ]
   },
   {
    "brand": "Hyundai",
@@ -6671,7 +9567,12 @@
      "kw": null,
      "gearbox": "8AT",
      "drive": "RWD/AWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2013-11",
+     "to": "2016-07",
+     "phases": [
+      "без рестайлинга"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -6681,7 +9582,12 @@
      "kw": null,
      "gearbox": "8AT",
      "drive": "RWD/AWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2013-11",
+     "to": "2016-07",
+     "phases": [
+      "без рестайлинга"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -6708,7 +9614,58 @@
     "https://ko.wikipedia.org/wiki/현대_제네시스",
     "https://en.wikipedia.org/wiki/Hyundai_Genesis"
    ],
-   "notes": "Korean sale Nov 2013–Jul 2016 as Hyundai Genesis (ko article); then facelifted and renamed Genesis G80 (separate row). Korean spec table: G330 3.3 GDI and G380 3.8 GDI, each RWD or 4WD (H-Trac), 8-speed automatic. 3.0 and 5.0 from the English global engine table; Korean article does not list them. First gen BH ended 2013."
+   "notes": "Korean sale Nov 2013–Jul 2016 as Hyundai Genesis (ko article); then facelifted and renamed Genesis G80 (separate row). Korean spec table: G330 3.3 GDI and G380 3.8 GDI, each RWD or 4WD (H-Trac), 8-speed automatic. 3.0 and 5.0 from the English global engine table; Korean article does not list them. First gen BH ended 2013. | Korean sale Nov 2013–Jul 2016 as Hyundai Genesis (ko article); then facelifted and renamed Genesis G80 (separate row). Korean spec table: G330 3.3 GDI and G380 3.8 GDI, each RWD or 4WD (H-Trac), 8-speed automatic. 3.0 and 5.0 from the English global engine table; Korean article does not list them. First gen BH ended 2013. | KR-struct: DH 2013-11-26; 2016-07-07 вышел 2017년형 с новым именем G80 (бренд Genesis) — это строка Genesis G80 DH в группе genesis-kgm. ko прямо пишет, что V8 5.0 был только у североамериканской версии.",
+   "start": "2013-11",
+   "end": "2016-07",
+   "phases": [
+    {
+     "name": "без рестайлинга",
+     "native": "제네시스 (DH)",
+     "from": "2013-11",
+     "to": "2016-07",
+     "source": "https://ko.wikipedia.org/wiki/현대_제네시스"
+    }
+   ],
+   "model_years": [
+    {
+     "year": 2015,
+     "from": "2015-03",
+     "changes": "2015년형: адаптивные передние подушки, центральный подголовник сзади, удержание в полосе, регулировка HUD",
+     "source": "https://ko.wikipedia.org/wiki/현대_제네시스"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "sedan",
+     "doors": 4,
+     "seats": [
+      5
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_제네시스"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "G330 (RWD / H트랙 AWD)",
+     "phase": null,
+     "from": "2013-11",
+     "to": "2016-07",
+     "engines": [
+      "Lambda II 3.3 GDi (G6DH)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_제네시스"
+    },
+    {
+     "name": "G380 (RWD / H트랙 AWD)",
+     "phase": null,
+     "from": "2013-11",
+     "to": "2016-07",
+     "engines": [
+      "Lambda II 3.8 GDi (G6DJ)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_제네시스"
+    }
+   ]
   },
   {
    "brand": "Hyundai",
@@ -6742,7 +9699,12 @@
      "kw": null,
      "gearbox": "6AT",
      "drive": "RWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2009-03",
+     "to": "2011-03",
+     "phases": [
+      "до рестайлинга"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -6752,7 +9714,13 @@
      "kw": null,
      "gearbox": "8AT",
      "drive": "RWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2011-03",
+     "to": "2015-12",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -6762,7 +9730,12 @@
      "kw": null,
      "gearbox": "6AT",
      "drive": "RWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2009-03",
+     "to": "2011-03",
+     "phases": [
+      "до рестайлинга"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -6772,7 +9745,12 @@
      "kw": null,
      "gearbox": "6AT",
      "drive": "RWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2009-09",
+     "to": "2011-03",
+     "phases": [
+      "до рестайлинга"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -6782,7 +9760,12 @@
      "kw": null,
      "gearbox": "8AT",
      "drive": "RWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2012-12",
+     "to": "2015-12",
+     "phases": [
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -6792,14 +9775,124 @@
      "kw": null,
      "gearbox": "8AT",
      "drive": "RWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2011-03",
+     "to": "2012-12",
+     "phases": [
+      "до рестайлинга"
+     ]
     }
    ],
    "sources": [
     "https://ko.wikipedia.org/wiki/현대_에쿠스",
     "https://en.wikipedia.org/wiki/Hyundai_Equus"
    ],
-   "notes": "Korean sale Mar 2009–Dec 2015 (ko); discontinued with launch of Genesis EQ900. Late (post-2013) Korean spec: 3.8 GDI 334 PS and 5.0 GDI 416 PS (premium fuel), 8AT, RWD, sedan and limousine. English article: South Korean models had 3.8 MPi, 3.8 GDi, 4.6 MPi (366 PS), 5.0 MPi, 5.0 GDi 416/430 PS. Trims from ko lineup table (Korean names translated)."
+   "notes": "Korean sale Mar 2009–Dec 2015 (ko); discontinued with launch of Genesis EQ900. Late (post-2013) Korean spec: 3.8 GDI 334 PS and 5.0 GDI 416 PS (premium fuel), 8AT, RWD, sedan and limousine. English article: South Korean models had 3.8 MPi, 3.8 GDi, 4.6 MPi (366 PS), 5.0 MPi, 5.0 GDi 416/430 PS. Trims from ko lineup table (Korean names translated). | Korean sale Mar 2009–Dec 2015 (ko); discontinued with launch of Genesis EQ900. Late (post-2013) Korean spec: 3.8 GDI 334 PS and 5.0 GDI 416 PS (premium fuel), 8AT, RWD, sedan and limousine. English article: South Korean models had 3.8 MPi, 3.8 GDi, 4.6 MPi (366 PS), 5.0 MPi, 5.0 GDi 416/430 PS. Trims from ko lineup table (Korean names translated). | KR-struct: ko: одна секция 뉴 에쿠스 (2009-03-11…2015-12) с таблицами 제원(전기형)/(후기형); изменения 2012-12-06 (без хромовых молдингов бампера, новая панель, электронный 8AT, полуматовая решётка, цветной HUD) приняты за рестайлинг. Лимузин — с 2009-09-29. С 2011-03 все моторы — GDI и 8AT. Мест 5 (4 с креслами First Class VIP). Тип кузова лимузина записан как sedan с пометкой variant. | KR-struct: Сверка ko/en: en — раздел «Facelift (2013)», ko — изменения 2012-12-06 (таблица 후기형). Взято ko 2012-12.",
+   "start": "2009-03",
+   "end": "2015-12",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "뉴 에쿠스 (전기형)",
+     "from": "2009-03",
+     "to": "2012-12",
+     "source": "https://ko.wikipedia.org/wiki/현대_에쿠스"
+    },
+    {
+     "name": "рестайлинг",
+     "native": "뉴 에쿠스 (후기형, 2012-12-06)",
+     "from": "2012-12",
+     "to": "2015-12",
+     "source": "https://ko.wikipedia.org/wiki/현대_에쿠스"
+    }
+   ],
+   "model_years": [
+    {
+     "year": 2015,
+     "from": "2015-01",
+     "changes": "2015년형: вертикальная решётка, Lexicon 17 динамиков, доводчики дверей; снят лимузин VL380",
+     "source": "https://ko.wikipedia.org/wiki/현대_에쿠스"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "sedan",
+     "doors": 4,
+     "seats": [
+      4,
+      5
+     ],
+     "variant": "VS (세단)",
+     "source": "https://ko.wikipedia.org/wiki/현대_에쿠스"
+    },
+    {
+     "body": "sedan",
+     "doors": 4,
+     "seats": [
+      4,
+      5
+     ],
+     "variant": "VL (스트레치드 리무진)",
+     "source": "https://ko.wikipedia.org/wiki/현대_에쿠스"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "VS380 럭셔리 (이후 모던) / 프라임·프라임 VIP (이후 프리미엄) / 프레스티지 (이후 익스클루시브) / 프레스티지 VIP I·II (이후 프레스티지 VVIP 팩 → 프레스티지)",
+     "phase": null,
+     "from": "2009-03",
+     "to": "2015-12",
+     "engines": [
+      "Lambda II 3.8 MPi (2009–2011)",
+      "Lambda II 3.8 GDi (G6DJ, 2011–2015)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_에쿠스"
+    },
+    {
+     "name": "VS460 프레스티지",
+     "phase": null,
+     "from": "2009-03",
+     "to": "2011-03",
+     "engines": [
+      "Tau 4.6 MPi (2009–2011, sedan VS460)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_에쿠스"
+    },
+    {
+     "name": "VS500 프레스티지",
+     "phase": null,
+     "from": "2011-03",
+     "to": "2015-12",
+     "engines": [
+      "Tau 5.0 GDi (2011–2013)",
+      "Tau 5.0 GDi (G8BE, 2011–2015)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_에쿠스"
+    },
+    {
+     "name": "VL380 프레스티지 (리무진)",
+     "phase": null,
+     "from": "2009-09",
+     "to": "2015-01",
+     "engines": [
+      "Lambda II 3.8 MPi (2009–2011)",
+      "Lambda II 3.8 GDi (G6DJ, 2011–2015)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_에쿠스"
+    },
+    {
+     "name": "VL500 프레스티지 (리무진)",
+     "phase": null,
+     "from": "2009-09",
+     "to": "2015-12",
+     "engines": [
+      "Tau 5.0 MPi (2009–2011, limousine)",
+      "Tau 5.0 GDi (2011–2013)",
+      "Tau 5.0 GDi (G8BE, 2011–2015)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_에쿠스"
+    }
+   ]
   },
   {
    "brand": "Genesis",
@@ -27410,6 +30503,1444 @@
      "to": "2011-12",
      "engines": [],
      "source": "https://ko.wikipedia.org/wiki/쌍용_카이런"
+    }
+   ]
+  },
+  {
+   "brand": "Hyundai",
+   "model": "Avante",
+   "native_name": "아반떼",
+   "generation": "HD",
+   "years": "2006–2010 (LPi hybrid 2009–2013)",
+   "start": "2006-04",
+   "end": "2010-08",
+   "facelifts": [],
+   "phases": [
+    {
+     "name": "без рестайлинга",
+     "native": "아반떼 (HD)",
+     "from": "2006-04",
+     "to": "2010-08",
+     "source": "https://ko.wikipedia.org/wiki/현대_아반떼"
+    }
+   ],
+   "model_years": [
+    {
+     "year": 2009,
+     "from": null,
+     "changes": "2009년형: без кассетной деки, Bluetooth/AUX/USB",
+     "source": "https://ko.wikipedia.org/wiki/현대_아반떼"
+    },
+    {
+     "year": 2010,
+     "from": "2009-06",
+     "changes": "2010년형: фары с чёрным ободком, решётка цвета кузова с хромом",
+     "source": "https://ko.wikipedia.org/wiki/현대_아반떼"
+    },
+    {
+     "year": 2011,
+     "from": "2010-06",
+     "changes": "아반떼 LPi 하이브리드 2011년형: боковые и шторные подушки, новая решётка",
+     "source": "https://ko.wikipedia.org/wiki/현대_아반떼"
+    }
+   ],
+   "bodies": [
+    "sedan"
+   ],
+   "trims": [
+    "E16 밸류 / E16 디럭스 / S16 럭셔리 / S16 파이브 밀리언 스페셜 / S16 럭셔리 어드밴스 팩 / S16 월드컵 스페셜 에디션 / S16 프리미어 / S16 엘레강스 스페셜 / S16 탑 / X16 프리미어 (→ X16 럭셔리 블랙, X16 프리미어 블랙 → X16 블랙 스페셜) / X16 탑",
+    "E16 밸류 / E16 디럭스 / S16 럭셔리 / S16 프리미어 / S16 탑 (디젤)",
+    "S20 프리미어 / S20 탑 / X20 탑",
+    "HDe Ⅰ / HDe Ⅰ EZ 팩 / HDe Ⅱ / HDe Ⅲ / HDe Ⅲ 어드밴스 팩 (LPi 하이브리드)"
+   ],
+   "special_versions": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1591,
+     "name": "1.6 Gamma MPI (G4FC)",
+     "ps": 124,
+     "kw": null,
+     "gearbox": "5MT / 4AT",
+     "drive": "FWD",
+     "market": "KR",
+     "from": "2006-04",
+     "to": "2010-08",
+     "phases": [
+      "без рестайлинга"
+     ],
+     "ps_note": "121 ps, позже 124 ps"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 1582,
+     "name": "1.6 U VGT (D4FB)",
+     "ps": 117,
+     "kw": null,
+     "gearbox": "5MT / 4AT",
+     "drive": "FWD",
+     "market": "KR",
+     "phases": [
+      "без рестайлинга"
+     ]
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1975,
+     "name": "2.0 Beta II (G4GC)",
+     "ps": 143,
+     "kw": null,
+     "gearbox": "5MT / 4AT",
+     "drive": "FWD",
+     "market": "KR",
+     "phases": [
+      "без рестайлинга"
+     ],
+     "ps_note": "143 ps (5MT) / 134 ps (4AT)"
+    },
+    {
+     "fuel": "lpg-hybrid",
+     "cc": 1591,
+     "name": "1.6 Gamma LPI hybrid (L4FA)",
+     "ps": 114,
+     "kw": null,
+     "gearbox": "CVT",
+     "drive": "FWD",
+     "market": "KR",
+     "from": "2009-07",
+     "to": "2013-12",
+     "phases": [
+      "без рестайлинга"
+     ],
+     "motor_kw": 15
+    }
+   ],
+   "sources": [
+    "https://ko.wikipedia.org/wiki/현대_아반떼"
+   ],
+   "notes": "Новая строка: седан HD продавался до 2010-08 (замена — MD), 아반떼 LPi 하이브리드 (мягкий гибрид на LPG, только Корея) — 2009-07-08…2013-12 (заголовок ko). Запуск HD 2006-04-27, только 4-дверный седан (хэтчбек/универсал — i30/i30cw). В 2010-07 809 машин E16 디럭스 поставлены полиции. Входной файл MD отмечал «LPi Hybrid ended 2013, not included» — здесь включён.",
+   "bodies_detail": [
+    {
+     "body": "sedan",
+     "doors": 4,
+     "seats": [
+      5
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_아반떼"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "E16 밸류 / E16 디럭스 / S16 럭셔리 / S16 파이브 밀리언 스페셜 / S16 럭셔리 어드밴스 팩 / S16 월드컵 스페셜 에디션 / S16 프리미어 / S16 엘레강스 스페셜 / S16 탑 / X16 프리미어 (→ X16 럭셔리 블랙, X16 프리미어 블랙 → X16 블랙 스페셜) / X16 탑",
+     "phase": null,
+     "from": "2006-04",
+     "to": "2010-08",
+     "engines": [
+      "1.6 Gamma MPI (G4FC)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_아반떼"
+    },
+    {
+     "name": "E16 밸류 / E16 디럭스 / S16 럭셔리 / S16 프리미어 / S16 탑 (디젤)",
+     "phase": null,
+     "from": null,
+     "to": null,
+     "engines": [
+      "1.6 U VGT (D4FB)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_아반떼"
+    },
+    {
+     "name": "S20 프리미어 / S20 탑 / X20 탑",
+     "phase": null,
+     "from": null,
+     "to": null,
+     "engines": [
+      "2.0 Beta II (G4GC)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_아반떼"
+    },
+    {
+     "name": "HDe Ⅰ / HDe Ⅰ EZ 팩 / HDe Ⅱ / HDe Ⅲ / HDe Ⅲ 어드밴스 팩 (LPi 하이브리드)",
+     "phase": null,
+     "from": "2009-07",
+     "to": "2013-12",
+     "engines": [
+      "1.6 Gamma LPI hybrid (L4FA)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_아반떼"
+    }
+   ]
+  },
+  {
+   "brand": "Hyundai",
+   "model": "Genesis",
+   "native_name": "현대 제네시스",
+   "generation": "BH",
+   "years": "2008–2013",
+   "start": "2008-01",
+   "end": "2013-11",
+   "facelifts": [
+    "2011"
+   ],
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "제네시스 (BH)",
+     "from": "2008-01",
+     "to": "2011-03",
+     "source": "https://ko.wikipedia.org/wiki/현대_제네시스"
+    },
+    {
+     "name": "рестайлинг",
+     "native": "제네시스 2012년형 (다이나믹 에디션 시기)",
+     "from": "2011-03",
+     "to": "2013-11",
+     "source": "https://ko.wikipedia.org/wiki/현대_제네시스"
+    }
+   ],
+   "model_years": [
+    {
+     "year": 2012,
+     "from": "2011-03",
+     "changes": "2012년형: V6 GDI вместо MPI, собственный 8AT, адаптивные LED-фары, LED-фонари, выхлоп в бампере",
+     "source": "https://ko.wikipedia.org/wiki/현대_제네시스"
+    },
+    {
+     "year": 2013,
+     "from": "2012-06",
+     "changes": "2013년형: навигация DIS II, камера, smart key, Blue Link, Lexicon",
+     "source": "https://ko.wikipedia.org/wiki/현대_제네시스"
+    }
+   ],
+   "bodies": [
+    "sedan"
+   ],
+   "trims": [
+    "BH330",
+    "BH380",
+    "다이나믹 에디션 / 다이나믹 에디션 더 블랙 (BH330, BH380)",
+    "제네시스 프라다 GP500 (2011·2012년 각 600대 한정)",
+    "제네시스 프라다 GP380"
+   ],
+   "special_versions": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 3342,
+     "name": "3.3 V6 Lambda MPI (G6DB)",
+     "ps": 262,
+     "kw": null,
+     "gearbox": "6AT",
+     "drive": "RWD",
+     "market": "KR",
+     "from": "2008-01",
+     "to": "2011-03",
+     "phases": [
+      "до рестайлинга"
+     ]
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 3778,
+     "name": "3.8 V6 Lambda MPI (G6DA)",
+     "ps": 290,
+     "kw": null,
+     "gearbox": "6AT",
+     "drive": "RWD",
+     "market": "KR",
+     "from": "2008-01",
+     "to": "2011-03",
+     "phases": [
+      "до рестайлинга"
+     ]
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 3342,
+     "name": "3.3 V6 Lambda GDI (G6DH)",
+     "ps": 300,
+     "kw": null,
+     "gearbox": "8AT",
+     "drive": "RWD",
+     "market": "KR",
+     "from": "2011-03",
+     "to": "2013-11",
+     "phases": [
+      "рестайлинг"
+     ]
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 3778,
+     "name": "3.8 V6 Lambda GDI (G6DJ)",
+     "ps": 334,
+     "kw": null,
+     "gearbox": "8AT",
+     "drive": "RWD",
+     "market": "KR",
+     "from": "2011-03",
+     "to": "2013-11",
+     "phases": [
+      "рестайлинг"
+     ]
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 5038,
+     "name": "5.0 V8 Tau GDI (G8BE)",
+     "ps": 430,
+     "kw": null,
+     "gearbox": "8AT",
+     "drive": "RWD",
+     "market": "KR",
+     "from": "2011-05",
+     "to": "2013-11",
+     "phases": [
+      "рестайлинг"
+     ],
+     "engine_note": "только Genesis Prada GP500, на бензине премиум"
+    }
+   ],
+   "sources": [
+    "https://ko.wikipedia.org/wiki/현대_제네시스"
+   ],
+   "notes": "Новая строка: 1-е поколение Genesis (BH) продавалось в Корее 2008-01-08…2013-11 (замена — DH). Заголовки ko: «제네시스 (2008-01…2011-03)», «제네시스 다이나믹 에디션 (2011-03…2013-10)», «제네시스 프라다 (2011-05…2013-11)»; сам текст 2011-03-07 описывает 2012년형 с новыми фарами, фонарями и моторами — принято за рестайлинг (названия «페이스리프트» в ko нет). Dynamic Edition — 2013-02-03, The Black — 2013-05-12. V8 4.6 Tau MPI — только экспорт (ko).",
+   "bodies_detail": [
+    {
+     "body": "sedan",
+     "doors": 4,
+     "seats": [
+      5
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_제네시스"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "BH330",
+     "phase": "до рестайлинга",
+     "from": "2008-01",
+     "to": "2011-03",
+     "engines": [
+      "3.3 V6 Lambda MPI (G6DB)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_제네시스"
+    },
+    {
+     "name": "BH380",
+     "phase": "до рестайлинга",
+     "from": "2008-01",
+     "to": "2011-03",
+     "engines": [
+      "3.8 V6 Lambda MPI (G6DA)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_제네시스"
+    },
+    {
+     "name": "BH330",
+     "phase": "рестайлинг",
+     "from": "2011-03",
+     "to": "2013-11",
+     "engines": [
+      "3.3 V6 Lambda GDI (G6DH)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_제네시스"
+    },
+    {
+     "name": "BH380",
+     "phase": "рестайлинг",
+     "from": "2011-03",
+     "to": "2013-11",
+     "engines": [
+      "3.8 V6 Lambda GDI (G6DJ)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_제네시스"
+    },
+    {
+     "name": "다이나믹 에디션 / 다이나믹 에디션 더 블랙 (BH330, BH380)",
+     "phase": "рестайлинг",
+     "from": "2013-02",
+     "to": "2013-10",
+     "engines": [
+      "3.3 V6 Lambda GDI (G6DH)",
+      "3.8 V6 Lambda GDI (G6DJ)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_제네시스"
+    },
+    {
+     "name": "제네시스 프라다 GP500 (2011·2012년 각 600대 한정)",
+     "phase": "рестайлинг",
+     "from": "2011-05",
+     "to": "2013-11",
+     "engines": [
+      "5.0 V8 Tau GDI (G8BE)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_제네시스"
+    },
+    {
+     "name": "제네시스 프라다 GP380",
+     "phase": "рестайлинг",
+     "from": "2012-09",
+     "to": "2013-11",
+     "engines": [
+      "3.8 V6 Lambda GDI (G6DJ)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_제네시스"
+    }
+   ]
+  },
+  {
+   "brand": "Hyundai",
+   "model": "Genesis Coupe",
+   "native_name": "제네시스 쿠페",
+   "generation": "BK",
+   "years": "2008–2016",
+   "start": "2008-10",
+   "end": "2016-05",
+   "facelifts": [
+    "2011"
+   ],
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "제네시스 쿠페",
+     "from": "2008-10",
+     "to": "2011-11",
+     "source": "https://ko.wikipedia.org/wiki/현대_제네시스_쿠페"
+    },
+    {
+     "name": "рестайлинг",
+     "native": "더 뉴 제네시스 쿠페",
+     "from": "2011-11",
+     "to": "2016-05",
+     "source": "https://ko.wikipedia.org/wiki/현대_제네시스_쿠페"
+    }
+   ],
+   "model_years": [
+    {
+     "year": 2014,
+     "from": "2013-11",
+     "changes": "2014년형: звуковой генератор, защита днища, Blue Link",
+     "source": "https://ko.wikipedia.org/wiki/현대_제네시스_쿠페"
+    }
+   ],
+   "bodies": [
+    "coupe"
+   ],
+   "trims": [
+    "200 터보 D / P / R / RW (2009년)",
+    "380 GT-P / GT-R / GT-RW (2009년)",
+    "200 터보 D / 200 터보 S",
+    "380 GT-P (2013년 단종) / 380 GT-R"
+   ],
+   "special_versions": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1998,
+     "name": "2.0 Theta TCI (G4KF)",
+     "ps": 260,
+     "kw": null,
+     "gearbox": "6MT / 5AT → 8AT (2011-11)",
+     "drive": "RWD",
+     "market": "KR",
+     "from": "2008-10",
+     "to": "2016-05",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ],
+     "ps_note": "210 ps до 2011-11; затем 260 (обычный бензин) / 275 (премиум)"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 3778,
+     "name": "3.8 V6 Lambda MPI (G6DA)",
+     "ps": 303,
+     "kw": null,
+     "gearbox": "6MT / 6AT",
+     "drive": "RWD",
+     "market": "KR",
+     "from": "2008-10",
+     "to": "2011-11",
+     "phases": [
+      "до рестайлинга"
+     ]
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 3778,
+     "name": "3.8 V6 Lambda GDI (G6DJ)",
+     "ps": 350,
+     "kw": null,
+     "gearbox": "6MT / 8AT",
+     "drive": "RWD",
+     "market": "KR",
+     "from": "2011-11",
+     "to": "2016-05",
+     "phases": [
+      "рестайлинг"
+     ]
+    }
+   ],
+   "sources": [
+    "https://ko.wikipedia.org/wiki/현대_제네시스_쿠페"
+   ],
+   "notes": "Новая строка: Genesis Coupe продавался в Корее 2008-10-13…2016-05 (снят без преемника). Рестайлинг 더 뉴 제네시스 쿠페 2011-11-12. Комплектации RW (с навигацией и спойлером) — с 2009-05-05. Купе 2+2, 4 места.",
+   "bodies_detail": [
+    {
+     "body": "coupe",
+     "doors": 2,
+     "seats": [
+      4
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_제네시스_쿠페"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "200 터보 D / P / R / RW (2009년)",
+     "phase": "до рестайлинга",
+     "from": "2008-10",
+     "to": "2011-11",
+     "engines": [
+      "2.0 Theta TCI (G4KF)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_제네시스_쿠페"
+    },
+    {
+     "name": "380 GT-P / GT-R / GT-RW (2009년)",
+     "phase": "до рестайлинга",
+     "from": "2008-10",
+     "to": "2011-11",
+     "engines": [
+      "3.8 V6 Lambda MPI (G6DA)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_제네시스_쿠페"
+    },
+    {
+     "name": "200 터보 D / 200 터보 S",
+     "phase": "рестайлинг",
+     "from": "2011-11",
+     "to": "2016-05",
+     "engines": [
+      "2.0 Theta TCI (G4KF)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_제네시스_쿠페"
+    },
+    {
+     "name": "380 GT-P (2013년 단종) / 380 GT-R",
+     "phase": "рестайлинг",
+     "from": "2011-11",
+     "to": "2016-05",
+     "engines": [
+      "3.8 V6 Lambda GDI (G6DJ)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_제네시스_쿠페"
+    }
+   ]
+  },
+  {
+   "brand": "Hyundai",
+   "model": "Grandeur",
+   "native_name": "그랜저",
+   "generation": "TG",
+   "years": "2005–2011",
+   "start": "2005-05",
+   "end": "2011-01",
+   "facelifts": [
+    "2008",
+    "2009"
+   ],
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "그랜저 (TG)",
+     "from": "2005-05",
+     "to": "2008-02",
+     "source": "https://ko.wikipedia.org/wiki/현대_그랜저"
+    },
+    {
+     "name": "рестайлинг",
+     "native": "그랜저 뉴 럭셔리",
+     "from": "2008-02",
+     "to": "2009-12",
+     "source": "https://ko.wikipedia.org/wiki/현대_그랜저"
+    },
+    {
+     "name": "2-й рестайлинг",
+     "native": "더 럭셔리 그랜저",
+     "from": "2009-12",
+     "to": "2011-01",
+     "source": "https://ko.wikipedia.org/wiki/현대_그랜저"
+    }
+   ],
+   "model_years": [
+    {
+     "year": 2009,
+     "from": "2009-01",
+     "changes": "6-ступенчатый автомат вместо 5-ступенчатого (кроме 2.7 LPI), двойной VVT, Eco Driving, Bluetooth",
+     "source": "https://ko.wikipedia.org/wiki/현대_그랜저"
+    }
+   ],
+   "bodies": [
+    "sedan"
+   ],
+   "trims": [
+    "Q240 기본형 / Q240 디럭스",
+    "Q270 디럭스 / 럭셔리 / 럭셔리 스마트 팩 / 프리미어 / 프리미어 스마트 팩",
+    "L330 럭셔리 / 럭셔리 스마트 팩 / 탑 / 탑 메모리 팩 / 탑 프리미엄 팩 / 탑 브라운 팩 / VIP 팩",
+    "Q270 디럭스 / 럭셔리 (이후 탄생 24주년 스페셜 에디션 럭셔리 Ⅰ) / 럭셔리 스마트 팩 (이후 럭셔리 Ⅱ) / 럭셔리 알칸타라 팩 / 프리미어 / 프리미어 스마트 팩 / 프리미어 알칸타라 팩",
+    "L330 프라임 / 프라임 알칸타라 팩 / VIP / VIP 알칸타라 팩",
+    "Q270 (장애인용)",
+    "T270 개인형 / Q270 모범형 / 모범형 팩 Ⅰ / 모범형 팩 Ⅱ (택시, 렌터카)"
+   ],
+   "special_versions": [
+    {
+     "kind": "disabled",
+     "name": "Q270 LPI 장애인용",
+     "engine": "2.7 V6 Mu LPI (L6EA)",
+     "from": null,
+     "to": "2011-01",
+     "source": "https://ko.wikipedia.org/wiki/현대_그랜저"
+    },
+    {
+     "kind": "taxi",
+     "name": "T270 개인형 / Q270 모범형 택시",
+     "engine": "2.7 V6 Mu LPI (L6EA)",
+     "from": null,
+     "to": "2011-01",
+     "source": "https://ko.wikipedia.org/wiki/현대_그랜저"
+    },
+    {
+     "kind": "rent",
+     "name": "2.7 LPI 렌터카",
+     "engine": "2.7 V6 Mu LPI (L6EA)",
+     "from": null,
+     "to": "2011-01",
+     "source": "https://ko.wikipedia.org/wiki/현대_그랜저"
+    }
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 2359,
+     "name": "2.4 Theta (G4KC) / Theta II (G4KE)",
+     "ps": 179,
+     "kw": null,
+     "gearbox": "5AT → 6AT (2009-01)",
+     "drive": "FWD",
+     "market": "KR",
+     "from": "2007",
+     "to": "2011-01",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг",
+      "2-й рестайлинг"
+     ],
+     "ps_note": "164 ps (G4KC) → 179 ps (G4KE)"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2656,
+     "name": "2.7 V6 Mu (G6EA)",
+     "ps": 195,
+     "kw": null,
+     "gearbox": "5AT",
+     "drive": "FWD",
+     "market": "KR",
+     "from": "2005-05",
+     "to": "2011-01",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг",
+      "2-й рестайлинг"
+     ],
+     "ps_note": "192 ps → 195 ps (2008-07)"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 3342,
+     "name": "3.3 V6 Lambda (G6DB)",
+     "ps": 259,
+     "kw": null,
+     "gearbox": "5AT → 6AT (2009-01)",
+     "drive": "FWD",
+     "market": "KR",
+     "from": "2005-05",
+     "to": "2011-01",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг",
+      "2-й рестайлинг"
+     ],
+     "ps_note": "233 ps → 259 ps (2009MY)"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 3778,
+     "name": "3.8 V6 Lambda (G6DA)",
+     "ps": 264,
+     "kw": null,
+     "gearbox": "5AT",
+     "drive": "FWD",
+     "market": "KR",
+     "phases": [
+      "до рестайлинга"
+     ]
+    },
+    {
+     "fuel": "lpg",
+     "cc": 2656,
+     "name": "2.7 V6 Mu LPI (L6EA)",
+     "ps": 165,
+     "kw": null,
+     "gearbox": "5AT",
+     "drive": "FWD",
+     "market": "KR",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг",
+      "2-й рестайлинг"
+     ],
+     "special": [
+      "disabled",
+      "taxi",
+      "rent"
+     ]
+    }
+   ],
+   "sources": [
+    "https://ko.wikipedia.org/wiki/현대_그랜저"
+   ],
+   "notes": "Новая для справочника строка: продавался в Корее до 2011-01 (замена — HG). Запуск 2005-05-18; 그랜저 뉴 럭셔리 2008-02-20; 2009MY 2009-01-06; 더 럭셔리 그랜저 2009-12-16 (против Kia K7). 3.8 (S380) — только до рестайлинга, «не пользовался спросом»; 2.4 (Q240) добавлен в 2007 (месяц не указан). Комплектации до рестайлинга (Q270 기본형…모젠 프리미어 스마트 팩, L330 탑…, S380 탑 / 모젠 탑) — в ko, здесь даны только для фаз с 2008, так как модель важна с 2010. Коробки по таблицам ko: в 2009MY у 2.4 и 3.3 — 6AT, у 2.7 и LPI — 5AT.",
+   "bodies_detail": [
+    {
+     "body": "sedan",
+     "doors": 4,
+     "seats": [
+      5
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_그랜저"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "Q240 기본형 / Q240 디럭스",
+     "phase": null,
+     "from": null,
+     "to": null,
+     "engines": [
+      "2.4 Theta (G4KC) / Theta II (G4KE)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_그랜저"
+    },
+    {
+     "name": "Q270 디럭스 / 럭셔리 / 럭셔리 스마트 팩 / 프리미어 / 프리미어 스마트 팩",
+     "phase": "рестайлинг",
+     "from": "2008-02",
+     "to": "2009-12",
+     "engines": [
+      "2.7 V6 Mu (G6EA)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_그랜저"
+    },
+    {
+     "name": "L330 럭셔리 / 럭셔리 스마트 팩 / 탑 / 탑 메모리 팩 / 탑 프리미엄 팩 / 탑 브라운 팩 / VIP 팩",
+     "phase": "рестайлинг",
+     "from": "2008-02",
+     "to": "2009-12",
+     "engines": [
+      "3.3 V6 Lambda (G6DB)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_그랜저"
+    },
+    {
+     "name": "Q270 디럭스 / 럭셔리 (이후 탄생 24주년 스페셜 에디션 럭셔리 Ⅰ) / 럭셔리 스마트 팩 (이후 럭셔리 Ⅱ) / 럭셔리 알칸타라 팩 / 프리미어 / 프리미어 스마트 팩 / 프리미어 알칸타라 팩",
+     "phase": "2-й рестайлинг",
+     "from": "2009-12",
+     "to": "2011-01",
+     "engines": [
+      "2.7 V6 Mu (G6EA)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_그랜저"
+    },
+    {
+     "name": "L330 프라임 / 프라임 알칸타라 팩 / VIP / VIP 알칸타라 팩",
+     "phase": "2-й рестайлинг",
+     "from": "2009-12",
+     "to": "2011-01",
+     "engines": [
+      "3.3 V6 Lambda (G6DB)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_그랜저"
+    },
+    {
+     "name": "Q270 (장애인용)",
+     "phase": null,
+     "from": null,
+     "to": null,
+     "engines": [
+      "2.7 V6 Mu LPI (L6EA)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_그랜저"
+    },
+    {
+     "name": "T270 개인형 / Q270 모범형 / 모범형 팩 Ⅰ / 모범형 팩 Ⅱ (택시, 렌터카)",
+     "phase": null,
+     "from": null,
+     "to": null,
+     "engines": [
+      "2.7 V6 Mu LPI (L6EA)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_그랜저"
+    }
+   ]
+  },
+  {
+   "brand": "Hyundai",
+   "model": "i30",
+   "native_name": "i30",
+   "generation": "FD",
+   "years": "2007–2011",
+   "start": "2007-07",
+   "end": "2011-10",
+   "facelifts": [],
+   "phases": [
+    {
+     "name": "без рестайлинга",
+     "native": "i30 (FD)",
+     "from": "2007-07",
+     "to": "2011-10",
+     "source": "https://ko.wikipedia.org/wiki/현대_i30"
+    }
+   ],
+   "model_years": [
+    {
+     "year": 2010,
+     "from": "2009-07",
+     "changes": "2010년형: сетчатая решётка радиатора",
+     "source": "https://ko.wikipedia.org/wiki/현대_i30"
+    },
+    {
+     "year": 2011,
+     "from": "2010-05",
+     "changes": "2011년형: фары с чёрным ободком, 16\" диски titanium grey, Supervision; ESC в базе",
+     "source": "https://ko.wikipedia.org/wiki/현대_i30"
+    },
+    {
+     "year": 2011,
+     "from": "2010-09",
+     "changes": "боковые и шторные подушки в базе, навигация с развлечениями опцией",
+     "source": "https://ko.wikipedia.org/wiki/현대_i30"
+    }
+   ],
+   "bodies": [
+    "hatchback",
+    "wagon"
+   ],
+   "trims": [
+    "트렌디 / 디럭스 / 럭셔리 / 프리미어 (2010 월드컵 스페셜 에디션) / 프리미어 브라운 스페셜 (2010 브라운 스페셜) / 익스트림 (2010년 단종) / 탑 / 탑 VIP팩",
+    "럭셔리 / 프리미어 / 익스트림 (2010년 단종)",
+    "트렌디 / 디럭스 / 럭셔리 / 익스트림 (2010년 단종)",
+    "i30cw 트렌디 / 디럭스 / 럭셔리 / 프리미어",
+    "i30cw 럭셔리 / 프리미어 / 익스트림",
+    "i30cw 디럭스 / 럭셔리 / 프리미어 (디젤)"
+   ],
+   "special_versions": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1591,
+     "name": "1.6 Gamma MPi (G4FC)",
+     "ps": 124,
+     "kw": null,
+     "gearbox": "5MT / 4AT",
+     "drive": "FWD",
+     "market": "KR",
+     "from": "2007-07",
+     "to": "2011-10",
+     "phases": [
+      "без рестайлинга"
+     ],
+     "ps_note": "121 ps, позже 124 ps"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1975,
+     "name": "2.0 Beta II MPi (G4GC)",
+     "ps": 143,
+     "kw": null,
+     "gearbox": "5MT / 4AT (cw — 4AT)",
+     "drive": "FWD",
+     "market": "KR",
+     "from": "2007-12",
+     "to": "2011-10",
+     "phases": [
+      "без рестайлинга"
+     ]
+    },
+    {
+     "fuel": "diesel",
+     "cc": 1582,
+     "name": "1.6 U VGT / U II VGT (D4FB)",
+     "ps": 128,
+     "kw": null,
+     "gearbox": "5MT → 6MT (2011-03) / 4AT",
+     "drive": "FWD",
+     "market": "KR",
+     "from": "2007-07",
+     "to": "2011-10",
+     "phases": [
+      "без рестайлинга"
+     ],
+     "ps_note": "117 ps (U VGT), с 2011-03-16 128 ps (U II VGT, Euro 5)"
+    }
+   ],
+   "sources": [
+    "https://ko.wikipedia.org/wiki/현대_i30"
+   ],
+   "notes": "Новая строка: 1-е поколение i30 продавалось в Корее 2007-07-12…2011-10 (замена — GD). Универсал i30cw — в Корее с 2008-11-04 (только 1-е поколение). Дата начала дизеля в ko не названа (в таблице с самого начала) — взята дата запуска модели.",
+   "bodies_detail": [
+    {
+     "body": "hatchback",
+     "doors": 5,
+     "seats": [
+      5
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_i30"
+    },
+    {
+     "body": "wagon",
+     "doors": 5,
+     "seats": [
+      5
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_i30"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "트렌디 / 디럭스 / 럭셔리 / 프리미어 (2010 월드컵 스페셜 에디션) / 프리미어 브라운 스페셜 (2010 브라운 스페셜) / 익스트림 (2010년 단종) / 탑 / 탑 VIP팩",
+     "phase": null,
+     "from": "2007-07",
+     "to": "2011-10",
+     "engines": [
+      "1.6 Gamma MPi (G4FC)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_i30"
+    },
+    {
+     "name": "럭셔리 / 프리미어 / 익스트림 (2010년 단종)",
+     "phase": null,
+     "from": "2007-12",
+     "to": "2011-10",
+     "engines": [
+      "2.0 Beta II MPi (G4GC)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_i30"
+    },
+    {
+     "name": "트렌디 / 디럭스 / 럭셔리 / 익스트림 (2010년 단종)",
+     "phase": null,
+     "from": "2007-07",
+     "to": "2011-10",
+     "engines": [
+      "1.6 U VGT / U II VGT (D4FB)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_i30"
+    },
+    {
+     "name": "i30cw 트렌디 / 디럭스 / 럭셔리 / 프리미어",
+     "phase": null,
+     "from": "2008-11",
+     "to": "2011-10",
+     "engines": [
+      "1.6 Gamma MPi (G4FC)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_i30"
+    },
+    {
+     "name": "i30cw 럭셔리 / 프리미어 / 익스트림",
+     "phase": null,
+     "from": "2008-11",
+     "to": "2011-10",
+     "engines": [
+      "2.0 Beta II MPi (G4GC)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_i30"
+    },
+    {
+     "name": "i30cw 디럭스 / 럭셔리 / 프리미어 (디젤)",
+     "phase": null,
+     "from": "2008-11",
+     "to": "2011-10",
+     "engines": [
+      "1.6 U VGT / U II VGT (D4FB)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_i30"
+    }
+   ]
+  },
+  {
+   "brand": "Hyundai",
+   "model": "Verna",
+   "native_name": "베르나",
+   "generation": "MC",
+   "years": "2005–2010",
+   "start": "2005-09",
+   "end": "2010-11",
+   "facelifts": [
+    "2009"
+   ],
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "베르나 (MC)",
+     "from": "2005-09",
+     "to": "2009-06",
+     "source": "https://ko.wikipedia.org/wiki/현대_베르나"
+    },
+    {
+     "name": "рестайлинг",
+     "native": "베르나 트랜스폼",
+     "from": "2009-06",
+     "to": "2010-11",
+     "source": "https://ko.wikipedia.org/wiki/현대_베르나"
+    }
+   ],
+   "model_years": [],
+   "bodies": [
+    "sedan",
+    "hatchback"
+   ],
+   "trims": [],
+   "special_versions": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1399,
+     "name": "1.4 Alpha (G4EE)",
+     "ps": 95,
+     "kw": null,
+     "gearbox": "5MT / 4AT",
+     "drive": "FWD",
+     "market": "KR",
+     "from": "2005-09",
+     "to": "2010-11",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1599,
+     "name": "1.6 Alpha II (G4ED)",
+     "ps": 112,
+     "kw": null,
+     "gearbox": "5MT / 4AT",
+     "drive": "FWD",
+     "market": "KR",
+     "from": "2005-09",
+     "to": "2010-11",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
+    },
+    {
+     "fuel": "diesel",
+     "cc": 1493,
+     "name": "1.5 D VGT (D4FA)",
+     "ps": 112,
+     "kw": null,
+     "gearbox": "5MT / 4AT",
+     "drive": "FWD",
+     "market": "KR",
+     "from": "2005-09",
+     "to": "2010-11",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
+    }
+   ],
+   "sources": [
+    "https://ko.wikipedia.org/wiki/현대_베르나"
+   ],
+   "notes": "Новая строка: корейское имя Accent MC (в ko — отдельная статья 현대 베르나). Седан 2005-09-14, 3-дверный хэтчбек «베르나 스포티» 2006-04-07; рестайлинг 베르나 트랜스폼 (только седан) 2009-06-04; седан и 스포티 сняты 2010-11 (замена — Accent RB). Даты моторов в ko не разделены — взяты даты модели. Гибрид (мягкий, CVT) поставлялся только госучреждениям, в продажу не шёл — не внесён. Комплектаций в ko нет.",
+   "bodies_detail": [
+    {
+     "body": "sedan",
+     "doors": 4,
+     "seats": [
+      5
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_베르나"
+    },
+    {
+     "body": "hatchback",
+     "doors": 3,
+     "seats": [
+      5
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_베르나"
+    }
+   ]
+  },
+  {
+   "brand": "Hyundai",
+   "model": "Click",
+   "native_name": "클릭",
+   "generation": "TB",
+   "years": "2002–2011",
+   "start": "2002-05",
+   "end": "2011-01",
+   "facelifts": [
+    "2005"
+   ],
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "클릭",
+     "from": "2002-05",
+     "to": "2005-07",
+     "source": "https://ko.wikipedia.org/wiki/현대_클릭"
+    },
+    {
+     "name": "рестайлинг",
+     "native": "뉴 클릭",
+     "from": "2005-07",
+     "to": "2011-01",
+     "source": "https://ko.wikipedia.org/wiki/현대_클릭"
+    }
+   ],
+   "model_years": [
+    {
+     "year": 2008,
+     "from": "2007-07",
+     "changes": "2008년형: комплектация 팬시 팩, расширено оснащение (электрозеркала, подушка пассажира, люк)",
+     "source": "https://ko.wikipedia.org/wiki/현대_클릭"
+    },
+    {
+     "year": 2009,
+     "from": "2008-06",
+     "changes": "2009년형: расширены опции безопасности, комплектация 플러스 팩",
+     "source": "https://ko.wikipedia.org/wiki/현대_클릭"
+    }
+   ],
+   "bodies": [
+    "hatchback"
+   ],
+   "trims": [
+    "팬시 팩",
+    "플러스 팩"
+   ],
+   "special_versions": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1399,
+     "name": "1.4 Alpha (G4EE)",
+     "ps": 95,
+     "kw": null,
+     "gearbox": "5MT / 4AT",
+     "drive": "FWD",
+     "market": "KR",
+     "from": "2005-07",
+     "to": "2011-01",
+     "phases": [
+      "рестайлинг"
+     ]
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1599,
+     "name": "1.6 Alpha II (G4ED)",
+     "ps": 106,
+     "kw": null,
+     "gearbox": "5MT / 4AT",
+     "drive": "FWD",
+     "market": "KR",
+     "from": "2005-07",
+     "to": "2011-01",
+     "phases": [
+      "рестайлинг"
+     ]
+    },
+    {
+     "fuel": "diesel",
+     "cc": 1493,
+     "name": "1.5 CRDi (D4FA)",
+     "ps": 112,
+     "kw": null,
+     "gearbox": "5MT",
+     "drive": "FWD",
+     "market": "KR",
+     "from": "2005-07",
+     "to": "2011-01",
+     "phases": [
+      "рестайлинг"
+     ]
+    }
+   ],
+   "sources": [
+    "https://ko.wikipedia.org/wiki/현대_클릭",
+    "https://en.wikipedia.org/wiki/Hyundai_Getz"
+   ],
+   "notes": "Новая строка: Hyundai Getz под корейским именем; в Корее только 5-дверный (3-дверный — экспорт). Выпуск 2002-05-22…2011-01, снят без преемника в Корее (за рубежом — i20). Дорестайлинговые 1.3 (G4EA) и 1.5 (G4EC) — до 2005, не внесены. Гибрид только для госучреждений, в продажу не шёл. Сверка ko/en: en (Hyundai_Getz) — «In mid-2011, the Click was replaced in the South Korean market by the Hyundai Accent WIT»; ko — снят 2011-01, Accent WIT вышел 2011-03-02. Взято ko.",
+   "bodies_detail": [
+    {
+     "body": "hatchback",
+     "doors": 5,
+     "seats": [
+      5
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_클릭"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "팬시 팩",
+     "phase": "рестайлинг",
+     "from": "2007-07",
+     "to": null,
+     "engines": [],
+     "source": "https://ko.wikipedia.org/wiki/현대_클릭"
+    },
+    {
+     "name": "플러스 팩",
+     "phase": "рестайлинг",
+     "from": "2008-06",
+     "to": null,
+     "engines": [],
+     "source": "https://ko.wikipedia.org/wiki/현대_클릭"
+    }
+   ]
+  },
+  {
+   "brand": "Hyundai",
+   "model": "Sonata",
+   "native_name": "쏘나타",
+   "generation": "NF",
+   "years": "2004–2014 (private sales to 2009)",
+   "start": "2004-09",
+   "end": "2014-03",
+   "facelifts": [
+    "2007"
+   ],
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "쏘나타 (NF)",
+     "from": "2004-09",
+     "to": "2007-11",
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    },
+    {
+     "name": "рестайлинг",
+     "native": "쏘나타 트랜스폼",
+     "from": "2007-11",
+     "to": "2014-03",
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    }
+   ],
+   "model_years": [
+    {
+     "year": 2007,
+     "from": "2006-08",
+     "changes": "2007년형: решётка в две полосы, серебристые ободки фар",
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    },
+    {
+     "year": 2009,
+     "from": "2008-10",
+     "changes": "2009년형: Bluetooth, USB/iPod, повторители в зеркалах, кнопка запуска",
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    }
+   ],
+   "bodies": [
+    "sedan"
+   ],
+   "trims": [
+    "N20 디럭스 / 럭셔리 / 트랜스폼 / 스마트 블랙 팩 / 엘레강스 스페셜 / 프리미어 블랙",
+    "F24 엘레강스 스페셜 / F24S 프리미어 블랙",
+    "N20 럭셔리 / 트랜스폼 / 엘레강스 스페셜 (디젤)",
+    "N20 디럭스 / 럭셔리 (LPG 장애인용)",
+    "N20 일반형 / 고급형 / 디럭스 / 럭셔리 / 프리미어 (LPG 렌터카)",
+    "N20 GTX / GTX 개인형 팩 / VTX / LTX / STX (LPG 택시)"
+   ],
+   "special_versions": [
+    {
+     "kind": "disabled",
+     "name": "쏘나타 트랜스폼 LPG 장애인용",
+     "engine": "2.0 Theta LPI",
+     "from": "2007-11",
+     "to": "2014-03",
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    },
+    {
+     "kind": "rent",
+     "name": "쏘나타 트랜스폼 LPG 렌터카",
+     "engine": "2.0 Theta LPI",
+     "from": "2007-11",
+     "to": "2014-03",
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    },
+    {
+     "kind": "taxi",
+     "name": "쏘나타 트랜스폼 LPG 택시",
+     "engine": "2.0 Theta LPI",
+     "from": "2007-11",
+     "to": "2014-03",
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    }
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1998,
+     "name": "2.0 Theta II MPI (G4KD)",
+     "ps": 163,
+     "kw": null,
+     "gearbox": "5MT / 4AT",
+     "drive": "FWD",
+     "market": "KR",
+     "from": "2007-11",
+     "to": "2009-09",
+     "phases": [
+      "рестайлинг"
+     ]
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2359,
+     "name": "2.4 Theta II MPI (G4KE)",
+     "ps": 179,
+     "kw": null,
+     "gearbox": "5AT",
+     "drive": "FWD",
+     "market": "KR",
+     "from": "2007-11",
+     "to": "2009-09",
+     "phases": [
+      "рестайлинг"
+     ]
+    },
+    {
+     "fuel": "diesel",
+     "cc": 1991,
+     "name": "2.0 D VGT (D4EA)",
+     "ps": 151,
+     "kw": null,
+     "gearbox": "6MT / 4AT",
+     "drive": "FWD",
+     "market": "KR",
+     "from": "2006-01",
+     "to": "2009-09",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
+    },
+    {
+     "fuel": "lpg",
+     "cc": null,
+     "name": "2.0 Theta LPI",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "KR",
+     "from": "2004-09",
+     "to": "2014-03",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ],
+     "special": [
+      "disabled",
+      "rent",
+      "taxi"
+     ]
+    }
+   ],
+   "sources": [
+    "https://ko.wikipedia.org/wiki/현대_쏘나타"
+   ],
+   "notes": "Новая строка: частные (자가용) продажи NF закончились 2009-09, коммерческие LPG (такси, прокат, для людей с инвалидностью) — до 2014-03, к выходу LF (ko). Поэтому в справочнике важна фаза 쏘나타 트랜스폼 (2007-11-06…). Моторы — по таблице ko для 트랜스폼; дорестайлинговые 2.0 Theta (G4KA, 144 ps), 2.4 Theta (G4KC), V6 3.3 (G6DB, только до 2007-11) не внесены (до 2010). У LPG-версии нет столбца в таблице характеристик — объём и мощность не указаны.",
+   "bodies_detail": [
+    {
+     "body": "sedan",
+     "doors": 4,
+     "seats": [
+      5
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "N20 디럭스 / 럭셔리 / 트랜스폼 / 스마트 블랙 팩 / 엘레강스 스페셜 / 프리미어 블랙",
+     "phase": "рестайлинг",
+     "from": "2007-11",
+     "to": "2009-09",
+     "engines": [
+      "2.0 Theta II MPI (G4KD)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    },
+    {
+     "name": "F24 엘레강스 스페셜 / F24S 프리미어 블랙",
+     "phase": "рестайлинг",
+     "from": "2007-11",
+     "to": "2009-09",
+     "engines": [
+      "2.4 Theta II MPI (G4KE)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    },
+    {
+     "name": "N20 럭셔리 / 트랜스폼 / 엘레강스 스페셜 (디젤)",
+     "phase": "рестайлинг",
+     "from": "2007-11",
+     "to": "2009-09",
+     "engines": [
+      "2.0 D VGT (D4EA)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    },
+    {
+     "name": "N20 디럭스 / 럭셔리 (LPG 장애인용)",
+     "phase": "рестайлинг",
+     "from": "2007-11",
+     "to": "2014-03",
+     "engines": [
+      "2.0 Theta LPI"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    },
+    {
+     "name": "N20 일반형 / 고급형 / 디럭스 / 럭셔리 / 프리미어 (LPG 렌터카)",
+     "phase": "рестайлинг",
+     "from": "2007-11",
+     "to": "2014-03",
+     "engines": [
+      "2.0 Theta LPI"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
+    },
+    {
+     "name": "N20 GTX / GTX 개인형 팩 / VTX / LTX / STX (LPG 택시)",
+     "phase": "рестайлинг",
+     "from": "2007-11",
+     "to": "2014-03",
+     "engines": [
+      "2.0 Theta LPI"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/현대_쏘나타"
     }
    ]
   }
