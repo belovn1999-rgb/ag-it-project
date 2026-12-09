@@ -584,6 +584,40 @@ def seoul_for(seoul, gen, engine):
     return found
 
 
+JEJU_FUEL = {"휘발유": "petrol", "휘발유(무연)": "petrol", "휘발유(유연)": "petrol", "경유": "diesel", "엘피지": "lpg",
+             "하이브리드(휘발유+전기)": "hev", "하이브리드(경유+전기)": "hev", "하이브리드(LPG+전기)": "hev", "전기": "ev"}
+
+
+def load_jeju():
+    """Cars registered in Jeju by name, fuel, displacement (tools/kr_jeju_import.py): {normalized name: rows}."""
+    path = os.path.join(ROOT, "data", "kr-jeju-registrations.json")
+    out = collections.defaultdict(list)
+    if os.path.exists(path):
+        for r in json.load(open(path, encoding="utf8"))["rows"]:
+            name = re.sub(r"\(.*?\)|\s+", "", r["name"]).replace("Ⅱ", "2").replace("Ⅲ", "3")
+            years = {int(y): n for y, n in r["years"].items()}
+            # The first model year with a real share of cars, not a typo («니로 1994»).
+            floor = max(2, r["cars"] // 100)
+            first = min((y for y, n in years.items() if n >= floor), default=None)
+            out[name].append({**r, "fam": JEJU_FUEL.get(r["fuel"], ""), "first": first})
+    return out
+
+
+def jeju_for(jeju, gen, engine):
+    """Jeju rows of the model (Korean name), the engine's fuel and its displacement (± 15 cm³)."""
+    cc = engine.get("cc")
+    if not cc or fuel_family(engine.get("fuel")) == "ev":
+        return []
+    fam = fuel_family(engine.get("fuel"))
+    fam = "hev" if fam == "phev" else fam
+    keys = {k.replace("Ⅲ", "3") for k in label_keys(gen.get("native_name"))} | set(LABEL_ALIAS.get((gen["brand"], gen["model"]), set()))
+    found = []
+    for name, rows in jeju.items():
+        if any(name == k or (name.startswith(k) and not re.match(r"[가-힣]", name[len(k):len(k) + 1] or "x")) for k in keys if k):
+            found += [r for r in rows if r["fam"] == fam and abs(r["cc"] - cc) <= 15]
+    return found
+
+
 def phases_text(gen):
     out = []
     for ph in gen.get("phases") or []:
@@ -729,6 +763,7 @@ def main():
     label = load_label(wiki)
     b61g = load_b61_gens()
     seoul = load_seoul()
+    jeju = load_jeju()
     specs_pages = load_specs_pages()
     label_disputes = []
     official = {}
@@ -797,6 +832,11 @@ def main():
                 status["мотор"] = add_voice(status["мотор"], "ultimatespecs")
                 if ps and any(abs(v["ps"] - ps) <= 0.03 * ps for v in spec):
                     status["мощность"] = add_voice(status["мощность"] or "одна база: Википедия", "ultimatespecs")
+            g_span = span(gen.get("years"))
+            if g_span and any(r["first"] and r["first"] <= g_span[1] + 1 and r["my_to"] >= g_span[0] - 1
+                              for r in jeju_for(jeju, gen, engine)):
+                # The same model name, fuel and displacement registered in Jeju in the generation's years.
+                status["мотор"] = add_voice(status["мотор"], "регистры Чеджу")
             mine = [r for r in label.get((gen["brand"], gen["model"], gen.get("generation", "")), []) if label_same(r, engine)]
             if mine:
                 src = "реестр Кореи"
@@ -858,6 +898,9 @@ def main():
                     firsts.setdefault(r["src"], set()).add(r["years"][0])
                 # Seoul registrations start in 2016-01 and end in 2021-12: only a first month after the start (and a
                 # last before the end) says when this fuel of the model came (left).
+                for r in jeju_for(jeju, gen, engine):
+                    if r["first"] and r["first"] > 1995:
+                        firsts.setdefault("регистры Чеджу", set()).add(r["first"])
                 for r in seoul_for(seoul, gen, engine):
                     if r["first"] > "2016-02":
                         firsts.setdefault("регистрации Сеула", set()).add(int(r["first"][:4]))
