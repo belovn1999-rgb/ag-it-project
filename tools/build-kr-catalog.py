@@ -193,7 +193,13 @@ EU_NAMES = {("Hyundai", "Avante"): ["Elantra"], ("Hyundai", "Grand Starex"): ["H
             ("Hyundai", "Verna"): ["Accent"], ("Hyundai", "Click"): ["Getz"], ("Chevrolet Korea", "Gentra"): ["Aveo"],
             ("Chevrolet Korea", "Tosca"): ["Epica"], ("Chevrolet Korea", "Winstorm"): ["Captiva"],
             ("Chevrolet Korea", "Winstorm MAXX"): ["Captiva"], ("Chevrolet Korea", "Matiz"): ["Matiz", "Spark"],
-            ("KG Mobility", "Super Rexton"): ["Rexton"], ("KG Mobility", "Actyon Sports"): ["Actyon Sports", "Actyon"],
+            ("KG Mobility", "Super Rexton"): ["Rexton"],
+            # 09.12, ultimatespecs wave 2: Maxcruz = Grand Santa Fe, Grandeur = XG / Grandeur IV (Azera), Gentra = Kalos,
+            # Korando Sports = Actyon Sports II, Rexton Sports = Musso (export), Tivoli Air = Tivoli XLV.
+            ("Hyundai", "Maxcruz"): ["Grand Santa Fe"], ("Hyundai", "Grandeur"): ["Grandeur", "XG"],
+            ("Hyundai", "Veracruz"): ["Veracruz", "ix55"], ("Chevrolet Korea", "Gentra"): ["Aveo", "Kalos"],
+            ("KG Mobility", "Korando Sports"): ["Actyon Sports"], ("KG Mobility", "Rexton Sports / Rexton Sports Khan"): ["Musso Sports", "Musso"],
+            ("KG Mobility", "Tivoli Air"): ["XLV", "Tivoli XLV"], ("KG Mobility", "Actyon Sports"): ["Actyon Sports", "Actyon"],
             ("Renault Korea", "SM3"): ["Fluence"], ("Renault Korea", "SM5"): ["Latitude"], ("Renault Korea", "Zoe"): ["ZOE"]}
 EU_BRAND = {"KG Mobility": ["KGM", "Ssangyong"], "Renault Korea": ["Renault"], "Chevrolet Korea": ["Chevrolet"]}
 EU_FUEL = {"petrol": {"p", "e85"}, "diesel": {"d"}, "hev": {"p_h", "d_h"}, "phev": {"phev", "dphev"}, "ev": {"ev"}, "lpg": {"lpg"}}
@@ -391,6 +397,7 @@ def specs_for(pages, brand, model, years, engine, siblings=()):
         return []
     names = {n.lower() for n in [model] + US_NAMES.get((brand, model), []) + EU_NAMES.get((brand, model), [])}
     names |= {p.strip().lower() for n in list(names) for p in n.split("/")}
+    names = {re.sub(r"[-_]+", " ", n) for n in names}  # page names are written with spaces: «H-1» -> «h 1»
     found = []
     for make in US_BRANDS.get(brand, [brand]):
         for page in pages.get(make, []):
