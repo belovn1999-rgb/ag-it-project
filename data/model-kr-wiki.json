@@ -1,5 +1,5 @@
 {
- "source": "Wikipedia; second pass (phases, engine years, bodies, seats, trims) 2026-12-09",
+ "source": "Wikipedia; second pass (phases, engine years, bodies, seats, trims) 2026-12-09; second pass (phases, engine years, bodies, seats, trims) 2026-12-09",
  "rows": [
   {
    "brand": "Hyundai",
@@ -6827,7 +6827,12 @@
      "kw": null,
      "gearbox": "8AT",
      "drive": "RWD/AWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2016-07",
+     "to": "2020-03",
+     "phases": [
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -6837,7 +6842,12 @@
      "kw": null,
      "gearbox": "8AT",
      "drive": "RWD/AWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2016-07",
+     "to": "2020-03",
+     "phases": [
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "diesel",
@@ -6847,7 +6857,12 @@
      "kw": null,
      "gearbox": "8AT",
      "drive": "RWD/AWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2017",
+     "to": "2020-03",
+     "phases": [
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -6857,7 +6872,12 @@
      "kw": null,
      "gearbox": "8AT",
      "drive": "RWD/AWD",
-     "market": "global"
+     "market": "global",
+     "from": "2016-10",
+     "to": "2020-03",
+     "phases": [
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -6885,7 +6905,99 @@
     "https://en.wikipedia.org/wiki/Genesis_G80",
     "https://en.wikipedia.org/wiki/Hyundai_Genesis"
    ],
-   "notes": "Korean sale 7 Jul 2016–Mar 2020 (facelifted Hyundai Genesis DH). Korean lineup: 3.3 GDI (Luxury, Premium Luxury, Prestige), 3.8 GDI (+Finest), 2.2 VGT diesel (Luxury, Premium Luxury); Korean spec: each RWD or 4WD (H-Trac), 8AT. G80 Sport (3.3 GDI turbo) Oct 2016–Mar 2020 (ko); its 370 PS value from English global table. English table also lists 2.0T and 5.0 V8 (other markets / not in Korean lineup)."
+   "notes": "Korean sale 7 Jul 2016–Mar 2020 (facelifted Hyundai Genesis DH). Korean lineup: 3.3 GDI (Luxury, Premium Luxury, Prestige), 3.8 GDI (+Finest), 2.2 VGT diesel (Luxury, Premium Luxury); Korean spec: each RWD or 4WD (H-Trac), 8AT. G80 Sport (3.3 GDI turbo) Oct 2016–Mar 2020 (ko); its 370 PS value from English global table. English table also lists 2.0T and 5.0 V8 (other markets / not in Korean lineup). | Korean sale 7 Jul 2016–Mar 2020 (facelifted Hyundai Genesis DH). Korean lineup: 3.3 GDI (Luxury, Premium Luxury, Prestige), 3.8 GDI (+Finest), 2.2 VGT diesel (Luxury, Premium Luxury); Korean spec: each RWD or 4WD (H-Trac), 8AT. G80 Sport (3.3 GDI turbo) Oct 2016–Mar 2020 (ko); its 370 PS value from English global table. English table also lists 2.0T and 5.0 V8 (other markets / not in Korean lineup). | Фаза: G80 DH — это рестайлинг Hyundai Genesis DH (2013–2016, у Hyundai), поэтому единственная фаза под маркой Genesis названа «рестайлинг». Привод: ko-таблица — каждый мотор RWD или 4WD (H트랙), 5 мест. en: продажи в Корее с июля 2016, производство с марта 2016.",
+   "start": "2016-07",
+   "end": "2020-03",
+   "phases": [
+    {
+     "name": "рестайлинг",
+     "native": "G80 (현대 제네시스 DH 페이스 리프트)",
+     "from": "2016-07",
+     "to": "2020-03",
+     "source": "https://ko.wikipedia.org/wiki/제네시스_G80"
+    }
+   ],
+   "model_years": [
+    {
+     "year": 2018,
+     "from": "2017-10",
+     "changes": "добавлен пакет Sport Design Selection, улучшено оснащение",
+     "source": "https://ko.wikipedia.org/wiki/제네시스_G80"
+    },
+    {
+     "year": 2019,
+     "from": "2018-08",
+     "changes": "Genesis Active Safety Control (HDA, LKA, BCA и др.) стандартом, голосовое управление Kakao i, Smart Posture Control",
+     "source": "https://ko.wikipedia.org/wiki/제네시스_G80"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "sedan",
+     "doors": 4,
+     "seats": [
+      5
+     ],
+     "source": "https://ko.wikipedia.org/wiki/제네시스_G80"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "럭셔리",
+     "phase": "рестайлинг",
+     "from": "2016-07",
+     "to": "2020-03",
+     "engines": [
+      "Lambda II 3.3 GDi (G6DH)",
+      "Lambda II 3.8 GDi (G6DJ)",
+      "R 2.2 e-VGT (D4HC)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/제네시스_G80"
+    },
+    {
+     "name": "프리미엄 럭셔리",
+     "phase": "рестайлинг",
+     "from": "2016-07",
+     "to": "2020-03",
+     "engines": [
+      "Lambda II 3.3 GDi (G6DH)",
+      "Lambda II 3.8 GDi (G6DJ)",
+      "R 2.2 e-VGT (D4HC)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/제네시스_G80"
+    },
+    {
+     "name": "프레스티지",
+     "phase": "рестайлинг",
+     "from": "2016-07",
+     "to": "2020-03",
+     "engines": [
+      "Lambda II 3.3 GDi (G6DH)",
+      "Lambda II 3.8 GDi (G6DJ)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/제네시스_G80"
+    },
+    {
+     "name": "파이니스트",
+     "phase": "рестайлинг",
+     "from": "2016-07",
+     "to": "2020-03",
+     "engines": [
+      "Lambda II 3.8 GDi (G6DJ)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/제네시스_G80"
+    },
+    {
+     "name": "스포츠 (G80 스포츠)",
+     "phase": "рестайлинг",
+     "from": "2016-10",
+     "to": "2020-03",
+     "engines": [
+      "Lambda II 3.3 T-GDi (G6DP), G80 Sport"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/제네시스_G80"
+    }
+   ]
   },
   {
    "brand": "Genesis",
@@ -6909,7 +7021,12 @@
      "kw": null,
      "gearbox": "8AT",
      "drive": "RWD/AWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2020-03",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -6919,7 +7036,12 @@
      "kw": null,
      "gearbox": "8AT",
      "drive": "RWD/AWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2020-03",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "diesel",
@@ -6929,7 +7051,12 @@
      "kw": null,
      "gearbox": "8AT",
      "drive": "RWD/AWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2020-03",
+     "to": "2021",
+     "phases": [
+      "до рестайлинга"
+     ]
     },
     {
      "fuel": "electric",
@@ -6939,7 +7066,13 @@
      "kw": 272,
      "gearbox": "1-speed reduction",
      "drive": "AWD",
-     "market": "global"
+     "market": "global",
+     "from": "2021-07",
+     "to": "2024-09",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "electric",
@@ -6949,14 +7082,94 @@
      "kw": 272,
      "gearbox": "1-speed reduction",
      "drive": "AWD",
-     "market": "global"
+     "market": "global",
+     "from": "2024-09",
+     "phases": [
+      "рестайлинг"
+     ]
     }
    ],
    "sources": [
     "https://ko.wikipedia.org/wiki/제네시스_G80",
-    "https://en.wikipedia.org/wiki/Genesis_G80"
+    "https://en.wikipedia.org/wiki/Genesis_G80",
+    "https://ko.wikipedia.org/wiki/제네시스_G80_(전동화_모델)"
    ],
-   "notes": "Korean launch 30 Mar 2020; facelift Jan 2024 (ko; en: revealed 14 Dec 2023). Diesel 2.2 discontinued 2nd half 2021 (ko). Korean spec tables: 2WD/AWD for all three ICE engines; gearbox from English article (8AT). Electrified G80 (BEV) from Apr 2021, South Korea range 427 km (87.2 kWh) / 475 km (94.5 kWh). G80 Sport Aug 2021–Jan 2024; G80 Black from Jan 2025. English infobox also names a Smartstream G2.5 Hybrid without data — not added."
+   "notes": "Korean launch 30 Mar 2020; facelift Jan 2024 (ko; en: revealed 14 Dec 2023). Diesel 2.2 discontinued 2nd half 2021 (ko). Korean spec tables: 2WD/AWD for all three ICE engines; gearbox from English article (8AT). Electrified G80 (BEV) from Apr 2021, South Korea range 427 km (87.2 kWh) / 475 km (94.5 kWh). G80 Sport Aug 2021–Jan 2024; G80 Black from Jan 2025. English infobox also names a Smartstream G2.5 Hybrid without data — not added. | Korean launch 30 Mar 2020; facelift Jan 2024 (ko; en: revealed 14 Dec 2023). Diesel 2.2 discontinued 2nd half 2021 (ko). Korean spec tables: 2WD/AWD for all three ICE engines; gearbox from English article (8AT). Electrified G80 (BEV) from Apr 2021, South Korea range 427 km (87.2 kWh) / 475 km (94.5 kWh). G80 Sport Aug 2021–Jan 2024; G80 Black from Jan 2025. English infobox also names a Smartstream G2.5 Hybrid without data — not added. | Рестайлинг: ko-заголовок «2024년 1월 ~», в тексте — показ 13.12.2023, продажи с 26.12.2023 (взято 2023-12); en: показ 14.12.2023. В таблице рестайлинга ko только 2.5T и 3.5T. Привод 2WD/AWD у всех ДВС. Расхождение: en пишет батарею рестайлинга 95.4 kWh, ko — 94.5 kWh. Число мест для RG3 ни ko, ни en не называют — поле пустое.",
+   "start": "2020-03",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "디 올 뉴 G80",
+     "from": "2020-03",
+     "to": "2023-12",
+     "source": "https://ko.wikipedia.org/wiki/제네시스_G80"
+    },
+    {
+     "name": "рестайлинг",
+     "native": "G80 부분변경 모델",
+     "from": "2023-12",
+     "to": null,
+     "source": "https://ko.wikipedia.org/wiki/제네시스_G80"
+    }
+   ],
+   "model_years": [
+    {
+     "year": 2025,
+     "from": "2025-01",
+     "changes": "проекционный дисплей стандартом, новый цвет салона, подсветка у зеркал при удалённом запуске",
+     "source": "https://ko.wikipedia.org/wiki/제네시스_G80"
+    },
+    {
+     "year": 2026,
+     "from": "2026-01",
+     "changes": "эргономичное сиденье водителя стандартом, пакеты объединены, новые цвета и 19-дюймовые диски, сзади только надпись Genesis",
+     "source": "https://ko.wikipedia.org/wiki/제네시스_G80"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "sedan",
+     "doors": 4,
+     "seats": [],
+     "source": "https://ko.wikipedia.org/wiki/제네시스_G80"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "G80 스포츠",
+     "phase": "до рестайлинга",
+     "from": "2021-08",
+     "to": "2024-01",
+     "engines": [
+      "Smartstream G2.5 T-GDi",
+      "Smartstream G3.5 T-GDi",
+      "Smartstream D2.2 e-VGT (2020–2021)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/제네시스_G80"
+    },
+    {
+     "name": "스포츠 패키지",
+     "phase": "рестайлинг",
+     "from": "2023-12",
+     "to": null,
+     "engines": [
+      "Smartstream G2.5 T-GDi",
+      "Smartstream G3.5 T-GDi"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/제네시스_G80"
+    },
+    {
+     "name": "G80 블랙",
+     "phase": "рестайлинг",
+     "from": "2025-01",
+     "to": null,
+     "engines": [
+      "Smartstream G2.5 T-GDi",
+      "Smartstream G3.5 T-GDi"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/제네시스_G80"
+    }
+   ]
   },
   {
    "brand": "Genesis",
@@ -6985,7 +7198,13 @@
      "kw": null,
      "gearbox": "8AT",
      "drive": "RWD/AWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2015-12",
+     "to": "2022-01",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -6995,7 +7214,13 @@
      "kw": null,
      "gearbox": "8AT",
      "drive": "RWD/AWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2015-12",
+     "to": "2022-01",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -7005,14 +7230,167 @@
      "kw": null,
      "gearbox": "8AT",
      "drive": "AWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2015-12",
+     "to": "2022-01",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     }
    ],
    "sources": [
     "https://ko.wikipedia.org/wiki/제네시스_G90",
     "https://en.wikipedia.org/wiki/Genesis_G90"
    ],
-   "notes": "Sold in Korea as Genesis EQ900 Dec 2015–Nov 2018, then renamed G90 at the facelift (27 Nov 2018); production stopped Nov 2021 before the new generation. Korean spec: 3.3T 370 PS and 5.0 425 PS on premium fuel; 5.0 only with 4WD (H-Trac) in Korean tables; 8AT. Trims: 3.3T/3.8 Luxury, Premium Luxury, Prestige; 5.0 and long-wheelbase EQ900L/G90L Prestige."
+   "notes": "Sold in Korea as Genesis EQ900 Dec 2015–Nov 2018, then renamed G90 at the facelift (27 Nov 2018); production stopped Nov 2021 before the new generation. Korean spec: 3.3T 370 PS and 5.0 425 PS on premium fuel; 5.0 only with 4WD (H-Trac) in Korean tables; 8AT. Trims: 3.3T/3.8 Luxury, Premium Luxury, Prestige; 5.0 and long-wheelbase EQ900L/G90L Prestige. | Sold in Korea as Genesis EQ900 Dec 2015–Nov 2018, then renamed G90 at the facelift (27 Nov 2018); production stopped Nov 2021 before the new generation. Korean spec: 3.3T 370 PS and 5.0 425 PS on premium fuel; 5.0 only with 4WD (H-Trac) in Korean tables; 8AT. Trims: 3.3T/3.8 Luxury, Premium Luxury, Prestige; 5.0 and long-wheelbase EQ900L/G90L Prestige. | Места: 5, с сиденьем First Class VIP — 4 (ko-таблица). Расхождение: en во введении — «EQ900 в Корее 2015–2019», в разделе и в ko — переименование при рестайлинге 27.11.2018. ko: производство остановлено в 11.2021, заголовок рестайлинга «~2022년 1월».",
+   "start": "2015-12",
+   "end": "2022-01",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "EQ900",
+     "from": "2015-12",
+     "to": "2018-11",
+     "source": "https://ko.wikipedia.org/wiki/제네시스_G90"
+    },
+    {
+     "name": "рестайлинг",
+     "native": "G90 페이스리프트",
+     "from": "2018-11",
+     "to": "2022-01",
+     "source": "https://ko.wikipedia.org/wiki/제네시스_G90"
+    }
+   ],
+   "model_years": [
+    {
+     "year": 2017,
+     "from": "2017-04",
+     "changes": "во всех комплектациях — электрошторка заднего стекла, электропривод багажника, улучшенный фильтр, Safety Unlock",
+     "source": "https://ko.wikipedia.org/wiki/제네시스_G90"
+    }
+   ],
+   "special_versions": [
+    {
+     "kind": "limousine",
+     "name": "EQ900L / G90L",
+     "engine": "Tau 5.0 GDi (G8BE), incl. EQ900L/G90L limousine",
+     "from": "2016-03",
+     "to": "2022-01",
+     "source": "https://ko.wikipedia.org/wiki/제네시스_G90"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "sedan",
+     "doors": 4,
+     "seats": [
+      4,
+      5
+     ],
+     "source": "https://ko.wikipedia.org/wiki/제네시스_G90"
+    },
+    {
+     "body": "sedan",
+     "doors": 4,
+     "seats": [
+      4,
+      5
+     ],
+     "note": "EQ900L / G90L — удлинённый на 290 мм лимузин, с 09.03.2016, только 5.0 4WD",
+     "source": "https://ko.wikipedia.org/wiki/제네시스_G90"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "럭셔리",
+     "phase": "до рестайлинга",
+     "from": "2015-12",
+     "to": "2018-11",
+     "engines": [
+      "Lambda II 3.3 T-GDi (G6DP)",
+      "Lambda II 3.8 GDi (G6DN)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/제네시스_G90"
+    },
+    {
+     "name": "프리미엄 럭셔리",
+     "phase": "до рестайлинга",
+     "from": "2015-12",
+     "to": "2018-11",
+     "engines": [
+      "Lambda II 3.3 T-GDi (G6DP)",
+      "Lambda II 3.8 GDi (G6DN)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/제네시스_G90"
+    },
+    {
+     "name": "프레스티지",
+     "phase": "до рестайлинга",
+     "from": "2015-12",
+     "to": "2018-11",
+     "engines": [
+      "Lambda II 3.3 T-GDi (G6DP)",
+      "Lambda II 3.8 GDi (G6DN)",
+      "Tau 5.0 GDi (G8BE), incl. EQ900L/G90L limousine"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/제네시스_G90"
+    },
+    {
+     "name": "EQ900L 프레스티지",
+     "phase": "до рестайлинга",
+     "from": "2016-03",
+     "to": "2018-11",
+     "engines": [
+      "Tau 5.0 GDi (G8BE), incl. EQ900L/G90L limousine"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/제네시스_G90"
+    },
+    {
+     "name": "럭셔리",
+     "phase": "рестайлинг",
+     "from": "2018-11",
+     "to": "2022-01",
+     "engines": [
+      "Lambda II 3.3 T-GDi (G6DP)",
+      "Lambda II 3.8 GDi (G6DN)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/제네시스_G90"
+    },
+    {
+     "name": "프리미엄 럭셔리",
+     "phase": "рестайлинг",
+     "from": "2018-11",
+     "to": "2022-01",
+     "engines": [
+      "Lambda II 3.3 T-GDi (G6DP)",
+      "Lambda II 3.8 GDi (G6DN)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/제네시스_G90"
+    },
+    {
+     "name": "프레스티지",
+     "phase": "рестайлинг",
+     "from": "2018-11",
+     "to": "2022-01",
+     "engines": [
+      "Lambda II 3.3 T-GDi (G6DP)",
+      "Lambda II 3.8 GDi (G6DN)",
+      "Tau 5.0 GDi (G8BE), incl. EQ900L/G90L limousine"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/제네시스_G90"
+    },
+    {
+     "name": "G90L 프레스티지",
+     "phase": "рестайлинг",
+     "from": "2018-11",
+     "to": "2022-01",
+     "engines": [
+      "Tau 5.0 GDi (G8BE), incl. EQ900L/G90L limousine"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/제네시스_G90"
+    }
+   ]
   },
   {
    "brand": "Genesis",
@@ -7035,7 +7413,12 @@
      "kw": null,
      "gearbox": "8AT",
      "drive": "RWD/AWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2022-01",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -7045,14 +7428,95 @@
      "kw": null,
      "gearbox": "8AT",
      "drive": "RWD/AWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2022-01",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     }
    ],
    "sources": [
     "https://ko.wikipedia.org/wiki/제네시스_G90",
     "https://en.wikipedia.org/wiki/Genesis_G90"
    ],
-   "notes": "Korean sale from 13 Jan 2022 (exterior shown 30 Nov 2021). Standard and long-wheelbase models; 48V mild hybrid + electric supercharger (415 PS) on the long-wheelbase model per ko text; Korean spec table lists RWD/AWD for both. G90 Black (Mar 2024) and LWB Black (Mar 2025) only 3.5T 48V e-S/C AWD. Gearbox from English article."
+   "notes": "Korean sale from 13 Jan 2022 (exterior shown 30 Nov 2021). Standard and long-wheelbase models; 48V mild hybrid + electric supercharger (415 PS) on the long-wheelbase model per ko text; Korean spec table lists RWD/AWD for both. G90 Black (Mar 2024) and LWB Black (Mar 2025) only 3.5T 48V e-S/C AWD. Gearbox from English article. | Korean sale from 13 Jan 2022 (exterior shown 30 Nov 2021). Standard and long-wheelbase models; 48V mild hybrid + electric supercharger (415 PS) on the long-wheelbase model per ko text; Korean spec table lists RWD/AWD for both. G90 Black (Mar 2024) and LWB Black (Mar 2025) only 3.5T 48V e-S/C AWD. Gearbox from English article. | ko: показ 30.11.2021, заказы с 14.12.2021, продажи с 13.01.2022; en: производство с 12.2021. Блэк-версии — только 3.5T 48V e-S/C AWD.",
+   "start": "2022-01",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "G90 (RS4)",
+     "from": "2022-01",
+     "to": "2023-03",
+     "source": "https://ko.wikipedia.org/wiki/제네시스_G90"
+    },
+    {
+     "name": "рестайлинг",
+     "native": "부분변경 (2023년 3월)",
+     "from": "2023-03",
+     "to": null,
+     "source": "https://ko.wikipedia.org/wiki/제네시스_G90",
+     "note": "ko одной фразой: «2023년 3월에는 부분변경을 거치면서» 415-сильный мотор стал доступен и для обычной базы; отдельного раздела нет, en рестайлинга не упоминает"
+    }
+   ],
+   "model_years": [
+    {
+     "year": 2024,
+     "from": "2024-03",
+     "changes": "2024 модельный год (20.03.2024); 21.03.2024 — версия G90 Black",
+     "source": "https://ko.wikipedia.org/wiki/제네시스_G90"
+    }
+   ],
+   "special_versions": [
+    {
+     "kind": "long wheelbase",
+     "name": "G90 롱 휠베이스",
+     "engine": "Smartstream G3.5 T-GDi 48V e-S/C (mild hybrid)",
+     "from": "2022-01",
+     "to": null,
+     "source": "https://ko.wikipedia.org/wiki/제네시스_G90"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "sedan",
+     "doors": 4,
+     "seats": [
+      5
+     ],
+     "note": "обычная база; ko-таблица расхода «5인승»",
+     "source": "https://ko.wikipedia.org/wiki/제네시스_G90"
+    },
+    {
+     "body": "sedan",
+     "doors": 4,
+     "seats": [],
+     "note": "длинная база (롱 휠베이스), 5 465 мм; число мест ko не называет",
+     "source": "https://ko.wikipedia.org/wiki/제네시스_G90"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "G90 블랙",
+     "phase": "рестайлинг",
+     "from": "2024-03",
+     "to": null,
+     "engines": [
+      "Smartstream G3.5 T-GDi 48V e-S/C (mild hybrid)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/제네시스_G90"
+    },
+    {
+     "name": "G90 롱 휠베이스 블랙",
+     "phase": "рестайлинг",
+     "from": "2025-03",
+     "to": null,
+     "engines": [
+      "Smartstream G3.5 T-GDi 48V e-S/C (mild hybrid)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/제네시스_G90"
+    }
+   ]
   },
   {
    "brand": "Genesis",
@@ -7086,7 +7550,13 @@
      "kw": null,
      "gearbox": "8AT",
      "drive": "RWD/AWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2017-09",
+     "to": "2023-05",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -7096,7 +7566,13 @@
      "kw": null,
      "gearbox": "8AT",
      "drive": "RWD/AWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2017-09",
+     "to": "2023-05",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -7106,7 +7582,11 @@
      "kw": null,
      "gearbox": "8AT",
      "drive": null,
-     "market": "KR"
+     "market": "KR",
+     "from": "2023-05",
+     "phases": [
+      "2-й рестайлинг"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -7116,7 +7596,13 @@
      "kw": null,
      "gearbox": "8AT",
      "drive": "RWD/AWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2017-09",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг",
+      "2-й рестайлинг"
+     ]
     },
     {
      "fuel": "diesel",
@@ -7126,14 +7612,185 @@
      "kw": null,
      "gearbox": "8AT",
      "drive": "RWD/AWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2017-09",
+     "to": "2021-10",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     }
    ],
    "sources": [
     "https://ko.wikipedia.org/wiki/제네시스_G70",
     "https://en.wikipedia.org/wiki/Genesis_G70"
    ],
-   "notes": "Korean sale Sept 2017–; facelift 'The New G70' Oct 2020; 19 May 2023 update replaced 2.0T 252 PS with 2.5T 304 PS (ko calls it 부분변경). G70 Shooting Brake (5-door wagon) in Korea from June 2022: no 3.3T, 2.0T only at launch, 2.5T from May 2023, 2WD/AWD. 2026 model year launched 12 Jan 2026 (2.5T, 3.3T; Shooting Brake 2.5T). Diesel 2017–2021. Trims from ko pre-facelift lineup (2.2 and 2.0: Advanced/Supreme/Elite, 2.0 +Sport package; 3.3T: Sport Advanced/Supreme/Elite/Prestige)."
+   "notes": "Korean sale Sept 2017–; facelift 'The New G70' Oct 2020; 19 May 2023 update replaced 2.0T 252 PS with 2.5T 304 PS (ko calls it 부분변경). G70 Shooting Brake (5-door wagon) in Korea from June 2022: no 3.3T, 2.0T only at launch, 2.5T from May 2023, 2WD/AWD. 2026 model year launched 12 Jan 2026 (2.5T, 3.3T; Shooting Brake 2.5T). Diesel 2017–2021. Trims from ko pre-facelift lineup (2.2 and 2.0: Advanced/Supreme/Elite, 2.0 +Sport package; 3.3T: Sport Advanced/Supreme/Elite/Prestige). | Korean sale Sept 2017–; facelift 'The New G70' Oct 2020; 19 May 2023 update replaced 2.0T 252 PS with 2.5T 304 PS (ko calls it 부분변경). G70 Shooting Brake (5-door wagon) in Korea from June 2022: no 3.3T, 2.0T only at launch, 2.5T from May 2023, 2WD/AWD. 2026 model year launched 12 Jan 2026 (2.5T, 3.3T; Shooting Brake 2.5T). Diesel 2017–2021. Trims from ko pre-facelift lineup (2.2 and 2.0: Advanced/Supreme/Elite, 2.0 +Sport package; 3.3T: Sport Advanced/Supreme/Elite/Prestige). | ko: продажи с 20.09.2017 (en: показ 15.09.2017), рестайлинг 20.10.2020 (en то же), универсал 27.06.2022 (en: продажи с 07.07.2022). Привод RWD/AWD; таблица рестайлинга ko пишет только «후륜구동». Комплектации после 2020 года ko по моторам не расписывает.",
+   "start": "2017-09",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "G70",
+     "from": "2017-09",
+     "to": "2020-10",
+     "source": "https://ko.wikipedia.org/wiki/제네시스_G70"
+    },
+    {
+     "name": "рестайлинг",
+     "native": "더 뉴 G70",
+     "from": "2020-10",
+     "to": "2023-05",
+     "source": "https://ko.wikipedia.org/wiki/제네시스_G70"
+    },
+    {
+     "name": "2-й рестайлинг",
+     "native": "부분변경 모델 (2023년 5월)",
+     "from": "2023-05",
+     "to": null,
+     "source": "https://ko.wikipedia.org/wiki/제네시스_G70",
+     "note": "ko: «2023년 5월 19일에 부분변경 모델을 출시» (2.0T заменён на 2.5T); en называет это обновлением (updated G70), не рестайлингом"
+    }
+   ],
+   "model_years": [
+    {
+     "year": 2026,
+     "from": "2026-01",
+     "changes": "проекционный дисплей, память сиденья, электрорулевая колонка стандартом; сзади только надпись GENESIS; новая версия G70 Graphite Edition (3.3T)",
+     "source": "https://ko.wikipedia.org/wiki/제네시스_G70"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "sedan",
+     "doors": 4,
+     "seats": [
+      5
+     ],
+     "source": "https://ko.wikipedia.org/wiki/제네시스_G70"
+    },
+    {
+     "body": "wagon",
+     "doors": 5,
+     "seats": [],
+     "note": "G70 슈팅 브레이크 в Корее с 27.06.2022; число мест ko не называет",
+     "source": "https://ko.wikipedia.org/wiki/제네시스_G70"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "어드밴스드",
+     "phase": "до рестайлинга",
+     "from": "2017-09",
+     "to": "2020-10",
+     "engines": [
+      "R 2.2 e-VGT (D4HC, 2017–2021)",
+      "Theta II 2.0 T-GDi (G4KL, 2017–2023)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/제네시스_G70"
+    },
+    {
+     "name": "슈프림",
+     "phase": "до рестайлинга",
+     "from": "2017-09",
+     "to": "2020-10",
+     "engines": [
+      "R 2.2 e-VGT (D4HC, 2017–2021)",
+      "Theta II 2.0 T-GDi (G4KL, 2017–2023)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/제네시스_G70"
+    },
+    {
+     "name": "엘리트",
+     "phase": "до рестайлинга",
+     "from": "2017-09",
+     "to": "2020-10",
+     "engines": [
+      "R 2.2 e-VGT (D4HC, 2017–2021)",
+      "Theta II 2.0 T-GDi (G4KL, 2017–2023)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/제네시스_G70"
+    },
+    {
+     "name": "스포츠 패키지",
+     "phase": "до рестайлинга",
+     "from": "2017-09",
+     "to": "2020-10",
+     "engines": [
+      "Theta II 2.0 T-GDi, sport package (2017–2023)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/제네시스_G70"
+    },
+    {
+     "name": "스포츠 어드밴스드",
+     "phase": "до рестайлинга",
+     "from": "2017-09",
+     "to": "2020-10",
+     "engines": [
+      "Lambda II 3.3 T-GDi (G6DP)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/제네시스_G70"
+    },
+    {
+     "name": "스포츠 슈프림",
+     "phase": "до рестайлинга",
+     "from": "2017-09",
+     "to": "2020-10",
+     "engines": [
+      "Lambda II 3.3 T-GDi (G6DP)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/제네시스_G70"
+    },
+    {
+     "name": "스포츠 엘리트",
+     "phase": "до рестайлинга",
+     "from": "2017-09",
+     "to": "2020-10",
+     "engines": [
+      "Lambda II 3.3 T-GDi (G6DP)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/제네시스_G70"
+    },
+    {
+     "name": "스포츠 프레스티지",
+     "phase": "до рестайлинга",
+     "from": "2017-09",
+     "to": "2020-10",
+     "engines": [
+      "Lambda II 3.3 T-GDi (G6DP)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/제네시스_G70"
+    },
+    {
+     "name": "슈팅 브레이크 프리미엄",
+     "phase": "рестайлинг",
+     "from": "2022-06",
+     "to": "2023-05",
+     "engines": [
+      "Theta II 2.0 T-GDi (G4KL, 2017–2023)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/제네시스_G70"
+    },
+    {
+     "name": "슈팅 브레이크 스포츠 패키지",
+     "phase": "рестайлинг",
+     "from": "2022-06",
+     "to": "2023-05",
+     "engines": [
+      "Theta II 2.0 T-GDi, sport package (2017–2023)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/제네시스_G70"
+    },
+    {
+     "name": "G70 그래파이트 에디션",
+     "phase": "2-й рестайлинг",
+     "from": "2026-01",
+     "to": null,
+     "engines": [
+      "Lambda II 3.3 T-GDi (G6DP)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/제네시스_G70"
+    }
+   ]
   },
   {
    "brand": "Genesis",
@@ -7163,7 +7820,12 @@
      "kw": 168,
      "gearbox": null,
      "drive": "RWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2021-09",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "electric",
@@ -7173,7 +7835,12 @@
      "kw": 234,
      "gearbox": null,
      "drive": "AWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2021-09",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "electric",
@@ -7183,7 +7850,12 @@
      "kw": 360,
      "gearbox": null,
      "drive": "AWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2021-09",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "electric",
@@ -7193,14 +7865,94 @@
      "kw": 448,
      "gearbox": null,
      "drive": "AWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2026-01",
+     "phases": [
+      "рестайлинг"
+     ]
     }
    ],
    "sources": [
     "https://ko.wikipedia.org/wiki/제네시스_GV60",
     "https://en.wikipedia.org/wiki/Genesis_GV60"
    ],
-   "notes": "Korean sale Sept 2021–; facelift launched 6 Mar 2025 with 84 kWh 4th-gen battery (481/437/382 km); 2027 GV60 from 19 Mar 2026. GV60 Magma launched in Korea 13 Jan 2026: 448 kW (609 PS), 740 Nm, 346 km. Korean tables give kW for motors (Performance 360 kW = boost). Gearbox not stated."
+   "notes": "Korean sale Sept 2021–; facelift launched 6 Mar 2025 with 84 kWh 4th-gen battery (481/437/382 km); 2027 GV60 from 19 Mar 2026. GV60 Magma launched in Korea 13 Jan 2026: 448 kW (609 PS), 740 Nm, 346 km. Korean tables give kW for motors (Performance 360 kW = boost). Gearbox not stated. | Korean sale Sept 2021–; facelift launched 6 Mar 2025 with 84 kWh 4th-gen battery (481/437/382 km); 2027 GV60 from 19 Mar 2026. GV60 Magma launched in Korea 13 Jan 2026: 448 kW (609 PS), 740 Nm, 346 km. Korean tables give kW for motors (Performance 360 kW = boost). Gearbox not stated. | ko: показ 19.08/30.09.2021, раздел «2021년 9월~»; рестайлинг показан 06.01.2025, продажи 06.03.2025 (en то же). Комплектации до рестайлинга ko отдельно не называет (названия по цене 2025 года).",
+   "start": "2021-09",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "GV60",
+     "from": "2021-09",
+     "to": "2025-03",
+     "source": "https://ko.wikipedia.org/wiki/제네시스_GV60"
+    },
+    {
+     "name": "рестайлинг",
+     "native": "GV60 부분변경 모델",
+     "from": "2025-03",
+     "to": null,
+     "source": "https://ko.wikipedia.org/wiki/제네시스_GV60"
+    }
+   ],
+   "model_years": [
+    {
+     "year": 2027,
+     "from": "2026-03",
+     "changes": "стандартом — помощь при ошибочном нажатии педали; цена прежняя",
+     "source": "https://ko.wikipedia.org/wiki/제네시스_GV60"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "suv",
+     "doors": 5,
+     "seats": [],
+     "source": "https://ko.wikipedia.org/wiki/제네시스_GV60",
+     "note": "число мест ko и en не называют"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "스탠다드 2WD",
+     "phase": "рестайлинг",
+     "from": "2025-03",
+     "to": null,
+     "engines": [
+      "Standard 2WD, 77.4 kWh (2021–2025) / 84 kWh (2025–)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/제네시스_GV60"
+    },
+    {
+     "name": "스탠다드 AWD",
+     "phase": "рестайлинг",
+     "from": "2025-03",
+     "to": null,
+     "engines": [
+      "Standard AWD, 77.4 kWh / 84 kWh"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/제네시스_GV60"
+    },
+    {
+     "name": "퍼포먼스 AWD",
+     "phase": "рестайлинг",
+     "from": "2025-03",
+     "to": null,
+     "engines": [
+      "Performance AWD (360 kW in Boost Mode; 320 kW per en table), 77.4 / 84 kWh"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/제네시스_GV60"
+    },
+    {
+     "name": "GV60 마그마",
+     "phase": "рестайлинг",
+     "from": "2026-01",
+     "to": null,
+     "engines": [
+      "GV60 Magma, 84 kWh (2026–)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/제네시스_GV60"
+    }
+   ]
   },
   {
    "brand": "Genesis",
@@ -7224,7 +7976,12 @@
      "kw": null,
      "gearbox": "8AT",
      "drive": "RWD/AWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2020-12",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "diesel",
@@ -7234,7 +7991,12 @@
      "kw": null,
      "gearbox": "8AT",
      "drive": "RWD/AWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2020-12",
+     "to": "2024-05",
+     "phases": [
+      "до рестайлинга"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -7244,7 +8006,12 @@
      "kw": null,
      "gearbox": "8AT",
      "drive": "AWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2020-12",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "electric",
@@ -7254,7 +8021,12 @@
      "kw": 320,
      "gearbox": "1-speed reduction",
      "drive": "AWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2022-03",
+     "to": "2025-01",
+     "phases": [
+      "до рестайлинга"
+     ]
     },
     {
      "fuel": "electric",
@@ -7264,14 +8036,89 @@
      "kw": 320,
      "gearbox": "1-speed reduction",
      "drive": "AWD",
-     "market": "global"
+     "market": "global",
+     "from": "2025-01",
+     "phases": [
+      "рестайлинг"
+     ]
     }
    ],
    "sources": [
     "https://ko.wikipedia.org/wiki/제네시스_GV70",
     "https://en.wikipedia.org/wiki/Genesis_GV70"
    ],
-   "notes": "Korean launch Dec 2020; ICE facelift on sale 8 May 2024; Electrified GV70 (revealed Nov 2021) facelift 16 Jan 2025 with 84 kWh (423 km). Korean table: 3.5T AWD only; 2.5T and 2.2D 2WD/AWD. 2026 GV70 (Oct 2025) and 2027 GV70 (Jul 2026) priced only 2.5T and 3.5T — diesel status after 2024 not stated. EV gearbox from English infobox. Electrified GV70 range 400 km (77.4 kWh, ko)."
+   "notes": "Korean launch Dec 2020; ICE facelift on sale 8 May 2024; Electrified GV70 (revealed Nov 2021) facelift 16 Jan 2025 with 84 kWh (423 km). Korean table: 3.5T AWD only; 2.5T and 2.2D 2WD/AWD. 2026 GV70 (Oct 2025) and 2027 GV70 (Jul 2026) priced only 2.5T and 3.5T — diesel status after 2024 not stated. EV gearbox from English infobox. Electrified GV70 range 400 km (77.4 kWh, ko). | Korean launch Dec 2020; ICE facelift on sale 8 May 2024; Electrified GV70 (revealed Nov 2021) facelift 16 Jan 2025 with 84 kWh (423 km). Korean table: 3.5T AWD only; 2.5T and 2.2D 2WD/AWD. 2026 GV70 (Oct 2025) and 2027 GV70 (Jul 2026) priced only 2.5T and 3.5T — diesel status after 2024 not stated. EV gearbox from English infobox. Electrified GV70 range 400 km (77.4 kWh, ko). | ko и en: показ рестайлинга 26.04.2024, продажи 08.05.2024. Дизель снят с рестайлингом (ko). GV70 Graphite Edition показан в Нью-Йорке 01.04.2026, в Корее — пакет с 01.07.2026.",
+   "start": "2020-12",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "GV70",
+     "from": "2020-12",
+     "to": "2024-05",
+     "source": "https://ko.wikipedia.org/wiki/제네시스_GV70"
+    },
+    {
+     "name": "рестайлинг",
+     "native": "GV70 부분변경 모델 / GV70 전동화 부분변경 모델",
+     "from": "2024-05",
+     "to": null,
+     "source": "https://ko.wikipedia.org/wiki/제네시스_GV70",
+     "note": "ДВС — с 08.05.2024; электро — с 16.01.2025"
+    }
+   ],
+   "model_years": [
+    {
+     "year": 2026,
+     "from": "2025-10",
+     "changes": "больше шумоизоляции, демпфер опоры мотора у 2.5T, e-LSD стал опцией, новые пакеты и цвет, сзади только надпись Genesis",
+     "source": "https://ko.wikipedia.org/wiki/제네시스_GV70"
+    },
+    {
+     "year": 2027,
+     "from": "2026-03",
+     "changes": "электро: эргономичное сиденье водителя стандартом, видеорегистратор до 120 ч, пакеты «파퓰러 패키지Ⅱ» и «프레스티지 패키지»",
+     "source": "https://ko.wikipedia.org/wiki/제네시스_GV70"
+    },
+    {
+     "year": 2027,
+     "from": "2026-07",
+     "changes": "ДВС: 19-дюймовые диски стандартом (18 убраны), новый цвет, «프레스티지 패키지», пакет Graphite",
+     "source": "https://ko.wikipedia.org/wiki/제네시스_GV70"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "suv",
+     "doors": 5,
+     "seats": [],
+     "source": "https://ko.wikipedia.org/wiki/제네시스_GV70",
+     "note": "число мест ko и en не называют"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "스포츠 패키지",
+     "phase": "рестайлинг",
+     "from": "2024-05",
+     "to": null,
+     "engines": [
+      "Theta/Smartstream 2.5 T-GDi",
+      "Lambda/Smartstream 3.5 T-GDi twin-turbo"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/제네시스_GV70"
+    },
+    {
+     "name": "그래파이트 패키지",
+     "phase": "рестайлинг",
+     "from": "2026-07",
+     "to": null,
+     "engines": [
+      "Theta/Smartstream 2.5 T-GDi",
+      "Lambda/Smartstream 3.5 T-GDi twin-turbo"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/제네시스_GV70"
+    }
+   ]
   },
   {
    "brand": "Genesis",
@@ -7296,7 +8143,12 @@
      "kw": null,
      "gearbox": "8AT",
      "drive": "RWD/AWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2020-03",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "diesel",
@@ -7306,7 +8158,12 @@
      "kw": null,
      "gearbox": "8AT",
      "drive": "RWD/AWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2020-01",
+     "to": "2023-10",
+     "phases": [
+      "до рестайлинга"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -7316,7 +8173,12 @@
      "kw": null,
      "gearbox": "8AT",
      "drive": "RWD/AWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2020-03",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -7326,7 +8188,11 @@
      "kw": null,
      "gearbox": "8AT",
      "drive": null,
-     "market": "KR"
+     "market": "KR",
+     "from": "2023-10",
+     "phases": [
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "hybrid",
@@ -7336,14 +8202,74 @@
      "kw": null,
      "gearbox": "7AT",
      "drive": null,
-     "market": "KR"
+     "market": "KR",
+     "from": "2026-10",
+     "phases": [
+      "рестайлинг"
+     ]
     }
    ],
    "sources": [
     "https://ko.wikipedia.org/wiki/제네시스_GV80",
     "https://en.wikipedia.org/wiki/Genesis_GV80"
    ],
-   "notes": "Korean launch 15 Jan 2020 (diesel first; 3.0D detuned to 273 PS in 2022, dropped at the facelift). Facelift and GV80 Coupe (JX1C) shown 27 Sep 2023, on sale 11 Oct 2023; coupe has 2.5T, 3.5T and 415 PS 3.5T e-S/C (shared with G90), no diesel, no hybrid. GV80 Hybrid launched 6 Oct 2026: Hyundai Group's first RWD-based parallel hybrid, P2 motor 59.1 kW, new 7-speed automatic, system 352 PS / 54.0 kgf·m; ko text mentions AWD (HTP); 2WD availability not explicit. 6-seat version added Aug 2021. GV80 Black from Oct 2024."
+   "notes": "Korean launch 15 Jan 2020 (diesel first; 3.0D detuned to 273 PS in 2022, dropped at the facelift). Facelift and GV80 Coupe (JX1C) shown 27 Sep 2023, on sale 11 Oct 2023; coupe has 2.5T, 3.5T and 415 PS 3.5T e-S/C (shared with G90), no diesel, no hybrid. GV80 Hybrid launched 6 Oct 2026: Hyundai Group's first RWD-based parallel hybrid, P2 motor 59.1 kW, new 7-speed automatic, system 352 PS / 54.0 kgf·m; ko text mentions AWD (HTP); 2WD availability not explicit. 6-seat version added Aug 2021. GV80 Black from Oct 2024. | Korean launch 15 Jan 2020 (diesel first; 3.0D detuned to 273 PS in 2022, dropped at the facelift). Facelift and GV80 Coupe (JX1C) shown 27 Sep 2023, on sale 11 Oct 2023; coupe has 2.5T, 3.5T and 415 PS 3.5T e-S/C (shared with G90), no diesel, no hybrid. GV80 Hybrid launched 6 Oct 2026: Hyundai Group's first RWD-based parallel hybrid, P2 motor 59.1 kW, new 7-speed automatic, system 352 PS / 54.0 kgf·m; ko text mentions AWD (HTP); 2WD availability not explicit. 6-seat version added Aug 2021. GV80 Black from Oct 2024. | ko-заголовки «~2023년 9월 / 2023년 9월~», но в тексте и en: показ 27.09.2023, продажи 11.10.2023 — взято 2023-10.",
+   "start": "2020-01",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "GV80",
+     "from": "2020-01",
+     "to": "2023-10",
+     "source": "https://ko.wikipedia.org/wiki/제네시스_GV80"
+    },
+    {
+     "name": "рестайлинг",
+     "native": "GV80 페이스리프트 / GV80 쿠페",
+     "from": "2023-10",
+     "to": null,
+     "source": "https://ko.wikipedia.org/wiki/제네시스_GV80"
+    }
+   ],
+   "model_years": [
+    {
+     "year": 2022,
+     "from": "2021-08",
+     "changes": "к 5- и 7-местным добавлен 6-местный (два кресла во 2-м ряду), монотормоза на 2.5T и 3.0D, новые цвета",
+     "source": "https://ko.wikipedia.org/wiki/제네시스_GV80"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "suv",
+     "doors": 5,
+     "seats": [
+      5,
+      6,
+      7
+     ],
+     "note": "6 мест — с 2021-08",
+     "source": "https://ko.wikipedia.org/wiki/제네시스_GV80"
+    },
+    {
+     "body": "suv",
+     "doors": 5,
+     "seats": [],
+     "note": "GV80 쿠페 (купе-SUV) с 2023-10; число мест ko не называет",
+     "source": "https://ko.wikipedia.org/wiki/제네시스_GV80"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "GV80 블랙 / GV80 쿠페 블랙",
+     "phase": "рестайлинг",
+     "from": "2024-10",
+     "to": null,
+     "engines": [],
+     "source": "https://ko.wikipedia.org/wiki/제네시스_GV80",
+     "note": "моторы для Black ko не называет"
+    }
+   ]
   },
   {
    "brand": "Genesis",
@@ -7370,14 +8296,87 @@
      "kw": 490,
      "gearbox": null,
      "drive": "AWD",
-     "market": "global"
+     "market": "global",
+     "from": "2026-11",
+     "phases": [
+      "до рестайлинга"
+     ]
     }
    ],
    "sources": [
     "https://ko.wikipedia.org/wiki/제네시스_GV90",
     "https://en.wikipedia.org/wiki/Genesis_GV90"
    ],
-   "notes": "Full-size BEV flagship SUV on eMP platform: world premiere 19 Aug 2026; Korean launch 10 Nov 2026 (production from 10 Nov 2026 at Ulsan Plant 6, Korean orders opened same time). ko: 123.5 kWh battery, ~500 km (7-seat, in-house measurement); GV90 Neolun = 4-seat coach-door version. Power data from English infobox (490 kW; text: 657 hp), no market column. Drive 'AWD' inferred from dual-motor layout in en."
+   "notes": "Full-size BEV flagship SUV on eMP platform: world premiere 19 Aug 2026; Korean launch 10 Nov 2026 (production from 10 Nov 2026 at Ulsan Plant 6, Korean orders opened same time). ko: 123.5 kWh battery, ~500 km (7-seat, in-house measurement); GV90 Neolun = 4-seat coach-door version. Power data from English infobox (490 kW; text: 657 hp), no market column. Drive 'AWD' inferred from dual-motor layout in en. | Full-size BEV flagship SUV on eMP platform: world premiere 19 Aug 2026; Korean launch 10 Nov 2026 (production from 10 Nov 2026 at Ulsan Plant 6, Korean orders opened same time). ko: 123.5 kWh battery, ~500 km (7-seat, in-house measurement); GV90 Neolun = 4-seat coach-door version. Power data from English infobox (490 kW; text: 657 hp), no market column. Drive 'AWD' inferred from dual-motor layout in en. | ko: выпуск в Корее 10.11.2026.",
+   "start": "2026-11",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "GV90 (JG1)",
+     "from": "2026-11",
+     "to": null,
+     "source": "https://ko.wikipedia.org/wiki/제네시스_GV90"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "suv",
+     "doors": 5,
+     "seats": [
+      7
+     ],
+     "note": "ko: запас хода «7인승 모델 기준»; другие варианты мест для обычной версии не названы",
+     "source": "https://ko.wikipedia.org/wiki/제네시스_GV90"
+    },
+    {
+     "body": "suv",
+     "doors": 4,
+     "seats": [
+      4
+     ],
+     "note": "GV90 네오룬 — 4 места, двери «아치 게이트» без стойки B (ko); дверей формально 4 + багажник",
+     "source": "https://ko.wikipedia.org/wiki/제네시스_GV90"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "GV90",
+     "phase": "до рестайлинга",
+     "from": "2026-11",
+     "to": null,
+     "engines": [
+      "dual motor (240 kW front + 250 kW rear), 123.5 kWh (115 kWh usable)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/제네시스_GV90"
+    },
+    {
+     "name": "GV90 네오룬",
+     "phase": "до рестайлинга",
+     "from": null,
+     "to": null,
+     "engines": [
+      "dual motor (240 kW front + 250 kW rear), 123.5 kWh (115 kWh usable)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/제네시스_GV90",
+     "note": "показан 19.08.2026; дата продаж в Корее не указана"
+    },
+    {
+     "name": "GV90 네오룬 이그제큐티브 스위트",
+     "phase": "до рестайлинга",
+     "from": null,
+     "to": null,
+     "engines": [],
+     "source": "https://ko.wikipedia.org/wiki/제네시스_GV90"
+    },
+    {
+     "name": "GV90 네오룬 퍼스트 에디션",
+     "phase": "до рестайлинга",
+     "from": null,
+     "to": null,
+     "engines": [],
+     "source": "https://ko.wikipedia.org/wiki/제네시스_GV90"
+    }
+   ]
   },
   {
    "brand": "KG Mobility",
@@ -7413,7 +8412,12 @@
      "kw": null,
      "gearbox": "6AT",
      "drive": "4WD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2015-01",
+     "to": "2019-06",
+     "phases": [
+      "до рестайлинга"
+     ]
     },
     {
      "fuel": "diesel",
@@ -7423,7 +8427,12 @@
      "kw": null,
      "gearbox": "6AT",
      "drive": "FWD/4WD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2015-07",
+     "to": "2019-06",
+     "phases": [
+      "до рестайлинга"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -7433,7 +8442,12 @@
      "kw": null,
      "gearbox": "6MT/6AT",
      "drive": "FWD/4WD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2019-06",
+     "phases": [
+      "рестайлинг",
+      "2-й рестайлинг"
+     ]
     },
     {
      "fuel": "diesel",
@@ -7443,7 +8457,11 @@
      "kw": null,
      "gearbox": "6MT/6AT",
      "drive": "FWD/4WD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2019-06",
+     "phases": [
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -7458,9 +8476,63 @@
    ],
    "sources": [
     "https://ko.wikipedia.org/wiki/KGM_티볼리",
-    "https://en.wikipedia.org/wiki/KGM_Tivoli"
+    "https://en.wikipedia.org/wiki/KGM_Tivoli",
+    "https://ko.wikipedia.org/wiki/KG모빌리티의_차종_목록"
    ],
-   "notes": "SsangYong Tivoli, renamed KGM Tivoli after the SsangYong→KG Mobility rebrand (2023). Korean launch 13 Jan 2015 (diesel and 4WD added 6 Jul 2015); 'Tivoli Armour' 2018 MY update 17 Jul 2017; facelift 'Very New Tivoli' (X150) Jun 2019 with new 163 PS 1.5 turbo replacing 1.6 petrol; 'The New Tivoli' Jul 2023–. Korean tables: 6MT only on FWD versions, 4WD automatic only (6AT Aisin). In the Very New Tivoli table the displacements look swapped (1.5T shown 1,597 cc, 1.6 diesel 1,497 cc) — cc left null. 1.2 e-XGi120T only in English infobox (market not stated). Korean tables give no data for The New Tivoli (2023)."
+   "notes": "SsangYong Tivoli, renamed KGM Tivoli after the SsangYong→KG Mobility rebrand (2023). Korean launch 13 Jan 2015 (diesel and 4WD added 6 Jul 2015); 'Tivoli Armour' 2018 MY update 17 Jul 2017; facelift 'Very New Tivoli' (X150) Jun 2019 with new 163 PS 1.5 turbo replacing 1.6 petrol; 'The New Tivoli' Jul 2023–. Korean tables: 6MT only on FWD versions, 4WD automatic only (6AT Aisin). In the Very New Tivoli table the displacements look swapped (1.5T shown 1,597 cc, 1.6 diesel 1,497 cc) — cc left null. 1.2 e-XGi120T only in English infobox (market not stated). Korean tables give no data for The New Tivoli (2023). | SsangYong Tivoli, renamed KGM Tivoli after the SsangYong→KG Mobility rebrand (2023). Korean launch 13 Jan 2015 (diesel and 4WD added 6 Jul 2015); 'Tivoli Armour' 2018 MY update 17 Jul 2017; facelift 'Very New Tivoli' (X150) Jun 2019 with new 163 PS 1.5 turbo replacing 1.6 petrol; 'The New Tivoli' Jul 2023–. Korean tables: 6MT only on FWD versions, 4WD automatic only (6AT Aisin). In the Very New Tivoli table the displacements look swapped (1.5T shown 1,597 cc, 1.6 diesel 1,497 cc) — cc left null. 1.2 e-XGi120T only in English infobox (market not stated). Korean tables give no data for The New Tivoli (2023). | ko: выпуск 13.01.2015, рестайлинг «베리 뉴 티볼리» показан в 06.2019 (en: продажи с 04.06.2019). Механика 6MT только у переднеприводных (ko-таблица). Расхождение: ko-список «KG모빌리티의 차종 목록» — нынешняя версия «X163» с 01.06.2023, статья — «더 뉴 티볼리 (2023년 7월~)».",
+   "start": "2015-01",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "티볼리 / 티볼리 아머",
+     "from": "2015-01",
+     "to": "2019-06",
+     "source": "https://ko.wikipedia.org/wiki/KGM_티볼리"
+    },
+    {
+     "name": "рестайлинг",
+     "native": "베리 뉴 티볼리 (X150)",
+     "from": "2019-06",
+     "to": "2023-07",
+     "source": "https://ko.wikipedia.org/wiki/KGM_티볼리"
+    },
+    {
+     "name": "2-й рестайлинг",
+     "native": "더 뉴 티볼리",
+     "from": "2023-07",
+     "to": null,
+     "source": "https://ko.wikipedia.org/wiki/KGM_티볼리",
+     "note": "ko: только заголовок раздела, без текста"
+    }
+   ],
+   "model_years": [
+    {
+     "year": 2018,
+     "from": "2017-07",
+     "changes": "«Tivoli Armour» (티볼리 아머): новый передний бампер, LED-противотуманки, двухцветная окраска, комплектация Gear Edition (ko отдельным разделом, но это «2018년형» — смена модельного года)",
+     "source": "https://ko.wikipedia.org/wiki/KGM_티볼리"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "suv",
+     "doors": 5,
+     "seats": [
+      5
+     ],
+     "source": "https://ko.wikipedia.org/wiki/KGM_티볼리"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "기어 에디션",
+     "phase": "до рестайлинга",
+     "from": "2017-07",
+     "to": null,
+     "engines": [],
+     "source": "https://ko.wikipedia.org/wiki/KGM_티볼리"
+    }
+   ]
   },
   {
    "brand": "KG Mobility",
@@ -7495,14 +8567,70 @@
      "kw": null,
      "gearbox": "6AT",
      "drive": "4WD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2016-03",
+     "to": "2019-09",
+     "phases": [
+      "до рестайлинга"
+     ]
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "gasoline (ko: «2016년 8월부터 가솔린 엔진이 추가»; мотор не назван)",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "KR",
+     "from": "2016-08",
+     "to": "2019-09",
+     "phases": [
+      "до рестайлинга"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/KGM_티볼리"
     }
    ],
    "sources": [
     "https://ko.wikipedia.org/wiki/KGM_티볼리",
     "https://en.wikipedia.org/wiki/KGM_Tivoli"
    ],
-   "notes": "Long-body Tivoli (+245 mm), sold in Korea as Tivoli Air (export name Tivoli XLV; no separate 'SsangYong XLV' article exists on en Wikipedia). Korean sale: Tivoli Air 8 Mar 2016–Sep 2019; 'Very New Tivoli Air' Oct 2020–Jul 2023; 'The New Tivoli Air' Jul 2023–Nov 2024 (ko). Korean spec table only for the 2016 Air (diesel). Infobox production 2016–2024. Engines of 2020–2024 Air not listed."
+   "notes": "Long-body Tivoli (+245 mm), sold in Korea as Tivoli Air (export name Tivoli XLV; no separate 'SsangYong XLV' article exists on en Wikipedia). Korean sale: Tivoli Air 8 Mar 2016–Sep 2019; 'Very New Tivoli Air' Oct 2020–Jul 2023; 'The New Tivoli Air' Jul 2023–Nov 2024 (ko). Korean spec table only for the 2016 Air (diesel). Infobox production 2016–2024. Engines of 2020–2024 Air not listed. | Long-body Tivoli (+245 mm), sold in Korea as Tivoli Air (export name Tivoli XLV; no separate 'SsangYong XLV' article exists on en Wikipedia). Korean sale: Tivoli Air 8 Mar 2016–Sep 2019; 'Very New Tivoli Air' Oct 2020–Jul 2023; 'The New Tivoli Air' Jul 2023–Nov 2024 (ko). Korean spec table only for the 2016 Air (diesel). Infobox production 2016–2024. Engines of 2020–2024 Air not listed. | Перерыв продаж в Корее 09.2019–10.2020 (ko: снят из-за пересечения с новым Korando; экспортный XLV продолжал продаваться). Моторы версий 2020–2024 ko не перечисляет.",
+   "start": "2016-03",
+   "end": "2024-11",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "티볼리 에어",
+     "from": "2016-03",
+     "to": "2019-09",
+     "source": "https://ko.wikipedia.org/wiki/KGM_티볼리"
+    },
+    {
+     "name": "рестайлинг",
+     "native": "베리 뉴 티볼리 에어",
+     "from": "2020-10",
+     "to": "2023-07",
+     "source": "https://ko.wikipedia.org/wiki/KGM_티볼리"
+    },
+    {
+     "name": "2-й рестайлинг",
+     "native": "더 뉴 티볼리 에어",
+     "from": "2023-07",
+     "to": "2024-11",
+     "source": "https://ko.wikipedia.org/wiki/KGM_티볼리"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "suv",
+     "doors": 5,
+     "seats": [
+      5
+     ],
+     "source": "https://ko.wikipedia.org/wiki/KGM_티볼리"
+    }
+   ]
   },
   {
    "brand": "KG Mobility",
@@ -7534,7 +8662,12 @@
      "kw": null,
      "gearbox": "6AT",
      "drive": "FWD/4WD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2019-02",
+     "to": "2023-01",
+     "phases": [
+      "до рестайлинга"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -7544,7 +8677,12 @@
      "kw": null,
      "gearbox": "6AT",
      "drive": "FWD/4WD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2019-08",
+     "to": "2025-12",
+     "phases": [
+      "до рестайлинга"
+     ]
     },
     {
      "fuel": "electric",
@@ -7554,7 +8692,12 @@
      "kw": null,
      "gearbox": null,
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2022-02",
+     "to": "2023-12",
+     "phases": [
+      "до рестайлинга"
+     ]
     },
     {
      "fuel": "electric",
@@ -7564,14 +8707,61 @@
      "kw": null,
      "gearbox": null,
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2024-05",
+     "to": "2025-04",
+     "phases": [
+      "до рестайлинга"
+     ]
     }
    ],
    "sources": [
     "https://ko.wikipedia.org/wiki/KGM_코란도",
     "https://en.wikipedia.org/wiki/SsangYong_Korando"
    ],
-   "notes": "Marketed as 'Beautiful Korando'; launched in Korea 26 Feb 2019; production ended 15 Dec 2025, removed from lineup 31 Dec 2025 (ko). No facelift (planned 2023 facelift cancelled). Diesel sales stopped Jan 2023. Korando e-Motion (190 PS, 307 km) from 4 Feb 2022; renamed Korando EV with 73.4 kWh LFP battery (401 km), taxi from 23 May 2024, private from 4 Jun 2024; private-car production stopped 2025, then taxi-only (ko). en: e-Motion motor 140 kW / 360 Nm, 61.5 kWh, 339 km WLTP (export spec); en gives 163 PS for 1.5T (global). Gearbox for EV not stated. SsangYong Korando until 2023 rebrand to KG Mobility (KGM Korando)."
+   "notes": "Marketed as 'Beautiful Korando'; launched in Korea 26 Feb 2019; production ended 15 Dec 2025, removed from lineup 31 Dec 2025 (ko). No facelift (planned 2023 facelift cancelled). Diesel sales stopped Jan 2023. Korando e-Motion (190 PS, 307 km) from 4 Feb 2022; renamed Korando EV with 73.4 kWh LFP battery (401 km), taxi from 23 May 2024, private from 4 Jun 2024; private-car production stopped 2025, then taxi-only (ko). en: e-Motion motor 140 kW / 360 Nm, 61.5 kWh, 339 km WLTP (export spec); en gives 163 PS for 1.5T (global). Gearbox for EV not stated. SsangYong Korando until 2023 rebrand to KG Mobility (KGM Korando). | Marketed as 'Beautiful Korando'; launched in Korea 26 Feb 2019; production ended 15 Dec 2025, removed from lineup 31 Dec 2025 (ko). No facelift (planned 2023 facelift cancelled). Diesel sales stopped Jan 2023. Korando e-Motion (190 PS, 307 km) from 4 Feb 2022; renamed Korando EV with 73.4 kWh LFP battery (401 km), taxi from 23 May 2024, private from 4 Jun 2024; private-car production stopped 2025, then taxi-only (ko). en: e-Motion motor 140 kW / 360 Nm, 61.5 kWh, 339 km WLTP (export spec); en gives 163 PS for 1.5T (global). Gearbox for EV not stated. SsangYong Korando until 2023 rebrand to KG Mobility (KGM Korando). | ko: выпуск 26.02.2019 (en то же); производство закончено 15.12.2025, снят с сайта 31.12.2025. ko-раздел Korando EV — «2022년 2월~2025년 4월 30일».",
+   "start": "2019-02",
+   "end": "2025-12",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "뷰티풀 코란도",
+     "from": "2019-02",
+     "to": "2025-12",
+     "source": "https://ko.wikipedia.org/wiki/KGM_코란도",
+     "note": "рестайлинг (планировался на 2023 год) отменён"
+    }
+   ],
+   "special_versions": [
+    {
+     "kind": "taxi",
+     "name": "코란도 EV 택시",
+     "engine": "Korando EV, 73.4 kWh LFP (Jun 2024–2025; taxi version May 2024)",
+     "from": "2024-05",
+     "to": null,
+     "source": "https://ko.wikipedia.org/wiki/KGM_코란도",
+     "note": "ko: после 2025 года — только такси; дата конца не указана"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "suv",
+     "doors": 5,
+     "seats": [
+      5
+     ],
+     "source": "https://ko.wikipedia.org/wiki/KGM_코란도"
+    },
+    {
+     "body": "van",
+     "doors": 5,
+     "seats": [
+      2
+     ],
+     "note": "2-местный легковой фургон — только экспорт (Ирландия), ko",
+     "source": "https://ko.wikipedia.org/wiki/KGM_코란도"
+    }
+   ]
   },
   {
    "brand": "KG Mobility",
@@ -7598,7 +8788,16 @@
      "kw": null,
      "gearbox": "5AT",
      "drive": "RWD/4WD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2013-02",
+     "to": "2015-09",
+     "phases": [
+      "до рестайлинга"
+     ],
+     "seats": [
+      9,
+      11
+     ]
     },
     {
      "fuel": "diesel",
@@ -7608,7 +8807,15 @@
      "kw": null,
      "gearbox": "6MT",
      "drive": "RWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2013-02",
+     "to": "2015-09",
+     "phases": [
+      "до рестайлинга"
+     ],
+     "seats": [
+      11
+     ]
     },
     {
      "fuel": "diesel",
@@ -7618,14 +8825,130 @@
      "kw": null,
      "gearbox": "7AT",
      "drive": "RWD/4WD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2015-09",
+     "to": "2019-07",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     }
    ],
    "sources": [
     "https://ko.wikipedia.org/wiki/쌍용_코란도_투리스모",
     "https://en.wikipedia.org/wiki/SsangYong_Rodius"
    ],
-   "notes": "Second-generation SsangYong Rodius, sold in Korea as Korando Turismo: launched 5 Feb 2013; facelift 'New Korando Turismo' (A170) 3 Jan 2018 (2.2 only); discontinued 9 Jul 2019 (sales, emissions). 9- and 11-seat versions; 'Chateau' trim (4WD). en: 5G-Tronic 5AT and 7G-Tronic 7AT (Mercedes). Korean name 코란도 투리스모. Which year the 2.2 replaced the 2.0 is not stated in ko text (both spec tables under the 2013–2018 section)."
+   "notes": "Second-generation SsangYong Rodius, sold in Korea as Korando Turismo: launched 5 Feb 2013; facelift 'New Korando Turismo' (A170) 3 Jan 2018 (2.2 only); discontinued 9 Jul 2019 (sales, emissions). 9- and 11-seat versions; 'Chateau' trim (4WD). en: 5G-Tronic 5AT and 7G-Tronic 7AT (Mercedes). Korean name 코란도 투리스모. Which year the 2.2 replaced the 2.0 is not stated in ko text (both spec tables under the 2013–2018 section). | Second-generation SsangYong Rodius, sold in Korea as Korando Turismo: launched 5 Feb 2013; facelift 'New Korando Turismo' (A170) 3 Jan 2018 (2.2 only); discontinued 9 Jul 2019 (sales, emissions). 9- and 11-seat versions; 'Chateau' trim (4WD). en: 5G-Tronic 5AT and 7G-Tronic 7AT (Mercedes). Korean name 코란도 투리스모. Which year the 2.2 replaced the 2.0 is not stated in ko text (both spec tables under the 2013–2018 section). | ko: выпуск 05.02.2013, рестайлинг 03.01.2018, снят 09.07.2019. 11-местные регистрировались как микроавтобус (승합차) — с 08.2013 ограничитель 110 км/ч. С 2016 MY подключаемый 4WD во всех комплектациях (ko).",
+   "start": "2013-02",
+   "end": "2019-07",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "코란도 투리스모 (A150)",
+     "from": "2013-02",
+     "to": "2018-01",
+     "source": "https://ko.wikipedia.org/wiki/쌍용_코란도_투리스모"
+    },
+    {
+     "name": "рестайлинг",
+     "native": "뉴 코란도 투리스모 (A170)",
+     "from": "2018-01",
+     "to": "2019-07",
+     "source": "https://ko.wikipedia.org/wiki/쌍용_코란도_투리스모"
+    }
+   ],
+   "model_years": [
+    {
+     "year": 2014,
+     "from": "2014-04",
+     "changes": "руль с усилием по скорости, меньший радиус разворота, новые диски",
+     "source": "https://ko.wikipedia.org/wiki/쌍용_코란도_투리스모"
+    },
+    {
+     "year": 2015,
+     "from": "2015-01",
+     "changes": "TPMS стандартом, хромированный молдинг, HID-фары",
+     "source": "https://ko.wikipedia.org/wiki/쌍용_코란도_투리스모"
+    },
+    {
+     "year": 2016,
+     "from": "2016-02",
+     "changes": "защита днища, LED-подсветка, HID и подключаемый 4WD во всех комплектациях",
+     "source": "https://ko.wikipedia.org/wiki/쌍용_코란도_투리스모"
+    },
+    {
+     "year": 2017,
+     "from": "2016-09",
+     "changes": "новая защита днища, чёрный салон, сиденья Dual Flex",
+     "source": "https://ko.wikipedia.org/wiki/쌍용_코란도_투리스모"
+    }
+   ],
+   "special_versions": [
+    {
+     "kind": "conversion van",
+     "name": "코란도 투리스모 샤토",
+     "engine": "2.0 e-XDi200 LET (D20DTR) / 2.2 e-XDi220 LET (D22DTR)",
+     "from": "2013-06",
+     "to": "2019-07",
+     "source": "https://ko.wikipedia.org/wiki/쌍용_코란도_투리스모"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "mpv",
+     "doors": 5,
+     "seats": [
+      9,
+      11
+     ],
+     "note": "на старте, вероятно, только 11 мест (ko: «추정»); 9 мест — с 03.12.2013 (не попадает под ограничитель 110 км/ч для 승합차)",
+     "source": "https://ko.wikipedia.org/wiki/쌍용_코란도_투리스모"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "샤토",
+     "phase": "до рестайлинга",
+     "from": "2013-06",
+     "to": "2018-01",
+     "engines": [
+      "2.0 e-XDi200 LET (D20DTR)",
+      "2.2 e-XDi220 LET (D22DTR)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쌍용_코란도_투리스모",
+     "note": "лимузин (конверсия); 9 мест у Chateau — с 11.02.2014"
+    },
+    {
+     "name": "아웃도어 에디션",
+     "phase": "до рестайлинга",
+     "from": "2015-10",
+     "to": null,
+     "engines": [
+      "2.2 e-XDi220 LET (D22DTR)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쌍용_코란도_투리스모"
+    },
+    {
+     "name": "샤토",
+     "phase": "рестайлинг",
+     "from": "2018-01",
+     "to": "2019-07",
+     "engines": [
+      "2.2 e-XDi220 LET (D22DTR)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쌍용_코란도_투리스모"
+    },
+    {
+     "name": "익스트림 스포츠 에디션",
+     "phase": "рестайлинг",
+     "from": "2018-06",
+     "to": null,
+     "engines": [
+      "2.2 e-XDi220 LET (D22DTR)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쌍용_코란도_투리스모"
+    }
+   ]
   },
   {
    "brand": "KG Mobility",
@@ -7662,7 +8985,15 @@
      "kw": null,
      "gearbox": "6MT",
      "drive": "4WD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2012-05",
+     "to": "2015-09",
+     "phases": [
+      "рестайлинг"
+     ],
+     "seats": [
+      7
+     ]
     },
     {
      "fuel": "diesel",
@@ -7672,14 +9003,131 @@
      "kw": null,
      "gearbox": "7AT",
      "drive": "RWD/4WD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2015-09",
+     "to": "2017-05",
+     "phases": [
+      "рестайлинг"
+     ],
+     "seats": [
+      5,
+      7
+     ]
     }
    ],
    "sources": [
     "https://ko.wikipedia.org/wiki/KGM_렉스턴",
     "https://en.wikipedia.org/wiki/SsangYong_Rexton"
    ],
-   "notes": "SsangYong Rexton W: Korean launch 31 May 2012 (facelift of 1st-gen Rexton), sold until May 2017 when G4 Rexton replaced it. Korean spec table lists 2.0 (5AT/6MT) and 2.2 e-XDi (7AT); year of the 2.0→2.2 change not stated in ko. 5- and 7-seat."
+   "notes": "SsangYong Rexton W: Korean launch 31 May 2012 (facelift of 1st-gen Rexton), sold until May 2017 when G4 Rexton replaced it. Korean spec table lists 2.0 (5AT/6MT) and 2.2 e-XDi (7AT); year of the 2.0→2.2 change not stated in ko. 5- and 7-seat. | SsangYong Rexton W: Korean launch 31 May 2012 (facelift of 1st-gen Rexton), sold until May 2017 when G4 Rexton replaced it. Korean spec table lists 2.0 (5AT/6MT) and 2.2 e-XDi (7AT); year of the 2.0→2.2 change not stated in ko. 5- and 7-seat. | ko: показ на Пусанском автосалоне 05.2012, продажи 31.05.2012; в Корее снят в 05.2017 (G4 Rexton), экспорт продолжался. en: код Y290, 2012–early 2017.",
+   "start": "2012-05",
+   "end": "2017-05",
+   "phases": [
+    {
+     "name": "рестайлинг",
+     "native": "렉스턴 W",
+     "from": "2012-05",
+     "to": "2017-05",
+     "source": "https://ko.wikipedia.org/wiki/KGM_렉스턴",
+     "note": "в поколении Y200 (с 2001) это уже не первый рестайлинг: 뉴 렉스턴 2003-12, 렉스턴 Ⅱ 2006-03, 슈퍼 렉스턴 2008-07 (смена имени), 렉스턴 W 2012-05; в этой записи — только фаза Rexton W"
+    }
+   ],
+   "model_years": [
+    {
+     "year": 2015,
+     "from": "2015-01",
+     "changes": "вентиляция передних сидений, HID-фары, TPMS стандартом; вертикальная решётка у RX7 Prestige и Noblesse",
+     "source": "https://ko.wikipedia.org/wiki/KGM_렉스턴"
+    },
+    {
+     "year": 2016,
+     "from": "2016-01",
+     "changes": "многорычажная задняя подвеска и у RX7 Luxury",
+     "source": "https://ko.wikipedia.org/wiki/KGM_렉스턴"
+    }
+   ],
+   "special_versions": [
+    {
+     "kind": "military",
+     "name": "군 지휘 차량 (командирская машина армии)",
+     "engine": null,
+     "from": "2012-12",
+     "to": "2018",
+     "source": "https://ko.wikipedia.org/wiki/KGM_렉스턴"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "suv",
+     "doors": 5,
+     "seats": [
+      5,
+      7
+     ],
+     "note": "2.0 — 7 мест; с 2015-09 (2.2) третий ряд стал опцией, база 5 мест",
+     "source": "https://ko.wikipedia.org/wiki/KGM_렉스턴"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "RX5",
+     "phase": "рестайлинг",
+     "from": "2012-05",
+     "to": "2015-09",
+     "engines": [
+      "2.0 XDi (671960)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/KGM_렉스턴"
+    },
+    {
+     "name": "RX7",
+     "phase": "рестайлинг",
+     "from": "2012-05",
+     "to": "2017-05",
+     "engines": [
+      "2.0 XDi (671960)",
+      "2.2 e-XDi (672960)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/KGM_렉스턴"
+    },
+    {
+     "name": "노블레스",
+     "phase": "рестайлинг",
+     "from": "2012-05",
+     "to": "2017-05",
+     "engines": [
+      "2.0 XDi (671960)",
+      "2.2 e-XDi (672960)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/KGM_렉스턴"
+    },
+    {
+     "name": "어드벤처 60주년 에디션",
+     "phase": "рестайлинг",
+     "from": null,
+     "to": null,
+     "engines": [
+      "2.0 XDi (671960)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/KGM_렉스턴"
+    },
+    {
+     "name": "RX7 프레스티지",
+     "phase": "рестайлинг",
+     "from": "2015-01",
+     "to": null,
+     "engines": [],
+     "source": "https://ko.wikipedia.org/wiki/KGM_렉스턴"
+    },
+    {
+     "name": "RX7 럭셔리",
+     "phase": "рестайлинг",
+     "from": null,
+     "to": null,
+     "engines": [],
+     "source": "https://ko.wikipedia.org/wiki/KGM_렉스턴"
+    }
+   ]
   },
   {
    "brand": "KG Mobility",
@@ -7714,7 +9162,12 @@
      "kw": null,
      "gearbox": "7AT",
      "drive": "RWD/4WD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2017-05",
+     "to": "2020-11",
+     "phases": [
+      "до рестайлинга"
+     ]
     },
     {
      "fuel": "diesel",
@@ -7724,7 +9177,13 @@
      "kw": null,
      "gearbox": "8AT",
      "drive": "RWD/4WD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2020-11",
+     "to": "2026-10",
+     "phases": [
+      "рестайлинг",
+      "2-й рестайлинг"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -7739,9 +9198,183 @@
    ],
    "sources": [
     "https://ko.wikipedia.org/wiki/KGM_렉스턴",
-    "https://en.wikipedia.org/wiki/SsangYong_Rexton"
+    "https://en.wikipedia.org/wiki/SsangYong_Rexton",
+    "https://ko.wikipedia.org/wiki/KG모빌리티의_차종_목록"
    ],
-   "notes": "Sold in Korea as SsangYong G4 Rexton from 1 May 2017; facelift 'All New Rexton' (Y450) launched 5 Nov 2020; 'Rexton New Arena' (Y461) May 2023–Oct 2026 (ko). Korean article: 2.0 petrol turbo was for export only; G4 used Mercedes-Benz 7-speed automatic; Y450+ 8-speed automatic (ko table and en infobox; en text says '7-speed dual-clutch' for the facelift — conflicting). Part-time 4WD. en: 2.0T 225 hp, 2.2 diesel 181 hp (global). Trims are Korean lineup names by phase (G4: Luxury/Eurasia/Majesty/Heritage; All New: Luxury/Prestige/Signature/The Black; New Arena: Premium/Noblesse/The Black). Third generation (SE10, PHEV, Chery Tiggo 9-based) listed from Jan 2027 — outside scope. KGM Rexton from 2023."
+   "notes": "Sold in Korea as SsangYong G4 Rexton from 1 May 2017; facelift 'All New Rexton' (Y450) launched 5 Nov 2020; 'Rexton New Arena' (Y461) May 2023–Oct 2026 (ko). Korean article: 2.0 petrol turbo was for export only; G4 used Mercedes-Benz 7-speed automatic; Y450+ 8-speed automatic (ko table and en infobox; en text says '7-speed dual-clutch' for the facelift — conflicting). Part-time 4WD. en: 2.0T 225 hp, 2.2 diesel 181 hp (global). Trims are Korean lineup names by phase (G4: Luxury/Eurasia/Majesty/Heritage; All New: Luxury/Prestige/Signature/The Black; New Arena: Premium/Noblesse/The Black). Third generation (SE10, PHEV, Chery Tiggo 9-based) listed from Jan 2027 — outside scope. KGM Rexton from 2023. | Sold in Korea as SsangYong G4 Rexton from 1 May 2017; facelift 'All New Rexton' (Y450) launched 5 Nov 2020; 'Rexton New Arena' (Y461) May 2023–Oct 2026 (ko). Korean article: 2.0 petrol turbo was for export only; G4 used Mercedes-Benz 7-speed automatic; Y450+ 8-speed automatic (ko table and en infobox; en text says '7-speed dual-clutch' for the facelift — conflicting). Part-time 4WD. en: 2.0T 225 hp, 2.2 diesel 181 hp (global). Trims are Korean lineup names by phase (G4: Luxury/Eurasia/Majesty/Heritage; All New: Luxury/Prestige/Signature/The Black; New Arena: Premium/Noblesse/The Black). Third generation (SE10, PHEV, Chery Tiggo 9-based) listed from Jan 2027 — outside scope. KGM Rexton from 2023. | Комплектации — из раздела «라인업» ko (по фазам, без дат). ko: G4 Rexton показан 25.04.2017, продажи с 01.05.2017; «올 뉴 렉스턴» 04.11.2020 (en: 05.11.2020); ko-заголовок «렉스턴 뉴 아레나 (2023년 5월~2026년 10월)». ko упоминает 3-е поколение SE10 «렉스턴 하이브리드 (2027년 1월~)» — будущая модель, не включена. ko-список «KG모빌리티의 차종 목록»: Y461 с 03.05.2023.",
+   "start": "2017-05",
+   "end": "2026-10",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "G4 렉스턴",
+     "from": "2017-05",
+     "to": "2020-11",
+     "source": "https://ko.wikipedia.org/wiki/KGM_렉스턴"
+    },
+    {
+     "name": "рестайлинг",
+     "native": "올 뉴 렉스턴 (Y450)",
+     "from": "2020-11",
+     "to": "2023-05",
+     "source": "https://ko.wikipedia.org/wiki/KGM_렉스턴"
+    },
+    {
+     "name": "2-й рестайлинг",
+     "native": "렉스턴 뉴 아레나 (Y461)",
+     "from": "2023-05",
+     "to": "2026-10",
+     "source": "https://ko.wikipedia.org/wiki/KGM_렉스턴"
+    }
+   ],
+   "model_years": [
+    {
+     "year": 2019,
+     "from": "2018-08",
+     "changes": "сенсорные ручки дверей, walk-in пассажира, поясничный упор; мочевина (SCR) под Euro 6d",
+     "source": "https://ko.wikipedia.org/wiki/KGM_렉스턴"
+    },
+    {
+     "year": 2020,
+     "from": "2019-09",
+     "changes": "решётка больше, надпись REXTON ниже",
+     "source": "https://ko.wikipedia.org/wiki/KGM_렉스턴"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "suv",
+     "doors": 5,
+     "seats": [
+      5,
+      7
+     ],
+     "note": "7 мест добавлены в 08.2017",
+     "source": "https://ko.wikipedia.org/wiki/KGM_렉스턴"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "럭셔리",
+     "phase": "до рестайлинга",
+     "from": "2017-05",
+     "to": "2020-11",
+     "engines": [
+      "2.2 e-XDi220 LET (672960), G4 Rexton 2017–2020"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/KGM_렉스턴"
+    },
+    {
+     "name": "유라시아 에디션",
+     "phase": "до рестайлинга",
+     "from": null,
+     "to": "2020-11",
+     "engines": [
+      "2.2 e-XDi220 LET (672960), G4 Rexton 2017–2020"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/KGM_렉스턴"
+    },
+    {
+     "name": "마제스티",
+     "phase": "до рестайлинга",
+     "from": null,
+     "to": "2020-11",
+     "engines": [
+      "2.2 e-XDi220 LET (672960), G4 Rexton 2017–2020"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/KGM_렉스턴"
+    },
+    {
+     "name": "헤리티지",
+     "phase": "до рестайлинга",
+     "from": null,
+     "to": "2020-11",
+     "engines": [
+      "2.2 e-XDi220 LET (672960), G4 Rexton 2017–2020"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/KGM_렉스턴"
+    },
+    {
+     "name": "럭셔리",
+     "phase": "рестайлинг",
+     "from": "2020-11",
+     "to": "2023-05",
+     "engines": [
+      "2.2 e-XDi220 LET (672960), Y450/Y461 2020–"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/KGM_렉스턴"
+    },
+    {
+     "name": "프레스티지",
+     "phase": "рестайлинг",
+     "from": "2020-11",
+     "to": "2023-05",
+     "engines": [
+      "2.2 e-XDi220 LET (672960), Y450/Y461 2020–"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/KGM_렉스턴"
+    },
+    {
+     "name": "시그니처",
+     "phase": "рестайлинг",
+     "from": "2020-11",
+     "to": "2023-05",
+     "engines": [
+      "2.2 e-XDi220 LET (672960), Y450/Y461 2020–"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/KGM_렉스턴"
+    },
+    {
+     "name": "더 블랙",
+     "phase": "рестайлинг",
+     "from": "2020-11",
+     "to": "2023-05",
+     "engines": [
+      "2.2 e-XDi220 LET (672960), Y450/Y461 2020–"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/KGM_렉스턴"
+    },
+    {
+     "name": "프리미엄",
+     "phase": "2-й рестайлинг",
+     "from": "2023-05",
+     "to": "2026-10",
+     "engines": [
+      "2.2 e-XDi220 LET (672960), Y450/Y461 2020–"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/KGM_렉스턴"
+    },
+    {
+     "name": "노블레스",
+     "phase": "2-й рестайлинг",
+     "from": "2023-05",
+     "to": "2026-10",
+     "engines": [
+      "2.2 e-XDi220 LET (672960), Y450/Y461 2020–"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/KGM_렉스턴"
+    },
+    {
+     "name": "더 블랙",
+     "phase": "2-й рестайлинг",
+     "from": "2023-05",
+     "to": "2026-10",
+     "engines": [
+      "2.2 e-XDi220 LET (672960), Y450/Y461 2020–"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/KGM_렉스턴"
+    },
+    {
+     "name": "써밋",
+     "phase": "2-й рестайлинг",
+     "from": "2023-05",
+     "to": "2026-10",
+     "engines": [
+      "2.2 e-XDi220 LET (672960), Y450/Y461 2020–"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/KGM_렉스턴"
+    }
+   ]
   },
   {
    "brand": "KG Mobility",
@@ -7776,7 +9409,13 @@
      "kw": null,
      "gearbox": "7AT",
      "drive": "RWD/4WD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2008-08",
+     "to": "2018-03",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -7786,7 +9425,13 @@
      "kw": null,
      "gearbox": "7AT",
      "drive": "RWD/4WD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2008-02",
+     "to": "2018-03",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -7796,14 +9441,256 @@
      "kw": null,
      "gearbox": "7AT",
      "drive": "RWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2008-02",
+     "to": "2018-03",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     }
    ],
    "sources": [
     "https://ko.wikipedia.org/wiki/쌍용_체어맨",
     "https://en.wikipedia.org/wiki/SsangYong_Chairman"
    ],
-   "notes": "SsangYong Chairman W: Korean launch Feb 2008; facelift 'New Chairman W' 6 Jul 2011 (4WD '4Tronic' extended to the 3.2), sold until Mar 2018 (ko). Korean spec table is for the 2008 Chairman W; 4WD for 3.2 only from the 2011 facelift. Trims are Korean lineup designations (L = limousine); Summit limousine trim shown Apr 2013."
+   "notes": "SsangYong Chairman W: Korean launch Feb 2008; facelift 'New Chairman W' 6 Jul 2011 (4WD '4Tronic' extended to the 3.2), sold until Mar 2018 (ko). Korean spec table is for the 2008 Chairman W; 4WD for 3.2 only from the 2011 facelift. Trims are Korean lineup designations (L = limousine); Summit limousine trim shown Apr 2013. | SsangYong Chairman W: Korean launch Feb 2008; facelift 'New Chairman W' 6 Jul 2011 (4WD '4Tronic' extended to the 3.2), sold until Mar 2018 (ko). Korean spec table is for the 2008 Chairman W; 4WD for 3.2 only from the 2011 facelift. Trims are Korean lineup designations (L = limousine); Summit limousine trim shown Apr 2013. | ko: выпуск 27.02.2008, 3.2 добавлен 08.2008, рестайлинг 06.07.2011, производство закончено 12.2017, остатки продавались до 03.2018.",
+   "start": "2008-02",
+   "end": "2018-03",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "체어맨 W",
+     "from": "2008-02",
+     "to": "2011-07",
+     "source": "https://ko.wikipedia.org/wiki/쌍용_체어맨"
+    },
+    {
+     "name": "рестайлинг",
+     "native": "뉴 체어맨 W",
+     "from": "2011-07",
+     "to": "2018-03",
+     "source": "https://ko.wikipedia.org/wiki/쌍용_체어맨"
+    }
+   ],
+   "model_years": [
+    {
+     "year": 2015,
+     "from": "2014-06",
+     "changes": "передняя камера стандартом, 4WD «4Tronic» для всех CW600 и CW700, вертикальная решётка, вентиляция и USB 2-го ряда, новые 19-дюймовые диски",
+     "source": "https://ko.wikipedia.org/wiki/쌍용_체어맨"
+    },
+    {
+     "year": 2016,
+     "from": "2016-02",
+     "changes": "«체어맨 W 카이저»: эмблема-орёл, стёганые сиденья, новая отделка, электробагажник, адаптивный круиз",
+     "source": "https://ko.wikipedia.org/wiki/쌍용_체어맨"
+    }
+   ],
+   "special_versions": [
+    {
+     "kind": "limousine",
+     "name": "체어맨 W 리무진 (CW700L, V8 5000L)",
+     "engine": "I6 3.6 (163944) / V8 5.0 (113960)",
+     "from": "2008-02",
+     "to": "2018-03",
+     "source": "https://ko.wikipedia.org/wiki/쌍용_체어맨",
+     "note": "с 2017-07 только под заказ"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "sedan",
+     "doors": 4,
+     "seats": [
+      5
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쌍용_체어맨"
+    },
+    {
+     "body": "sedan",
+     "doors": 4,
+     "seats": [
+      5
+     ],
+     "note": "лимузин (L): длина 5 410 мм, база 3 270 мм; с 2017-07 только под заказ; у Summit (с 2013-04) во 2-м ряду 2 места — всего мест ko не пишет",
+     "source": "https://ko.wikipedia.org/wiki/쌍용_체어맨"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "CW600",
+     "phase": "до рестайлинга",
+     "from": "2008-08",
+     "to": "2011-07",
+     "engines": [
+      "I6 3.2 (162994)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쌍용_체어맨"
+    },
+    {
+     "name": "CW700",
+     "phase": "до рестайлинга",
+     "from": "2008-02",
+     "to": "2011-07",
+     "engines": [
+      "I6 3.6 (163944)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쌍용_체어맨"
+    },
+    {
+     "name": "CW700 4 Tronic",
+     "phase": "до рестайлинга",
+     "from": "2008-02",
+     "to": "2011-07",
+     "engines": [
+      "I6 3.6 (163944)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쌍용_체어맨"
+    },
+    {
+     "name": "V8 5000",
+     "phase": "до рестайлинга",
+     "from": "2008-02",
+     "to": "2011-07",
+     "engines": [
+      "V8 5.0 (113960)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쌍용_체어맨"
+    },
+    {
+     "name": "CW700L",
+     "phase": "до рестайлинга",
+     "from": null,
+     "to": "2011-07",
+     "engines": [
+      "I6 3.6 (163944)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쌍용_체어맨"
+    },
+    {
+     "name": "V8 5000L",
+     "phase": "до рестайлинга",
+     "from": null,
+     "to": "2011-07",
+     "engines": [
+      "V8 5.0 (113960)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쌍용_체어맨"
+    },
+    {
+     "name": "그레이 에디션",
+     "phase": "до рестайлинга",
+     "from": "2009-09",
+     "to": null,
+     "engines": [],
+     "source": "https://ko.wikipedia.org/wiki/쌍용_체어맨"
+    },
+    {
+     "name": "CW600",
+     "phase": "рестайлинг",
+     "from": "2011-07",
+     "to": "2018-03",
+     "engines": [
+      "I6 3.2 (162994)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쌍용_체어맨"
+    },
+    {
+     "name": "CW600 4 Tronic",
+     "phase": "рестайлинг",
+     "from": "2011-07",
+     "to": "2018-03",
+     "engines": [
+      "I6 3.2 (162994)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쌍용_체어맨"
+    },
+    {
+     "name": "CW700",
+     "phase": "рестайлинг",
+     "from": "2011-07",
+     "to": "2018-03",
+     "engines": [
+      "I6 3.6 (163944)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쌍용_체어맨"
+    },
+    {
+     "name": "CW700 4 Tronic",
+     "phase": "рестайлинг",
+     "from": "2011-07",
+     "to": "2018-03",
+     "engines": [
+      "I6 3.6 (163944)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쌍용_체어맨"
+    },
+    {
+     "name": "CW700L",
+     "phase": "рестайлинг",
+     "from": "2011-07",
+     "to": "2018-03",
+     "engines": [
+      "I6 3.6 (163944)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쌍용_체어맨"
+    },
+    {
+     "name": "CW700L 4 Tronic",
+     "phase": "рестайлинг",
+     "from": "2014-07",
+     "to": "2018-03",
+     "engines": [
+      "I6 3.6 (163944)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쌍용_체어맨"
+    },
+    {
+     "name": "V8 5000",
+     "phase": "рестайлинг",
+     "from": "2011-07",
+     "to": "2018-03",
+     "engines": [
+      "V8 5.0 (113960)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쌍용_체어맨"
+    },
+    {
+     "name": "V8 5000L",
+     "phase": "рестайлинг",
+     "from": "2011-07",
+     "to": "2018-03",
+     "engines": [
+      "V8 5.0 (113960)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쌍용_체어맨"
+    },
+    {
+     "name": "서미트 (리무진)",
+     "phase": "рестайлинг",
+     "from": "2013-04",
+     "to": null,
+     "engines": [],
+     "source": "https://ko.wikipedia.org/wiki/쌍용_체어맨"
+    },
+    {
+     "name": "바우 에디션 (세단)",
+     "phase": "рестайлинг",
+     "from": "2013-04",
+     "to": null,
+     "engines": [],
+     "source": "https://ko.wikipedia.org/wiki/쌍용_체어맨"
+    },
+    {
+     "name": "카이저",
+     "phase": "рестайлинг",
+     "from": "2016-02",
+     "to": "2018-03",
+     "engines": [],
+     "source": "https://ko.wikipedia.org/wiki/쌍용_체어맨"
+    }
+   ]
   },
   {
    "brand": "KG Mobility",
@@ -7825,7 +9712,12 @@
      "kw": null,
      "gearbox": "5AT",
      "drive": "RWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2011-05",
+     "to": "2015-01",
+     "phases": [
+      "2-й рестайлинг"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -7835,13 +9727,122 @@
      "kw": null,
      "gearbox": "5AT",
      "drive": "RWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2011-05",
+     "to": "2015-01",
+     "phases": [
+      "2-й рестайлинг"
+     ]
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "I6 2.8 (Chairman H 2008–2011)",
+     "ps": 197,
+     "kw": null,
+     "gearbox": "5AT",
+     "drive": "RWD",
+     "market": "KR",
+     "from": "2008-01",
+     "to": "2011-05",
+     "phases": [
+      "рестайлинг"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쌍용_체어맨"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "I6 3.2 (Chairman H 2008–2011)",
+     "ps": 220,
+     "kw": null,
+     "gearbox": "5AT",
+     "drive": "RWD",
+     "market": "KR",
+     "from": "2008-01",
+     "to": "2011-05",
+     "phases": [
+      "рестайлинг"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쌍용_체어맨"
     }
    ],
    "sources": [
     "https://ko.wikipedia.org/wiki/쌍용_체어맨"
    ],
-   "notes": "Last phase of first-gen SsangYong Chairman: 'Chairman H New Classic' 27 May 2011–Jan 2015 (ko) — borderline for the 2015 window (sales ended Jan 2015)."
+   "notes": "Last phase of first-gen SsangYong Chairman: 'Chairman H New Classic' 27 May 2011–Jan 2015 (ko) — borderline for the 2015 window (sales ended Jan 2015). | Last phase of first-gen SsangYong Chairman: 'Chairman H New Classic' 27 May 2011–Jan 2015 (ko) — borderline for the 2015 window (sales ended Jan 2015). | Добавлена фаза «체어맨 H» (2008-01–2011-05), продававшаяся в 2010–2011. Поколение W100 началось в 1997 (체어맨), 1-й рестайлинг «뉴 체어맨» 2003-09. ko: New Classic показан 03.2011, продажи 27.05.2011, снят 01.2015.",
+   "start": "2008-01",
+   "end": "2015-01",
+   "phases": [
+    {
+     "name": "рестайлинг",
+     "native": "체어맨 H",
+     "from": "2008-01",
+     "to": "2011-05",
+     "source": "https://ko.wikipedia.org/wiki/쌍용_체어맨",
+     "note": "переименование «뉴 체어맨» (рестайлинг 2003-09) с урезанным оснащением, 03.01.2008"
+    },
+    {
+     "name": "2-й рестайлинг",
+     "native": "체어맨 H 뉴 클래식",
+     "from": "2011-05",
+     "to": "2015-01",
+     "source": "https://ko.wikipedia.org/wiki/쌍용_체어맨"
+    }
+   ],
+   "model_years": [
+    {
+     "year": 2013,
+     "from": "2012-04",
+     "changes": "вертикальная решётка, янтарные поворотники, двухпоршневые передние тормоза, аудио Harman, 3-точечный ремень в центре сзади",
+     "source": "https://ko.wikipedia.org/wiki/쌍용_체어맨"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "sedan",
+     "doors": 4,
+     "seats": [
+      5
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쌍용_체어맨"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "500S",
+     "phase": "рестайлинг",
+     "from": "2008-01",
+     "to": "2011-05",
+     "engines": [],
+     "source": "https://ko.wikipedia.org/wiki/쌍용_체어맨",
+     "note": "ko-раздел «라인업» не связывает комплектации с моторами"
+    },
+    {
+     "name": "600S",
+     "phase": "рестайлинг",
+     "from": "2008-01",
+     "to": "2011-05",
+     "engines": [],
+     "source": "https://ko.wikipedia.org/wiki/쌍용_체어맨"
+    },
+    {
+     "name": "500S",
+     "phase": "2-й рестайлинг",
+     "from": "2011-05",
+     "to": "2015-01",
+     "engines": [],
+     "source": "https://ko.wikipedia.org/wiki/쌍용_체어맨"
+    },
+    {
+     "name": "600S",
+     "phase": "2-й рестайлинг",
+     "from": "2011-05",
+     "to": "2015-01",
+     "engines": [],
+     "source": "https://ko.wikipedia.org/wiki/쌍용_체어맨"
+    }
+   ]
   },
   {
    "brand": "KG Mobility",
@@ -7863,7 +9864,12 @@
      "kw": null,
      "gearbox": "6MT / 6AT (Vitra, later Mercedes 5AT)",
      "drive": "RWD/4WD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2012-01",
+     "to": "2016-07",
+     "phases": [
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "diesel",
@@ -7873,14 +9879,61 @@
      "kw": null,
      "gearbox": "6MT / 6AT (Aisin)",
      "drive": "RWD/4WD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2016-07",
+     "to": "2018-01",
+     "phases": [
+      "рестайлинг"
+     ]
     }
    ],
    "sources": [
     "https://ko.wikipedia.org/wiki/쌍용_코란도_스포츠",
     "https://en.wikipedia.org/wiki/SsangYong_Actyon"
    ],
-   "notes": "SsangYong Korando Sports: Korean sale Jan 2012–Jan 2018 (facelift of Actyon Sports; still called Actyon Sports in some export markets). Replaced by Rexton Sports. 6MT by Hyundai Dymos. Year of the 2.0→2.2 change not stated. No English article under this title; en 'SsangYong Actyon' mentions it as the 2012 updated Actyon Sports called Korando Sports in Korea."
+   "notes": "SsangYong Korando Sports: Korean sale Jan 2012–Jan 2018 (facelift of Actyon Sports; still called Actyon Sports in some export markets). Replaced by Rexton Sports. 6MT by Hyundai Dymos. Year of the 2.0→2.2 change not stated. No English article under this title; en 'SsangYong Actyon' mentions it as the 2012 updated Actyon Sports called Korando Sports in Korea. | SsangYong Korando Sports: Korean sale Jan 2012–Jan 2018 (facelift of Actyon Sports; still called Actyon Sports in some export markets). Replaced by Rexton Sports. 6MT by Hyundai Dymos. Year of the 2.0→2.2 change not stated. No English article under this title; en 'SsangYong Actyon' mentions it as the 2012 updated Actyon Sports called Korando Sports in Korea. | ko: показ (SUT-1) 03.2011, серийная версия 09.2011; в Корее снят в 01.2018 (Rexton Sports), экспорт продолжался.",
+   "start": "2012-01",
+   "end": "2018-01",
+   "phases": [
+    {
+     "name": "рестайлинг",
+     "native": "코란도 스포츠",
+     "from": "2012-01",
+     "to": "2018-01",
+     "source": "https://ko.wikipedia.org/wiki/쌍용_코란도_스포츠",
+     "note": "рестайлинг 액티언 스포츠 (Q100, 2006–2011) с новым именем"
+    }
+   ],
+   "model_years": [
+    {
+     "year": 2014,
+     "from": "2013-05",
+     "changes": "подогрев руля, бескаркасные щётки, 18-дюймовые диски Hyper Silver",
+     "source": "https://ko.wikipedia.org/wiki/쌍용_코란도_스포츠"
+    },
+    {
+     "year": 2015,
+     "from": "2014-07",
+     "changes": "у заднеприводных 5AT Mercedes вместо 6AT Vitra (у 4WD — с 2014-01); смарт-ключ, рейлинги, кожзам сидений",
+     "source": "https://ko.wikipedia.org/wiki/쌍용_코란도_스포츠"
+    },
+    {
+     "year": 2016,
+     "from": "2016-01",
+     "changes": "LED-ДХО, пакет красной кожи, 7-дюймовый экран с зеркалированием смартфона",
+     "source": "https://ko.wikipedia.org/wiki/쌍용_코란도_스포츠"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "pickup",
+     "doors": 4,
+     "seats": [
+      5
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쌍용_코란도_스포츠"
+    }
+   ]
   },
   {
    "brand": "KG Mobility",
@@ -7906,7 +9959,12 @@
      "kw": null,
      "gearbox": "6MT/6AT",
      "drive": "RWD/4WD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2018-01",
+     "to": "2021-04",
+     "phases": [
+      "до рестайлинга"
+     ]
     },
     {
      "fuel": "diesel",
@@ -7916,14 +9974,117 @@
      "kw": null,
      "gearbox": "6MT/6AT",
      "drive": "RWD/4WD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2021-04",
+     "to": "2026-01",
+     "phases": [
+      "рестайлинг"
+     ]
     }
    ],
    "sources": [
     "https://ko.wikipedia.org/wiki/KGM_렉스턴_스포츠",
-    "https://en.wikipedia.org/wiki/SsangYong_Musso"
+    "https://en.wikipedia.org/wiki/SsangYong_Musso",
+    "https://ko.wikipedia.org/wiki/KGM_렉스턴"
    ],
-   "notes": "SsangYong Rexton Sports launched 8 Jan 2018; long-bed Rexton Sports Khan 3 Jan 2019 (5-link 500 kg or leaf-spring 700 kg payload); urea SCR from 1 Sep 2019; facelift 'The New Rexton Sports' (Q250) Apr 2021, 196 PS, Aisin 6AT / Hyundai Transys 6MT; 6MT dropped for the Korean market in 2023 (ko). 6MT earlier only on 'Wild' trim per spec table. Renamed Musso Sports / Musso Khan 25 Feb 2025; Musso Sports sold until Dec, Musso Khan until Jan (production end; year implied 2025/2026 — ko text ambiguous). Exported as SsangYong Musso. English coverage is in 'SsangYong Musso' (Q200 section; export name Musso, 'Rexton Sports' in South Korea); en lists also a 2.0 e-XGDI 200T petrol (225 hp, global) — not in Korean tables."
+   "notes": "SsangYong Rexton Sports launched 8 Jan 2018; long-bed Rexton Sports Khan 3 Jan 2019 (5-link 500 kg or leaf-spring 700 kg payload); urea SCR from 1 Sep 2019; facelift 'The New Rexton Sports' (Q250) Apr 2021, 196 PS, Aisin 6AT / Hyundai Transys 6MT; 6MT dropped for the Korean market in 2023 (ko). 6MT earlier only on 'Wild' trim per spec table. Renamed Musso Sports / Musso Khan 25 Feb 2025; Musso Sports sold until Dec, Musso Khan until Jan (production end; year implied 2025/2026 — ko text ambiguous). Exported as SsangYong Musso. English coverage is in 'SsangYong Musso' (Q200 section; export name Musso, 'Rexton Sports' in South Korea); en lists also a 2.0 e-XGDI 200T petrol (225 hp, global) — not in Korean tables. | SsangYong Rexton Sports launched 8 Jan 2018; long-bed Rexton Sports Khan 3 Jan 2019 (5-link 500 kg or leaf-spring 700 kg payload); urea SCR from 1 Sep 2019; facelift 'The New Rexton Sports' (Q250) Apr 2021, 196 PS, Aisin 6AT / Hyundai Transys 6MT; 6MT dropped for the Korean market in 2023 (ko). 6MT earlier only on 'Wild' trim per spec table. Renamed Musso Sports / Musso Khan 25 Feb 2025; Musso Sports sold until Dec, Musso Khan until Jan (production end; year implied 2025/2026 — ko text ambiguous). Exported as SsangYong Musso. English coverage is in 'SsangYong Musso' (Q200 section; export name Musso, 'Rexton Sports' in South Korea); en lists also a 2.0 e-XGDI 200T petrol (225 hp, global) — not in Korean tables. | ko: выпуск 08.01.2018, рестайлинг (Q250) 04.2021; переименование в Musso Sports 25.02.2025; сменён пикапом KGM Musso (Q300).",
+   "start": "2018-01",
+   "end": "2026-01",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "렉스턴 스포츠 / 렉스턴 스포츠 칸",
+     "from": "2018-01",
+     "to": "2021-04",
+     "source": "https://ko.wikipedia.org/wiki/KGM_렉스턴_스포츠"
+    },
+    {
+     "name": "рестайлинг",
+     "native": "더 뉴 렉스턴 스포츠 (Q250) / 무쏘 스포츠, 무쏘 칸",
+     "from": "2021-04",
+     "to": "2026-01",
+     "source": "https://ko.wikipedia.org/wiki/KGM_렉스턴_스포츠",
+     "note": "с 25.02.2025 переименован в «무쏘 스포츠» (Khan — «무쏘 칸»); Musso Sports продавался до 12.2025, Musso Khan — до 01.2026"
+    }
+   ],
+   "model_years": [
+    {
+     "year": 2020,
+     "from": "2019-09",
+     "changes": "мочевина (SCR) под Euro 6d у обеих версий (ko не называет модельный год, дата 01.09.2019)",
+     "source": "https://ko.wikipedia.org/wiki/KGM_렉스턴_스포츠"
+    }
+   ],
+   "special_versions": [
+    {
+     "kind": "long bed",
+     "name": "렉스턴 스포츠 칸 / 무쏘 칸",
+     "engine": "2.2 e-XDi (672960), 2018–2021 / 2.2 e-XDi (672960), facelift 2021–",
+     "from": "2019-01",
+     "to": "2026-01",
+     "source": "https://ko.wikipedia.org/wiki/KGM_렉스턴_스포츠"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "pickup",
+     "doors": 4,
+     "seats": [
+      5
+     ],
+     "source": "https://ko.wikipedia.org/wiki/KGM_렉스턴_스포츠"
+    },
+    {
+     "body": "pickup",
+     "doors": 4,
+     "seats": [
+      5
+     ],
+     "note": "렉스턴 스포츠 칸 — длинный кузов (5 405 мм, база 3 210), с 03.01.2019; подвеска 5-рычажная (500 кг) или рессоры (700 кг)",
+     "source": "https://ko.wikipedia.org/wiki/KGM_렉스턴_스포츠"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "와일드",
+     "phase": "до рестайлинга",
+     "from": "2018-01",
+     "to": "2021-04",
+     "engines": [
+      "2.2 e-XDi (672960), 2018–2021"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/KGM_렉스턴_스포츠",
+     "note": "только с 6MT"
+    },
+    {
+     "name": "와일드 (칸)",
+     "phase": "рестайлинг",
+     "from": "2021-04",
+     "to": null,
+     "engines": [
+      "2.2 e-XDi (672960), facelift 2021–"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/KGM_렉스턴_스포츠"
+    },
+    {
+     "name": "프레스티지",
+     "phase": null,
+     "from": null,
+     "to": null,
+     "engines": [],
+     "source": "https://ko.wikipedia.org/wiki/KGM_렉스턴",
+     "note": "раздел «라인업» статьи KGM 렉스턴, без фаз и дат"
+    },
+    {
+     "name": "노블레스",
+     "phase": null,
+     "from": null,
+     "to": null,
+     "engines": [],
+     "source": "https://ko.wikipedia.org/wiki/KGM_렉스턴",
+     "note": "раздел «라인업» статьи KGM 렉스턴, без фаз и дат"
+    }
+   ]
   },
   {
    "brand": "KG Mobility",
@@ -7966,7 +10127,13 @@
      "kw": null,
      "gearbox": "6AT",
      "drive": "FWD/4WD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2011-02",
+     "to": "2015-07",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "diesel",
@@ -7976,7 +10143,13 @@
      "kw": null,
      "gearbox": "6MT/6AT",
      "drive": "FWD/4WD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2015-07",
+     "to": "2019-02",
+     "phases": [
+      "рестайлинг",
+      "2-й рестайлинг"
+     ]
     },
     {
      "fuel": "gasoline",
@@ -7987,13 +10160,187 @@
      "gearbox": null,
      "drive": null,
      "market": "global"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 1998,
+     "name": "2.0 diesel High, 6MT (2011–2013)",
+     "ps": 175,
+     "kw": null,
+     "gearbox": "6MT",
+     "drive": "FWD",
+     "market": "KR",
+     "from": "2011-02",
+     "to": "2013-08",
+     "phases": [
+      "до рестайлинга"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쌍용_코란도_C",
+     "note": "ko-таблица «제원(전기형)»: 175/4,000 у механики High"
     }
    ],
    "sources": [
     "https://ko.wikipedia.org/wiki/쌍용_코란도_C",
     "https://en.wikipedia.org/wiki/SsangYong_Korando"
    ],
-   "notes": "Third-generation Korando sold in Korea as Korando C: launch Feb 2011; facelift 'New Korando C' 7 Aug 2013; 'New Style Korando C' 4 Jan 2017–Feb 2019 (ko). Korean spec tables list diesel only: 2.0 149/181 PS (2013–2015, by trim CVS/KX vs CVT/CVX/RX/DX) and 2.2 178 PS (2015–). en: 2016 Euro 6 2.2 replaced the 2.0 diesel; Aisin 6AT from 2015; G20DF petrol listed in en infobox without market. Trims are Korean trim codes from table headers."
+   "notes": "Third-generation Korando sold in Korea as Korando C: launch Feb 2011; facelift 'New Korando C' 7 Aug 2013; 'New Style Korando C' 4 Jan 2017–Feb 2019 (ko). Korean spec tables list diesel only: 2.0 149/181 PS (2013–2015, by trim CVS/KX vs CVT/CVX/RX/DX) and 2.2 178 PS (2015–). en: 2016 Euro 6 2.2 replaced the 2.0 diesel; Aisin 6AT from 2015; G20DF petrol listed in en infobox without market. Trims are Korean trim codes from table headers. | Third-generation Korando sold in Korea as Korando C: launch Feb 2011; facelift 'New Korando C' 7 Aug 2013; 'New Style Korando C' 4 Jan 2017–Feb 2019 (ko). Korean spec tables list diesel only: 2.0 149/181 PS (2013–2015, by trim CVS/KX vs CVT/CVX/RX/DX) and 2.2 178 PS (2015–). en: 2016 Euro 6 2.2 replaced the 2.0 diesel; Aisin 6AT from 2015; G20DF petrol listed in en infobox without market. Trims are Korean trim codes from table headers. | ko: выпуск 22.02.2011 (планировался 25.10.2010), рестайлинги 07.08.2013 и 04.01.2017, сменён 4-м поколением в 02.2019. en: 2.0→2.2 в 2016 году (ko — 02.07.2015); Aisin 6AT с 2015 (ko — 2015-01). KX/RX/DX существовали и в фазе 뉴 스타일 (таблица 2017).",
+   "start": "2011-02",
+   "end": "2019-02",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "코란도 C",
+     "from": "2011-02",
+     "to": "2013-08",
+     "source": "https://ko.wikipedia.org/wiki/쌍용_코란도_C"
+    },
+    {
+     "name": "рестайлинг",
+     "native": "뉴 코란도 C",
+     "from": "2013-08",
+     "to": "2017-01",
+     "source": "https://ko.wikipedia.org/wiki/쌍용_코란도_C"
+    },
+    {
+     "name": "2-й рестайлинг",
+     "native": "뉴 스타일 코란도 C",
+     "from": "2017-01",
+     "to": "2019-02",
+     "source": "https://ko.wikipedia.org/wiki/쌍용_코란도_C"
+    }
+   ],
+   "model_years": [
+    {
+     "year": 2013,
+     "from": "2013-01",
+     "changes": "к 100-тысячной продаже — версии «리미티드» (экспортная эмблема) и «비트»",
+     "source": "https://ko.wikipedia.org/wiki/쌍용_코란도_C"
+    },
+    {
+     "year": 2015,
+     "from": "2015-01",
+     "changes": "6AT Aisin вместо Vitra, ESC и TPMS стандартом, комплектации CVS/CVT/CVX переименованы в KX/RX/DX; мощная версия снята (не проходила Euro 6)",
+     "source": "https://ko.wikipedia.org/wiki/쌍용_코란도_C"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "suv",
+     "doors": 5,
+     "seats": [
+      5
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쌍용_코란도_C"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "CHIC",
+     "phase": "до рестайлинга",
+     "from": null,
+     "to": "2013-08",
+     "engines": [
+      "2.0 diesel (2013–2015)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쌍용_코란도_C",
+     "note": "ko-таблица «제원(후기형)» до рестайлинга"
+    },
+    {
+     "name": "리미티드",
+     "phase": "до рестайлинга",
+     "from": "2013-01",
+     "to": "2013-08",
+     "engines": [],
+     "source": "https://ko.wikipedia.org/wiki/쌍용_코란도_C"
+    },
+    {
+     "name": "비트",
+     "phase": "до рестайлинга",
+     "from": "2013-01",
+     "to": "2013-08",
+     "engines": [],
+     "source": "https://ko.wikipedia.org/wiki/쌍용_코란도_C"
+    },
+    {
+     "name": "CVS",
+     "phase": "рестайлинг",
+     "from": "2013-08",
+     "to": "2015-01",
+     "engines": [
+      "2.0 diesel (2013–2015)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쌍용_코란도_C"
+    },
+    {
+     "name": "CVT",
+     "phase": "рестайлинг",
+     "from": "2013-08",
+     "to": "2015-01",
+     "engines": [
+      "2.0 diesel (2013–2015)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쌍용_코란도_C"
+    },
+    {
+     "name": "CVX",
+     "phase": "рестайлинг",
+     "from": "2013-08",
+     "to": "2015-01",
+     "engines": [
+      "2.0 diesel (2013–2015)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쌍용_코란도_C"
+    },
+    {
+     "name": "KX",
+     "phase": "рестайлинг",
+     "from": "2015-01",
+     "to": "2019-02",
+     "engines": [
+      "2.0 diesel (2013–2015)",
+      "2.2 e-XDi (2015–2019)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쌍용_코란도_C"
+    },
+    {
+     "name": "RX",
+     "phase": "рестайлинг",
+     "from": "2015-01",
+     "to": "2019-02",
+     "engines": [
+      "2.0 diesel (2013–2015)",
+      "2.2 e-XDi (2015–2019)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쌍용_코란도_C"
+    },
+    {
+     "name": "DX",
+     "phase": "рестайлинг",
+     "from": "2015-01",
+     "to": "2019-02",
+     "engines": [
+      "2.0 diesel (2013–2015)",
+      "2.2 e-XDi (2015–2019)"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쌍용_코란도_C"
+    },
+    {
+     "name": "익스트림",
+     "phase": "рестайлинг",
+     "from": "2015-03",
+     "to": null,
+     "engines": [],
+     "source": "https://ko.wikipedia.org/wiki/쌍용_코란도_C"
+    },
+    {
+     "name": "KX 스페셜",
+     "phase": "рестайлинг",
+     "from": "2016-01",
+     "to": null,
+     "engines": [],
+     "source": "https://ko.wikipedia.org/wiki/쌍용_코란도_C"
+    }
+   ]
   },
   {
    "brand": "KG Mobility",
@@ -8018,7 +10365,12 @@
      "kw": null,
      "gearbox": "6AT (8AT from May 2026)",
      "drive": "FWD/AWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2024-08",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "lpg",
@@ -8028,7 +10380,12 @@
      "kw": null,
      "gearbox": null,
      "drive": null,
-     "market": "KR"
+     "market": "KR",
+     "from": "2024-12",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "hybrid",
@@ -8038,14 +10395,57 @@
      "kw": null,
      "gearbox": null,
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2025-07",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     }
    ],
    "sources": [
     "https://ko.wikipedia.org/wiki/KGM_액티언",
     "https://en.wikipedia.org/wiki/KGM_Actyon"
    ],
-   "notes": "Second-generation Actyon (coupe SUV on the Torres platform): Korean launch 20 Aug 2024 (pre-orders from Jul 2024). ko: shares Torres 170 PS 1.5T; LPG bi-fuel turbo 165 PS added around Dec 2024 (also used as taxi); 1.5T hybrid added Jul 2025, FWD only; facelift 20 May 2026 with Aisin 8-speed automatic. en infobox: 1.5T 170 PS, 6AT, FWD/AWD. Hybrid output not given in Actyon articles (Torres en: hybrid 204 PS, e-DHT). Unrelated to the 2005–2010 SsangYong Actyon (C100)."
+   "notes": "Second-generation Actyon (coupe SUV on the Torres platform): Korean launch 20 Aug 2024 (pre-orders from Jul 2024). ko: shares Torres 170 PS 1.5T; LPG bi-fuel turbo 165 PS added around Dec 2024 (also used as taxi); 1.5T hybrid added Jul 2025, FWD only; facelift 20 May 2026 with Aisin 8-speed automatic. en infobox: 1.5T 170 PS, 6AT, FWD/AWD. Hybrid output not given in Actyon articles (Torres en: hybrid 204 PS, e-DHT). Unrelated to the 2005–2010 SsangYong Actyon (C100). | Second-generation Actyon (coupe SUV on the Torres platform): Korean launch 20 Aug 2024 (pre-orders from Jul 2024). ko: shares Torres 170 PS 1.5T; LPG bi-fuel turbo 165 PS added around Dec 2024 (also used as taxi); 1.5T hybrid added Jul 2025, FWD only; facelift 20 May 2026 with Aisin 8-speed automatic. en infobox: 1.5T 170 PS, 6AT, FWD/AWD. Hybrid output not given in Actyon articles (Torres en: hybrid 204 PS, e-DHT). Unrelated to the 2005–2010 SsangYong Actyon (C100). | ko: предзаказ 07.2024, продажи 20.08.2024. en: «Introduced in July 2024».",
+   "start": "2024-08",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "액티언 (J120)",
+     "from": "2024-08",
+     "to": "2026-05",
+     "source": "https://ko.wikipedia.org/wiki/KGM_액티언"
+    },
+    {
+     "name": "рестайлинг",
+     "native": "부분변경 모델 (2026년 5월)",
+     "from": "2026-05",
+     "to": null,
+     "source": "https://ko.wikipedia.org/wiki/KGM_액티언",
+     "note": "ko: 20.05.2026 — 8AT Aisin, рычаг селектора вместо тумблера"
+    }
+   ],
+   "special_versions": [
+    {
+     "kind": "lpg",
+     "name": "터보 바이퓨얼 (LPG/бензин)",
+     "engine": "1.5 turbo bi-fuel LPG/gasoline (Dec 2024–)",
+     "from": "2024-12",
+     "to": null,
+     "source": "https://ko.wikipedia.org/wiki/KGM_액티언",
+     "note": "не только для такси; ko: «택시로도 간간히 이용»"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "suv",
+     "doors": 5,
+     "seats": [],
+     "note": "купе-SUV; число мест ko и en не называют",
+     "source": "https://ko.wikipedia.org/wiki/KGM_액티언"
+    }
+   ]
   },
   {
    "brand": "KG Mobility",
@@ -8069,7 +10469,10 @@
      "kw": null,
      "gearbox": "6MT/6AT",
      "drive": "RWD/4WD",
-     "market": "global"
+     "market": "global",
+     "phases": [
+      "до рестайлинга"
+     ]
     },
     {
      "fuel": "diesel",
@@ -8079,14 +10482,42 @@
      "kw": null,
      "gearbox": "6MT/6AT",
      "drive": "RWD/4WD",
-     "market": "global"
+     "market": "global",
+     "phases": [
+      "до рестайлинга"
+     ]
     }
    ],
    "sources": [
     "https://en.wikipedia.org/wiki/SsangYong_Musso",
     "https://ko.wikipedia.org/wiki/KGM_무쏘"
    ],
-   "notes": "Second-gen KGM Musso pickup (successor of Rexton Sports / Musso Sports Q200): debuted on the Korean market in December 2025 (en; infobox production 2026–). Double cab; standard and 'Grand' long-deck versions. Engine/gearbox list from English infobox only (no outputs, no market); Korean article 'KGM 무쏘' is a stub (production 2026–, RWD/4WD, successor of Musso Sports). 4WD variants seen in image captions only."
+   "notes": "Second-gen KGM Musso pickup (successor of Rexton Sports / Musso Sports Q200): debuted on the Korean market in December 2025 (en; infobox production 2026–). Double cab; standard and 'Grand' long-deck versions. Engine/gearbox list from English infobox only (no outputs, no market); Korean article 'KGM 무쏘' is a stub (production 2026–, RWD/4WD, successor of Musso Sports). 4WD variants seen in image captions only. | Second-gen KGM Musso pickup (successor of Rexton Sports / Musso Sports Q200): debuted on the Korean market in December 2025 (en; infobox production 2026–). Double cab; standard and 'Grand' long-deck versions. Engine/gearbox list from English infobox only (no outputs, no market); Korean article 'KGM 무쏘' is a stub (production 2026–, RWD/4WD, successor of Musso Sports). 4WD variants seen in image captions only. | start/end пусты: ни ko, ни en не дают месяц начала продаж в Корее.",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "무쏘 (Q300)",
+     "from": null,
+     "to": null,
+     "source": "https://en.wikipedia.org/wiki/SsangYong_Musso",
+     "note": "en: «debuted to Korean market in December 2025» (по ссылке — объявление имени и фото 26.12.2025); ko-инфобокс: производство с 2026; месяц начала продаж не указан"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "pickup",
+     "doors": 4,
+     "seats": [],
+     "source": "https://ko.wikipedia.org/wiki/KGM_무쏘"
+    },
+    {
+     "body": "pickup",
+     "doors": 4,
+     "seats": [],
+     "note": "Grand / Long Deck — длина 5 460 мм, база 3 210 (en)",
+     "source": "https://en.wikipedia.org/wiki/SsangYong_Musso"
+    }
+   ]
   },
   {
    "brand": "KG Mobility",
@@ -8111,7 +10542,12 @@
      "kw": null,
      "gearbox": "6AT (Aisin; 8AT Aisin from May 2026)",
      "drive": "FWD/4WD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2022-07",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "lpg",
@@ -8121,7 +10557,12 @@
      "kw": null,
      "gearbox": null,
      "drive": "FWD/4WD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2023-01",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "hybrid",
@@ -8131,7 +10572,12 @@
      "kw": null,
      "gearbox": "e-DHT",
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2025",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     },
     {
      "fuel": "electric",
@@ -8141,14 +10587,121 @@
      "kw": null,
      "gearbox": null,
      "drive": "FWD",
-     "market": "KR"
+     "market": "KR",
+     "from": "2023-09",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ]
     }
    ],
    "sources": [
     "https://ko.wikipedia.org/wiki/KGM_토레스",
-    "https://en.wikipedia.org/wiki/KGM_Torres"
+    "https://en.wikipedia.org/wiki/KGM_Torres",
+    "https://ko.wikipedia.org/wiki/KG모빌리티의_차종_목록"
    ],
-   "notes": "SsangYong Torres launched 5 Jul 2022 (last SsangYong-badged SUV; KGM Torres after rebrand). ko: gasoline only (no diesel), 6MT export-only, FWD standard / 4WD optional, 2-seat van added Sep 2023; LPG bi-fuel 165 PS from 10 Jan 2023 (FWD at first, 4WD added later; earlier mislabelled 'hybrid LPG'); Torres EVX (BEV) launched 20 Sep 2023, FWD, 433 km (room temp), EVX van 30 May 2024, EVX taxi 23 May 2024; 1.5 turbo gasoline hybrid added 2025, FWD only; facelift 20 May 2026 with Aisin 8AT and torque 30.6 kg·m. Hybrid/EVX 204 PS and e-DHT from English infobox (hybrid battery 1.83 kWh NCM). No separate articles for Torres EVX in en/ko."
+   "notes": "SsangYong Torres launched 5 Jul 2022 (last SsangYong-badged SUV; KGM Torres after rebrand). ko: gasoline only (no diesel), 6MT export-only, FWD standard / 4WD optional, 2-seat van added Sep 2023; LPG bi-fuel 165 PS from 10 Jan 2023 (FWD at first, 4WD added later; earlier mislabelled 'hybrid LPG'); Torres EVX (BEV) launched 20 Sep 2023, FWD, 433 km (room temp), EVX van 30 May 2024, EVX taxi 23 May 2024; 1.5 turbo gasoline hybrid added 2025, FWD only; facelift 20 May 2026 with Aisin 8AT and torque 30.6 kg·m. Hybrid/EVX 204 PS and e-DHT from English infobox (hybrid battery 1.83 kWh NCM). No separate articles for Torres EVX in en/ko. | SsangYong Torres launched 5 Jul 2022 (last SsangYong-badged SUV; KGM Torres after rebrand). ko: gasoline only (no diesel), 6MT export-only, FWD standard / 4WD optional, 2-seat van added Sep 2023; LPG bi-fuel 165 PS from 10 Jan 2023 (FWD at first, 4WD added later; earlier mislabelled 'hybrid LPG'); Torres EVX (BEV) launched 20 Sep 2023, FWD, 433 km (room temp), EVX van 30 May 2024, EVX taxi 23 May 2024; 1.5 turbo gasoline hybrid added 2025, FWD only; facelift 20 May 2026 with Aisin 8AT and torque 30.6 kg·m. Hybrid/EVX 204 PS and e-DHT from English infobox (hybrid battery 1.83 kWh NCM). No separate articles for Torres EVX in en/ko. | ko: предзаказ 13.06.2022, продажи 05.07.2022. Статьи «KGM Torres EVX» в en нет (en: MISSING); EVX описан в ko-статье «KGM 토레스». Расхождение: ko-список «KG모빌리티의 차종 목록» называет нынешнюю версию «J116» с 08.05.2024, а статья «KGM 토레스» — рестайлинг 20.05.2026; взято по статье модели.",
+   "start": "2022-07",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "토레스 / 토레스 EVX",
+     "from": "2022-07",
+     "to": "2026-05",
+     "source": "https://ko.wikipedia.org/wiki/KGM_토레스"
+    },
+    {
+     "name": "рестайлинг",
+     "native": "부분변경 모델 (2026년 5월)",
+     "from": "2026-05",
+     "to": null,
+     "source": "https://ko.wikipedia.org/wiki/KGM_토레스",
+     "note": "20.05.2026: 8AT Aisin, режимы Terrain, рычаг селектора; 1.5T — 30.6 кгс·м"
+    }
+   ],
+   "model_years": [
+    {
+     "year": 2024,
+     "from": "2023-09",
+     "changes": "ДВС: смена модельного года (ko «연식 변경»); добавлен 2-местный фургон; LPG-версия получила 4WD; название «하이브리드 LPG» исправлено на «바이퓨얼»",
+     "source": "https://ko.wikipedia.org/wiki/KGM_토레스"
+    }
+   ],
+   "special_versions": [
+    {
+     "kind": "van",
+     "name": "토레스 밴 (2인승)",
+     "engine": "1.5 e-XGi150T turbo",
+     "from": "2023-09",
+     "to": null,
+     "source": "https://ko.wikipedia.org/wiki/KGM_토레스"
+    },
+    {
+     "kind": "van",
+     "name": "토레스 EVX 밴",
+     "engine": "Torres EVX (U100), 73.4 kWh BYD LFP (Sep 2023–)",
+     "from": "2024-05",
+     "to": null,
+     "source": "https://ko.wikipedia.org/wiki/KGM_토레스"
+    },
+    {
+     "kind": "taxi",
+     "name": "토레스 바이퓨얼 택시",
+     "engine": "1.5 turbo bi-fuel LPG/gasoline (Jan 2023–)",
+     "from": "2024-05",
+     "to": null,
+     "source": "https://ko.wikipedia.org/wiki/KGM_토레스"
+    },
+    {
+     "kind": "taxi",
+     "name": "토레스 EVX 택시",
+     "engine": "Torres EVX (U100), 73.4 kWh BYD LFP (Sep 2023–)",
+     "from": "2024-05",
+     "to": null,
+     "source": "https://ko.wikipedia.org/wiki/KGM_토레스"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "suv",
+     "doors": 5,
+     "seats": [
+      5
+     ],
+     "source": "https://ko.wikipedia.org/wiki/KGM_토레스"
+    },
+    {
+     "body": "van",
+     "doors": 5,
+     "seats": [
+      2
+     ],
+     "note": "2-местный фургон (밴) с 2023-09, 4WD доступен; EVX-фургон с 30.05.2024",
+     "source": "https://ko.wikipedia.org/wiki/KGM_토레스"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "T5",
+     "phase": "до рестайлинга",
+     "from": "2022-07",
+     "to": null,
+     "engines": [
+      "1.5 e-XGi150T turbo"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/KGM_토레스"
+    },
+    {
+     "name": "T7",
+     "phase": "до рестайлинга",
+     "from": "2022-07",
+     "to": null,
+     "engines": [
+      "1.5 e-XGi150T turbo"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/KGM_토레스"
+    }
+   ]
   },
   {
    "brand": "KG Mobility",
@@ -8170,7 +10723,11 @@
      "kw": 152,
      "gearbox": null,
      "drive": "FWD",
-     "market": "global"
+     "market": "global",
+     "from": "2025-03",
+     "phases": [
+      "до рестайлинга"
+     ]
     },
     {
      "fuel": "electric",
@@ -8180,14 +10737,37 @@
      "kw": 266,
      "gearbox": null,
      "drive": "AWD",
-     "market": "global"
+     "market": "global",
+     "from": "2025-03",
+     "phases": [
+      "до рестайлинга"
+     ]
     }
    ],
    "sources": [
     "https://ko.wikipedia.org/wiki/KGM_무쏘_EV",
     "https://en.wikipedia.org/wiki/KGM_Musso_EV"
    ],
-   "notes": "First Korean-made electric pickup; launched in Korea 5 Mar 2025 (ko/en), based on Torres EVX; first model of KGM's 'Musso' pickup sub-brand. ko: FWD has 1 motor, 4WD 2 motors; deck load 500 kg. Outputs and ranges (420/380 km WLTP) from English infobox, no market given."
+   "notes": "First Korean-made electric pickup; launched in Korea 5 Mar 2025 (ko/en), based on Torres EVX; first model of KGM's 'Musso' pickup sub-brand. ko: FWD has 1 motor, 4WD 2 motors; deck load 500 kg. Outputs and ranges (420/380 km WLTP) from English infobox, no market given. | First Korean-made electric pickup; launched in Korea 5 Mar 2025 (ko/en), based on Torres EVX; first model of KGM's 'Musso' pickup sub-brand. ko: FWD has 1 motor, 4WD 2 motors; deck load 500 kg. Outputs and ranges (420/380 km WLTP) from English infobox, no market given. | ko и en: продажи 05.03.2025. В Корее относится к экологичным грузовикам (친환경 화물차).",
+   "start": "2025-03",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "무쏘 EV (O100)",
+     "from": "2025-03",
+     "to": null,
+     "source": "https://ko.wikipedia.org/wiki/KGM_무쏘_EV"
+    }
+   ],
+   "bodies_detail": [
+    {
+     "body": "pickup",
+     "doors": 4,
+     "seats": [],
+     "note": "2-й ряд сдвигается и откидывается (ko); число мест не названо",
+     "source": "https://ko.wikipedia.org/wiki/KGM_무쏘_EV"
+    }
+   ]
   },
   {
    "brand": "Kia",
@@ -24225,6 +26805,611 @@
       7
      ],
      "source": "https://ko.wikipedia.org/wiki/기아_카렌스"
+    }
+   ]
+  },
+  {
+   "brand": "KG Mobility",
+   "model": "Rodius",
+   "native_name": "로디우스",
+   "generation": "A100 (1st gen)",
+   "years": "2004–2013",
+   "facelifts": [
+    "2007"
+   ],
+   "new_model": true,
+   "start": "2004-05",
+   "end": "2013-02",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "로디우스",
+     "from": "2004-05",
+     "to": "2007-07",
+     "source": "https://ko.wikipedia.org/wiki/쌍용_로디우스"
+    },
+    {
+     "name": "рестайлинг",
+     "native": "뉴 로디우스 / 뉴 로디우스 유로",
+     "from": "2007-07",
+     "to": "2013-02",
+     "source": "https://ko.wikipedia.org/wiki/쌍용_로디우스"
+    }
+   ],
+   "model_years": [],
+   "bodies": [
+    "mpv"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "diesel",
+     "cc": 2696,
+     "name": "2.7 XDi270 (L5 common-rail)",
+     "ps": 165,
+     "kw": null,
+     "gearbox": "5MT/5AT (Mercedes T-Tronic); после 2007-07 в Корее только 5AT",
+     "drive": "RWD/4WD",
+     "market": "KR",
+     "from": "2004-05",
+     "to": "2011-12",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쌍용_로디우스",
+     "note": "4WD — постоянный TOD; снят в 12.2011 (не прошёл Euro 5). ko-таблица: «L10» — опечатка"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 1998,
+     "name": "2.0 e-XDi200 LET",
+     "ps": 155,
+     "kw": null,
+     "gearbox": "6MT/5AT",
+     "drive": "RWD/4WD (part-time)",
+     "market": "KR",
+     "from": "2012-07",
+     "to": "2013-02",
+     "phases": [
+      "рестайлинг"
+     ],
+     "seats": [
+      11
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쌍용_로디우스",
+     "note": "뉴 로디우스 유로; ko-таблица «2012년 7월~2013년 1월», в тексте ошибочно «7,000cc»"
+    }
+   ],
+   "special_versions": [],
+   "sources": [
+    "https://ko.wikipedia.org/wiki/쌍용_로디우스",
+    "https://en.wikipedia.org/wiki/SsangYong_Rodius"
+   ],
+   "notes": "Новая модель группы: продавалась в Корее до 02.2013 (смена на Korando Turismo). ko: производство с 19.04.2004, продажи с 11.05.2004; рестайлинг «뉴 로디우스» 17.07.2007; перерыв выпуска 12.2011–07.2012 (Euro 5), «뉴 로디우스 유로» с 02.07.2012 (в другом месте ko ошибочно 2011-07-02). en: рестайлинг в 08.2008 (ko — 07.2007), есть бензиновый 3.2 (в ko-статье и корейской таблице нет — не включён).",
+   "bodies_detail": [
+    {
+     "body": "mpv",
+     "doors": 5,
+     "seats": [
+      9,
+      11
+     ],
+     "note": "뉴 로디우스 유로 (2012–2013) — только 11 мест (ko-таблица)",
+     "source": "https://ko.wikipedia.org/wiki/쌍용_로디우스"
+    }
+   ]
+  },
+  {
+   "brand": "KG Mobility",
+   "model": "Super Rexton",
+   "native_name": "슈퍼 렉스턴",
+   "generation": "Y200 (Super Rexton phase, 2008–2012)",
+   "years": "2008–2012",
+   "facelifts": [],
+   "new_model": true,
+   "start": "2008-07",
+   "end": "2012-05",
+   "phases": [
+    {
+     "name": "рестайлинг",
+     "native": "슈퍼 렉스턴",
+     "from": "2008-07",
+     "to": "2012-05",
+     "source": "https://ko.wikipedia.org/wiki/KGM_렉스턴",
+     "note": "ko: 06.07.2008 «차명이 바뀌었다» — смена имени Rexton Ⅱ (эмблема на решётку, длинный задний номер); в поколении Y200 до неё были 뉴 렉스턴 2003-12 и 렉스턴 Ⅱ 2006-03"
+    }
+   ],
+   "model_years": [
+    {
+     "year": 2010,
+     "from": "2010-01",
+     "changes": "вернулись двухцветная окраска и открывающееся стекло двери багажника, версия Brown Edition, датчики препятствий спереди, эко-круиз",
+     "source": "https://ko.wikipedia.org/wiki/KGM_렉스턴"
+    }
+   ],
+   "bodies": [
+    "suv"
+   ],
+   "engines": [
+    {
+     "fuel": "diesel",
+     "cc": 1998,
+     "name": "2.0 XDi (664925), RX4",
+     "ps": 148,
+     "kw": null,
+     "gearbox": "6AT",
+     "drive": "RWD/4WD",
+     "market": "KR",
+     "from": "2010-08",
+     "to": "2012-03",
+     "phases": [
+      "рестайлинг"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/KGM_렉스턴"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 1998,
+     "name": "2.0 e-XDi (671960), RX4, Euro 5",
+     "ps": 155,
+     "kw": null,
+     "gearbox": "5AT (Mercedes)",
+     "drive": "RWD/4WD",
+     "market": "KR",
+     "from": "2012-03",
+     "to": "2012-05",
+     "phases": [
+      "рестайлинг"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/KGM_렉스턴"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 2696,
+     "name": "2.7 XDi (665925), RX5/RX6",
+     "ps": 172,
+     "kw": null,
+     "gearbox": "5AT",
+     "drive": "RWD/4WD",
+     "market": "KR",
+     "from": "2008-07",
+     "to": "2012-01",
+     "phases": [
+      "рестайлинг"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/KGM_렉스턴",
+     "note": "RX5 — 176 PS, позже 172; с 2010-08 RX6 вместо RX5"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 2696,
+     "name": "2.7 XDi (665935), RX7/Noblesse/Outdoor Edition",
+     "ps": 186,
+     "kw": null,
+     "gearbox": "5AT",
+     "drive": "RWD/4WD",
+     "market": "KR",
+     "from": "2008-07",
+     "to": "2012-01",
+     "phases": [
+      "рестайлинг"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/KGM_렉스턴",
+     "note": "191 PS, позже 186; Outdoor Edition только 4WD"
+    }
+   ],
+   "trims": [
+    "RX4",
+    "RX5",
+    "RX6",
+    "RX7",
+    "노블레스",
+    "브라운 에디션",
+    "아웃도어 에디션"
+   ],
+   "special_versions": [],
+   "sources": [
+    "https://ko.wikipedia.org/wiki/KGM_렉스턴",
+    "https://en.wikipedia.org/wiki/SsangYong_Rexton"
+   ],
+   "notes": "Новая запись: последний вариант Rexton Ⅱ, продавался в Корее до 05.2012 (дальше — Rexton W, отдельная запись). Моторы 2.7 сняты в 01.2012 (не прошли Euro 5). en: Rexton II — «first facelift (Y250; 2006–2012)», Super Rexton отдельно не выделяет.",
+   "bodies_detail": [
+    {
+     "body": "suv",
+     "doors": 5,
+     "seats": [
+      5,
+      7
+     ],
+     "source": "https://ko.wikipedia.org/wiki/KGM_렉스턴"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "RX4",
+     "phase": "рестайлинг",
+     "from": "2010-08",
+     "to": "2012-05",
+     "engines": [
+      "2.0 XDi (664925), RX4",
+      "2.0 e-XDi (671960), RX4, Euro 5"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/KGM_렉스턴"
+    },
+    {
+     "name": "RX5",
+     "phase": "рестайлинг",
+     "from": "2008-07",
+     "to": "2010-08",
+     "engines": [
+      "2.7 XDi (665925), RX5/RX6"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/KGM_렉스턴"
+    },
+    {
+     "name": "RX6",
+     "phase": "рестайлинг",
+     "from": "2010-08",
+     "to": "2012-01",
+     "engines": [
+      "2.7 XDi (665925), RX5/RX6"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/KGM_렉스턴"
+    },
+    {
+     "name": "RX7",
+     "phase": "рестайлинг",
+     "from": "2008-07",
+     "to": "2012-01",
+     "engines": [
+      "2.7 XDi (665935), RX7/Noblesse/Outdoor Edition"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/KGM_렉스턴"
+    },
+    {
+     "name": "노블레스",
+     "phase": "рестайлинг",
+     "from": "2008-07",
+     "to": "2012-01",
+     "engines": [
+      "2.7 XDi (665935), RX7/Noblesse/Outdoor Edition"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/KGM_렉스턴"
+    },
+    {
+     "name": "브라운 에디션",
+     "phase": "рестайлинг",
+     "from": "2010-01",
+     "to": null,
+     "engines": [],
+     "source": "https://ko.wikipedia.org/wiki/KGM_렉스턴"
+    },
+    {
+     "name": "아웃도어 에디션",
+     "phase": "рестайлинг",
+     "from": "2011-05",
+     "to": "2012-01",
+     "engines": [
+      "2.7 XDi (665935), RX7/Noblesse/Outdoor Edition"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/KGM_렉스턴"
+    }
+   ]
+  },
+  {
+   "brand": "KG Mobility",
+   "model": "Actyon",
+   "native_name": "액티언",
+   "generation": "C100 (1st gen)",
+   "years": "2005–2010 (KR)",
+   "facelifts": [],
+   "new_model": true,
+   "start": "2005-10",
+   "end": "2010-12",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "액티언",
+     "from": "2005-10",
+     "to": "2010-12",
+     "source": "https://ko.wikipedia.org/wiki/쌍용_액티언",
+     "note": "ko-заголовок «2005년 10월~2011년 2월», в тексте — снят с внутреннего рынка в 12.2010"
+    }
+   ],
+   "model_years": [],
+   "bodies": [
+    "suv"
+   ],
+   "engines": [
+    {
+     "fuel": "diesel",
+     "cc": 1998,
+     "name": "2.0 diesel (XDi)",
+     "ps": 142,
+     "kw": null,
+     "gearbox": "5MT / 4AT, с 2008-07 6AT (MT с 2008-07 только экспорт)",
+     "drive": "RWD/4WD",
+     "market": "KR",
+     "from": "2005-10",
+     "to": "2010-12",
+     "phases": [
+      "до рестайлинга"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쌍용_액티언",
+     "note": "145 PS, позже 142 PS (ko-таблица)"
+    }
+   ],
+   "trims": [],
+   "special_versions": [],
+   "sources": [
+    "https://ko.wikipedia.org/wiki/쌍용_액티언",
+    "https://en.wikipedia.org/wiki/SsangYong_Actyon"
+   ],
+   "notes": "Новая модель группы: последний год в Корее — 2010 (снят перед выходом Korando C; не прошёл новые нормы выхлопа). Экспорт с передком Korando Sports с 08.11.2013 до 2021. en: рестайлинг в 06.2010 — в ko такого нет для Кореи. 2-е поколение (J120, 2024) — отдельная запись.",
+   "bodies_detail": [
+    {
+     "body": "suv",
+     "doors": 5,
+     "seats": [
+      5
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쌍용_액티언"
+    }
+   ]
+  },
+  {
+   "brand": "KG Mobility",
+   "model": "Actyon Sports",
+   "native_name": "액티언 스포츠",
+   "generation": "Q100 (pre-facelift)",
+   "years": "2006–2011",
+   "facelifts": [],
+   "new_model": true,
+   "start": "2006-04",
+   "end": "2011-12",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "액티언 스포츠",
+     "from": "2006-04",
+     "to": "2011-12",
+     "source": "https://ko.wikipedia.org/wiki/쌍용_액티언"
+    }
+   ],
+   "model_years": [],
+   "bodies": [
+    "pickup"
+   ],
+   "engines": [
+    {
+     "fuel": "diesel",
+     "cc": 1998,
+     "name": "2.0 diesel (XDi)",
+     "ps": 145,
+     "kw": null,
+     "gearbox": "5MT / 4AT, с 2007-12 6AT (MT с 2008-07 только экспорт)",
+     "drive": "RWD/4WD",
+     "market": "KR",
+     "from": "2006-04",
+     "to": "2011-12",
+     "phases": [
+      "до рестайлинга"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쌍용_액티언"
+    }
+   ],
+   "trims": [],
+   "special_versions": [],
+   "sources": [
+    "https://ko.wikipedia.org/wiki/쌍용_액티언",
+    "https://en.wikipedia.org/wiki/SsangYong_Actyon"
+   ],
+   "notes": "Новая модель группы: продажи в Корее 27.04.2006–31.12.2011; с 12.01.2012 рестайлинг под именем Korando Sports (отдельная запись «Korando Sports Q100»). Отдельной ko-статьи нет — раздел в «쌍용 액티언» (запрос «쌍용 액티언 스포츠» перенаправлен туда).",
+   "bodies_detail": [
+    {
+     "body": "pickup",
+     "doors": 4,
+     "seats": [
+      5
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쌍용_액티언"
+    }
+   ]
+  },
+  {
+   "brand": "KG Mobility",
+   "model": "Kyron",
+   "native_name": "카이런",
+   "generation": "D100",
+   "years": "2005–2011 (KR)",
+   "facelifts": [
+    "2007"
+   ],
+   "new_model": true,
+   "start": "2005-06",
+   "end": "2011-12",
+   "phases": [
+    {
+     "name": "до рестайлинга",
+     "native": "카이런",
+     "from": "2005-06",
+     "to": "2007-04",
+     "source": "https://ko.wikipedia.org/wiki/쌍용_카이런"
+    },
+    {
+     "name": "рестайлинг",
+     "native": "뉴 카이런",
+     "from": "2007-04",
+     "to": "2011-12",
+     "source": "https://ko.wikipedia.org/wiki/쌍용_카이런"
+    }
+   ],
+   "model_years": [
+    {
+     "year": 2007,
+     "from": "2006-09",
+     "changes": "пневмоподвеска, электростояночный тормоз, TPMS, USB/MP3; 2.7 с постоянным AWD",
+     "source": "https://ko.wikipedia.org/wiki/쌍용_카이런"
+    },
+    {
+     "year": 2008,
+     "from": "2007-12",
+     "changes": "добавлена 5-местная версия (без 3-го ряда)",
+     "source": "https://ko.wikipedia.org/wiki/쌍용_카이런"
+    },
+    {
+     "year": 2009,
+     "from": "2008-07",
+     "changes": "все версии — экологичные (저공해), 2.0 с 6AT; МКП только на экспорт",
+     "source": "https://ko.wikipedia.org/wiki/쌍용_카이런"
+    },
+    {
+     "year": 2010,
+     "from": "2010-01",
+     "changes": "версия Brown Edition (коричневый салон)",
+     "source": "https://ko.wikipedia.org/wiki/쌍용_카이런"
+    }
+   ],
+   "bodies": [
+    "suv"
+   ],
+   "engines": [
+    {
+     "fuel": "diesel",
+     "cc": 1998,
+     "name": "2.0 I4 XVT",
+     "ps": 148,
+     "kw": null,
+     "gearbox": "5MT/5AT, с 2008-07 6AT",
+     "drive": "RWD/4WD",
+     "market": "KR",
+     "from": "2005-11",
+     "to": "2011-12",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쌍용_카이런",
+     "note": "145 PS (5MT) / 151 PS (5AT), с 6AT — 148 PS"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 2696,
+     "name": "2.7 I5 XDi",
+     "ps": 172,
+     "kw": null,
+     "gearbox": "5MT/5AT",
+     "drive": "RWD/4WD/AWD",
+     "market": "KR",
+     "from": "2005-06",
+     "to": "2011-12",
+     "phases": [
+      "до рестайлинга",
+      "рестайлинг"
+     ],
+     "source": "https://ko.wikipedia.org/wiki/쌍용_카이런",
+     "note": "170 PS (5MT) / 176 PS (5AT), позже 172; на старте только 4WD, 2WD с 2005-11, AWD с 2006-09"
+    }
+   ],
+   "trims": [
+    "EV5",
+    "LV5",
+    "LV7",
+    "Hyper",
+    "LV6",
+    "LV6 Brown Edition"
+   ],
+   "special_versions": [],
+   "sources": [
+    "https://ko.wikipedia.org/wiki/쌍용_카이런",
+    "https://en.wikipedia.org/wiki/SsangYong_Kyron"
+   ],
+   "notes": "Новая модель группы: в Корее продавался до 12.2011 (5-местный снят в 12.2010). ko: выпуск 08.06.2005, рестайлинг «뉴 카이런» 05.04.2007 (en: «facelift in 2007»). Экспорт до 2015, в Китае до 01.2021. Комплектации — из раздела «라인업» ko, без привязки к моторам.",
+   "bodies_detail": [
+    {
+     "body": "suv",
+     "doors": 5,
+     "seats": [
+      5,
+      7
+     ],
+     "note": "до 2007-12 только 7 мест; 5 мест — 2007-12…2010-12",
+     "source": "https://ko.wikipedia.org/wiki/쌍용_카이런"
+    }
+   ],
+   "trims_detail": [
+    {
+     "name": "EV5",
+     "phase": "до рестайлинга",
+     "from": "2005-06",
+     "to": "2007-04",
+     "engines": [],
+     "source": "https://ko.wikipedia.org/wiki/쌍용_카이런"
+    },
+    {
+     "name": "LV5",
+     "phase": "до рестайлинга",
+     "from": "2005-06",
+     "to": "2007-04",
+     "engines": [],
+     "source": "https://ko.wikipedia.org/wiki/쌍용_카이런"
+    },
+    {
+     "name": "LV7",
+     "phase": "до рестайлинга",
+     "from": "2005-06",
+     "to": "2007-04",
+     "engines": [],
+     "source": "https://ko.wikipedia.org/wiki/쌍용_카이런"
+    },
+    {
+     "name": "Hyper",
+     "phase": "до рестайлинга",
+     "from": "2005-06",
+     "to": "2007-04",
+     "engines": [],
+     "source": "https://ko.wikipedia.org/wiki/쌍용_카이런"
+    },
+    {
+     "name": "LV5",
+     "phase": "рестайлинг",
+     "from": "2007-04",
+     "to": "2011-12",
+     "engines": [],
+     "source": "https://ko.wikipedia.org/wiki/쌍용_카이런"
+    },
+    {
+     "name": "LV6",
+     "phase": "рестайлинг",
+     "from": "2007-04",
+     "to": "2011-12",
+     "engines": [],
+     "source": "https://ko.wikipedia.org/wiki/쌍용_카이런"
+    },
+    {
+     "name": "LV6 Brown Edition",
+     "phase": "рестайлинг",
+     "from": "2010-01",
+     "to": null,
+     "engines": [],
+     "source": "https://ko.wikipedia.org/wiki/쌍용_카이런"
+    },
+    {
+     "name": "LV7",
+     "phase": "рестайлинг",
+     "from": "2007-04",
+     "to": "2011-12",
+     "engines": [],
+     "source": "https://ko.wikipedia.org/wiki/쌍용_카이런"
+    },
+    {
+     "name": "Hyper",
+     "phase": "рестайлинг",
+     "from": "2007-04",
+     "to": "2011-12",
+     "engines": [],
+     "source": "https://ko.wikipedia.org/wiki/쌍용_카이런"
     }
    ]
   }
