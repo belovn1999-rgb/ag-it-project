@@ -1,5 +1,7 @@
 # PROJECT-UMOWY — договоры и документы
 
+> С 23.12.2026 договоры переезжают на платформу: план и решения — [PLATFORM-UMOWY.md](PLATFORM-UMOWY.md). Этот файл — правила старой версии.
+>
 > Тематический файл мозга (`PROJECT_BRAIN.md` §2). Статусы: CONFIRMED / HYPOTHESIS / OPEN.
 
 ## 1. Страницы
