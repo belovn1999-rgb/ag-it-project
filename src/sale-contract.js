@@ -18,7 +18,7 @@ const saleHistoryList = document.querySelector("#saleHistoryList");
 const damageCanvas = document.querySelector("#damageMapCanvas");
 const damageMarksInput = document.querySelector("#damageMarks");
 const clearDamageButton = document.querySelector("#clearDamageMarks");
-const saleTemplateUrl = "./contract-pdf-work/templates/Umowa_Sprzedazy_AG_template.docx?v=20260613-3";
+const saleTemplateUrl = "./contract-pdf-work/templates/Umowa_Sprzedazy_AG_wzor.docx?v=20261223-1";
 const defaultPdfConverterUrl = "/api/convert-docx-to-pdf";
 const W = "http://schemas.openxmlformats.org/wordprocessingml/2006/main";
 const W14 = "http://schemas.microsoft.com/office/word/2010/wordml";
@@ -1130,7 +1130,7 @@ function setBuyerIdentifierLine(root, data) {
     all(node, W, "t")
       .map((text) => text.textContent || "")
       .join("")
-      .includes("NIP: 7211070432"),
+      .includes("[KUPUJACY-NUMER]"),
   );
   if (!paragraph) return;
 
@@ -1150,11 +1150,11 @@ function setBuyerIdentifierLine(root, data) {
 }
 
 function fillBuyerBlock(root, data) {
-  replaceText(root, "P.H.U. Kazimierz Florczyk", data.buyerName);
+  replaceText(root, "[KUPUJACY-NAZWA]", data.buyerName);
   setBuyerIdentifierLine(root, data);
-  replaceText(root, "ul. Targowa 2 18-500 Kolno", data.buyerAddress);
-  replaceText(root, "+48 692 428\u00a0958", data.buyerPhone);
-  replaceText(root, "kazimierz@florczyk.com.pl", data.buyerEmail);
+  replaceText(root, "[KUPUJACY-ADRES]", data.buyerAddress);
+  replaceText(root, "[KUPUJACY-TELEFON]", data.buyerPhone);
+  replaceText(root, "[KUPUJACY-EMAIL]", data.buyerEmail);
 }
 
 function applyBuyerContactBorders(root) {
