@@ -1,0 +1,553 @@
+{
+ "want": {
+  "name": "Adam Kalinowski",
+  "address": "ul. Kolejowa 102/5, 05-092 Łomianki",
+  "identifier": "90010112340",
+  "document": "ABC123456",
+  "phone": "600100205",
+  "email": "adam@example.com"
+ },
+ "exceptions": {
+  "адрес: Kolejowa 102-5, 05-092 Łomianki": {
+   "address": "ul. Kolejowa 102-5, 05-092 Łomianki"
+  }
+ },
+ "forms": [
+  {
+   "id": "разделитель: перенос",
+   "text": "Adam Kalinowski\nul. Kolejowa 102/5, 05-092 Łomianki\nPESEL 90010112340\ndowód osobisty ABC123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "разделитель: пустые строки",
+   "text": "Adam Kalinowski\n\nul. Kolejowa 102/5, 05-092 Łomianki\n\nPESEL 90010112340\n\ndowód osobisty ABC123456\n\ntel. 600 100 205\n\nadam@example.com"
+  },
+  {
+   "id": "разделитель: запятая",
+   "text": "Adam Kalinowski, ul. Kolejowa 102/5, 05-092 Łomianki, PESEL 90010112340, dowód osobisty ABC123456, tel. 600 100 205, adam@example.com"
+  },
+  {
+   "id": "разделитель: точка с запятой",
+   "text": "Adam Kalinowski; ul. Kolejowa 102/5, 05-092 Łomianki; PESEL 90010112340; dowód osobisty ABC123456; tel. 600 100 205; adam@example.com"
+  },
+  {
+   "id": "разделитель: дефис",
+   "text": "Adam Kalinowski - ul. Kolejowa 102/5, 05-092 Łomianki - PESEL 90010112340 - dowód osobisty ABC123456 - tel. 600 100 205 - adam@example.com"
+  },
+  {
+   "id": "разделитель: тире",
+   "text": "Adam Kalinowski – ul. Kolejowa 102/5, 05-092 Łomianki – PESEL 90010112340 – dowód osobisty ABC123456 – tel. 600 100 205 – adam@example.com"
+  },
+  {
+   "id": "разделитель: длинное тире",
+   "text": "Adam Kalinowski — ul. Kolejowa 102/5, 05-092 Łomianki — PESEL 90010112340 — dowód osobisty ABC123456 — tel. 600 100 205 — adam@example.com"
+  },
+  {
+   "id": "разделитель: слэш",
+   "text": "Adam Kalinowski / ul. Kolejowa 102/5, 05-092 Łomianki / PESEL 90010112340 / dowód osobisty ABC123456 / tel. 600 100 205 / adam@example.com"
+  },
+  {
+   "id": "разделитель: черта",
+   "text": "Adam Kalinowski | ul. Kolejowa 102/5, 05-092 Łomianki | PESEL 90010112340 | dowód osobisty ABC123456 | tel. 600 100 205 | adam@example.com"
+  },
+  {
+   "id": "разделитель: пробел",
+   "text": "Adam Kalinowski ul. Kolejowa 102/5, 05-092 Łomianki PESEL 90010112340 dowód osobisty ABC123456 tel. 600 100 205 adam@example.com"
+  },
+  {
+   "id": "разделитель: табуляция",
+   "text": "Adam Kalinowski\tul. Kolejowa 102/5, 05-092 Łomianki\tPESEL 90010112340\tdowód osobisty ABC123456\ttel. 600 100 205\tadam@example.com"
+  },
+  {
+   "id": "разделитель: маркеры",
+   "text": "Adam Kalinowski\n• ul. Kolejowa 102/5, 05-092 Łomianki\n• PESEL 90010112340\n• dowód osobisty ABC123456\n• tel. 600 100 205\n• adam@example.com"
+  },
+  {
+   "id": "разделитель: маркеры -",
+   "text": "Adam Kalinowski\n- ul. Kolejowa 102/5, 05-092 Łomianki\n- PESEL 90010112340\n- dowód osobisty ABC123456\n- tel. 600 100 205\n- adam@example.com"
+  },
+  {
+   "id": "разделитель: запятая без пробела",
+   "text": "Adam Kalinowski,ul. Kolejowa 102/5, 05-092 Łomianki,PESEL 90010112340,dowód osobisty ABC123456,tel. 600 100 205,adam@example.com"
+  },
+  {
+   "id": "без подписей, перенос",
+   "text": "Adam Kalinowski\nul. Kolejowa 102/5, 05-092 Łomianki\n90010112340\nABC123456\n600100205\nadam@example.com"
+  },
+  {
+   "id": "без подписей, запятая",
+   "text": "Adam Kalinowski, ul. Kolejowa 102/5, 05-092 Łomianki, 90010112340, ABC123456, 600100205, adam@example.com"
+  },
+  {
+   "id": "без подписей, дефис",
+   "text": "Adam Kalinowski - ul. Kolejowa 102/5, 05-092 Łomianki - 90010112340 - ABC123456 - 600100205 - adam@example.com"
+  },
+  {
+   "id": "без подписей, пробел",
+   "text": "Adam Kalinowski ul. Kolejowa 102/5, 05-092 Łomianki 90010112340 ABC123456 600100205 adam@example.com"
+  },
+  {
+   "id": "документ: ABC123456",
+   "text": "Adam Kalinowski\nul. Kolejowa 102/5, 05-092 Łomianki\nPESEL 90010112340\nABC123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "документ: ABC 123456",
+   "text": "Adam Kalinowski\nul. Kolejowa 102/5, 05-092 Łomianki\nPESEL 90010112340\nABC 123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "документ: ABC-123456",
+   "text": "Adam Kalinowski\nul. Kolejowa 102/5, 05-092 Łomianki\nPESEL 90010112340\nABC-123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "документ: ABC 123 456",
+   "text": "Adam Kalinowski\nul. Kolejowa 102/5, 05-092 Łomianki\nPESEL 90010112340\nABC 123 456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "документ: abc123456",
+   "text": "Adam Kalinowski\nul. Kolejowa 102/5, 05-092 Łomianki\nPESEL 90010112340\nabc123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "документ: dowód osobisty: ABC 123456",
+   "text": "Adam Kalinowski\nul. Kolejowa 102/5, 05-092 Łomianki\nPESEL 90010112340\ndowód osobisty: ABC 123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "документ: Dowód osobisty seria ABC nr 123456",
+   "text": "Adam Kalinowski\nul. Kolejowa 102/5, 05-092 Łomianki\nPESEL 90010112340\nDowód osobisty seria ABC nr 123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "документ: dowód osobisty nr ABC123456",
+   "text": "Adam Kalinowski\nul. Kolejowa 102/5, 05-092 Łomianki\nPESEL 90010112340\ndowód osobisty nr ABC123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "документ: Dowód osobisty - ABC 123456",
+   "text": "Adam Kalinowski\nul. Kolejowa 102/5, 05-092 Łomianki\nPESEL 90010112340\nDowód osobisty - ABC 123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "документ: dow. os. ABC123456",
+   "text": "Adam Kalinowski\nul. Kolejowa 102/5, 05-092 Łomianki\nPESEL 90010112340\ndow. os. ABC123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "документ: Dow. osob.: ABC123456",
+   "text": "Adam Kalinowski\nul. Kolejowa 102/5, 05-092 Łomianki\nPESEL 90010112340\nDow. osob.: ABC123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "документ: D.O. ABC123456",
+   "text": "Adam Kalinowski\nul. Kolejowa 102/5, 05-092 Łomianki\nPESEL 90010112340\nD.O. ABC123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "документ: DO ABC123456",
+   "text": "Adam Kalinowski\nul. Kolejowa 102/5, 05-092 Łomianki\nPESEL 90010112340\nDO ABC123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "документ: DO: ABC-123456",
+   "text": "Adam Kalinowski\nul. Kolejowa 102/5, 05-092 Łomianki\nPESEL 90010112340\nDO: ABC-123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "документ: do: ABC123456",
+   "text": "Adam Kalinowski\nul. Kolejowa 102/5, 05-092 Łomianki\nPESEL 90010112340\ndo: ABC123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "документ: nr dowodu ABC123456",
+   "text": "Adam Kalinowski\nul. Kolejowa 102/5, 05-092 Łomianki\nPESEL 90010112340\nnr dowodu ABC123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "документ: nr dowodu osobistego: ABC123456",
+   "text": "Adam Kalinowski\nul. Kolejowa 102/5, 05-092 Łomianki\nPESEL 90010112340\nnr dowodu osobistego: ABC123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "документ: numer dowodu: ABC123456",
+   "text": "Adam Kalinowski\nul. Kolejowa 102/5, 05-092 Łomianki\nPESEL 90010112340\nnumer dowodu: ABC123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "документ: Dowód: ABC 123 456",
+   "text": "Adam Kalinowski\nul. Kolejowa 102/5, 05-092 Łomianki\nPESEL 90010112340\nDowód: ABC 123 456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "документ: dowód ABC123456",
+   "text": "Adam Kalinowski\nul. Kolejowa 102/5, 05-092 Łomianki\nPESEL 90010112340\ndowód ABC123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "документ: seria i numer: ABC123456",
+   "text": "Adam Kalinowski\nul. Kolejowa 102/5, 05-092 Łomianki\nPESEL 90010112340\nseria i numer: ABC123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "документ: seria i nr dowodu: ABC 123456",
+   "text": "Adam Kalinowski\nul. Kolejowa 102/5, 05-092 Łomianki\nPESEL 90010112340\nseria i nr dowodu: ABC 123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "документ: dokument ABC123456",
+   "text": "Adam Kalinowski\nul. Kolejowa 102/5, 05-092 Łomianki\nPESEL 90010112340\ndokument ABC123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "документ: ID: ABC123456",
+   "text": "Adam Kalinowski\nul. Kolejowa 102/5, 05-092 Łomianki\nPESEL 90010112340\nID: ABC123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "документ: dowód osobisty⏎ABC123456",
+   "text": "Adam Kalinowski\nul. Kolejowa 102/5, 05-092 Łomianki\nPESEL 90010112340\ndowód osobisty\nABC123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "документ: Dowód osobisty ABC123456 wydany przez Burmistrza",
+   "text": "Adam Kalinowski\nul. Kolejowa 102/5, 05-092 Łomianki\nPESEL 90010112340\nDowód osobisty ABC123456 wydany przez Burmistrza\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "адрес: Kolejowa 102/5⏎05-092 Łomianki",
+   "text": "Adam Kalinowski\nKolejowa 102/5\n05-092 Łomianki\nPESEL 90010112340\ndowód osobisty ABC123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "адрес: Kolejowa 102 m. 5⏎05-092 Łomianki",
+   "text": "Adam Kalinowski\nKolejowa 102 m. 5\n05-092 Łomianki\nPESEL 90010112340\ndowód osobisty ABC123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "адрес: Kolejowa 102 m 5, 05-092 Łomianki",
+   "text": "Adam Kalinowski\nKolejowa 102 m 5, 05-092 Łomianki\nPESEL 90010112340\ndowód osobisty ABC123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "адрес: Kolejowa 102/5 05-092 Łomianki",
+   "text": "Adam Kalinowski\nKolejowa 102/5 05-092 Łomianki\nPESEL 90010112340\ndowód osobisty ABC123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "адрес: ul Kolejowa 102/5 05-092 Łomianki",
+   "text": "Adam Kalinowski\nul Kolejowa 102/5 05-092 Łomianki\nPESEL 90010112340\ndowód osobisty ABC123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "адрес: ul.Kolejowa 102/5, 05-092 Łomianki",
+   "text": "Adam Kalinowski\nul.Kolejowa 102/5, 05-092 Łomianki\nPESEL 90010112340\ndowód osobisty ABC123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "адрес: 05-092 Łomianki ul. Kolejowa 102/5",
+   "text": "Adam Kalinowski\n05-092 Łomianki ul. Kolejowa 102/5\nPESEL 90010112340\ndowód osobisty ABC123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "адрес: 05-092, Łomianki, Kolejowa 102/5",
+   "text": "Adam Kalinowski\n05-092, Łomianki, Kolejowa 102/5\nPESEL 90010112340\ndowód osobisty ABC123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "адрес: Łomianki 05-092, Kolejowa 102/5",
+   "text": "Adam Kalinowski\nŁomianki 05-092, Kolejowa 102/5\nPESEL 90010112340\ndowód osobisty ABC123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "адрес: Łomianki, ul. Kolejowa 102/5, 05-092",
+   "text": "Adam Kalinowski\nŁomianki, ul. Kolejowa 102/5, 05-092\nPESEL 90010112340\ndowód osobisty ABC123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "адрес: Łomianki, Kolejowa 102/5, 05-092",
+   "text": "Adam Kalinowski\nŁomianki, Kolejowa 102/5, 05-092\nPESEL 90010112340\ndowód osobisty ABC123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "адрес: Kolejowa 102/5, Łomianki 05-092",
+   "text": "Adam Kalinowski\nKolejowa 102/5, Łomianki 05-092\nPESEL 90010112340\ndowód osobisty ABC123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "адрес: Kolejowa 102/5, Łomianki, 05-092",
+   "text": "Adam Kalinowski\nKolejowa 102/5, Łomianki, 05-092\nPESEL 90010112340\ndowód osobisty ABC123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "адрес: Łomianki⏎Kolejowa 102/5⏎05-092",
+   "text": "Adam Kalinowski\nŁomianki\nKolejowa 102/5\n05-092\nPESEL 90010112340\ndowód osobisty ABC123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "адрес: ul. Kolejowa 102/5⏎05-092⏎Łomianki",
+   "text": "Adam Kalinowski\nul. Kolejowa 102/5\n05-092\nŁomianki\nPESEL 90010112340\ndowód osobisty ABC123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "адрес: ul. Kolejowa⏎102/5⏎05-092 Łomianki",
+   "text": "Adam Kalinowski\nul. Kolejowa\n102/5\n05-092 Łomianki\nPESEL 90010112340\ndowód osobisty ABC123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "адрес: Kolejowa 102 / 5, 05 - 092 Łomianki",
+   "text": "Adam Kalinowski\nKolejowa 102 / 5, 05 - 092 Łomianki\nPESEL 90010112340\ndowód osobisty ABC123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "адрес: Kolejowa 102/5, 05–092 Łomianki",
+   "text": "Adam Kalinowski\nKolejowa 102/5, 05–092 Łomianki\nPESEL 90010112340\ndowód osobisty ABC123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "адрес: Kolejowa 102/5, 05 092 Łomianki",
+   "text": "Adam Kalinowski\nKolejowa 102/5, 05 092 Łomianki\nPESEL 90010112340\ndowód osobisty ABC123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "адрес: Kolejowa 102/5, 05092 Łomianki",
+   "text": "Adam Kalinowski\nKolejowa 102/5, 05092 Łomianki\nPESEL 90010112340\ndowód osobisty ABC123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "адрес: Adres: Kolejowa 102/5, 05-092 Łomianki",
+   "text": "Adam Kalinowski\nAdres: Kolejowa 102/5, 05-092 Łomianki\nPESEL 90010112340\ndowód osobisty ABC123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "адрес: Adres - Kolejowa 102/5, 05-092 Łomianki",
+   "text": "Adam Kalinowski\nAdres - Kolejowa 102/5, 05-092 Łomianki\nPESEL 90010112340\ndowód osobisty ABC123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "адрес: Adres zam.: Kolejowa 102/5, 05-092 Łomianki",
+   "text": "Adam Kalinowski\nAdres zam.: Kolejowa 102/5, 05-092 Łomianki\nPESEL 90010112340\ndowód osobisty ABC123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "адрес: zam. ul. Kolejowa 102/5 05-092 Łomianki",
+   "text": "Adam Kalinowski\nzam. ul. Kolejowa 102/5 05-092 Łomianki\nPESEL 90010112340\ndowód osobisty ABC123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "адрес: Adres:⏎Kolejowa 102/5⏎05-092 Łomianki",
+   "text": "Adam Kalinowski\nAdres:\nKolejowa 102/5\n05-092 Łomianki\nPESEL 90010112340\ndowód osobisty ABC123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "адрес: Ulica: Kolejowa⏎Nr domu: 102⏎Nr mieszkania: 5⏎Kod pocztowy: 05-092⏎Miasto: Łomianki",
+   "text": "Adam Kalinowski\nUlica: Kolejowa\nNr domu: 102\nNr mieszkania: 5\nKod pocztowy: 05-092\nMiasto: Łomianki\nPESEL 90010112340\ndowód osobisty ABC123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "адрес: ulica Kolejowa 102 lok. 5, 05-092 Łomianki",
+   "text": "Adam Kalinowski\nulica Kolejowa 102 lok. 5, 05-092 Łomianki\nPESEL 90010112340\ndowód osobisty ABC123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "адрес: Kolejowa 102 mieszkanie 5, 05-092 Łomianki",
+   "text": "Adam Kalinowski\nKolejowa 102 mieszkanie 5, 05-092 Łomianki\nPESEL 90010112340\ndowód osobisty ABC123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "адрес: Kolejowa 102-5, 05-092 Łomianki",
+   "text": "Adam Kalinowski\nKolejowa 102-5, 05-092 Łomianki\nPESEL 90010112340\ndowód osobisty ABC123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "адрес: ul. Kolejowa nr 102/5, 05-092 Łomianki",
+   "text": "Adam Kalinowski\nul. Kolejowa nr 102/5, 05-092 Łomianki\nPESEL 90010112340\ndowód osobisty ABC123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "адрес: ul. Kolejowa 102/5; 05-092 Łomianki",
+   "text": "Adam Kalinowski\nul. Kolejowa 102/5; 05-092 Łomianki\nPESEL 90010112340\ndowód osobisty ABC123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "адрес: Kolejowa 102/5, 05-092 ŁOMIANKI, woj. mazowieckie, Polska",
+   "text": "Adam Kalinowski\nKolejowa 102/5, 05-092 ŁOMIANKI, woj. mazowieckie, Polska\nPESEL 90010112340\ndowód osobisty ABC123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "адрес: Kolejowa 102/5 - 05-092 - Łomianki",
+   "text": "Adam Kalinowski\nKolejowa 102/5 - 05-092 - Łomianki\nPESEL 90010112340\ndowód osobisty ABC123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "адрес: 05-092 Łomianki⏎Kolejowa 102/5",
+   "text": "Adam Kalinowski\n05-092 Łomianki\nKolejowa 102/5\nPESEL 90010112340\ndowód osobisty ABC123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "PESEL: PESEL: 900101 12340",
+   "text": "Adam Kalinowski\nul. Kolejowa 102/5, 05-092 Łomianki\nPESEL: 900101 12340\ndowód osobisty ABC123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "PESEL: PESEL-90010112340",
+   "text": "Adam Kalinowski\nul. Kolejowa 102/5, 05-092 Łomianki\nPESEL-90010112340\ndowód osobisty ABC123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "PESEL: PESEL - 90010112340",
+   "text": "Adam Kalinowski\nul. Kolejowa 102/5, 05-092 Łomianki\nPESEL - 90010112340\ndowód osobisty ABC123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "PESEL: pesel nr 90010112340",
+   "text": "Adam Kalinowski\nul. Kolejowa 102/5, 05-092 Łomianki\npesel nr 90010112340\ndowód osobisty ABC123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "PESEL: Nr PESEL: 90010112340",
+   "text": "Adam Kalinowski\nul. Kolejowa 102/5, 05-092 Łomianki\nNr PESEL: 90010112340\ndowód osobisty ABC123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "PESEL: PESEL:⏎90010112340",
+   "text": "Adam Kalinowski\nul. Kolejowa 102/5, 05-092 Łomianki\nPESEL:\n90010112340\ndowód osobisty ABC123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "PESEL: 90 01 01 12340",
+   "text": "Adam Kalinowski\nul. Kolejowa 102/5, 05-092 Łomianki\n90 01 01 12340\ndowód osobisty ABC123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "PESEL: PESEL 90010112340.",
+   "text": "Adam Kalinowski\nul. Kolejowa 102/5, 05-092 Łomianki\nPESEL 90010112340.\ndowód osobisty ABC123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "телефон: 600-100-205",
+   "text": "Adam Kalinowski\nul. Kolejowa 102/5, 05-092 Łomianki\nPESEL 90010112340\ndowód osobisty ABC123456\n600-100-205\nadam@example.com"
+  },
+  {
+   "id": "телефон: 600.100.205",
+   "text": "Adam Kalinowski\nul. Kolejowa 102/5, 05-092 Łomianki\nPESEL 90010112340\ndowód osobisty ABC123456\n600.100.205\nadam@example.com"
+  },
+  {
+   "id": "телефон: +48600100205",
+   "text": "Adam Kalinowski\nul. Kolejowa 102/5, 05-092 Łomianki\nPESEL 90010112340\ndowód osobisty ABC123456\n+48600100205\nadam@example.com"
+  },
+  {
+   "id": "телефон: +48 600-100-205",
+   "text": "Adam Kalinowski\nul. Kolejowa 102/5, 05-092 Łomianki\nPESEL 90010112340\ndowód osobisty ABC123456\n+48 600-100-205\nadam@example.com"
+  },
+  {
+   "id": "телефон: tel:600100205",
+   "text": "Adam Kalinowski\nul. Kolejowa 102/5, 05-092 Łomianki\nPESEL 90010112340\ndowód osobisty ABC123456\ntel:600100205\nadam@example.com"
+  },
+  {
+   "id": "телефон: Tel.: +48 600 100 205",
+   "text": "Adam Kalinowski\nul. Kolejowa 102/5, 05-092 Łomianki\nPESEL 90010112340\ndowód osobisty ABC123456\nTel.: +48 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "телефон: telefon - 600 100 205",
+   "text": "Adam Kalinowski\nul. Kolejowa 102/5, 05-092 Łomianki\nPESEL 90010112340\ndowód osobisty ABC123456\ntelefon - 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "телефон: kom 600100205",
+   "text": "Adam Kalinowski\nul. Kolejowa 102/5, 05-092 Łomianki\nPESEL 90010112340\ndowód osobisty ABC123456\nkom 600100205\nadam@example.com"
+  },
+  {
+   "id": "телефон: 48 600 100 205",
+   "text": "Adam Kalinowski\nul. Kolejowa 102/5, 05-092 Łomianki\nPESEL 90010112340\ndowód osobisty ABC123456\n48 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "телефон: 0048600100205",
+   "text": "Adam Kalinowski\nul. Kolejowa 102/5, 05-092 Łomianki\nPESEL 90010112340\ndowód osobisty ABC123456\n0048600100205\nadam@example.com"
+  },
+  {
+   "id": "телефон: nr tel. 600100205",
+   "text": "Adam Kalinowski\nul. Kolejowa 102/5, 05-092 Łomianki\nPESEL 90010112340\ndowód osobisty ABC123456\nnr tel. 600100205\nadam@example.com"
+  },
+  {
+   "id": "телефон: Telefon kontaktowy: 600 100 205",
+   "text": "Adam Kalinowski\nul. Kolejowa 102/5, 05-092 Łomianki\nPESEL 90010112340\ndowód osobisty ABC123456\nTelefon kontaktowy: 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "телефон: 600 10 02 05",
+   "text": "Adam Kalinowski\nul. Kolejowa 102/5, 05-092 Łomianki\nPESEL 90010112340\ndowód osobisty ABC123456\n600 10 02 05\nadam@example.com"
+  },
+  {
+   "id": "телефон: (+48) 600 100 205",
+   "text": "Adam Kalinowski\nul. Kolejowa 102/5, 05-092 Łomianki\nPESEL 90010112340\ndowód osobisty ABC123456\n(+48) 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "телефон: tel./fax 600100205",
+   "text": "Adam Kalinowski\nul. Kolejowa 102/5, 05-092 Łomianki\nPESEL 90010112340\ndowód osobisty ABC123456\ntel./fax 600100205\nadam@example.com"
+  },
+  {
+   "id": "имя: KALINOWSKI ADAM",
+   "text": "KALINOWSKI ADAM\nul. Kolejowa 102/5, 05-092 Łomianki\nPESEL 90010112340\ndowód osobisty ABC123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "имя: Kalinowski, Adam",
+   "text": "Kalinowski, Adam\nul. Kolejowa 102/5, 05-092 Łomianki\nPESEL 90010112340\ndowód osobisty ABC123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "имя: Imię i nazwisko - Adam Kalinowski",
+   "text": "Imię i nazwisko - Adam Kalinowski\nul. Kolejowa 102/5, 05-092 Łomianki\nPESEL 90010112340\ndowód osobisty ABC123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "имя: Imię: Adam⏎Nazwisko: Kalinowski",
+   "text": "Imię: Adam\nNazwisko: Kalinowski\nul. Kolejowa 102/5, 05-092 Łomianki\nPESEL 90010112340\ndowód osobisty ABC123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "имя: Imię Adam Nazwisko Kalinowski",
+   "text": "Imię Adam Nazwisko Kalinowski\nul. Kolejowa 102/5, 05-092 Łomianki\nPESEL 90010112340\ndowód osobisty ABC123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "имя: Pan Adam Kalinowski",
+   "text": "Pan Adam Kalinowski\nul. Kolejowa 102/5, 05-092 Łomianki\nPESEL 90010112340\ndowód osobisty ABC123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "имя: Klient Adam Kalinowski",
+   "text": "Klient Adam Kalinowski\nul. Kolejowa 102/5, 05-092 Łomianki\nPESEL 90010112340\ndowód osobisty ABC123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "имя: adam kalinowski",
+   "text": "adam kalinowski\nul. Kolejowa 102/5, 05-092 Łomianki\nPESEL 90010112340\ndowód osobisty ABC123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "имя: Adam  Kalinowski",
+   "text": "Adam  Kalinowski\nul. Kolejowa 102/5, 05-092 Łomianki\nPESEL 90010112340\ndowód osobisty ABC123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "имя: Adam⏎Kalinowski",
+   "text": "Adam\nKalinowski\nul. Kolejowa 102/5, 05-092 Łomianki\nPESEL 90010112340\ndowód osobisty ABC123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "имя: Dane do umowy:⏎Adam Kalinowski",
+   "text": "Dane do umowy:\nAdam Kalinowski\nul. Kolejowa 102/5, 05-092 Łomianki\nPESEL 90010112340\ndowód osobisty ABC123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "имя: Dzień dobry, przesyłam dane⏎Adam Kalinowski",
+   "text": "Dzień dobry, przesyłam dane\nAdam Kalinowski\nul. Kolejowa 102/5, 05-092 Łomianki\nPESEL 90010112340\ndowód osobisty ABC123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "порядок: napdte",
+   "text": "Adam Kalinowski\nul. Kolejowa 102/5, 05-092 Łomianki\nPESEL 90010112340\ndowód osobisty ABC123456\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "порядок без подписей: napdte",
+   "text": "Adam Kalinowski\nul. Kolejowa 102/5, 05-092 Łomianki\n90010112340\nABC123456\n600100205\nadam@example.com"
+  },
+  {
+   "id": "порядок без подписей, запятые: napdte",
+   "text": "Adam Kalinowski, ul. Kolejowa 102/5, 05-092 Łomianki, 90010112340, ABC123456, 600100205, adam@example.com"
+  },
+  {
+   "id": "порядок: etdpan",
+   "text": "adam@example.com\ntel. 600 100 205\ndowód osobisty ABC123456\nPESEL 90010112340\nul. Kolejowa 102/5, 05-092 Łomianki\nAdam Kalinowski"
+  },
+  {
+   "id": "порядок без подписей: etdpan",
+   "text": "adam@example.com\n600100205\nABC123456\n90010112340\nul. Kolejowa 102/5, 05-092 Łomianki\nAdam Kalinowski"
+  },
+  {
+   "id": "порядок без подписей, запятые: etdpan",
+   "text": "adam@example.com, 600100205, ABC123456, 90010112340, ul. Kolejowa 102/5, 05-092 Łomianki, Adam Kalinowski"
+  },
+  {
+   "id": "порядок: pdnaet",
+   "text": "PESEL 90010112340\ndowód osobisty ABC123456\nAdam Kalinowski\nul. Kolejowa 102/5, 05-092 Łomianki\nadam@example.com\ntel. 600 100 205"
+  },
+  {
+   "id": "порядок без подписей: pdnaet",
+   "text": "90010112340\nABC123456\nAdam Kalinowski\nul. Kolejowa 102/5, 05-092 Łomianki\nadam@example.com\n600100205"
+  },
+  {
+   "id": "порядок без подписей, запятые: pdnaet",
+   "text": "90010112340, ABC123456, Adam Kalinowski, ul. Kolejowa 102/5, 05-092 Łomianki, adam@example.com, 600100205"
+  },
+  {
+   "id": "порядок: dapnet",
+   "text": "dowód osobisty ABC123456\nul. Kolejowa 102/5, 05-092 Łomianki\nPESEL 90010112340\nAdam Kalinowski\nadam@example.com\ntel. 600 100 205"
+  },
+  {
+   "id": "порядок без подписей: dapnet",
+   "text": "ABC123456\nul. Kolejowa 102/5, 05-092 Łomianki\n90010112340\nAdam Kalinowski\nadam@example.com\n600100205"
+  },
+  {
+   "id": "порядок без подписей, запятые: dapnet",
+   "text": "ABC123456, ul. Kolejowa 102/5, 05-092 Łomianki, 90010112340, Adam Kalinowski, adam@example.com, 600100205"
+  },
+  {
+   "id": "порядок: anptde",
+   "text": "ul. Kolejowa 102/5, 05-092 Łomianki\nAdam Kalinowski\nPESEL 90010112340\ntel. 600 100 205\ndowód osobisty ABC123456\nadam@example.com"
+  },
+  {
+   "id": "порядок без подписей: anptde",
+   "text": "ul. Kolejowa 102/5, 05-092 Łomianki\nAdam Kalinowski\n90010112340\n600100205\nABC123456\nadam@example.com"
+  },
+  {
+   "id": "порядок без подписей, запятые: anptde",
+   "text": "ul. Kolejowa 102/5, 05-092 Łomianki, Adam Kalinowski, 90010112340, 600100205, ABC123456, adam@example.com"
+  },
+  {
+   "id": "порядок: tenpda",
+   "text": "tel. 600 100 205\nadam@example.com\nAdam Kalinowski\nPESEL 90010112340\ndowód osobisty ABC123456\nul. Kolejowa 102/5, 05-092 Łomianki"
+  },
+  {
+   "id": "порядок без подписей: tenpda",
+   "text": "600100205\nadam@example.com\nAdam Kalinowski\n90010112340\nABC123456\nul. Kolejowa 102/5, 05-092 Łomianki"
+  },
+  {
+   "id": "порядок без подписей, запятые: tenpda",
+   "text": "600100205, adam@example.com, Adam Kalinowski, 90010112340, ABC123456, ul. Kolejowa 102/5, 05-092 Łomianki"
+  },
+  {
+   "id": "порядок: dnapte",
+   "text": "dowód osobisty ABC123456\nAdam Kalinowski\nul. Kolejowa 102/5, 05-092 Łomianki\nPESEL 90010112340\ntel. 600 100 205\nadam@example.com"
+  },
+  {
+   "id": "порядок без подписей: dnapte",
+   "text": "ABC123456\nAdam Kalinowski\nul. Kolejowa 102/5, 05-092 Łomianki\n90010112340\n600100205\nadam@example.com"
+  },
+  {
+   "id": "порядок без подписей, запятые: dnapte",
+   "text": "ABC123456, Adam Kalinowski, ul. Kolejowa 102/5, 05-092 Łomianki, 90010112340, 600100205, adam@example.com"
+  }
+ ]
+}

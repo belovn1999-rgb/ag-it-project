@@ -10,12 +10,12 @@
 Пользователь вставляет произвольный текст в `Dane wejściowe`, например:
 
 ```text
-Adam Kaliszewski
-Żeromskiego 3/32
-01-887 Warszawa
-DO: DBY460352
-PESEL: 79092600814
-+48 669 050 903
+Adam Kalinowski
+Słowackiego 3/32
+01-234 Warszawa
+DO: DEF123450
+PESEL: 90010112340
++48 600 100 205
 adam@example.com
 ```
 
@@ -193,8 +193,8 @@ function parseDocumentValue(text) {
 
 Поддерживаемые варианты:
 
-- `DO: DBY460352`
-- `Dowód osobisty DBY460352`
+- `DO: DEF123450`
+- `Dowód osobisty DEF123450`
 - `paszport ...`
 - `karta pobytu ...`
 

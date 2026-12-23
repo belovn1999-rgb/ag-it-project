@@ -20,10 +20,10 @@ for (const sample of cases) {
 }
 
 test("a phone written without + that happens to pass the PESEL checksum is still a phone when bracketed", () => {
-  assert.ok(peselChecksumValid("48669050903"));
-  const got = recognizeClient("Adam Kaliszewski\n(+48) 669 050 903\n79092600814");
-  assert.equal(got.phone, "669050903");
-  assert.equal(got.identifier, "79092600814");
+  assert.ok(peselChecksumValid("48600100205"));
+  const got = recognizeClient("Adam Kalinowski\n(+48) 600 100 205\n90010112340");
+  assert.equal(got.phone, "600100205");
+  assert.equal(got.identifier, "90010112340");
 });
 
 test("company names that start like a label stay whole", () => {
@@ -46,7 +46,7 @@ test("generated variants of six clients all land in the right fields", () => {
     return copy;
   };
   const clients = [
-    ["Adam", "Kaliszewski", "", "Żeromskiego 3/32", "01-887", "Warszawa", "79092600814", "669050903"],
+    ["Adam", "Kalinowski", "", "Słowackiego 3/32", "01-234", "Warszawa", "90010112340", "600100205"],
     ["Anna", "Kowalska", "ul. ", "Kolejowa 102", "05-092", "Łomianki", "85010112345", "601234567"],
     ["Katarzyna", "Zielińska", "al. ", "Jerozolimskie 65/79", "00-697", "Warszawa", "90020254321", "501222333"],
     ["Siarhei", "Ivanou", "", "Polna 8/12", "61-001", "Poznań", "88030354321", "512345678"],

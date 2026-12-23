@@ -7,11 +7,11 @@ const outputPath = path.resolve(process.env.OUTPUT_PATH || "outputs/contract-lay
 const chromePath = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome";
 
 const sample = [
-  "Zleceniodawca: Jolanta Piasek",
-  "Adres: ul. Sloneczna 21A/65, 85-862 Bydgoszcz",
-  "PESEL: 72042815966",
-  "Telefon: +48 669 050 903",
-  "E-mail: jolanta@example.com",
+  "Zleceniodawca: Anna Testowa",
+  "Adres: ul. Testowa 1A/2, 00-001 Warszawa",
+  "PESEL: 90010112340",
+  "Telefon: +48 600 100 205",
+  "E-mail: anna@example.com",
   "Auto: Mercedes-Benz Klasa E 220d Avantgarde Kombi Bardzo Dlugi Opis Testowy",
   "VIN: WDD2132041A123456",
   "Cena: 124 700 PLN",
@@ -28,7 +28,7 @@ const routes = [
     panel: ".paste-panel",
     status: "#status",
     expectedNameSelector: "#clientName",
-    expectedName: "Jolanta Piasek",
+    expectedName: "Anna Testowa",
   },
   {
     id: "02-sale",
@@ -40,7 +40,7 @@ const routes = [
     panel: ".paste-panel",
     status: "#saleStatus",
     expectedNameSelector: '[name="buyerName"]',
-    expectedName: "Jolanta Piasek",
+    expectedName: "Anna Testowa",
   },
   {
     id: "03-export",
@@ -52,7 +52,7 @@ const routes = [
     panel: ".paste-panel",
     status: "#status",
     expectedNameSelector: "#clientName",
-    expectedName: "Jolanta Piasek",
+    expectedName: "Anna Testowa",
   },
 ];
 

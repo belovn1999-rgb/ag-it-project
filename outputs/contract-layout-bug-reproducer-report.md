@@ -18,7 +18,7 @@ Viewport: `375x667`.
 
 Before the fix, contract 02 reproduced two failures on the public GitHub Pages site:
 
-- `Rozpoznaj dane` parsed the buyer name as `Zleceniodawca: Jolanta Piasek` instead of `Jolanta Piasek`.
+- `Rozpoznaj dane` parsed the buyer name as `Zleceniodawca: Anna Testowa` instead of `Anna Testowa`.
 - After `DOCX` and `PDF`, the left `Dane wejściowe` panel overflowed horizontally: `panelScrollWidth 506 > panelClientWidth 341`.
 
 Contracts 01 and 03 did not reproduce the layout failure with the same fixture.

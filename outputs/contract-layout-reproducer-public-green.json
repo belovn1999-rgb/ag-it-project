@@ -4,12 +4,12 @@
     "width": 375,
     "height": 667
   },
-  "sample": "Zleceniodawca: Jolanta Piasek\nAdres: ul. Sloneczna 21A/65, 85-862 Bydgoszcz\nPESEL: 72042815966\nTelefon: +48 669 050 903\nE-mail: jolanta@example.com\nAuto: Mercedes-Benz Klasa E 220d Avantgarde Kombi Bardzo Dlugi Opis Testowy\nVIN: WDD2132041A123456\nCena: 124 700 PLN",
+  "sample": "Zleceniodawca: Anna Testowa\nAdres: ul. Testowa 1A/2, 00-001 Warszawa\nPESEL: 90010112340\nTelefon: +48 600 100 205\nE-mail: anna@example.com\nAuto: Mercedes-Benz Klasa E 220d Avantgarde Kombi Bardzo Dlugi Opis Testowy\nVIN: WDD2132041A123456\nCena: 124 700 PLN",
   "routes": [
     {
       "id": "01-poland",
       "url": "https://belovn1999-rgb.github.io/autogood-kalkulatory/pdf.html?reproducer=contract-layout",
-      "parsedName": "Jolanta Piasek",
+      "parsedName": "Anna Testowa",
       "before": {
         "x": 16,
         "width": 343,
@@ -57,7 +57,7 @@
     {
       "id": "02-sale",
       "url": "https://belovn1999-rgb.github.io/autogood-kalkulatory/umowa-sprzedazy.html?reproducer=contract-layout",
-      "parsedName": "Jolanta Piasek",
+      "parsedName": "Anna Testowa",
       "before": {
         "x": 16,
         "width": 343,
@@ -105,7 +105,7 @@
     {
       "id": "03-export",
       "url": "https://belovn1999-rgb.github.io/autogood-kalkulatory/pdf.html?variant=export&reproducer=contract-layout",
-      "parsedName": "Jolanta Piasek",
+      "parsedName": "Anna Testowa",
       "before": {
         "x": 16,
         "width": 343,

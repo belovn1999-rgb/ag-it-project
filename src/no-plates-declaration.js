@@ -93,8 +93,8 @@ const requiredFields = {
   ],
 };
 
-/* Values the two purchase variants have in common, carried across when the
-   user switches so nothing has to be typed twice. */
+/* Values the two purchase variants have in common, so nothing has to be typed
+   twice. */
 const sharedFieldNames = ["vehicleMakeModel", "vehicleVin"];
 
 let declarationFontBytesPromise;
@@ -161,13 +161,13 @@ function declarationType(data = collectData()) {
   return data.clientGender === "woman" ? "Klient - Pani" : "Klient - Pan";
 }
 
-function carrySharedValues() {
-  sharedFieldNames.forEach((name) => {
-    const source = [...declarationForm.querySelectorAll(`[name="${name}"]`)].find(
-      (field) => field.closest("[hidden]") && field.value.trim(),
-    );
-    const target = visibleField(name);
-    if (source && target && !target.value.trim()) target.value = source.value;
+/* Both variants show the same car: a value typed in one of them is written to
+   the other at once. Filling only empty fields on the switch left the previous
+   VIN in the second variant after a correction in the first. */
+function mirrorSharedValue(input) {
+  if (!sharedFieldNames.includes(input?.name)) return;
+  declarationForm.querySelectorAll(`[name="${input.name}"]`).forEach((field) => {
+    if (field !== input) field.value = input.value;
   });
 }
 
@@ -176,7 +176,6 @@ function updateVariant() {
   genderChoice.hidden = !direct;
   autogoodFields.hidden = direct;
   directFields.hidden = !direct;
-  carrySharedValues();
 
   hintEl.textContent = direct
     ? "Wybierz Pan albo Pani i uzupełnij dane właściciela pojazdu."
@@ -601,8 +600,12 @@ const storageErrorMessage =
 
 function saveToHistory(data) {
   const signature = JSON.stringify(data);
-  const entries = readHistory().filter((entry) => JSON.stringify(entry.data) !== signature);
-  entries.unshift({ id: String(Date.now()), savedAt: new Date().toISOString(), data, pinned: false });
+  const same = (entry) => JSON.stringify(entry.data) === signature;
+  const saved = readHistory();
+  const entries = saved.filter((entry) => !same(entry));
+  // Saved again, the declaration keeps its star.
+  const pinned = saved.some((entry) => entry.pinned && same(entry));
+  entries.unshift({ id: String(Date.now()), savedAt: new Date().toISOString(), data, pinned });
   if (!writeHistory(entries)) return false;
   renderHistory();
   return true;
@@ -806,6 +809,7 @@ function handleVinBlur(input) {
   const normalized = normalizeVin(input.value);
   if (normalized !== input.value) {
     input.value = normalized;
+    mirrorSharedValue(input);
     schedulePreview();
     saveDraft();
   }
@@ -821,6 +825,7 @@ document.querySelectorAll('input[name="purchaseMode"], input[name="clientGender"
 });
 
 declarationForm.addEventListener("input", (event) => {
+  mirrorSharedValue(event.target);
   event.target.closest(".field")?.classList.remove("field--invalid");
   const note = event.target.closest(".field")?.querySelector(".field-error");
   if (note) {

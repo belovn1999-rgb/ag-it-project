@@ -1,24 +1,24 @@
 [
  {
   "id": "T1 стандарт",
-  "text": "Adam Kaliszewski\nŻeromskiego 3/32\n01-887 Warszawa\nDO: DBY460352\nPESEL: 79092600814\n+48 669 050 903\nadam@example.com",
+  "text": "Adam Kalinowski\nSłowackiego 3/32\n01-234 Warszawa\nDO: DEF123450\nPESEL: 90010112340\n+48 600 100 205\nadam@example.com",
   "want": {
-   "name": "Adam Kaliszewski",
-   "address": "ul. Żeromskiego 3/32, 01-887 Warszawa",
-   "identifier": "79092600814",
-   "phone": "669050903",
+   "name": "Adam Kalinowski",
+   "address": "ul. Słowackiego 3/32, 01-234 Warszawa",
+   "identifier": "90010112340",
+   "phone": "600100205",
    "email": "adam@example.com",
    "type": "person"
   }
  },
  {
   "id": "T2 фамилия первой, адрес задом наперёд, E-mail в той же строке",
-  "text": "Kaliszewski Adam\nAdres: 01-887 Warszawa, ul. Żeromskiego 3/32 E-mail: adam@example.com\nTel. 669050903\nPESEL 79092600814",
+  "text": "Kalinowski Adam\nAdres: 01-234 Warszawa, ul. Słowackiego 3/32 E-mail: adam@example.com\nTel. 600100205\nPESEL 90010112340",
   "want": {
-   "name": "Adam Kaliszewski",
-   "address": "ul. Żeromskiego 3/32, 01-887 Warszawa",
-   "identifier": "79092600814",
-   "phone": "669050903",
+   "name": "Adam Kalinowski",
+   "address": "ul. Słowackiego 3/32, 01-234 Warszawa",
+   "identifier": "90010112340",
+   "phone": "600100205",
    "email": "adam@example.com",
    "type": "person"
   }
@@ -80,12 +80,12 @@
  },
  {
   "id": "T8 без подписей, PESEL и телефон голыми числами",
-  "text": "Marek Zieliński\n79092600814\n669050903\nKolejowa 102, 05-092 Łomianki",
+  "text": "Marek Zieliński\n90010112340\n600100205\nKolejowa 102, 05-092 Łomianki",
   "want": {
    "name": "Marek Zieliński",
    "address": "ul. Kolejowa 102, 05-092 Łomianki",
-   "identifier": "79092600814",
-   "phone": "669050903",
+   "identifier": "90010112340",
+   "phone": "600100205",
    "type": "person"
   }
  },
@@ -121,12 +121,12 @@
  },
  {
   "id": "T12 PESEL и телефон в одной строке без подписей",
-  "text": "Piotr Mazur 79092600814 669050903\nPolna 8, 61-001 Poznań",
+  "text": "Piotr Mazur 90010112340 600100205\nPolna 8, 61-001 Poznań",
   "want": {
    "name": "Piotr Mazur",
    "address": "ul. Polna 8, 61-001 Poznań",
-   "identifier": "79092600814",
-   "phone": "669050903",
+   "identifier": "90010112340",
+   "phone": "600100205",
    "type": "person"
   }
  },
@@ -320,11 +320,11 @@
  },
  {
   "id": "V7 индекс и город, затем улица, затем имя",
-  "text": "05-092 Łomianki, ul. Kolejowa 102, Piotr Mazur, 79092600814",
+  "text": "05-092 Łomianki, ul. Kolejowa 102, Piotr Mazur, 90010112340",
   "want": {
    "name": "Piotr Mazur",
    "address": "ul. Kolejowa 102, 05-092 Łomianki",
-   "identifier": "79092600814",
+   "identifier": "90010112340",
    "type": "person"
   }
  },
@@ -351,11 +351,11 @@
  },
  {
   "id": "V10 Imię/Nazwisko с адресом в строке",
-  "text": "Imię: Adam; Nazwisko: Kaliszewski; Adres: Żeromskiego 3 m. 32, 01-887 Warszawa; PESEL: 79092600814",
+  "text": "Imię: Adam; Nazwisko: Kalinowski; Adres: Słowackiego 3 m. 32, 01-234 Warszawa; PESEL: 90010112340",
   "want": {
-   "name": "Adam Kaliszewski",
-   "address": "ul. Żeromskiego 3/32, 01-887 Warszawa",
-   "identifier": "79092600814",
+   "name": "Adam Kalinowski",
+   "address": "ul. Słowackiego 3/32, 01-234 Warszawa",
+   "identifier": "90010112340",
    "type": "person"
   }
  },
@@ -370,7 +370,7 @@
  },
  {
   "id": "W2 PESEL и NIP вместе — NIP, фирма",
-  "text": "Jan Nowak\nPESEL: 79092600814\nNIP: 521-387-45-67",
+  "text": "Jan Nowak\nPESEL: 90010112340\nNIP: 521-387-45-67",
   "want": {
    "identifier": "5213874567",
    "type": "company"
@@ -378,9 +378,9 @@
  },
  {
   "id": "W3 только PESEL — физлицо",
-  "text": "Jan Nowak\n79092600814",
+  "text": "Jan Nowak\n90010112340",
   "want": {
-   "identifier": "79092600814",
+   "identifier": "90010112340",
    "type": "person",
    "name": "Jan Nowak"
   }

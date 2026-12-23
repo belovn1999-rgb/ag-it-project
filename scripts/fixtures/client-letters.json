@@ -1,0 +1,302 @@
+[
+ {
+  "text": "Dzień dobry,\nprzesyłam dane do umowy:\n\nJan Kowalski\nul. Prosta 12 m. 4\n00-001 Warszawa\nPESEL 99070613053\nDowód ABC 123456\ntel 600 700 800\njan.kowalski@example.com\n\nPozdrawiam\nJan Kowalski",
+  "want": {
+   "type": "person",
+   "name": "Jan Kowalski",
+   "address": "ul. Prosta 12/4, 00-001 Warszawa",
+   "identifier": "99070613053",
+   "document": "dowód osobisty ABC123456",
+   "phone": "600700800",
+   "email": "jan.kowalski@example.com"
+  }
+ },
+ {
+  "text": "Imię i nazwisko\nJan Kowalski\nAdres zamieszkania\nul. Prosta 12/4, 00-001 Warszawa\nPESEL\n99070613053\nSeria i numer dowodu\nABC 123456\nTelefon\n600700800\nE-mail\njan.kowalski@example.com",
+  "want": {
+   "type": "person",
+   "name": "Jan Kowalski",
+   "address": "ul. Prosta 12/4, 00-001 Warszawa",
+   "identifier": "99070613053",
+   "document": "dowód osobisty ABC123456",
+   "phone": "600700800",
+   "email": "jan.kowalski@example.com"
+  }
+ },
+ {
+  "text": "IMIĘ I NAZWISKO/NAZWA: Jan Kowalski\nADRES ZAMIESZKANIA / SIEDZIBY: ul. Prosta 12/4, 00-001 Warszawa\nPESEL/NIP: 99070613053\nRODZAJ, NUMER I SERIA DOKUMENTU TOŻSAMOŚCI: dowód osobisty ABC123456\nNR TEL.: +48 600 700 800\nE-MAIL DO AKCEPTACJI I KORESPONDENCJI: jan.kowalski@example.com",
+  "want": {
+   "type": "person",
+   "name": "Jan Kowalski",
+   "address": "ul. Prosta 12/4, 00-001 Warszawa",
+   "identifier": "99070613053",
+   "document": "dowód osobisty ABC123456",
+   "phone": "600700800",
+   "email": "jan.kowalski@example.com"
+  }
+ },
+ {
+  "text": "Kowalski Jan s. Adama, zam. 00-001 Warszawa ul. Prosta 12/4, legitymujący się dowodem osobistym seria ABC nr 123456, PESEL 99070613053, tel. 600700800",
+  "want": {
+   "type": "person",
+   "name": "Jan Kowalski",
+   "address": "ul. Prosta 12/4, 00-001 Warszawa",
+   "identifier": "99070613053",
+   "document": "dowód osobisty ABC123456",
+   "phone": "600700800",
+   "email": ""
+  }
+ },
+ {
+  "text": "Jan Kowalski, zamieszkały w Warszawie (00-001) przy ul. Prostej 12/4, legitymujący się dowodem osobistym ABC123456 wydanym przez Prezydenta m.st. Warszawy, PESEL 99070613053",
+  "want": {
+   "type": "person",
+   "name": "Jan Kowalski",
+   "address": "ul. Prostej 12/4, 00-001",
+   "identifier": "99070613053",
+   "document": "dowód osobisty ABC123456",
+   "phone": "",
+   "email": ""
+  }
+ },
+ {
+  "text": "Siarhei Ivanou\nMP1234567\n220030, Minsk, ul. Lenina 10-5\n+375 29 123 45 67\nivanou@example.com",
+  "want": {
+   "type": "person",
+   "name": "Siarhei Ivanou",
+   "address": "ul. Lenina 10-5, 220030 Minsk",
+   "identifier": "",
+   "document": "paszport MP1234567",
+   "phone": "+375291234567",
+   "email": "ivanou@example.com"
+  }
+ },
+ {
+  "text": "Paszport: 1234567AB\nJan Kowalski",
+  "want": {
+   "type": "person",
+   "name": "Jan Kowalski",
+   "address": "",
+   "identifier": "",
+   "document": "paszport 1234567AB",
+   "phone": "",
+   "email": ""
+  }
+ },
+ {
+  "text": "Ivan Petrenko\npaszport FE123456\nPESEL 99070613053\nul. Prosta 12/4\n00-001 Warszawa",
+  "want": {
+   "type": "person",
+   "name": "Ivan Petrenko",
+   "address": "ul. Prosta 12/4, 00-001 Warszawa",
+   "identifier": "99070613053",
+   "document": "paszport FE123456",
+   "phone": "",
+   "email": ""
+  }
+ },
+ {
+  "text": "karta pobytu RP1234567\nOlena Kovalenko\nProsta 12/4 00-001 Warszawa",
+  "want": {
+   "type": "person",
+   "name": "Olena Kovalenko",
+   "address": "ul. Prosta 12/4, 00-001 Warszawa",
+   "identifier": "",
+   "document": "karta pobytu RP1234567",
+   "phone": "",
+   "email": ""
+  }
+ },
+ {
+  "text": "Jan Kowalski\nWieś Mała 12\n05-300 Mińsk Mazowiecki",
+  "want": {
+   "type": "person",
+   "name": "Jan Kowalski",
+   "address": "ul. Wieś Mała 12, 05-300 Mińsk Mazowiecki",
+   "identifier": "",
+   "document": "",
+   "phone": "",
+   "email": ""
+  }
+ },
+ {
+  "text": "Jan Kowalski\nDąbrowa 15A, 05-300 Dąbrowa",
+  "want": {
+   "type": "person",
+   "name": "Jan Kowalski",
+   "address": "Dąbrowa 15A, 05-300 Dąbrowa",
+   "identifier": "",
+   "document": "",
+   "phone": "",
+   "email": ""
+  }
+ },
+ {
+  "text": "Jan Kowalski ul. Prosta 12/4 Warszawa 00-001 tel. 600700800",
+  "want": {
+   "type": "person",
+   "name": "Jan Kowalski",
+   "address": "ul. Prosta 12/4, 00-001 Warszawa",
+   "identifier": "",
+   "document": "",
+   "phone": "600700800",
+   "email": ""
+  }
+ },
+ {
+  "text": "Jan Kowalski\nProsta 12/4\nWarszawa",
+  "want": {
+   "type": "person",
+   "name": "Jan Kowalski",
+   "address": "ul. Prosta 12/4, Warszawa",
+   "identifier": "",
+   "document": "",
+   "phone": "",
+   "email": ""
+  }
+ },
+ {
+  "text": "Imię i nazwisko: Jan Kowalski\nImię ojca: Adam\nImię matki: Anna\nNazwisko panieńskie matki: Nowak\nData urodzenia: 06.07.1999\nMiejsce urodzenia: Radom\nPESEL: 99070613053\nAdres: ul. Prosta 12/4\n00-001 Warszawa\nNr dowodu: ABC123456\nData ważności: 12.05.2031",
+  "want": {
+   "type": "person",
+   "name": "Jan Kowalski",
+   "address": "ul. Prosta 12/4, 00-001 Warszawa",
+   "identifier": "99070613053",
+   "document": "dowód osobisty ABC123456",
+   "phone": "",
+   "email": ""
+  }
+ },
+ {
+  "text": "TRANS-POL Sp. z o.o.\nul. Fabryczna 7\n30-001 Kraków\nNIP 521-387-45-67\nKRS 0000123456\nREGON 123456789\nJan Kowalski - prezes\n600 700 800\nbiuro@transpol.pl",
+  "want": {
+   "type": "company",
+   "name": "TRANS-POL Sp. z o.o.",
+   "address": "ul. Fabryczna 7, 30-001 Kraków",
+   "identifier": "5213874567",
+   "document": "",
+   "phone": "600700800",
+   "email": "biuro@transpol.pl"
+  }
+ },
+ {
+  "text": "Firma: Jan Kowalski Usługi Transportowe\nNIP: 5213874567\nAdres: Prosta 12, 00-001 Warszawa",
+  "want": {
+   "type": "company",
+   "name": "Jan Kowalski Usługi Transportowe",
+   "address": "ul. Prosta 12, 00-001 Warszawa",
+   "identifier": "5213874567",
+   "document": "",
+   "phone": "",
+   "email": ""
+  }
+ },
+ {
+  "text": "Kowalski Jan PESEL:99070613053 DOWÓD:ABC123456 TEL:600700800 MAIL:jan@example.com ADRES:PROSTA 12/4 00-001 WARSZAWA",
+  "want": {
+   "type": "person",
+   "name": "Jan Kowalski",
+   "address": "ul. Prosta 12/4, 00-001 Warszawa",
+   "identifier": "99070613053",
+   "document": "dowód osobisty ABC123456",
+   "phone": "600700800",
+   "email": "jan@example.com"
+  }
+ },
+ {
+  "text": "Jan Kowalski\nPESEL 99070613053\nABC123456\nauto: BMW X5 2020-2022, diesel, automat, przebieg do 150 000 km\nbudżet 150 000 zł\nzaliczka 5000 zł",
+  "want": {
+   "type": "person",
+   "name": "Jan Kowalski",
+   "address": "",
+   "identifier": "99070613053",
+   "document": "dowód osobisty ABC123456",
+   "phone": "",
+   "email": ""
+  }
+ },
+ {
+  "text": "Jan Kowalski\n600 700 800\nAudi A6 kombi 2019\ndo 120 000 km\nbudżet 100000 PLN",
+  "want": {
+   "type": "person",
+   "name": "Jan Kowalski",
+   "address": "",
+   "identifier": "",
+   "document": "",
+   "phone": "600700800",
+   "email": ""
+  }
+ },
+ {
+  "text": "1. Jan Kowalski\n2. ul. Prosta 12/4, 00-001 Warszawa\n3. 99070613053\n4. ABC123456\n5. 600700800",
+  "want": {
+   "type": "person",
+   "name": "Jan Kowalski",
+   "address": "ul. Prosta 12/4, 00-001 Warszawa",
+   "identifier": "99070613053",
+   "document": "dowód osobisty ABC123456",
+   "phone": "600700800",
+   "email": ""
+  }
+ },
+ {
+  "text": "Jan Kowalski (PESEL: 99070613053), ul. Prosta 12/4, 00-001 Warszawa (dowód: ABC123456)",
+  "want": {
+   "type": "person",
+   "name": "Jan Kowalski",
+   "address": "ul. Prosta 12/4, 00-001 Warszawa",
+   "identifier": "99070613053",
+   "document": "dowód osobisty ABC123456",
+   "phone": "",
+   "email": ""
+  }
+ },
+ {
+  "text": "Anna Maria Kowalska-Nowak\nPlac Wolności 3/7\n90-001 Łódź",
+  "want": {
+   "type": "person",
+   "name": "Anna Kowalska-Nowak",
+   "address": "Plac Wolności 3/7, 90-001 Łódź",
+   "identifier": "",
+   "document": "",
+   "phone": "",
+   "email": ""
+  }
+ },
+ {
+  "text": "Nguyen Van Anh\nul. Prosta 12/4\n00-001 Warszawa\nkarta pobytu nr RF1234567",
+  "want": {
+   "type": "person",
+   "name": "Nguyen Van Anh",
+   "address": "ul. Prosta 12/4, 00-001 Warszawa",
+   "identifier": "",
+   "document": "karta pobytu RF1234567",
+   "phone": "",
+   "email": ""
+  }
+ },
+ {
+  "text": "Aliaksandr Kazlou\nPESEL: 99070613053\nul Prosta 12 / 4 , Warszawa 00 - 001\nTel : 600 - 700 - 800\nDowod : A B C 123456",
+  "want": {
+   "type": "person",
+   "name": "Aliaksandr Kazlou",
+   "address": "ul. Prosta 12/4, 00-001 Warszawa",
+   "identifier": "99070613053",
+   "document": "dowód osobisty ABC123456",
+   "phone": "600700800",
+   "email": ""
+  }
+ },
+ {
+  "text": "adres:prosta 12/4,00-001 warszawa\njan kowalski\npesel:99070613053\ndowód:abc123456",
+  "want": {
+   "type": "person",
+   "name": "Jan Kowalski",
+   "address": "ul. Prosta 12/4, 00-001 Warszawa",
+   "identifier": "99070613053",
+   "document": "dowód osobisty ABC123456",
+   "phone": "",
+   "email": ""
+  }
+ }
+]

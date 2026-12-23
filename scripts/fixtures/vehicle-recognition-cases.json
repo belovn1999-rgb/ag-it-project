@@ -1,0 +1,552 @@
+{
+ "order": [
+  {
+   "text": "Auto: BMW X5\nRok: 2019-2022\nPrzebieg do: 150 000 km\nPaliwo: diesel\nSkrzynia: automat\nNadwozie: SUV\nBudżet: 150 000 zł\nZaliczka: 5 000 zł\nDodatkowe: skóra, hak, kamera\nOczekiwane: panorama",
+   "want": {
+    "make_model": "BMW X5",
+    "years": "2019-2022",
+    "mileage": "150 000",
+    "fuel": "diesel",
+    "gearbox": "automatyczna",
+    "body": "inne: SUV",
+    "required": "skóra, hak, kamera",
+    "expected": "panorama",
+    "budget": "150 000 PLN",
+    "advance": "5 000 PLN"
+   }
+  },
+  {
+   "text": "BMW X5, 2019-2022, diesel, automat, do 150 000 km, SUV, budżet 150 000 zł, zaliczka 5 000 zł",
+   "want": {
+    "make_model": "BMW X5",
+    "years": "2019-2022",
+    "mileage": "150 000",
+    "fuel": "diesel",
+    "gearbox": "automatyczna",
+    "body": "inne: SUV",
+    "required": "",
+    "expected": "",
+    "budget": "150 000 PLN",
+    "advance": "5 000 PLN"
+   }
+  },
+  {
+   "text": "Audi A6 Avant 40 TDI quattro\n2020+\ndo 120 tys km\nautomat\nkombi\nBudżet 130000 PLN\nZaliczka 10%",
+   "want": {
+    "make_model": "Audi A6 Avant 40 TDI quattro",
+    "years": "od 2020",
+    "mileage": "120 000",
+    "fuel": "",
+    "gearbox": "automatyczna",
+    "body": "kombi",
+    "required": "",
+    "expected": "",
+    "budget": "130 000 PLN",
+    "advance": "10% PLN"
+   }
+  },
+  {
+   "text": "Volkswagen Golf VIII 1.5 TSI\nrok 2021\nprzebieg max 80000\nbenzyna\nmanual\nbudżet: 25 000 EUR\nzaliczka 1000 EUR",
+   "want": {
+    "make_model": "Volkswagen Golf VIII 1.5 TSI",
+    "years": "2021",
+    "mileage": "80 000",
+    "fuel": "benzyna",
+    "gearbox": "manualna",
+    "body": "",
+    "required": "",
+    "expected": "",
+    "budget": "25 000 EUR",
+    "advance": "1 000 EUR"
+   }
+  },
+  {
+   "text": "Szukam: Toyota Corolla hybryda 2020 - 2023, kombi, przebieg do 100 000 km, budżet do 95 000 zł brutto",
+   "want": {
+    "make_model": "Toyota Corolla",
+    "years": "2020-2023",
+    "mileage": "100 000",
+    "fuel": "hybryda",
+    "gearbox": "",
+    "body": "kombi",
+    "required": "",
+    "expected": "",
+    "budget": "95 000 PLN",
+    "advance": ""
+   }
+  },
+  {
+   "text": "Mercedes-Benz GLC 220d\nod 2019 roku\nprzebieg do 130.000 km\nBudżet – 140.000,00 zł",
+   "want": {
+    "make_model": "Mercedes-Benz GLC 220d",
+    "years": "od 2019",
+    "mileage": "130 000",
+    "fuel": "",
+    "gearbox": "",
+    "body": "",
+    "required": "",
+    "expected": "",
+    "budget": "140 000 PLN",
+    "advance": ""
+   }
+  },
+  {
+   "text": "Auto - Skoda Octavia; rok - 2020; przebieg - 100000 km; paliwo - benzyna; skrzynia - manualna; budżet - 80 tys. zł; zaliczka - 2 tys. zł",
+   "want": {
+    "make_model": "Skoda Octavia",
+    "years": "2020",
+    "mileage": "100 000",
+    "fuel": "benzyna",
+    "gearbox": "manualna",
+    "body": "",
+    "required": "",
+    "expected": "",
+    "budget": "80 000 PLN",
+    "advance": "2 000 PLN"
+   }
+  },
+  {
+   "text": "Marka: Volvo\nModel: XC60 T8\nRocznik: 2021\nPrzebieg: 60 000\nPaliwo: hybryda plug-in\nBudżet całkowity: 200 000 zł",
+   "want": {
+    "make_model": "Volvo XC60 T8",
+    "years": "2021",
+    "mileage": "60 000",
+    "fuel": "hybryda",
+    "gearbox": "",
+    "body": "",
+    "required": "",
+    "expected": "",
+    "budget": "200 000 PLN",
+    "advance": ""
+   }
+  },
+  {
+   "text": "Marka i model: Kia Sportage\nrok pierwszej rejestracji: 2022\nPrzebieg do (km): 50 000\nRodzaj paliwa: benzyna\nSkrzynia biegów: automatyczna\nTyp nadwozia: SUV",
+   "want": {
+    "make_model": "Kia Sportage",
+    "years": "2022",
+    "mileage": "50 000",
+    "fuel": "benzyna",
+    "gearbox": "automatyczna",
+    "body": "inne: SUV",
+    "required": "",
+    "expected": "",
+    "budget": "",
+    "advance": ""
+   }
+  },
+  {
+   "text": "Samochód: Ford Mustang Mach-E, elektryk, 2021, 40 000 km, budżet 35 tys. euro",
+   "want": {
+    "make_model": "Ford Mustang Mach-E",
+    "years": "2021",
+    "mileage": "40 000",
+    "fuel": "elektryk",
+    "gearbox": "",
+    "body": "",
+    "required": "",
+    "expected": "",
+    "budget": "35 000 EUR",
+    "advance": ""
+   }
+  },
+  {
+   "text": "Land Rover Discovery Sport 2.0 diesel 2020 automat 90 000 km",
+   "want": {
+    "make_model": "Land Rover Discovery Sport 2.0",
+    "years": "2020",
+    "mileage": "90 000",
+    "fuel": "diesel",
+    "gearbox": "automatyczna",
+    "body": "",
+    "required": "",
+    "expected": "",
+    "budget": "",
+    "advance": ""
+   }
+  },
+  {
+   "text": "Opel Insignia Sports Tourer, silnik benzynowy, skrzynia automatyczna, rok prod. 2019",
+   "want": {
+    "make_model": "Opel Insignia Sports Tourer",
+    "years": "2019",
+    "mileage": "",
+    "fuel": "benzyna",
+    "gearbox": "automatyczna",
+    "body": "",
+    "required": "",
+    "expected": "",
+    "budget": "",
+    "advance": ""
+   }
+  },
+  {
+   "text": "Peugeot 2008 2021 benzyna do 60 000 km",
+   "want": {
+    "make_model": "Peugeot 2008",
+    "years": "2021",
+    "mileage": "60 000",
+    "fuel": "benzyna",
+    "gearbox": "",
+    "body": "",
+    "required": "",
+    "expected": "",
+    "budget": "",
+    "advance": ""
+   }
+  },
+  {
+   "text": "Peugeot 3008, od 2019 do 2022, przebieg od 50 000 do 100 000 km, budżet 100-120 tys. zł",
+   "want": {
+    "make_model": "Peugeot 3008",
+    "years": "2019-2022",
+    "mileage": "100 000",
+    "fuel": "",
+    "gearbox": "",
+    "body": "",
+    "required": "",
+    "expected": "",
+    "budget": "120 000 PLN",
+    "advance": ""
+   }
+  },
+  {
+   "text": "Szukam używanej Toyota RAV4 Hybrid, 2019 i nowsza, przebieg 150k, budżet: 120k zł",
+   "want": {
+    "make_model": "Toyota RAV4",
+    "years": "od 2019",
+    "mileage": "150 000",
+    "fuel": "hybryda",
+    "gearbox": "",
+    "body": "",
+    "required": "",
+    "expected": "",
+    "budget": "120 000 PLN",
+    "advance": ""
+   }
+  },
+  {
+   "text": "marka BMW model X3, rok 2020, przebieg 100 tys, silnik diesel, skrzynia automat, budżet 140000",
+   "want": {
+    "make_model": "BMW X3",
+    "years": "2020",
+    "mileage": "100 000",
+    "fuel": "diesel",
+    "gearbox": "automatyczna",
+    "body": "",
+    "required": "",
+    "expected": "",
+    "budget": "140 000 PLN",
+    "advance": ""
+   }
+  },
+  {
+   "text": "bmw x5 g05, 2019-2021, diesel, automat, do 150 tys. km, 200 tys. zł",
+   "want": {
+    "make_model": "BMW X5 G05",
+    "years": "2019-2021",
+    "mileage": "150 000",
+    "fuel": "diesel",
+    "gearbox": "automatyczna",
+    "body": "",
+    "required": "",
+    "expected": "",
+    "budget": "200 000 PLN",
+    "advance": ""
+   }
+  },
+  {
+   "text": "Auto: BMW X5 lub Audi Q7, 2019-2022",
+   "want": {
+    "make_model": "BMW X5 lub Audi Q7",
+    "years": "2019-2022",
+    "mileage": "",
+    "fuel": "",
+    "gearbox": "",
+    "body": "",
+    "required": "",
+    "expected": "",
+    "budget": "",
+    "advance": ""
+   }
+  },
+  {
+   "text": "Wymagania:\n- skóra\n- klimatyzacja automatyczna\n- hak\nOczekiwane:\n- panorama\n- elektryczne fotele\nBudżet: 150000 zł",
+   "want": {
+    "make_model": "",
+    "years": "",
+    "mileage": "",
+    "fuel": "",
+    "gearbox": "",
+    "body": "",
+    "required": "skóra, klimatyzacja automatyczna, hak",
+    "expected": "panorama, elektryczne fotele",
+    "budget": "150 000 PLN",
+    "advance": ""
+   }
+  },
+  {
+   "text": "Audi Q5 2.0 TFSI, 2021 r., wyposażenie: skóra, kamera 360, automatyczna klapa, hak; budżet: 160 000 zł, zaliczka: 10 000 zł",
+   "want": {
+    "make_model": "Audi Q5 2.0 TFSI",
+    "years": "2021",
+    "mileage": "",
+    "fuel": "",
+    "gearbox": "",
+    "body": "",
+    "required": "skóra, kamera 360, automatyczna klapa, hak",
+    "expected": "",
+    "budget": "160 000 PLN",
+    "advance": "10 000 PLN"
+   }
+  },
+  {
+   "text": "VW Passat B8 Variant\nrocznik 2018 - 2020\nprzebieg\n120 000\nbudżet\n70 000 zł",
+   "want": {
+    "make_model": "VW Passat B8 Variant",
+    "years": "2018-2020",
+    "mileage": "120 000",
+    "fuel": "",
+    "gearbox": "",
+    "body": "",
+    "required": "",
+    "expected": "",
+    "budget": "70 000 PLN",
+    "advance": ""
+   }
+  },
+  {
+   "text": "Tesla Model 3 Long Range, 2022, elektryczny, 30 000 km, do 150 000 zł",
+   "want": {
+    "make_model": "Tesla Model 3 Long Range",
+    "years": "2022",
+    "mileage": "30 000",
+    "fuel": "elektryk",
+    "gearbox": "",
+    "body": "",
+    "required": "",
+    "expected": "",
+    "budget": "150 000 PLN",
+    "advance": ""
+   }
+  },
+  {
+   "text": "Mazda CX-5 2.5 benzyna 4x4, 2020-2021, max. 80 tys. km, 95-105 tys. zł",
+   "want": {
+    "make_model": "Mazda CX-5 2.5",
+    "years": "2020-2021",
+    "mileage": "80 000",
+    "fuel": "benzyna",
+    "gearbox": "",
+    "body": "",
+    "required": "",
+    "expected": "",
+    "budget": "105 000 PLN",
+    "advance": ""
+   }
+  },
+  {
+   "text": "Auto: Mercedes E 220 d 4MATIC AMG Line, kombi, 2020/2021, 110.000km, cena 33.500 €",
+   "want": {
+    "make_model": "Mercedes E 220 d 4MATIC AMG Line",
+    "years": "2020-2021",
+    "mileage": "110 000",
+    "fuel": "",
+    "gearbox": "",
+    "body": "kombi",
+    "required": "",
+    "expected": "",
+    "budget": "33 500 EUR",
+    "advance": ""
+   }
+  },
+  {
+   "text": "Budżet: 150 000 zł, Auto: Audi A4, Rok: od 2019, Paliwo: diesel lub benzyna, Skrzynia: automat/manual",
+   "want": {
+    "make_model": "Audi A4",
+    "years": "od 2019",
+    "mileage": "",
+    "fuel": "benzyna+diesel",
+    "gearbox": "automatyczna+manualna",
+    "body": "",
+    "required": "",
+    "expected": "",
+    "budget": "150 000 PLN",
+    "advance": ""
+   }
+  },
+  {
+   "text": "авто: BMW X5, год 2019-2021, пробег до 150 тыс км, дизель, автомат, бюджет 150 000 zł, заличка 5000 zł",
+   "want": {
+    "make_model": "BMW X5",
+    "years": "2019-2021",
+    "mileage": "150 000",
+    "fuel": "diesel",
+    "gearbox": "automatyczna",
+    "body": "",
+    "required": "",
+    "expected": "",
+    "budget": "150 000 PLN",
+    "advance": "5 000 PLN"
+   }
+  },
+  {
+   "text": "Hyundai Tucson, nie starszy niż 2020, przebieg do 90 000 km",
+   "want": {
+    "make_model": "Hyundai Tucson",
+    "years": "od 2020",
+    "mileage": "90 000",
+    "fuel": "",
+    "gearbox": "",
+    "body": "",
+    "required": "",
+    "expected": "",
+    "budget": "",
+    "advance": ""
+   }
+  },
+  {
+   "text": "zaliczka 5000 zł na poczet Budżetu 100 000 zł, Skoda Superb",
+   "want": {
+    "make_model": "Skoda Superb",
+    "years": "",
+    "mileage": "",
+    "fuel": "",
+    "gearbox": "",
+    "body": "",
+    "required": "",
+    "expected": "",
+    "budget": "100 000 PLN",
+    "advance": "5 000 PLN"
+   }
+  },
+  {
+   "text": "Fiat 500 2019 benzyna 45 000 km",
+   "want": {
+    "make_model": "Fiat 500",
+    "years": "2019",
+    "mileage": "45 000",
+    "fuel": "benzyna",
+    "gearbox": "",
+    "body": "",
+    "required": "",
+    "expected": "",
+    "budget": "",
+    "advance": ""
+   }
+  },
+  {
+   "text": "Volvo V60 Cross Country B5 AWD\n2021 rok\nPrzebieg do 90 000\nkwota: 135 tys zł brutto\nzaliczka wynosi 3 000 zł",
+   "want": {
+    "make_model": "Volvo V60 Cross Country B5 AWD",
+    "years": "2021",
+    "mileage": "90 000",
+    "fuel": "",
+    "gearbox": "",
+    "body": "",
+    "required": "",
+    "expected": "",
+    "budget": "135 000 PLN",
+    "advance": "3 000 PLN"
+   }
+  }
+ ],
+ "sale": [
+  {
+   "text": "BMW X5\nVIN: WBAFR7C50BC123456\nprzebieg 145 000 km\ncena 124 700 zł\npierwsza rejestracja 12.05.2019\npaliwo diesel\nbadanie techniczne 10.12.2026",
+   "want": {
+    "makeModel": "BMW X5",
+    "vin": "WBAFR7C50BC123456",
+    "mileage": "145 000",
+    "price": "124 700",
+    "currency": "PLN",
+    "discount": "",
+    "discountCurrency": "PLN",
+    "discountText": "",
+    "firstRegistration": "2019-05-12",
+    "inspection": "2026-12-10",
+    "fuel": "ON"
+   }
+  },
+  {
+   "text": "Auto: Audi A4 Avant 2.0 TDI, VIN WAUZZZF45KA012345, przebieg: 98 500 km, cena: 89 900 PLN brutto, rabat: 2 000 zł, rok 2019",
+   "want": {
+    "makeModel": "Audi A4 Avant 2.0 TDI",
+    "vin": "WAUZZZF45KA012345",
+    "mileage": "98 500",
+    "price": "89 900",
+    "currency": "PLN",
+    "discount": "2 000",
+    "discountCurrency": "PLN",
+    "discountText": "2 000 zł",
+    "firstRegistration": "",
+    "inspection": "",
+    "fuel": ""
+   }
+  },
+  {
+   "text": "Pojazd - Toyota Corolla\nNr VIN - SB1Z93BE10E123456\nStan licznika - 45000\nCena - 99 000\nData pierwszej rejestracji - 2021-03-15\nPrzegląd - 2027-03-15\nPaliwo - hybryda",
+   "want": {
+    "makeModel": "Toyota Corolla",
+    "vin": "SB1Z93BE10E123456",
+    "mileage": "45 000",
+    "price": "99 000",
+    "currency": "PLN",
+    "discount": "",
+    "discountCurrency": "PLN",
+    "discountText": "",
+    "firstRegistration": "2021-03-15",
+    "inspection": "2027-03-15",
+    "fuel": "H"
+   }
+  },
+  {
+   "text": "Marka: Skoda\nModel: Octavia\nVIN\nTMBJG7NE0L0123456\nCena sprzedaży: 75.000,00 zł",
+   "want": {
+    "makeModel": "Skoda Octavia",
+    "vin": "TMBJG7NE0L0123456",
+    "mileage": "",
+    "price": "75 000",
+    "currency": "PLN",
+    "discount": "",
+    "discountCurrency": "PLN",
+    "discountText": "",
+    "firstRegistration": "",
+    "inspection": "",
+    "fuel": ""
+   }
+  },
+  {
+   "text": "Audi Q5 WAU ZZZ FY5 K2 012345\n98 tys. km\n1 rejestracja: 12 maja 2019\n120 tys. zł\nrabat 5%",
+   "want": {
+    "makeModel": "Audi Q5",
+    "vin": "WAUZZZFY5K2012345",
+    "mileage": "98 000",
+    "price": "120 000",
+    "currency": "PLN",
+    "discount": "5%",
+    "discountCurrency": "PLN",
+    "discountText": "5%",
+    "firstRegistration": "2019-05-12",
+    "inspection": "",
+    "fuel": ""
+   }
+  },
+  {
+   "text": "Kia Ceed, vin: U5Y H25 1AG KL123456, 45.200 km, 62 500 zł brutto, benzyna, pierwsza rejestracja 3.4.2019 r., przegląd do 05.06.2027",
+   "want": {
+    "makeModel": "Kia Ceed",
+    "vin": "U5YH251AGKL123456",
+    "mileage": "45 200",
+    "price": "62 500",
+    "currency": "PLN",
+    "discount": "",
+    "discountCurrency": "PLN",
+    "discountText": "",
+    "firstRegistration": "2019-04-03",
+    "inspection": "2027-06-05",
+    "fuel": "B"
+   }
+  }
+ ]
+}

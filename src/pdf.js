@@ -72,34 +72,6 @@ const checkboxIndex = {
   allow_collision: 20,
 };
 
-const labels = {
-  client: ["Klient", "Client", "Клиент", "Zleceniodawca", "Imię i nazwisko", "Imie i nazwisko", "Imię i Nazwisko/Nazwa", "Nazwa"],
-  clientType: ["Rodzaj klienta", "Typ klienta", "Тип клиента"],
-  address: ["Adres", "Адрес", "Address", "Siedziba", "Miejsce zamieszkania"],
-  pesel: ["PESEL"],
-  nip: ["NIP"],
-  document: ["Dokument", "Документ", "Dowód", "Dowod", "Rodzaj, numer i seria dokumentu tożsamości", "Rodzaj numer i seria dokumentu tozsamosci"],
-  documentType: ["Typ dokumentu", "Rodzaj dokumentu", "Тип документа"],
-  documentNumber: ["Numer dokumentu", "Seria dokumentu", "Номер документа", "Nr dokumentu", "Numer i seria"],
-  phone: ["Telefon", "Nr. tel", "Nr tel", "Телефон", "Tel", "Phone"],
-  email: ["Email", "E-mail", "Mail", "Adres email", "Adres e-mail", "Имейл"],
-  vehicleMarker: ["Auto", "Pojazd", "Samochód", "Samochod", "Авто", "Автомобиль"],
-  makeModel: ["Marka i model", "Marka/model", "Marka / model", "Marka, model", "Marka model", "Марка и модель", "Марка/модель"],
-  make: ["Marka", "Марка"],
-  model: ["Model", "Модель"],
-  year: ["Rok", "Wiek", "Год", "Rocznik", "Pierwsza rejestracja"],
-  mileage: ["Przebieg", "Przebieg do", "Пробег"],
-  body: ["Nadwozie", "Typ nadwozia", "Тип кузова", "Кузов"],
-  fuel: ["Paliwo", "Топливо", "Napęd", "Naped"],
-  gearbox: ["Skrzynia", "Skrzynia biegów", "Skrzynia biegow", "Коробка"],
-  budget: ["Budżet", "Budzet", "Бюджет", "Cena", "Kwota"],
-  deposit: ["Zaliczka", "Депозит", "Заливка", "Заличка", "Advance"],
-  extra: ["Dodatkowo", "Wyposażenie", "Дополнительно", "Dodatkowe", "Wymagania", "Opcje"],
-  expectedExtra: ["Oczekiwane", "Dodatkowe oczekiwane", "Желаемые"],
-};
-
-const allLabels = Object.values(labels).flat();
-const looseStopLabels = allLabels.filter((label) => !labels.vehicleMarker.includes(label));
 function todayISO() {
   const now = new Date();
   const offset = now.getTimezoneOffset();
@@ -172,126 +144,8 @@ function normalizeSpace(value) {
   return String(value || "").replace(/\s+/g, " ").trim();
 }
 
-function escapeRegExp(value) {
-  return value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-}
-
-function extractLabeled(text, variants) {
-  // Longest first: "Przebieg do" must win over "Przebieg", or "do:" stays in the value.
-  const labelPattern = [...variants].sort((a, b) => b.length - a.length).map(escapeRegExp).join("|");
-  const separatedNextPattern = allLabels.map(escapeRegExp).join("|");
-  const looseNextPattern = looseStopLabels.map(escapeRegExp).join("|");
-  const pattern = new RegExp(
-    `(?:^|[\\s,;|\\n])(?:${labelPattern})(?![A-Za-zÀ-ž]|-[A-Za-zÀ-ž])(?:\\s*[:=]|\\s*–|\\s+-)?\\s*(.*?)(?=(?:[\\s,;|\\n]+(?:${separatedNextPattern})(?![A-Za-zÀ-ž]|-[A-Za-zÀ-ž])(?:\\s*[:=]|\\s*–|\\s+-)\\s*)|(?:[\\s,;|\\n]+(?:${looseNextPattern})\\s+)|$)`,
-    "is"
-  );
-  return normalizeSpace(text.match(pattern)?.[1] || "");
-}
-
 function stripKnownNoise(value) {
   return normalizeSpace(String(value || "").replace(/^[-–—•*]+/, "").replace(/^[/:;,.\s-]+|[/:;,.\s-]+$/g, ""));
-}
-
-function parseBody(value) {
-  const raw = normalizeSpace(value);
-  const lower = raw.toLowerCase();
-  const types = [];
-  for (const body of ["sedan", "kombi", "coupe"]) {
-    if (new RegExp(`\\b${body}\\b`).test(lower)) types.push(body);
-  }
-  const otherFallback = raw.match(/\b(suv|camper|hatchback|liftback|van|minivan|cabrio|kabriolet|crossover)\b/i)?.[0] || "";
-  const other = raw.match(/inne\s*:\s*(.+)/i)?.[1];
-  if (other || otherFallback) types.push("inne");
-  if (!types.length && raw) types.push("inne");
-  return {
-    type: types[0] || "",
-    types: uniqueValues(types),
-    other: other ? normalizeSpace(other) : otherFallback || (types.includes("inne") && !["sedan", "kombi", "coupe", "inne"].includes(lower) ? raw : ""),
-  };
-}
-
-function bodyFallback(value) {
-  const match = normalizeSpace(value).match(/\b(sedan|kombi|coupe|suv|camper|hatchback|liftback|van|minivan|cabrio|kabriolet)\b/i);
-  return match?.[0] || "";
-}
-
-function parseFuel(value) {
-  const lower = normalizeSpace(value).toLowerCase();
-  const selected = [];
-  if (/\bbenzyn|gasolin|petrol\b/.test(lower)) selected.push("benzyna");
-  if (/\bdiesel|olej nap[eę]dowy\b/.test(lower)) selected.push("diesel");
-  if (/\bhybryd|hybrid\b/.test(lower)) selected.push("hybryda");
-  if (/\belektryk|electric|ev\b/.test(lower)) selected.push("elektryk");
-  return selected;
-}
-
-function parseGearbox(value) {
-  const lower = normalizeSpace(value).toLowerCase();
-  const selected = [];
-  if (/\bautomat|automatycz/.test(lower)) selected.push("automatyczna");
-  if (/\bmanual|manualn/.test(lower)) selected.push("manualna");
-  return uniqueValues(selected);
-}
-
-function normalizeDocumentType(value) {
-  const lower = normalizeSpace(value).toLowerCase();
-  if (!lower) return "";
-  if (/^(?:do|d\.o\.|dow[oó]d|dow[oó]d osobisty)\b/.test(lower)) return "dowód osobisty";
-  if (/^paszport\b/.test(lower)) return "paszport";
-  if (/^karta\s+pobytu\b/.test(lower)) return "karta pobytu";
-  return "";
-}
-
-function splitDocumentValue(value) {
-  const clean = stripKnownNoise(value);
-  if (!clean) return { type: "", number: "" };
-  const type = normalizeDocumentType(clean);
-  const number = extractDocumentNumber(clean);
-  return { type, number };
-}
-
-function extractDocumentNumber(value) {
-  return normalizeSpace(
-    String(value || "").match(/\b(?:[A-Z]{1,4}\s*\d[A-Z0-9]{2,}|\d{5,}[A-Z0-9]*)\b/i)?.[0] || ""
-  );
-}
-
-function normalizeDocumentValue(value) {
-  const type = normalizeDocumentType(value);
-  const number = extractDocumentNumber(value);
-  return composeDocumentValue(type, number) || number;
-}
-
-function composeDocumentValue(type, number) {
-  const cleanType = normalizeDocumentType(type);
-  const cleanNumber = stripKnownNoise(number);
-  if (!cleanType || !cleanNumber) return "";
-  const numberWithoutType = splitDocumentValue(cleanNumber).number || cleanNumber;
-  return normalizeSpace(`${cleanType} ${numberWithoutType}`);
-}
-
-function parseDocumentValue(text) {
-  const compact = normalizeSpace(text);
-  // "DO:" is the capitalised shorthand of dowód osobisty; "Przebieg do: 150000" is not.
-  const shorthand = compact.match(/(?<![\p{L}\d])(?:DO|D\.O\.)(?![\p{L}])\s*(?::|-)?\s*([A-Za-z]{1,4}\s*\d[A-Za-z0-9]{2,}|\d{5,}[A-Za-z0-9]*)/u);
-  if (shorthand) return normalizeDocumentValue(`dowód osobisty ${shorthand[1]}`);
-  const exact = compact.match(/\b(dow[oó]d osobisty|paszport|karta pobytu)\b\s*(?::|nr|numer|seria|-)?\s*([A-Z]{1,4}\s*\d[A-Z0-9]{2,}|\d{5,}[A-Z0-9]*)/i);
-  if (exact) return normalizeDocumentValue(`${exact[1]} ${exact[2]}`);
-  let documentValue = extractLabeled(compact, labels.document);
-  const documentType = extractLabeled(compact, labels.documentType);
-  const documentNumber = extractLabeled(compact, labels.documentNumber);
-  if (!documentValue && (documentType || documentNumber)) {
-    documentValue = normalizeSpace(`${documentType} ${documentNumber}`);
-  }
-  if (!documentValue) {
-    const match = compact.match(/\b(dow[oó]d osobisty|paszport|karta pobytu)\b\s*[:-]?\s*([A-Z0-9]{3,}(?:\s+[A-Z0-9]{2,})?)/i);
-    if (match) documentValue = normalizeSpace(`${match[1]} ${match[2]}`);
-  }
-  return normalizeDocumentValue(documentValue);
-}
-
-function moneyMatch(value) {
-  return normalizeSpace(value.match(/\b\d[\d\s.,]{2,}\s*(?:PLN|EUR|zł|zl|€)(?:\s*brutto|\s*netto)?\b/i)?.[0] || "");
 }
 
 function parseMoneyValue(value) {
@@ -309,94 +163,9 @@ function parseMoneyValue(value) {
 function formatMoneyValue(amount, currency) {
   const cleanAmount = parseMoneyValue(amount).amount;
   if (!cleanAmount) return "";
+  if (cleanAmount.endsWith("%")) return cleanAmount;
   const cleanCurrency = currency === "EUR" ? "EUR" : "PLN";
   return `${cleanAmount} ${cleanCurrency} brutto`;
-}
-
-function documentFallback(text) {
-  const compact = normalizeSpace(text);
-  const shorthand = compact.match(/(?<![\p{L}\d])(?:DO|D\.O\.)(?![\p{L}])\s*(?::|-)?\s*([A-Za-z]{1,4}\s?\d[A-Za-z0-9]{2,}|\d{5,}[A-Za-z0-9]*)/u);
-  if (shorthand) return normalizeDocumentValue(`dowód osobisty ${shorthand[1]}`);
-  const full = compact.match(/\b(dow[oó]d osobisty|paszport|karta pobytu)\b\s*(?:nr|numer|seria|:|-)?\s*([A-Z]{1,4}\s*\d[A-Z0-9]{2,}|\d{5,}[A-Z0-9]*)/i);
-  if (full) return normalizeDocumentValue(`${full[1]} ${full[2]}`);
-  return "";
-}
-
-function valueAfterMarker(text, markerVariants) {
-  const labelPattern = markerVariants.map(escapeRegExp).join("|");
-  const stopPattern = allLabels.map(escapeRegExp).join("|");
-  const match = normalizeSpace(text).match(new RegExp(`(?:^|[\\s,;|])(?:${labelPattern})(?![A-Za-zÀ-ž]|-[A-Za-zÀ-ž])(?:\\s*[:=]|\\s*–|\\s+-)?\\s*(.*?)(?=(?:\\s+(?:${stopPattern})(?![A-Za-zÀ-ž]|-[A-Za-zÀ-ž])(?:\\s*[:=]|\\s*–|\\s+-)?\\s*)|$)`, "is"));
-  return stripKnownNoise(match?.[1] || "");
-}
-
-// The text after the last "Auto:" / "Pojazd:", or "".
-function vehicleMarkerContext(compact) {
-  const marker = labels.vehicleMarker.map(escapeRegExp).join("|");
-  const strictMatches = [...compact.matchAll(new RegExp(`(?:^|[\\s,;|])(?:${marker})(?![A-Za-zÀ-ž]|-[A-Za-zÀ-ž])(?:\\s*[:=]|\\s*–|\\s+-)\\s*(.*)$`, "gis"))];
-  if (strictMatches.length) return normalizeSpace(strictMatches.at(-1)[1]);
-  const looseMatches = [...compact.matchAll(new RegExp(`(?:^|[\\s,;|])(?:${marker})\\s+(.*)$`, "gis"))];
-  return looseMatches.length ? normalizeSpace(looseMatches.at(-1)[1]) : "";
-}
-
-// The vehicle part of the paste: after "Auto:", from the line that starts with
-// a car make ("BMW X5, 2019"), or — for fuel, gearbox, year — the whole text.
-function vehicleContext(text, makeLine = "") {
-  const compact = normalizeSpace(text);
-  const marked = vehicleMarkerContext(compact);
-  if (marked) return marked;
-  const line = normalizeSpace(makeLine);
-  return line && compact.includes(line) ? compact.slice(compact.indexOf(line)) : compact;
-}
-
-function hasVehicleSignal(text) {
-  const compact = normalizeSpace(text);
-  const lower = compact.toLowerCase();
-  const marker = labels.vehicleMarker.map(escapeRegExp).join("|");
-  if (new RegExp(`(?:^|[\\s,;|])(?:${marker})(?![A-Za-zÀ-ž]|-[A-Za-zÀ-ž])(?:\\s*[:=]|\\s*–|\\s+-)`, "i").test(compact)) return true;
-  if ([labels.makeModel, labels.make, labels.model, labels.mileage, labels.fuel, labels.gearbox, labels.body].some((variants) => extractLabeled(compact, variants))) return true;
-  if (/\b(firma|jdg|sp\.?\s*z\.?\s*o\.?o\.?|spółka|spolka|s\.a\.|krs|regon)\b/i.test(lower)) return false;
-  return new RegExp(`(?:^|[\\s,;|])(?:${marker})\\s+`, "i").test(compact);
-}
-
-function firstRegistrationFallback(text) {
-  return (
-    normalizeSpace(text.match(/\b(?:19|20)\d{2}\s*-\s*(?:19|20)\d{2}\b/)?.[0] || "") ||
-    normalizeSpace(text.match(/\b(?:19|20)\d{2}\+\b/)?.[0] || "") ||
-    normalizeSpace(text.match(/\b(?:19|20)\d{2}\b/)?.[0] || "")
-  );
-}
-
-// Lines are joined before labels are read, so "Przebieg do: 150000" followed
-// by "diesel" on the next line reads "150000 diesel": keep only the number,
-// and of "Rok: 2019-2022 diesel" only the years.
-function yearPart(value) {
-  return normalizeSpace(normalizeSpace(value).match(/^.*?(?:19|20)\d{2}(?:\s*-\s*(?:19|20)\d{2}|\+)?/)?.[0] || value);
-}
-
-function mileagePart(value) {
-  const match = normalizeSpace(value).match(/\d[\d\s.,]*(?:\s*(?:tys\.?|тыс\.?))?(?:\s*(?:km|км))?/i);
-  return match ? normalizeSpace(match[0]).replace(/[\s.,]+$/, "") : normalizeSpace(value);
-}
-
-function mileageFallback(text) {
-  return normalizeSpace(text.match(/\b\d[\d\s.,]{2,}\s*(?:km|км)\b/i)?.[0] || "");
-}
-
-function makeModelFallback(text) {
-  // Up to the first comma or the next label: "BMW X5, przebieg do: 150000" → "BMW X5".
-  const ownLabels = [...labels.makeModel, ...labels.make, ...labels.model];
-  const stop = looseStopLabels.filter((label) => !ownLabels.includes(label)).map(escapeRegExp).join("|");
-  const context = normalizeSpace(text)
-    .split(/[,;|]/)[0]
-    .replace(new RegExp(`(?:^|\\s)(?:${stop})(?![A-Za-zÀ-ž]).*$`, "i"), "");
-  const cleaned = stripKnownNoise(
-    context
-      .replace(/\b(?:Marka|Model|Марка|Модель)\s*(?::|=|–|-)?\s*/gi, " ")
-      .replace(/\b(?:19|20)\d{2}(?:\s*-\s*(?:19|20)\d{2}|\+)?\b/g, " ")
-  );
-  const words = cleaned.match(/[A-ZŁŚŻŹĆŃÓĘĄ0-9][\w.+-]*/gi) || [];
-  const filtered = words.filter((word) => !/^(auto|pojazd|samoch[oó]d|авто|rok|paliwo|skrzynia|benzyna|diesel|hybryda|elektryk|automat|automatyczna|manual|manualna|sedan|kombi|coupe)$/i.test(word));
-  return normalizeSpace(filtered.slice(0, 4).join(" "));
 }
 
 const downloadOrder = ["docx", "pdf", "encrypted"];
@@ -755,14 +524,22 @@ function renderContractHistory() {
 
 function saveCurrentContractData() {
   const snapshot = collectFormSnapshot();
+  // A blank contract is not worth a line in the history.
+  if (!["clientName", "vehicleMakeModel", "clientIdentifier", "clientPhone", "clientEmail"].some((id) => $(id)?.value.trim())) {
+    setStatus("Brak danych do zapisania.");
+    return;
+  }
   const title = historyTitle({ snapshot });
-  const history = readContractHistory().filter((entry) => JSON.stringify(entry.snapshot) !== JSON.stringify(snapshot));
+  const same = (entry) => JSON.stringify(entry.snapshot) === JSON.stringify(snapshot);
+  const saved = readContractHistory();
+  const history = saved.filter((entry) => !same(entry));
   history.unshift({
     id: `${Date.now()}`,
     savedAt: new Date().toISOString(),
     title,
     snapshot,
-    pinned: false,
+    // Saved again, the contract keeps its star.
+    pinned: saved.some((entry) => entry.pinned && same(entry)),
   });
   writeContractHistory(history);
   renderContractHistory();
@@ -771,11 +548,17 @@ function saveCurrentContractData() {
 
 function syncClientTypeRules() {
   const isCompany = !isExportContract && checkedRadio("clientType") === "company";
+  const wasCompany = $("clientDocumentType").disabled;
   const entrepreneur = $("clientEntrepreneur");
   if (entrepreneur) {
-    entrepreneur.checked = isCompany;
+    // A company always is one. A person keeps the tick the manager has set: it
+    // is lost only together with the company.
+    if (isCompany) entrepreneur.checked = true;
+    else if (wasCompany) entrepreneur.checked = false;
     entrepreneur.disabled = isCompany;
   }
+  // Back from a company: without a type the document would not be printed.
+  if (wasCompany && !isCompany && !$("clientDocumentType").value) $("clientDocumentType").value = "paszport";
   $("clientDocumentType").disabled = isCompany;
   $("clientDocument").disabled = isCompany;
   // As in the contract: the number that does not apply is struck through.
@@ -786,63 +569,24 @@ function syncClientTypeRules() {
   }
 }
 
+// The rules live in two shared modules: name, address, PESEL/NIP, document,
+// phone, e-mail — src/client-recognition.js; car and money —
+// src/vehicle-recognition.js (docs/PROJECT-UMOWY.md §6).
 function parseRawTextValue(text) {
-  const compact = normalizeSpace(text);
-  const makeLine = window.AutogoodClientRecognition.carMakeLine(text);
-  const hasVehicle = hasVehicleSignal(compact) || Boolean(makeLine);
-  const vehicleText = hasVehicle ? vehicleContext(compact, makeLine) : "";
-
-  // "Marka i model: BMW X5" is one field, not "Marka" + "model".
-  const makeAndModel = hasVehicle ? stripKnownNoise(extractLabeled(compact, labels.makeModel)) : "";
-  const make = hasVehicle && !makeAndModel ? stripKnownNoise(extractLabeled(compact, labels.make)) : "";
-  const model = hasVehicle && !makeAndModel ? stripKnownNoise(extractLabeled(compact, labels.model)) : "";
-  // Without "Auto:" or a line that starts with a make the guess would take
-  // the client's name: better to recognise nothing.
-  const makeText = vehicleMarkerContext(compact) || (makeLine ? vehicleText : "");
-  const makeModel = hasVehicle ? makeAndModel || normalizeSpace(`${make} ${model}`) || (makeText && makeModelFallback(makeText)) : "";
-  const budgetMoney = parseMoneyValue(extractLabeled(compact, labels.budget) || moneyMatch(valueAfterMarker(compact, labels.budget)));
-  const depositMoney = parseMoneyValue(extractLabeled(compact, labels.deposit) || moneyMatch(valueAfterMarker(compact, labels.deposit)));
-  const documentValue = parseDocumentValue(compact) || documentFallback(compact);
-  const documentParts = splitDocumentValue(documentValue);
-  // Name, address, PESEL/NIP, phone and e-mail follow the owner's rules in one
-  // shared module (src/client-recognition.js, docs/PROJECT-UMOWY.md §6).
   const recognized = window.AutogoodClientRecognition.recognizeClient(text);
-  const yearValue = hasVehicle ? yearPart(extractLabeled(compact, labels.year)) || firstRegistrationFallback(vehicleText) : "";
-  const mileageValue = hasVehicle ? mileagePart(extractLabeled(compact, labels.mileage)) || mileageFallback(vehicleText) : "";
-  const fuelValue = hasVehicle ? extractLabeled(compact, labels.fuel) || vehicleText : "";
-  const gearboxValue = hasVehicle ? extractLabeled(compact, labels.gearbox) || vehicleText : "";
-  const bodyValue = hasVehicle ? extractLabeled(compact, labels.body) || bodyFallback(vehicleText) : "";
-  const requiredEquipment = hasVehicle ? extractLabeled(compact, labels.extra) : "";
-  const expectedEquipment = hasVehicle ? extractLabeled(compact, labels.expectedExtra) : "";
-
+  const isCompany = recognized.type === "company";
   return {
     client: {
       type: recognized.type,
       name: recognized.name,
       address: recognized.address,
       identifier: recognized.identifier,
-      document: recognized.type === "company" ? "" : documentParts.number || documentValue,
-      document_type: recognized.type === "company" ? "" : documentParts.type || "dowód osobisty",
-      document_number: recognized.type === "company" ? "" : documentParts.number || documentValue,
+      document_type: isCompany ? "" : recognized.document.type,
+      document_number: isCompany ? "" : recognized.document.number,
       phone: recognized.phone,
       email: recognized.email,
     },
-    budget: {
-      total: budgetMoney.amount,
-      total_currency: budgetMoney.currency,
-      advance: depositMoney.amount,
-      advance_currency: depositMoney.currency,
-    },
-    vehicle: {
-      make_model: makeModel,
-      fuel: parseFuel(fuelValue),
-      gearbox: parseGearbox(gearboxValue),
-      first_registration: yearValue,
-      mileage_to: mileageValue,
-      body: parseBody(bodyValue),
-      required_equipment: requiredEquipment,
-      expected_equipment: expectedEquipment,
-    },
+    ...window.AutogoodVehicleRecognition.recognizeOrder(text),
   };
 }
 
@@ -873,7 +617,7 @@ function applyParsed(data) {
   $("clientAddress").value = data.client?.address || $("clientAddress").value;
   $("clientIdentifier").value = data.client?.identifier || $("clientIdentifier").value;
   $("clientDocumentType").value = data.client?.document_type || $("clientDocumentType").value;
-  $("clientDocument").value = data.client?.document_number || data.client?.document || $("clientDocument").value;
+  $("clientDocument").value = data.client?.document_number || $("clientDocument").value;
   $("clientPhone").value = data.client?.phone || $("clientPhone").value;
   $("clientEmail").value = data.client?.email || $("clientEmail").value;
   $("budgetTotal").value = data.budget?.total || $("budgetTotal").value;
@@ -885,10 +629,14 @@ function applyParsed(data) {
   }
   syncContractCurrencyFromSelect();
   $("vehicleMakeModel").value = data.vehicle?.make_model || $("vehicleMakeModel").value;
-  if (data.vehicle?.fuel) setFuel(data.vehicle.fuel);
-  if (data.vehicle?.gearbox) setCheckedValues("gearbox", data.vehicle.gearbox);
-  if (data.vehicle?.body) setCheckedValues("bodyType", bodyTypes(data.vehicle.body));
-  $("bodyOther").value = data.vehicle?.body?.other || $("bodyOther").value;
+  // A text without a car (the client's data pasted second) must not untick the
+  // fuel, gearbox and body that are already chosen.
+  if (data.vehicle?.fuel?.length) setFuel(data.vehicle.fuel);
+  if (data.vehicle?.gearbox?.length) setCheckedValues("gearbox", data.vehicle.gearbox);
+  if (bodyTypes(data.vehicle?.body).length) {
+    setCheckedValues("bodyType", bodyTypes(data.vehicle.body));
+    $("bodyOther").value = data.vehicle.body.other;
+  }
   $("firstRegistration").value = data.vehicle?.first_registration || $("firstRegistration").value;
   $("mileageTo").value = data.vehicle?.mileage_to || $("mileageTo").value;
   $("requiredEquipment").value = data.vehicle?.required_equipment || $("requiredEquipment").value;
@@ -915,7 +663,7 @@ function collectData() {
       address: $("clientAddress").value.trim(),
       pesel: isCompany ? "" : $("clientIdentifier").value.trim(),
       nip: isCompany ? $("clientIdentifier").value.trim() : "",
-      document: isCompany ? "" : composeDocumentValue($("clientDocumentType").value, $("clientDocument").value),
+      document: isCompany ? "" : window.AutogoodClientRecognition.documentForContract($("clientDocumentType").value, $("clientDocument").value),
       phone: $("clientPhone").value.trim(),
       email: $("clientEmail").value.trim(),
     },
@@ -1944,6 +1692,19 @@ document.querySelectorAll("input, textarea, select").forEach((node) => {
 });
 document.querySelectorAll('input[name="contractCurrency"]').forEach((node) =>
   node.addEventListener("change", () => applyContractCurrency(checkedRadio("contractCurrency")))
+);
+// "35 000 €" typed in the field: the number stays, the currency goes to its list.
+[["budgetTotal", "budgetCurrency"], ["budgetAdvance", "advanceCurrency"]].forEach(([id, list]) =>
+  $(id).addEventListener("change", () => {
+    const { amount, currency } = window.AutogoodVehicleRecognition.moneyOf($(id).value);
+    if (!amount || !currency) return;
+    $(id).value = amount;
+    if (isExportContract) $(list).value = currency;
+    else applyContractCurrency(currency);
+    syncContractCurrencyFromSelect();
+    updateSummary();
+    scheduleOrderPreview();
+  })
 );
 // Typing the value next to a box ticks the box, as filling in the paper form would.
 [

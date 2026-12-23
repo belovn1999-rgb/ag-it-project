@@ -265,7 +265,14 @@ function collectSaleContract() {
 
 function applySaleContract(data) {
   fields.forEach((field) => {
-    if (data[field.name] === undefined) return;
+    // An older entry without this field must not show the value of the contract
+    // that was open before it.
+    if (data[field.name] === undefined) {
+      if (field.type === "radio") field.checked = field.value === (defaultChecklistValues[field.name] ?? "");
+      else if (field.type === "checkbox") field.checked = false;
+      else if (field.tagName !== "SELECT") field.value = "";
+      return;
+    }
     if (field.type === "radio") {
       field.checked = field.value === data[field.name];
       return;
@@ -277,6 +284,7 @@ function applySaleContract(data) {
     field.value = field.type === "date" ? normalizeDateForInput(data[field.name]) : data[field.name];
   });
   restoreDamageMarks(data.damageMarks);
+  syncBuyerIdentifierLabel();
   updateSummary();
 }
 
@@ -377,13 +385,23 @@ function renderSaleHistory() {
   });
 }
 
+// The same contract saved again (DOCX, then PDF, then the encrypted one) is one
+// line of the history, and it keeps its star.
+function sameSaleData(left, right) {
+  const plain = ({ updatedAt, ...rest } = {}) => JSON.stringify(Object.entries(rest).sort());
+  return plain(left) === plain(right);
+}
+
 function saveSaleHistoryEntry(data) {
-  const history = readSaleHistory().filter((entry) => JSON.stringify(entry.data) !== JSON.stringify(data));
+  // A blank contract is not worth a line in the history.
+  if (!["buyerName", "buyerIdentifier", "buyerPhone", "vehicleMakeModel", "vehicleVin"].some((name) => normalizeSpace(data[name]))) return;
+  const saved = readSaleHistory();
+  const history = saved.filter((entry) => !sameSaleData(entry.data, data));
   history.unshift({
     id: `${Date.now()}`,
     savedAt: new Date().toISOString(),
     data,
-    pinned: false,
+    pinned: saved.some((entry) => entry.pinned && sameSaleData(entry.data, data)),
   });
   writeSaleHistory(history);
   renderSaleHistory();
@@ -393,11 +411,15 @@ function valueOrFallback(value) {
   return String(value || "").trim() || "Nie wskazano";
 }
 
+const currencyWord = /(?<!\p{L})(?:PLN|EUR|euro|złotych|zł|zl)(?!\p{L})|€/iu;
+
 function formatGrossAmount(value, currency = "PLN") {
   const raw = normalizeSpace(value);
   if (!raw || raw === "-") return raw;
-  const normalizedCurrency = currency === "EUR" ? "EUR" : "PLN";
-  const withoutGross = raw.replace(/\b(?:PLN|EUR)\b/gi, "").replace(/\bbrutto\b/gi, "").trim();
+  // "35 000 €" typed next to PLN is 35 000 EUR, not PLN.
+  const typed = raw.match(currencyWord)?.[0] || "";
+  const normalizedCurrency = typed ? (/^(?:eur|€)/i.test(typed) ? "EUR" : "PLN") : currency === "EUR" ? "EUR" : "PLN";
+  const withoutGross = normalizeSpace(raw.replace(new RegExp(currencyWord, "giu"), " ").replace(/\bbrutto\b/gi, " "));
   if (!/\d/.test(withoutGross)) return raw;
   return `${withoutGross} ${normalizedCurrency} brutto`;
 }
@@ -405,14 +427,16 @@ function formatGrossAmount(value, currency = "PLN") {
 function formatDiscountBenefit(value, currency) {
   const raw = normalizeSpace(value);
   if (!raw || raw === "-") return raw || "-";
-  if (!/\d/.test(raw)) return raw;
+  // Only an amount gets the currency: "opony zimowe 4 szt." is printed as it is.
+  const words = raw.replace(new RegExp(currencyWord, "giu"), " ").replace(/\bbrutto\b/gi, " ");
+  if (!/\d/.test(raw) || /[^\d\s.,]/.test(words)) return raw;
   return formatGrossAmount(raw, currency);
 }
 
 function formatMileage(value) {
   const raw = normalizeSpace(value);
   if (!raw) return "";
-  if (/\b(?:km|км)\b/i.test(raw)) return raw;
+  if (/(?:km|км)(?!\p{L})/iu.test(raw)) return raw;
   return /\d/.test(raw) ? `${raw} km` : raw;
 }
 
@@ -457,10 +481,6 @@ function normalizeDateForInput(value) {
   return normalized;
 }
 
-function escapeRegExp(value) {
-  return value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-}
-
 function setField(name, value) {
   const field = form.querySelector(`[name="${name}"]`);
   if (!field || !value) return;
@@ -488,89 +508,6 @@ function setBuyerIdentifierType(value) {
   syncBuyerIdentifierLabel();
 }
 
-function stripKnownNoise(value) {
-  return normalizeSpace(String(value || "").replace(/^[-–—•*]+/, "").replace(/^[/:;,.\s-]+|[/:;,.\s-]+$/g, ""));
-}
-
-const saleRecognitionLabels = {
-  buyer: ["Kupujący", "Nabywca", "Zleceniodawca", "Klient", "Client", "Клиент", "Firma", "Nazwa", "Imię i nazwisko", "Imie i nazwisko", "Imię i nazwisko / Nazwa"],
-  buyerType: ["Rodzaj klienta", "Typ klienta", "Тип клиента"],
-  address: ["Adres", "Адрес", "Address", "Siedziba", "Miejsce zamieszkania"],
-  pesel: ["PESEL"],
-  nip: ["NIP"],
-  document: ["Dokument", "Документ", "Dowód", "Dowod", "DO", "Paszport", "Karta pobytu"],
-  phone: ["Telefon", "Nr. tel", "Nr tel", "Телефон", "Tel", "Phone"],
-  email: ["Email", "E-mail", "Mail", "Adres email", "Adres e-mail", "Имейл"],
-  vehicleMarker: ["Auto", "Pojazd", "Samochód", "Samochod", "Авто", "Автомобиль"],
-  makeAndModel: ["Marka i model", "Marka/model", "Marka / model", "Marka, model", "Marka model"],
-  makeModel: ["Auto", "Pojazd", "Samochód", "Samochod"],
-  make: ["Marka", "Марка"],
-  model: ["Model", "Модель"],
-  vin: ["VIN", "Nr VIN", "Numer VIN"],
-  mileage: ["Przebieg", "Stan licznika", "Licznik", "Пробег"],
-  price: ["Cena", "Cena sprzedaży", "Cena pojazdu", "Kwota", "Budżet", "Budzet", "Бюджет"],
-  discount: ["Rabat", "Zniżka", "Znizka", "Korzyść", "Korzyść po negocjacjach"],
-  firstRegistration: ["Pierwsza rejestracja", "Data pierwszej rejestracji", "Rok pierwszej rejestracji", "Rocznik", "Rok"],
-  fuel: ["Paliwo", "Топливо", "Napęd", "Naped"],
-  technicalInspection: ["Badanie techniczne", "Data badania technicznego", "Data ostatniego badania technicznego", "Przegląd", "Przeglad"],
-};
-
-const saleAllLabels = Object.values(saleRecognitionLabels).flat();
-const saleLooseStopLabels = saleAllLabels.filter((label) => !saleRecognitionLabels.vehicleMarker.includes(label));
-function extractLabeled(text, variants) {
-  // Longest first: "Przebieg do" must win over "Przebieg", or "do:" stays in the value.
-  const labelPattern = [...variants].sort((a, b) => b.length - a.length).map(escapeRegExp).join("|");
-  const separatedNextPattern = saleAllLabels.map(escapeRegExp).join("|");
-  const looseNextPattern = saleLooseStopLabels.map(escapeRegExp).join("|");
-  const pattern = new RegExp(
-    `(?:^|[\\s,;|\\n])(?:${labelPattern})(?![A-Za-zÀ-ž]|-[A-Za-zÀ-ž])(?:\\s*[:=]|\\s*–|\\s+-)?\\s*(.*?)(?=(?:[\\s,;|\\n]+(?:${separatedNextPattern})(?![A-Za-zÀ-ž]|-[A-Za-zÀ-ž])(?:\\s*[:=]|\\s*–|\\s+-)\\s*)|(?:[\\s,;|\\n]+(?:${looseNextPattern})\\s+)|$)`,
-    "is"
-  );
-  return normalizeSpace(text.match(pattern)?.[1] || "");
-}
-
-function parseMoneyValue(value) {
-  const raw = normalizeSpace(value);
-  const currencyMatch = raw.match(/\b(EUR|PLN)\b|€|zł|zl/i);
-  let currency = "PLN";
-  if (currencyMatch) {
-    const token = currencyMatch[0].toUpperCase();
-    currency = token === "EUR" || token === "€" ? "EUR" : "PLN";
-  }
-  const amount = stripKnownNoise(raw.replace(/\b(EUR|PLN)\b|€|zł|zl|\bbrutto\b|\bnetto\b/gi, ""));
-  return { amount, currency };
-}
-
-function moneyMatch(value) {
-  return normalizeSpace(value.match(/\b\d[\d\s.,]{2,}\s*(?:PLN|EUR|zł|zl|€)(?:\s*brutto|\s*netto)?\b/i)?.[0] || "");
-}
-
-function vehicleContext(text) {
-  const compact = normalizeSpace(text);
-  const marker = saleRecognitionLabels.vehicleMarker.map(escapeRegExp).join("|");
-  const strictMatches = [...compact.matchAll(new RegExp(`(?:^|[\\s,;|])(?:${marker})(?![A-Za-zÀ-ž]|-[A-Za-zÀ-ž])(?:\\s*[:=]|\\s*–|\\s+-)\\s*(.*)$`, "gis"))];
-  if (strictMatches.length) return normalizeSpace(strictMatches.at(-1)[1]);
-  const looseMatches = [...compact.matchAll(new RegExp(`(?:^|[\\s,;|])(?:${marker})\\s+(.*)$`, "gis"))];
-  if (looseMatches.length) return normalizeSpace(looseMatches.at(-1)[1]);
-  // No "Auto:"/"Pojazd:" marker anywhere. Falling back to the whole paste made
-  // makeModelFallback take its first words, which is how a buyer's name and
-  // street ended up in "Marka i model". Better to recognise nothing.
-  return "";
-}
-
-function makeModelFallback(text) {
-  const context = vehicleContext(text)
-    .replace(/\b(?:VIN|Rok|Rocznik|Pierwsza rejestracja|Paliwo|Przebieg|Licznik|Cena|Rabat)\b.*$/i, "");
-  const cleaned = stripKnownNoise(
-    context
-      .replace(/\b(?:Marka i model|Marka|Model|Auto|Pojazd|Samoch[oó]d)\s*(?::|=|–|-)?\s*/gi, " ")
-      .replace(/\b(?:19|20)\d{2}(?:\s*-\s*(?:19|20)\d{2}|\+)?\b/g, " ")
-  );
-  const words = cleaned.match(/[A-ZŁŚŻŹĆŃÓĘĄ0-9][\w.+-]*/gi) || [];
-  const filtered = words.filter((word) => !/^(auto|pojazd|samoch[oó]d|vin|rok|paliwo|benzyna|diesel|hybryda|elektryk|przebieg|cena|pln|eur)$/i.test(word));
-  return normalizeSpace(filtered.slice(0, 4).join(" "));
-}
-
 // Name, address, PESEL/NIP, phone and e-mail follow the owner's rules in one
 // module shared with the order contract (src/client-recognition.js,
 // docs/PROJECT-UMOWY.md §6).
@@ -587,35 +524,6 @@ function parseBuyerContactData(text) {
   };
 }
 
-function parseFuelType(value) {
-  const lower = normalizeSpace(value).toLowerCase();
-  if (/\blpg\b|gaz/.test(lower)) return "LPG";
-  if (/\bhybryd|hybrid\b/.test(lower)) return "H";
-  if (/\belektryk|electric|ev\b/.test(lower)) return "EL";
-  if (/\bdiesel|olej nap[eę]dowy|\bon\b/.test(lower)) return "ON";
-  if (/\bbenzyn|gasolin|petrol\b|\bb\b/.test(lower)) return "B";
-  return "";
-}
-
-function firstRegistrationFallback(text) {
-  return (
-    normalizeSpace(text.match(/\b(?:19|20)\d{2}\s*-\s*(?:19|20)\d{2}\b/)?.[0] || "") ||
-    normalizeSpace(text.match(/\b(?:19|20)\d{2}\+\b/)?.[0] || "") ||
-    normalizeSpace(text.match(/\b(?:19|20)\d{2}\b/)?.[0] || "")
-  );
-}
-
-// Lines are joined before labels are read, so "Przebieg do: 150000" followed
-// by "diesel" on the next line reads "150000 diesel": keep only the number.
-function mileagePart(value) {
-  const match = normalizeSpace(value).match(/\d[\d\s.,]*(?:\s*(?:tys\.?|тыс\.?))?(?:\s*(?:km|км))?/i);
-  return match ? normalizeSpace(match[0]).replace(/[\s.,]+$/, "") : normalizeSpace(value);
-}
-
-function mileageFallback(text) {
-  return normalizeSpace(text.match(/\b\d[\d\s.,]{2,}\s*(?:km|км)\b/i)?.[0] || "");
-}
-
 function parseSaleData() {
   const text = rawSaleDataInput.value;
   if (!text.trim()) {
@@ -623,19 +531,8 @@ function parseSaleData() {
     return;
   }
 
-  const compact = normalizeSpace(text);
-  const vehicleText = vehicleContext(compact);
   const buyer = parseBuyerContactData(text);
-  const make = stripKnownNoise(extractLabeled(compact, saleRecognitionLabels.make));
-  const model = stripKnownNoise(extractLabeled(compact, saleRecognitionLabels.model));
-  // "Marka i model: BMW X5" is one field, not "Marka" + "model".
-  const makeAndModel = stripKnownNoise(extractLabeled(compact, saleRecognitionLabels.makeAndModel));
-  const makeModel = makeAndModel || normalizeSpace(`${make} ${model}`) || stripKnownNoise(extractLabeled(compact, saleRecognitionLabels.makeModel)) || makeModelFallback(vehicleText);
-  const vin = (extractLabeled(compact, saleRecognitionLabels.vin) || compact).match(/\b[A-HJ-NPR-Z0-9]{17}\b/i)?.[0] || "";
-  const priceMoney = parseMoneyValue(extractLabeled(compact, saleRecognitionLabels.price) || moneyMatch(compact));
-  const discountValue = extractLabeled(compact, saleRecognitionLabels.discount);
-  const discountMoney = parseMoneyValue(discountValue);
-  const fuelType = parseFuelType(extractLabeled(compact, saleRecognitionLabels.fuel) || vehicleText);
+  const car = window.AutogoodVehicleRecognition.recognizeSale(text);
 
   // Another buyer's name starts a new buyer: the fields this text does not
   // fill must not keep the previous buyer's phone or e-mail.
@@ -651,15 +548,16 @@ function parseSaleData() {
   setField("buyerEmail", buyer.email);
   if (buyer.type === "company") setField("buyerProfessional", "tak");
   if (buyer.type === "person") setField("buyerProfessional", "nie");
-  setField("vehicleMakeModel", makeModel);
-  setField("vehicleVin", vin.toUpperCase());
-  setField("vehicleMileage", mileagePart(extractLabeled(compact, saleRecognitionLabels.mileage)) || mileageFallback(vehicleText));
-  setField("salePrice", priceMoney.amount);
-  setField("saleCurrency", priceMoney.currency);
-  setField("discountBenefit", discountMoney.amount ? formatGrossAmount(discountMoney.amount, discountMoney.currency) : discountValue);
-  setField("firstRegistration", extractLabeled(compact, saleRecognitionLabels.firstRegistration) || firstRegistrationFallback(vehicleText));
-  setField("fuelType", fuelType);
-  setField("lastTechnicalInspection", extractLabeled(compact, saleRecognitionLabels.technicalInspection));
+  setField("vehicleMakeModel", car.makeModel);
+  setField("vehicleVin", car.vin);
+  setField("vehicleMileage", car.mileage);
+  setField("salePrice", car.price);
+  // The currency changes only together with the price.
+  if (car.price) setField("saleCurrency", car.currency);
+  setField("discountBenefit", car.discount && !car.discount.endsWith("%") ? formatGrossAmount(car.discount, car.discountCurrency) : car.discountText);
+  setField("firstRegistration", car.firstRegistration);
+  setField("fuelType", car.fuel);
+  setField("lastTechnicalInspection", car.inspection);
   setStatus("Dane rozpoznane. Sprawdź pola.");
   updateSummary();
 }
@@ -886,6 +784,11 @@ function wEl(doc, tagName, attrs = {}) {
   return el;
 }
 
+// Control characters pasted from other programs make the Word file unreadable.
+function printable(value) {
+  return String(value || "").replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f]/g, " ");
+}
+
 function setRunText(run, value, { bold = false, size = "18", font = "", color = "" } = {}) {
   const doc = run.ownerDocument;
   run.textContent = "";
@@ -896,7 +799,7 @@ function setRunText(run, value, { bold = false, size = "18", font = "", color = 
   rPr.append(wEl(doc, "sz", { val: size }), wEl(doc, "szCs", { val: size }));
   const text = wEl(doc, "t");
   text.setAttribute("xml:space", "preserve");
-  text.textContent = value || "";
+  text.textContent = printable(value);
   run.append(rPr, text);
 }
 
@@ -1027,7 +930,7 @@ function setTextControl(sdt, value) {
   if (!textNodes.length) return;
   textNodes.forEach((node, index) => {
     node.setAttribute("xml:space", "preserve");
-    node.textContent = index === 0 ? value || " " : "";
+    node.textContent = index === 0 ? printable(value) || " " : "";
   });
 }
 
@@ -1120,7 +1023,7 @@ function compactVerticalAgreementLabel(root) {
 function replaceText(root, search, replacement) {
   all(root, W, "t").forEach((node) => {
     if ((node.textContent || "").includes(search)) {
-      node.textContent = node.textContent.replace(search, replacement || " ");
+      node.textContent = node.textContent.replace(search, () => printable(replacement) || " ");
     }
   });
 }
@@ -1524,6 +1427,15 @@ function loadSavedSaleContract() {
     localStorage.removeItem(saleStorageKey);
   }
 }
+
+// "35 000 €" typed in the price: the number stays, the currency goes to its list.
+form.querySelector('[name="salePrice"]').addEventListener("change", (event) => {
+  const { amount, currency } = window.AutogoodVehicleRecognition.moneyOf(event.target.value);
+  if (!amount || !currency) return;
+  event.target.value = amount;
+  setField("saleCurrency", currency);
+  updateSummary();
+});
 
 fields.forEach((field) => {
   field.addEventListener("input", updateSummary);
