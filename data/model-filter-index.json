@@ -1,6 +1,6 @@
 {
  "source": "https://www.ultimatespecs.com",
- "generatedAt": "2026-12-08",
+ "generatedAt": "2026-12-23",
  "models": [
   {
    "brand": "Audi",
@@ -23227,13 +23227,11 @@
    "generations": [
     {
      "code": "Arteon",
-     "phase": "дорестайлинг",
-     "years": "2017–2020",
+     "phase": "рестайлинг",
+     "years": "2020–н. в.",
      "mobileModel": "Arteon",
      "bodies": [
-      "Arteon Fastback (autocentrum)",
-      "Arteon Fastback Plug-In (autocentrum)",
-      "Arteon Fastback R (autocentrum)",
+      "Arteon Fastback Facelifting (autocentrum)",
       "Arteon Shooting Brake (autocentrum)",
       "Arteon Shooting Brake Plug-In (autocentrum)",
       "Arteon Shooting Brake R (autocentrum)"
@@ -23253,9 +23251,7 @@
       "diesel": {
        "1968": [
         150,
-        190,
-        200,
-        240
+        200
        ]
       },
       "plugin": {
@@ -23267,11 +23263,13 @@
     },
     {
      "code": "Arteon",
-     "phase": "рестайлинг",
-     "years": "2020–н. в.",
+     "phase": "дорестайлинг",
+     "years": "2017–2020",
      "mobileModel": "Arteon",
      "bodies": [
-      "Arteon Fastback Facelifting (autocentrum)"
+      "Arteon Fastback (autocentrum)",
+      "Arteon Fastback Plug-In (autocentrum)",
+      "Arteon Fastback R (autocentrum)"
      ],
      "engines": {
       "petrol": {
@@ -23281,13 +23279,20 @@
        "1984": [
         190,
         272,
-        280
+        280,
+        320
+       ]
+      },
+      "plugin": {
+       "1395": [
+        218
        ]
       },
       "diesel": {
        "1968": [
         150,
-        200
+        190,
+        240
        ]
       }
      }
