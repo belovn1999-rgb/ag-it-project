@@ -2,12 +2,12 @@
   "source": "Walutomat - kurs sprzedaży",
   "sourceUrl": "https://www.walutomat.pl/kursy-walut/",
   "providerApiUrl": "https://api.walutomat.pl/api/v2.0.0/market_fx/best_offers",
-  "updatedAt": "2026-12-22T11:39:02.171Z",
-  "effectiveDate": "2026-12-22",
+  "updatedAt": "2026-12-23T11:29:59.188Z",
+  "effectiveDate": "2026-12-23",
   "rates": {
     "EUR_PLN": {
       "label": "EUR - PLN",
-      "value": 4.4337,
+      "value": 4.4389,
       "unit": "PLN"
     },
     "SEK_PLN": {
@@ -17,28 +17,28 @@
     },
     "USD_PLN": {
       "label": "USD - PLN",
-      "value": 4.1452,
+      "value": 4.1545,
       "unit": "PLN"
     }
   },
   "nbrb": {
     "source": "NBRB - kurs oficjalny",
     "sourceUrl": "https://www.nbrb.by/statistics/rates/ratesdaily",
-    "effectiveDate": "2026-12-22",
+    "effectiveDate": "2026-12-23",
     "rates": {
       "EUR_BYN": {
         "label": "EUR - BYN",
-        "value": 3.2471,
+        "value": 3.2403,
         "unit": "BYN"
       },
       "USD_BYN": {
         "label": "USD - BYN",
-        "value": 3.0367,
+        "value": 3.0243,
         "unit": "BYN"
       },
       "PLN_BYN": {
         "label": "PLN - BYN",
-        "value": 0.7333,
+        "value": 0.7313,
         "unit": "BYN"
       }
     }
