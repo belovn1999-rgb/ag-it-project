@@ -902,6 +902,20 @@ def main():
                 us_drive = {{"передний": "FWD", "полный": "AWD", "задний": "RWD"}.get(r["Привод"]) for r in us} - {None}
                 if us_drive & drives(engine.get("drive")):
                     status["привод"] = add_voice(status["привод"] or "одна база: Википедия", "EPA")
+                # Wikipedia is silent and the maker's list and the EPA agree: the value is theirs (24.12; as with the
+                # Korean register below — Tahoe, Traverse, Colorado: drive not in the article).
+                list_box = gearboxes((other or {}).get("transmission_native"))
+                if not ours_box and list_box & us_box and not status["коробка"].startswith("подтверждено"):
+                    official[id(engine)] = (other.get("transmission_native"), "не указано", "прайс-листу и EPA")
+                    status["коробка"] = "подтверждено: прайс-лист + EPA"
+                list_drive = drives(" ".join((other or {}).get("drives") or []))
+                list_drive = {"AWD" if d == "4WD" else d for d in list_drive}
+                if "2WD" in list_drive:  # «2WD» of a list is the two-wheel axle the EPA names (Kona: 2WD / AWD)
+                    list_drive = (list_drive - {"2WD"}) | (us_drive & {"FWD", "RWD"})
+                if not drives(engine.get("drive")) and list_drive and us_drive and list_drive & us_drive \
+                        and not status["привод"].startswith("подтверждено"):
+                    official_drive[id(engine)] = "/".join(sorted(list_drive & us_drive))
+                    status["привод"] = "подтверждено: прайс-лист + EPA"
             us_ev = epa_ev_for(epa, gen["brand"], gen["model"], gen.get("years"), engine, spans[(gen["brand"], gen["model"])])
             if us_ev:
                 us_box = {us_gearbox(r["Коробка"]) for r in us_ev} - {""}
