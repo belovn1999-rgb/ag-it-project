@@ -69,10 +69,11 @@ def gearboxes(text):
     out = set()
     for count, kind in re.findall(r"(\d{1,2})[- ]?(?:SPEED )?(MT|AT|DCT|DHT)", text):
         out.add(f"{count}{kind}")
-    if re.search(r"자동\s*(\d)", text):
-        out.add(re.search(r"자동\s*(\d)", text).group(1) + "AT")
-    if re.search(r"(\d)\s*자동", text):
-        out.add(re.search(r"(\d)\s*자동", text).group(1) + "AT")
+    # «자동 6단», «10단 자동변속기», «수동 6단» (24.12: two-digit counts and the manual were lost — Tahoe, Porter).
+    for count in re.findall(r"자동\s*(\d{1,2})", text) + re.findall(r"(\d{1,2})\s*자동", text):
+        out.add(count + "AT")
+    for count in re.findall(r"수동\s*(\d{1,2})", text) + re.findall(r"(\d{1,2})\s*수동", text):
+        out.add(count + "MT")
     if "IVT" in text or "CVT" in text:
         out.add("CVT")
     if "REDUCTION" in text or "감속" in text:
@@ -782,9 +783,15 @@ def match_ev(engine, listed):
         return bool({"AWD", "4WD"} & set(o.get("drives") or [])) and not ({"2WD"} & set(o.get("drives") or [])) \
             or bool(re.search(r"AWD|4WD|DUAL", (o.get("name") or "").upper()))
     kind = [o for o in evs if o_awd(o) == awd] if ours or awd else evs
+    # A performance version (Ioniq 5 N, Ioniq 6 N, EV6 GT; not «GT-Line») pairs only with the same in the list.
+    perf = lambda text: bool(re.search(r"(?:^|[\s,(])N(?:[\s,)]|$)|\bGT\b(?!-)", text or ""))
+    kind = [o for o in kind if perf(f'{o.get("name")} {o.get("_variant", "")}') == perf(engine.get("name"))]
     ours_kwh = kwh(engine.get("name"))
     if ours_kwh:
         same = [o for o in kind if kwh(o.get("name")) and abs(kwh(o.get("name")) - ours_kwh) <= 1.0]
+        ps = engine.get("ps") or (round(engine["kw"] / 0.7355) if engine.get("kw") else None)
+        if ps and len(same) > 1:
+            same.sort(key=lambda o: abs((o.get("power_ps") or 0) - ps))
         return same[0] if same else None
     return kind[0] if len(kind) == 1 else None
 
@@ -807,7 +814,7 @@ def match(engine, listed):
             same.append(other)
     # Without power in the list, turbo or not decides between two engines of one size (Kona OS: 2.0 MPi IVT and the
     # Kona N 2.0 T-GDi; the list names «turbo», «T», «T-GDi»; diesels are all turbo) — 24.12.
-    if same and fam not in ("diesel", "ev", "fcev") and not any(o.get("power_ps") or o.get("system_power_ps") for o in same):
+    if same and fam not in ("diesel", "ev", "fcev"):
         turbo = bool(re.search(r"T-?GDI|TURBO|T-MPI|\bT\b|\d\.\dT\b", (engine.get("name") or "").upper()))
         kind = [o for o in same if bool(re.search(r"TURBO|T-?GDI|\d\.\dT\b|터보", (o.get("name") or "") .upper() + " " + (o.get("name_native") or ""))) == turbo]
         same = kind
@@ -851,7 +858,7 @@ def main():
     rows, counts = [], collections.Counter()
     for gen in wiki:
         listed_files = lists.get((gen["brand"], gen["model"].lower(), (gen.get("generation") or "").upper()), [])
-        listed = [e for f in listed_files for e in f.get("engines", [])]
+        listed = [dict(e, _variant=f.get("variant") or "") for f in listed_files for e in f.get("engines", [])]
         for engine in gen["engines"]:
             ps = engine.get("ps") or (round(engine["kw"] / 0.7355) if engine.get("kw") else None)
             kw = engine.get("kw") or (round(ps * 0.7355) if ps else None)
