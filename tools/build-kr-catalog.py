@@ -724,8 +724,17 @@ def trims_status(gen, listed_files):
               for x in (t.get("line_native"), t.get("line"), t.get("name_native"), t.get("name")) if x} - {""}
     if not theirs:
         return "одна база: Википедия"
-    hit = [t for t in ours if trim_key(t, gen["model"]) in theirs]
-    return f"подтверждено: Википедия + прайс-лист ({len(hit)} из {len(ours)} линий)" if hit else "одна база: Википедия"
+    # Wikipedia groups lines by engine and period: «HG300 프라임 (이후 프리미엄) / 프리미엄 컬렉션», «Y20 럭셔리 → LPI 스마트 /
+    # 모던 (장애인용)». Each line is compared on its own, with and without the leading engine word (HG300, LPI, T-GDI).
+    lines = []
+    for text in ours:
+        for piece in re.split(r"\s*(?:/|→|,)\s*", re.sub(r"\(.*?\)", "", text)):
+            piece = piece.strip()
+            if piece and piece not in lines:
+                lines.append(piece)
+    model = gen["model"]
+    hit = [x for x in lines if trim_key(x, model) in theirs or trim_key(x.split(" ", 1)[-1], model) in theirs]
+    return f"подтверждено: Википедия + прайс-лист ({len(hit)} из {len(lines)} линий)" if hit else "одна база: Википедия"
 
 
 def match(engine, listed):
