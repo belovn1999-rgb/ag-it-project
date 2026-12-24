@@ -870,6 +870,7 @@ function markYesNoTables(root, data) {
     mark(row, 1, 2, left);
     mark(row, 5, 6, right);
   });
+  mark(technicalRows[10], 0, 1, "steeringWear"); // cells of this row are shifted by one (checked on all 58 marks)
   mark(technicalRows[10], 4, 5, "brakeReducedEfficiency");
 
   [
