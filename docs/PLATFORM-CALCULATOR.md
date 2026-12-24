@@ -698,7 +698,7 @@ końcowe» и «Konstruktor», название — справа от PL / BY; �
 - **П1 решён (6.22, владелец 23.12 «Да, меняй» — CONFIRMED; выложено 23.12, сервер на `c035b618`, без миграций):** заголовок
   листа клиента «Kalkulacja — Dealer · VAT 23%» / «Dealer · VAT Marża» вместо «Dealerzy …», комиссия «Bezpośrednio» →
   «Klient płaci dealerowi» (RU «Клиент платит дилеру», EN «Client pays the dealer»), и в конструкторе. Не менялось: «Zakup bezpośredni».
-- **Те же слова у аукционов и в «Офферах» (6.23, владелец 23.12 — CONFIRMED; ветка `ux-calc` `ab55c008`, не выложено, без
+- **Те же слова у аукционов и в «Офферах» (6.23, владелец 23.12 — CONFIRMED; выложено 24.12, сервер на `ab55c008`, без
   миграций):** листы «Aukcja · VAT 23%», «Aukcja · VAT Marża», «Aukcja · Leasing · VAT 23%», «Dealer · Leasing · VAT 23%»;
   комиссия в редакторе оффера «Klient płaci dealerowi» (по-русски ещё «Финансирование» вместо «Кредит»). Способ покупки
   оффера «Bezpośrednio / Przez firmę» — другое понятие, не менялся.
