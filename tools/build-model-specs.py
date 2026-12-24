@@ -337,6 +337,18 @@ ESTATE_WORDS = (r"avant|variant|touring|estate|\bsw\b|combi|kombi|grand ?tour(?!
                 r"|all[- ]terrain|scout|rxh")
 
 
+# Bodies sold after the facelift that the source lists only before it (2026-12-24, same trap as Arteon Shooting Brake):
+# the form showed «Kombi» of a 2024+ Golf Variant as unavailable. Copied from the pre-facelift row of the generation.
+FACELIFT_BODIES = {
+    ("Volkswagen", "Golf", "Golf VIII"): "estate",
+    ("Toyota", "Corolla", "E21"): "limousine",
+    ("Ford", "Focus", "Mk4"): "limousine",
+    ("Ford", "Mustang", "Mustang VI"): "coupe",
+    ("Audi", "TT", "8S"): "cabrio",
+    ("Opel", "Astra", "Astra J"): "limousine",
+}
+
+
 def body_of(brand, model, name):
     """(types, doors from, doors to, seats from, seats to, sliding) of one body name."""
     n = name.lower().replace("é", "e")
@@ -547,6 +559,10 @@ def main():
             start, end = years(row["years"])
             model_trims.append([start, end, clean_names(row["trims"], names), clean_names(row["sport"], names),
                                 clean_names(row["special"], names)])
+        for code, wanted in ((k[2], v) for k, v in FACELIFT_BODIES.items() if k[:2] == (brand, model)):
+            for lifted in [k for k, g in entry["gens"].items() if g["code"] == code and g["phase"] == "fl"]:
+                entry["bodies"] |= {(lifted, *b[1:]) for b in set(entry["bodies"])
+                                    if wanted in b[1] and entry["gens"][b[0]]["code"] == code and entry["gens"][b[0]]["phase"] == "pre"}
         bodies = sorted([index[b[0]], list(b[1]), *b[2:]] for b in entry["bodies"])
         out[key] = {
             "gens": [[g["code"], g["phase"], g["from"], g["to"], g["mobile"], g["lift"]] for g in gens],
