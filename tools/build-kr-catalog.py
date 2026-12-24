@@ -779,6 +779,12 @@ def match(engine, listed):
         their = other.get("cc")
         if (cc and their and abs(cc - their) <= 30) or (not cc and lt and their and abs(lt - their / 1000) <= 0.06):
             same.append(other)
+    # Without power in the list, turbo or not decides between two engines of one size (Kona OS: 2.0 MPi IVT and the
+    # Kona N 2.0 T-GDi; the list names «turbo», «T», «T-GDi»; diesels are all turbo) — 24.12.
+    if same and fam not in ("diesel", "ev", "fcev") and not any(o.get("power_ps") or o.get("system_power_ps") for o in same):
+        turbo = bool(re.search(r"T-?GDI|TURBO|T-MPI|\bT\b|\d\.\dT\b", (engine.get("name") or "").upper()))
+        kind = [o for o in same if bool(re.search(r"TURBO|T-?GDI|\d\.\dT\b|터보", (o.get("name") or "") .upper() + " " + (o.get("name_native") or ""))) == turbo]
+        same = kind
     ps = engine.get("ps") or (round(engine["kw"] / 0.7355) if engine.get("kw") else None)
     powered = [(min(abs(ps - p) / p for p in (o.get("power_ps"), o.get("system_power_ps")) if p), o) for o in same
                if ps and (o.get("power_ps") or o.get("system_power_ps"))]
