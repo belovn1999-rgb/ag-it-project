@@ -175,6 +175,34 @@ def epa_for(epa, brand, model, years, engine, siblings=()):
     return found
 
 
+def epa_ev_for(epa, brand, model, years, engine, siblings=()):
+    """EPA rows of an electric car: the same model, overlapping years, electric, and the same kind of drive — all-wheel
+    for a dual-motor or AWD version, two-wheel otherwise. The EPA gives no power, so it confirms the gearbox (one-speed
+    reduction gear) and the drive only, not the engine (24.12)."""
+    if fuel_family(engine.get("fuel")) != "ev" or not span(years):
+        return []
+    gen = span(years)
+    name_up = (engine.get("name") or "").upper()
+    ours = drives(engine.get("drive"))
+    awd = "AWD" in ours or bool(re.search(r"DUAL MOTOR|AWD|4WD|\bGT\b|\bN\b|MAGMA|PERFORMANCE", name_up))
+    found = []
+    for name in US_NAMES.get((brand, model), [model]):
+        for row in epa.get((US_BRAND.get(brand, brand), name), []):
+            if row["Топливо"] != "электро":
+                continue
+            their = span(row["Годы"])
+            if re.fullmatch(r"\s*(?:19|20)\d\d\s*", row["Годы"] or ""):
+                their = (their[0], their[0])
+            if not their or min(their[1], gen[1]) - max(their[0], gen[0]) + 1 < 1:
+                continue
+            mine = overlap_years(their, gen)
+            if any(other != gen and overlap_years(their, other) > mine for other in siblings):
+                continue
+            if (row["Привод"] == "полный") == awd:
+                found.append(row)
+    return found
+
+
 # The European registers (B61): EEA (EU new-car register: make, model, fuel, cm³, kW, years registered), ADEME
 # (France) and VCA (UK): year, kW, litres / cm³, fuel, gearbox type (m / a), drive (4 / 2). A Korean model sold in
 # Europe under its name or another. They confirm the engine by fuel, size and power (kW ± 2; a hybrid — by size, the
@@ -828,6 +856,19 @@ def main():
                 us_drive = {{"передний": "FWD", "полный": "AWD", "задний": "RWD"}.get(r["Привод"]) for r in us} - {None}
                 if us_drive & drives(engine.get("drive")):
                     status["привод"] = add_voice(status["привод"] or "одна база: Википедия", "EPA")
+            us_ev = epa_ev_for(epa, gen["brand"], gen["model"], gen.get("years"), engine, spans[(gen["brand"], gen["model"])])
+            if us_ev:
+                us_box = {us_gearbox(r["Коробка"]) for r in us_ev} - {""}
+                if us_box == {"1-reduction"}:
+                    if "1-reduction" in gearboxes(engine.get("gearbox")):
+                        status["коробка"] = add_voice(status["коробка"] or "одна база: Википедия", "EPA")
+                    elif not engine.get("gearbox") and "1-reduction" in gearboxes((other or {}).get("transmission_native")):
+                        # Wikipedia is silent; the maker's list and the EPA agree: a one-speed reduction gear.
+                        official[id(engine)] = (other.get("transmission_native"), "не указано", "прайс-листу и EPA")
+                        status["коробка"] = "подтверждено: прайс-лист + EPA"
+                us_drive = {{"передний": "FWD", "полный": "AWD", "задний": "RWD"}.get(r["Привод"]) for r in us_ev} - {None}
+                if us_drive & drives(engine.get("drive")):
+                    status["привод"] = add_voice(status["привод"] or "одна база: Википедия", "EPA")
             europe = eu_for(eu, gen["brand"], gen["model"], gen.get("years"), engine, spans[(gen["brand"], gen["model"])])
             europe += b61_for(b61, gen["brand"], gen["model"], gen.get("years"), engine, spans[(gen["brand"], gen["model"])])
             for src in sorted({r["src"] for r in europe}):
@@ -972,7 +1013,7 @@ def main():
                 **({"Примечание": "Привод по прайс-листу и реестру Кореи; Википедия — не указано. " + gen.get("notes", "")}
                    if id(engine) in official_drive and id(engine) not in official else {}),
                 "Второй источник": " ".join(f.get("source", "") for f in listed_files[:1]) if other else "",
-                "Примечание": (f"Коробка по прайс-листу и реестру Кореи; Википедия — {official[id(engine)][1]}. " if id(engine) in official else "")
+                "Примечание": (f"Коробка по {(official[id(engine)] + ('прайс-листу и реестру Кореи',))[2]}; Википедия — {official[id(engine)][1]}. " if id(engine) in official else "")
                 + gen.get("notes", ""), "Источник": " ".join(gen.get("sources") or []),
             })
     # A current price list describes today's phase only. A dispute where another version of the same engine in the same
