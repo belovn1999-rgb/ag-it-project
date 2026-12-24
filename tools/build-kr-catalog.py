@@ -765,11 +765,37 @@ def trims_status(gen, listed_files):
     return f"подтверждено: Википедия + прайс-лист ({len(hit)} из {len(lines)} линий)" if hit else "одна база: Википедия"
 
 
+def kwh(text):
+    m = re.search(r"(\d{2,3}(?:\.\d)?)\s*kWh", str(text or ""), re.I)
+    return float(m.group(1)) if m else None
+
+
+def match_ev(engine, listed):
+    """An electric car of the list: the same battery (kWh ± 1, as both names write it) and the same kind of drive —
+    all-wheel or two-wheel (24.12; Kia EV3–EV9, Genesis GV60 lists of «техника»). Without the battery in our name:
+    the only electric row of that drive, else no pair."""
+    ours = drives(engine.get("drive"))
+    name_up = (engine.get("name") or "").upper()
+    awd = "AWD" in ours or bool(re.search(r"DUAL MOTOR|AWD|4WD", name_up))
+    evs = [o for o in listed if fuel_family(o.get("fuel")) == "ev" or "ELECTRIC" in (o.get("name") or "").upper()]
+    def o_awd(o):
+        return bool({"AWD", "4WD"} & set(o.get("drives") or [])) and not ({"2WD"} & set(o.get("drives") or [])) \
+            or bool(re.search(r"AWD|4WD|DUAL", (o.get("name") or "").upper()))
+    kind = [o for o in evs if o_awd(o) == awd] if ours or awd else evs
+    ours_kwh = kwh(engine.get("name"))
+    if ours_kwh:
+        same = [o for o in kind if kwh(o.get("name")) and abs(kwh(o.get("name")) - ours_kwh) <= 1.0]
+        return same[0] if same else None
+    return kind[0] if len(kind) == 1 else None
+
+
 def match(engine, listed):
     """The price list's engine of the same fuel family and displacement. Several engines of one size (Morning 1.0 MPI
     76 PS and 1.0 T-GDi 100 PS): the closest power; more than 10 % apart — not this engine (a version the current list
     no longer sells), no pair."""
     fam = fuel_family(engine.get("fuel"))
+    if fam == "ev":
+        return match_ev(engine, listed)
     cc = engine.get("cc")
     lt = litres(engine.get("name"))
     same = []
