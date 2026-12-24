@@ -1,0 +1,5 @@
+#!/bin/sh
+# Мозг проекта грузится в каждый чат: не даём ему разрастись.
+git diff --cached --name-only | grep -qx "docs/PROJECT_BRAIN.md" || exit 0
+[ -f scripts/brain-journal.py ] || exit 0
+exec python3 scripts/brain-journal.py --check --staged
