@@ -2035,7 +2035,7 @@ function registrationRows(t, enabled, totalValue = REGISTRATION_NETTO, manualMul
 }
 
 function commissionFormula(fix, pct, base, discountPart = "") {
-  return `${money(fix)} + (${(pct * 100).toFixed(0)}% × ${money(base)})${discountPart}`;
+  return `${money(fix * (1 + VAT))} + (${(pct * 100).toFixed(0)}% × ${money(base)})${discountPart}`;
 }
 
 function calculateMarginAuction(values, rate, exciseRate, financed, lang, state) {

@@ -321,7 +321,7 @@
       { label: L("Transport do Polski", "Транспорт в Польшу"), sub: L("laweta, ubezpieczony", "автовоз, со страховкой"), value: parts.transport },
       { label: L("Oględziny przed zakupem", "Осмотр перед покупкой"), sub: L("rzeczoznawca u sprzedawcy", "эксперт у продавца"), value: parts.inspection },
       { label: L(`Akcyza ${excise}%`, `Акциз ${excise}%`), sub: engineLabel, value: parts.excise },
-      { label: L("Usługa AUTOGOOD", "Услуга AUTOGOOD"), sub: L("2 250 zł + 1% ceny brutto auta · netto", "2 250 zł + 1% цены авто брутто · нетто"), value: parts.commission },
+      { label: L("Usługa AUTOGOOD", "Услуга AUTOGOOD"), sub: L("2 250 zł + 1% ceny brutto auta · z VAT", "2 250 zł + 1% цены авто брутто · с НДС"), value: parts.commission },
       { label: L("Tłumaczenia i przegląd techniczny", "Переводы и техосмотр"), sub: "250 zł + 150 zł", value: parts.fees },
     ];
     return withFee({ method: methodLabel("direct"), rows, total: estimate.total, note: L(`Szacunek kalkulatora AUTOGOOD, kurs EUR ${rate} zł z dnia oferty.`, `Оценка калькулятора AUTOGOOD, курс EUR ${rate} zł на дату предложения.`), exact: false }, "direct");
@@ -379,7 +379,7 @@
         { label: L("Transport do Polski", "Транспорт в Польшу"), sub: L("laweta, ubezpieczony · z VAT", "автовоз, со страховкой · с НДС"), value: round(transport * 1.23) },
         { label: L("Oględziny przed zakupem", "Осмотр перед покупкой"), sub: L("rzeczoznawca u sprzedawcy · z VAT", "эксперт у продавца · с НДС"), value: round(inspection * 1.23) },
         { label: L(`Akcyza ${exciseText}%`, `Акциз ${exciseText}%`), sub: L("z VAT", "с НДС"), value: round(excise * 1.23) },
-        { label: L("Usługa AUTOGOOD", "Услуга AUTOGOOD"), sub: L("2 250 zł + 2% ceny brutto auta · netto", "2 250 zł + 2% цены авто брутто · нетто"), value: round(fee * 1.23) },
+        { label: L("Usługa AUTOGOOD", "Услуга AUTOGOOD"), sub: L("2 250 zł + 2% ceny brutto auta · z VAT", "2 250 zł + 2% цены авто брутто · с НДС"), value: round(fee * 1.23) },
         { label: L("Przegląd techniczny", "Техосмотр"), sub: L("z VAT", "с НДС"), value: round(TO * 1.23) },
       ],
       total: Math.round(total / 50) * 50,

@@ -2224,7 +2224,7 @@ function registrationRows(t, enabled, totalValue = REGISTRATION_NETTO, manualMul
   return [row(t.registration, REGISTRATION_NETTO, "", `${moneyExact(REGISTRATION_NETTO * (1 + VAT))} brutto`, false, true, "", totalValue, manualMultiplier)];
 }
 function commissionFormula(fix, pct, base, discountPart = "") {
-  return `${money(fix)} + (${(pct * 100).toFixed(0)}% × ${money(base)})${discountPart}`;
+  return `${money(fix * (1 + VAT))} + (${(pct * 100).toFixed(0)}% × ${money(base)})${discountPart}`;
 }
 function calculateMarginAuction(values, rate, exciseRate, financed, lang, state) {
   const t = copy[lang].lines;
