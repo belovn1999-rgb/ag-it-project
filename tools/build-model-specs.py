@@ -329,6 +329,14 @@ SEVEN_SEAT_MODELS = {("Citroen", "C8"), ("NIO", "EL8"), ("VinFast", "VF9"), ("Ge
                      ("Zeekr", "9X")}
 
 
+# Estate names in the body list (2026-12-23): «Sports Tourer», «Sportstourer», «Country Tourer», «Tourer»,
+# «Grandtour», «Sport Turismo» were read as hatchback or sedan (Astra, Insignia, Leon, Megane, C5, Civic,
+# Panamera, ID.7). «Gran Tourer», «Active Tourer» are vans and are caught above.
+ESTATE_WORDS = (r"avant|variant|touring|estate|\bsw\b|combi|kombi|grand ?tour(?!er)|sports? ?tourer|country tourer"
+                r"|\btourer\b|sport turismo|sport tourismo|sportbreak|break|wagon|allroad|alltrack|station"
+                r"|all[- ]terrain|scout|rxh")
+
+
 def body_of(brand, model, name):
     """(types, doors from, doors to, seats from, seats to, sliding) of one body name."""
     n = name.lower().replace("é", "e")
@@ -358,10 +366,16 @@ def body_of(brand, model, name):
         types = ["estate"]
     elif "coupe" in n:
         types = ["coupe", "limousine"] if model == "CLA" else ["coupe"]
+    elif "grand tourer" in n:
+        # Audi e-tron GT, Porsche Taycan: autocentrum calls the four-door «Grand Tourer» — not an estate.
+        types = ["limousine"]
+    elif "cross turismo" in n:
+        types = ["estate"]
+    elif re.search(ESTATE_WORDS, n) or (brand in ("Seat", "Cupra") and re.search(r"\bst\b", n)):
+        # Before «GT»: «Kombi GT», «508 SW GT» are estates (2026-12-23, after Arteon Shooting Brake).
+        types = ["estate"]
     elif re.search(r"gran turismo|\bgt\b", n):
         types = ["limousine"]
-    elif re.search(r"avant|variant|touring|estate|\bsw\b|combi|kombi|grand tour|sport ?tourer|sportbreak|break|wagon|allroad|alltrack|station|all[- ]terrain|scout|rxh", n):
-        types = ["estate"]
     elif re.search(r"sedan|limousine|saloon", n):
         types = ["limousine"]
     elif re.search(r"\b[35][- ]?doors?\b|[35]doors|hatchback|sportback", n):
