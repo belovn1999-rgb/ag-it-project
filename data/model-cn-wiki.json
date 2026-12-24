@@ -1,5 +1,5 @@
 {
- "source": "Wikipedia (en, zh), collected 2026-12-08 (MediaWiki API; index.php?action=raw where rate-limited); 2026-12-24: 46 generations of Haval, Geely, LEVC, Baojun, Huajing, Wuling, Lynk & Co added (models of the manufacturer tables from VIN Check without a catalog row)",
+ "source": "Wikipedia (en, zh), collected 2026-12-08 (MediaWiki API; index.php?action=raw where rate-limited); 2026-12-24: 46 generations of Haval, Geely, LEVC, Baojun, Huajing, Wuling, Lynk & Co added (models of the manufacturer tables from VIN Check without a catalog row); 2026-12-24: 33 generations of BYD, Changan, Xpeng added (same reason)",
  "rows": [
   {
    "brand": "BYD",
@@ -10407,6 +10407,1937 @@
    "notes": "Code E335, SEA2 platform, related Zeekr X, Smart #1, Volvo EX30; launched in China 22 Dec 2024; renamed Lynk & Co 20 from the 2026 update; marketed in Europe as Lynk & Co 02 with a different powertrain (EU row). ps = hp unconverted. The 2026 update text mentions integrated gear reduction; earlier rows: gearbox not stated in article. zh adds: launched first as Lynk & Co 02 in Milan on 11 Oct 2024, from 35,495 EUR.",
    "miit_names": [
     "领克20"
+   ]
+  },
+  {
+   "brand": "BYD",
+   "model": "Dahan",
+   "native_name": "比亚迪大汉",
+   "generation": "first generation (2026)",
+   "years": "2026–",
+   "facelifts": [],
+   "bodies": [
+    "sedan"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV RWD, single rear motor 370 kW TZ226QYD PMSM, 500 Nm, 102.3 kWh Blade 2.0 LFP, motor output",
+     "ps": 503,
+     "kw": 370,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV AWD, rear 370 kW TZ226QYD PMSM + front 200 kW YS230XYG induction, system 570 kW, 910 Nm, 102.3 kWh Blade 2.0 LFP, system output",
+     "ps": 775,
+     "kw": 570,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1500,
+     "name": "1.5T BYD472ZQB I4 turbo PHEV, dual-motor, system 315 kW, 370 km electric range CLTC; battery 102.3 kWh per text (\"all models\")",
+     "ps": 428,
+     "kw": 315,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/BYD_Dahan",
+    "(no zh article found)"
+   ],
+   "notes": "Aka BYD Great Han, teased as 'Han 9' in Jan 2026, revealed 11 June 2026; F-segment flagship of the Dynasty line on the 1000 V Super e-Platform. Doubt: text says all models, PHEV included, use the 102.3 kWh Blade 2.0 battery; infobox lists one battery without split. Infobox powerout 496-764 hp EV and 422 hp PHEV; text kW used (370 / 570 / 315 kW). PHEV layout front-engine dual-motor AWD per infobox. Gearbox not stated.",
+   "miit_names": [
+    "比亚迪大汉"
+   ]
+  },
+  {
+   "brand": "BYD",
+   "model": "Datang",
+   "native_name": "比亚迪大唐",
+   "generation": "first generation (2026)",
+   "years": "2026–",
+   "facelifts": [],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [
+    "800 km Premium",
+    "950 km Flagship",
+    "850 km 4WD Flagship",
+    "Shengshi Edition"
+   ],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV RWD single motor 300 kW, 105.8 kWh Blade LFP (800 km Premium), motor output",
+     "ps": 408,
+     "kw": 300,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV RWD single motor 370 kW, 130.2 kWh Blade LFP (950 km Flagship), motor output",
+     "ps": 503,
+     "kw": 370,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV AWD dual motor, system 585 kW, 130.2 kWh Blade LFP (850 km 4WD Flagship, Shengshi Edition), system output",
+     "ps": 796,
+     "kw": 585,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1500,
+     "name": "1.5T BYD472ZQB I4 turbo PHEV, dual-motor, system 380 kW (battery not stated)",
+     "ps": 517,
+     "kw": 380,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/BYD_Datang",
+    "https://zh.wikipedia.org/wiki/比亞迪唐"
+   ],
+   "notes": "Aka BYD Great Tang; previewed by Dynasty-D concept (Apr 2025), unveiled 5 Mar 2026, launched in China 17 June 2026; seven seats 2+2+3; Super e-Platform, 1000 V flash charging. PHEV only in infobox (380 kW, front-engine dual-motor AWD), no PHEV battery or engine power given. Gearbox not stated. zh (section 大唐 in 比亞迪唐): launched June 2026, longer body and wheelbase than the Tang L, called BYD's first D-class SUV; no powertrain data.",
+   "miit_names": [
+    "比亚迪大唐"
+   ]
+  },
+  {
+   "brand": "BYD",
+   "model": "Han L",
+   "native_name": "比亚迪汉L",
+   "generation": "first generation (2025)",
+   "years": "2025–",
+   "facelifts": [],
+   "bodies": [
+    "sedan"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV RWD (HC2E), single rear motor 500 kW, 83.2 kWh FinDreams Blade LFP, 701 km CLTC, motor output",
+     "ps": 680,
+     "kw": 500,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV AWD (HC2E), front 230 kW + rear 580 kW 450 Nm, system 810 kW, 83.2 kWh Blade LFP, 601 km CLTC, system output",
+     "ps": 1102,
+     "kw": 810,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1500,
+     "name": "1.5T BYD472ZQB I4 turbo DM-i (HC2H), engine 115 kW + front motor 200 kW, 29.5 kWh Blade LFP, 170 km CLTC; ps/kw = motor (table total 200 kW)",
+     "ps": 272,
+     "kw": 200,
+     "gearbox": "E-CVT",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1500,
+     "name": "1.5T BYD472ZQB I4 turbo DM-p (HC2H), engine 115 kW + two 200 kW motors, total 400 kW, 29.5 kWh Blade LFP, 145 km CLTC; system output",
+     "ps": 544,
+     "kw": 400,
+     "gearbox": "E-CVT",
+     "drive": "AWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/BYD_Han_L",
+    "https://zh.wikipedia.org/wiki/比亞迪漢"
+   ],
+   "notes": "Revealed 17 Jan 2025 with the Tang L, pre-sales 17 Mar 2025, launched 9 Apr 2025; sold alongside the standard Han. DM-i 5.0 platform (PHEV), Super e-Platform 945 V (EV), up to 1000 kW DC. Table 'Total' column for DM-i is 200 kW (motor only, engine 115 kW listed separately); used as given. zh (section 汉L in 比亞迪漢) repeats EV 500 / 810 kW and PHEV 115 kW engine with 200 kW motors; gives the rear motor peak speed as 30,000 rpm (en 30,500 rpm).",
+   "miit_names": [
+    "比亚迪汉L"
+   ]
+  },
+  {
+   "brand": "BYD",
+   "model": "Qin Max",
+   "native_name": "比亚迪秦Max",
+   "generation": "first generation (2026)",
+   "years": "2026–",
+   "facelifts": [],
+   "bodies": [
+    "sedan"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV single rear motor 120 kW, 52.868 or 64.365 kWh Blade 2.0 LFP, motor output",
+     "ps": 163,
+     "kw": 120,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV single rear motor 240 kW, 52.868 or 64.365 kWh Blade 2.0 LFP, motor output",
+     "ps": 326,
+     "kw": 240,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1500,
+     "name": "1.5 NA I4 DM-i (5th-gen DM), front motor 175 kW, 25.287 or 34.275 kWh Blade LFP; ps/kw = motor output",
+     "ps": 238,
+     "kw": 175,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/BYD_Qin_Max",
+    "https://zh.wikipedia.org/wiki/比亚迪秦"
+   ],
+   "notes": "MIIT filings Dec 2025, launched Aug 2026 (model year 2027); e-Platform 3.0 Evo, 800 V; positioned above the Qin L, shares body with Qin L EV. Battery-to-motor mapping not stated. Doubt: text gives EV CLTC range up to 639 km, infobox 530-630 km. Engine power not stated. zh (section 秦MAX in 比亚迪秦): slightly longer than the Qin L, planned for 2026, range 530 or 630 km.",
+   "miit_names": [
+    "比亚迪秦Max"
+   ]
+  },
+  {
+   "brand": "BYD",
+   "model": "Seal 06 GT",
+   "native_name": "比亚迪海豹06GT",
+   "generation": "first generation (2024)",
+   "years": "2024–",
+   "facelifts": [],
+   "bodies": [
+    "hatchback"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV RWD, rear PMSM; batteries 59.52 / 72.96 kWh Blade LFP (mapping not stated); infobox power 150-310 kW across versions, per-version not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV AWD, rear PMSM + front induction motor (iTAC); battery and power per version not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/BYD_Seal_06_GT",
+    "(no zh article found)"
+   ],
+   "notes": "Model code EHE; shown as Ocean-M concept (Beijing Apr 2024), launched in China 18 Oct 2024; e-Platform 3.0 Evo. Infobox only: power 150-310 kW, batteries 59.52 / 72.96 kWh, CLTC 505-605 km; no per-version table. Power left null: the article does not tie 150 or 310 kW to RWD or AWD.",
+   "miit_names": [
+    "比亚迪海豹06GT"
+   ]
+  },
+  {
+   "brand": "BYD",
+   "model": "Seal 07",
+   "native_name": "比亚迪海豹07",
+   "generation": "First generation (2023)",
+   "years": "2023–",
+   "facelifts": [
+    "2025"
+   ],
+   "bodies": [
+    "sedan"
+   ],
+   "trims": [
+    "1.5 L 121 km DM-i",
+    "1.5 T 121 km DM-i",
+    "1.5 T 200 km DM-i",
+    "07 1.5 L 70 km DM-i",
+    "07 1.5 L 135 km DM-i",
+    "07 1.5 T 135 km DM-i",
+    "07 1.5 T 230 km DM-i",
+    "07 EV"
+   ],
+   "engines": [
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1498,
+     "name": "1.5 L 121 km DM-i (2023-24), BYD472QA I4 NA Atkinson, engine 81 kW peak / 78 kW net, 135 Nm; motor 145 kW 325 Nm; 17.6 kWh Blade LFP; ps/kw = motor output",
+     "ps": 197,
+     "kw": 145,
+     "gearbox": "E-CVT",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1497,
+     "name": "1.5 T 121 km DM-i (2023-24), BYD476ZQC I4 turbo Miller, engine 102 kW peak / 96 kW net, 231 Nm; motor 160 kW 325 Nm; 17.6 kWh Blade LFP; ps/kw = motor output",
+     "ps": 218,
+     "kw": 160,
+     "gearbox": "E-CVT",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1497,
+     "name": "1.5 T 200 km DM-i (2023-24), BYD476ZQC I4 turbo, engine 96 kW net, 231 Nm; motor 160 kW 325 Nm; 30.7 kWh Blade LFP; ps/kw = motor output",
+     "ps": 218,
+     "kw": 160,
+     "gearbox": "E-CVT",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1498,
+     "name": "07 1.5 L 70 km DM-i (2024-25), BYD472QC I4 NA, engine 74 kW peak / 70 kW net, 126 Nm; motor 160 kW 260 Nm; 10.08 kWh LFP; ps/kw = motor output",
+     "ps": 218,
+     "kw": 160,
+     "gearbox": "E-CVT",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1498,
+     "name": "07 1.5 L 135 km DM-i (2024-), BYD472QC I4 NA, engine 70 kW net, 126 Nm; motor 160 kW 260 Nm; 17.6 kWh LFP; ps/kw = motor output",
+     "ps": 218,
+     "kw": 160,
+     "gearbox": "E-CVT",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1498,
+     "name": "07 1.5 T 135 km DM-i (2024-), BYD472ZQB I4 turbo, engine 115 kW peak / 110 kW net, 225 Nm; motor 200 kW 315 Nm; 17.6 kWh LFP; ps/kw = motor output",
+     "ps": 272,
+     "kw": 200,
+     "gearbox": "E-CVT",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1498,
+     "name": "07 1.5 T 230 km DM-i (2025-), BYD472ZQB I4 turbo, engine 110 kW net, 225 Nm; motor 200 kW 315 Nm; 29.46 kWh LFP; ps/kw = motor output",
+     "ps": 272,
+     "kw": 200,
+     "gearbox": "E-CVT",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "07 EV (2026 MY), rear PMSM 240 kW 305 Nm, 69.07 kWh LFP, 705 km CLTC; motor output",
+     "ps": 326,
+     "kw": 240,
+     "gearbox": "1-speed",
+     "drive": "RWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/BYD_Seal_07",
+    "(zh 比亞迪海豹 covers the Seal EV sedan only, nothing on this model)"
+   ],
+   "notes": "Model code HX; shown as BYD Destroyer 07 prototype (Shanghai 2023), launched as Seal DM-i (on sale Sep 2023), renamed Seal 07 in 2024; export name Seal 7 DM-i. Facelift introduced 21 Aug 2025 (text also says both engines were updated in Aug 2024 'as part of the 2025 facelift'). Seal 07 EV introduced 1 Mar 2026. Engine kW in the table are net power; text also gives peak. Doubt: infobox engines list only BYD472QA and BYD476ZQC, the table adds BYD472QC and BYD472ZQB for the 2024-on versions; table used. Text says the EV powertrain details were not released, but the table lists 240 kW / 69.07 kWh; table used. System output not stated.",
+   "miit_names": [
+    "比亚迪海豹07",
+    "比亚迪海豹DM-i"
+   ]
+  },
+  {
+   "brand": "BYD",
+   "model": "Seal 07",
+   "native_name": "比亚迪海豹07",
+   "generation": "Second generation (2026)",
+   "years": "2026–",
+   "facelifts": [],
+   "bodies": [
+    "sedan"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1500,
+     "name": "1.5 L turbo I4 DM-i (infobox code BYD472QB), engine 115 kW peak / 110 kW net, 225 Nm; front motor 160 kW (70 kW rated) TZ210XYC PMSM 260 Nm; 38.029 kWh Blade LFP, 245 km WLTP / 330 km CLTC; ps/kw = motor output (infobox system 234 kW, citation needed)",
+     "ps": 218,
+     "kw": 160,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV, rear motor 245 kW (115 kW rated) TZ205QYD PMSM, 365 Nm, 76.744 kWh Blade 2.0 LFP, 775 km CLTC; motor output",
+     "ps": 333,
+     "kw": 245,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/BYD_Seal_07",
+    "(zh 比亞迪海豹 covers the Seal EV sedan only, nothing on this model)"
+   ],
+   "notes": "Revealed in MIIT filings 7 Aug 2026, on sale 5 Nov 2026 (model year 2027); Ocean Aesthetics 2.0 design. Motor power given in hp in text (214 hp DM-i, 328 hp EV) and in kW in the table (160 / 245 kW); kW used. Doubt: infobox engine code BYD472QB (first-gen table uses BYD472ZQB for the same 115 kW turbo); infobox DM-i 234 kW marked citation needed, not used. Gearbox not stated for the second generation.",
+   "miit_names": [
+    "比亚迪海豹07"
+   ]
+  },
+  {
+   "brand": "BYD",
+   "model": "Seal 08",
+   "native_name": "比亚迪海豹08",
+   "generation": "first generation (2026)",
+   "years": "2026–",
+   "facelifts": [],
+   "bodies": [
+    "sedan (fastback)"
+   ],
+   "trims": [
+    "PHEV FWD",
+    "PHEV AWD",
+    "EV RWD",
+    "EV Long Range RWD",
+    "EV Long Range AWD"
+   ],
+   "engines": [
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1500,
+     "name": "1.5 L turbo I4 PHEV FWD, engine 154 hp (110 kW net) 225 Nm + front motor 268 hp 315 Nm; 45.36 kWh LFP, 300 km WLTP; ps = motor (hp, unconverted)",
+     "ps": 268,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1500,
+     "name": "1.5 L turbo I4 PHEV AWD, front + rear motor 268 hp each, total 537 hp, 675 Nm (text: 360 Nm); 45.36 kWh LFP, 270 km WLTP; ps = system (hp)",
+     "ps": 537,
+     "kw": null,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV RWD, 76.744 kWh Blade LFP, 500 Nm, 775 km CLTC; 342 hp",
+     "ps": 342,
+     "kw": null,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV Long Range RWD, 92.093 kWh Blade LFP, 500 Nm, 905 km CLTC; 429 hp (table)",
+     "ps": 429,
+     "kw": null,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV Long Range AWD, 92.093 kWh Blade LFP, adds 261 hp 310 Nm front motor, 810 Nm, 785 km CLTC; system 684 hp (table; text 644 hp)",
+     "ps": 684,
+     "kw": null,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/BYD_Seal_08",
+    "(zh 比亞迪海豹 covers the Seal EV sedan only, nothing on this model)"
+   ],
+   "notes": "Previewed by Ocean-S concept (Shanghai 2025), announced 15 Dec 2025, unveiled 5 Mar 2026, launched in China July 2026; 800 V, second-gen Blade battery. Powers given only in hp, kept unconverted (kw null). Doubts: Long Range RWD text says 'increases to 342 hp' (same as base), table 429 hp; table used. EV AWD total text 644 hp, table 684 hp; table used. PHEV AWD torque text 360 Nm, table 675 Nm. Infobox layout says dual-motor AWD only, text and table also give FWD and RWD versions. Gearbox not stated.",
+   "miit_names": [
+    "比亚迪海豹08"
+   ]
+  },
+  {
+   "brand": "BYD",
+   "model": "Sealion 05",
+   "native_name": "比亚迪海狮05",
+   "generation": "first generation (2025)",
+   "years": "2025–",
+   "facelifts": [
+    "2026"
+   ],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV (UNE), rear PMSM, 50.05 or 60.93 kWh Blade LFP, 430-520 km CLTC; infobox power 140-160 kW, per-version not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1500,
+     "name": "1.5 L BYD472QC I4 Atkinson DM-i (UNH), power and battery not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/BYD_Sealion_05_(2025)",
+    "(zh 比亚迪海狮 is a list page only, no article for this model)"
+   ],
+   "notes": "EV launched in China 25 Mar 2025 with three trims (names not given); e-Platform 3.0 Evo. 2026 MY update: EV facelift and a new-generation DM-i sharing the same body (wheelbase 2720 to 2770 mm, length 4520 to 4620 mm). Predecessor of the DM-i is the first-generation Sealion 05 DM-i (2024, separate article, not read). Infobox EV power 140-160 kW not tied to battery, left null. Export Sealion 5 DM-i is a rebadged Song Pro, not this model.",
+   "miit_names": [
+    "比亚迪海狮05"
+   ]
+  },
+  {
+   "brand": "BYD",
+   "model": "Sealion 08",
+   "native_name": "比亚迪海狮08",
+   "generation": "first generation (2026)",
+   "years": "2026–",
+   "facelifts": [],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1500,
+     "name": "1.5T BYD472ZQB I4 turbo DM-i FWD, engine 154 hp peak / 148 hp net; front motor TZ210XYD 200 kW; 55.843 kWh Blade LFP, 400 km CLTC; ps/kw = combined motor output",
+     "ps": 272,
+     "kw": 200,
+     "gearbox": "e-CVT",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1500,
+     "name": "1.5T BYD472ZQB I4 turbo DM-p AWD, engine 154 hp peak / 148 hp net; front TZ210XYD 200 kW + rear TZ200XSAE 200 kW, combined 400 kW; 55.843 kWh Blade LFP, 400 km CLTC; combined motor output",
+     "ps": 544,
+     "kw": 400,
+     "gearbox": "e-CVT",
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV RWD, rear TZ226QYC 320 kW, 92.09 kWh (710 km CLTC) or 115.07 kWh (900 km) Blade LFP; motor output",
+     "ps": 435,
+     "kw": 320,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV AWD, front YS230XYF 215 kW + rear TZ226QYD 370 kW, combined 585 kW, 115.07 kWh Blade LFP, 810 km CLTC; system output",
+     "ps": 796,
+     "kw": 585,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/BYD_Sealion_08",
+    "(zh 比亚迪海狮 is a list page only, no article for this model)"
+   ],
+   "notes": "Announced 15 Dec 2025 (Ocean Day), unveiled Beijing Auto Show 24 Apr 2026 with the Seal 08; 800 V, second-gen Blade, flash charging up to 1500 kW. Engine given only in hp (154 / 148). Native name in en lead is written 比亚迪海獅08 (mixed script); simplified used.",
+   "miit_names": [
+    "比亚迪海狮08"
+   ]
+  },
+  {
+   "brand": "BYD",
+   "model": "Song Ultra",
+   "native_name": "比亚迪宋Ultra",
+   "generation": "first generation (2026)",
+   "years": "2026–",
+   "facelifts": [],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV (SA5E), rear TZ200XYAV PMSM, 75.6 kWh (620 km CLTC) or 82.7 kWh (710 km) Blade 2.0 LFP; 362 hp",
+     "ps": 362,
+     "kw": null,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": null,
+     "name": "DM-i (SA5H), only the model code is given; powertrain not described",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/BYD_Song_Ultra",
+    "(no zh article found)"
+   ],
+   "notes": "Confirmed Feb 2026, unveiled 5 Mar 2026 (Technology Day) with the Datang, launch end of March 2026; built in Zhengzhou and Changsha; e-Platform 3.0; successor of Song L DM-i / Song L EV. Lead says EV and DM-i, but the article describes only the EV ('exclusively rear-wheel-drive', 362 hp, unconverted).",
+   "miit_names": [
+    "比亚迪宋Ultra"
+   ]
+  },
+  {
+   "brand": "BYD",
+   "model": "Xia",
+   "native_name": "比亚迪夏",
+   "generation": "first generation (2025)",
+   "years": "2025–",
+   "facelifts": [],
+   "bodies": [
+    "minivan"
+   ],
+   "trims": [
+    "Dynamic (AU)",
+    "Premium (AU, BN, PH, VN)",
+    "Advanced (PH, VN)"
+   ],
+   "engines": [
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1500,
+     "name": "1.5 L turbo I4 DM-i 5.0, motor 200 kW PMSM, 20.4 or 36.6 kWh Blade LFP, 100-180 km CLTC; ps/kw = motor output",
+     "ps": 272,
+     "kw": 200,
+     "gearbox": "E-CVT",
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/BYD_Xia",
+    "https://zh.wikipedia.org/wiki/比亚迪夏"
+   ],
+   "notes": "Shown Chengdu Aug 2024, on sale 8 Jan 2025; 8/7/6/4-seat layouts; export names BYD M9 / eMax 9 DM-i (Philippines); Linghui M9 ride-hailing version from 2026. Trims are export variants only (Dynamic 20.4 kWh 8 seats, Premium 36.6 kWh, Advanced 20.4 kWh). Engine power not stated. zh adds: assembled in Hefei, Anhui; DM-i 5.0; CVT-type transmission (無段自動變速器); first-month deliveries 10,003 (Jan 2025).",
+   "miit_names": [
+    "比亚迪夏"
+   ]
+  },
+  {
+   "brand": "Changan",
+   "model": "CS35 Plus",
+   "native_name": "长安CS35 PLUS",
+   "generation": "first generation (2018)",
+   "years": "2018–",
+   "facelifts": [
+    "2021"
+   ],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1600,
+     "name": "1.6 L I4 NA (launch 2018), 117 hp",
+     "ps": 117,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1600,
+     "name": "1.6 L JL478QEP I4 NA (2021 facelift), 128 hp",
+     "ps": 128,
+     "kw": null,
+     "gearbox": "5MT / CVT / 6AT",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1400,
+     "name": "1.4 L I4 turbo (from March 2021), 158 hp, 260 Nm",
+     "ps": 158,
+     "kw": null,
+     "gearbox": "7DCT (wet)",
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Changan_CS35_Plus",
+    "(no zh article found; zh 长安汽车 only lists the name CS35 PLUS)"
+   ],
+   "notes": "Debuted Chengdu 2018, on sale Oct 2018 (69,900-104,900 yuan); positioned above the CS35, platform PF-C; aka Saipa 421P (Iran), DR 5 (Belgium), DR Stilnovo 5 (Italy). Powers given in hp only, kept unconverted. Doubt: infobox gearboxes are 5MT, 6-speed semi-automatic and 7DCT, the facelift text says 5MT, CVT (8 simulated gears) and 6AT for the 1.6; text used for the 1.6. 1.4T cc taken from '1.4-liter'. native_name composed from 长安 plus the name in the zh 长安汽车 model list (the en article gives no Chinese name).",
+   "miit_names": [
+    "长安CS35 PLUS"
+   ]
+  },
+  {
+   "brand": "Changan",
+   "model": "CS55",
+   "native_name": "长安CS55 PLUS",
+   "generation": "Second generation (Changan CS55 Plus Gen.2-Gen.4)",
+   "years": "2021–",
+   "facelifts": [
+    "2023 (marketed as third generation)",
+    "2025 (marketed as fourth generation)"
+   ],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1500,
+     "name": "1.5T JL473ZQ7 Blue Whale NE I4 turbo (2021, Gen.2), 138 kW at 5500 rpm, 300 Nm",
+     "ps": 188,
+     "kw": 138,
+     "gearbox": "7DCT (wet)",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1500,
+     "name": "1.5T Blue Whale I4 turbo, 500 bar injection (2023 facelift Gen.3 and 2025 Gen.4), 141 kW, 310 Nm",
+     "ps": 192,
+     "kw": 141,
+     "gearbox": "7DCT (wet) / 6AT Aisin (Gen.3); 7DCT (Gen.4)",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1500,
+     "name": "1.5T PHEV Smart New Blue Whale 3.0 (Gen.3 PHEV, March 2025), P1+P3 dual motor, 18.4 kWh battery, 125 km CLTC; system 230 kW, 330 Nm",
+     "ps": 313,
+     "kw": 230,
+     "gearbox": "E-CVT",
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Changan_CS55",
+    "(no zh article found)"
+   ],
+   "notes": "Second generation surfaced March 2021; called UNI-S in the Middle East; aka Saipa 441P (Iran), DR 6.0 (Spain), DR Stilnovo 6 (Italy). Gen.3 = April 2023 facelift (第三代CS55PLUS 新蓝鲸), on sale Sep 2023; Gen.3 PHEV March 2025; Gen.4 = August 2025 facelift (第四代CS55PLUS), sold alongside earlier versions. A non-plug-in hybrid version is not mentioned. Changan Nevo Q05 (长安启源Q05) is a range-extender derivative under the Nevo marque (1.5 JL473Q5 81 kW generator, motors 158 kW), described in its own article, not added here; infobox aka 'Nevo Q05 (PHEV)' contradicts the text that calls it range extended. native_name composed from 长安 plus the name in the zh 长安汽车 model list (the en article gives no Chinese name).",
+   "miit_names": [
+    "长安CS55 PLUS",
+    "第三代CS55PLUS",
+    "第四代CS55PLUS"
+   ]
+  },
+  {
+   "brand": "Changan",
+   "model": "CS75 Pro",
+   "native_name": "长安CS75 PRO",
+   "generation": "first generation (2019)",
+   "years": "2019–",
+   "facelifts": [
+    "2021 (Oshan X7 Plus)",
+    "2024 (Changan X7 Plus)",
+    "2025 (renamed CS75 Pro)"
+   ],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [
+    "Comfort (Pakistan)",
+    "FutureSense (Pakistan)"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1500,
+     "name": "1.5T I4 turbo (Oshan X7, 2019), 131 kW, 265 Nm",
+     "ps": 178,
+     "kw": 131,
+     "gearbox": "6MT / 7DCT",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1500,
+     "name": "1.5T I4 turbo (X7 Plus 2021 on, CS75 Pro 2025 unchanged), 131 kW, 300 Nm",
+     "ps": 178,
+     "kw": 131,
+     "gearbox": "7DCT",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Oshan X7 EV, range about 250 mi; motor and battery not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Changan_CS75_Pro",
+    "(no zh article found; zh 長安CS75 covers the original CS75)"
+   ],
+   "notes": "Article title Changan CS75 Pro; infobox name Changan X7 Plus. Launched as Oshan X7 (Shanghai 2019, 79,900-119,900 yuan); Oshan X7 Plus facelift 2021; renamed Changan X7 Plus in 2024 after Oshan was discontinued; March 2025 facelift renamed Changan CS75 Pro (interior and powertrain stated unchanged). Pakistan: Oshan X7 from March 2022. 6MT only in infobox; 7DCT in text. native_name composed from 长安 plus the name in the zh 长安汽车 model list (the en article gives no Chinese name).",
+   "miit_names": [
+    "长安CS75 PRO",
+    "长安X7 PLUS",
+    "欧尚X7",
+    "欧尚X7 PLUS"
+   ]
+  },
+  {
+   "brand": "Changan",
+   "model": "Lamore",
+   "native_name": "长安逸达",
+   "generation": "first generation (2023)",
+   "years": "2023–",
+   "facelifts": [],
+   "bodies": [
+    "sedan"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1500,
+     "name": "1.5T Blue Whale I4 turbo, 170 hp, 260 Nm",
+     "ps": 170,
+     "kw": null,
+     "gearbox": "7DCT",
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Changan_Lamore",
+    "(no zh article found)"
+   ],
+   "notes": "Launched 18 Mar 2023 on the Ark platform; renamed the third-generation Changan Eado in March 2024; aka Changan UNI-L (Russia). Related variants under other marques, not added as engines: Changan Nevo A05 (PHEV, Oct 2023, 1.5 L 81 kW + 140 or 158 kW motor, 9.07 kWh LFP or 18.99 kWh NMC) and Oshan 520 (battery-swap EV, Nov 2024, 105 kW motor, 515 km CLTC). Power in hp only (170 hp), unconverted. native_name: en gives 逸达, written with the brand prefix 长安.",
+   "miit_names": [
+    "长安逸达"
+   ]
+  },
+  {
+   "brand": "Changan",
+   "model": "Raeton Plus",
+   "native_name": "长安锐程PLUS",
+   "generation": "Changan Raeton Plus (Second generation) (2023–present)",
+   "years": "2022–",
+   "facelifts": [],
+   "bodies": [
+    "sedan (fastback)"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1500,
+     "name": "1.5T JL476ZQCD I4 turbo, 188 hp, 300 Nm",
+     "ps": 188,
+     "kw": null,
+     "gearbox": "7DCT",
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Changan_Raeton_Plus",
+    "(no zh article found)"
+   ],
+   "notes": "Unveiled Chengdu Auto Show 2022 as a major update of the Raeton CC (锐程 CC), model years 2023-; P3 platform; built in Jiangxi (former Landwind plant). Volga C40 (Russia) is a redesigned version, presented 21 May 2024, production not started. Not related to the regular Changan Raeton. Power in hp only, unconverted. native_name: en gives 锐程 Plus, written 长安锐程PLUS.",
+   "miit_names": [
+    "长安锐程PLUS",
+    "长安锐程CC"
+   ]
+  },
+  {
+   "brand": "Changan",
+   "model": "UNI-K",
+   "native_name": "长安UNI-K",
+   "generation": "first generation (2020)",
+   "years": "2020–",
+   "facelifts": [],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 2000,
+     "name": "2.0T I4 turbo, 229 hp",
+     "ps": 229,
+     "kw": null,
+     "gearbox": "8AT (Aisin)",
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1500,
+     "name": "1.5T I4 turbo Blue Whale iDD PHEV, engine 170 hp 260 Nm + motor 116 hp 330 Nm, 30.74 kWh, 130 km NEDC; ps = engine output (hp)",
+     "ps": 170,
+     "kw": null,
+     "gearbox": "3-speed DHT (Blue Whale three-clutch electric drive)",
+     "drive": null,
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Changan_UNI-K",
+    "(no zh article found)"
+   ],
+   "notes": "Previewed by Vision-V concept (Beijing 2020), petrol version introduced at Guangzhou 2020; iDD pre-sale Jan 2022; aka OSCA MT8 (Italy); Russia from June 2022. Infobox layout FWD or 4WD; text says 2.0T comes with AWD (FWD version not described). System output of iDD not stated. Powers in hp only, unconverted.",
+   "miit_names": [
+    "长安UNI-K",
+    "长安UNI-K iDD"
+   ]
+  },
+  {
+   "brand": "Changan",
+   "model": "UNI-T",
+   "native_name": "长安UNI-T",
+   "generation": "first generation (2020)",
+   "years": "2020–",
+   "facelifts": [
+    "2023"
+   ],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1500,
+     "name": "1.5T JL473ZQ7 I4 turbo, 132 kW at 5500 rpm, 300 Nm",
+     "ps": 180,
+     "kw": 132,
+     "gearbox": "7DCT",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2000,
+     "name": "2.0T JL486ZQ5 I4 turbo (infobox only, no figures)",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Changan_UNI-T",
+    "(no zh article found)"
+   ],
+   "notes": "Previewed by Yuyue concept (Shanghai 2017), presented end of March 2020, on sale June 2020; restyled February 2023 (no generation change named in the article); aka OSCA MT6 (Italy). Infobox gearboxes 7-speed Aisin DCT and 8AT not mapped to engines; 7DCT stated for the 1.5T. Layout not stated in the infobox; FWD for 1.5T not stated either. native_name composed from 长安 plus the name in the zh 长安汽车 model list (the en article gives no Chinese name).",
+   "miit_names": [
+    "长安UNI-T"
+   ]
+  },
+  {
+   "brand": "Changan",
+   "model": "UNI-V",
+   "native_name": "长安UNI-V",
+   "generation": "first generation (2021)",
+   "years": "2021–",
+   "facelifts": [
+    "2025 (marketed as third generation)"
+   ],
+   "bodies": [
+    "liftback"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1500,
+     "name": "1.5T Blue Whale I4 turbo, 138 kW",
+     "ps": 188,
+     "kw": 138,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2000,
+     "name": "2.0 Blue Whale I4 (infobox only, no figures)",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1500,
+     "name": "1.5 Blue Whale iDD PHEV (Apr 2024), engine 81 kW 143 Nm + front motor 158 kW 330 Nm, 18.99 or 18.4 kWh LFP, 136 km CLTC; ps/kw = motor output (infobox motor 123 kW)",
+     "ps": 215,
+     "kw": 158,
+     "gearbox": "E-CVT",
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Changan_UNI-V",
+    "(no zh article found)"
+   ],
+   "notes": "Unveiled Guangzhou 2021, model years 2022-; Ark platform; first fastback of the UNI series. UNI-V iDD launched April 2024 (was to be the Nevo A06). July 2025 facelift marketed as 第三代UNI-V. Gearboxes in infobox (7DCT, 6AT, 8AT Aisin AWF8F35) not mapped to engines. Doubt: iDD motor 158 kW in text, infobox gives 123 kW for UNI-V iDD and 140 / 158 kW for Nevo A06; text used. native_name composed from 长安 plus the name in the zh 长安汽车 model list (the en article gives no Chinese name).",
+   "miit_names": [
+    "长安UNI-V",
+    "长安UNI-V iDD",
+    "第三代UNI-V"
+   ]
+  },
+  {
+   "brand": "Changan",
+   "model": "UNI-Z",
+   "native_name": "长安UNI-Z",
+   "generation": "first generation (2022)",
+   "years": "2022–",
+   "facelifts": [
+    "2024 (Oshan Z6 renamed UNI-Z)"
+   ],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1500,
+     "name": "1.5T JL473ZQ7 I4 turbo (Oshan Z6 base), 188 hp, 300 Nm",
+     "ps": 188,
+     "kw": null,
+     "gearbox": "7DCT",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2000,
+     "name": "2.0T I4 turbo (Oshan Z6 higher trim), 233 hp, 390 Nm",
+     "ps": 233,
+     "kw": null,
+     "gearbox": "7DCT",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1500,
+     "name": "1.5 L PHEV with 85 kW motor, combined 282 hp, 585 Nm; ps = system (hp)",
+     "ps": 282,
+     "kw": null,
+     "gearbox": "7DCT",
+     "drive": null,
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Changan_UNI-Z",
+    "(no zh article found; zh 长安汽车 lists UNI-Z（原欧尚Z6）)"
+   ],
+   "notes": "Launched as Oshan Z6 (debut March 2022, on sale mid-2022, China and UAE); March 2024 UNI-Z PHEV announced as rebadged and facelifted Z6, sold under the Changan UNI series. Text: all powertrains with 7-speed DCT. Engine figures are given for the Oshan Z6; the article does not give separate UNI-Z figures. Powers in hp only, unconverted. native_name composed from 长安 plus the name in the zh 长安汽车 model list (the en article gives no Chinese name).",
+   "miit_names": [
+    "长安UNI-Z",
+    "欧尚Z6"
+   ]
+  },
+  {
+   "brand": "Changan",
+   "model": "X5",
+   "native_name": "长安X5 PLUS",
+   "generation": "first generation (2020)",
+   "years": "2020–",
+   "facelifts": [
+    "2022 (Oshan X5 Plus)"
+   ],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1500,
+     "name": "1.5T Blue Whale NE I4 turbo (Oshan X5, 2020), 180 hp, 221 lb-ft",
+     "ps": 180,
+     "kw": null,
+     "gearbox": "7DCT",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1500,
+     "name": "1.5T Blue Core I4 turbo (X5 Plus, 2022 on), 188 hp, 221 lb-ft",
+     "ps": 188,
+     "kw": null,
+     "gearbox": "7-speed automatic",
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Changan_X5",
+    "(no zh article found; zh 长安汽车 lists X5 Plus（原欧尚X5）)"
+   ],
+   "notes": "Debuted Chengdu July 2020, on sale Nov 2020 (69,900-102,900 yuan) as Oshan X5 on Changan MPA platform; Oshan X5 Plus facelift Nov 2022; rebranded Changan X5 Plus 2024; aka Volga K30 (Russia), Changan CS35 Max. Infobox also lists 5MT (not mapped). Torque given only in lb-ft. Powers in hp only, unconverted. native_name composed from 长安 plus the name in the zh 长安汽车 model list (the en article gives no Chinese name).",
+   "miit_names": [
+    "长安X5 PLUS",
+    "欧尚X5",
+    "欧尚X5 PLUS"
+   ]
+  },
+  {
+   "brand": "Xpeng",
+   "model": "G6",
+   "native_name": "小鹏G6",
+   "generation": "first generation (2023)",
+   "years": "2023–",
+   "facelifts": [
+    "2025 (F30b)",
+    "2026 update (F30bES)"
+   ],
+   "bodies": [
+    "coupe SUV"
+   ],
+   "trims": [
+    "Long Range (China)",
+    "Ultra Long Range (China)",
+    "AWD Max Performance",
+    "Standard Range (export)",
+    "Long Range (export)",
+    "AWD Performance (export)"
+   ],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Long Range (China, 2023-25), rear motor 218 kW, 440 Nm, 66 kWh CALB LFP, 580 km CLTC",
+     "ps": 296,
+     "kw": 218,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Ultra Long Range (China, 2023-25), rear motor 218 kW, 440 Nm, 87.5 kWh CALB NMC, 755 km CLTC",
+     "ps": 296,
+     "kw": 218,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "AWD Max Performance (2023-), rear 218 kW + front 140 kW, system 358 kW, 660 Nm, 87.5 kWh CALB NMC; system output",
+     "ps": 487,
+     "kw": 358,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Long Range (China, 2025 refresh F30b), rear motor 218 kW, 450 Nm, 68.5 kWh CALB LFP, 625 km CLTC",
+     "ps": 296,
+     "kw": 218,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Ultra Long Range (China, 2025 refresh), rear motor 218 kW, 450 Nm, 80.8 kWh CALB NMC, 725 km CLTC",
+     "ps": 296,
+     "kw": 218,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Standard Range (global, 2024-), rear motor 190 kW, 440 Nm, 66 kWh CALB LFP",
+     "ps": 258,
+     "kw": 190,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "global"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Long Range (global, 2024-), rear motor 210 kW, 440 Nm, 87.5 kWh CALB NMC",
+     "ps": 286,
+     "kw": 210,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "global"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Standard Range (export, 2025-), rear motor 187 kW, 440 Nm, 68.5 kWh CALB LFP",
+     "ps": 254,
+     "kw": 187,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "global"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Long Range (export, 2025-), rear motor 218 kW, 450 Nm, 80.8 kWh CALB (table LFP, text NMC)",
+     "ps": 296,
+     "kw": 218,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "global"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "AWD Performance (export, 2025-), rear 218 kW + front 140 kW, system 358 kW, 660 Nm, 80.8 kWh CALB; system output",
+     "ps": 487,
+     "kw": 358,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "global"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/XPeng_G6",
+    "https://zh.wikipedia.org/wiki/小鹏G6"
+   ],
+   "notes": "Model code F30; unveiled Auto Shanghai 18 Apr 2023, deliveries from 29 June 2023 (zh: launched 30 June 2023); SEPA 2.0, 800 V SiC. 2025 refresh F30b launched March 2025 (5C batteries; at launch RWD only in China); 2026 update F30bES on 8 Jan 2026 (no powertrain change named). Built also in Indonesia, Malaysia and by Magna Steyr in Graz. Doubt: export 80.8 kWh pack is LFP in the table but NMC in the text and infobox. Gearbox not stated. zh describes it as compact SUV with 66 / 87.5 kWh only.",
+   "miit_names": [
+    "小鹏G6"
+   ]
+  },
+  {
+   "brand": "Xpeng",
+   "model": "G7",
+   "native_name": "小鹏G7",
+   "generation": "first generation (2025)",
+   "years": "2025–",
+   "facelifts": [
+    "2026 update"
+   ],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [
+    "Standard Range",
+    "Long Range",
+    "EREV"
+   ],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Standard Range, rear motor 218 kW TZ230XY01F30B PMSM, 450 Nm, 68.5 kWh CALB LFP, 577-602 km CLTC",
+     "ps": 296,
+     "kw": 218,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Long Range, rear motor 218 kW TZ230XY01F30B PMSM, 450 Nm, 80.8 kWh CALB LFP, 677-702 km CLTC",
+     "ps": 296,
+     "kw": 218,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "EREV (Jan 2026), 1.5 L Dong'an DAM15NTE I4 turbo generator 148 hp 220 Nm, rear motor 218 kW, 55.8 kWh EVE LFP, 430 km CLTC; ps/kw = motor output",
+     "ps": 296,
+     "kw": 218,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/XPeng_G7",
+    "(no zh article found)"
+   ],
+   "notes": "Model code F01; revealed in MIIT listings 9 Jan 2025, production from July 2025; SEPA 2.0, 800 V, 5C. 2026 update on 8 Jan 2026 added the range extender (slightly longer bumper, length 4918 mm). Infobox powerout 292 hp equals the 218 kW motor. Gearbox not stated.",
+   "miit_names": [
+    "小鹏G7"
+   ]
+  },
+  {
+   "brand": "Xpeng",
+   "model": "G9L",
+   "native_name": "小鹏G9L",
+   "generation": "first generation (2026)",
+   "years": "2026–",
+   "facelifts": [],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [
+    "Ultra AWD (Indonesia, Thailand)"
+   ],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV RWD, rear motor 270 kW (Luxshare TZ230XY01G01X); 91.9 kWh LFP or 110 kWh CALB NMC (mapping not stated); motor output",
+     "ps": 367,
+     "kw": 270,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV AWD, front 160 kW (XPeng YS230XY01G01X) + rear 270 kW, system 430 kW; 91.9 kWh LFP or 110 kWh NMC (export Ultra AWD: 110 kWh); system output",
+     "ps": 585,
+     "kw": 430,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "EREV RWD, 1.5 L DAM15NTE I4 turbo generator (Harbin Dongan) 147 hp, rear motor 210 kW, 63.3 kWh CALB LFP, 350 km WLTP; ps/kw = motor output",
+     "ps": 286,
+     "kw": 210,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "EREV AWD, 1.5 L DAM15NTE I4 turbo generator 147 hp, front 160 kW + rear 210 kW, infobox system 375 kW, 63.3 kWh CALB LFP, 325 km WLTP; system output (infobox)",
+     "ps": 510,
+     "kw": 375,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/XPeng_G9L",
+    "(no zh article found)"
+   ],
+   "notes": "Model code G02; revealed in MIIT filings 9 May 2026; positioned between GX and G9, unrelated to the G9 and closely related to the GX; 800 V, 5C. Europe launch 12 Oct 2026 (built by Magna Steyr Graz), Indonesia and Thailand 11 Nov 2026 (Ultra AWD 110 kWh). Doubt: EREV AWD system 375 kW per infobox, while the text gives front 160 + rear 210 kW. Gearbox not stated.",
+   "miit_names": [
+    "小鹏G9L"
+   ]
+  },
+  {
+   "brand": "Xpeng",
+   "model": "G9",
+   "native_name": "小鹏G9",
+   "generation": "first generation (2022)",
+   "years": "2022–",
+   "facelifts": [
+    "2025 refresh",
+    "2026 update"
+   ],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [
+    "570 Pro/Max",
+    "702 Pro/Max",
+    "650 Pro/Max",
+    "625 Max",
+    "725 Max",
+    "680 AWD Max"
+   ],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "570 Pro/Max (2022-24), rear 230 kW TZ220XSEDM220 PMSM (308 hp), 430 Nm, 78.2 kWh EVE LFP, 570 km CLTC; motor output",
+     "ps": 313,
+     "kw": 230,
+     "gearbox": "1-speed",
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "702 Pro/Max (2022-24), rear 230 kW TZ220XSEDM220 PMSM (308 hp), 430 Nm, 98 kWh CALB NMC, 702 km CLTC; motor output",
+     "ps": 313,
+     "kw": 230,
+     "gearbox": "1-speed",
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "650 Pro/Max (2022-24), rear 230 kW + front 175 kW YS220XSEP30 induction, system 536 hp, 717 Nm, 98 kWh CALB NMC; system output (hp)",
+     "ps": 536,
+     "kw": null,
+     "gearbox": "1-speed",
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "625 Max (2025-), rear 258 kW TZ230XY01E38B PMSM (346 hp), 465 Nm, 79 kWh CALB LFP, 625 km CLTC; motor output",
+     "ps": 351,
+     "kw": 258,
+     "gearbox": "1-speed",
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "725 Max (2025-), rear 258 kW TZ230XY01E38B PMSM (346 hp), 465 Nm, 93.1 kWh CALB LFP, 725 km CLTC; motor output",
+     "ps": 351,
+     "kw": 258,
+     "gearbox": "1-speed",
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "680 AWD Max (2025-), rear 258 kW + front 165 kW YS230XY01E38B induction, system 567 hp, 695 Nm, 93.1 kWh CALB LFP; system output (hp)",
+     "ps": 567,
+     "kw": null,
+     "gearbox": "1-speed",
+     "drive": "AWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/XPeng_G9",
+    "https://zh.wikipedia.org/wiki/小鹏G9"
+   ],
+   "notes": "Unveiled Guangzhou Nov 2021, launched in China 21 Sep 2022 (zh), platform 'Edward' shared with VW ID. Unyx 08; 2024 MY simplified line-up 19 Sep 2023 (zh); 2025 refresh 6 Mar 2025 (CALB LFP packs, 5C); 2026 update 8 Jan 2026 (software and ADAS only). AWD system power given only in hp (536 / 567), kept unconverted. Doubt: NMC pack 98 kWh in en, 96 kWh in zh infobox; en used.",
+   "miit_names": [
+    "小鹏G9"
+   ]
+  },
+  {
+   "brand": "Xpeng",
+   "model": "GX",
+   "native_name": "小鹏GX",
+   "generation": "first generation (2026)",
+   "years": "2026–",
+   "facelifts": [],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV RWD, rear Luxshare TZ230XY01G01X motor 362 hp, 465 Nm; 91.9 kWh CALB LFP (655 km CLTC) or 110 kWh CALB NMC (750 km)",
+     "ps": 362,
+     "kw": null,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV AWD, adds front XPeng YS230XY01G01E motor 215 hp, total 577 hp, 695 Nm; 91.9 kWh LFP (635 km) or 110 kWh NMC (720 km); system output (hp)",
+     "ps": 577,
+     "kw": null,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "EREV AWD, 1.5 L DAM15NTE I4 turbo generator 148 hp, 63.3 kWh CALB LFP, 320 km WLTP / 430 km CLTC; system 577 hp per text (table 496 hp)",
+     "ps": 577,
+     "kw": null,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/XPeng_GX",
+    "(no zh article found)"
+   ],
+   "notes": "Model code G01; unveiled via Weibo 5 Feb 2026, production from 19 Mar 2026; SEPA 3.0, 800 V Kunpeng Super Electric System co-developed with Harbin Dongan. Powers given only in hp, unconverted. Doubts: EREV total output 577 hp in text, 496 hp in table; text used. Front motor code YS230XY01G01X (infobox) vs YS230XY01G01E (text). Table puts 362 hp on the 91.9 kWh row and 577 hp on the 110 kWh row, while the text says both packs go with RWD and AWD; text used.",
+   "miit_names": [
+    "小鹏GX"
+   ]
+  },
+  {
+   "brand": "Xpeng",
+   "model": "L03",
+   "native_name": "小鹏MONA L03",
+   "generation": "first generation (2026)",
+   "years": "2026–",
+   "facelifts": [],
+   "bodies": [
+    "coupe SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV (China), rear Luxshare TZ200XY01D03X PMSM 183 kW (table 246 hp), 280 Nm, 56 kWh CALB LFP, 525-550 km CLTC",
+     "ps": 249,
+     "kw": 183,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV Long range (China), rear TZ200XY01D03X 183 kW, 280 Nm, 69 kWh CALB LFP, 625-650 km CLTC",
+     "ps": 249,
+     "kw": 183,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "EREV (China), 1.5 L H15R I4 NA port-injected generator 91 hp 135 Nm (55 kW generator), rear motor 183 kW, 37.2 kWh EVE LFP, 315-325 km CLTC; ps/kw = motor output",
+     "ps": 249,
+     "kw": 183,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV (Europe), rear motor 241 hp (table 218 hp for 58.3 kWh), 58.3 kWh or 71.2 kWh CALB LFP",
+     "ps": 241,
+     "kw": null,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "EU"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV AWD (Europe only), front 141 hp (table 180 hp) + rear, total 382 hp, 431 Nm, 71.2 kWh CALB LFP, 440 km WLTP; system output (hp)",
+     "ps": 382,
+     "kw": null,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "EU"
+    },
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "EREV (export), 1.5 L H15R generator, rear motor 239 hp, 37.2 kWh EVE LFP, 215 km WLTP",
+     "ps": 239,
+     "kw": null,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "global"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/XPeng_L03",
+    "https://zh.wikipedia.org/wiki/小鹏MONA L03"
+   ],
+   "notes": "Model code D03; sold as Mona L03 in China, L03 abroad. MIIT filing 9 Apr 2026, debut 25 June 2026, pre-sale 2 July, launch 16 July 2026 (zh: first deliveries 22 July, EREV from late August). Motor: infobox and zh 183 kW (all China versions); en text says 245 hp peak, 94 hp rated. Doubts: Europe RWD 241 hp in text vs 218 hp (58.3 kWh) and 246 hp (71.2 kWh) in table; Europe AWD front motor 141 hp text vs 180 hp table. Gearbox not stated.",
+   "miit_names": [
+    "小鹏MONA L03"
+   ]
+  },
+  {
+   "brand": "Xpeng",
+   "model": "L05",
+   "native_name": "小鹏MONA L05",
+   "generation": "first generation (2026)",
+   "years": "2026–",
+   "facelifts": [],
+   "bodies": [
+    "SUV (coupe)"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV, rear Luxshare TZ200XY01D03X PMSM 183 kW (text 246 hp), 280 Nm, 58.2 kWh CALB LFP, 535 km CLTC",
+     "ps": 249,
+     "kw": 183,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV, rear TZ200XY01D03X 183 kW, 280 Nm, 71.1 kWh CALB LFP, 635 km CLTC",
+     "ps": 249,
+     "kw": 183,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "EREV, 1.5 L DK15-01 VVT I4 generator (Chongqing Xiaokang, Seres; infobox code H15R) 91 hp net 135 Nm, rear motor 183 kW, 37.2 kWh EVE LFP, 310 km CLTC; ps/kw = motor output",
+     "ps": 249,
+     "kw": 183,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/XPeng_L05",
+    "(no zh article found)"
+   ],
+   "notes": "Model code D02; sold as Mona L05 in China. MIIT filing 9 May 2026, pre-orders 15 Oct 2026, on sale 29 Oct 2026, first deliveries 4 Nov 2026. Motor kW from infobox (183 kW); text gives 246 hp. Doubt: engine code H15R in infobox, DK15-01 in table. Gearbox not stated.",
+   "miit_names": [
+    "小鹏MONA L05"
+   ]
+  },
+  {
+   "brand": "Xpeng",
+   "model": "Mona M03",
+   "native_name": "小鹏MONA M03",
+   "generation": "first generation (2024)",
+   "years": "2024–",
+   "facelifts": [],
+   "bodies": [
+    "liftback sedan"
+   ],
+   "trims": [
+    "Long Range Plus (515)",
+    "Long Range Max (502)",
+    "Ultra Long Range Plus (620)",
+    "Ultra Long Range Max (600)"
+   ],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Long Range Plus / Max, front PMSM 140 kW, 225 Nm, 51.8 kWh FinDreams Blade LFP, 515 / 502 km CLTC",
+     "ps": 190,
+     "kw": 140,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Ultra Long Range Plus / Max, front PMSM 160 kW, 250 Nm, 62.2 kWh FinDreams Blade LFP, 620 / 600 km CLTC",
+     "ps": 218,
+     "kw": 160,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/XPeng_Mona_M03",
+    "https://zh.wikipedia.org/wiki/小鹏MONA M03"
+   ],
+   "notes": "Model code D01 (XPeng), developed as 'Mona' by DiDi and bought by XPeng in Aug 2023. Previewed June 2024, on sale Aug 2024 (zh: 28 Aug 2024), deliveries from 30 Aug 2024; Max variant with urban ADAS from 20 May 2025. Launch variant names in text: 515, 620 and 580 Max (580 Max not in the table). Predecessor: P5. Gearbox not stated.",
+   "miit_names": [
+    "小鹏MONA M03"
+   ]
+  },
+  {
+   "brand": "Xpeng",
+   "model": "P5",
+   "native_name": "小鹏P5",
+   "generation": "first generation (2021)",
+   "years": "2021–2024",
+   "facelifts": [
+    "2024"
+   ],
+   "bodies": [
+    "sedan"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "front PMSM 211 PS (infobox), 60.2-80.9 kWh lithium-ion, up to 600 km NEDC",
+     "ps": 211,
+     "kw": null,
+     "gearbox": "1-speed",
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/XPeng_P5",
+    "https://zh.wikipedia.org/wiki/小鹏P5"
+   ],
+   "notes": "Shown Auto Shanghai April 2021, pre-sale July 2021, launched Sep 2021, deliveries from Oct 2021 (zh); 2024 facelift (no details); production 2021-2024, succeeded by Mona M03. Power given in PS only. Battery chemistry per version not stated (zh mentions an LFP P5 460).",
+   "miit_names": [
+    "小鹏P5"
+   ]
+  },
+  {
+   "brand": "Xpeng",
+   "model": "P7",
+   "native_name": "小鹏P7",
+   "generation": "First generation (E28; 2020)",
+   "years": "2020–2025",
+   "facelifts": [
+    "2023 (P7i, E28a)"
+   ],
+   "bodies": [
+    "fastback sedan"
+   ],
+   "trims": [
+    "P7 480",
+    "P7 586",
+    "P7 625",
+    "P7 670",
+    "P7 706",
+    "P7 4WD Performance",
+    "P7 Wing (limited edition)",
+    "P7i 550",
+    "P7i 702",
+    "P7i Performance"
+   ],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "P7 480, rear PMSM 196 kW (80 kW rated), 390 Nm, 60.2 kWh CATL LFP",
+     "ps": 267,
+     "kw": 196,
+     "gearbox": "1-speed",
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "P7 586 / 625 / 670 / 706, rear PMSM 196 kW, 390 Nm, 70.8 kWh CALB NMC (586), 77.9 kWh NMC (625), 80.9 kWh CATL NMC (670, 706)",
+     "ps": 267,
+     "kw": 196,
+     "gearbox": "1-speed",
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "P7 4WD Performance, front 120 kW + rear 196 kW, total 316 kW, 655 Nm, 80.9 kWh CATL NMC; system output",
+     "ps": 430,
+     "kw": 316,
+     "gearbox": "1-speed",
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "P7i 550 / 702 (2023), rear motor 203 kW, 440 Nm, 64.4 kWh EVE LFP (550) or 86.2 kWh CALB NMC (702)",
+     "ps": 276,
+     "kw": 203,
+     "gearbox": "1-speed",
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "P7i Performance (2023), front induction 145 kW + rear 203 kW, total 348 kW, 757 Nm, 86.2 kWh CALB NMC; system output",
+     "ps": 473,
+     "kw": 348,
+     "gearbox": "1-speed",
+     "drive": "AWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/XPeng_P7",
+    "https://zh.wikipedia.org/wiki/小鹏P7"
+   ],
+   "notes": "Model code E28; shown Auto Shanghai Apr 2019, production model Guangzhou Nov 2019; zh: launched 27 Apr 2020, deliveries from 29 June / July 2020; P7 Wing (scissor doors) Nov 2021; LFP version from Feb/Mar 2021. Facelift shown in Europe Feb 2023, sold in China as P7i about a month later. Doubt: infobox NMC range 70.8-80.87 kWh, while the P7i table lists 86.2 kWh NMC. Same motors in P7i, output raised by better cooling.",
+   "miit_names": [
+    "小鹏P7",
+    "小鹏P7i"
+   ]
+  },
+  {
+   "brand": "Xpeng",
+   "model": "P7",
+   "native_name": "小鹏P7",
+   "generation": "Second generation (E29; 2025)",
+   "years": "2025–",
+   "facelifts": [],
+   "bodies": [
+    "fastback sedan"
+   ],
+   "trims": [
+    "702 Long Range",
+    "820 Ultra-Long Range",
+    "750 4WD Performance",
+    "Wing Edition"
+   ],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "702 Long Range, rear 270 kW Luxshare TZ230XY01E29X PMSM (110 kW rated), 465 Nm, 74.9 kWh EVE LFP; motor output",
+     "ps": 367,
+     "kw": 270,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "820 Ultra-Long Range, rear 270 kW TZ230XY01E29X PMSM, 465 Nm, 92.2 kWh CALB NMC; motor output",
+     "ps": 367,
+     "kw": 270,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "750 4WD Performance, rear 270 kW + front 167 kW YS230XY01E29X induction (50 kW rated), total 586 hp (infobox top 437 kW), 695 Nm, 92.2 kWh CALB NMC; system output (hp)",
+     "ps": 586,
+     "kw": null,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/XPeng_P7",
+    "(zh 小鹏P7 covers the first generation only)"
+   ],
+   "notes": "Model code E29; first revealed May 2025, on sale Q3 2025; related to VW ID. Unyx 09; 800 V SiC, 5C, up to 486 kW DC; air suspension. AWD total given in hp (586 hp); infobox power range 270-437 kW. Gearbox not stated.",
+   "miit_names": [
+    "小鹏P7"
    ]
   }
  ]

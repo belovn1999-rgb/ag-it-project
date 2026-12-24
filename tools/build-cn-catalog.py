@@ -120,7 +120,7 @@ DRIVE_CODE = {"1": "FWD", "2": "RWD", "3": "AWD", "4": "AWD", "5": "AWD"}
 
 def box_type(text):
     text = BOX_CODE.get(str(text or ""), text or "").upper()
-    if "减速器" in text or "固定速比" in text:
+    if "减速器" in text or "固定速比" in text or "固定齿比" in text or "单速" in text:
         return "single"
     if "MT" in text and "AMT" not in text or "手动" in text:
         return "m"
@@ -271,7 +271,8 @@ def load_tables(path=TABLES):
 
 def table_box(text):
     text = text or ""
-    if "EHS" in text or "电混" in text or "DHT" in text.upper():
+    # 24.12: «混动专用变速箱» / «混合动力专用变速器» — the hybrid's dedicated gearbox (DHT) by its Chinese name.
+    if "EHS" in text or "电混" in text or "DHT" in text.upper() or "混动专用" in text or "混合动力专用" in text:
         return "dht"
     return box_type(text)
 
@@ -392,7 +393,8 @@ def main():
                 status["мотор"] = kr.add_voice(status["мотор"], src_t)
                 if fam_of(engine) in ("ice", "ev", "phev", "hev") and (kw or engine.get("ps")):
                     status["мощность"] = kr.add_voice(status["мощность"] or "одна база: Википедия", src_t)
-                ours = box_type(engine.get("gearbox"))
+                # Our DHT is the table's DHT (24.12: box_type() gave «single» to «3-speed DHT», the table «dht»).
+                ours = table_box(engine.get("gearbox"))
                 if "E-CVT" in (engine.get("gearbox") or "").upper():
                     ours = "dht"
                 if ours and ours in {table_box(t.get("transmission_native")) for t in theirs_t}:
