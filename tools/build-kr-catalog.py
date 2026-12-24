@@ -793,7 +793,14 @@ def match_ev(engine, listed):
         if ps and len(same) > 1:
             same.sort(key=lambda o: abs((o.get("power_ps") or 0) - ps))
         return same[0] if same else None
-    return kind[0] if len(kind) == 1 else None
+    if len(kind) != 1:
+        return None
+    # The only electric row of the list, but a clearly other motor (Zoe R110 against a list of the R135 only): no pair.
+    ps = engine.get("ps") or (round(engine["kw"] / 0.7355) if engine.get("kw") else None)
+    theirs = kind[0].get("power_ps")
+    if ps and theirs and abs(theirs - ps) > 0.2 * ps:
+        return None
+    return kind[0]
 
 
 def match(engine, listed):
