@@ -2241,7 +2241,7 @@ function calculateMarginAuction(values, rate, exciseRate, financed, lang, state)
   const excise = include("excise") ? exciseRate * base : 0;
   const finFix = financed ? FIN_FIX : STD_FIX;
   const finPct = financed ? 0.05 : 0.02;
-  const commissionNetto = include("commission") ? finFix + finPct * base : 0;
+  const commissionNetto = include("commission") ? finFix + finPct * base / (1 + VAT) : 0;
   const technicalNetto = include("technical") ? TO_FEE : 0;
   const registrationNetto = include("registration") && values.registrationEnabled ? REGISTRATION_NETTO : 0;
   const customRows = options.customRows.map(item => marginAuctionCustomRow(item, useRate, vatEnabled));
@@ -2289,7 +2289,7 @@ function calculate(tabId, values, rate, exciseRate, financed, lang, dealerDirect
     const excise = exciseRate * carPln;
     const discountPln = discount * useRate;
     const discountCommission = 0.3 * discountPln;
-    const commissionNetto = STD_FIX + 0.01 * carPln + discountCommission;
+    const commissionNetto = STD_FIX + 0.01 * carPln / (1 + VAT) + discountCommission;
     const commissionBrutto = commissionNetto * 1.23;
     const discountText = discount > 0 ? ` + (30% × ${inputCurrencyLabel(discount)})` : "";
     const vatBase = inspection + transport + commissionNetto + registrationNetto;
@@ -2315,7 +2315,7 @@ function calculate(tabId, values, rate, exciseRate, financed, lang, dealerDirect
     const base = carPln + feePln;
     const excise = exciseRate * base;
     const commissionBase = base * 1.23;
-    const commissionNetto = finFix + finPct * commissionBase;
+    const commissionNetto = finFix + finPct * commissionBase / (1 + VAT);
     const vatBase = base + transPln + excise + commissionNetto + TO_FEE + registrationNetto;
     const vat = vatBase * VAT;
     const total = vatBase + vat;
@@ -2341,7 +2341,7 @@ function calculate(tabId, values, rate, exciseRate, financed, lang, dealerDirect
     const bruttoBase = carPln * 1.23;
     const discountPln = discount * useRate;
     const discountCommission = 0.3 * discountPln;
-    const commissionNetto = dealerDirect ? STD_FIX + 0.01 * carPln : finFix + finPct * bruttoBase + discountCommission;
+    const commissionNetto = dealerDirect ? STD_FIX + 0.01 * carPln / (1 + VAT) : finFix + finPct * bruttoBase / (1 + VAT) + discountCommission;
     const discountText = !dealerDirect && discount > 0 ? ` + (30% × ${inputCurrencyLabel(discount)})` : "";
     const commissionBase = dealerDirect ? carPln : bruttoBase;
     const commissionPct = dealerDirect ? 0.01 : finPct;
@@ -2369,7 +2369,7 @@ function calculate(tabId, values, rate, exciseRate, financed, lang, dealerDirect
   const exciseBrutto = excise * 1.23;
   const discountPln = discount * useRate;
   const discountCommission = 0.3 * discountPln;
-  const commissionNetto = finFix + finPct * carPln + discountCommission;
+  const commissionNetto = finFix + finPct * carPln / (1 + VAT) + discountCommission;
   const commissionBrutto = commissionNetto * 1.23;
   const discountText = discount > 0 ? ` + (30% × ${inputCurrencyLabel(discount)})` : "";
   const vatBase = inspection + transport + excise + commissionNetto + TO_FEE + registrationNetto;
