@@ -1,5 +1,5 @@
 {
- "source": "Wikipedia (en, zh), collected 2026-12-08 (MediaWiki API; index.php?action=raw where rate-limited); 2026-12-24: 46 generations of Haval, Geely, LEVC, Baojun, Huajing, Wuling, Lynk & Co added (models of the manufacturer tables from VIN Check without a catalog row); 2026-12-24: 33 generations of BYD, Changan, Xpeng added (same reason)",
+ "source": "Wikipedia (en, zh), collected 2026-12-08 (MediaWiki API; index.php?action=raw where rate-limited); 2026-12-24: 46 generations of Haval, Geely, LEVC, Baojun, Huajing, Wuling, Lynk & Co added (models of the manufacturer tables from VIN Check without a catalog row); 2026-12-24: 33 generations of BYD, Changan, Xpeng added (same reason); 2026-12-24: 17 generations of Aito, Arcfox, Fang Cheng Bao added (same reason); Aiways U5, U6 (24.12)",
  "rows": [
   {
    "brand": "BYD",
@@ -12338,6 +12338,951 @@
    "notes": "Model code E29; first revealed May 2025, on sale Q3 2025; related to VW ID. Unyx 09; 800 V SiC, 5C, up to 486 kW DC; air suspension. AWD total given in hp (586 hp); infobox power range 270-437 kW. Gearbox not stated.",
    "miit_names": [
     "小鹏P7"
+   ]
+  },
+  {
+   "brand": "Aito",
+   "model": "M5",
+   "native_name": "问界M5",
+   "generation": "first generation (2022)",
+   "years": "2022–",
+   "facelifts": [
+    "2025 (M5 Ultra, launched 20 March 2025)"
+   ],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [
+    "Ultra (2025 facelift)"
+   ],
+   "engines": [
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "EREV RWD 2022: 1.5 L H15RT I4 turbo range extender 92 kW (generator, does not drive wheels); rear 200 kW Huawei DriveONE CTZ196XY0P4 motor, 360 Nm; 40 kWh NMC CATL; motor output",
+     "ps": 272,
+     "kw": 200,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "EREV RWD 2023–: 1.5 L H15RT I4 turbo range extender 112 kW; rear 200 kW Huawei DriveONE CTZ196XY0P4 motor, 360 Nm; 42 kWh NMC CATL; motor output",
+     "ps": 272,
+     "kw": 200,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV RWD: rear 200 kW Huawei DriveONE CTZ196XY0P4 PMSM, 360 Nm; 79.927 kWh LFP CATL (2022–2023) or 83 kWh LFP CATL (2024–); motor output",
+     "ps": 272,
+     "kw": 200,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "EREV AWD 2022: 1.5 L H15RT I4 turbo range extender 92 kW; front 165 kW Huawei DriveONE CYS210XY0P1 + rear 200 kW CTZ196XY0P4, system 365 kW, 675 Nm; 40 kWh NMC CATL; system output",
+     "ps": 496,
+     "kw": 365,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "EREV AWD 2023–: 1.5 L H15RT I4 turbo range extender 112 kW; front 165 kW + rear 200 kW Huawei DriveONE, system 365 kW, 675 Nm; 42 kWh NMC CATL; system output",
+     "ps": 496,
+     "kw": 365,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV AWD (2022–2024): front 165 kW CYS210XY0P1 + rear 200 kW CTZ196XY0P4, system 365 kW, 675 Nm; 79.927 kWh LFP CATL (2022–2023) or 83 kWh LFP CATL (2024); system output",
+     "ps": 496,
+     "kw": 365,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/AITO_M5",
+    "https://zh.wikipedia.org/wiki/问界M5"
+   ],
+   "notes": "First HIMA/AITO model, based on the Seres SF5 platform; EREV unveiled 23 Dec 2021, EV Sept 2022. Aka Seres 5 (export), Seres M5 (Russia), Eres HM5 (Iran), NWONE (UAE). Doubts: (1) infobox names the range-extender engine SFG15TR, the powertrain table names it H15RT; table used. (2) Text says the 4WD EREV has a 150 kW rear motor + 165 kW front motor = 315 kW, 720 Nm; the table and infobox (268-489 hp) give 200 + 165 = 365 kW, 675 Nm; table used. (3) Text gives NEDC 140 km electric range from the 40 kWh battery, table 200 km (CLTC presumably); not used. The 2025 Ultra facelift keeps the 2024 powertrains, but per text AWD is then EREV-only (EV AWD listed 2022–2024 in infobox). Gearbox not stated. zh article: only says production 2022–, Chongqing, layouts, no powertrain data.",
+   "miit_names": [
+    "问界M5"
+   ]
+  },
+  {
+   "brand": "Aito",
+   "model": "M6",
+   "native_name": "问界M6",
+   "generation": "first generation (2026)",
+   "years": "2026–",
+   "facelifts": [],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV RWD single rear motor 304 hp; 97.644 kWh NMC (715-760 km CLTC); motor output",
+     "ps": 304,
+     "kw": null,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV AWD dual motor: rear 241 hp + front 215 hp, system 456 hp (infobox); 97.644 kWh NMC (665-705 km); system output",
+     "ps": 456,
+     "kw": null,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "EREV AWD: 1.5 L H15RT I4 turbo range extender 150 hp (engine); rear 241 hp + front 221 hp motors, system 462 hp; 36.019 kWh LFP (Short Range, 180 km) or 51.975 kWh NMC (Long Range, 260-272 km); system output",
+     "ps": 462,
+     "kw": null,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/AITO_M6",
+    "(no zh article found)"
+   ],
+   "notes": "Official photos 3 Feb 2026, pre-sales 23 March 2026, launched alongside the facelifted M9; Seres MF Platform; slots between M5 and M7. All outputs given in hp only, so kw null. Doubt: text says the AWD EV totals 462 hp, but its own figures 241 + 215 = 456 hp and the infobox says 456 hp (AWD EV) and 462 hp (EREV, front motor 221 hp); infobox used. Infobox also lists LFP CATL for EV and LIB/SIB CATL for EREV, while the table gives 97.644 kWh NMC for the BEV; table used. Gearbox not stated. zh 问界 brand article lists 问界M6 (2026–, 中型SUV, EREV and EV), no separate zh article.",
+   "miit_names": [
+    "问界M6"
+   ]
+  },
+  {
+   "brand": "Arcfox",
+   "model": "Alpha S5",
+   "native_name": "极狐阿尔法S5",
+   "generation": "first generation (2024)",
+   "years": "2024–",
+   "facelifts": [
+    "2026 (facelift, March 2026; EREV added)",
+    "2027 model year update (pre-orders 23 Oct 2026; rear-wheel drive only)"
+   ],
+   "bodies": [
+    "sedan"
+   ],
+   "trims": [
+    "560Max",
+    "708Max",
+    "650Ultra"
+   ],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV FWD 185 kW PMSM (TZ220XS645 2024; TZ220XS460 2025–2026), 64.8 kWh Aurora LFP CATL (560Max); motor output",
+     "ps": 252,
+     "kw": 185,
+     "gearbox": "1-speed",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV FWD 200 kW TZ220XS646 PMSM, 360 Nm, 79.2 kWh Aurora NMC CATL (708Max, 2024–2025); motor output",
+     "ps": 272,
+     "kw": 200,
+     "gearbox": "1-speed",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV FWD 200 kW TZ220XS646 PMSM, 360 Nm, 74.4 kWh Shenxing LFP CATL (2025–2026); motor output",
+     "ps": 272,
+     "kw": 200,
+     "gearbox": "1-speed",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV AWD dual motor: front 200 kW TZ220XS646 PMSM + 190 kW YS220XS560 induction, system 390 kW, 690 Nm; 74.4 kWh Shenxing LFP (650Ultra per text; 2025–2026 per table) or 79.2 kWh NMC (2024 per table); system output",
+     "ps": 530,
+     "kw": 390,
+     "gearbox": "1-speed",
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "EREV RWD (2026): 1.5 L A156A1 I4 port-injection range extender 95 hp at 6000 rpm, 132 Nm; rear 200 kW TZ220XS504 PMSM, 365 Nm; 27.4 kWh Aurora LFP CATL; motor output",
+     "ps": 272,
+     "kw": 200,
+     "gearbox": "1-speed",
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV RWD (2027 MY): rear 200 kW TZ220XY428 PMSM, 315 Nm, 64.8 kWh Aurora LFP CATL; motor output",
+     "ps": 272,
+     "kw": 200,
+     "gearbox": "1-speed",
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV RWD (2027 MY): rear 227 kW TZ220XY410 PMSM, 315 Nm, 74.4 kWh Shenxing LFP CATL; motor output",
+     "ps": 309,
+     "kw": 227,
+     "gearbox": "1-speed",
+     "drive": "RWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Arcfox_Alpha_S5",
+    "(no zh article found)"
+   ],
+   "notes": "Premiered April 2024 Beijing Auto Show, first Arcfox sedan; Huawei multimedia. Doubts: (1) text gives 560Max 320 Nm, the 2024 table row 360 Nm (2025-2026 rows 320 Nm). (2) Text says 650Ultra has the 74.4 kWh LFP pack; the 2024 table row pairs the AWD with 79.2 kWh NMC; both shown. (3) Infobox says 79.2 kWh NMC is 2025–2026 model, table shows it in 2024 and 2025. (4) 2027 table gives 268 hp for 200 kW and 304 hp for 227 kW; kW used. EREV engine output given only in hp (95 hp), not used as row power. Infobox lists the engine as range extender; zh brand article: 2024年4月发布阿尔法S5, 首次搭载5C超充电池; classes it 紧凑型轿车 (en says mid-size).",
+   "miit_names": [
+    "极狐阿尔法S5"
+   ]
+  },
+  {
+   "brand": "Arcfox",
+   "model": "Alpha T5",
+   "native_name": "极狐阿尔法T5",
+   "generation": "first generation (2024)",
+   "years": "2024–",
+   "facelifts": [
+    "2025 (October 2025; range extender added, +70 mm length)"
+   ],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [
+    "660 Max"
+   ],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV FWD 185 kW PMSM, 360 Nm, 64.8 kWh LFP CATL (520 km CLTC, 560 km after 2025 update); motor output",
+     "ps": 252,
+     "kw": 185,
+     "gearbox": "1-speed",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV FWD 200 kW PMSM, 360 Nm, 79.2 kWh NMC CATL (660 km CLTC, 705 km after 2025 update); motor output",
+     "ps": 272,
+     "kw": 200,
+     "gearbox": "1-speed",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV FWD, 74.4 kWh LFP CATL (630 km CLTC, 660 km after 2025 update); motor output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "1-speed",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "EREV RWD (2025, BAIC Shenqing): 1.5 L A156A1 NA I4 port injection range extender 103 hp at 6000 rpm, 132 Nm; rear motor 268 hp, 365 Nm; 27.4 kWh Freevoy LFP CATL; motor output",
+     "ps": 268,
+     "kw": null,
+     "gearbox": "1-speed",
+     "drive": "RWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Arcfox_Alpha_T5",
+    "(no zh article found)"
+   ],
+   "notes": "Introduced late 2023 (article), production 2024–; slots below the αT6. Doubts: the 74.4 kWh battery appears only in infobox and in the 2025 range list, its motor is not stated, so ps/kw null. EREV rear motor given only in hp (268 hp), so kw null. Infobox class says compact crossover (D-segment). C-NCAP 5.5 stars (2024 αT5 660 Max). zh brand article: 2024年至今, 紧凑型SUV.",
+   "miit_names": [
+    "极狐阿尔法T5"
+   ]
+  },
+  {
+   "brand": "Arcfox",
+   "model": "Alpha T7",
+   "native_name": "极狐阿尔法T7",
+   "generation": "first generation (2026)",
+   "years": "2026–",
+   "facelifts": [],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "EREV RWD: 1.5 L A156A1 NA direct-injection Atkinson I4 range extender 95 hp (103 hp gross) at 6000 rpm, 132 Nm; rear TZ220XY420 motor 268 hp, 334 Nm; 43.9 kWh LFP CATL (232 km WLTP, 320 km CLTC); motor output",
+     "ps": 268,
+     "kw": null,
+     "gearbox": "1-speed",
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV RWD: rear TZ220XY410 motor 305 hp, 334 Nm; 75.4 kWh LFP CATL (650 km CLTC) or 84.8 kWh LFP CATL (715 km); 800 V; motor output",
+     "ps": 305,
+     "kw": null,
+     "gearbox": "1-speed",
+     "drive": "RWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Arcfox_Alpha_T7",
+    "(no zh article found)"
+   ],
+   "notes": "Debut 2026 Chengdu Auto Show (late August), pre-orders 26 Aug 2026, deliveries from 1 Nov 2026; optional Huawei Qiankun ADS 5 Pro. Doubt: infobox heads the engine as 'petrol plug-in hybrid' but the text says range extender that does not drive the wheels; range extender used. Outputs given only in hp, so kw null. zh brand article lists αT7 as 即将发布, 中型SUV.",
+   "miit_names": [
+    "极狐阿尔法T7"
+   ]
+  },
+  {
+   "brand": "Arcfox",
+   "model": "Alpha-S6",
+   "native_name": "极狐阿尔法S6",
+   "generation": "first generation (2021)",
+   "years": "2021–",
+   "facelifts": [],
+   "bodies": [
+    "sedan"
+   ],
+   "trims": [
+    "HUAWEI Inside (HI)"
+   ],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV FWD single motor 218 hp, 360 Nm; Li-ion 67.3 or 93.6 kWh (525 / 603 / 708 km NEDC); motor output",
+     "ps": 218,
+     "kw": null,
+     "gearbox": "1-speed",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV 4WD dual motor 435 hp; Li-ion 67.3 or 93.6 kWh; system output",
+     "ps": 435,
+     "kw": null,
+     "gearbox": "1-speed",
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV HUAWEI Inside version 643 hp; system output; drive not stated",
+     "ps": 643,
+     "kw": null,
+     "gearbox": "1-speed",
+     "drive": null,
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Arcfox_Alpha-S6",
+    "(no zh article found)"
+   ],
+   "notes": "Sold as Arcfox Alpha-S until 2025, renamed αS6; presented January 2021; electronics co-developed with Huawei (zh: 首款Huawei Inside模式车型, released 17 April 2021). Doubts: (1) body: en infobox says 5-door coupe SUV and short description says mid-size crossover SUV, while zh brand article calls it 中大型轿车 / 中型轿车 (sedan); zh used, check. (2) infobox layouts include RWD too, not mapped to a version. (3) Text says three battery variants but infobox lists only 67.3 and 93.6 kWh; battery-to-version mapping not stated. All outputs in hp only, kw null.",
+   "miit_names": [
+    "极狐阿尔法S6",
+    "极狐阿尔法S"
+   ]
+  },
+  {
+   "brand": "Arcfox",
+   "model": "Alpha-T6",
+   "native_name": "极狐阿尔法T6",
+   "generation": "first generation (2020)",
+   "years": "2020–",
+   "facelifts": [],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [
+    "480S",
+    "653S",
+    "H"
+   ],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV single motor 218 hp (480S / 653S); Li-ion 67.3 or 93.6 kWh; motor output; FWD or RWD not mapped to version",
+     "ps": 218,
+     "kw": null,
+     "gearbox": "1-speed",
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV 4WD dual motor 218 hp each, system 435 hp (infobox; text 436 hp), 530 lb-ft combined (265 lb-ft per motor, source unit lb-ft); 93.6 kWh SK Innovation battery, 653 km NEDC (H); system output",
+     "ps": 435,
+     "kw": null,
+     "gearbox": "1-speed",
+     "drive": "AWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Arcfox_Alpha-T6",
+    "(no zh article found)"
+   ],
+   "notes": "Sold as Arcfox Alpha-T until 2025, renamed αT6; first Arcfox production model, previewed as Arcfox ECF Concept (Geneva 2019), deliveries from August 2020, built by Magna and BJEV in Zhenjiang. Doubts: text gives combined 436 hp, infobox 435 hp; infobox used. Torque is given in lb-ft only (265 per motor, 530 combined). Infobox layouts FWD, RWD and 4WD, single-motor drive not mapped. zh: 2020年5月正式发布.",
+   "miit_names": [
+    "极狐阿尔法T6",
+    "极狐阿尔法T"
+   ]
+  },
+  {
+   "brand": "Arcfox",
+   "model": "Beta S3",
+   "native_name": "极狐贝塔S3",
+   "generation": "first generation (2026)",
+   "years": "2026–",
+   "facelifts": [],
+   "bodies": [
+    "sedan"
+   ],
+   "trims": [
+    "535 Ultra+"
+   ],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV FWD single PMSM 159 kW (213 hp), 250 Nm; battery-swap version (CATL swap network, 535 km CLTC) or charging version (560 / 660 km CLTC); battery capacity not stated in text; motor output",
+     "ps": 216,
+     "kw": 159,
+     "gearbox": "1-speed",
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Arcfox_Beta_S3",
+    "(no zh article found)"
+   ],
+   "notes": "Introduced April 2026 Beijing Auto Show; rebadged as Beijing EU8 for ride-hailing (May 2026, 535 km swap / 501 km charging). Doubt: infobox powerout (218 hp 535 Ultra+ and 480S/653S, 435 hp H), RWD and 4WD layouts and batteries 41.7 / 42.3 / 67.3 / 93.6 kWh look copied from the αT6 infobox and contradict the text ('strictly front-wheel drive', 159 kW); text used, infobox batteries not assigned. zh brand article: 2026年至今, 中型轿车 (en: executive E-segment).",
+   "miit_names": [
+    "极狐贝塔S3"
+   ]
+  },
+  {
+   "brand": "Arcfox",
+   "model": "Beta T1",
+   "native_name": "极狐贝塔T1",
+   "generation": "first generation (2025)",
+   "years": "2025–",
+   "facelifts": [
+    "2026 (restyled rear, renamed Beta T1)"
+   ],
+   "bodies": [
+    "hatchback"
+   ],
+   "trims": [
+    "Pro",
+    "Max"
+   ],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV FWD 70 kW PMSM, 42.3 kWh LFP CALB (about 425 km CLTC); motor output",
+     "ps": 95,
+     "kw": 70,
+     "gearbox": "1-speed",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV FWD 94 kW PMSM, 33.4 kWh LFP GAC Yinpai (up to 320 km CLTC); motor output",
+     "ps": 128,
+     "kw": 94,
+     "gearbox": "1-speed",
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Arcfox_Beta_T1",
+    "(no zh article found)"
+   ],
+   "notes": "Presented June 2025 as Arcfox T1, production August 2025 (Zhenjiang; also Purwakarta, Indonesia); renamed Beta T1 with the 2026 facelift. Aka BAIC T1 (Indonesia), BAIC X3e (Sri Lanka). Doubt: text pairs the weaker 70 kW motor with the larger 42.3 kWh battery and the 94 kW motor with the smaller pack; written as stated. Trims Pro and Max are named for Brazil and South Africa (42.3 kWh); China trim names not stated.",
+   "miit_names": [
+    "极狐贝塔T1",
+    "极狐T1"
+   ]
+  },
+  {
+   "brand": "Arcfox",
+   "model": "Wendao V9",
+   "native_name": "极狐问道V9",
+   "generation": "first generation (2026)",
+   "years": "2026–",
+   "facelifts": [],
+   "bodies": [
+    "MPV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "EREV: 1.5 L A156T2H I4 turbo range extender 158 hp (generator); electric motor 304 hp; LFP battery, capacity not revealed; motor output; drive not stated",
+     "ps": 304,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Arcfox_Wendao_V9",
+    "(no zh article found)"
+   ],
+   "notes": "Model code N80KS; first model of the Wendao series (introduced 9 Feb 2026), previewed by the Arcfox 77° Concept (Auto Shanghai 2025); Polaris Architecture, same platform as the Stelato S9 (BE22); seven seats. Outputs in hp only, kw null. Range 'expected' about 932 mi, not confirmed. Layout and gearbox not stated. zh brand article: 2026年至今, 全尺寸MPV.",
+   "miit_names": [
+    "极狐问道V9"
+   ]
+  },
+  {
+   "brand": "Fang Cheng Bao",
+   "model": "Bao 5",
+   "native_name": "方程豹豹5",
+   "generation": "first generation (2023)",
+   "years": "2023–",
+   "facelifts": [],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [
+    "Discovery",
+    "Pilot",
+    "Yunnian Flagship",
+    "Intelligent Driving Edition",
+    "Long-Range Edition"
+   ],
+   "engines": [
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1500,
+     "name": "1.5 L BYD476ZQF I4 turbo PHEV, engine 145 kW, two motors (DMO Super Hybrid), system 505 kW, 760 Nm; 31.8 kWh Blade LFP (125 km CLTC); system output",
+     "ps": 687,
+     "kw": 505,
+     "gearbox": "Single-speed DMO",
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1500,
+     "name": "Denza B5 export: 1.5 L petrol + two motors, system 400 kW, 750 Nm (Australia, New Zealand); system output",
+     "ps": 544,
+     "kw": 400,
+     "gearbox": "Single-speed DMO",
+     "drive": "AWD",
+     "market": "global"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Denza_B5",
+    "(no zh article found)"
+   ],
+   "notes": "Article is Denza B5 (Fangchengbao Bao 5 in China, 方程豹 豹5), model code SFH; introduced August 2023 (Chengdu), production September 2023, on sale November 2023; body-on-frame, DMO platform, three differential locks; Cloud-P hydraulic suspension option. Intelligent Driving edition Feb 2025 (roof LiDAR), Long-Range Edition Oct 2025 (specs not given). Exported as Denza B5 from 2025. zh: 方程豹 brand article only (豹5: 中型插电混动越野型SUV), no separate article.",
+   "miit_names": [
+    "方程豹豹5",
+    "豹5"
+   ]
+  },
+  {
+   "brand": "Fang Cheng Bao",
+   "model": "Bao 8",
+   "native_name": "方程豹豹8",
+   "generation": "first generation (2024)",
+   "years": "2024–",
+   "facelifts": [],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [
+    "Luxury 7-Seat",
+    "Luxury 6-Seat",
+    "Flagship 7-Seat",
+    "Flagship 6-Seat",
+    "Luxury 5-Seat",
+    "Flagship 5-Seat"
+   ],
+   "engines": [
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 2000,
+     "name": "2.0 L BYD487ZQD I4 turbo PHEV (DMO parallel), two motors, system 550 kW, 760 Nm; 36.8 kWh Blade LFP (100 km WLTC); system output",
+     "ps": 748,
+     "kw": 550,
+     "gearbox": "Single-speed DMO",
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 2000,
+     "name": "Denza B8 export: 2.0 L petrol + two motors, system 425 kW, 760 Nm (Australia, New Zealand); system output",
+     "ps": 578,
+     "kw": 425,
+     "gearbox": "Single-speed DMO",
+     "drive": "AWD",
+     "market": "global"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Denza_B8",
+    "(no zh article found)"
+   ],
+   "notes": "Article is Denza B8 (Fangchengbao Bao 8 in China, 方程豹 豹8); previewed as Super 8 concept (Aug 2023), pre-sales Oct 2024, launch November 2024; body-on-frame, first BYD with Huawei Qiankun ADS 3.0; DiSus-P air suspension. 5-seat versions added October 2025. Engine-only output not stated. zh: brand article only (豹8: 大型插电混动越野型SUV).",
+   "miit_names": [
+    "方程豹豹8",
+    "豹8"
+   ]
+  },
+  {
+   "brand": "Fang Cheng Bao",
+   "model": "Formula S",
+   "native_name": "方程豹方程S",
+   "generation": "first generation (2026)",
+   "years": "2026–",
+   "facelifts": [],
+   "bodies": [
+    "liftback sedan"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV RWD rear 245 kW TZ205QYS PMSM, 76.744 kWh Blade 2.0 LFP (730 km CLTC); motor output",
+     "ps": 333,
+     "kw": 245,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV RWD rear 300 kW TZ205QYD PMSM, 92.093 kWh Blade 2.0 LFP (900 km CLTC); motor output",
+     "ps": 408,
+     "kw": 300,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV AWD rear 300 kW TZ205QYD PMSM + front 190 kW YS230XYF induction, system 490 kW, 92.093 kWh Blade 2.0 LFP (750 km CLTC); system output",
+     "ps": 666,
+     "kw": 490,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fangchengbao_Formula_S",
+    "(no zh article found)"
+   ],
+   "notes": "Shown at 2026 Beijing Auto Show together with the Formula S GT wagon; MIIT filings 11 June 2026; first Fangchengbao sedan, related to Denza Z9S; DiSus-M magnetorheological or DiSus-A air suspension. Doubts: (1) large battery 92.093 kWh in the table, 92.903 kWh in the infobox; table used. (2) text gives 720 km and 830-900 km for the single-motor versions, table 730 and 900 km. Gearbox not stated. zh brand article: 方程S, 中型纯电轿车 (en: full-size).",
+   "miit_names": [
+    "方程豹方程S",
+    "方程S"
+   ]
+  },
+  {
+   "brand": "Fang Cheng Bao",
+   "model": "Formula S GT",
+   "native_name": "",
+   "generation": "first generation (2026)",
+   "years": "2026–",
+   "facelifts": [],
+   "bodies": [
+    "station wagon"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV RWD rear 300 kW TZ205QYD PMSM, 92.093 kWh Blade 2.0 LFP (850 km CLTC); motor output",
+     "ps": 408,
+     "kw": 300,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV AWD rear 300 kW TZ205QYD PMSM + front 190 kW YS230XYF induction, system 490 kW, 92.093 kWh Blade 2.0 LFP (730 km CLTC); system output",
+     "ps": 666,
+     "kw": 490,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fangchengbao_Formula_S",
+    "(no zh article found)"
+   ],
+   "notes": "Written from the Formula S article (Fangchengbao Formula S GT redirects there): wagon (brand article calls it a shooting brake), same wheelbase, 35 mm shorter (5025 mm), Cd 0.25. Doubts: text ranges 800-850 km (single) and 720 km (dual) vs table 850 and 730 km; battery 92.093 (table) vs 92.903 kWh (infobox). No separate Chinese name stated; native name assumed from 方程S + GT. native_name left empty (24.12): Wikipedia gives no Chinese name for the GT.",
+   "miit_names": [
+    "方程豹方程S"
+   ]
+  },
+  {
+   "brand": "Fang Cheng Bao",
+   "model": "Shark",
+   "native_name": "方程豹鲨鱼",
+   "generation": "first generation (2026)",
+   "years": "2026–",
+   "facelifts": [],
+   "bodies": [
+    "pickup"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1500,
+     "name": "1.5 L BYD476ZQF I4 turbo PHEV, longitudinal, engine 135 kW; front 170 kW + rear 150 kW motors, system 321 kW, 650 Nm; 29.58 kWh Blade LFP (export); system output",
+     "ps": 437,
+     "kw": 321,
+     "gearbox": "Single-speed DMO",
+     "drive": "AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 2000,
+     "name": "Performance (export, from April 2026): 2.0 L BYD487ZQD I4 turbo + two motors, system 350 kW, 700 Nm; system output",
+     "ps": 476,
+     "kw": 350,
+     "gearbox": "Single-speed DMO",
+     "drive": "AWD",
+     "market": "global"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/BYD_Shark_6",
+    "(no zh article found)"
+   ],
+   "notes": "Written from the BYD Shark 6 article (Fangchengbao Shark redirects there). Sold abroad since May 2024 (Mexico) as BYD Shark / Shark 6; in China as Fangchengbao Shark (方程豹鲨鱼), introduced 2 December 2026 in a single variant with a larger battery (infobox 32.16 kWh) and 785 kg payload. Doubt: the article does not say which engine or power the China version has; the 1.5 L 321 kW powertrain (used 'across all models' originally) is assumed for China, check. DMO body-on-frame, coil double wishbone rear. zh brand article lists no Shark. 24.12: the article does not state the China version powertrain (only a 32.16 kWh battery), so the 1.5 L row is the export version (market global); no China-market engine row.",
+   "miit_names": [
+    "方程豹鲨鱼"
+   ]
+  },
+  {
+   "brand": "Fang Cheng Bao",
+   "model": "Tai 3",
+   "native_name": "方程豹钛3",
+   "generation": "first generation (2025)",
+   "years": "2025–",
+   "facelifts": [],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [
+    "Pro",
+    "Max",
+    "Max 4WD",
+    "Ultra",
+    "Ultra Lingyuan (DJI drone)"
+   ],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV RWD single PMSM 160 kW; Blade LFP 65.28 / 72.96 / 78.72 kWh (mapping not stated), 501 km CLTC; motor output",
+     "ps": 218,
+     "kw": 160,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV 4WD dual PMSM, system 310 kW; Blade LFP (capacity mapping not stated); system output",
+     "ps": 422,
+     "kw": 310,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fangchengbao_Tai_3",
+    "(no zh article found)"
+   ],
+   "notes": "Previewed as Super 3 concept (Beijing April 2024), pre-orders 31 March 2025, production March 2025, on sale April 2025; first Fangchengbao BEV and first of the Tai/Ti line; Evo+ platform, unibody. Aka Denza B3 (export), Denza Bao 3 (Brazil). Five variants: RWD Pro and Max, 4WD Max, Ultra and Ultra with DJI Lingyuan drone hangar. Doubt: brand article says the Bao 3 was introduced in June 2024, apparently the same car (Super 3 previews Ti3). Powers only in infobox; batteries not mapped to versions; gearbox not stated. zh brand article: 鈦3, 紧凑型纯电都市越野SUV.",
+   "miit_names": [
+    "方程豹钛3",
+    "钛3"
+   ]
+  },
+  {
+   "brand": "Fang Cheng Bao",
+   "model": "Tai 9",
+   "native_name": "方程豹钛9",
+   "generation": "first generation (2026)",
+   "years": "2026–",
+   "facelifts": [],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [
+    "Smart Cabin"
+   ],
+   "engines": [
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "EREV (DMS series hybrid): 1.5 L BYD472ZQB I4 turbo range extender 110 kW; front 200 kW TZ210XYD PMSM + rear 200 kW TZ200XSAE or TZ200XSBN PMSM; 536 hp (infobox); 66.48 kWh Blade 2.0 LFP (310 km WLTP, 400 km CLTC); system output in hp",
+     "ps": 536,
+     "kw": null,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fangchengbao_Ti9",
+    "(no zh article found)"
+   ],
+   "notes": "Article title Fangchengbao Ti9 (方程豹 钛9); teased 3 Aug 2026, flagship above the Bao 8, new DMS platform, six seats 2+2+2, DiSus-A air suspension and rear-wheel steering standard, 1500 W flash charging. Doubts: brand article lists Ti9 as PHEV and the overview mentions sixth-generation DM-i, but the powertrain section and infobox call it a series range extender (EREV); range extender used. System output only in hp (536 hp infobox; 2 x 200 kW motors per text), kw null. Gearbox not stated. zh brand article: 鈦9, 大型插电混动越野型SUV.",
+   "miit_names": [
+    "方程豹钛9",
+    "钛9"
+   ]
+  },
+  {
+   "brand": "Aiways",
+   "model": "U5",
+   "native_name": "爱驰U5",
+   "generation": "first generation (2019)",
+   "years": "2019–2023",
+   "facelifts": [
+    "2021"
+   ],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV, 150 kW PMSM front motor, 310 Nm, 63 kWh Li-ion (CATL; 400–410 km WLTP); motor output",
+     "ps": 204,
+     "kw": 150,
+     "gearbox": "1-speed reduction",
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "miit_names": [
+    "爱驰U5"
+   ],
+   "notes": "Collected 2026-12-24 from en Wikipedia (infobox and Powertrain section); no zh article read. Infobox: transmission single-speed, front-motor FWD; production 2019–2023.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Aiways_U5"
+   ]
+  },
+  {
+   "brand": "Aiways",
+   "model": "U6",
+   "native_name": "爱驰U6",
+   "generation": "first generation (2021)",
+   "years": "2021–2023",
+   "facelifts": [],
+   "bodies": [
+    "coupe SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV, 150 kW PMSM front motor, 63 kWh Li-ion; motor output",
+     "ps": 204,
+     "kw": 150,
+     "gearbox": "1-speed reduction",
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "miit_names": [
+    "爱驰U6"
+   ],
+   "notes": "Collected 2026-12-24 from en Wikipedia infobox (battery 63 kWh, motor 150 kW, single speed, front-motor FWD); production 2021–2023; no zh article read.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Aiways_U6"
    ]
   }
  ]
