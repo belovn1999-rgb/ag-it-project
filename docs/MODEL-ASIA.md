@@ -392,6 +392,8 @@
 
 ## 8. Журнал
 
+- 2026-12-24 — сверка чата B61-ASIA (finish-check): все 7 коммитов 09.12 в main; Корея: мотор 90 % (цель достигнута), остальные поля 13–72 %; **точка продолжения** — подключить к сверке новые данные VIN Check `be4cd3ff` (Корея: QM6, SM6, Grandeur IG, Sonata DN8, Malibu V400, Equinox D2XX; Китай: Tayron, Sagitar, Magotan, Aito M7 и M9, Wuling Mini EV, A6L), затем пересчитать §6г; стадия «правда данных»; ждёт владельца — архивные прайс-листы Кореи 2010–2024 остальных моделей (Claude).
+
 - 2026-12-24 — новые заводские данные от VIN Check для сверки. Корея: QM6, SM6, Grandeur IG, Sonata DN8 до рестайлинга, Malibu V400, Equinox D2XX. Китай: Tayron, Sagitar, Magotan, Aito M7 и M9, Hongguang Mini EV, A6L трёх поколений. В справочник моделей ещё не внесены — [PLATFORM-VIN.md](PLATFORM-VIN.md) §11.42 (Claude).
 
 - 2026-12-09 — Китай: таблицы оснащения, волна 2 (Toyota, Nissan, Changan, Chery; 29 файлов) — 32 версии подтверждены, топ-30: мотор 40 %, мощность 20, коробка 19, привод 20 % (Claude).
