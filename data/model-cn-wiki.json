@@ -1,5 +1,5 @@
 {
- "source": "Wikipedia (en, zh), collected 2026-12-08 (MediaWiki API; index.php?action=raw where rate-limited); 2026-12-24: 46 generations of Haval, Geely, LEVC, Baojun, Huajing, Wuling, Lynk & Co added (models of the manufacturer tables from VIN Check without a catalog row); 2026-12-24: 33 generations of BYD, Changan, Xpeng added (same reason); 2026-12-24: 17 generations of Aito, Arcfox, Fang Cheng Bao added (same reason); Aiways U5, U6 (24.12); 2026-12-25: 23 generations of Cadillac, Ora, Tank, Wey (same reason); 2026-12-25: 41 generations of Ford, Lincoln, Avatr, Deepal, Skyworth, GAC Trumpchi (same reason); 2026-12-25: 27 China-market generations of Chevrolet, Honda, Hyundai (same reason); 2026-12-25: 49 generations of GAC Aion, Hyptec, Luxeed, Maextro, SAIC, Stelato, BMW, Exeed, SWM, Volvo (same reason); 2026-12-25: 28 generations of China-market Hyundai, Chevrolet, Beijing, Voyah (same reason)",
+ "source": "Wikipedia (en, zh), collected 2026-12-08 (MediaWiki API; index.php?action=raw where rate-limited); 2026-12-24: 46 generations of Haval, Geely, LEVC, Baojun, Huajing, Wuling, Lynk & Co added (models of the manufacturer tables from VIN Check without a catalog row); 2026-12-24: 33 generations of BYD, Changan, Xpeng added (same reason); 2026-12-24: 17 generations of Aito, Arcfox, Fang Cheng Bao added (same reason); Aiways U5, U6 (24.12); 2026-12-25: 23 generations of Cadillac, Ora, Tank, Wey (same reason); 2026-12-25: 41 generations of Ford, Lincoln, Avatr, Deepal, Skyworth, GAC Trumpchi (same reason); 2026-12-25: 27 China-market generations of Chevrolet, Honda, Hyundai (same reason); 2026-12-25: 49 generations of GAC Aion, Hyptec, Luxeed, Maextro, SAIC, Stelato, BMW, Exeed, SWM, Volvo (same reason); 2026-12-25: 28 generations of China-market Hyundai, Chevrolet, Beijing, Voyah (same reason); 2026-12-25: 6 generations of IM Motors (same reason)",
  "rows": [
   {
    "brand": "BYD",
@@ -25500,6 +25500,568 @@
    "miit_names": [
     "岚图泰山",
     "岚图泰山X8"
+   ]
+  },
+  {
+   "brand": "IM",
+   "model": "L6",
+   "native_name": "智己L6",
+   "generation": "first generation (2024)",
+   "years": "2024–present",
+   "facelifts": [
+    "2025 facelift (previewed Auto Shanghai 18 April 2025, launched 13 May 2025)",
+    "2026 update (pre-sales from 18 August 2026)"
+   ],
+   "bodies": [
+    "liftback sedan"
+   ],
+   "trims": [
+    "Standard",
+    "Max",
+    "Long Range",
+    "Pro Max",
+    "Ultra Long Range",
+    "Ultra Performance",
+    "Ultra",
+    "Lightyear Edition",
+    "Jimmy Choo Limited Edition",
+    "Premium (MG IM5, Australia)",
+    "Platinum",
+    "Performance",
+    "Luxury RWD (Singapore)",
+    "Sport RWD",
+    "Performance AWD",
+    "Premium Long Range RWD (Thailand)"
+   ],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Standard (2024–25): 75 kWh LFP CALB, 400 V, 450 Nm, 618 km CLTC; motor output 216 kW",
+     "ps": 294,
+     "kw": 216,
+     "gearbox": "1-speed direct-drive",
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Max (2025–26): 74 kWh LFP CALB (2026: 76.5 kWh), 800 V, 430 Nm, 645 / 725 km CLTC; motor output 245 kW (text 329 hp)",
+     "ps": 333,
+     "kw": 245,
+     "gearbox": "1-speed direct-drive",
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Long Range (2024–25): 83 kWh NMC CATL, 800 V, 500 Nm, 688 km CLTC; motor output 248 kW",
+     "ps": 337,
+     "kw": 248,
+     "gearbox": "1-speed direct-drive",
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Pro Max (2026): 93.1 kWh LFP CATL, 900 V, 500 Nm, 850 km CLTC; motor output 300 kW (text 402 hp)",
+     "ps": 408,
+     "kw": 300,
+     "gearbox": "1-speed direct-drive",
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Ultra Long Range (2024–25): 100 kWh NMC CATL, quasi-900 V, 500 Nm, 822 km CLTC; motor output 300 kW",
+     "ps": 408,
+     "kw": 300,
+     "gearbox": "1-speed direct-drive",
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Ultra Performance AWD (2024–25): 100 kWh NMC, front 200 kW + rear 379 kW Hurricane motor, 800 Nm, 750 km CLTC; system output 579 kW (text 776 hp)",
+     "ps": 787,
+     "kw": 579,
+     "gearbox": "1-speed direct-drive",
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Ultra (2026): 103.3 kWh NMC CATL, 900 V, 800 Nm, 840 km CLTC, 2.74 s; system output 500 kW (text 671 hp)",
+     "ps": 680,
+     "kw": 500,
+     "gearbox": "1-speed direct-drive",
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Lightyear AWD: 123.7 kWh semi-solid-state (Qingtao), 1,002 km CLTC, front 190 kW + rear motor; system output 540 kW (table; text 763 hp; zh 569 kW)",
+     "ps": 734,
+     "kw": 540,
+     "gearbox": "1-speed direct-drive",
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "MG IM5 (Australia, from June 2025): Premium 75 kWh, Platinum 100 kWh, Performance 100 kWh; outputs not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "1-speed direct-drive",
+     "drive": null,
+     "market": "AU"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "MG IM5 (Singapore, from September 2025): Luxury RWD 75 kWh, Sport RWD 100 kWh, Performance AWD 100 kWh; outputs not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "1-speed direct-drive",
+     "drive": "RWD or AWD",
+     "market": "SG"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "MG IM5 (Thailand, from March 2026): Premium Long Range RWD 100 kWh; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "1-speed direct-drive",
+     "drive": "RWD",
+     "market": "TH"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/IM_L6",
+    "https://zh.wikipedia.org/wiki/智己L6"
+   ],
+   "notes": "Model code P12L; debut Geneva February 2024, China sales from 13 May 2024 (zh: released 8 April, launched 13 May), Shanghai. Exported as MG IM5 (not IM6: the MG IM6 is the LS6). Euro NCAP and ANCAP 2025 tested the IM5; the article plans Western Europe via MG but gives no European specs, so no EU row. CN rows are from the \"Chinese market specifications\" table. Doubts: Ultra 2026 drive not stated (text says all versions are RWD except Performance AWD); Lightyear output 540 kW (table) vs 763 hp (text) vs 569 kW (zh); Lightyear battery 123.7 kWh (MIIT) vs 130 / 133 kWh announced.",
+   "miit_names": [
+    "智己L6"
+   ]
+  },
+  {
+   "brand": "IM",
+   "model": "L7",
+   "native_name": "智己L7",
+   "generation": "first generation (2022)",
+   "years": "2022–present",
+   "facelifts": [
+    "2024 refresh (24 February 2024)"
+   ],
+   "bodies": [
+    "sedan"
+   ],
+   "trims": [
+    "Snake Performance"
+   ],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "RWD: single rear PMSM, 90 kWh NMC CATL, 675 km CLTC (708 km after 2024 refresh); motor output 250 kW (zh; en 335 hp)",
+     "ps": 340,
+     "kw": 250,
+     "gearbox": "1-speed direct-drive",
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "AWD: front 175 kW + rear 250 kW PMSM, 90 kWh, 615 km CLTC (625 km after refresh); system output 425 kW (zh; en 570 hp)",
+     "ps": 578,
+     "kw": 425,
+     "gearbox": "1-speed direct-drive",
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Snake Performance (launched 30 December 2022, Williams Advanced Engineering tuning), dual motor, 730 Nm; system output 597 hp",
+     "ps": 597,
+     "kw": null,
+     "gearbox": "1-speed direct-drive",
+     "drive": "AWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/IM_L7",
+    "https://zh.wikipedia.org/wiki/智己L7"
+   ],
+   "notes": "Model code EP33/P11L, IM's first car; revealed Auto Shanghai 19 April 2021, deliveries delayed to late June 2022 by the Shanghai lockdown; Shanghai. China only. Doubt: zh says 93 kWh battery, en 90 kWh; en gives hp (335 / 570), zh kW (250 / 425), zh used for kW.",
+   "miit_names": [
+    "智己L7"
+   ]
+  },
+  {
+   "brand": "IM",
+   "model": "LS6",
+   "native_name": "智己LS6",
+   "generation": "first generation (2023)",
+   "years": "2023–present",
+   "facelifts": [
+    "2024 facelift (26 September 2024)",
+    "2025 major facelift (adds EREV)",
+    "2026 update (launched 10 September 2026)"
+   ],
+   "bodies": [
+    "coupe SUV"
+   ],
+   "trims": [
+    "Max Standard Range",
+    "Premium (MG IM6, Australia/NZ)",
+    "Platinum",
+    "Performance",
+    "Luxury RWD (Singapore)",
+    "Sport RWD",
+    "Performance AWD",
+    "Premium RWD (Thailand)",
+    "Premium Long Range"
+   ],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "2023: 71 kWh NMC CATL, 400 V, 450 Nm, 560 km CLTC; motor output 231 kW",
+     "ps": 314,
+     "kw": 231,
+     "gearbox": "1-speed direct-drive",
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "2023: 90 kWh NMC CATL, 400 V, 450 Nm, 680 km CLTC; motor output 250 kW",
+     "ps": 340,
+     "kw": 250,
+     "gearbox": "1-speed direct-drive",
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "2023: 100 kWh NMC CATL, 800 V, 500 Nm, 760 km CLTC; motor output 379 kW",
+     "ps": 515,
+     "kw": 379,
+     "gearbox": "1-speed direct-drive",
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "2023–2024: 100 kWh NMC, 800 / 900 V, front 200 kW + rear 379 kW, 800 Nm, 702 / 750 km CLTC; system output 579 kW (text says 776 hp)",
+     "ps": 787,
+     "kw": 579,
+     "gearbox": "1-speed direct-drive",
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "2024 facelift: 75 kWh LFP CALB, 400 V, 450 Nm, 625 km CLTC (text 605 km); motor output 216 kW",
+     "ps": 294,
+     "kw": 216,
+     "gearbox": "1-speed direct-drive",
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "2024 facelift: 83 kWh NMC CATL, 800 V, 500 Nm, 701 km CLTC (text 660 km); motor output 248 kW",
+     "ps": 337,
+     "kw": 248,
+     "gearbox": "1-speed direct-drive",
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "2024 facelift: 100 kWh NMC CATL, 800 V, 500 Nm, 802 km CLTC; motor output 300 kW",
+     "ps": 408,
+     "kw": 300,
+     "gearbox": "1-speed direct-drive",
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "EREV (2025): Zephyr 15FNE 1.5 L turbo I4 generator 114 kW (153 hp) + rear motor, 430 Nm, 52.1 kWh LFP Zenergy (370 km CLTC) or 65.9 kWh NMC CALB (450 km CLTC), up to 1,500 km total; motor output 230 kW (text; table 309 hp)",
+     "ps": 313,
+     "kw": 230,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "BEV (2025): 76.5 kWh LFP CALB or CATL, 430 Nm, 650 km CLTC; motor output 328 hp",
+     "ps": 328,
+     "kw": null,
+     "gearbox": "1-speed direct-drive",
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "BEV (2025): 93 kWh LFP CATL (782 km) or 103.3 kWh NMC CATL (802 km CLTC), 500 Nm; motor output 402 hp",
+     "ps": 402,
+     "kw": null,
+     "gearbox": "1-speed direct-drive",
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "BEV AWD (2025): 103.3 kWh NMC CATL, 800 Nm, 750 km CLTC, 3.48 s; system output 670 hp",
+     "ps": 670,
+     "kw": null,
+     "gearbox": "1-speed direct-drive",
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "MG IM6 (Australia from June 2025, New Zealand from August 2025): Premium 75 kWh, Platinum 100 kWh, Performance 100 kWh; outputs not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "1-speed direct-drive",
+     "drive": null,
+     "market": "AU"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "MG IM6 (United Kingdom, deliveries from September 2025); specs not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "1-speed direct-drive",
+     "drive": null,
+     "market": "EU"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "MG IM6 (Singapore, from September 2025): Luxury RWD 75 kWh, Sport RWD 100 kWh, Performance AWD 100 kWh; outputs not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "1-speed direct-drive",
+     "drive": "RWD or AWD",
+     "market": "SG"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "MG IM6 (Thailand, from March 2025, imported from China): Premium RWD 75 kWh (550 km), Performance AWD 100 kWh (634 km), Premium Long Range 100 kWh (750 km, from August 2025); outputs not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "1-speed direct-drive",
+     "drive": "RWD or AWD",
+     "market": "TH"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/IM_LS6",
+    "https://zh.wikipedia.org/wiki/智己LS6"
+   ],
+   "notes": "Model code S12L; presented August 2023, launched and delivered in China 12 October 2023 (zh), Shanghai. Exported as MG IM6 (Australia, New Zealand, UK, Singapore, Thailand; India planned October 2026). Doubt: the 2023 text says both configurations are dual-motor (501 hp and 776 hp), but the table lists single-motor 231 / 250 / 379 kW versions and a 579 kW AWD. kW values are from the tables.",
+   "miit_names": [
+    "智己LS6"
+   ]
+  },
+  {
+   "brand": "IM",
+   "model": "LS7",
+   "native_name": "智己LS7",
+   "generation": "first generation (2022)",
+   "years": "2022–present",
+   "facelifts": [
+    "2025 update (16 June 2025)"
+   ],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Single rear PMSM, 77 / 90 / 100 kWh NMC CATL; motor output 250 kW",
+     "ps": 340,
+     "kw": 250,
+     "gearbox": "single-speed gear reduction",
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Dual motor: front 175 kW + rear 250 kW, 725 Nm; system output 425 kW",
+     "ps": 578,
+     "kw": 425,
+     "gearbox": "single-speed gear reduction",
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "2025 update: single motor, 800 V, up to 700 km CLTC; motor output 300 kW",
+     "ps": 408,
+     "kw": 300,
+     "gearbox": "single-speed gear reduction",
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "2025 update: dual motor, 800 V, 3.9 s; system output 579 kW",
+     "ps": 787,
+     "kw": 579,
+     "gearbox": "single-speed gear reduction",
+     "drive": "AWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/IM_LS7",
+    "https://zh.wikipedia.org/wiki/智己LS7"
+   ],
+   "notes": "Model code S11L; concept Auto Shanghai 19 April 2021, launched in China 10 February 2023 (zh) with deliveries from March, Shanghai; 90 and 100 kWh first, 77 kWh from H2 2023 (zh); LS7 Max (two versions) from 7 June 2024 (zh). Sales table shows 241 sold in Mexico in 2025, but no Mexico specs, so no MX row. The infobox year 2022 is the start of production.",
+   "miit_names": [
+    "智己LS7"
+   ]
+  },
+  {
+   "brand": "IM",
+   "model": "LS8",
+   "native_name": "智己LS8",
+   "generation": "first generation (2026)",
+   "years": "2026–present",
+   "facelifts": [],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "EREV: 15FNE 1.5 L turbo I4 range extender, 52.1 kWh LFP Zenergy, 430 Nm, 279 km WLTP / 355 km CLTC EV, 7.3 s; output 309 hp (table Power)",
+     "ps": 309,
+     "kw": null,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "EREV: 15FNE range extender, 65.9 kWh NMC CATL, 670 Nm, 335 km WLTP / 430 km CLTC EV, 4.7 s; output 523 hp (table Power)",
+     "ps": 523,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV (on sale 5 November 2026): NEO Hurricane motor, 93.1 kWh LFP CATL (684 km CLTC) or 103.3 kWh NMC CATL (752 km), 500 Nm; motor output 402 hp",
+     "ps": 402,
+     "kw": null,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "MG IM8 (Australia): named in the infobox only; specs not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "AU"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/IM_LS8"
+   ],
+   "notes": "Model code S32L; MIIT filings 9 December 2025, sales from 16 April 2026, Shanghai. Doubt: infobox lists only rear-wheel-drive layouts, but the 523 hp EREV (4.7 s) drive is not stated. No zh article.",
+   "miit_names": [
+    "智己LS8"
+   ]
+  },
+  {
+   "brand": "IM",
+   "model": "LS9",
+   "native_name": "智己LS9",
+   "generation": "first generation (2025)",
+   "years": "2025–present",
+   "facelifts": [],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [
+    "LS9 Hyper (tri-motor)"
+   ],
+   "engines": [
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "EREV: 15FNE 1.5 L turbo I4 generator 153 hp + front 160 kW / rear 230 kW motors, CATL Freevoy battery, 402 km CLTC EV; system output 523 hp",
+     "ps": 523,
+     "kw": null,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "EREV LS9 Hyper (unveiled 28 January 2026): same generator and battery, front 215 hp + two rear 261 hp motors, 308 km CLTC EV; system output 737 hp",
+     "ps": 737,
+     "kw": null,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/IM_LS9"
+   ],
+   "notes": "Model code S31L, IM's first EREV-only model and flagship; first shown 23 September 2025, launched 12 November 2025, Shanghai. Doubt: battery 69.5 kWh (infobox) vs 65.9 kWh (text). No zh article.",
+   "miit_names": [
+    "智己LS9"
    ]
   }
  ]
