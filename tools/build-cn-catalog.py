@@ -440,7 +440,7 @@ def main():
             # 25.12: «6-speed manual / 6-speed automatic», «FWD or AWD» — several values for one version are not a
             # fact about that version; a second source matching one of them confirms nothing.
             for name, field in (("коробка", "gearbox"), ("привод", "drive")):
-                if MULTI.search(engine.get(field) or "") and status[name].startswith("подтверждено"):
+                if MULTI.search(re.sub(r"\([^)]*\)", "", engine.get(field) or "")) and status[name].startswith("подтверждено"):
                     status[name] = "одна база: Википедия (несколько значений)"
             for name, value in status.items():
                 if value:

@@ -1,5 +1,5 @@
 {
- "source": "Wikipedia (en, zh), collected 2026-12-08 (MediaWiki API; index.php?action=raw where rate-limited); 2026-12-24: 46 generations of Haval, Geely, LEVC, Baojun, Huajing, Wuling, Lynk & Co added (models of the manufacturer tables from VIN Check without a catalog row); 2026-12-24: 33 generations of BYD, Changan, Xpeng added (same reason); 2026-12-24: 17 generations of Aito, Arcfox, Fang Cheng Bao added (same reason); Aiways U5, U6 (24.12); 2026-12-25: 23 generations of Cadillac, Ora, Tank, Wey (same reason); 2026-12-25: 41 generations of Ford, Lincoln, Avatr, Deepal, Skyworth, GAC Trumpchi (same reason); 2026-12-25: 27 China-market generations of Chevrolet, Honda, Hyundai (same reason); 2026-12-25: 49 generations of GAC Aion, Hyptec, Luxeed, Maextro, SAIC, Stelato, BMW, Exeed, SWM, Volvo (same reason); 2026-12-25: 28 generations of China-market Hyundai, Chevrolet, Beijing, Voyah (same reason); 2026-12-25: 6 generations of IM Motors (same reason); 2026-12-25: 18 generations of Borgward, Geometry, China-market Toyota and Volkswagen (same reason); 2026-12-25: 15 generations of Changan Nevo and Lumin, Xpeng P7+, Zotye (same reason); 2026-12-25: Lotus Eletre and Emeya (same reason); 2026-12-25: 5 Denza generations (same reason); 2026-12-25: Cadillac ATS, Volvo EX90, Volvo XC60 first generation (same reason); 2026-12-25: Cadillac CT6 I, Geely Emgrand SS11, Galaxy L7, Li L8 II, Lincoln Nautilus U540 (same reason); 2026-12-25: 7 generations of Geely (Boyue REV, Emgrand SS21, Haoyue L, Icon, Preface L Plus, Xingyue L Plus) and Radar RD6 (same reason); 2026-12-25: 11 older BYD generations (F3, Qin, Qin Pro, Song, Song Max, Yuan, e1, e2, e3, e5) (same reason); 2026-12-25: 20 generations (Dayun, Ford Edge/Escape/Everest, Geely Binrui, Hyundai Creta/Elantra XD/Mingyu/Santa Fe DM/Tucson LM, Livan 7, Onvo, Rising, Yuanhang) (same reason; «RWD or AWD» drive left empty); 2026-12-25: 9 Dongfeng Aeolus generations (same reason); 2026-12-25: Aeolus AX7 II, EX1, Yixuan GS, Yixuan Max, BAW Ruisheng M8 and Wangpai M7, Ford Territory CX743 (same reason); 2026-12-25: 8 older Dongfeng Aeolus generations and Dongfeng A9 (same reason); 2026-12-25: Enovate ME5 and ME7, GAC Trumpchi Emkoo, GS4 Plus, GS4 Max, M-Hero 917, M817, X700 (same reason); 2026-12-25: 10 old Geely generations 2005-2015 (same reason); 2026-12-25: Denza N7 and X, Geely Emgrand L/S/III, Haoyue I, Jiaji, Yuanjing X3, Yuanjing X6 II (same reason); 2026-12-25: BYD G5, G6, S6, e6 (same reason); 2026-12-25: BYD F0, L3, M6 (2010), Changan Alsvin III, CS15, CS35, CS55, CS85, CS95, Raeton, Raeton CC (same reason; several gearboxes or drives for one version left empty); 2026-12-25: Kia Cerato LD, Forte BD (K3), K5 JF for Kia China tables (same reason); 2026-12-25: Changan Oshan Changxing, X70A, Changan Alsvin V5, BenBen II, CX70, Eado DT and Alsvin V7, Honor S, Linmax (same reason); 2026-12-25: Kia Forte TD and Furuidi, Rio QB and FB/UC (China/Russia), Wey Lanshan, Mocha (same reason); 2026-12-25: Kia Forte YD, K4 (China), K5 TF, KX3, KX7, Pegas, Rio JB, Soul AM, Sportage KM, SL, QL, NP (same reason); 2026-12-25: Kia Carnival KA4, K5 DL3, Seltos SP2, Sonet, Sportage NQ5, Stonic (KX1), Suzuki Liana A6 (same reason); 2026-12-25: BYD Seal 2022 (same reason); 2026-12-25: Changan Oshan A800, Alsvin V3, CX20, Geely Xingyue FY11 (same reason)",
+ "source": "Wikipedia (en, zh), collected 2026-12-08 (MediaWiki API; index.php?action=raw where rate-limited); 2026-12-24: 46 generations of Haval, Geely, LEVC, Baojun, Huajing, Wuling, Lynk & Co added (models of the manufacturer tables from VIN Check without a catalog row); 2026-12-24: 33 generations of BYD, Changan, Xpeng added (same reason); 2026-12-24: 17 generations of Aito, Arcfox, Fang Cheng Bao added (same reason); Aiways U5, U6 (24.12); 2026-12-25: 23 generations of Cadillac, Ora, Tank, Wey (same reason); 2026-12-25: 41 generations of Ford, Lincoln, Avatr, Deepal, Skyworth, GAC Trumpchi (same reason); 2026-12-25: 27 China-market generations of Chevrolet, Honda, Hyundai (same reason); 2026-12-25: 49 generations of GAC Aion, Hyptec, Luxeed, Maextro, SAIC, Stelato, BMW, Exeed, SWM, Volvo (same reason); 2026-12-25: 28 generations of China-market Hyundai, Chevrolet, Beijing, Voyah (same reason); 2026-12-25: 6 generations of IM Motors (same reason); 2026-12-25: 18 generations of Borgward, Geometry, China-market Toyota and Volkswagen (same reason); 2026-12-25: 15 generations of Changan Nevo and Lumin, Xpeng P7+, Zotye (same reason); 2026-12-25: Lotus Eletre and Emeya (same reason); 2026-12-25: 5 Denza generations (same reason); 2026-12-25: Cadillac ATS, Volvo EX90, Volvo XC60 first generation (same reason); 2026-12-25: Cadillac CT6 I, Geely Emgrand SS11, Galaxy L7, Li L8 II, Lincoln Nautilus U540 (same reason); 2026-12-25: 7 generations of Geely (Boyue REV, Emgrand SS21, Haoyue L, Icon, Preface L Plus, Xingyue L Plus) and Radar RD6 (same reason); 2026-12-25: 11 older BYD generations (F3, Qin, Qin Pro, Song, Song Max, Yuan, e1, e2, e3, e5) (same reason); 2026-12-25: 20 generations (Dayun, Ford Edge/Escape/Everest, Geely Binrui, Hyundai Creta/Elantra XD/Mingyu/Santa Fe DM/Tucson LM, Livan 7, Onvo, Rising, Yuanhang) (same reason; «RWD or AWD» drive left empty); 2026-12-25: 9 Dongfeng Aeolus generations (same reason); 2026-12-25: Aeolus AX7 II, EX1, Yixuan GS, Yixuan Max, BAW Ruisheng M8 and Wangpai M7, Ford Territory CX743 (same reason); 2026-12-25: 8 older Dongfeng Aeolus generations and Dongfeng A9 (same reason); 2026-12-25: Enovate ME5 and ME7, GAC Trumpchi Emkoo, GS4 Plus, GS4 Max, M-Hero 917, M817, X700 (same reason); 2026-12-25: 10 old Geely generations 2005-2015 (same reason); 2026-12-25: Denza N7 and X, Geely Emgrand L/S/III, Haoyue I, Jiaji, Yuanjing X3, Yuanjing X6 II (same reason); 2026-12-25: BYD G5, G6, S6, e6 (same reason); 2026-12-25: BYD F0, L3, M6 (2010), Changan Alsvin III, CS15, CS35, CS55, CS85, CS95, Raeton, Raeton CC (same reason; several gearboxes or drives for one version left empty); 2026-12-25: Kia Cerato LD, Forte BD (K3), K5 JF for Kia China tables (same reason); 2026-12-25: Changan Oshan Changxing, X70A, Changan Alsvin V5, BenBen II, CX70, Eado DT and Alsvin V7, Honor S, Linmax (same reason); 2026-12-25: Kia Forte TD and Furuidi, Rio QB and FB/UC (China/Russia), Wey Lanshan, Mocha (same reason); 2026-12-25: Kia Forte YD, K4 (China), K5 TF, KX3, KX7, Pegas, Rio JB, Soul AM, Sportage KM, SL, QL, NP (same reason); 2026-12-25: Kia Carnival KA4, K5 DL3, Seltos SP2, Sonet, Sportage NQ5, Stonic (KX1), Suzuki Liana A6 (same reason); 2026-12-25: BYD Seal 2022 (same reason); 2026-12-25: Changan Oshan A800, Alsvin V3, CX20, Geely Xingyue FY11 (same reason); 2026-12-25: 15 Haval generations — Chitu, F5, F7, H1, H2, H2s, H4, H5, H6 II, H6 Coupe II, H9, Jolion, M6 I and II, Xiaolong (same reason)",
  "rows": [
   {
    "brand": "BYD",
@@ -40088,6 +40088,857 @@
     "https://zh.wikipedia.org/wiki/吉利汽車"
    ],
    "notes": "Article \"Geely Xingyue S\" (Geely Tugella redirects there; \"Geely Xingyue\" is a disambiguation page that also points to the Xingyue L). Market: no engine is tied to a market in the article (the Overview and Model variations use the Xingyue name, the 300T/350T/400T text is cited to Geely Global), so market global, no CN rows; Tugella (overseas), Belarus assembly and Knewstar 001 (Russia) have no own engine data. Drive: infobox gives front-wheel drive and four-wheel drive, not tied to engines, so null. Gearboxes: infobox ties the 8-speed Aisin automatic to 350T and the 7-speed DCT to 300T and 400T; 300T text says 7-speed wet dual clutch. Power: kW from text and infobox, ps = round(kW*1.36). 1.5 L doubt: Overview gives the petrol 1.5 L as 130 kW / 255 Nm, the infobox lists only a 1.5 L MHEV at 140 kW, so these may be the same engine with different figures; the 300T row ties the Overview 130 kW to the 300T because the Overview names only one petrol 1.5 L (doubt). Mild hybrid voltage not stated, so \"48 V\" not written. 400T: 190 kW (258 PS) in infobox vs 254 hp in text; system output likely but not stated. 350T: 175 kW (238 PS) vs 235 hp in text. cc not stated. China sales 23,944 (2019) and 25,339 (2020). native_name 吉利星越S from the en lead (zh template); this is the post-2021 name, the Chinese form of the 2019–2021 name \"Xingyue\" is not stated separately; zh has no article, the zh Geely list has 星越S under discontinued.",
+   "miit_names": []
+  },
+  {
+   "brand": "Haval",
+   "model": "Chitu",
+   "native_name": "哈弗赤兔",
+   "generation": "first generation (2021)",
+   "years": "Production 2021–2025 (China), 2024–present (export as Haval Jolion Pro; IKCO Cheval 2 in Iran); presented February 2021 as successor of the F5, sales started at Auto Shanghai April 2021",
+   "facelifts": [],
+   "bodies": [
+    "5-door SUV"
+   ],
+   "trims": [
+    "Premium, Super Luxury, Ultra Luxury, S Ultra Luxury (South Africa, Jolion Pro, from June 2024)",
+    "Premium, Lux, Ultra (United Kingdom, Jolion Pro HEV, from December 2024)",
+    "Jolion HEV (Australia, from June 2024), Jolion Ultra petrol (Australia, 2025 model year)"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1499,
+     "name": "GW4B15C 1.5 L turbo I4 PDI (direct injection), 2021 model year; 135 kW, 275 Nm engine output",
+     "ps": 184,
+     "kw": 135,
+     "gearbox": null,
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "GW4B15L 1.5 L turbo I4 PDI, 2023 model year on, higher trims; 135 kW, 275 Nm engine output",
+     "ps": 184,
+     "kw": 135,
+     "gearbox": null,
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1497,
+     "name": "GW4G15K 1.5 L turbo I4 (lower output), 2022 model year; 110 kW, 220 Nm engine output",
+     "ps": 150,
+     "kw": 110,
+     "gearbox": null,
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "GW4G15M 1.5 L turbo I4, 2023 model year on, lower trims; 110 kW, 218 Nm engine output",
+     "ps": 150,
+     "kw": 110,
+     "gearbox": null,
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "hybrid",
+     "cc": 1497,
+     "name": "GW4G15H 1.5 L NA I4 (74 kW, 132 Nm) + BorgWarner DHT115 motor (115 kW, 250 Nm), 1.8 kWh li-ion, power-split hybrid, 2022 model year on; system output 140 kW (190 PS), 370 Nm",
+     "ps": 190,
+     "kw": 140,
+     "gearbox": "2-speed DHT",
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.5 L turbo petrol (Jolion Pro, South Africa, from June 2024); code and output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "ZA"
+    },
+    {
+     "fuel": "hybrid",
+     "cc": null,
+     "name": "1.5 L HEV petrol hybrid (Jolion Pro, South Africa, from June 2024); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "ZA"
+    },
+    {
+     "fuel": "hybrid",
+     "cc": null,
+     "name": "1.5 L HEV petrol hybrid (Jolion Pro, United Kingdom, from December 2024, only powertrain); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "GB"
+    },
+    {
+     "fuel": "hybrid",
+     "cc": null,
+     "name": "HEV based on the Chitu, marketed as Jolion HEV (Australia, from June 2024); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "AU"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "Petrol Jolion Pro marketed as Jolion Ultra (Australia, 2025 model year); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "AU"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Haval_Chitu",
+    "https://en.wikipedia.org/wiki/Haval_Jolion"
+   ],
+   "notes": "China article has production 2021–2025 (China) and sales in China; no other market named for the Chitu itself, so the main rows are CN (model years 2021/2022/2023 are those in the Powertrain section). Gearbox: text says GW4B15C and GW4G15K are paired with a 7-speed DCT; infobox lists 7-speed DCT and 2-speed DHT marked (hybrid), so the DCT is taken for GW4B15L and GW4G15M too (only non-hybrid gearbox). cc: 1.499 cc (GW4B15C) and 1.497 cc (GW4G15K, GW4G15H) as written in the text, read as 1499 and 1497 cc; not stated for B15L and G15M. Power table: GW4B15L shares the 135 kW cell with B15C and GW4G15M the 110 kW cell with G15K (rowspan). Hybrid: text gives combined 190 PS, table combined 140 kW, 370 Nm (Jolion article gives 375 Nm for the Jolion Hybrid). Drive not stated (no layout in infobox; category does not count). Jolion Pro export rows come from the Haval Jolion article (Jolion Pro is the export version of the Chitu); no outputs there. No zh article. 25.12: 7-speed DCT was given to the petrol engines only by elimination (DHT is the hybrid gearbox), left empty.",
+   "miit_names": []
+  },
+  {
+   "brand": "Haval",
+   "model": "F5",
+   "native_name": null,
+   "generation": "first generation (2018)",
+   "years": "Production 2018–2020; previewed by Haval Concept R at the 2015 Shanghai Auto Show",
+   "facelifts": [],
+   "bodies": [
+    "5-door station wagon (crossover SUV)"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "GW4B15A 1.5 L turbo I4 (infobox GW4B15); 169 hp at 5000–5600 rpm, 285 Nm at 1400–3000 rpm engine output",
+     "ps": 169,
+     "kw": null,
+     "gearbox": "7-speed DCT (wet)",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "GW4C20NT 2.0 L turbo I4; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "7-speed DCT",
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Haval_F5"
+   ],
+   "notes": "China only: assembly Tianjin, prices 100,000–130,000 yuan; no other market named, so CN. Infobox has a single transmission (7-speed DCT) and layout FF, so both engines get 7-speed DCT and FWD. 169 hp given in hp (template flips display to kW), put in ps, kw null. The article also has a \"Second generation\" section that is only a November 2020 patent (possible name Haval Kuanghuan, GW4G15K 1.5 turbo 150 hp); not a produced generation, not used. zh article 哈弗F5 does not exist (zh brand article only links it), native_name null.",
+   "miit_names": []
+  },
+  {
+   "brand": "Haval",
+   "model": "F7",
+   "native_name": null,
+   "generation": "first generation (2018)",
+   "years": "Production 2018–2021 (China), 2018–2024 (Russia, Tula); debuted 29 August 2018 at the Moscow show, China sales from November 2018; F7x coupe shown at the 2019 Shanghai Auto Show",
+   "facelifts": [
+    "2022 facelift of F7 and F7x for export markets (new grilles in the style of the Haval Shenshou)"
+   ],
+   "bodies": [
+    "5-door SUV",
+    "5-door coupe SUV (F7x)"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "GW4B15 1.5 L turbo I4; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "7-speed DCT",
+     "drive": "FWD",
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "GW4C20NT 2.0 L turbo I4; 147 kW, 345 Nm engine output",
+     "ps": 200,
+     "kw": 147,
+     "gearbox": "7-speed DCT (wet clutches, GWM)",
+     "drive": "FWD",
+     "market": "global"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Haval_F7"
+   ],
+   "notes": "Introduced in China and Russia; engines are not tied to either market, so market global. Generation infobox: single transmission 7-speed DCT and layout FF; text: power sent to the front wheels through the 7-speed DCT, so FWD and DCT for both engines. Doubt: the model-level infobox (covering both generations) says front-wheel drive or all-wheel drive. 147 kW tied to the 2.0 L in text; the 2.0 code GW4C20NT is from the infobox. No zh article.",
+   "miit_names": []
+  },
+  {
+   "brand": "Haval",
+   "model": "H1",
+   "native_name": null,
+   "generation": "first generation (2014)",
+   "years": "Production 2014–2021 (Wikipedia: second generation Haval H1, debuted at the 2014 Chengdu Auto Show, prices 68,900–82,900 yuan)",
+   "facelifts": [],
+   "bodies": [
+    "5-door SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "GW4G15 1.5 L I4 petrol (only engine); 106 hp, 138 Nm engine output",
+     "ps": 106,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Haval_H1"
+   ],
+   "notes": "Mapping doubt: Wikipedia calls this car the second generation H1 (2014–2021, rebadged Great Wall Voleex C20R); its \"first generation\" (2012–2014) was the Great Wall Haval M4 / Great Wall M4 (rebadged Florid, 1.5 GW4G15, 6MT or 6AT, also Malaysia as Great Wall M4 / Haval M4 / Haval H1 from 2017). The catalog generation \"first generation (2014)\" is taken as the 2014 car, because Haval H1 as a name started in 2014. Gearbox: text says the only engine is mated to a five-speed manual, but the infobox lists 5-speed manual and 6-speed automatic, so null. Drive FWD from the model infobox layout (single value). 106 hp given in hp, kw null. Market CN: section names only the Chinese market. No zh article.",
+   "miit_names": []
+  },
+  {
+   "brand": "Haval",
+   "model": "H2s",
+   "native_name": null,
+   "generation": "first generation (2016)",
+   "years": "Production 2016–2019",
+   "facelifts": [
+    "2018 facelift: Red Label model carried over with the black Haval logo and new grille, Blue Label dropped; discontinued a year later"
+   ],
+   "bodies": [
+    "5-door crossover (CUV)"
+   ],
+   "trims": [
+    "Red Label, Blue Label (different front and rear styling, until 2018)"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.5 L turbo I4 (infobox code 4G15, same engine as the H2); 110 kW, 210 Nm engine output",
+     "ps": 150,
+     "kw": 110,
+     "gearbox": null,
+     "drive": null,
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Haval_H2s"
+   ],
+   "notes": "No market other than China named (Red/Blue Label strategy, China), so CN. Gearbox: text says seven-speed DCT supplied by Getrag, but the infobox lists 6-speed manual and 7-speed DCT, so null. Drive not stated (infobox layout empty). Infobox engine link is Mitsubishi Orion 4G15 while the H2 article gives GW4G15B; code kept as written, doubt. No zh article.",
+   "miit_names": []
+  },
+  {
+   "brand": "Haval",
+   "model": "H2",
+   "native_name": null,
+   "generation": "first generation (2014)",
+   "years": "Production 2014–2021 (Red Label), 2016–2021 (Blue Label); Red Label debuted at the 2014 Beijing Auto Show, Blue Label at the 2016 Chengdu Auto Show; sold in Russia from 2015, Italy from June 2019; replaced by the Jolion in 2021",
+   "facelifts": [],
+   "bodies": [
+    "5-door SUV"
+   ],
+   "trims": [
+    "Red Label, Blue Label (China)",
+    "Standard, Comfort, Premium (Malaysia, from May 2016)"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "GW4G15B 1.5 L turbo I4; 110 kW, 210 Nm engine output",
+     "ps": 150,
+     "kw": 110,
+     "gearbox": null,
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.5 L turbo derived from Mitsubishi (Australia, 2014–2021, front-wheel drive only); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "AU"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.6 Turbo petrol, Euro 6D-Temp (Italy, Red Label, from June 2019); 146 HP",
+     "ps": 146,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "IT"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Haval_H2"
+   ],
+   "notes": "Main engine not tied to a market (China, Malaysia, Iran, Italy, Russia, Australia named), so global. Gearbox: text says six-speed automatic, infobox lists 6-speed manual, 6-speed automatic and 7-speed DCT; Malaysia: Standard 6-speed manual only, Comfort and Premium 6-speed automatic only; so null everywhere. Drive: infobox FWD and 4WD, not tied, null; Australia FWD only (text). Italy: article says 1.6 Turbo 146 HP petrol or LPG (LPG left out); 1.6 differs from the 1.5 elsewhere, doubt; HP put in ps, kw null. No zh article.",
+   "miit_names": []
+  },
+  {
+   "brand": "Haval",
+   "model": "H4",
+   "native_name": null,
+   "generation": "first generation (2017)",
+   "years": "Production 2017–2020; debuted at the 2017 Guangzhou Auto Show",
+   "facelifts": [],
+   "bodies": [
+    "5-door SUV"
+   ],
+   "trims": [
+    "Blue Label, Red Label (different length)"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "GW4B13 1.3 L turbo I4; 102 kW, 225 Nm engine output",
+     "ps": 139,
+     "kw": 102,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "GW4B15 1.5 L turbo I4; 124 kW, 285 Nm engine output",
+     "ps": 169,
+     "kw": 124,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Haval_H4"
+   ],
+   "notes": "China only (assembly Tianjin, Guangzhou debut, no other market named), so CN. Gearbox: infobox lists 6-speed manual and 7-speed DCT, not tied to engines, null. Drive FWD from the infobox layout (single value). Text calls the 1.3 L just \"1.3-liter\"; turbo from the infobox. No zh article.",
+   "miit_names": []
+  },
+  {
+   "brand": "Haval",
+   "model": "H6 Coupe",
+   "native_name": null,
+   "generation": "Second generation (2017–2021)",
+   "years": "Production 2017–2021 (Tianjin); restyled Red Label H6 Coupe introduced in 2018 alongside the original coupe (which became the Blue Label)",
+   "facelifts": [
+    "February 2019 facelift: black label badge, Blue Label model ended, Red Label car became the second generation"
+   ],
+   "bodies": [
+    "5-door SUV"
+   ],
+   "trims": [
+    "Red Label (2018), black label from February 2019"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.5 L turbo I4 (infobox code 4G15); 169 PS, 285 Nm engine output (updated model, from February 2019)",
+     "ps": 169,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Haval_H6_Coupe"
+   ],
+   "notes": "Single engine in the generation infobox. Market CN: assembly Tianjin, no other market named. Gearbox: infobox lists 6-speed manual, 6-speed automatic and 7-speed DCT, not tied, null. Drive FWD from the generation infobox layout (single value). 169 PS given in PS (display flipped to kW), kw null; the text ties it to the updated (2019) model, output before 2019 not stated. Infobox engine link is Mitsubishi Orion 4G15, doubt. No zh article.",
+   "miit_names": []
+  },
+  {
+   "brand": "Haval",
+   "model": "H6",
+   "native_name": "哈弗H6",
+   "generation": "Second generation (2017)",
+   "years": "Production 2017–present (infobox, Tianjin); first generation low-end versions continued below it",
+   "facelifts": [
+    "2020: dual-label strategy dropped, Black label logo, styling of the former Red Label continued"
+   ],
+   "bodies": [
+    "5-door SUV"
+   ],
+   "trims": [
+    "Red Label, Blue Label (different front and rear, until 2020)",
+    "China-Chic Edition (国潮版, March 2021, redesigned front and rear)"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "GW4B13 1.3 L turbo I4; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "GW4B15 1.5 L turbo I4; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "GW4G15B 1.5 L I4 petrol (infobox does not say turbo); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "GW4C20 2.0 L I4 petrol; text: 2.0-litre turbo, same engine as the WEY 02, 197 hp engine output",
+     "ps": 197,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "diesel",
+     "cc": null,
+     "name": "GW4D20 2.0 L I4 diesel; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Haval_H6",
+    "https://zh.wikipedia.org/wiki/哈弗H6"
+   ],
+   "notes": "Section names only China (assembly Tianjin), so CN. 197 hp is tied in text to \"a 2.0-litre turbo engine\"; the infobox has exactly one 2.0 petrol (GW4C20), so it is put there; hp in ps, kw null. Gearbox: infobox lists 6-speed manual, 6-speed automatic and 7-speed DCT, not tied, null. Drive: generation infobox layout empty; model-level says FWD or AWD, null. native_name 哈弗H6 is the zh article title; the zh article itself describes only the first generation. H6 Coupe (Red Label, second generation) is a separate row.",
+   "miit_names": []
+  },
+  {
+   "brand": "Haval",
+   "model": "H9",
+   "native_name": null,
+   "generation": "First generation (2014)",
+   "years": "Production 2014–2024, model years 2015–2024; debuted at the 2014 Beijing Auto Show, production from November 2014 (Baoding; Russia: Uzlovaya, Tula plant)",
+   "facelifts": [
+    "2019 facelift: new front end, spare tyre moved from the rear door to under the car",
+    "Australia: 2018 model year upgrade in Q4 2017 (new grille, fog lights, wheels, digital instrument panel, 180 kW, ZF 8-speed)"
+   ],
+   "bodies": [
+    "SUV, body-on-frame, 5-seat and 7-seat configurations"
+   ],
+   "trims": [
+    "LUX (Australia, top trim)"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "GW4C20A 2.0 L turbo I4 (2014–2018), initial version; 214 hp at 5500 rpm, 260 lb-ft engine output",
+     "ps": 214,
+     "kw": null,
+     "gearbox": "6-speed automatic",
+     "drive": "4WD",
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "2.0 L turbo I4 reworked in 2017 (infobox years point to GW4C20A); 241 hp at 5500 rpm, 258 lb-ft engine output",
+     "ps": 241,
+     "kw": null,
+     "gearbox": null,
+     "drive": "4WD",
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "GW4C20B 2.0 L turbo I4 (2019 on); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "4WD",
+     "market": "global"
+    },
+    {
+     "fuel": "diesel",
+     "cc": null,
+     "name": "GW4D20T 2.0 L twin-turbo I4 diesel (2016–2018); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "4WD",
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "2.0 L turbo petrol, Australia before the 2018 model year; 160 kW, 324 Nm engine output",
+     "ps": 218,
+     "kw": 160,
+     "gearbox": "6-speed automatic",
+     "drive": "4WD",
+     "market": "AU"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "2.0 L turbo petrol, Australia 2018 model year on; 180 kW, 350 Nm engine output",
+     "ps": 245,
+     "kw": 180,
+     "gearbox": "8-speed ZF automatic",
+     "drive": "4WD",
+     "market": "AU"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Haval_H9"
+   ],
+   "notes": "Drive: model infobox layout front-engine four-wheel drive, generation infobox all-wheel drive and four-wheel drive (2019 on), lead calls it a four-wheel drive vehicle, so 4WD for all. Gearbox: text ties the initial engine to the 6-speed automatic; for the 2017 rework it says a ZF 8-speed was \"also added\", not clear if it replaced the 6-speed, so null; GW4C20B and diesel not tied in text (infobox gives 6AT 2014–2015 and ZF 8HP 2016 on by years only), null. Australia: text ties 160 to 180 kW and 6-speed to ZF 8-speed to the 2018 model year change. hp values in ps, kw null. Markets: China and Russia assembly, not tied to engines, so global. No zh article.",
+   "miit_names": []
+  },
+  {
+   "brand": "Haval",
+   "model": "Jolion",
+   "native_name": "哈弗初恋",
+   "generation": "first generation (2021)",
+   "years": "Shown at the 2020 Beijing Auto Show (October); production 2021 (China, sales ended in 2021), 2021–present (export; Russia from April 2021, South Africa April 2021, Australia July 2021, Thailand November 2021)",
+   "facelifts": [
+    "2024 facelift (engine 105 kW, 210 Nm)"
+   ],
+   "bodies": [
+    "5-door SUV"
+   ],
+   "trims": [
+    "Premium, Lux, Ultra, S (from November 2022), Vanta replaces Ultra (October 2025) (Australia)",
+    "City, Premium, Luxury, Super Luxury, S (South Africa); City, City Plus from June 2024; Pro LTD (February 2026)",
+    "Tech, Pro, Ultra; Sport from July 2023 (Thailand, HEV only)",
+    "Plus, Max, Supreme (Philippines)",
+    "Premium, Luxury (Mexico)",
+    "Pro, Ultra (Vietnam, HEV only)",
+    "sole variant, Ultra from February 2025 (Indonesia, HEV only)"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "GW4B15A 1.5 L turbo I4, before the 2024 facelift; 110 kW, 220 Nm engine output",
+     "ps": 150,
+     "kw": 110,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.5 L turbo I4, 2024 facelift; 105 kW, 210 Nm engine output",
+     "ps": 143,
+     "kw": 105,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "global"
+    },
+    {
+     "fuel": "hybrid",
+     "cc": null,
+     "name": "GW4G15H 1.5 L NA I4 + BorgWarner DHT115 motor (115 kW), 1.6 kWh li-ion, power-split hybrid (Jolion Hybrid, debuted Thailand November 2021); system output 140 kW, 375 Nm",
+     "ps": 190,
+     "kw": 140,
+     "gearbox": "DHT (multi-mode)",
+     "drive": "FWD",
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.5 L turbo petrol (Pakistan, from 2021, local assembly from May 2023); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "7-speed DCT",
+     "drive": "FWD",
+     "market": "PK"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Haval_Jolion"
+   ],
+   "notes": "Sold in China only in 2021, then export only; engines are not tied to a market, so global (the 2024 facelift is after the end of China sales). Petrol gearbox: text says 7-speed DCT, infobox and South Africa give 6-speed manual or 7-speed DCT, so null; Pakistan text ties the 7-speed DCT. Drive FWD from text and infobox (single value). Hybrid: combined 140 kW in the infobox and text; its gearbox DHT is the only one marked HEV. Jolion Pro (export Chitu) rows are under the Chitu. No zh article.",
+   "miit_names": []
+  },
+  {
+   "brand": "Haval",
+   "model": "M6",
+   "native_name": null,
+   "generation": "First generation (2017, M6)",
+   "years": "Production and model years 2017–2021; prices 89,800–112,800 yuan",
+   "facelifts": [
+    "June 2019 facelift (2019 model year): redesigned front end, black Haval logo, National V and VI emissions, 7-speed wet DCT added"
+   ],
+   "bodies": [
+    "5-door SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.5 L turbo I4 (infobox code 4G15, same engine as the first generation H6); 150 hp, 210 Nm engine output",
+     "ps": 150,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Haval_M6"
+   ],
+   "notes": "China only for this generation (yuan prices; export is 2022 on, second generation), so CN. Gearbox: infobox lists 6-speed manual, 6-speed automatic and 7-speed DCT (added 2019), null. Drive: generation infobox has no layout, model-level FWD and 4WD, null. 150 hp given in hp, kw null. No zh article.",
+   "miit_names": []
+  },
+  {
+   "brand": "Haval",
+   "model": "M6",
+   "native_name": null,
+   "generation": "Second generation (2021, M6 Plus)",
+   "years": "Production 2020–2025 (China), 2022–present (export); model years 2021–present; sold as M6 Plus in China from January 2021; Russia and Kazakhstan from 2023",
+   "facelifts": [],
+   "bodies": [
+    "5-door SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "GW4G15F 1.5 L turbo I4 (M6 Plus); 150 hp, 210 Nm engine output",
+     "ps": 150,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.5 L turbo I4 (Russia, 2023); 143 hp",
+     "ps": 143,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "RU"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.5 L turbo I4 (Kazakhstan, 2023); 143 hp",
+     "ps": 143,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "KZ"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Haval_M6"
+   ],
+   "notes": "China row: text ties the GW4G15F to the M6 Plus sold in China, so CN. Gearbox: 6-speed manual and 6-speed DCT listed for the one engine, null. Drive: generation infobox has no layout, model-level FWD and 4WD, null. hp values in ps, kw null. Russia and Kazakhstan text gives one figure for both, code not stated. No zh article.",
+   "miit_names": []
+  },
+  {
+   "brand": "Haval",
+   "model": "Xiaolong",
+   "native_name": "哈弗枭龙",
+   "generation": "first generation (2023)",
+   "years": "Xiaolong (codename A07) launched March 2023, production 2023–2025 (China, Tianjin), 2026–present (export as Haval Jolion Max; South Africa from 17 November 2026). Xiaolong Max (哈弗枭龙MAX, codename B07) launched March 2023, production 2023–present (Tianjin)",
+   "facelifts": [
+    "Xiaolong Max facelift launched 11 March 2025"
+   ],
+   "bodies": [
+    "5-door SUV (Xiaolong, compact)",
+    "5-door SUV (Xiaolong Max, mid-size)"
+   ],
+   "trims": [
+    "Premium, Super Luxury, Ultra Luxury (South Africa, Jolion Max)"
+   ],
+   "engines": [
+    {
+     "fuel": "plug-in hybrid",
+     "cc": null,
+     "name": "Xiaolong: GW4G15H 1.5 L NA I4 (engine 74 kW, 132 Nm) + BorgWarner DHT115 motor (115 kW, 250 Nm), 9.41 or 19.27 kWh, WLTP electric range 44 or 86 km; system output 185 kW, 375 Nm",
+     "ps": 252,
+     "kw": 185,
+     "gearbox": "2-speed DHT",
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.5 L turbo petrol (Jolion Max, South Africa, standard on all trims); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "ZA"
+    },
+    {
+     "fuel": "hybrid",
+     "cc": null,
+     "name": "1.5 L turbo petrol HEV (Jolion Max, South Africa, Premium trim); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "ZA"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": null,
+     "name": "1.5 L turbo petrol PHEV (Jolion Max, South Africa, Super Luxury trim); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "ZA"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Haval_Xiaolong",
+    "https://en.wikipedia.org/wiki/Haval_Xiaolong_Max"
+   ],
+   "notes": "Row covers Xiaolong and Xiaolong Max as asked; another file (G7) already has a separate \"Xiaolong Max | first generation (2023)\" row with the same Max data, avoid double counting. China rows CN (production China, no other market for the China car). Drive: both infoboxes say FWD or 4WD, not tied; the 4WD version of the Max is called \"Haval Max PHEV Hi4\" in the infobox aka, but not tied to an engine, so null. Max gearbox: infobox lists 7-speed DCT and multi-mode DHT (hybrid); both Max powertrains are plug-in hybrids, so DHT. Doubt: the Max infobox gives 85 kW and 113 kW as DHT100 motor outputs, the text gives them as engine outputs; text followed. Max system output not stated (infobox placeholder NNNN). Xiaolong battery: infobox 9.4, text 9.41 kWh. South Africa Jolion Max engines differ from the China Xiaolong (turbo, not NA); outputs not stated. Not included: Haval H6L (2.0 turbo ICE, 175 kW, 9-speed DCT, November 2025), renamed from the Xiaolong Max but a different model. No zh article. 25.12: 2 Xiaolong Max engines removed, the Max is its own catalog model.",
+   "miit_names": []
+  },
+  {
+   "brand": "Haval",
+   "model": "H5",
+   "native_name": null,
+   "generation": "first generation (2010)",
+   "years": "Model years 2010–2020, sold from June 2010 (Baoding; Russia: Uzlovaya)",
+   "facelifts": [
+    "Facelifted H5 sold in Australia from 2011; GKC Edition (China) facelifted July 2011 as the Zhizun"
+   ],
+   "bodies": [
+    "5-door station wagon (body-on-frame SUV)"
+   ],
+   "trims": [
+    "Standard, Luxury, Premium",
+    "GKC Edition / Zhizun (China only)",
+    "X240 (2.4 petrol), X200 (2.0 diesel) (Australia)"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "Mitsubishi 4G63 2.0 L turbo I4 petrol; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "Mitsubishi 4G69S4N 2.4 L I4 petrol; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "diesel",
+     "cc": null,
+     "name": "GW4D20 2.0 L I4 diesel, added October 2010; 110 kW engine output",
+     "ps": 150,
+     "kw": 110,
+     "gearbox": null,
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "diesel",
+     "cc": null,
+     "name": "GW2.5TCI 2.5 L I4 diesel; 80 kW engine output",
+     "ps": 109,
+     "kw": 80,
+     "gearbox": null,
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "2.4 L petrol (Australia, X240, manual only from 2011)",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "AU"
+    },
+    {
+     "fuel": "diesel",
+     "cc": null,
+     "name": "2.0 L diesel (Australia, X200, automatic or manual)",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "AU"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Haval_H5"
+   ],
+   "notes": "Engines not tied to a market, so global; Australia rows from the Australian text. Gearbox: infobox lists 6-speed manual, 5-speed manual and 5-speed automatic; text says five- or six-speed manual \"depending on model\", not tied; Australian X240 is manual only but the number of speeds is not stated; all null. Drive: rear-wheel drive with selectable four-wheel drive (lead and infobox, two layouts), not tied, null; X200 automatic (2013) has no low range in 4WD. Second generation (2023) is in another file. No zh article (zh brand pages only list H5).",
    "miit_names": []
   }
  ]
