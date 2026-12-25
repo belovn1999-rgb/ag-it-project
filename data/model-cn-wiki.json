@@ -1,5 +1,5 @@
 {
- "source": "Wikipedia (en, zh), collected 2026-12-08 (MediaWiki API; index.php?action=raw where rate-limited); 2026-12-24: 46 generations of Haval, Geely, LEVC, Baojun, Huajing, Wuling, Lynk & Co added (models of the manufacturer tables from VIN Check without a catalog row); 2026-12-24: 33 generations of BYD, Changan, Xpeng added (same reason); 2026-12-24: 17 generations of Aito, Arcfox, Fang Cheng Bao added (same reason); Aiways U5, U6 (24.12); 2026-12-25: 23 generations of Cadillac, Ora, Tank, Wey (same reason); 2026-12-25: 41 generations of Ford, Lincoln, Avatr, Deepal, Skyworth, GAC Trumpchi (same reason); 2026-12-25: 27 China-market generations of Chevrolet, Honda, Hyundai (same reason); 2026-12-25: 49 generations of GAC Aion, Hyptec, Luxeed, Maextro, SAIC, Stelato, BMW, Exeed, SWM, Volvo (same reason); 2026-12-25: 28 generations of China-market Hyundai, Chevrolet, Beijing, Voyah (same reason); 2026-12-25: 6 generations of IM Motors (same reason); 2026-12-25: 18 generations of Borgward, Geometry, China-market Toyota and Volkswagen (same reason); 2026-12-25: 15 generations of Changan Nevo and Lumin, Xpeng P7+, Zotye (same reason); 2026-12-25: Lotus Eletre and Emeya (same reason); 2026-12-25: 5 Denza generations (same reason); 2026-12-25: Cadillac ATS, Volvo EX90, Volvo XC60 first generation (same reason); 2026-12-25: Cadillac CT6 I, Geely Emgrand SS11, Galaxy L7, Li L8 II, Lincoln Nautilus U540 (same reason); 2026-12-25: 7 generations of Geely (Boyue REV, Emgrand SS21, Haoyue L, Icon, Preface L Plus, Xingyue L Plus) and Radar RD6 (same reason); 2026-12-25: 11 older BYD generations (F3, Qin, Qin Pro, Song, Song Max, Yuan, e1, e2, e3, e5) (same reason)",
+ "source": "Wikipedia (en, zh), collected 2026-12-08 (MediaWiki API; index.php?action=raw where rate-limited); 2026-12-24: 46 generations of Haval, Geely, LEVC, Baojun, Huajing, Wuling, Lynk & Co added (models of the manufacturer tables from VIN Check without a catalog row); 2026-12-24: 33 generations of BYD, Changan, Xpeng added (same reason); 2026-12-24: 17 generations of Aito, Arcfox, Fang Cheng Bao added (same reason); Aiways U5, U6 (24.12); 2026-12-25: 23 generations of Cadillac, Ora, Tank, Wey (same reason); 2026-12-25: 41 generations of Ford, Lincoln, Avatr, Deepal, Skyworth, GAC Trumpchi (same reason); 2026-12-25: 27 China-market generations of Chevrolet, Honda, Hyundai (same reason); 2026-12-25: 49 generations of GAC Aion, Hyptec, Luxeed, Maextro, SAIC, Stelato, BMW, Exeed, SWM, Volvo (same reason); 2026-12-25: 28 generations of China-market Hyundai, Chevrolet, Beijing, Voyah (same reason); 2026-12-25: 6 generations of IM Motors (same reason); 2026-12-25: 18 generations of Borgward, Geometry, China-market Toyota and Volkswagen (same reason); 2026-12-25: 15 generations of Changan Nevo and Lumin, Xpeng P7+, Zotye (same reason); 2026-12-25: Lotus Eletre and Emeya (same reason); 2026-12-25: 5 Denza generations (same reason); 2026-12-25: Cadillac ATS, Volvo EX90, Volvo XC60 first generation (same reason); 2026-12-25: Cadillac CT6 I, Geely Emgrand SS11, Galaxy L7, Li L8 II, Lincoln Nautilus U540 (same reason); 2026-12-25: 7 generations of Geely (Boyue REV, Emgrand SS21, Haoyue L, Icon, Preface L Plus, Xingyue L Plus) and Radar RD6 (same reason); 2026-12-25: 11 older BYD generations (F3, Qin, Qin Pro, Song, Song Max, Yuan, e1, e2, e3, e5) (same reason); 2026-12-25: 20 generations (Dayun, Ford Edge/Escape/Everest, Geely Binrui, Hyundai Creta/Elantra XD/Mingyu/Santa Fe DM/Tucson LM, Livan 7, Onvo, Rising, Yuanhang) (same reason; «RWD or AWD» drive left empty); 2026-12-25: 9 Dongfeng Aeolus generations (same reason); 2026-12-25: Aeolus AX7 II, EX1, Yixuan GS, Yixuan Max, BAW Ruisheng M8 and Wangpai M7, Ford Territory CX743 (same reason)",
  "rows": [
   {
    "brand": "BYD",
@@ -31009,6 +31009,2676 @@
    "notes": "Electric car based on the BYD Surui (second-generation F3; zh says based on the F3). Market CN: retail sales in China; en and zh also say it was exported to Latin America as a taxi (Santiago, Chile; Guayaquil, Ecuador), but no version data, so no export rows. Drive FWD from the infobox layout (Front-motor, front-wheel-drive). Gearbox as written in the en infobox (\"Electric Automatic\"). ps = round(160*1.36) = 218. Doubt: the e5 300 motor is not stated separately; 160 kW is taken because the infobox gives only one motor for the model. Battery kWh not stated (only 65 Ah).",
    "miit_names": [
     "比亚迪e5"
+   ]
+  },
+  {
+   "brand": "Dayun",
+   "model": "Yuanzhi M1",
+   "native_name": "远志M1",
+   "generation": "first generation (2021)",
+   "years": "Introduced 2021; production 2021–present",
+   "facelifts": [],
+   "bodies": [
+    "5-door minivan"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Permanent magnet synchronous front motor, 72.27 kWh lithium-ion battery (smallest stated); motor output",
+     "ps": 197,
+     "kw": 145,
+     "gearbox": "single-speed reduction gear",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Permanent magnet synchronous front motor, 90.6 kWh lithium-ion battery (largest stated, up to 550 km CLTC); motor output",
+     "ps": 197,
+     "kw": 145,
+     "gearbox": "single-speed reduction gear",
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dayun_Yuanzhi_M1",
+    "https://en.wikipedia.org/wiki/Dayun_Group",
+    "https://zh.wikipedia.org/wiki/大運集團"
+   ],
+   "notes": "Battery electric mid-size MPV on the Dayun EV Platform. Power 145 kW (197 hp) in text, ps = round(145*1.36) = 197; one motor for all versions. The article says battery capacities \"range from 72.27 kWh to 90.6 kWh\" depending on variant, so only the two end values are written as rows; packs in between may exist. Drive FWD from infobox layout (front-motor, front-wheel-drive, the only layout). Gearbox from infobox (single-speed reduction gear). Market CN: text names no market, only assembly China and the CLTC range; a reference title (iXBT) speaks of sales in Russia, but the article text does not, so treated as China-only. Doubt on the Chinese name: the en article gives 远志M1, the zh Dayun Group article (大運集團) writes 大运远致M1 (致, not 志). The Yuanzhi M2 premium variant stayed a prototype. No zh article for the model.",
+   "miit_names": [
+    "远志M1"
+   ]
+  },
+  {
+   "brand": "Dayun",
+   "model": "Yuehu ES3",
+   "native_name": "大运悦虎ES3",
+   "generation": "first generation (2021)",
+   "years": "Introduced 2021; production 2021–present; sold in Germany from 2023 as Dayun ES3",
+   "facelifts": [],
+   "bodies": [
+    "5-door hatchback"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Permanent magnet synchronous front motor, 105 Nm; battery 30.66–33.5 kWh LFP, varies by market and specification (not split); motor output",
+     "ps": 48,
+     "kw": 35,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": null
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Dayun ES3 (Germany, imported by Lada Automobile GmbH): 35 kW motor, 33.5 kWh battery, up to 300 km claimed, 100 km/h top speed; motor output",
+     "ps": 48,
+     "kw": 35,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "EU"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dayun_Yuehu_ES3",
+    "https://en.wikipedia.org/wiki/Dayun_Group",
+    "https://zh.wikipedia.org/wiki/大運集團"
+   ],
+   "notes": "Battery electric city car on the Dayun EV Platform (aka Dayun ES3, Dayun Yuehu). Power 35 kW (48 hp) in text, ps = round(35*1.36) = 48. Drive FWD from infobox layout (the only layout). Gearbox not stated. First row has market null: the article does not say which battery the Chinese market gets (\"ranging between 30.66 kWh and 33.5 kWh reported by automotive publications and distributor specifications\"), only the German row is tied to a market (EU, Germany, from 2023). Doubt on body: article says city car / 5-door hatchback, the Dayun Group list calls it \"Electric mini crossover SUV\". The en title Dayun Yuehu redirects to Dayun Group. Native name 大运悦虎ES3 from the en article zh template and the zh Dayun Group list. No own zh article.",
+   "miit_names": [
+    "大运悦虎ES3"
+   ]
+  },
+  {
+   "brand": "Ford",
+   "model": "Edge",
+   "native_name": "福特锐界",
+   "generation": "Second generation (CD539; 2015)",
+   "years": "Production 2014–2024; model years 2015–2024 (North America); North American production ended 26 April 2024; built in China by Changan Ford (Hangzhou)",
+   "facelifts": [
+    "2019 model year facelift (shown at the 2018 Detroit Auto Show; revised grille, new 8F35 8-speed automatic for all models; China facelifted together with the rest of the world in 2019)",
+    "Edge Plus (China only, 2021 model year; second facelift of the Chinese three-row Edge, slightly redesigned exterior, new interior with 8 and 13.2-inch displays)"
+   ],
+   "bodies": [
+    "5-door SUV",
+    "5-door SUV, three-row version (China, Edge Plus)"
+   ],
+   "trims": [
+    "Sport (top trim up to 2018 MY)",
+    "ST (top trim from 2019 MY)",
+    "SEL",
+    "Titanium",
+    "Titanium Elite Package (2021 MY)",
+    "ST-Line (2021 MY, based on SEL)",
+    "Endura Trend, ST-Line, Titanium (Australia)"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "Edge Plus (China, 2021 MY facelift): 2.0 L turbo I4 (\"the previous 2.0-liter turbo-inline-4\"), 245 PS, 390 Nm; engine output",
+     "ps": 245,
+     "kw": 180,
+     "gearbox": "8-speed automatic",
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1999,
+     "name": "2.0 L EcoBoost twin-scroll turbo I4, 245 bhp at 5,500 rpm, 275 lb-ft (table, 2015–2024); engine output",
+     "ps": 245,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": null
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 3496,
+     "name": "3.5 L Duratec 35 V6, 280 bhp at 6,500 rpm (table, 2015–2018); engine output",
+     "ps": 280,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": null
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2720,
+     "name": "2.7 L EcoBoost twin-turbo V6, 315 bhp at 4,750 rpm (table, 2015–2018, Sport); engine output",
+     "ps": 315,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": null
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2720,
+     "name": "2.7 L EcoBoost twin-turbo V6, 335 bhp at 5,550 rpm (table, 2019–2024, Edge ST); engine output",
+     "ps": 335,
+     "kw": null,
+     "gearbox": "8-speed 8F35 automatic",
+     "drive": null,
+     "market": null
+    },
+    {
+     "fuel": "diesel",
+     "cc": null,
+     "name": "2.0 L Duratorq TDCi I4, 180 bhp (2016–2018); engine output",
+     "ps": 180,
+     "kw": null,
+     "gearbox": "6-speed manual",
+     "drive": "AWD",
+     "market": "EU"
+    },
+    {
+     "fuel": "diesel",
+     "cc": null,
+     "name": "2.0 L Duratorq TDCi I4, 210 bhp (2016–2018); engine output",
+     "ps": 210,
+     "kw": null,
+     "gearbox": "6-speed PowerShift dual-clutch",
+     "drive": "AWD",
+     "market": "EU"
+    },
+    {
+     "fuel": "diesel",
+     "cc": null,
+     "name": "2.0 L EcoBlue I4, 190 bhp (2018–2024); engine output",
+     "ps": 190,
+     "kw": null,
+     "gearbox": "6-speed manual",
+     "drive": null,
+     "market": "EU"
+    },
+    {
+     "fuel": "diesel",
+     "cc": null,
+     "name": "2.0 L EcoBlue I4, 190 bhp (2018–2024, Ford Endura); engine output",
+     "ps": 190,
+     "kw": null,
+     "gearbox": "8-speed automatic",
+     "drive": null,
+     "market": "AU"
+    },
+    {
+     "fuel": "diesel",
+     "cc": null,
+     "name": "2.0 L EcoBlue I4, 238 bhp (2018–2024); engine output",
+     "ps": 238,
+     "kw": null,
+     "gearbox": "8-speed automatic",
+     "drive": null,
+     "market": "EU"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ford_Edge",
+    "https://zh.wikipedia.org/wiki/福特锐界"
+   ],
+   "notes": "Market CN only for the Edge Plus row: the article ties it to China (exclusive Chinese three-row Edge, 2021 MY) with 245 PS and 390 Nm, 8-speed automatic, \"Both FWD and AWD are offered\". kW 180 for that row is from zh 福特锐界 (245马力（180千瓦）); ps 245 is the PS value of the en text. Engine code and cc of the Chinese 2.0 not stated. No other engine is tied to China; the Chinese Edge before the 2021 Edge Plus has no engine data. Petrol rows 2–5 come from the powertrain table, which names no market (text says petrol engines are not sold in Europe; the North America model years are 2015–2024); values in bhp, written in ps as the rule says, kw null. Doubt: the facelift text says the base 2.0 EcoBoost gained 5 hp from 2019 MY, but the table shows 245 bhp for 2015–2024. The 8F35 8-speed is given only for the 2.7 row of 2019–2024 because the facelift text says all models got it; the 2.0 row spans both periods, so its gearbox is null (infobox also lists a 6-speed 6F automatic). Diesel rows: Europe and Australia as named in the table; AWD for the two Duratorq diesels only (\"Both engines are mated to an all-wheel drive system as standard\"), EcoBlue drive not stated. zh 福特锐界 is a translation of the en section and adds only the kW conversions. Native name 福特锐界 (zh title); Chinese Edge Plus is 福特锐界Plus in the zh infobox.",
+   "miit_names": [
+    "福特锐界",
+    "福特锐界Plus"
+   ]
+  },
+  {
+   "brand": "Ford",
+   "model": "Escape",
+   "native_name": "福特翼虎",
+   "generation": "Third generation (2013)",
+   "years": "Escape: shown at the 2011 Los Angeles Auto Show, production 11 April 2012–2019, model years 2013–2019; Kuga (C520): production 2012–2019 (Europe), 2013–2021 (China, Changan Ford, Chongqing)",
+   "facelifts": [
+    "2017 model year Escape refresh (unveiled 18 November 2015, on sale early 2016; Edge-like front, Sync 3, 1.5 EcoBoost replaces 1.6)",
+    "Kuga facelift shown February 2016 (Mobile World Congress, Barcelona)"
+   ],
+   "bodies": [
+    "5-door SUV"
+   ],
+   "trims": [
+    "S (FWD only)",
+    "SE",
+    "SEL (dropped after 2013 MY, back for 2018)",
+    "Titanium"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "2.5 L Duratec I4, naturally aspirated, 168 hp, 167 lb-ft (S trim; 170 lb-ft from 2015 MY in US and Canada); engine output",
+     "ps": 168,
+     "kw": null,
+     "gearbox": "6-speed automatic",
+     "drive": "FWD",
+     "market": "US"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.6 L EcoBoost turbo I4, 173 hp, 177 lb-ft (North America, until the 2017 refresh); engine output",
+     "ps": 173,
+     "kw": null,
+     "gearbox": "6-speed automatic",
+     "drive": null,
+     "market": "US"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "2.0 L EcoBoost turbo I4, 237 hp, 250 lb-ft (North America); engine output",
+     "ps": 237,
+     "kw": null,
+     "gearbox": "6-speed automatic",
+     "drive": null,
+     "market": "US"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.5 L EcoBoost turbo I4, 179 hp (Escape 2017 refresh, replaces the 1.6); engine output",
+     "ps": 179,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": null
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "Kuga: 1.5 L EcoBoost turbo I4, 150 PS; engine output",
+     "ps": 150,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": null
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "Kuga: 1.6 L EcoBoost turbo I4, 150 PS; engine output",
+     "ps": 150,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": null
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "Kuga: 1.6 L EcoBoost turbo I4, 182 PS; engine output",
+     "ps": 182,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": null
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "Kuga: 2.0 L EcoBoost turbo I4, 242 PS; engine output",
+     "ps": 242,
+     "kw": null,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": null
+    },
+    {
+     "fuel": "diesel",
+     "cc": null,
+     "name": "Kuga: 1.5 L Duratorq TDCi turbo I4 (infobox only); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": null
+    },
+    {
+     "fuel": "diesel",
+     "cc": null,
+     "name": "Kuga: 2.0 L Duratorq I4, 140 PS; engine output",
+     "ps": 140,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": null
+    },
+    {
+     "fuel": "diesel",
+     "cc": null,
+     "name": "Kuga: 2.0 L Duratorq I4, 150 PS; engine output",
+     "ps": 150,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": null
+    },
+    {
+     "fuel": "diesel",
+     "cc": null,
+     "name": "Kuga: 2.0 L Duratorq I4, 163 PS; engine output",
+     "ps": 163,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": null
+    },
+    {
+     "fuel": "diesel",
+     "cc": null,
+     "name": "Kuga: 2.0 L Duratorq I4, 180 PS; engine output",
+     "ps": 180,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": null
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ford_Escape",
+    "https://en.wikipedia.org/wiki/Ford_Kuga",
+    "https://zh.wikipedia.org/wiki/福特翼虎"
+   ],
+   "notes": "In China this generation is the Kuga (second generation, C520), built by Changan Ford in Chongqing 2013–2021; the Escape article lists it as aka and the Kuga article covers it. Neither article (nor zh 福特翼虎, a translation of the en Kuga article) gives any engine for China, so no row has market CN. US rows: the powertrain text names North America for the EcoBoost engines; the 2.5 is the base S engine (FWD; \"The 2.5 L was only available in FWD configurations\"). Gearbox of the US rows: the article says the transmission is a 6-speed conventional automatic or dual-clutch and \"Production versions in North America never had a PowerShift option\", so 6-speed automatic. SE, SEL and Titanium came with front- or all-wheel drive, not split by engine, so drive null for the EcoBoost rows. The 1.5 EcoBoost row (2017 Escape refresh) has market null because the text names no market. Kuga rows come from the Kuga powertrain list, which names no market (PS values, kw null); AWD and \"2WD and AWD models\" as written. hp-only values written in ps, kw null. Native name 福特翼虎 is the Chinese name of the Kuga (zh article title); 福特锐际 is the Chinese name of the Escape and is used in China for later generations.",
+   "miit_names": [
+    "福特翼虎"
+   ]
+  },
+  {
+   "brand": "Ford",
+   "model": "Everest",
+   "native_name": "福特撼路者",
+   "generation": "second generation (U375; 2015)",
+   "years": "Concept August 2013 (Sydney); production version November 2014 ahead of the Guangzhou show debut; production 2015–2022 (India 2016–2021); built in China by JMC-Ford (Jiangling) in Nanchang",
+   "facelifts": [
+    "May 2018 (with the Ranger facelift; new 2.0-litre bi-turbo diesel and 10-speed automatic, AEB, kick-activated liftgate)",
+    "2021 model year facelift (November 2020, Thailand)"
+   ],
+   "bodies": [
+    "5-door SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "2.0 L EcoBoost turbo I4 (infobox); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": null
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "2.3 L EcoBoost turbo I4 (infobox); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": null
+    },
+    {
+     "fuel": "diesel",
+     "cc": null,
+     "name": "2.0 L EcoBlue turbo I4 (infobox); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": null
+    },
+    {
+     "fuel": "diesel",
+     "cc": null,
+     "name": "2.0 L EcoBlue twin-turbo I4 (infobox; new with the May 2018 facelift); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": null
+    },
+    {
+     "fuel": "diesel",
+     "cc": null,
+     "name": "2.2 L Duratorq turbo I4 (infobox); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": null
+    },
+    {
+     "fuel": "diesel",
+     "cc": null,
+     "name": "3.2 L Duratorq turbo I5 (infobox); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": null
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ford_Everest",
+    "https://zh.wikipedia.org/wiki/福特撼路者"
+   ],
+   "notes": "The article says only that in China the Everest was made by the JMC-Ford joint venture in Nanchang; no engine, power, gearbox or drive is tied to China. Engines are the infobox list only, with no power, no market and no gearbox per engine (infobox gearboxes: 5-speed M5OD manual, 6-speed MT-82 manual, 5-speed 5R55E, 6-speed 6R80 and 10-speed 10R80 automatics; layout RWD or 4WD), so all engine rows have market null and power null. Doubt: the 2.3 EcoBoost line cites a paultan.org article titled \"Ford Everest gets 275 PS 2.3 litre EcoBoost for China\" (2020); this is only a reference title, not article text, so the row is not marked CN and 275 PS is not used; check the manufacturer table. Model codes U375 / UA (Australia); aka Ford Endeavour (India). zh 福特撼路者 is a translation and adds nothing for this generation.",
+   "miit_names": [
+    "福特撼路者"
+   ]
+  },
+  {
+   "brand": "Geely",
+   "model": "Binrui",
+   "native_name": "吉利缤瑞",
+   "generation": "first generation (2018)",
+   "years": "Previewed May 2018 as Geely SL (A06); on sale 30 August 2018; production 2018–2026",
+   "facelifts": [],
+   "bodies": [
+    "4-door sedan"
+   ],
+   "trims": [
+    "F-Type Sport (unveiled December 2020)",
+    "Binrui Cool (codename FE-6-A3, unveiled March 2022)"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.0 L JLF-3G10TD G-Power 200T turbo direct injection I3, 136 hp; engine output",
+     "ps": 136,
+     "kw": null,
+     "gearbox": "6-speed dual-clutch",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.4 L JLB-4G14T G-Power 14T turbo I4, 133 hp; engine output",
+     "ps": 133,
+     "kw": null,
+     "gearbox": "6-speed manual",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.4 L JLB-4G14T G-Power 14T turbo I4, 133 hp; engine output",
+     "ps": 133,
+     "kw": null,
+     "gearbox": "CVT (Punch VT5, 8-speed simulated)",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "F-Type Sport (from December 2020): revised 1.4 L turbo I4, 141 PS, 235 Nm; engine output",
+     "ps": 141,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "Binrui Cool (from March 2022): 1.5 L turbo I4, 181 PS; engine output",
+     "ps": 181,
+     "kw": null,
+     "gearbox": "7-speed dual-clutch",
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Geely_Binrui"
+   ],
+   "notes": "Compact sedan, first car on the Geely BMA platform, model code FE-6. Market CN: assembly China, sales table only China, no other market named, so China-only. Gearbox pairing from the text: 1.4 turbo with 6-speed manual or CVT, 1.0 turbo with 6-speed dual-clutch; CVT is the Punch VT5 (infobox: 8-speed simulated); F-Type Sport gearbox not stated; Binrui Cool 7-speed dual-clutch. Drive FWD from the infobox layout (the only layout). Power: hp and PS values as written, kw null (only hp/PS given). Doubt: the article gives 136 hp for the 1.0 turbo and only 133 hp for the 1.4 turbo; check the manufacturer table. Engine code and cc of the Binrui Cool 1.5 turbo not stated. F-Type Sport and Binrui Cool are written as trims, since the article calls them variants, not facelifts (the Cool has restyled front and rear). No zh article on 吉利缤瑞; native name from the en article zh template.",
+   "miit_names": [
+    "吉利缤瑞"
+   ]
+  },
+  {
+   "brand": "Hyundai",
+   "model": "Creta",
+   "native_name": "现代ix25",
+   "generation": "First generation (GS/GC; 2014)",
+   "years": "ix25 Concept April 2014 (Beijing); production model premiere Chengdu August 2014, on sale in China October 2014 (Beijing Hyundai, 2014–2019); India from 21 July 2015 (2015–2020); Russia 2016–2021; Brazil 2017–2024",
+   "facelifts": [
+    "Facelift: China August 2017 (Chinese version with its own front bumper), India May 2018, Brazil July 2019",
+    "Russia minor change April 2020 (new grille only)"
+   ],
+   "bodies": [
+    "5-door SUV"
+   ],
+   "trims": [
+    "Base, S, S+, SX, SX+, SX (O) (India)",
+    "GL, Style, Safety, Safety+ (Argentina)"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "ix25: 1.6 L petrol (China); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "6-speed manual or automatic",
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "ix25: 2.0 L petrol (China); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "6-speed manual or automatic",
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.6 L Gamma petrol, dual VVT, ethanol-compatible (flex), 130 PS, 16.5 kgm; engine output",
+     "ps": 130,
+     "kw": null,
+     "gearbox": "6-speed manual or 6-speed automatic",
+     "drive": null,
+     "market": "BR"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "2.0 L Nu petrol, dual VVT, ethanol-compatible (flex), 166 PS, 20.5 kgm; engine output",
+     "ps": 166,
+     "kw": null,
+     "gearbox": "6-speed automatic",
+     "drive": null,
+     "market": "BR"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.6 L Gamma petrol, 130 PS, 16.5 kgm (Argentina, from June 2026); engine output",
+     "ps": 130,
+     "kw": null,
+     "gearbox": "6-speed manual or 6-speed automatic",
+     "drive": null,
+     "market": "AR"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.6 L petrol, 123 PS (Russia); engine output",
+     "ps": 123,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "RU"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "2.0 L petrol, 149 PS (Russia); engine output",
+     "ps": 149,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "RU"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.6 L petrol (India); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "6-speed manual",
+     "drive": null,
+     "market": "IN"
+    },
+    {
+     "fuel": "diesel",
+     "cc": null,
+     "name": "1.4 L U II CRDi diesel (India, from the Verna); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "6-speed manual",
+     "drive": null,
+     "market": "IN"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 1582,
+     "name": "1.6 L U II CRDi diesel (India, from the Verna), 128 PS at 4,000 rpm, 26.5 kgm (power from the engine table); engine output",
+     "ps": 128,
+     "kw": null,
+     "gearbox": "6-speed manual or 6-speed automatic (automatic only on the SX+ variant)",
+     "drive": null,
+     "market": "IN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hyundai_Creta",
+    "https://en.wikipedia.org/wiki/Beijing_Hyundai"
+   ],
+   "notes": "In China this generation is the Beijing Hyundai ix25 (model code GC; Chinese name 现代ix25 from the en Beijing Hyundai article gallery, 2014–2019). China section: 1.6 and 2.0 petrol, \"6-speed manual or an automatic transmission\", \"front-wheel drive or all-wheel drive\", not split by engine; power for China not stated. The powertrain table has no market: by size two rows match 1.6 (Gamma MPI 121 / 123 PS and Gamma MPI FLEX 130 PS) and two match 2.0 (Nu MPI 149.6 PS and Nu MPI FLEX 166 PS), so no table power is used for China or India petrol. India 1.6 diesel: exactly one diesel row 1.6 U II CRDi (1,582 cc, 128 PS, listed with 6-speed automatic), so its power and cc are taken from the table. Brazil engines are ethanol-compatible flex engines, kept as gasoline. Russia: two petrol engines \"with front or all-wheel drive\" (not split by engine). PS values written in ps, kw null. Doubt: the Argentina paragraph says launch in June 2026 but also imports from 2016; the 1.4 diesel output is not stated. No zh article (zh 现代ix25 does not exist).",
+   "miit_names": [
+    "现代ix25"
+   ]
+  },
+  {
+   "brand": "Hyundai",
+   "model": "Elantra",
+   "native_name": "现代伊兰特",
+   "generation": "Third generation (XD; 2000)",
+   "years": "Launched 2000; production 2000–2006 (South Korea), model years 2001–2006; China (Beijing Hyundai): text says 23 December 2003 to 2011, infobox says 2003–2014",
+   "facelifts": [
+    "2004 model year facelift (Australia, US; Chinese 2004 MY cars got this front with the pre-facelift rear)",
+    "China: minor facelift 2007 (new headlights, radiator, rear fog lights on the bumper, new wheels)",
+    "China: second facelift for the 2011 model year (headlights, rear lights from the 2004 international facelift, new bumpers, single rear fog light, power-folding mirrors with turn signals)"
+   ],
+   "bodies": [
+    "4-door sedan",
+    "5-door liftback"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.6 L Alpha II (G4ED) I4, taxi and passenger cars (China); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "5-speed manual",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.8 L Beta II (G4GB) I4 (China, until 2007); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1599,
+     "name": "1.6 L DOHC 16V I4, 79 kW at 5,800 rpm (table, 2000–2003); engine output",
+     "ps": 107,
+     "kw": 79,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": null
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1795,
+     "name": "1.8 L DOHC 16V I4, 94 kW at 6,000 rpm (table, 2000–2003); engine output",
+     "ps": 128,
+     "kw": 94,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": null
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1975,
+     "name": "2.0 L DOHC 16V I4, 100 kW at 6,000 rpm (table, 2000–2003); engine output",
+     "ps": 136,
+     "kw": 100,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": null
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1599,
+     "name": "1.6 L DOHC 16V I4, 77 kW at 6,000 rpm (table, 2004–2006); engine output",
+     "ps": 105,
+     "kw": 77,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": null
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1795,
+     "name": "1.8 L DOHC 16V I4, 97 kW at 6,000 rpm (table, 2004–2006); engine output",
+     "ps": 132,
+     "kw": 97,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": null
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1975,
+     "name": "2.0 L DOHC 16V I4, 103 kW at 6,000 rpm (table, 2004–2006); engine output",
+     "ps": 140,
+     "kw": 103,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": null
+    },
+    {
+     "fuel": "diesel",
+     "cc": 1991,
+     "name": "2.0 L CRDi turbo-diesel I4, 83 kW at 4,000 rpm (table, 2000–2006); engine output",
+     "ps": 113,
+     "kw": 83,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": null
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "2.0 L petrol I4, 135 hp (North America, before CVVT); engine output",
+     "ps": 135,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "US"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "2.0 L petrol I4 with CVVT (from 2004), 138 hp (North America); engine output",
+     "ps": 138,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "US"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hyundai_Elantra",
+    "https://en.wikipedia.org/wiki/Beijing_Hyundai",
+    "https://zh.wikipedia.org/wiki/现代伊兰特"
+   ],
+   "notes": "In China the XD was built by Beijing Hyundai (sedan 2003–2010, liftback for 2007; used as a Beijing taxi 2005–2020). Market CN rows: the China paragraph says the 1.6 Alpha II is \"available on taxi and passenger cars paired with a 5-speed manual gearbox\" and the 1.8 Beta II \"was available until 2007\"; their power is not stated, and the engine table (no market) has two 1.6 and two 1.8 rows (2000–2003 and 2004–2006), so no table power is taken. Table rows are written with market null, ps = round(kW*1.36). US rows: \"North American models are available only with the 2.0-litre petrol engine\", 135 hp rising to 138 hp mainly from CVVT in 2004 (originally misrepresented as 140 hp). The 1.8 is described as a 1.6 modified for New Zealand. Drive FWD from the model infobox layout (the only layout). Gearboxes (infobox: 5-speed manual, 4-speed automatic) not split by engine except the Chinese 1.6. Doubt: China end year 2011 (text) or 2014 (infobox); the Beijing Hyundai gallery says 2003–2011 (现代伊兰特XD). zh 现代伊兰特 has one sentence on the XD, no data.",
+   "miit_names": [
+    "现代伊兰特"
+   ]
+  },
+  {
+   "brand": "Hyundai",
+   "model": "Mingyu",
+   "native_name": "现代名驭",
+   "generation": "first generation (2009)",
+   "years": "Produced by Beijing Hyundai from August 2009 (facelifted fourth-generation EF Sonata marketed as the Moinca); 2009–2017 (Beijing Hyundai article)",
+   "facelifts": [],
+   "bodies": [
+    "4-door sedan"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.8 L petrol (engine family not stated for China); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "5-speed manual or 4-speed automatic",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "2.0 L Beta II (G4GC) I4 petrol (EF infobox marks this engine \"China\"); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "5-speed manual or 4-speed automatic",
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hyundai_Sonata",
+    "https://en.wikipedia.org/wiki/Beijing_Hyundai",
+    "https://zh.wikipedia.org/wiki/现代索纳塔"
+   ],
+   "notes": "No own article: the Mingyu is the Hyundai Moinca in English Wikipedia, covered by one paragraph in the Sonata article (fourth generation EF, facelift section): a facelifted Sonata produced by Beijing Hyundai from August 2009, \"only available in the Chinese market\", with a 1.8 or 2.0 litre engine and a five-speed manual or four-speed automatic (not split by engine). Chinese name 现代名驭 from the en Beijing Hyundai gallery caption (2009–2017, Hyundai Moinca). Market CN: China-only per the article. The EF infobox lists 2.0 L Beta II as \"(China)\"; for 1.8 it lists both Beta II and Sirius II, so the 1.8 code is left open. Power not stated for the Moinca (the 136 PS 2.0 in the EF text is the 1998 launch engine, not tied to China). Drive FWD from the Sonata model infobox (front-wheel drive 1988–present). Doubt: the catalog calls it first generation (2009), Wikipedia treats it as a facelifted EF Sonata. zh 现代索纳塔 lists Hyundai Moinca（中國） as aka only.",
+   "miit_names": [
+    "现代名驭"
+   ]
+  },
+  {
+   "brand": "Hyundai",
+   "model": "Santa Fe",
+   "native_name": "现代胜达",
+   "generation": "Third generation (DM/NC; 2012)",
+   "years": "Launched 14 February 2012, shown at the New York show 4 April 2012; production April 2012–February 2018 (SWB DM), January 2013–November 2018 (LWB NC); model years 2013–2018 (SWB), 2013–2020 (LWB); China (Beijing Hyundai): Santa Fe DM 2012–2019, Grand Santa Fe NC (现代格越) 2013–2017, imported DM 2013",
+   "facelifts": [
+    "2017 model year facelift (SWB and LWB; restyled headlights and tail lights; Korea: Santa Fe The Prime)"
+   ],
+   "bodies": [
+    "5-door crossover SUV (SWB, DM; 5 seats, 7 optional in some markets)",
+    "5-door crossover SUV, long wheelbase, three rows, 6 or 7 seats (NC: Maxcruz, Grand Santa Fe, Santa Fe XL)"
+   ],
+   "trims": [
+    "Santa Fe Sport 2.4 and 2.0T (North America)",
+    "LWB SE (called GLS until 2016 MY), Limited (US)"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "Santa Fe Sport: 2.4 L petrol (GDi in the North America section), 190 hp; engine output",
+     "ps": 190,
+     "kw": null,
+     "gearbox": "6-speed automatic",
+     "drive": null,
+     "market": "US"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "Santa Fe Sport: 2.0 L turbo I4 (2.0T), 264 hp; engine output",
+     "ps": 264,
+     "kw": null,
+     "gearbox": "6-speed automatic",
+     "drive": null,
+     "market": "US"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "LWB Santa Fe / Santa Fe XL: 3.3 L V6, 290 hp (North America, only engine); engine output",
+     "ps": 290,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "US"
+    },
+    {
+     "fuel": "diesel",
+     "cc": null,
+     "name": "2.0 L E-VGT R-Line diesel (Korean-spec SWB, 7 seats); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "KR"
+    },
+    {
+     "fuel": "diesel",
+     "cc": null,
+     "name": "2.2 L E-VGT R-Line diesel (Korean-spec SWB, 7 seats); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "KR"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "SWB: Theta II 2.0 T-GDi I4, 268 PS at 6,000 rpm (table, 2012–2015); engine output",
+     "ps": 268,
+     "kw": null,
+     "gearbox": "6-speed automatic",
+     "drive": null,
+     "market": null
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "SWB: Theta II 2.0 T-GDi I4, 240–243 PS at 6,000 rpm (table, 2015–2018, range so ps null); engine output",
+     "ps": null,
+     "kw": null,
+     "gearbox": "6-speed automatic",
+     "drive": null,
+     "market": null
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "SWB: Theta II 2.4 MPi I4, 176 PS at 6,000 rpm (table, 2012–2018); engine output",
+     "ps": 176,
+     "kw": null,
+     "gearbox": "6-speed automatic",
+     "drive": null,
+     "market": null
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "SWB: Theta II 2.4 GDi I4, 191–193 PS at 6,300 rpm (table, 2012–2018, range so ps null); engine output",
+     "ps": null,
+     "kw": null,
+     "gearbox": "6-speed automatic",
+     "drive": null,
+     "market": null
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "SWB: Lambda II 3.3 MPi V6, 270 PS at 6,400 rpm (table, 2012–2018); engine output",
+     "ps": 270,
+     "kw": null,
+     "gearbox": "6-speed automatic",
+     "drive": null,
+     "market": null
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "SWB: Lambda II 3.3 GDi V6, 286–294 PS at 6,400 rpm (table, 2012–2018, range so ps null); engine output",
+     "ps": null,
+     "kw": null,
+     "gearbox": "6-speed automatic",
+     "drive": null,
+     "market": null
+    },
+    {
+     "fuel": "diesel",
+     "cc": null,
+     "name": "SWB: R II 2.0 CRDi I4, 150 PS at 4,000 rpm (table, 2012–2018); engine output",
+     "ps": 150,
+     "kw": null,
+     "gearbox": "6-speed automatic",
+     "drive": null,
+     "market": null
+    },
+    {
+     "fuel": "diesel",
+     "cc": null,
+     "name": "SWB: R II 2.2 CRDi I4, 200 PS at 3,800 rpm (table, 2012–2015); engine output",
+     "ps": 200,
+     "kw": null,
+     "gearbox": "6-speed manual",
+     "drive": null,
+     "market": null
+    },
+    {
+     "fuel": "diesel",
+     "cc": null,
+     "name": "SWB: R II 2.2 CRDi I4, 193–200 PS at 3,800 rpm (table, 2012–2018, range so ps null); engine output",
+     "ps": null,
+     "kw": null,
+     "gearbox": "6-speed automatic",
+     "drive": null,
+     "market": null
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "LWB (Grand Santa Fe / Santa Fe XL / Maxcruz): Lambda II 3.3 MPi V6, 270 PS (table, 2013–2018); engine output",
+     "ps": 270,
+     "kw": null,
+     "gearbox": "6-speed automatic",
+     "drive": null,
+     "market": null
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "LWB: Lambda II 3.3 GDi V6, 286–294 PS (table, 2013–2018, range so ps null); engine output",
+     "ps": null,
+     "kw": null,
+     "gearbox": "6-speed automatic",
+     "drive": null,
+     "market": null
+    },
+    {
+     "fuel": "diesel",
+     "cc": null,
+     "name": "LWB: R II 2.2 CRDi I4, 193–202 PS (table, 2013–2016, range so ps null); engine output",
+     "ps": null,
+     "kw": null,
+     "gearbox": "6-speed automatic",
+     "drive": null,
+     "market": null
+    },
+    {
+     "fuel": "diesel",
+     "cc": null,
+     "name": "LWB: R II 2.2 CRDi I4, 193–202 PS (table, 2016–2018, range so ps null); engine output",
+     "ps": null,
+     "kw": null,
+     "gearbox": "8-speed automatic",
+     "drive": null,
+     "market": null
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hyundai_Santa_Fe",
+    "https://en.wikipedia.org/wiki/Beijing_Hyundai"
+   ],
+   "notes": "China: the article names only Beijing Hyundai as an assembly plant; no engine, gearbox or drive is tied to China, so no row has market CN. Chinese names from the en Beijing Hyundai gallery: 现代胜达DM (2012–2019), 现代格越 for the Grand Santa Fe NC (2013–2017), 现代圣达菲 (进口) for the imported DM (2013). US rows: Santa Fe Sport (US and Canada; Canada only 2.0T) 190 hp 2.4 and 264 hp 2.0 turbo, FWD standard with AWD optional, both with the six-speed automatic; LWB in North America only the 3.3 V6 290 hp (gearbox not stated in that paragraph). Korean-spec SWB: 2.0 and 2.2 E-VGT R-Line diesels, output not stated. The two powertrain tables (SWB \"Santa Fe\" and LWB \"Grand Santa Fe / Santa Fe XL / Maxcruz\") name no market; their rows are written with market null; PS values in ps, kw null; where the table gives a range (for example 240–243 PS) ps is null and the range stays in the name. Table drive not stated per row (model infobox: FWD or AWD). Doubt: the 2.4 GDi of the table is 191–193 PS while the US text gives 190 hp; the 3.3 GDi range 286–294 PS. No zh article (现代胜达 / 现代圣达菲 do not exist on zh).",
+   "miit_names": [
+    "现代胜达",
+    "现代格越",
+    "现代圣达菲"
+   ]
+  },
+  {
+   "brand": "Hyundai",
+   "model": "Tucson",
+   "native_name": "现代ix35",
+   "generation": "Second generation (LM; 2009)",
+   "years": "Unveiled at the 2009 Frankfurt Motor Show as the ix35; production 2009–2015 (Brazil 2010–2022), model years 2010–2015; China: Beijing Hyundai ix35 production from April 2010 (gallery 2010–2013, facelift 2013–2017)",
+   "facelifts": [
+    "2 May 2013 South Korea (European ix35 styling: new grille, projector headlights, tail lights, round fog lights, front bumper); same facelift in China August 2013 as the ix35; Europe only new head and tail lights, North America and Australia only new headlights",
+    "April 2014 Indonesia (own facelift with the Korean and Chinese grille)"
+   ],
+   "bodies": [
+    "5-door SUV"
+   ],
+   "trims": [
+    "GL, GLS, Limited (US; AWD on GLS and Limited)",
+    "Active, Elite, Highlander (Australia)",
+    "Style, Premium; from September 2013 S, SE, Premium (UK)"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "ix35 (China): 2.0 L Nu petrol, 160 hp; engine output",
+     "ps": 160,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "ix35 (China): 2.4 L Theta petrol, 170 hp; engine output",
+     "ps": 170,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.6 L Gamma II GDi I4 (Europe only), 135 PS at 6,300 rpm (power from the table); engine output",
+     "ps": 135,
+     "kw": null,
+     "gearbox": "6-speed manual",
+     "drive": null,
+     "market": "EU"
+    },
+    {
+     "fuel": "diesel",
+     "cc": null,
+     "name": "1.7 L U II CRDi-VGT I4 (Europe only), 116 PS at 4,000 rpm (power from the table); engine output",
+     "ps": 116,
+     "kw": null,
+     "gearbox": "6-speed manual",
+     "drive": null,
+     "market": "EU"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "Theta II 2.0 MPi I4, 166 PS at 6,200 rpm (table, 2009–2015); engine output",
+     "ps": 166,
+     "kw": null,
+     "gearbox": "5-speed manual or 6-speed automatic",
+     "drive": null,
+     "market": null
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "Nu 2.0 GDi I4, 166 PS at 6,200 rpm (table, 2013–2015); engine output",
+     "ps": 166,
+     "kw": null,
+     "gearbox": "6-speed manual or 6-speed automatic",
+     "drive": null,
+     "market": null
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "Theta II 2.4 MPi I4, 177 PS at 6,000 rpm (table, 2009–2015); engine output",
+     "ps": 177,
+     "kw": null,
+     "gearbox": "6-speed automatic",
+     "drive": null,
+     "market": null
+    },
+    {
+     "fuel": "diesel",
+     "cc": null,
+     "name": "R II 2.0 CRDi-VGT I4, 136 PS at 4,000 rpm (table, 2009–2015); engine output",
+     "ps": 136,
+     "kw": null,
+     "gearbox": "6-speed manual or 6-speed automatic",
+     "drive": null,
+     "market": null
+    },
+    {
+     "fuel": "diesel",
+     "cc": null,
+     "name": "R II 2.0 CRDi-VGT I4, 184 PS at 4,000 rpm (table, 2009–2015; text: 184 hp, available outside North America, Euro 5); engine output",
+     "ps": 184,
+     "kw": null,
+     "gearbox": "6-speed manual or 6-speed automatic",
+     "drive": null,
+     "market": null
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "2.0 L I4 petrol, 165 hp (North America; 2011 GL base engine); engine output",
+     "ps": 165,
+     "kw": null,
+     "gearbox": "5-speed manual or 6-speed automatic",
+     "drive": null,
+     "market": "US"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "2.4 L I4 petrol, 176 hp (North America); engine output",
+     "ps": 176,
+     "kw": null,
+     "gearbox": "6-speed automatic",
+     "drive": null,
+     "market": "US"
+    },
+    {
+     "fuel": "diesel",
+     "cc": null,
+     "name": "2.0 L R diesel (South Korea); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "KR"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "2.0 L petrol (South Korea); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "KR"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "2.0 L Theta II petrol (Australia, Active and Elite); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "AU"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "2.4 L Theta II petrol (Australia, Elite and Highlander); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "AU"
+    },
+    {
+     "fuel": "diesel",
+     "cc": null,
+     "name": "2.0 L R-series diesel (Australia, Elite and Highlander); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "AU"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hyundai_Tucson",
+    "https://en.wikipedia.org/wiki/Hyundai_ix35_(China)",
+    "https://en.wikipedia.org/wiki/Beijing_Hyundai",
+    "https://zh.wikipedia.org/wiki/现代途胜"
+   ],
+   "notes": "Known as ix35 in most markets outside South Korea and North America; in China the Beijing Hyundai ix35 (现代ix35, Beijing Hyundai gallery) is this LM generation, the same as the European version, production from April 2010, facelift August 2013; later replaced by the China-only ix35 NU (2017), a separate model. Market CN rows from the Hyundai ix35 (China) article: \"Engines powering the ix35 in China is a 160 hp 2.0-liter Nu engine and a 170 hp 2.4-liter Theta engine\" (stated in the facelift paragraph, so possibly the post-2013 line-up); gearbox and drive for China not stated (that article's infobox: FWD or 4WD). hp values written in ps, kw null. EU rows: \"The later two only in Europe\" for the 1.7 diesel and 1.6 GDi, gearbox from the text (6-speed manual in Europe); their power comes from the table, where exactly one row matches each. Other table rows have no market (market null); the table lists FWD and AWD figures for the 2.0 petrol rows. Doubt: the text says Europe has a 5-speed manual for the 2.0 Theta; the table gives 166 PS for both 2.0 Theta and 2.0 Nu; North America 2.4 is 176 hp in the text but 177 PS in the table. South Korea: diesel FWD or AWD, 2.0 petrol FWD only. zh 现代途胜 adds nothing on China for this generation.",
+   "miit_names": [
+    "现代ix35"
+   ]
+  },
+  {
+   "brand": "Livan",
+   "model": "7",
+   "native_name": "睿蓝7",
+   "generation": "first generation (2023)",
+   "years": "Previewed as the Livan RL7 Concept June 2022 (Chongqing Auto Show); production 2023–present; Maple Cao Cao 60 taxi version from March 2023",
+   "facelifts": [],
+   "bodies": [
+    "5-door coupe SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV base model: single permanent magnet synchronous front motor, 50 kWh LFP battery (Gotion / Guoxuan High-Tech), 450 km; motor output",
+     "ps": 163,
+     "kw": 120,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV higher configurations: single permanent magnet synchronous rear motor, 68 kWh NMC battery (Gotion / Guoxuan High-Tech), 605 km; motor output",
+     "ps": 245,
+     "kw": 180,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Livan_7",
+    "https://zh.wikipedia.org/wiki/睿蓝7"
+   ],
+   "notes": "Battery electric compact coupe SUV on the GBRC (battery swapping) architecture. EV power from text: 120 kW base front-wheel-drive motor, 180 kW rear-wheel-drive motor on all higher configurations; ps = round(120*1.36) = 163 and round(180*1.36) = 245. Battery to drive pairing from the infobox: 50 kWh LFP (FWD), 68 kWh NMC (RWD); text ties 450 km and 605 km to the two packs. Gearbox not stated. Market CN: assembly China, sales table only China, no other market named, so China-only. The range-extended version (1.5 L BHE15-BFN generator, 28.3 / 50.4 kWh, 160 kW) is sold as the Geely Boyue REV (unveiled 9 February 2026) and is not repeated here because it is a separate catalog row. Maple Cao Cao 60 ride-hailing version: swappable batteries, 415 km CLTC, battery size not stated. zh 睿蓝7 has one paragraph, no data; native name from the zh title (en gives traditional 睿藍7).",
+   "miit_names": [
+    "睿蓝7"
+   ]
+  },
+  {
+   "brand": "Onvo",
+   "model": "L60",
+   "native_name": "乐道L60",
+   "generation": "first generation (2024)",
+   "years": "Debut 15 May 2024; first car off the line mid-August 2024 (Nio F2 plant, Hefei); on sale in China 19 September 2024; production August 2024–present",
+   "facelifts": [
+    "2025 version (launched 19 September 2025; styling closer to the L90, new Dawn Gold colour, 20-inch wheels, new interior trim, ventilated rear seats)",
+    "2026 L60 (debut and pre-sale 29 May 2026 at the Greater Bay Area auto show, launch scheduled 11 June 2026)"
+   ],
+   "bodies": [
+    "5-door coupe SUV"
+   ],
+   "trims": [
+    "60 kWh RWD",
+    "60 kWh AWD",
+    "85 kWh RWD",
+    "85 kWh AWD"
+   ],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "60 kWh RWD: rear motor, 305 Nm, 60.6 kWh FinDreams LFP, 555 km CLTC; motor output",
+     "ps": 326,
+     "kw": 240,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "60 kWh AWD: 240 kW rear + 100 kW front motor, 60.6 kWh FinDreams LFP, 525 km CLTC; 340 kW is the combined output",
+     "ps": 462,
+     "kw": 340,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "85 kWh RWD: rear motor, 305 Nm, 85 kWh CALB NMC, 730 km CLTC; motor output",
+     "ps": 326,
+     "kw": 240,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "85 kWh AWD: 240 kW rear + 100 kW front motor, 85 kWh CALB NMC, 700 km CLTC; 340 kW is the combined output",
+     "ps": 462,
+     "kw": 340,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Onvo_L60"
+   ],
+   "notes": "Model code DOM, NT 3.0 platform, 900 V architecture, battery swapping. Rows from the powertrain table (types 60 kWh RWD / AWD and 85 kWh RWD / AWD; the text says four trims, names not given, so the table type names are used as trims). ps = round(240*1.36) = 326 and round(340*1.36) = 462 (combined 340 kW from the table). Gearbox not stated. Market CN: sold in China, sales table only China, no other market named, so China-only. A 1000+ km range version was announced for the future, not counted. No zh article on 乐道L60; native name from the en article zh template.",
+   "miit_names": [
+    "乐道L60"
+   ]
+  },
+  {
+   "brand": "Onvo",
+   "model": "L90",
+   "native_name": "乐道L90",
+   "generation": "first generation (2025)",
+   "years": "Revealed at the 2025 Shanghai Auto Show; pre-orders 10 July 2025; launched 31 July 2025, deliveries from the next day; production July 2025–present; L80 (2-row) deliveries from May 2026",
+   "facelifts": [
+    "April 2026 revamped L90 (LiDAR option, also for the L80)"
+   ],
+   "bodies": [
+    "5-door SUV, three rows, 6 or 7 seats (L90)",
+    "5-door SUV, two rows, 5 seats (sold as Onvo L80)"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Rear-wheel drive: W-pin rear motor (as in the Nio ET9), 85.1 kWh CALB NMC, 605 km CLTC; motor output",
+     "ps": 462,
+     "kw": 340,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "All-wheel drive: 340 kW rear + 100 kW front motor, 85.1 kWh CALB NMC, 570 km CLTC; 440 kW is the total output",
+     "ps": 598,
+     "kw": 440,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "All-wheel drive with the 60.6 kWh LFP pack obtained from a swap station, 410–425 km CLTC; 440 kW is the total output",
+     "ps": 598,
+     "kw": 440,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Onvo_L90",
+    "https://zh.wikipedia.org/wiki/乐道L90"
+   ],
+   "notes": "NT 3.0 platform, 900 V, battery swapping. Power from the text and table: 340 kW rear motor, AWD adds 100 kW front for a total of 440 kW; ps = round(340*1.36) = 462 and round(440*1.36) = 598 (infobox: 456–590 hp). The 60.6 kWh LFP row is the swap-station pack, not a factory battery option. Gearbox not stated. Market CN: sold in China, sales table only China, no other market named, so China-only. The L80 is the same car with two rows and five seats (en and zh treat L90 and L80 together). Doubt: the zh infobox gives layout only \"双电机，全轮驱动\" while en lists RWD and AWD.",
+   "miit_names": [
+    "乐道L90",
+    "乐道L80"
+   ]
+  },
+  {
+   "brand": "Rising",
+   "model": "F7",
+   "native_name": "飞凡F7",
+   "generation": "first generation (2022)",
+   "years": "Production 2022–present, model years 2023–present; launched March 2023; production sedan presented at the 2023 Auto Shanghai",
+   "facelifts": [],
+   "bodies": [
+    "5-door liftback"
+   ],
+   "trims": [
+    "Advanced (2023 Rising F7 Advanced, C-NCAP test car)"
+   ],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Rear motor, 450 Nm, 64 kWh LFP (entry model); motor output",
+     "ps": 340,
+     "kw": null,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Same rear motor, 77 kWh NMC, 576 km CLTC; motor output",
+     "ps": 340,
+     "kw": null,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Same rear motor, 90 kWh NMC, 666 km CLTC; motor output",
+     "ps": 340,
+     "kw": null,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Top trim: two motors, 700 Nm, 90 kWh (\"the same battery\"), 600 km, 0–100 km/h 3.7 s; 544 hp is the combined output",
+     "ps": 544,
+     "kw": null,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/SAIC_Rising_F7",
+    "https://en.wikipedia.org/wiki/Rising_Auto",
+    "https://zh.wikipedia.org/wiki/飞凡F7"
+   ],
+   "notes": "Model code EP35; batteries from UABS (SAIC and CATL joint venture); supports battery swapping. Power only in hp (340 hp RWD, 544 hp dual-motor), written in ps as the rule says, kw null. AWD from the infobox layout (dual-motor, all-wheel drive); the top trim is said to use \"the same battery\", read as the 90 kWh pack mentioned just before. Gearbox not stated. Market CN: sales table only China; the car was only showcased by MG at the 2024 Geneva show as the MG9 EV (prototype aka), no other market named, so China-only. Doubt: launch \"March 2023\" vs presentation at Auto Shanghai 2023; zh 飞凡F7 writes \"配备64马力发动机\" for the RWD model, which looks like a mistake for the 64 kWh battery (not used).",
+   "miit_names": [
+    "飞凡F7"
+   ]
+  },
+  {
+   "brand": "Rising",
+   "model": "R7",
+   "native_name": "飞凡R7",
+   "generation": "first generation (2022)",
+   "years": "Previewed by the ES33 concept April 2021 (Shanghai); announced 2021, on sale 2022 (zh: officially launched 27 September 2022); production 2022–present",
+   "facelifts": [
+    "2025 model year facelift (introduced at the 2024 Guangzhou Auto Show; front end in line with the Rising F7)"
+   ],
+   "bodies": [
+    "5-door coupe SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Top trim: two motors, 700 Nm, 90 kWh swappable NMC (ternary) battery, 600 km; 544 hp is the combined output",
+     "ps": 544,
+     "kw": null,
+     "gearbox": "1-speed direct-drive reduction",
+     "drive": "4WD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Rear-wheel-drive version, 340 hp; battery for this version not stated (infobox lists only 90 kWh); motor output",
+     "ps": 340,
+     "kw": null,
+     "gearbox": "1-speed direct-drive reduction",
+     "drive": "RWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/SAIC_Rising_R7",
+    "https://en.wikipedia.org/wiki/Rising_Auto",
+    "https://zh.wikipedia.org/wiki/飞凡汽车"
+   ],
+   "notes": "Model code ES33. Power only in hp (544 hp dual-motor, 340 hp RWD), written in ps, kw null. Drive: infobox layout \"Dual motor 4WD\" and \"Rear-motor, rear-wheel drive\". Gearbox from the infobox (1-speed direct-drive reduction). Motor per infobox: AC induction/asynchronous and permanent magnet. Range 600 km (infobox says NEDC). The article also says there are versions without swappable batteries (not split). Market CN: sales table only China; shown by MG at the 2024 Geneva show as the MG S9 EV (prototype aka), no other market named, so China-only. Native name 飞凡R7 from the zh Rising Auto article (飞凡汽车), which also gives the launch date 27 September 2022; no own zh article.",
+   "miit_names": [
+    "飞凡R7"
+   ]
+  },
+  {
+   "brand": "Yuanhang",
+   "model": "Y6",
+   "native_name": "远航Y6",
+   "generation": "first generation (2023)",
+   "years": "Previewed at the Yuanhang brand launch (2022 Chengdu Auto Show); revealed at the 2023 Chengdu Auto Show in August; production from 8 November 2023; on sale 18 December 2023; production 2023–2024",
+   "facelifts": [],
+   "bodies": [
+    "4-door sedan"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "81.05 kWh Eve Energy NMC, 400 Nm, 660 km CLTC (added for the 2024 model year); motor output",
+     "ps": 340,
+     "kw": 250,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "88.42 kWh Farasis NMC, 400 Nm, 720 km CLTC; motor output",
+     "ps": 340,
+     "kw": 250,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "88.42 kWh Farasis NMC, two motors, 745 Nm, 620 km CLTC; 500 kW is the combined output",
+     "ps": 680,
+     "kw": 500,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "98 kWh Eve Energy NMC, 400 Nm, 810 km CLTC; motor output",
+     "ps": 340,
+     "kw": 250,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "98 kWh Eve Energy NMC, two motors, 745 Nm, 720 km CLTC; 500 kW is the combined output",
+     "ps": 680,
+     "kw": 500,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "150 kWh, boosted two-motor powertrain, 850 Nm, 1,020 km CLTC (launch top version, no longer listed for the 2024 model year); 520 kW is the combined output",
+     "ps": 707,
+     "kw": 520,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Yuanhang_Y6",
+    "https://en.wikipedia.org/wiki/Dayun_Group",
+    "https://zh.wikipedia.org/wiki/大運集團"
+   ],
+   "notes": "Full-size fastback sedan. BHD platform (co-developed with Bosch and Huawei), 800 V. Rows from the powertrain table: RWD 250 kW, AWD 500 kW, top 150 kWh version 520 kW; ps = round(250*1.36) = 340, round(500*1.36) = 680, round(520*1.36) = 707. Doubt: the text gives 335 hp per motor (about 250 kW) and AWD as RWD plus another 335 hp front motor; the table kW values are used. Battery 81.05 kWh in the table and infobox, 81.1 kWh in the text. Gearbox not stated. Market CN: produced in Yuncheng, Shanxi; no other market named, so China-only. Yuanhang (远航汽车) is the premium EV brand of Dayun Group; the Dayun Group article reports financial problems and reorganisation from October 2024. Chinese name from the zh Dayun Group list (大運集團); no own zh article. Sales: 4,250 in China in 2024.",
+   "miit_names": [
+    "远航Y6"
+   ]
+  },
+  {
+   "brand": "Yuanhang",
+   "model": "Y7",
+   "native_name": "远航Y7",
+   "generation": "first generation (2023)",
+   "years": "Previewed at the 2022 Chengdu Auto Show; revealed at the 2023 Chengdu Auto Show in August; on sale 2023 (Dayun Group article: launched at the 2024 Beijing Auto Show in April); production 2023–2024",
+   "facelifts": [],
+   "bodies": [
+    "4-door sedan (scissor doors)"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "81.05 kWh Eve Energy NMC, 400 Nm, 660 km CLTC (added for the 2024 model year); motor output",
+     "ps": 340,
+     "kw": 250,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "88.42 kWh Farasis NMC, 400 Nm, 720 km CLTC; motor output",
+     "ps": 340,
+     "kw": 250,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "88.42 kWh Farasis NMC, two motors, 745 Nm, 620 km CLTC; 500 kW is the combined output",
+     "ps": 680,
+     "kw": 500,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "98 kWh Eve Energy NMC, 400 Nm, 810 km CLTC; motor output",
+     "ps": 340,
+     "kw": 250,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "98 kWh Eve Energy NMC, two motors, 745 Nm, 720 km CLTC; 500 kW is the combined output",
+     "ps": 680,
+     "kw": 500,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "150 kWh, boosted two-motor powertrain, 850 Nm, 1,020 km CLTC (launch top version, no longer listed for the 2024 model year); 520 kW is the combined output",
+     "ps": 707,
+     "kw": 520,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Yuanhang_Y7",
+    "https://en.wikipedia.org/wiki/Dayun_Group",
+    "https://zh.wikipedia.org/wiki/大運集團"
+   ],
+   "notes": "Full-size sedan with scissor doors (infobox). BHD platform (co-developed with Bosch and Huawei), 800 V. Rows from the powertrain table: RWD 250 kW, AWD 500 kW, top 150 kWh version 520 kW; ps = round(250*1.36) = 340, round(500*1.36) = 680, round(520*1.36) = 707. Doubt: the text gives 335 hp per motor (about 250 kW) and AWD as RWD plus another 335 hp front motor; the table kW values are used. Battery 81.05 kWh in the table and infobox, 81.1 kWh in the text. Gearbox not stated. Market CN: produced in Yuncheng, Shanxi; no other market named, so China-only. Yuanhang (远航汽车) is the premium EV brand of Dayun Group; the Dayun Group article reports financial problems and reorganisation from October 2024. Chinese name from the zh Dayun Group list (大運集團); no own zh article. Doubt: the Y7 article repeats the Y6 text and table almost word for word (same batteries, power, ranges), and its \"went on sale in 2023\" conflicts with the Dayun Group article (launched April 2024 at the Beijing show); check the manufacturer table.",
+   "miit_names": [
+    "远航Y7"
+   ]
+  },
+  {
+   "brand": "Yuanhang",
+   "model": "H8",
+   "native_name": "远航H8",
+   "generation": "first generation (2023)",
+   "years": "Previewed at the 2022 Chengdu Auto Show; revealed at the 2023 Chengdu Auto Show in August; on sale 2023 (Dayun Group article: November / December 2023 together with the Y6); production 2023–2024",
+   "facelifts": [],
+   "bodies": [
+    "5-door SUV (three rows per the Dayun Group article)"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "81.05 kWh Eve Energy NMC (infobox battery list); output per version not stated (model 250–520 kW)",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "88.42 kWh Farasis NMC (infobox battery list); output per version not stated (model 250–520 kW)",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "98 kWh Eve Energy NMC (infobox battery list); output per version not stated (model 250–520 kW)",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "150 kWh (supplier not stated) NMC (infobox battery list); output per version not stated (model 250–520 kW)",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Yuanhang_H8",
+    "https://en.wikipedia.org/wiki/Dayun_Group",
+    "https://zh.wikipedia.org/wiki/大運集團"
+   ],
+   "notes": "Mid-size crossover SUV. Article has only an infobox and an overview: batteries 81.05 / 88.42 / 98 / 150 kWh NMC, power 250–520 kW, layouts rear-motor RWD and dual-motor AWD, range 620–1,020 km CLTC, none of it split by version, so the rows carry the batteries with power null. Gearbox not stated. Market CN: produced in Yuncheng, Shanxi, no other market named, so China-only. BHD platform (Bosch and Huawei). Chinese name from the zh Dayun Group list (大運集團); no own zh article. Doubt: the infobox values are identical to the Y6 / Y7 sedans.",
+   "miit_names": [
+    "远航H8"
+   ]
+  },
+  {
+   "brand": "Yuanhang",
+   "model": "H9",
+   "native_name": "远航H9",
+   "generation": "first generation (2024)",
+   "years": "Previewed at the 2022 Chengdu Auto Show; revealed at the 2023 Chengdu Auto Show in August; on sale 2024 (Dayun Group article: May 2024); production 2024",
+   "facelifts": [],
+   "bodies": [
+    "5-door SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "81.05 kWh Eve Energy NMC (infobox battery list); output per version not stated (model 250–520 kW)",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "88.42 kWh Farasis NMC (infobox battery list); output per version not stated (model 250–520 kW)",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "98 kWh Eve Energy NMC (infobox battery list); output per version not stated (model 250–520 kW)",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "150 kWh (supplier not stated) NMC (infobox battery list); output per version not stated (model 250–520 kW)",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Yuanhang_H9",
+    "https://en.wikipedia.org/wiki/Dayun_Group",
+    "https://zh.wikipedia.org/wiki/大運集團"
+   ],
+   "notes": "Article has only an infobox and an overview: batteries 81.05 / 88.42 / 98 / 150 kWh NMC, power 250–520 kW, layouts rear-motor RWD and dual-motor AWD, range 620–1,020 km CLTC, none of it split by version, so the rows carry the batteries with power null. Gearbox not stated. Market CN: produced in Yuncheng, Shanxi, no other market named, so China-only. BHD platform (Bosch and Huawei). Chinese name from the zh Dayun Group list (大運集團); no own zh article. Doubt: the article calls it a mid-size crossover SUV, the Dayun Group article a full-size SUV; infobox values are identical to the H8 and the Y6 / Y7 sedans.",
+   "miit_names": [
+    "远航H9"
+   ]
+  },
+  {
+   "brand": "Dongfeng Aeolus",
+   "model": "A60",
+   "native_name": "东风风神A60",
+   "generation": "first generation (2011)",
+   "years": "Debuted at the November 2011 Guangzhou Auto Show; production from December 2011; on sale March 2012; infobox production 2011–present, model years 2012–present",
+   "facelifts": [
+    "first facelift (shown at Auto China, April 2014, per gallery captions only)",
+    "second facelift (October 2015: completely new front styling in line with other Fengshen models)"
+   ],
+   "bodies": [
+    "4-door sedan"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.4 L DFMA14T turbo I4 (from 2015); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.5 L DFMA15 I4, naturally aspirated; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.6 L Nissan HR16DE I4; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "2.0 L Nissan MR20DE I4; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "A60 EV (revealed October 2015, based on the pre-facelift A60): electric motor 95 hp, 226 Nm, range 200 km, top speed 130 km/h; battery capacity not stated; motor output",
+     "ps": 95,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Aeolus_A60",
+    "https://en.wikipedia.org/wiki/Aeolus_(marque)",
+    "https://zh.wikipedia.org/wiki/东风风神A60"
+   ],
+   "notes": "Subcompact sedan on the Nissan B platform (Nissan Sylphy G11 based). Engines only from the infobox, no output given anywhere in en or zh. Gearboxes in the infobox (5-speed manual, 4-speed automatic from 2015, CVT before 2015) are not tied to engines, so gearbox is null on every row. Drive FWD from the infobox layout (front-engine, front-wheel-drive, the only layout given); left null for the EV (the layout names an engine). Market CN: the article ties launch and production to China (listed in China, Dongfeng-Nissan in China); the infobox aka 'Evolute i-Pro (Russia)' has no engine data and is not tied to a version, so no export row. A60 EV: only 95 hp given, so ps=95 (hp figure), kw null. The A60 EV was renamed E70 after the facelift; E70 data (2017 motors 90 kW Dongfeng E60 / 100 kW E70, 2019- 110 kW, batteries 43.2-61.3 kWh, E70 Pro 2022 110 kW single front motor, CLTC 412 km) are left out as they belong to E70/E60; the infobox also lists an A60 EV Concept 70 kW motor (concept, left out). Doubt on years: the Aeolus (marque) article lists the A60 among former models 2011–2018, while the A60 infobox says production 2011–present. zh 东风风神A60 repeats the en text (A60 EV 95 hp, 226 Nm), nothing new. 1.4T 'from 2015' as written; the infobox gives no end date for the other engines.",
+   "miit_names": [
+    "东风风神A60"
+   ]
+  },
+  {
+   "brand": "Dongfeng Aeolus",
+   "model": "E80",
+   "native_name": "东风风神E80",
+   "generation": "first generation (E80)",
+   "years": "Launched September 2026; specification table 2026–present",
+   "facelifts": [],
+   "bodies": [
+    "5-door liftback"
+   ],
+   "trims": [
+    "515"
+   ],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Single electric motor, 160 kW, 310 Nm, 51.87 kWh battery (unique smaller pack, 365 kg), CLTC range 515 km, 0-100 km/h 7.2 s; motor output",
+     "ps": 218,
+     "kw": 160,
+     "gearbox": null,
+     "drive": null,
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dongfeng_eπ_007",
+    "https://en.wikipedia.org/wiki/Aeolus_(marque)",
+    "https://zh.wikipedia.org/wiki/东风奕派007"
+   ],
+   "notes": "Covered as a section 'Aeolus E80' of the Dongfeng eπ 007 article (en): a rebadged eπ 007 sold under the Aeolus brand, launched September 2026, with a unique smaller battery pack; data from the article's specification table row 'Aeolus E80 515' (51.87 kWh, 160 kW, 310 Nm, CLTC 515 km, 30-80% 17 min, 7.2 s, 1,657 kg). ps = round(160*1.36) = 218. Battery chemistry not stated for the E80 row. Body 5-door liftback is the eπ 007 infobox body style (E80 is a rebadge). Drive not stated for the E80 (the eπ 007 infobox lists rear-motor RWD and dual-motor AWD for the whole model), so null; gearbox not stated. Market CN: launched under the Aeolus brand with Chinese autohome source; no other market named for the E80 (the eπ 007 export name 'Dongfeng 007' is not the E80). Only the E80 version is included (no EREV E80 is mentioned). zh 东风奕派007 has nothing on the E80; no zh article on 东风风神E80. Model code E80 does not appear as a code in the article.",
+   "miit_names": [
+    "东风风神E80"
+   ]
+  },
+  {
+   "brand": "Dongfeng Aeolus",
+   "model": "Haohan",
+   "native_name": "风神 皓瀚",
+   "generation": "first generation (2023)",
+   "years": "Production 2023–present (infobox); assembled in Wuhan",
+   "facelifts": [],
+   "bodies": [
+    "5-door SUV"
+   ],
+   "trims": [
+    "Jinshang/Luxury Edition",
+    "Glory Edition"
+   ],
+   "engines": [
+    {
+     "fuel": "hybrid",
+     "cc": null,
+     "name": "HEV: DFMC15TE3 1.5 L turbo I4 (45.18% thermal efficiency) + Mach DH-i 4-speed power-split / series-parallel dual-motor system; 215 kW, 565 Nm is combined system output",
+     "ps": 292,
+     "kw": 215,
+     "gearbox": "4-speed DHT",
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Aeolus_Haohan",
+    "https://en.wikipedia.org/wiki/Aeolus_(marque)"
+   ],
+   "notes": "Compact SUV on the DSMA 2.0 platform; export name Dongfeng Mage (Mage 320 shown in Russia), also Hedmos 06 (Fukang) and GTV Kessor Pro (Cambodia) in the infobox, none with engine data. Market CN: the hybrid data are tied to the Chinese launch and China sales; no export version data. HEV combined 215 kW / 565 Nm from the text, ps = round(215*1.36) = 292. Engine code DFMC15TE3 is listed in the infobox under 'Petrol hybrid'. Gearbox '4-speed DHT (Haohan DH-i)' from the infobox; drive FWD from the infobox layout (front engine, front-wheel-drive). The infobox also lists a 7-speed DCT not tied to any engine; a plain petrol (ICE) version appears only in a reference title (carnewschina 'available in ICE, HEV, & PHEV'), not in the text, so no ICE row. The PHEV (265 kW) is the Aeolus L7 (originally 'Haohan PHEV') and goes to the L7 row; the Sky EV01 and L8Y are separate rows. Native name written '风神 皓瀚' (with a space) in the en lead; no zh article. Trim names are the grille editions in image captions.",
+   "miit_names": [
+    "风神 皓瀚"
+   ]
+  },
+  {
+   "brand": "Dongfeng Aeolus",
+   "model": "Haoji",
+   "native_name": "风神 皓极",
+   "generation": "first generation (2022)",
+   "years": "Pre-sale from 18 June 2022, launched August 2022; production 2022–present; assembled in Wuhan",
+   "facelifts": [],
+   "bodies": [
+    "5-door SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1476,
+     "name": "1.5 L DFMC15TP1 turbo I4, 150 kW at 6000 rpm (204 PS); engine output",
+     "ps": 204,
+     "kw": 150,
+     "gearbox": "7-speed dual-clutch",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "hybrid",
+     "cc": 1476,
+     "name": "MHD hybrid: 1.5 L DFMC15TE1 turbo I4 (engine 130 kW) + HD120 PMSM motor (130 kW), Li-ion battery, parallel hybrid; 180 kW (245 PS), 540 Nm is combined system output",
+     "ps": 245,
+     "kw": 180,
+     "gearbox": "e-CVT",
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Aeolus_Haoji",
+    "https://en.wikipedia.org/wiki/Aeolus_(marque)"
+   ],
+   "notes": "Compact SUV on the DSMA platform, predecessor Aeolus AX5; export name Dongfeng Huge (no export engine data). Market CN: launched in China, China sales; no other market tied to a version. Powers from the powertrain table (dfpv.com.cn source) and text: petrol 150 kW (text 204 PS, ps = round(150*1.36) = 204); hybrid combined 180 kW (text 245 PS; round(180*1.36) = 245). Doubt: petrol torque is 350 Nm in the text but 305 Nm in the table. cc 1476 from the table. Gearboxes per engine from the text (7-speed DCT petrol, E-CVT hybrid); drive FWD from the infobox layout. Battery capacity of the hybrid not stated. The plug-in hybrid Aeolus L8 (2025) and L8+ (2027 MY) are described in the same article but belong to the L8 row. Native name written '风神 皓极' (with a space) in the en lead; no zh article.",
+   "miit_names": [
+    "风神 皓极"
+   ]
+  },
+  {
+   "brand": "Dongfeng Aeolus",
+   "model": "L7",
+   "native_name": null,
+   "generation": "first generation (P57)",
+   "years": "Originally named Aeolus Haohan PHEV; as Aeolus L7 2024–present (marque list)",
+   "facelifts": [],
+   "bodies": [
+    "5-door SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "plug-in hybrid",
+     "cc": null,
+     "name": "PHEV (Mach PHREV): DFMC15TE3 1.5 L turbo I4 (engine 154 hp) + dual motors, planetary gearset with two fixed-axis gear sets; battery capacity not stated; 265 kW, 615 Nm is combined system output",
+     "ps": 360,
+     "kw": 265,
+     "gearbox": "4-speed DHT + CVT",
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Aeolus_Haohan",
+    "https://en.wikipedia.org/wiki/Aeolus_(marque)"
+   ],
+   "notes": "Covered as section 'Aeolus L7 and L8Y' of the Aeolus Haohan article (en; 'Aeolus L7' redirects there): the L7 was originally named Aeolus Haohan PHEV and is essentially the PHEV version of the Haohan. System output 265 kW / 615 Nm is the 'PHEV model' figure in the Haohan overview, ps = round(265*1.36) = 360; engine 154 hp (DFMC15TE3) from the L7 section. Gearbox '4-speed DHT + CVT (L7)' as written in the Haohan infobox. Drive FWD from the Haohan infobox layout (front engine, front-wheel-drive), which also covers the L7 (aka list). Market CN: China sales only (sales table), no other market named. Battery capacity and electric range not stated. Years 2024–present from the Aeolus (marque) list; the autohome reference (April 2024) is only a reference title. No Chinese name given in any article (no zh article), so native_name null. Model code P57 does not appear in the article.",
+   "miit_names": []
+  },
+  {
+   "brand": "Dongfeng Aeolus",
+   "model": "L8Y",
+   "native_name": null,
+   "generation": "first generation (P57a2)",
+   "years": "Launched August 2026; 2026–present",
+   "facelifts": [],
+   "bodies": [
+    "5-door SUV"
+   ],
+   "trims": [],
+   "engines": [],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Aeolus_Haohan",
+    "https://en.wikipedia.org/wiki/Aeolus_(marque)"
+   ],
+   "notes": "Only one sentence in the Aeolus Haohan article ('Aeolus L8Y' redirects there): a variant named Aeolus L8Y launched in August 2026, essentially a rebadged L7; the Aeolus (marque) list calls it a compact SUV (2026–present). No engine data, so engines empty. Doubt: the cited autohome reference title calls the L8Y a new compact pure-electric SUV (纯电SUV), which contradicts 'rebadged L7' (a PHEV); check the manufacturer table. Body 5-door SUV from the Haohan infobox. No Chinese name in the text, no zh article. Model code P57a2 does not appear.",
+   "miit_names": []
+  },
+  {
+   "brand": "Dongfeng Aeolus",
+   "model": "L8",
+   "native_name": "东风风神L8",
+   "generation": "first generation (P59)",
+   "years": "Launched 1 August 2025; production 2025–present; assembled in Wuhan",
+   "facelifts": [
+    "2027 model year update renamed Aeolus L8+ (launched 23 October 2026: revised lower bumper with active grille shutters, optional roof LiDAR with Tianyuan T800 ADAS, conventional door handles, height 1,686 mm; powertrain unchanged, only the 30.3 kWh battery)"
+   ],
+   "bodies": [
+    "5-door SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "plug-in hybrid",
+     "cc": null,
+     "name": "PHEV: DFMC15TE3 1.5 L turbo I4 (engine 110 kW) + 100 kW TZ220XY003 PMSM in 4-speed DHT, 18.06 kWh Mach LFP (CALB) battery, WLTP 82 km / CLTC 112 km; 355 hp, 615 Nm is combined system output",
+     "ps": 355,
+     "kw": null,
+     "gearbox": "4-speed DHT",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": null,
+     "name": "PHEV: DFMC15TE3 1.5 L turbo I4 (engine 110 kW) + 100 kW TZ220XY003 PMSM in 4-speed DHT, 27.01 kWh Mach LFP (CALB) battery, WLTP 125 km / CLTC 160 km; 355 hp, 615 Nm is combined system output",
+     "ps": 355,
+     "kw": null,
+     "gearbox": "4-speed DHT",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": null,
+     "name": "PHEV: DFMC15TE3 1.5 L turbo I4 (engine 110 kW) + 100 kW TZ220XY003 PMSM in 4-speed DHT, 30.32 kWh Mach LFP (CALB) battery, WLTP 142-156 km / CLTC 185-220 km (only pack of the 2027 MY L8+); 355 hp, 615 Nm is combined system output",
+     "ps": 355,
+     "kw": null,
+     "gearbox": "4-speed DHT",
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Aeolus_Haoji",
+    "https://en.wikipedia.org/wiki/Aeolus_(marque)"
+   ],
+   "notes": "Plug-in hybrid version of the Haoji (en Aeolus Haoji, section 'Aeolus L8'; 'Aeolus L8' and 'Aeolus L8+' redirect there). Launched 1 August 2025. Powertrain: Mach PHEV, 1.5 L turbo DFMC15TE3 engine 110 kW (113 kW gross) at 5,200 rpm, 240 Nm, 45.2% thermal efficiency; 4-speed series-parallel DHT with a permanent magnet synchronous traction motor 134 hp / 260 Nm (infobox: 100 kW TZ220XY003 PMSM); combined 355 hp, 615 Nm driving the front wheels. Combined output is given only in hp (355 hp), so ps = 355 (hp figure) and kw null. Drive FWD stated in the text ('driving the front wheels'). Batteries: Mach LFP by CALB, 18.06 / 27.01 / 30.32 kWh from the specification table (infobox 18.1 / 27 / 30.3); electric range WLTP 82 / 125 / 142-156 km, CLTC 112 / 160 / 185-220 km. Market CN: China sales only, Chinese sources, no other market named. 2027 MY update renamed Aeolus L8+ (launched 23 October 2026), powertrain unchanged, only the 30.3 kWh pack (WLTP 156 km); the Aeolus (marque) list also shows 'Aeolus L8+ (To be commenced)' as a separate compact SUV, a doubt. Body 5-door SUV is the Haoji body style (the L8 infobox gives none). No zh article; Chinese name 东风风神L8 from the en text. Model code P59 does not appear.",
+   "miit_names": [
+    "东风风神L8"
+   ]
+  },
+  {
+   "brand": "Dongfeng Aeolus",
+   "model": "SKY EV01",
+   "native_name": null,
+   "generation": "first generation (S01)",
+   "years": "Launched October 2023–present",
+   "facelifts": [],
+   "bodies": [
+    "5-door SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Single electric motor, 160 kW, 310 Nm, square CTP battery (capacity not stated), range 445 km or 520 km, 12.8 kWh/100 km, 0-100 km/h 6.9 s; motor output",
+     "ps": 218,
+     "kw": 160,
+     "gearbox": null,
+     "drive": null,
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Aeolus_Haohan",
+    "https://en.wikipedia.org/wiki/Aeolus_(marque)"
+   ],
+   "notes": "Covered as section 'Aeolus Sky EV01' of the Aeolus Haohan article (en; 'Aeolus Sky EV01' redirects there): battery-electric SUV based on the Haohan, launched October 2023, on the Mach-E aluminium lightweight platform. ps = round(160*1.36) = 218. Two ranges (445 / 520 km) imply two batteries, but no kWh is stated, so one row. Drive and gearbox not stated for the EV (the Haohan infobox layout names a front engine), so null. Market CN: China sales only, no other market named. Written 'Sky EV01' on Wikipedia. No Chinese name in any article, no zh article. Model code S01 does not appear.",
+   "miit_names": []
+  },
+  {
+   "brand": "Dongfeng Aeolus",
+   "model": "Yixuan",
+   "native_name": "東風風神奕炫",
+   "generation": "first generation (2019)",
+   "years": "Debuted April 2019 (Shanghai Auto Show) as D53; on sale 9 September 2019; production 2019–present",
+   "facelifts": [],
+   "bodies": [
+    "4-door sedan"
+   ],
+   "trims": [
+    "200T",
+    "230T",
+    "Mach Edition",
+    "Knight (230T automatic trims)"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 999,
+     "name": "200T: DFMC10TDS 1.0 L turbo I3, 92 kW at 5500 rpm, 196 Nm; engine output",
+     "ps": 125,
+     "kw": 92,
+     "gearbox": "manual",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1460,
+     "name": "230T: DFMA15T 1.5 L turbo I4 (infobox: DFM C15TDR), 110 kW at 5500 rpm, 230 Nm; engine output",
+     "ps": 150,
+     "kw": 110,
+     "gearbox": "6-speed DCT",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1496,
+     "name": "Mach Edition: DFMC15DR 1.5 L I4, naturally aspirated, 92 kW, 158 Nm (text); engine output",
+     "ps": 125,
+     "kw": 92,
+     "gearbox": "manual",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1496,
+     "name": "Mach Edition: DFMC15DR 1.5 L I4, naturally aspirated, 92 kW, 158 Nm (text); engine output",
+     "ps": 125,
+     "kw": 92,
+     "gearbox": "6-speed DCT",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1476,
+     "name": "Mach Edition (Turbo): DFMC15TP1 1.5 L turbo I4, 145 kW at 6000 rpm, 300 Nm; engine output",
+     "ps": 197,
+     "kw": 145,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Yixuan EV (eCMP, 2019): front-mounted permanent magnet synchronous motor 120 kW, 260 Nm, 47.7 kWh Li-ion battery, NEDC range over 400 km; motor output",
+     "ps": 163,
+     "kw": 120,
+     "gearbox": "1-speed direct drive",
+     "drive": null,
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Aeolus_Yixuan",
+    "https://en.wikipedia.org/wiki/Aeolus_(marque)",
+    "https://zh.wikipedia.org/wiki/東風風神奕炫"
+   ],
+   "notes": "Compact sedan on the CMP platform, debuted as the D53 at the 2019 Shanghai Auto Show, on sale 9 September 2019 (zh: 8 versions at launch, 69,900-100,900 yuan). Export/other names in the infobox: Dongfeng Shine (Global), Dongfeng Aeolus A30 (Egypt), Lamari Echo (Iran, assembled by Arian Pars Motor); no engine data for them, so all rows CN (powertrain table from the Chinese dfpv.com.cn site, Chinese launch and prices). Power and cc from the powertrain table, ps = round(kW*1.36): 92 kW = 125, 110 kW = 150, 145 kW = 197, 120 kW = 163. Doubts: (1) the 1.5 turbo is 'DFM C15TDR' in the infobox but 'DFMA15T' (1460 cc, 230T) in the table; (2) the Mach Edition NA DFMC15DR row in the table repeats the 200T values (92 kW at 5500 rpm, 196 Nm), while the text says 92 kW at 6000 rpm and 158 Nm, so 158 Nm used in the name; (3) the text gives 125 hp (1.0T) and 147 hp (1.5T), consistent with 92 / 110 kW. Gearboxes: infobox 5-speed manual, 6-speed DCT, 1-speed direct drive (EV); the Mach Edition text names an entry manual and an entry 6DCT Mach version (two rows), the regular Yixuan '1.0T manual' and '1.5T 6DCT' entry versions, and the Knight trims are '230T automatic'; manual speed count for each engine not stated, written 'manual'; whether the 1.0T also had the DCT is not stated. Mach Edition Turbo (DFMC15TP1, 145 kW, 300 Nm) gearbox not stated. Drive FWD from the infobox layout for petrol rows; the EV has a 'front-mounted' motor but drive is not stated, so null. Gallery caption 'pre-facelift rear' hints at a facelift, but none is described, so facelifts empty. Yixuan GS (SUV) and Yixuan Max are separate models. zh 東風風神奕炫 (traditional characters, title as written) has only launch date and price.",
+   "miit_names": [
+    "東風風神奕炫"
+   ]
+  },
+  {
+   "brand": "Dongfeng Aeolus",
+   "model": "AX7",
+   "native_name": "风神AX7",
+   "generation": "Second generation (2018)",
+   "years": "Revealed August 2018, on sale in China from September 2018; production 2018–2025",
+   "facelifts": [
+    "2020 (Aeolus AX7 Pro, 2021 model year, launched September 2020: redesigned front end, length 4650 mm, powertrain unchanged)",
+    "2021 (Aeolus AX7 Plus, launched September 2021 as AX7 Mach Edition 马赫版, 2022 model year: revised front bumper, length 4660 mm, powertrain unchanged)"
+   ],
+   "bodies": [
+    "5-door SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.6 L EP6FDTM (Prince) turbo I4, 167 PS, 245 Nm; engine output",
+     "ps": 167,
+     "kw": null,
+     "gearbox": "6-speed automatic (Aisin)",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.5 L DFMC15TP1 turbo I4 (infobox only); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "global"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Aeolus_AX7",
+    "https://en.wikipedia.org/wiki/List_of_Dongfeng_vehicles"
+   ],
+   "notes": "Second generation section of the en Aeolus AX7 article. 1.6 turbo row: text says the second generation was available to the Chinese market from September 2018 and is powered by the 1.6 turbo, 167 hp-metric (PS, so ps 167, kw null), 245 Nm, 6-speed Aisin automatic, front wheels; market CN, drive FWD from the text. 1.5 DFMC15TP1 row: only in the generation infobox engine list, no output, no market; infobox transmissions 5-speed manual and 6-speed automatic are not tied to an engine, so gearbox null; drive FWD from the generation infobox layout (Front-engine, front-wheel-drive, the only layout there; the model-level infobox says FWD / AWD for the whole nameplate 2014–2025 without tying AWD to a generation). Market of the 1.5 row left global: the generation infobox also names an Iranian version (Arsham Mars C300) without engine data. Facelifts: AX7 Pro and AX7 Plus/Mach Edition, both with the powertrain unchanged. cc not stated. Chinese name 风神AX7 from the List of Dongfeng vehicles table (Aeolus section). No zh article found (zh search for 风神AX7 gave nothing relevant).",
+   "miit_names": [
+    "风神AX7"
+   ]
+  },
+  {
+   "brand": "Dongfeng Aeolus",
+   "model": "EX1",
+   "native_name": "风神EX1",
+   "generation": "first generation (2020)",
+   "years": "Unveiled at the 2019 Chengdu Auto Show; sold 2020–2021 (List of Dongfeng vehicles); relaunched as Dongfeng EV EX1 under the Dongfeng EV brand as of December 2020",
+   "facelifts": [],
+   "bodies": [
+    "5-door hatchback"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV: permanent magnet synchronous motor 33 kW; 26.8 kWh Li-ion battery (Renault City K-ZE infobox); motor output",
+     "ps": 45,
+     "kw": 33,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Renault_Kwid",
+    "https://en.wikipedia.org/wiki/Aeolus_(marque)",
+    "https://en.wikipedia.org/wiki/List_of_Dongfeng_vehicles"
+   ],
+   "notes": "No own article: Aeolus EX1 links to the Renault Kwid article, section Renault City K-ZE / Dongfeng brands-badged models. The EX1 sentence gives only the motor output 33 kW (hp-metric), ps = round(33*1.36) = 45. Body 5-door hatchback, motor type, front motor front-wheel-drive layout and the 26.8 kWh Li-ion battery come from the Renault City K-ZE infobox, which lists 'Dongfeng Aeolus EX1' among its aka names (the other battery, 27.4 kWh, is tagged Dacia Spring); the EX1 sentence itself does not state drive or battery. Doubt: List of Dongfeng vehicles calls the EX1 a 'rebadged Dongfeng Nammi EX' and gives 2020–2021, while the Kwid article says it was relaunched as Dongfeng EV EX1 as of December 2020 (that claim is tagged citation needed). NEDC range 271 km is stated for the City K-ZE, not for the EX1. Gearbox not stated. Market CN: shown at the Chengdu Auto Show, no other market named for the EX1 (China-only). Later Dongfeng EV EX1 Pro and Nano Box are other brands, not listed as facelifts. Chinese name 风神EX1 from the List of Dongfeng vehicles (discontinued Aeolus table). No zh article found.",
+   "miit_names": [
+    "风神EX1"
+   ]
+  },
+  {
+   "brand": "Dongfeng Aeolus",
+   "model": "Yixuan GS",
+   "native_name": "风神奕炫GS",
+   "generation": "first generation (2020)",
+   "years": "Debuted May 2020; production 2020–present",
+   "facelifts": [],
+   "bodies": [
+    "5-door SUV"
+   ],
+   "trims": [
+    "200T (1.0 L)",
+    "230T (1.5 L)"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 999,
+     "name": "200T: 1.0 L DFMC10TDS turbo I3 (co-developed with PSA), 92 kW at 5500 rpm; engine output",
+     "ps": 125,
+     "kw": 92,
+     "gearbox": "5-speed manual",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1460,
+     "name": "230T: 1.5 L DFMA15T turbo I4, 110 kW at 5500 rpm; engine output",
+     "ps": 150,
+     "kw": 110,
+     "gearbox": "5-speed manual or 6-speed DCT",
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Aeolus_Yixuan_GS",
+    "https://en.wikipedia.org/wiki/List_of_Dongfeng_vehicles"
+   ],
+   "notes": "SUV version of the Aeolus Yixuan sedan on the CMP platform; known as Yixuan RV during development, aka Aeolus Shine GS. Power from the engines table (cites the official dfpv.com.cn config table): 92 kW and 110 kW, ps = round(kW*1.36) = 125 and 150 (text and infobox also say 125 PS and 150 PS); cc 999 and 1460 from the table. Gearbox from the text: 1.0 turbo with 5-speed manual; 1.5 turbo with 5-speed manual or 6-speed DCT. Drive FWD from the infobox layout (the only layout given). Doubt: torque is swapped between text and table (text 1.0 = 230 Nm, 1.5 = 196 Nm; table 1.0 = 196 Nm, 1.5 = 230 Nm). Market CN: price listed in yuan and the table is the Chinese official config page; the only other country named is Belarus in an external link (Aeolus official website in Belarus), with no engine data. Trims 200T and 230T are the model names in the table. Chinese name 风神奕炫GS from the List of Dongfeng vehicles. No zh article on the GS (zh 東風風神奕炫 covers the sedan only).",
+   "miit_names": [
+    "风神奕炫GS"
+   ]
+  },
+  {
+   "brand": "Dongfeng Aeolus",
+   "model": "Yixuan Max",
+   "native_name": "风神奕炫MAX",
+   "generation": "first generation (2021)",
+   "years": "Launched at the 2021 Shanghai Auto Show; production 2021–2025",
+   "facelifts": [],
+   "bodies": [
+    "4-door sedan"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1476,
+     "name": "1.5 L turbo I4 (C15TDR in text and infobox, DFMC15TP1 in the table), 140 kW at 5200 rpm, 300 Nm; engine output",
+     "ps": 190,
+     "kw": 140,
+     "gearbox": "7-speed DCT",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "hybrid",
+     "cc": 1476,
+     "name": "Hybrid: 1.5 L DFMC15TE1 turbo I4 (engine 120 kW, 230 Nm) + HD120 motor (130 kW, 300 Nm); 151 kW is total system output; battery not stated",
+     "ps": 205,
+     "kw": 151,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Yixuan Max EV: single permanent magnet synchronous motor (EV500), 124.5 kW (text 167 hp), 400 km NEDC, powertrain carried over from the Yixuan EV; motor output; battery not stated",
+     "ps": 169,
+     "kw": 124.5,
+     "gearbox": "1-speed direct drive",
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Aeolus_Yixuan_Max",
+    "https://en.wikipedia.org/wiki/List_of_Dongfeng_vehicles"
+   ],
+   "notes": "Model code G35, DSMA platform; aka Dongfeng Shine Max (Iran) and Dongfeng A60 Max (Middle East), no engine data for those markets. Market CN: launched at the 2021 Shanghai Auto Show and the powertrain table cites the Chinese official config page dfpv.com.cn. Petrol: text gives C15TDR 140 kW, 300 Nm, 7-speed DCT; table gives DFMC15TP1 (1476 cc) 140 kW at 5200 rpm; ps = round(140*1.36) = 190. Doubt: infobox powerout says 151 kW for C15TDR, which equals the hybrid total in the table; the table fuel economy row also mentions a manual, but no manual gearbox is listed anywhere else, so gearbox is the 7-speed DCT from the text. Hybrid: table gives engine 120 kW, motor 130 kW, total 151 kW, 4.3 L/100 km; ps = round(151*1.36) = 205; the article says 'hybrid' and never plug-in, so fuel hybrid; text says the HD120 powertrain 'produce 120 kW' (conflicts with the table total); gearbox not stated (infobox lists only 7-speed DCT and 1-speed EV). EV: infobox 124.5 kW (EV), text 167 hp single motor; ps = round(124.5*1.36) = 169; gearbox 1-speed direct drive from the infobox '(EV)' line; battery not stated. Drive FWD from the infobox layout (Front-engine, front-wheel-drive, the only layout given) for all rows. Chinese name 风神奕炫MAX from the List of Dongfeng vehicles. No zh article.",
+   "miit_names": [
+    "风神奕炫MAX"
+   ]
+  },
+  {
+   "brand": "BAW",
+   "model": "Ruisheng M8",
+   "native_name": "锐胜M8",
+   "generation": "first generation (2025)",
+   "years": "Production 2025–present",
+   "facelifts": [],
+   "bodies": [
+    "5-door minivan (7 or 9 seats)"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "2.0 L LQ481QSF I4 petrol, 122 PS, 175 Nm; engine output",
+     "ps": 122,
+     "kw": null,
+     "gearbox": "5-speed manual",
+     "drive": "RWD",
+     "market": "global"
+    },
+    {
+     "fuel": "range extender",
+     "cc": null,
+     "name": "REEV: 1.5 L H15RT turbo I4 (generator) + motor, 35 kWh LFP CATL battery; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "single-speed gear reduction",
+     "drive": "RWD",
+     "market": "global"
+    },
+    {
+     "fuel": "range extender",
+     "cc": null,
+     "name": "REEV: 1.5 L H15RT turbo I4 (generator) + motor, 46 kWh LFP CATL battery, 230 km CLTC electric range, 1420 km combined, 65 L tank; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "single-speed gear reduction",
+     "drive": "RWD",
+     "market": "global"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV: rear permanent magnet synchronous motor 170 kW, 81 kWh LFP CATL battery, 505 km CLTC; motor output",
+     "ps": 231,
+     "kw": 170,
+     "gearbox": "single-speed gear reduction",
+     "drive": "RWD",
+     "market": "global"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV: rear permanent magnet synchronous motor 170 kW, 92 kWh LFP CATL battery, 560 km CLTC; motor output",
+     "ps": 231,
+     "kw": 170,
+     "gearbox": "single-speed gear reduction",
+     "drive": "RWD",
+     "market": "global"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV (Thailand): front motor; output and battery not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "TH"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/BAW_Ruisheng_M8"
+   ],
+   "notes": "Based on the extended platform of the Ruisheng Wangpai M7; NEV versions sold as Ruisheng M8 NEV. Market: the article never ties a version to China (built in Qingdao, China and Purwakarta, Indonesia; aka BAW M8 for export), so rows are global except the Thailand EV layout line. Petrol: text says the only ICE option is a 2.0 L 'pure gasoline engine plus CNG', 122 PS, 175 Nm, 5-speed manual; infobox calls it 'Petrol + CNG'; the CNG version is left out, the petrol row kept (doubt: the article may mean one bi-fuel engine). Drive from the infobox layout lines: ICE front-engine RWD, EV rear-motor RWD, EV Thailand front-motor FWD, REEV front-engine rear-motor RWD. EV: text ties the 170 kW rear motor to the EV with 92 kWh (560 km CLTC) or 81 kWh (505 km CLTC); ps = round(170*1.36) = 231. REEV: text gives a 1.5 L turbo, 46 kWh battery, 65 L tank, 230 km CLTC electric and 1420 km combined; infobox gives 35 or 46 kWh, 180–230 km electric, 1370–1420 km combined, and labels the engine 'REEV + CNG' H15RT; REEV motor output not stated (the infobox gives one 170 kW motor without tying it to EV or REEV, the text ties it to the EV only). Doubt: the NEV section first says EV range up to 310 km and REEV up to 600 km, which contradicts the 505–560 km and 1420 km figures (same numbers as the M7 article). Gearbox: infobox ICE 5-speed manual, EV/REEV single-speed gear reduction. cc not stated. No zh article (zh BAW article 北京汽车制造厂 does not mention the model).",
+   "miit_names": [
+    "锐胜M8"
+   ]
+  },
+  {
+   "brand": "BAW",
+   "model": "Ruisheng Wangpai M7",
+   "native_name": "锐胜王牌M7",
+   "generation": "first generation (2022)",
+   "years": "Production 2022–present",
+   "facelifts": [],
+   "bodies": [
+    "5-door minivan (2, 5 or 7 seats; 9-seat long-wheelbase version 5230 mm, wheelbase 3200 mm)"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.6 L 4A15J2 turbo I4, 124 hp, 161 Nm; engine output",
+     "ps": 124,
+     "kw": null,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "2.0 L LQ481QFB I4, 144 hp, 200 Nm; engine output",
+     "ps": 144,
+     "kw": null,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "global"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV (E-M7): LFP battery, fast charge 30 to 80 % in 45 min, range up to 310 km; output and battery size not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "range extender",
+     "cc": null,
+     "name": "Extended-range: LFP battery, range up to 600 km; engine, output and battery size not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "global"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/BAW_Ruisheng_Wangpai_M7"
+   ],
+   "notes": "Name in English given as Ruisheng Ace M7; aka Link Tour M8/E-M8 (2024–2026) and EMC 9 (Italy). Market: built in Qingdao, China, but the article never ties a version to China and names Italy for the EMC 9, so rows are global. Power from the text with cvt hp to kW (order flipped): 124 hp and 144 hp, put in ps per the hp-only rule, kw null. Gearbox: infobox lists 5-speed manual and 8-speed automatic without tying them to an engine, so null. Drive RWD for the petrol rows from the infobox layout (Front-engine, rear-wheel-drive, the only layout given); for EV and range extender drive left null because that front-engine layout is not tied to them. Gasoline with CNG version left out. The BAW Vala (自由王国, 2024) camper van based on the Ruisheng Wangpai E-M7 is a separate variant with a retro front end, no data. cc not stated. No zh article (zh 北京汽车制造厂 does not mention the model).",
+   "miit_names": [
+    "锐胜王牌M7"
+   ]
+  },
+  {
+   "brand": "Ford",
+   "model": "Territory",
+   "native_name": "福特领界",
+   "generation": "First generation (CX743; 2018)",
+   "years": "Introduced at the 2018 Chengdu Auto Show (September 2018); on sale early 2019; production 2018–2022; Territory EV released in China August 2019",
+   "facelifts": [
+    "2020 (mild refresh in early 2020 before export launch: gloss black grille with new pattern, restyled LED taillights)"
+   ],
+   "bodies": [
+    "5-door SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.5 L EcoBoost 145 (JX4G15C6L, based on JMC/AVL JX4G15) turbo I4, Miller cycle, 138 hp, 225 Nm; engine output",
+     "ps": 138,
+     "kw": null,
+     "gearbox": "6-speed manual or CVT",
+     "drive": "FWD",
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.5 L EcoBoost 145 (JX4G15C6L) turbo I4 with 48 V mild hybrid; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.5 L EcoBoost 145 (JX4G15C6L) turbo I4, 141 hp, 225 Nm; engine output",
+     "ps": 141,
+     "kw": null,
+     "gearbox": "6-speed manual or CVT",
+     "drive": "FWD",
+     "market": "AR"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.5 L EcoBoost 145 (JX4G15C6L) turbo I4, 141 hp, 225 Nm; engine output",
+     "ps": 141,
+     "kw": null,
+     "gearbox": "6-speed manual or CVT",
+     "drive": "FWD",
+     "market": "PH"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.5 L EcoBoost 145 (JX4G15C6L) turbo I4, 141 hp, 225 Nm; engine output",
+     "ps": 141,
+     "kw": null,
+     "gearbox": "6-speed manual or CVT",
+     "drive": "FWD",
+     "market": "KH"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.5 L EcoBoost 145 (JX4G15C6L) turbo I4, 141 hp, 225 Nm; engine output",
+     "ps": 141,
+     "kw": null,
+     "gearbox": "6-speed manual or CVT",
+     "drive": "FWD",
+     "market": "LA"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.5 L EcoBoost 145 (JX4G15C6L) turbo I4, 141 hp, 225 Nm; engine output",
+     "ps": 141,
+     "kw": null,
+     "gearbox": "6-speed manual or CVT",
+     "drive": "FWD",
+     "market": "CL"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.5 L EcoBoost 145 (JX4G15C6L) turbo I4, 141 hp, 225 Nm; engine output",
+     "ps": 141,
+     "kw": null,
+     "gearbox": "6-speed manual or CVT",
+     "drive": "FWD",
+     "market": "VN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.5 L EcoBoost 145 (JX4G15C6L) turbo I4, 148 hp, 225 Nm; engine output",
+     "ps": 148,
+     "kw": null,
+     "gearbox": "6-speed manual or CVT",
+     "drive": "FWD",
+     "market": "BR"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Territory EV: permanent magnet synchronous motor 120 kW, 49.14 kWh liquid-cooled battery, 360 km NEDC; motor output",
+     "ps": 163,
+     "kw": 120,
+     "gearbox": "1-speed direct drive",
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ford_Territory_(China)",
+    "https://zh.wikipedia.org/wiki/福特领界"
+   ],
+   "notes": "JMC-Ford built in Nanchang, a rebadged and modified JMC Yusheng S330 (驭胜S330). Power: the article gives hp only (138 hp generally; 141 hp in Argentina, the Philippines, Cambodia, Laos, Chile and Vietnam; 148 hp in Brazil), so the hp numbers are in ps and kw is null. Market: the 138 hp rating has no market named (doubt: it may be the China rating, the article does not say), so global; export ratings get one row per named market; the 48 V mild hybrid is stated as 'available in China', output not stated, gearbox not stated. Territory EV: released in China August 2019, 120 kW, ps = round(120*1.36) = 163, 49.14 kWh liquid-cooled battery, 360 km NEDC, 1-speed direct drive (infobox '(EV)' line). Gearbox for petrol rows from the generation infobox (6-speed manual and CVT, the only petrol gearboxes, not tied to a market or version). Drive FWD from the model infobox layout (Front-engine, front-wheel-drive, the only layout given), applied to all rows including the EV. cc not stated. zh 福特领界 is a translation of the en article with the same values and no extra data; Chinese name 福特领界 from both. The 2022 successor is sold in China as the Equator Sport (领睿) and exported as the second generation Territory.",
+   "miit_names": [
+    "福特领界"
    ]
   }
  ]
