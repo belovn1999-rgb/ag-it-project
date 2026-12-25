@@ -285,7 +285,12 @@ def table_same(t, engine, kw):
     if kind != fam:
         return False
     if fam == "ev":
-        return bool(kw and t.get("motor_kw") and abs(t["motor_kw"] - kw) <= 2)
+        if kw and t.get("motor_kw"):
+            return abs(t["motor_kw"] - kw) <= 2
+        # 25.12: Wikipedia often gives no motor power for a Chinese EV («EV, 47.5 kWh battery, motor power not
+        # stated»): the same battery (kWh ± 1, as both names write it) is the same version.
+        ours_kwh, their_kwh = kr.kwh(engine.get("name")), kr.kwh(t.get("name"))
+        return bool(ours_kwh and their_kwh and abs(ours_kwh - their_kwh) <= 1.0)
     if engine.get("cc") and t.get("cc") and abs(engine["cc"] - t["cc"]) > 60:
         return False
     ps = engine.get("ps")
@@ -296,6 +301,11 @@ def table_same(t, engine, kw):
             m = re.search(r"(?<![\d.])([0-4]\.\d)\s?(?:L|T|TSI|TFSI)?\b", engine.get("name") or "")
             cc = round(float(m.group(1)) * 1000) if m else None
         return bool(cc and t.get("cc") and abs(cc - t["cc"]) <= 60)
+    if fam == "phev" and t.get("motor_kw") and not t.get("power_kw") and not t.get("power_ps"):
+        # 25.12: a range extender's table gives only the drive motor (Aito M7 «1.5T EREV 227 kW RWD»): the same
+        # displacement (checked above) and the same motor — our kW or a «NNN kW motor» of our name.
+        motors = {int(m) for m in re.findall(r"(\d{2,3}) ?kW", engine.get("name") or "")} | ({round(kw)} if kw else set())
+        return any(abs(t["motor_kw"] - m) <= 2 for m in motors)
     power = (kw and t.get("power_kw") and abs(t["power_kw"] - kw) <= 2) or (ps and t.get("power_ps") and abs(t["power_ps"] - ps) <= 3)
     if not power:
         return False
