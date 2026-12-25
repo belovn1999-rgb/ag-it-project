@@ -494,6 +494,11 @@ Hyundai, Kia, Mazda, Honda, Dacia, Mini, Mitsubishi, Suzuki, Jeep, Land Rover, P
 ParuVendu — порталы на паузе. Исправлено 25.12: AMG GT 63 S узнаётся как AMG GT (раньше — S-класс); EQS SUV на otomoto 0 → 8;
 Abarth 500C, Lancia Ypsilon, Honda CRX, Hyundai H-1, Subaru B9 Tribeca — кодами порталов. Ещё 861 модель — очередь отдельного чата.
 
+**Кузов «хэтчбек» на otomoto (25.12, `082f5b43`, не выложено):** программа брала «Kompakt» и «Auta miejskie», но не «Auta małe» (`mini`).
+Вживую с кузовом «хэтчбек», было → стало: Fiat 500 135 → 411, Kia Picanto 57 → 179, Toyota Aygo 112 → 294, Yaris 1 276 → 1 339, Golf
+1 555 → 1 569. Сверка 24–25.12 этого не показала: в её подборках кузов не задан. Кузова остальных порталов сверены только по коду.
+EQS и EQE на otomoto ищутся без SUV (у портала один код). В старой программе (`mobile.html`) хэтчбек otomoto не правился.
+
 **Что было не так и исправлено** (числа вживую 24.12, было → стало):
 
 | Причина | Где | Пример |
