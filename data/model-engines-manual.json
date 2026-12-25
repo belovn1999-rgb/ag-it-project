@@ -4444,6 +4444,102 @@
     "ADAC (data/adac-versions.json, adac-details.json): AMG SL 43 — «Mild-Hybrid», с 2022-07",
     "реестр ЕС (data/eea-registrations.json): 1991 см³ 280 кВт — гибрид (27 стран)"
    ]
+  },
+  {
+   "match": {
+    "Марка": "Jaguar",
+    "Модель": "E-Pace",
+    "Поколение": "E-Pace",
+    "Этап": "рестайлинг",
+    "Мощность, л.с.": "163",
+    "Топливо": "дизель",
+    "Коробка": "автомат"
+   },
+   "set": {
+    "Версия": "E-Pace D165 FWD",
+    "Коробка": "механика",
+    "Привод": "передний",
+    "Мягкий гибрид": null
+   },
+   "copy": true,
+   "why": "D165 с механикой и передним приводом — без 48 В (E-Pace, 3а.178)",
+   "source": [
+    "ADAC (data/adac-versions.json): Jaguar E-Pace D165 FWD, 2021-02–2022-04",
+    "реестр ЕС (data/eea-registrations.json): 1 998 см³ 120 кВт — и обычный дизель, и дизель-гибрид, 2021–2025",
+    "JLR WLTP insert: D165 manual FWD — без MHEV, D165 AWD automatic — MHEV"
+   ]
+  },
+  {
+   "match": {
+    "Марка": "Land Rover",
+    "Модель": "Discovery Sport",
+    "Поколение": "Discovery Sport",
+    "Этап": "рестайлинг",
+    "Мощность, л.с.": "163",
+    "Топливо": "дизель",
+    "Коробка": "автомат"
+   },
+   "set": {
+    "Версия": "Discovery Sport D165 FWD",
+    "Коробка": "механика",
+    "Привод": "передний",
+    "Мягкий гибрид": null
+   },
+   "copy": true,
+   "why": "D165 с механикой и передним приводом — без 48 В (Discovery Sport, 3а.178)",
+   "source": [
+    "ADAC (data/adac-versions.json): Land Rover Discovery Sport D165 FWD, 2020-09–2023-01",
+    "реестр ЕС (data/eea-registrations.json): 1 998 см³ 120 кВт — и обычный дизель, и дизель-гибрид, 2021–2025",
+    "JLR technical data MY21 и немецкая Википедия (docs/MODEL-MILD-HYBRIDS.md): D165 FWD с механикой — без 48 В"
+   ]
+  },
+  {
+   "match": {
+    "Марка": "Land Rover",
+    "Модель": "Range Rover Evoque",
+    "Поколение": "Range Rover Evoque II",
+    "Этап": "рестайлинг",
+    "Мощность, л.с.": "163",
+    "Топливо": "дизель",
+    "Коробка": "автомат"
+   },
+   "set": {
+    "Версия": "Range Rover Evoque D165 FWD",
+    "Коробка": "механика",
+    "Привод": "передний",
+    "Мягкий гибрид": null
+   },
+   "copy": true,
+   "why": "D165 с механикой и передним приводом — без 48 В (Range Rover Evoque, 3а.178)",
+   "source": [
+    "ADAC (data/adac-versions.json): Land Rover Range Rover Evoque D165 S FWD, 2024-04–2024-10",
+    "реестр ЕС (data/eea-registrations.json): 1 998 см³ 120 кВт — и обычный дизель, и дизель-гибрид, 2021–2025",
+    "JLR technical data MY21 и немецкая Википедия (docs/MODEL-MILD-HYBRIDS.md): D165 FWD с механикой — без 48 В"
+   ]
+  },
+  {
+   "match": {
+    "Марка": "Land Rover",
+    "Модель": "Range Rover Evoque",
+    "Поколение": "Range Rover Evoque II",
+    "Этап": "дорестайлинг",
+    "Мощность, л.с.": "163",
+    "Топливо": "дизель",
+    "Коробка": "автомат"
+   },
+   "set": {
+    "Версия": "Range Rover Evoque D165 FWD",
+    "Коробка": "механика",
+    "Привод": "передний",
+    "Мягкий гибрид": null
+   },
+   "copy": true,
+   "why": "D165 с механикой и передним приводом — без 48 В (Range Rover Evoque, 3а.178)",
+   "source": [
+    "ADAC (data/adac-versions.json): дорестайлинг — в реестре ЕС с 2021, JLR WLTP insert Evoque",
+    "реестр ЕС (data/eea-registrations.json): 1 998 см³ 120 кВт — и обычный дизель, и дизель-гибрид, 2021–2025",
+    "JLR technical data MY21 и немецкая Википедия (docs/MODEL-MILD-HYBRIDS.md): D165 FWD с механикой — без 48 В"
+   ]
   }
  ]
 }
