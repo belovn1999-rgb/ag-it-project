@@ -1,5 +1,5 @@
 {
- "source": "Wikipedia (en, zh), collected 2026-12-08 (MediaWiki API; index.php?action=raw where rate-limited); 2026-12-24: 46 generations of Haval, Geely, LEVC, Baojun, Huajing, Wuling, Lynk & Co added (models of the manufacturer tables from VIN Check without a catalog row); 2026-12-24: 33 generations of BYD, Changan, Xpeng added (same reason); 2026-12-24: 17 generations of Aito, Arcfox, Fang Cheng Bao added (same reason); Aiways U5, U6 (24.12); 2026-12-25: 23 generations of Cadillac, Ora, Tank, Wey (same reason); 2026-12-25: 41 generations of Ford, Lincoln, Avatr, Deepal, Skyworth, GAC Trumpchi (same reason); 2026-12-25: 27 China-market generations of Chevrolet, Honda, Hyundai (same reason); 2026-12-25: 49 generations of GAC Aion, Hyptec, Luxeed, Maextro, SAIC, Stelato, BMW, Exeed, SWM, Volvo (same reason); 2026-12-25: 28 generations of China-market Hyundai, Chevrolet, Beijing, Voyah (same reason); 2026-12-25: 6 generations of IM Motors (same reason); 2026-12-25: 18 generations of Borgward, Geometry, China-market Toyota and Volkswagen (same reason); 2026-12-25: 15 generations of Changan Nevo and Lumin, Xpeng P7+, Zotye (same reason); 2026-12-25: Lotus Eletre and Emeya (same reason); 2026-12-25: 5 Denza generations (same reason); 2026-12-25: Cadillac ATS, Volvo EX90, Volvo XC60 first generation (same reason); 2026-12-25: Cadillac CT6 I, Geely Emgrand SS11, Galaxy L7, Li L8 II, Lincoln Nautilus U540 (same reason); 2026-12-25: 7 generations of Geely (Boyue REV, Emgrand SS21, Haoyue L, Icon, Preface L Plus, Xingyue L Plus) and Radar RD6 (same reason); 2026-12-25: 11 older BYD generations (F3, Qin, Qin Pro, Song, Song Max, Yuan, e1, e2, e3, e5) (same reason); 2026-12-25: 20 generations (Dayun, Ford Edge/Escape/Everest, Geely Binrui, Hyundai Creta/Elantra XD/Mingyu/Santa Fe DM/Tucson LM, Livan 7, Onvo, Rising, Yuanhang) (same reason; «RWD or AWD» drive left empty); 2026-12-25: 9 Dongfeng Aeolus generations (same reason); 2026-12-25: Aeolus AX7 II, EX1, Yixuan GS, Yixuan Max, BAW Ruisheng M8 and Wangpai M7, Ford Territory CX743 (same reason); 2026-12-25: 8 older Dongfeng Aeolus generations and Dongfeng A9 (same reason); 2026-12-25: Enovate ME5 and ME7, GAC Trumpchi Emkoo, GS4 Plus, GS4 Max, M-Hero 917, M817, X700 (same reason); 2026-12-25: 10 old Geely generations 2005-2015 (same reason); 2026-12-25: Denza N7 and X, Geely Emgrand L/S/III, Haoyue I, Jiaji, Yuanjing X3, Yuanjing X6 II (same reason); 2026-12-25: BYD G5, G6, S6, e6 (same reason); 2026-12-25: BYD F0, L3, M6 (2010), Changan Alsvin III, CS15, CS35, CS55, CS85, CS95, Raeton, Raeton CC (same reason; several gearboxes or drives for one version left empty); 2026-12-25: Kia Cerato LD, Forte BD (K3), K5 JF for Kia China tables (same reason); 2026-12-25: Changan Oshan Changxing, X70A, Changan Alsvin V5, BenBen II, CX70, Eado DT and Alsvin V7, Honor S, Linmax (same reason)",
+ "source": "Wikipedia (en, zh), collected 2026-12-08 (MediaWiki API; index.php?action=raw where rate-limited); 2026-12-24: 46 generations of Haval, Geely, LEVC, Baojun, Huajing, Wuling, Lynk & Co added (models of the manufacturer tables from VIN Check without a catalog row); 2026-12-24: 33 generations of BYD, Changan, Xpeng added (same reason); 2026-12-24: 17 generations of Aito, Arcfox, Fang Cheng Bao added (same reason); Aiways U5, U6 (24.12); 2026-12-25: 23 generations of Cadillac, Ora, Tank, Wey (same reason); 2026-12-25: 41 generations of Ford, Lincoln, Avatr, Deepal, Skyworth, GAC Trumpchi (same reason); 2026-12-25: 27 China-market generations of Chevrolet, Honda, Hyundai (same reason); 2026-12-25: 49 generations of GAC Aion, Hyptec, Luxeed, Maextro, SAIC, Stelato, BMW, Exeed, SWM, Volvo (same reason); 2026-12-25: 28 generations of China-market Hyundai, Chevrolet, Beijing, Voyah (same reason); 2026-12-25: 6 generations of IM Motors (same reason); 2026-12-25: 18 generations of Borgward, Geometry, China-market Toyota and Volkswagen (same reason); 2026-12-25: 15 generations of Changan Nevo and Lumin, Xpeng P7+, Zotye (same reason); 2026-12-25: Lotus Eletre and Emeya (same reason); 2026-12-25: 5 Denza generations (same reason); 2026-12-25: Cadillac ATS, Volvo EX90, Volvo XC60 first generation (same reason); 2026-12-25: Cadillac CT6 I, Geely Emgrand SS11, Galaxy L7, Li L8 II, Lincoln Nautilus U540 (same reason); 2026-12-25: 7 generations of Geely (Boyue REV, Emgrand SS21, Haoyue L, Icon, Preface L Plus, Xingyue L Plus) and Radar RD6 (same reason); 2026-12-25: 11 older BYD generations (F3, Qin, Qin Pro, Song, Song Max, Yuan, e1, e2, e3, e5) (same reason); 2026-12-25: 20 generations (Dayun, Ford Edge/Escape/Everest, Geely Binrui, Hyundai Creta/Elantra XD/Mingyu/Santa Fe DM/Tucson LM, Livan 7, Onvo, Rising, Yuanhang) (same reason; «RWD or AWD» drive left empty); 2026-12-25: 9 Dongfeng Aeolus generations (same reason); 2026-12-25: Aeolus AX7 II, EX1, Yixuan GS, Yixuan Max, BAW Ruisheng M8 and Wangpai M7, Ford Territory CX743 (same reason); 2026-12-25: 8 older Dongfeng Aeolus generations and Dongfeng A9 (same reason); 2026-12-25: Enovate ME5 and ME7, GAC Trumpchi Emkoo, GS4 Plus, GS4 Max, M-Hero 917, M817, X700 (same reason); 2026-12-25: 10 old Geely generations 2005-2015 (same reason); 2026-12-25: Denza N7 and X, Geely Emgrand L/S/III, Haoyue I, Jiaji, Yuanjing X3, Yuanjing X6 II (same reason); 2026-12-25: BYD G5, G6, S6, e6 (same reason); 2026-12-25: BYD F0, L3, M6 (2010), Changan Alsvin III, CS15, CS35, CS55, CS85, CS95, Raeton, Raeton CC (same reason; several gearboxes or drives for one version left empty); 2026-12-25: Kia Cerato LD, Forte BD (K3), K5 JF for Kia China tables (same reason); 2026-12-25: Changan Oshan Changxing, X70A, Changan Alsvin V5, BenBen II, CX70, Eado DT and Alsvin V7, Honor S, Linmax (same reason); 2026-12-25: Kia Forte TD and Furuidi, Rio QB and FB/UC (China/Russia), Wey Lanshan, Mocha (same reason)",
  "rows": [
   {
    "brand": "BYD",
@@ -37260,6 +37260,382 @@
    "miit_names": [
     "凌轩"
    ]
+  },
+  {
+   "brand": "Kia",
+   "model": "Forte",
+   "native_name": "福瑞迪",
+   "generation": "First generation (TD; 2008)",
+   "years": "Production 2008–2012; China 2009–2017 (infobox; Dongfeng Yueda Kia, Yancheng); Iran 2013–2020; model years 2010–2013 (North America), 2011–2013 (Forte5); Korean sedan on sale 22 August 2008; China launch 2009 (Furuidi unveiled at Nanjing International Expo Centre)",
+   "facelifts": [
+    "2011 facelift (Malaysia text: six-speed automatic with paddle shifters; table: 6-speed automatic with paddle shift for the 1.6 Gamma as of the 2011 model)",
+    "Forte R: facelifted Forte Furuidi for China (text: \"Forte (later Forte R for the facelifted model)\"), sold until the 2017 ND successor"
+   ],
+   "bodies": [
+    "4-door sedan",
+    "5-door hatchback (Forte5)",
+    "2-door coupé (Forte Koup; Kia Shuma in China)"
+   ],
+   "trims": [
+    "LX, EX, SX (US 2010)",
+    "Koup EX, SX (US)",
+    "LX, EX, SX (Canada)"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1591,
+     "name": "1.6 L Gamma MPi CVVT I4 (link G4FC); text: China Furuidi available with the 1.6 Gamma; 128 PS, 15.9 kgf.m from the Powertrains table (no market; exactly one petrol 1.6 Gamma row)",
+     "ps": 128,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1998,
+     "name": "2.0 L Theta II MPi I4 (infobox, link G4KD; the China text says \"2.0-litre Theta\"); 156 PS, 19.8 kgf.m from the Powertrains table (no market; exactly one 2.0 row)",
+     "ps": 156,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1998,
+     "name": "2.0 L Theta II CVVT I4 (US 2010 LX and EX); 156 PS from the Powertrains table (no market; exactly one 2.0 row)",
+     "ps": 156,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "US"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2359,
+     "name": "2.4 L Theta II MPi I4 (link G4KE; US SX); 173 PS, 227 Nm from the Powertrains table (no market; exactly one 2.4 row)",
+     "ps": 173,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "US"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 1582,
+     "name": "1.6 L U II CRDi VGT I4 turbo diesel (link D4FB); 128 PS, 26.5 kgf.m from the Powertrains table (no market)",
+     "ps": 128,
+     "kw": null,
+     "gearbox": "4-speed automatic",
+     "drive": "FWD",
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.6 L GDi Gamma II I4; engine output 140 PS (103 kW), 167 Nm (line under the Powertrains table, no market)",
+     "ps": 140,
+     "kw": 103,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "global"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kia_Forte",
+    "https://zh.wikipedia.org/wiki/起亞福瑞迪",
+    "https://zh.wikipedia.org/wiki/起亚",
+    "https://zh.wikipedia.org/wiki/悦达起亚"
+   ],
+   "notes": "China: the en \"China\" section says Kia offered the \"Forte Furuidi\" (福瑞迪) or Forte (later Forte R for the facelifted model), produced by Dongfeng Yueda Kia since 2009, with the 1.6 Gamma and 2.0 Theta engines; sold alongside the Cerato R and later the K3. CN rows take cc and power from the Powertrains table, which names no market; exactly one row matches each engine, so taken (doubt: table not tied to China). Gearboxes: the table lists several per engine (1.6: 5-speed manual, 4-speed automatic, 6-speed automatic from 2011; 2.0: 5- and 6-speed manual, 4-, 5- and 6-speed automatic; 2.4: 6-speed manual, 5-speed automatic), so null; only the 1.6 CRDi has one gearbox (4-speed automatic). US: 2010 LX/EX 2.0 CVVT with standard 5-speed manual, optional 4- or 5-speed automatic; from 2011 6-speed manual or 6-speed automatic; SX 2.4 with 6-speed manual or 5-speed automatic (2010), six-speed from 2011; US power not stated in the US text, taken from the table (doubt). 1.6 GDi Gamma II: given as a bare line under the table (140 PS / 103 kW), market and generation fit not stated (doubt; ps = round(103 x 1.36) = 140). Malaysia (Naza Forte) and Singapore (Kia Cerato Forte): 1.6 Gamma and 2.0 Theta II with 4-speed automatic at launch and 6-speed automatic after the 2011 facelift, gearbox changes over time, so no separate MY/SG rows. Russia and Ukraine: sold as Cerato (Forte) sedan and coupe, engines not stated. LPI Hybrid (South Korea, 1.6 LPG 85 kW + 15 kW motor, CVT) left out: LPG. Drive FWD from the model-level infobox layout (front-engine, front-wheel-drive); the generation infobox has no layout. China bodies: the article shows the sedan (Forte R photos) and names the Koup as \"Kia Shuma\" in China; whether the hatchback was sold in China is not stated. native_name 福瑞迪 is written in the en article for the China Forte Furuidi; the zh article 起亞福瑞迪 covers the whole Forte (production 2008–) and gives aka Kia Cerato, Kia K3; the zh Kia list has 福瑞迪／K3 (discontinued). The China TD runs 2009–2017, its successor in China is the ND Forte Furuidi (separate row).",
+   "miit_names": []
+  },
+  {
+   "brand": "Kia",
+   "model": "Forte",
+   "native_name": "福瑞迪",
+   "generation": "Kia Forte Furuidi (China) (2017–2023)",
+   "years": "Production 2017–2023 (China, Dongfeng Yueda Kia, Yancheng); factory code ND",
+   "facelifts": [],
+   "bodies": [
+    "4-door sedan"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.6 L G4FG I4; engine output 123 hp (90.2 kW), 150.7 Nm",
+     "ps": 123,
+     "kw": 90,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kia_Forte",
+    "https://zh.wikipedia.org/wiki/起亞福瑞迪",
+    "https://zh.wikipedia.org/wiki/起亚"
+   ],
+   "notes": "Derived from the Forte Furuidi / Forte R (first-generation Forte facelift); Dongfeng Yueda Kia developed this successor with factory code ND and a completely restyled body (en section \"Kia Forte Furuidi (China) (2017–2023)\"). Related to Hyundai Avante/Elantra (HD) and Hyundai Celesta. Dimensions: wheelbase 2650 mm, length 4510 mm, width 1750 mm, height 1470 mm. Power: text gives 123 hp (90.2 kW); ps = round(90.2 x 1.36) = 123, kw written as 90 (article: 90.2). Gearbox: \"either a 6-speed automatic or 6-speed manual\" for the one engine, so null. Drive FWD from the model-level infobox layout (front-engine, front-wheel-drive); the generation infobox has no layout. cc not stated (only 1.6 L). native_name 福瑞迪 written in the en text (\"Kia Forte Furuidi (福瑞迪)\"); zh has no separate article on this generation (zh 起亞福瑞迪 is a stub on the whole Forte). No trims or facelift stated.",
+   "miit_names": []
+  },
+  {
+   "brand": "Kia",
+   "model": "Rio",
+   "native_name": null,
+   "generation": "Russian/Chinese version (QB)",
+   "years": "Production 2011–2017 (China: Yancheng, Dongfeng Yueda Kia; Russia: St. Petersburg, HMMR); Russian production from 15 August 2011, released in Russia 17 August 2011, hatchback production in Russia from January 2012; sold in China as Kia K2 (model-level aka: Kia K2, China, 2011–2020)",
+   "facelifts": [
+    "China facelift of the K2 (gallery captions \"Kia K2 hatchback (China; facelift)\"; date not stated)"
+   ],
+   "bodies": [
+    "4-door sedan",
+    "5-door hatchback"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.4 L Gamma MPi I4; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.6 L Gamma MPi I4; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.4 L Gamma MPi I4; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "RU"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.6 L Gamma MPi I4; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "RU"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kia_Rio",
+    "https://zh.wikipedia.org/wiki/起亚"
+   ],
+   "notes": "Third generation (UB/QB; 2011): the QB is the specific model for Russia and China, more conservative design than the global UB; released to the Chinese market badged as the Kia K2 (en Kia K2 redirects to Kia Rio). Engines from the QB infobox (1.4 and 1.6 Gamma MPi I4); the article does not say which of them China or Russia got, so each engine is listed once for CN and once for RU (doubt). No output, cc or engine codes stated for the QB (the UB Powertrain section is the global model, not used). Gearboxes: infobox 5/6-speed manual and 4/6-speed automatic, not tied to engines, so null. Drive FWD from the model-level infobox layout (front-engine, front-wheel-drive); the generation infobox has no layout. Dimensions: wheelbase 2570 mm, length 4120–4125 mm (hatchback), 4370–4377 mm (sedan), width 1700 mm, height 1470 mm, weight 1115–1151 kg. Platform Hyundai-Kia PB, related Hyundai Accent/Solaris (RB), Hyundai Reina. China launch: the aka citation is titled \"Kia K2 for China\" (2011-04-19, about a Shanghai launch), citation title only. Note on the brief: the task text gave QB as \"2017–\" and FB/UC as \"2011–2017\"; the article has it the other way round (QB 2011–2017, FB/UC 2017–). native_name null: zh has no article on the Rio or K2; the zh Kia list of discontinued models has 锐欧／K2／焕驰 (锐欧 links to en Kia Rio, not tied to a generation; K2 is Latin), so no Chinese name for the K2 is stated.",
+   "miit_names": []
+  },
+  {
+   "brand": "Kia",
+   "model": "Rio",
+   "native_name": null,
+   "generation": "Russian/Chinese version (FB/UC)",
+   "years": "Production 2017–2022 and 2024–2026 (Russia), 2017–2020 (China: Yancheng, Dongfeng Yueda Kia); also Ukraine (Zaporizhia, ZAZ); unveiled in Russia June 2017, Russian sedan production from 4 July 2017, sales from 1 August 2017; Russian production halted March 2022; relaunched February 2024 as Solaris KRS / KRX, ended 2026",
+   "facelifts": [
+    "2020 facelift (Russia: reshaped headlights and front bumper, LED headlights on higher grades)"
+   ],
+   "bodies": [
+    "4-door sedan",
+    "5-door hatchback",
+    "crossover-styled hatchback (Rio X-Line in Russia, Kia KX Cross / K2 Cross in China)"
+   ],
+   "trims": [
+    "Rio X-Line (Russia, crossover-styled hatchback, from October 2017; sales 14 November 2017)",
+    "Kia KX Cross / K2 Cross (China, shown at Auto Shanghai 2017)"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.4 L Kappa I4; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.6 L Gamma I4; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.4 L Kappa I4; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "RU"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.6 L Gamma I4; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "RU"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kia_Rio",
+    "https://zh.wikipedia.org/wiki/起亚"
+   ],
+   "notes": "Fourth generation (YB/SC/FB/UC; 2016): FB/UC is the specific model for Russia and China, sold in China as the K2 and KX Cross (also Ukraine and CIS: Belarus, Armenia, Azerbaijan, Kazakhstan). Versus the QB: the 1.4 Gamma was replaced by a Kappa engine of similar displacement, the 1.6 Gamma retained. Engines from the infobox (1.4 Kappa, 1.6 Gamma I4); the article does not split them between China and Russia, so each is listed once for CN and once for RU (doubt). No output, cc or codes stated. Gearboxes: infobox 6-speed manual and 6-speed automatic, not tied to engines, so null. Drive FWD from the model-level infobox layout (front-engine, front-wheel-drive); the generation infobox has no layout. Dimensions: wheelbase 2600 mm, length 4240–4275 mm (hatchback), 4400–4420 mm (sedan), width 1740–1750 mm, height 1510 mm (hatchback), 1470 mm (sedan); sedan 23 mm longer, 40 mm wider, 30 mm longer wheelbase than the QB; sedan trunk 480 L (was 500). KX Cross is 30 mm wider and 40 mm longer than the standard Rio hatchback. Platform Hyundai-Kia K2, related Hyundai Accent/Verna/Solaris (HCi/HCr/YC). The 2020 facelift is stated only for Russia. Russia 2024–2026 cars were Solaris KRS / KRX (not Kia-badged). Note on the brief: the task text gave FB/UC as 2011–2017; the article has 2017–. native_name null: zh has no article; the zh Kia discontinued list has 锐欧／K2／焕驰 and \"KX-Cross（原名K2-Cross）\" (Latin), so no Chinese name stated.",
+   "miit_names": []
+  },
+  {
+   "brand": "Wey",
+   "model": "Lanshan",
+   "native_name": "魏牌蓝山",
+   "generation": "First generation (2023)",
+   "years": "Production 2023–2026 (China, Tianjin), 2024–present (export); specification table rows 2023–2024 and 2024–present",
+   "facelifts": [],
+   "bodies": [
+    "5-door SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "plug-in hybrid",
+     "cc": null,
+     "name": "1.5 L E15BE I4 turbo PHEV, 2023–2024; 36.65 kWh (35 kWh) NMC CATL battery; engine 147 hp, 223 Nm; front motor 130 kW TZ220XS003, no rear motor; system output 326 hp, 523 Nm; WLTP electric range 153 km",
+     "ps": 326,
+     "kw": null,
+     "gearbox": "2-speed DHT",
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": null,
+     "name": "1.5 L E15BE I4 turbo PHEV, 2023–2024; 44.5 kWh (42.5 kWh) NMC CATL/SVOLT battery; engine 147 hp, 223 Nm; front motor 130 kW TZ220XS003 and rear motor 220 kW TZ220XS000; system output 380 kW (text) / 510 hp (table), 933 Nm; WLTP electric range 180 km",
+     "ps": null,
+     "kw": null,
+     "gearbox": "2-speed DHT",
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": null,
+     "name": "1.5 L E15BE I4 turbo PHEV, 2024–present; 44.5 kWh (42.5 kWh) NMC CATL/SVOLT battery; engine 163 hp, 245 Nm; front motor 80 kW TZ220XH007 and rear motor 220 kW TZ220XS000; system output 526 hp, 822 Nm; WLTP electric range 185 km",
+     "ps": 526,
+     "kw": null,
+     "gearbox": "4-speed DHT",
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": null,
+     "name": "1.5 L E15BE I4 turbo PHEV, 2024–present; 52.3 kWh (50 kWh) NMC CATL battery; engine 163 hp, 245 Nm; front motor 80 kW TZ220XH007 and rear motor 220 kW TZ220XS000; system output 566 hp, 822 Nm; WLTP electric range 220 km",
+     "ps": 566,
+     "kw": null,
+     "gearbox": "4-speed DHT",
+     "drive": null,
+     "market": "global"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Wey_Lanshan",
+    "https://zh.wikipedia.org/wiki/魏牌"
+   ],
+   "notes": "Full-size luxury PHEV SUV, Wey brand of Great Wall Motor, on the Coffee Intelligence platform; aka Wey Blue Mountain, Wey 07, GWM Wey 07 (aka citations: Russia autoreview.ru, Brazil autoesporte). Engine rows from the Specifications table (citation autohome.com.cn, no market named in the article). Market global, not CN: the article names export (production 2024–present) and the sales table has China and Brazil columns, and the table rows are not tied to China in the text (doubt: the 2023–2024 rows predate the 2024 export start and the table cites a Chinese site, so they are probably China-spec, not stated). Power: the table gives hp only, so ps holds the system output in hp and kw is null; the 44.5 kWh 2023 row uses the text figure (combined 380 kW, 933 Nm, 44.5 kWh, 180 km electric range), ps = round(380 x 1.36) = 517 (table: 510 hp). The text describes the 44.5 kWh car; which row it means (2023–2024 or 2024–present, both 44.5 kWh) is not said, taken as the 2023–2024 row because the citation is about the 2022 Guangzhou unveiling (doubt). Gearbox per row from the table (2DHT 2023–2024, 4DHT 2024–present). Drive null: infobox layout \"front-engine, front-wheel-drive or all-wheel-drive\" not tied to versions; the table shows a front motor only for the 36.65 kWh row and front plus rear motors for the others, but drive is not stated (doubt). Infobox: series-parallel PHEV, PMSM, DC charging 60 kW, total range 1200–1343 km, electric range 180–220 km WLTP, power 510 hp; text WLTC total range over 1200 km. Dimensions 5156 x 1980 x 1805 mm, wheelbase 3050 mm, weight 2395–2640 kg. Sales China 2023: 23,486; 2024: 42,499; 2025: 35,899; Brazil 2025: 579. native_name 魏牌蓝山 written in the en article (lang-zh) and in the zh 魏牌 gallery; zh has no article on the model. The second generation (2026) is a separate row elsewhere. 25.12: 380 kW not tied to one of the two 44.5 kWh versions, power left empty.",
+   "miit_names": []
+  },
+  {
+   "brand": "Wey",
+   "model": "Mocha",
+   "native_name": "魏牌摩卡",
+   "generation": "first generation (2021)",
+   "years": "Production 2021–present (China, Tianjin); presented January 2021; sales started April 2021 at Auto Shanghai in mainland China; Europe as Wey Coffee 01 until end of 2023, GWM Wey 05 from 2024",
+   "facelifts": [
+    "2023 facelift (gallery: Wey Mocha DHT-PHEV facelift)"
+   ],
+   "bodies": [
+    "5-door SUV"
+   ],
+   "trims": [
+    "Prestige (Europe, Wey Coffee 01, Euro NCAP 2022 test car)"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "2.0 L GW4E20CB I4 turbo; engine output 157 kW (the only engine at the China market launch)",
+     "ps": 214,
+     "kw": 157,
+     "gearbox": null,
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": null,
+     "name": "1.5 L GW4E15BD I4 turbo PHEV (2022–24); output, motor and battery not tied in the article (infobox: motor 85 kW; battery 45 kWh Li-ion 2021–23)",
+     "ps": null,
+     "kw": null,
+     "gearbox": "multi-mode DHT",
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": null,
+     "name": "1.5 L GWE15BE I4 turbo PHEV (2024–present); output, motor and battery not tied in the article (infobox: motor 85 kW; battery 35.04 kWh NMC 2024 to present)",
+     "ps": null,
+     "kw": null,
+     "gearbox": "multi-mode DHT",
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": null,
+     "name": "2.0 L GW4C20A I4 turbo PHEV; output, motor and battery not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "multi-mode DHT",
+     "drive": null,
+     "market": "global"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Wey_Mocha",
+    "https://zh.wikipedia.org/wiki/魏牌"
+   ],
+   "notes": "Mid-size luxury SUV, Wey brand of Great Wall Motor, named after mocha coffee; presented with the Latte and Macchiato at Auto Shanghai 2021; aka Wey Coffee 01 (Europe until end of 2023), GWM Wey 05 (Europe from 2024); predecessor Wey VV7. Article has no generation sections: everything is taken as the first generation. 2.0 petrol: the text says at the market launch (mainland China) the SUV was only available with a 157 kW 2.0-litre petrol engine; the infobox has exactly one 2.0 petrol non-hybrid code (GW4E20CB), so the code is matched to the 157 kW (doubt); ps = round(157 x 1.36) = 214; marked CN. PHEV rows: the text says a PHEV with about 200 km electric range was to follow; PHEVs are not tied to a market, and the article names Europe (Coffee 01 PHEV at IAA 2021, Euro NCAP 2022 Coffee 01 Prestige LHD 5 stars), so marked global (doubt: probably also sold in China, the 2023 facelift photos are a DHT-PHEV). Infobox motor 85 kW and batteries 45 kWh Li-ion (2021–23) / 35.04 kWh NMC (2024 to present) are not tied to engine codes (years of GW4E15BD 2022–24 and of the 45 kWh pack 2021–23 do not match), so kept only in the names as infobox data. Gearbox: infobox \"9-speed DCT\" and \"Multi-mode DHT (Hybrid)\"; DHT tied to hybrids, so set on PHEV rows; the 9-speed DCT is not tied to an engine in words, so the 2.0 petrol gearbox is null (doubt: probably the 9DCT). Drive null: infobox layout \"front-engine, front-wheel-drive or all-wheel-drive\", not tied. Infobox range 600 km; dimensions 4875 x 1960 x 1690 mm, wheelbase 2915 mm. Sales China 2023: 5,037; 2024: 2,924; 2025: 1,915. native_name 魏牌摩卡 written in the en article (lang-zh) and in the zh 魏牌 gallery; zh has no article on the model. Price: the citation title says presale from 17.98万元 (citation title only, not used).",
+   "miit_names": []
   }
  ]
 }
