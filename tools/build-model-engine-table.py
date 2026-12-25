@@ -35,6 +35,7 @@ import autocentrum
 import confirm
 import seats
 import mild_hybrids
+import plugin_hybrids
 import manual_fixes
 import version_years
 
@@ -617,6 +618,8 @@ def main():
                         twins[(v["cc"], v["hp"], strip_auto(v["name"]))] = True
                 for v in body["versions"]:
                     fuel, fuel_note = fuel_for(v)
+                    if fuel == "hybrid" and plugin_hybrids.is_checked(model["brand"], model["label"], v["cc"], v["hp"]):
+                        fuel, fuel_note = "plugin", "проверено (plug-in, tools/plugin_hybrids.py)"
                     gearbox, gearbox_src = gearbox_for(v, twins, fuel)
                     drive, drive_src = drive_for(model["brand"], model["model"], code, v)
                     found = version_pages.get(v["url"])
@@ -662,6 +665,7 @@ def main():
                     have = {(m["brand"], m["label"]) for m in ac["models"]}
                     ac["models"] += [m for m in json.load(open(extra_path, encoding="utf8"))["models"]
                                      if (m["brand"], m["label"]) not in have and m["generations"]]
+            print(f"   plug-in, записанные полным гибридом: исправлено {plugin_hybrids.apply(ac)}")
             for name, count in sorted(autocentrum.merge(rows, ac).items()):
                 print(f"   autocentrum: {name}: {count}")
         # A body autocentrum files under another model (2026-11-07, the listings check: Grand C4 SpaceTourer 2018-2022,
@@ -759,6 +763,7 @@ def main():
         print(f"   годы версии: {name}: {count}")
     for name, count in manual_fixes.apply(rows).items():
         print(f"   ручная проверка: {count} — {name}")
+    problems += plugin_hybrids.twins(rows)
     confirm.write_report(rows, today)
     for column, statuses in counts.items():
         print(f"   {column}: " + ", ".join(f"{name} {count}" for name, count in statuses.most_common()))

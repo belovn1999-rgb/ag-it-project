@@ -12,6 +12,8 @@ their saloon, Mercedes C205 / A205 until 03/2023, owner 2026-11-30): the page da
 own. A version whose own years ("Годы версии") were its generation's ("с / по: годы поколения") takes the new ones, and
 none starts before the new start (Golf VI Cabriolet only from 2011).
 """
+# "copy": true — the matched row stays and a copy of it gets "set": a version no source gives as a row of its own
+# (Volvo XC40 B5 with 264 hp, 2026-12-25).
 import collections
 import json
 import os
@@ -73,9 +75,11 @@ def apply(rows):
         row.setdefault("Ручная проверка", "")
     for fix in fixes:
         changed = 0
-        for row in rows:
-            if not _matches(row, fix["match"]):
-                continue
+        found = [row for row in rows if _matches(row, fix["match"])]
+        if fix.get("copy"):
+            found = [dict(row) for row in found[:1]]
+            rows.extend(found)
+        for row in found:
             for column, value in fix["set"].items():
                 if column == "Мягкий гибрид":
                     _mild(row, value, fix["source"])
