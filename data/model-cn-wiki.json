@@ -1,5 +1,5 @@
 {
- "source": "Wikipedia (en, zh), collected 2026-12-08 (MediaWiki API; index.php?action=raw where rate-limited); 2026-12-24: 46 generations of Haval, Geely, LEVC, Baojun, Huajing, Wuling, Lynk & Co added (models of the manufacturer tables from VIN Check without a catalog row); 2026-12-24: 33 generations of BYD, Changan, Xpeng added (same reason); 2026-12-24: 17 generations of Aito, Arcfox, Fang Cheng Bao added (same reason); Aiways U5, U6 (24.12); 2026-12-25: 23 generations of Cadillac, Ora, Tank, Wey (same reason); 2026-12-25: 41 generations of Ford, Lincoln, Avatr, Deepal, Skyworth, GAC Trumpchi (same reason); 2026-12-25: 27 China-market generations of Chevrolet, Honda, Hyundai (same reason); 2026-12-25: 49 generations of GAC Aion, Hyptec, Luxeed, Maextro, SAIC, Stelato, BMW, Exeed, SWM, Volvo (same reason); 2026-12-25: 28 generations of China-market Hyundai, Chevrolet, Beijing, Voyah (same reason); 2026-12-25: 6 generations of IM Motors (same reason); 2026-12-25: 18 generations of Borgward, Geometry, China-market Toyota and Volkswagen (same reason); 2026-12-25: 15 generations of Changan Nevo and Lumin, Xpeng P7+, Zotye (same reason); 2026-12-25: Lotus Eletre and Emeya (same reason); 2026-12-25: 5 Denza generations (same reason); 2026-12-25: Cadillac ATS, Volvo EX90, Volvo XC60 first generation (same reason); 2026-12-25: Cadillac CT6 I, Geely Emgrand SS11, Galaxy L7, Li L8 II, Lincoln Nautilus U540 (same reason); 2026-12-25: 7 generations of Geely (Boyue REV, Emgrand SS21, Haoyue L, Icon, Preface L Plus, Xingyue L Plus) and Radar RD6 (same reason); 2026-12-25: 11 older BYD generations (F3, Qin, Qin Pro, Song, Song Max, Yuan, e1, e2, e3, e5) (same reason); 2026-12-25: 20 generations (Dayun, Ford Edge/Escape/Everest, Geely Binrui, Hyundai Creta/Elantra XD/Mingyu/Santa Fe DM/Tucson LM, Livan 7, Onvo, Rising, Yuanhang) (same reason; «RWD or AWD» drive left empty)",
+ "source": "Wikipedia (en, zh), collected 2026-12-08 (MediaWiki API; index.php?action=raw where rate-limited); 2026-12-24: 46 generations of Haval, Geely, LEVC, Baojun, Huajing, Wuling, Lynk & Co added (models of the manufacturer tables from VIN Check without a catalog row); 2026-12-24: 33 generations of BYD, Changan, Xpeng added (same reason); 2026-12-24: 17 generations of Aito, Arcfox, Fang Cheng Bao added (same reason); Aiways U5, U6 (24.12); 2026-12-25: 23 generations of Cadillac, Ora, Tank, Wey (same reason); 2026-12-25: 41 generations of Ford, Lincoln, Avatr, Deepal, Skyworth, GAC Trumpchi (same reason); 2026-12-25: 27 China-market generations of Chevrolet, Honda, Hyundai (same reason); 2026-12-25: 49 generations of GAC Aion, Hyptec, Luxeed, Maextro, SAIC, Stelato, BMW, Exeed, SWM, Volvo (same reason); 2026-12-25: 28 generations of China-market Hyundai, Chevrolet, Beijing, Voyah (same reason); 2026-12-25: 6 generations of IM Motors (same reason); 2026-12-25: 18 generations of Borgward, Geometry, China-market Toyota and Volkswagen (same reason); 2026-12-25: 15 generations of Changan Nevo and Lumin, Xpeng P7+, Zotye (same reason); 2026-12-25: Lotus Eletre and Emeya (same reason); 2026-12-25: 5 Denza generations (same reason); 2026-12-25: Cadillac ATS, Volvo EX90, Volvo XC60 first generation (same reason); 2026-12-25: Cadillac CT6 I, Geely Emgrand SS11, Galaxy L7, Li L8 II, Lincoln Nautilus U540 (same reason); 2026-12-25: 7 generations of Geely (Boyue REV, Emgrand SS21, Haoyue L, Icon, Preface L Plus, Xingyue L Plus) and Radar RD6 (same reason); 2026-12-25: 11 older BYD generations (F3, Qin, Qin Pro, Song, Song Max, Yuan, e1, e2, e3, e5) (same reason); 2026-12-25: 20 generations (Dayun, Ford Edge/Escape/Everest, Geely Binrui, Hyundai Creta/Elantra XD/Mingyu/Santa Fe DM/Tucson LM, Livan 7, Onvo, Rising, Yuanhang) (same reason; «RWD or AWD» drive left empty); 2026-12-25: 9 Dongfeng Aeolus generations (same reason)",
  "rows": [
   {
    "brand": "BYD",
@@ -32829,6 +32829,415 @@
    "notes": "Article has only an infobox and an overview: batteries 81.05 / 88.42 / 98 / 150 kWh NMC, power 250–520 kW, layouts rear-motor RWD and dual-motor AWD, range 620–1,020 km CLTC, none of it split by version, so the rows carry the batteries with power null. Gearbox not stated. Market CN: produced in Yuncheng, Shanxi, no other market named, so China-only. BHD platform (Bosch and Huawei). Chinese name from the zh Dayun Group list (大運集團); no own zh article. Doubt: the article calls it a mid-size crossover SUV, the Dayun Group article a full-size SUV; infobox values are identical to the H8 and the Y6 / Y7 sedans.",
    "miit_names": [
     "远航H9"
+   ]
+  },
+  {
+   "brand": "Dongfeng Aeolus",
+   "model": "A60",
+   "native_name": "东风风神A60",
+   "generation": "first generation (2011)",
+   "years": "Debuted at the November 2011 Guangzhou Auto Show; production from December 2011; on sale March 2012; infobox production 2011–present, model years 2012–present",
+   "facelifts": [
+    "first facelift (shown at Auto China, April 2014, per gallery captions only)",
+    "second facelift (October 2015: completely new front styling in line with other Fengshen models)"
+   ],
+   "bodies": [
+    "4-door sedan"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.4 L DFMA14T turbo I4 (from 2015); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.5 L DFMA15 I4, naturally aspirated; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.6 L Nissan HR16DE I4; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "2.0 L Nissan MR20DE I4; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "A60 EV (revealed October 2015, based on the pre-facelift A60): electric motor 95 hp, 226 Nm, range 200 km, top speed 130 km/h; battery capacity not stated; motor output",
+     "ps": 95,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Aeolus_A60",
+    "https://en.wikipedia.org/wiki/Aeolus_(marque)",
+    "https://zh.wikipedia.org/wiki/东风风神A60"
+   ],
+   "notes": "Subcompact sedan on the Nissan B platform (Nissan Sylphy G11 based). Engines only from the infobox, no output given anywhere in en or zh. Gearboxes in the infobox (5-speed manual, 4-speed automatic from 2015, CVT before 2015) are not tied to engines, so gearbox is null on every row. Drive FWD from the infobox layout (front-engine, front-wheel-drive, the only layout given); left null for the EV (the layout names an engine). Market CN: the article ties launch and production to China (listed in China, Dongfeng-Nissan in China); the infobox aka 'Evolute i-Pro (Russia)' has no engine data and is not tied to a version, so no export row. A60 EV: only 95 hp given, so ps=95 (hp figure), kw null. The A60 EV was renamed E70 after the facelift; E70 data (2017 motors 90 kW Dongfeng E60 / 100 kW E70, 2019- 110 kW, batteries 43.2-61.3 kWh, E70 Pro 2022 110 kW single front motor, CLTC 412 km) are left out as they belong to E70/E60; the infobox also lists an A60 EV Concept 70 kW motor (concept, left out). Doubt on years: the Aeolus (marque) article lists the A60 among former models 2011–2018, while the A60 infobox says production 2011–present. zh 东风风神A60 repeats the en text (A60 EV 95 hp, 226 Nm), nothing new. 1.4T 'from 2015' as written; the infobox gives no end date for the other engines.",
+   "miit_names": [
+    "东风风神A60"
+   ]
+  },
+  {
+   "brand": "Dongfeng Aeolus",
+   "model": "E80",
+   "native_name": "东风风神E80",
+   "generation": "first generation (E80)",
+   "years": "Launched September 2026; specification table 2026–present",
+   "facelifts": [],
+   "bodies": [
+    "5-door liftback"
+   ],
+   "trims": [
+    "515"
+   ],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Single electric motor, 160 kW, 310 Nm, 51.87 kWh battery (unique smaller pack, 365 kg), CLTC range 515 km, 0-100 km/h 7.2 s; motor output",
+     "ps": 218,
+     "kw": 160,
+     "gearbox": null,
+     "drive": null,
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dongfeng_eπ_007",
+    "https://en.wikipedia.org/wiki/Aeolus_(marque)",
+    "https://zh.wikipedia.org/wiki/东风奕派007"
+   ],
+   "notes": "Covered as a section 'Aeolus E80' of the Dongfeng eπ 007 article (en): a rebadged eπ 007 sold under the Aeolus brand, launched September 2026, with a unique smaller battery pack; data from the article's specification table row 'Aeolus E80 515' (51.87 kWh, 160 kW, 310 Nm, CLTC 515 km, 30-80% 17 min, 7.2 s, 1,657 kg). ps = round(160*1.36) = 218. Battery chemistry not stated for the E80 row. Body 5-door liftback is the eπ 007 infobox body style (E80 is a rebadge). Drive not stated for the E80 (the eπ 007 infobox lists rear-motor RWD and dual-motor AWD for the whole model), so null; gearbox not stated. Market CN: launched under the Aeolus brand with Chinese autohome source; no other market named for the E80 (the eπ 007 export name 'Dongfeng 007' is not the E80). Only the E80 version is included (no EREV E80 is mentioned). zh 东风奕派007 has nothing on the E80; no zh article on 东风风神E80. Model code E80 does not appear as a code in the article.",
+   "miit_names": [
+    "东风风神E80"
+   ]
+  },
+  {
+   "brand": "Dongfeng Aeolus",
+   "model": "Haohan",
+   "native_name": "风神 皓瀚",
+   "generation": "first generation (2023)",
+   "years": "Production 2023–present (infobox); assembled in Wuhan",
+   "facelifts": [],
+   "bodies": [
+    "5-door SUV"
+   ],
+   "trims": [
+    "Jinshang/Luxury Edition",
+    "Glory Edition"
+   ],
+   "engines": [
+    {
+     "fuel": "hybrid",
+     "cc": null,
+     "name": "HEV: DFMC15TE3 1.5 L turbo I4 (45.18% thermal efficiency) + Mach DH-i 4-speed power-split / series-parallel dual-motor system; 215 kW, 565 Nm is combined system output",
+     "ps": 292,
+     "kw": 215,
+     "gearbox": "4-speed DHT",
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Aeolus_Haohan",
+    "https://en.wikipedia.org/wiki/Aeolus_(marque)"
+   ],
+   "notes": "Compact SUV on the DSMA 2.0 platform; export name Dongfeng Mage (Mage 320 shown in Russia), also Hedmos 06 (Fukang) and GTV Kessor Pro (Cambodia) in the infobox, none with engine data. Market CN: the hybrid data are tied to the Chinese launch and China sales; no export version data. HEV combined 215 kW / 565 Nm from the text, ps = round(215*1.36) = 292. Engine code DFMC15TE3 is listed in the infobox under 'Petrol hybrid'. Gearbox '4-speed DHT (Haohan DH-i)' from the infobox; drive FWD from the infobox layout (front engine, front-wheel-drive). The infobox also lists a 7-speed DCT not tied to any engine; a plain petrol (ICE) version appears only in a reference title (carnewschina 'available in ICE, HEV, & PHEV'), not in the text, so no ICE row. The PHEV (265 kW) is the Aeolus L7 (originally 'Haohan PHEV') and goes to the L7 row; the Sky EV01 and L8Y are separate rows. Native name written '风神 皓瀚' (with a space) in the en lead; no zh article. Trim names are the grille editions in image captions.",
+   "miit_names": [
+    "风神 皓瀚"
+   ]
+  },
+  {
+   "brand": "Dongfeng Aeolus",
+   "model": "Haoji",
+   "native_name": "风神 皓极",
+   "generation": "first generation (2022)",
+   "years": "Pre-sale from 18 June 2022, launched August 2022; production 2022–present; assembled in Wuhan",
+   "facelifts": [],
+   "bodies": [
+    "5-door SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1476,
+     "name": "1.5 L DFMC15TP1 turbo I4, 150 kW at 6000 rpm (204 PS); engine output",
+     "ps": 204,
+     "kw": 150,
+     "gearbox": "7-speed dual-clutch",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "hybrid",
+     "cc": 1476,
+     "name": "MHD hybrid: 1.5 L DFMC15TE1 turbo I4 (engine 130 kW) + HD120 PMSM motor (130 kW), Li-ion battery, parallel hybrid; 180 kW (245 PS), 540 Nm is combined system output",
+     "ps": 245,
+     "kw": 180,
+     "gearbox": "e-CVT",
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Aeolus_Haoji",
+    "https://en.wikipedia.org/wiki/Aeolus_(marque)"
+   ],
+   "notes": "Compact SUV on the DSMA platform, predecessor Aeolus AX5; export name Dongfeng Huge (no export engine data). Market CN: launched in China, China sales; no other market tied to a version. Powers from the powertrain table (dfpv.com.cn source) and text: petrol 150 kW (text 204 PS, ps = round(150*1.36) = 204); hybrid combined 180 kW (text 245 PS; round(180*1.36) = 245). Doubt: petrol torque is 350 Nm in the text but 305 Nm in the table. cc 1476 from the table. Gearboxes per engine from the text (7-speed DCT petrol, E-CVT hybrid); drive FWD from the infobox layout. Battery capacity of the hybrid not stated. The plug-in hybrid Aeolus L8 (2025) and L8+ (2027 MY) are described in the same article but belong to the L8 row. Native name written '风神 皓极' (with a space) in the en lead; no zh article.",
+   "miit_names": [
+    "风神 皓极"
+   ]
+  },
+  {
+   "brand": "Dongfeng Aeolus",
+   "model": "L7",
+   "native_name": null,
+   "generation": "first generation (P57)",
+   "years": "Originally named Aeolus Haohan PHEV; as Aeolus L7 2024–present (marque list)",
+   "facelifts": [],
+   "bodies": [
+    "5-door SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "plug-in hybrid",
+     "cc": null,
+     "name": "PHEV (Mach PHREV): DFMC15TE3 1.5 L turbo I4 (engine 154 hp) + dual motors, planetary gearset with two fixed-axis gear sets; battery capacity not stated; 265 kW, 615 Nm is combined system output",
+     "ps": 360,
+     "kw": 265,
+     "gearbox": "4-speed DHT + CVT",
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Aeolus_Haohan",
+    "https://en.wikipedia.org/wiki/Aeolus_(marque)"
+   ],
+   "notes": "Covered as section 'Aeolus L7 and L8Y' of the Aeolus Haohan article (en; 'Aeolus L7' redirects there): the L7 was originally named Aeolus Haohan PHEV and is essentially the PHEV version of the Haohan. System output 265 kW / 615 Nm is the 'PHEV model' figure in the Haohan overview, ps = round(265*1.36) = 360; engine 154 hp (DFMC15TE3) from the L7 section. Gearbox '4-speed DHT + CVT (L7)' as written in the Haohan infobox. Drive FWD from the Haohan infobox layout (front engine, front-wheel-drive), which also covers the L7 (aka list). Market CN: China sales only (sales table), no other market named. Battery capacity and electric range not stated. Years 2024–present from the Aeolus (marque) list; the autohome reference (April 2024) is only a reference title. No Chinese name given in any article (no zh article), so native_name null. Model code P57 does not appear in the article.",
+   "miit_names": []
+  },
+  {
+   "brand": "Dongfeng Aeolus",
+   "model": "L8Y",
+   "native_name": null,
+   "generation": "first generation (P57a2)",
+   "years": "Launched August 2026; 2026–present",
+   "facelifts": [],
+   "bodies": [
+    "5-door SUV"
+   ],
+   "trims": [],
+   "engines": [],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Aeolus_Haohan",
+    "https://en.wikipedia.org/wiki/Aeolus_(marque)"
+   ],
+   "notes": "Only one sentence in the Aeolus Haohan article ('Aeolus L8Y' redirects there): a variant named Aeolus L8Y launched in August 2026, essentially a rebadged L7; the Aeolus (marque) list calls it a compact SUV (2026–present). No engine data, so engines empty. Doubt: the cited autohome reference title calls the L8Y a new compact pure-electric SUV (纯电SUV), which contradicts 'rebadged L7' (a PHEV); check the manufacturer table. Body 5-door SUV from the Haohan infobox. No Chinese name in the text, no zh article. Model code P57a2 does not appear.",
+   "miit_names": []
+  },
+  {
+   "brand": "Dongfeng Aeolus",
+   "model": "L8",
+   "native_name": "东风风神L8",
+   "generation": "first generation (P59)",
+   "years": "Launched 1 August 2025; production 2025–present; assembled in Wuhan",
+   "facelifts": [
+    "2027 model year update renamed Aeolus L8+ (launched 23 October 2026: revised lower bumper with active grille shutters, optional roof LiDAR with Tianyuan T800 ADAS, conventional door handles, height 1,686 mm; powertrain unchanged, only the 30.3 kWh battery)"
+   ],
+   "bodies": [
+    "5-door SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "plug-in hybrid",
+     "cc": null,
+     "name": "PHEV: DFMC15TE3 1.5 L turbo I4 (engine 110 kW) + 100 kW TZ220XY003 PMSM in 4-speed DHT, 18.06 kWh Mach LFP (CALB) battery, WLTP 82 km / CLTC 112 km; 355 hp, 615 Nm is combined system output",
+     "ps": 355,
+     "kw": null,
+     "gearbox": "4-speed DHT",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": null,
+     "name": "PHEV: DFMC15TE3 1.5 L turbo I4 (engine 110 kW) + 100 kW TZ220XY003 PMSM in 4-speed DHT, 27.01 kWh Mach LFP (CALB) battery, WLTP 125 km / CLTC 160 km; 355 hp, 615 Nm is combined system output",
+     "ps": 355,
+     "kw": null,
+     "gearbox": "4-speed DHT",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": null,
+     "name": "PHEV: DFMC15TE3 1.5 L turbo I4 (engine 110 kW) + 100 kW TZ220XY003 PMSM in 4-speed DHT, 30.32 kWh Mach LFP (CALB) battery, WLTP 142-156 km / CLTC 185-220 km (only pack of the 2027 MY L8+); 355 hp, 615 Nm is combined system output",
+     "ps": 355,
+     "kw": null,
+     "gearbox": "4-speed DHT",
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Aeolus_Haoji",
+    "https://en.wikipedia.org/wiki/Aeolus_(marque)"
+   ],
+   "notes": "Plug-in hybrid version of the Haoji (en Aeolus Haoji, section 'Aeolus L8'; 'Aeolus L8' and 'Aeolus L8+' redirect there). Launched 1 August 2025. Powertrain: Mach PHEV, 1.5 L turbo DFMC15TE3 engine 110 kW (113 kW gross) at 5,200 rpm, 240 Nm, 45.2% thermal efficiency; 4-speed series-parallel DHT with a permanent magnet synchronous traction motor 134 hp / 260 Nm (infobox: 100 kW TZ220XY003 PMSM); combined 355 hp, 615 Nm driving the front wheels. Combined output is given only in hp (355 hp), so ps = 355 (hp figure) and kw null. Drive FWD stated in the text ('driving the front wheels'). Batteries: Mach LFP by CALB, 18.06 / 27.01 / 30.32 kWh from the specification table (infobox 18.1 / 27 / 30.3); electric range WLTP 82 / 125 / 142-156 km, CLTC 112 / 160 / 185-220 km. Market CN: China sales only, Chinese sources, no other market named. 2027 MY update renamed Aeolus L8+ (launched 23 October 2026), powertrain unchanged, only the 30.3 kWh pack (WLTP 156 km); the Aeolus (marque) list also shows 'Aeolus L8+ (To be commenced)' as a separate compact SUV, a doubt. Body 5-door SUV is the Haoji body style (the L8 infobox gives none). No zh article; Chinese name 东风风神L8 from the en text. Model code P59 does not appear.",
+   "miit_names": [
+    "东风风神L8"
+   ]
+  },
+  {
+   "brand": "Dongfeng Aeolus",
+   "model": "SKY EV01",
+   "native_name": null,
+   "generation": "first generation (S01)",
+   "years": "Launched October 2023–present",
+   "facelifts": [],
+   "bodies": [
+    "5-door SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Single electric motor, 160 kW, 310 Nm, square CTP battery (capacity not stated), range 445 km or 520 km, 12.8 kWh/100 km, 0-100 km/h 6.9 s; motor output",
+     "ps": 218,
+     "kw": 160,
+     "gearbox": null,
+     "drive": null,
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Aeolus_Haohan",
+    "https://en.wikipedia.org/wiki/Aeolus_(marque)"
+   ],
+   "notes": "Covered as section 'Aeolus Sky EV01' of the Aeolus Haohan article (en; 'Aeolus Sky EV01' redirects there): battery-electric SUV based on the Haohan, launched October 2023, on the Mach-E aluminium lightweight platform. ps = round(160*1.36) = 218. Two ranges (445 / 520 km) imply two batteries, but no kWh is stated, so one row. Drive and gearbox not stated for the EV (the Haohan infobox layout names a front engine), so null. Market CN: China sales only, no other market named. Written 'Sky EV01' on Wikipedia. No Chinese name in any article, no zh article. Model code S01 does not appear.",
+   "miit_names": []
+  },
+  {
+   "brand": "Dongfeng Aeolus",
+   "model": "Yixuan",
+   "native_name": "東風風神奕炫",
+   "generation": "first generation (2019)",
+   "years": "Debuted April 2019 (Shanghai Auto Show) as D53; on sale 9 September 2019; production 2019–present",
+   "facelifts": [],
+   "bodies": [
+    "4-door sedan"
+   ],
+   "trims": [
+    "200T",
+    "230T",
+    "Mach Edition",
+    "Knight (230T automatic trims)"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 999,
+     "name": "200T: DFMC10TDS 1.0 L turbo I3, 92 kW at 5500 rpm, 196 Nm; engine output",
+     "ps": 125,
+     "kw": 92,
+     "gearbox": "manual",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1460,
+     "name": "230T: DFMA15T 1.5 L turbo I4 (infobox: DFM C15TDR), 110 kW at 5500 rpm, 230 Nm; engine output",
+     "ps": 150,
+     "kw": 110,
+     "gearbox": "6-speed DCT",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1496,
+     "name": "Mach Edition: DFMC15DR 1.5 L I4, naturally aspirated, 92 kW, 158 Nm (text); engine output",
+     "ps": 125,
+     "kw": 92,
+     "gearbox": "manual",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1496,
+     "name": "Mach Edition: DFMC15DR 1.5 L I4, naturally aspirated, 92 kW, 158 Nm (text); engine output",
+     "ps": 125,
+     "kw": 92,
+     "gearbox": "6-speed DCT",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1476,
+     "name": "Mach Edition (Turbo): DFMC15TP1 1.5 L turbo I4, 145 kW at 6000 rpm, 300 Nm; engine output",
+     "ps": 197,
+     "kw": 145,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Yixuan EV (eCMP, 2019): front-mounted permanent magnet synchronous motor 120 kW, 260 Nm, 47.7 kWh Li-ion battery, NEDC range over 400 km; motor output",
+     "ps": 163,
+     "kw": 120,
+     "gearbox": "1-speed direct drive",
+     "drive": null,
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Aeolus_Yixuan",
+    "https://en.wikipedia.org/wiki/Aeolus_(marque)",
+    "https://zh.wikipedia.org/wiki/東風風神奕炫"
+   ],
+   "notes": "Compact sedan on the CMP platform, debuted as the D53 at the 2019 Shanghai Auto Show, on sale 9 September 2019 (zh: 8 versions at launch, 69,900-100,900 yuan). Export/other names in the infobox: Dongfeng Shine (Global), Dongfeng Aeolus A30 (Egypt), Lamari Echo (Iran, assembled by Arian Pars Motor); no engine data for them, so all rows CN (powertrain table from the Chinese dfpv.com.cn site, Chinese launch and prices). Power and cc from the powertrain table, ps = round(kW*1.36): 92 kW = 125, 110 kW = 150, 145 kW = 197, 120 kW = 163. Doubts: (1) the 1.5 turbo is 'DFM C15TDR' in the infobox but 'DFMA15T' (1460 cc, 230T) in the table; (2) the Mach Edition NA DFMC15DR row in the table repeats the 200T values (92 kW at 5500 rpm, 196 Nm), while the text says 92 kW at 6000 rpm and 158 Nm, so 158 Nm used in the name; (3) the text gives 125 hp (1.0T) and 147 hp (1.5T), consistent with 92 / 110 kW. Gearboxes: infobox 5-speed manual, 6-speed DCT, 1-speed direct drive (EV); the Mach Edition text names an entry manual and an entry 6DCT Mach version (two rows), the regular Yixuan '1.0T manual' and '1.5T 6DCT' entry versions, and the Knight trims are '230T automatic'; manual speed count for each engine not stated, written 'manual'; whether the 1.0T also had the DCT is not stated. Mach Edition Turbo (DFMC15TP1, 145 kW, 300 Nm) gearbox not stated. Drive FWD from the infobox layout for petrol rows; the EV has a 'front-mounted' motor but drive is not stated, so null. Gallery caption 'pre-facelift rear' hints at a facelift, but none is described, so facelifts empty. Yixuan GS (SUV) and Yixuan Max are separate models. zh 東風風神奕炫 (traditional characters, title as written) has only launch date and price.",
+   "miit_names": [
+    "東風風神奕炫"
    ]
   }
  ]
