@@ -428,6 +428,8 @@
 
 ## 8. Журнал
 
+- 2026-12-25 — Китай: из Википедии 15 поколений — GAC Trumpchi GA3S, GA5, GA6, GS4 и GS5 первых поколений, Yema F-series, Zotye 2008 (с ЮАР и Индией), Yun 100, Z200HB, Enranger 737 и G3, FAW Senia R7 и R9, Ruixiang X5, VGV U70; убраны мощность GA5 REV и GS4 PHEV (текст и карточка расходятся), привод Zotye Hunter (ЮАР: текст и категория расходятся), рынок Китая у Ruixiang X5 (есть иранская версия); справочник — 795 поколений (Claude).
+
 - 2026-12-25 — Китай: из Википедии 16 поколений — BAIC BJ90, Beijing BJ80, U7, X3, X5, Great Wall M4 (Китай и Малайзия), Voleex C20R (без моторов), Hawtai Lusheng S1 (iEV360 и EV160B, обе таблицы под этим ключом), S1 EV160R, Shengdafei второго поколения и Shengdafei 2, Landwind Fashion (CV9), X2, X6, X8, X9 (без моторов); убраны привод у Shengdafei и M4 (из карточки всей статьи) и рынок ЕС у Fashion (вывод из контекста); пришла таблица Dearcc EV10 (`asia-small` `24d0cb5e`), в кэше 1 190 таблиц; справочник — 780 поколений (Claude).
 
 - 2026-12-25 — Китай: Landwind X7, Xiaoyao, Rongyao, Great Wall Voleex C30 и C50, Yema T60, T70, T80, Spica, Skoda Karoq (китайский), Liana A6 2014 (`vin-asia-full` `fb0cf775`), SiTech DEV1 (`asia-small` `4670f37e`), в кэше 1 185 таблиц; топ-30 без изменений 52 / 30 / 31 %; 11 поколений — в сбор из Википедии (Claude).
