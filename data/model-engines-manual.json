@@ -3493,7 +3493,7 @@
      "optional": true
     }
    },
-   "why": "мягкий гибрид 3а.166: i30 1.0 100 механика с 2024 — бывает и без него (3а.171)",
+   "why": "мягкий гибрид 3а.166: i30 1.0 100 механика с 2024 — бывает и без него (3а.173)",
    "source": [
     "ADAC (data/adac-versions.json, adac-details.json): 1.0 T-GDI Advantage 100 — «Otto», 2024-06–2026-01; у 1.5 T-GDI 48V-Mildhybrid — «Otto (Mild-Hybrid)»",
     "реестр ЕС (data/eea-registrations.json): 998 см³ 73–74 кВт — и бензин (27 строк), и гибрид (10), 2024–2025"
