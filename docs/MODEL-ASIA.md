@@ -424,6 +424,8 @@
 
 ## 8. Журнал
 
+- 2026-12-25 — Китай: из Википедии Aeolus AX7 второго поколения, EX1 (по статье Renault Kwid, раздел City K-ZE), Yixuan GS, Yixuan Max, BAW Ruisheng M8 и Wangpai M7 (статьи не привязывают версии к Китаю — рынок global), Ford Territory CX743 (28 моторов, CN у 9; газовые версии не берём); справочник — 514 поколений (Claude).
+
 - 2026-12-25 — Китай: Dongfeng Aeolus 2014–2018 (A30, A60, AX3, AX4, AX5, AX7, L60, S30, E70) и Dongfeng A9 из web.archive.org (`asia-china` `b5bb55de`), в кэше 716 таблиц; 8 поколений без строки — в сбор из Википедии (Claude).
 
 - 2026-12-25 — Китай: 9 поколений Dongfeng Aeolus из Википедии (A60, E80, Haohan, Haoji, L7, L8 с L8+, L8Y — в статье одна фраза, моторов нет, SKY EV01, Yixuan; 20 моторов, все CN); справочник — 507 поколений (Claude).
