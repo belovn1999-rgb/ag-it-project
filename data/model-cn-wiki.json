@@ -2265,7 +2265,7 @@
      "name": "Single motor TZ184XY101, 49.52 kWh LFP, CLTC 440 km",
      "ps": 218,
      "kw": 160,
-     "gearbox": "1-speed reduction (not stated)",
+     "gearbox": null,
      "drive": "FWD",
      "market": "CN"
     },
@@ -2275,7 +2275,7 @@
      "name": "Single motor TZ184XY101, 60.22 kWh LFP, CLTC 530 km",
      "ps": 218,
      "kw": 160,
-     "gearbox": "1-speed reduction (not stated)",
+     "gearbox": null,
      "drive": "FWD",
      "market": "CN"
     },
@@ -2285,7 +2285,7 @@
      "name": "Single motor TZ184XY101, 68.39 kWh LFP, CLTC 610 km (2025-26)",
      "ps": 218,
      "kw": 160,
-     "gearbox": "1-speed reduction (not stated)",
+     "gearbox": null,
      "drive": "FWD",
      "market": "CN"
     },
@@ -2313,7 +2313,7 @@
    "sources": [
     "https://en.wikipedia.org/wiki/Geely_EX5"
    ],
-   "notes": "en only (no zh article found). Exported as Geely EX5 / E5, Proton eMas 7. ps = round(kW x 1.36); torque 320 Nm. Gearbox not stated in article (set to note). Trim names are the table labels. Production from Jul 2024.",
+   "notes": "en only (no zh article found). Exported as Geely EX5 / E5, Proton eMas 7. ps = round(kW x 1.36); torque 320 Nm. Gearbox not stated in article (set to note). Trim names are the table labels. Production from Jul 2024. 25.12: removed, not stated in the article: gearbox «1-speed reduction (not stated)».",
    "miit_names": [
     "银河E5"
    ]
@@ -2950,7 +2950,7 @@
      "name": "BlueCore iDE-H: 1.5T engine 148 hp + P1 motor + P3 motor 241 hp (180 kW), 1.7 kWh NMC battery (2026)",
      "ps": 148,
      "kw": null,
-     "gearbox": "hybrid (not stated)",
+     "gearbox": null,
      "drive": "FWD",
      "market": "CN"
     }
@@ -2958,7 +2958,7 @@
    "sources": [
     "https://en.wikipedia.org/wiki/Changan_CS75"
    ],
-   "notes": "Only en covers this generation (launched Sep 2024; zh page has no generation 3/4 content). en says wheelbase 2800 mm, 8-speed torque-converter automatic. HEV details from en text dated 2026; 'hp' unconverted. Where the article gives 'hp' (via convert templates or plain text) the figure is copied into ps unconverted; article unit may be mechanical hp.",
+   "notes": "Only en covers this generation (launched Sep 2024; zh page has no generation 3/4 content). en says wheelbase 2800 mm, 8-speed torque-converter automatic. HEV details from en text dated 2026; 'hp' unconverted. Where the article gives 'hp' (via convert templates or plain text) the figure is copied into ps unconverted; article unit may be mechanical hp. 25.12: removed, not stated in the article: gearbox «hybrid (not stated)».",
    "miit_names": [
     "CS75PLUS",
     "CS75"
@@ -3023,7 +3023,7 @@
      "name": "Eado EV300 (2014): 26 kWh Li-ion, motor 120 hp, range 160 km",
      "ps": 120,
      "kw": null,
-     "gearbox": "1-speed reduction (not stated)",
+     "gearbox": null,
      "drive": "FWD",
      "market": "CN"
     }
@@ -3032,7 +3032,7 @@
     "https://en.wikipedia.org/wiki/Changan_Eado",
     "https://zh.wikipedia.org/wiki/长安逸动"
    ],
-   "notes": "en infobox: production 2012-2016 sedan, 2013-2017 XT, 2014-2018 hybrid/EV; transmissions 5MT/7DCT/6AT/4AT. zh page is a stub (only says 1st gen 2012, EV 2014, 2nd gen 2018, EV 2019). en gives sedan wheelbase 2660 mm. 'hp' unconverted. Where the article gives 'hp' (via convert templates or plain text) the figure is copied into ps unconverted; article unit may be mechanical hp.",
+   "notes": "en infobox: production 2012-2016 sedan, 2013-2017 XT, 2014-2018 hybrid/EV; transmissions 5MT/7DCT/6AT/4AT. zh page is a stub (only says 1st gen 2012, EV 2014, 2nd gen 2018, EV 2019). en gives sedan wheelbase 2660 mm. 'hp' unconverted. Where the article gives 'hp' (via convert templates or plain text) the figure is copied into ps unconverted; article unit may be mechanical hp. 25.12: removed, not stated in the article: gearbox «1-speed reduction (not stated)».",
    "miit_names": [
     "逸动"
    ]
@@ -3101,7 +3101,7 @@
      "name": "Eado EV300: motor 100 kW, range 405 km (CLTC/NEDC not stated)",
      "ps": 136,
      "kw": 100,
-     "gearbox": "1-speed reduction (not stated)",
+     "gearbox": null,
      "drive": "FWD",
      "market": "CN"
     },
@@ -3120,7 +3120,7 @@
     "https://en.wikipedia.org/wiki/Changan_Eado",
     "https://zh.wikipedia.org/wiki/长安逸动"
    ],
-   "notes": "en infobox for gen 2 also lists 1.0T JL372ZQ1. zh stub only states EV launched 2019. Conflict inside en: EV launched 2018 (EV300 prices 129,900-139,900 yuan) vs lead text 'electric variant launched 2019'. Where the article gives 'hp' (via convert templates or plain text) the figure is copied into ps unconverted; article unit may be mechanical hp.",
+   "notes": "en infobox for gen 2 also lists 1.0T JL372ZQ1. zh stub only states EV launched 2019. Conflict inside en: EV launched 2018 (EV300 prices 129,900-139,900 yuan) vs lead text 'electric variant launched 2019'. Where the article gives 'hp' (via convert templates or plain text) the figure is copied into ps unconverted; article unit may be mechanical hp. 25.12: removed, not stated in the article: gearbox «1-speed reduction (not stated)».",
    "miit_names": [
     "逸动"
    ]
@@ -3175,7 +3175,7 @@
      "name": "Oshan 520 BEV (Nov 2024): motor 105 kW, CATL Choco-SEB swappable pack, CLTC 515 km, top speed 135 km/h",
      "ps": 143,
      "kw": 105,
-     "gearbox": "1-speed reduction (not stated)",
+     "gearbox": null,
      "drive": "FWD",
      "market": "CN"
     }
@@ -3183,7 +3183,7 @@
    "sources": [
     "https://en.wikipedia.org/wiki/Changan_Eado"
    ],
-   "notes": "en infobox production 2023-present, wheelbase 2765 mm; third gen is renamed Changan Lamore announced Mar 2024. zh page has nothing on gen 3. No ICE power figures in en. Oshan 520 is a different brand's rebadge, included as listed.",
+   "notes": "en infobox production 2023-present, wheelbase 2765 mm; third gen is renamed Changan Lamore announced Mar 2024. zh page has nothing on gen 3. No ICE power figures in en. Oshan 520 is a different brand's rebadge, included as listed. 25.12: removed, not stated in the article: gearbox «1-speed reduction (not stated)».",
    "miit_names": [
     "逸动"
    ]
@@ -3206,7 +3206,7 @@
      "name": "BEV: XTDM40 motor 235 hp, 56.12 kWh CATL LFP, CLTC 510 km (3C charging)",
      "ps": 235,
      "kw": null,
-     "gearbox": "1-speed reduction (not stated)",
+     "gearbox": null,
      "drive": "RWD",
      "market": "CN"
     },
@@ -3234,7 +3234,7 @@
    "sources": [
     "https://en.wikipedia.org/wiki/Deepal_S05"
    ],
-   "notes": "Only en article exists; infobox: powerout 218-268 hp (RWD), CLTC electric range 510-620 km (EV) and 200-215 km (EREV), total range 1234 km. Launched in China 20 Oct 2024 (pre-orders 20 Sep). Export trims Plus/Max (Indonesia) not Chinese trim names; no Chinese trim names in article. Unit 'hp' per en. zh: no dedicated article. Where the article gives 'hp' (via convert templates or plain text) the figure is copied into ps unconverted; article unit may be mechanical hp.",
+   "notes": "Only en article exists; infobox: powerout 218-268 hp (RWD), CLTC electric range 510-620 km (EV) and 200-215 km (EREV), total range 1234 km. Launched in China 20 Oct 2024 (pre-orders 20 Sep). Export trims Plus/Max (Indonesia) not Chinese trim names; no Chinese trim names in article. Unit 'hp' per en. zh: no dedicated article. Where the article gives 'hp' (via convert templates or plain text) the figure is copied into ps unconverted; article unit may be mechanical hp. 25.12: removed, not stated in the article: gearbox «1-speed reduction (not stated)».",
    "miit_names": [
     "深蓝S05"
    ]
@@ -3464,7 +3464,7 @@
      "name": "X70S EV (2019): motor 125 kW, 300 Nm, 56 kWh, NEDC 401/450 km",
      "ps": 170,
      "kw": 125,
-     "gearbox": "1-speed reduction (not stated)",
+     "gearbox": null,
      "drive": "FWD",
      "market": "CN"
     }
@@ -3473,7 +3473,7 @@
     "https://en.wikipedia.org/wiki/Jetour_X70",
     "(no zh article; zh brand page https://zh.wikipedia.org/wiki/捷途汽车 lists models)"
    ],
-   "notes": "en internally inconsistent: also says '150hp, 8-speed automatic and 5-speed manual' for the same engine; used the 156 hp / 6MT / 6DCT statement that matches the later paragraphs. X70M (Mar 2020-2022) cheaper variant; X70 Coupe rebadged Soueast DX8S from 2022. zh: no article; zh brand page lists 捷途X70（2018年至今）, consistent. Where the article gives 'hp' (via convert templates or plain text) the figure is copied into ps unconverted; article unit may be mechanical hp.",
+   "notes": "en internally inconsistent: also says '150hp, 8-speed automatic and 5-speed manual' for the same engine; used the 156 hp / 6MT / 6DCT statement that matches the later paragraphs. X70M (Mar 2020-2022) cheaper variant; X70 Coupe rebadged Soueast DX8S from 2022. zh: no article; zh brand page lists 捷途X70（2018年至今）, consistent. Where the article gives 'hp' (via convert templates or plain text) the figure is copied into ps unconverted; article unit may be mechanical hp. 25.12: removed, not stated in the article: gearbox «1-speed reduction (not stated)».",
    "miit_names": [
     "捷途X70"
    ]
@@ -3715,7 +3715,7 @@
      "name": "RWD: Huawei DriveONE rear motor 200 kW, 360 Nm",
      "ps": 272,
      "kw": 200,
-     "gearbox": "1-speed reduction (not stated)",
+     "gearbox": null,
      "drive": "RWD",
      "market": "CN"
     },
@@ -3725,7 +3725,7 @@
      "name": "AWD: 200 kW rear + 130 kW front, combined 449 hp, 660 Nm",
      "ps": 449,
      "kw": 330,
-     "gearbox": "1-speed reduction (not stated)",
+     "gearbox": null,
      "drive": "AWD",
      "market": "CN"
     }
@@ -3734,7 +3734,7 @@
     "https://en.wikipedia.org/wiki/AITO_M7",
     "https://zh.wikipedia.org/wiki/问界M7"
    ],
-   "notes": "en: production 2022-2025 China (export 'Seres 7' from 2023). Batteries: 40 kWh NMC (42 kWh Ultra), 38.5 kWh LFP (Pro). zh says 2022 -> present and calls it 中型车 (en: full-size luxury SUV); zh infobox layout RWD/AWD same. zh: new M7 Sep 2023, Plus version without Huawei ADS mentioned in accident text. Trim names collected from both articles. Motor power 'kw' for AWD is sum 200+130. Where the article gives 'hp' (via convert templates or plain text) the figure is copied into ps unconverted; article unit may be mechanical hp.",
+   "notes": "en: production 2022-2025 China (export 'Seres 7' from 2023). Batteries: 40 kWh NMC (42 kWh Ultra), 38.5 kWh LFP (Pro). zh says 2022 -> present and calls it 中型车 (en: full-size luxury SUV); zh infobox layout RWD/AWD same. zh: new M7 Sep 2023, Plus version without Huawei ADS mentioned in accident text. Trim names collected from both articles. Motor power 'kw' for AWD is sum 200+130. Where the article gives 'hp' (via convert templates or plain text) the figure is copied into ps unconverted; article unit may be mechanical hp. 25.12: removed, not stated in the article: gearbox «1-speed reduction (not stated)».",
    "miit_names": [
     "问界M7"
    ]
@@ -3757,7 +3757,7 @@
      "name": "1.5T HG15T generator engine 154 hp (158 gross); rear motor 227 kW (QT67TZ210D01, 320 Nm); 37 kWh LFP or 53.4 kWh NMC",
      "ps": 154,
      "kw": 227,
-     "gearbox": "1-speed reduction (not stated)",
+     "gearbox": null,
      "drive": "RWD",
      "market": "CN"
     },
@@ -3767,7 +3767,7 @@
      "name": "EREV AWD: + front 165 kW AC induction motor (243 Nm), total 526 hp, 563 Nm",
      "ps": 526,
      "kw": null,
-     "gearbox": "1-speed reduction (not stated)",
+     "gearbox": null,
      "drive": "AWD",
      "market": "CN"
     },
@@ -3777,7 +3777,7 @@
      "name": "BEV: 100 kWh NMC, rear 227 kW; AWD adds 160 kW front, total 519 hp, 277 Nm; CLTC 710 km RWD / 635-660 km AWD",
      "ps": 519,
      "kw": null,
-     "gearbox": "1-speed reduction (not stated)",
+     "gearbox": null,
      "drive": "AWD",
      "market": "CN"
     }
@@ -3785,7 +3785,7 @@
    "sources": [
     "https://en.wikipedia.org/wiki/AITO_M7"
    ],
-   "notes": "Launched 23 Sep 2025; wheelbase 3030 mm; 2- or 3-row. zh article does not cover the second generation. en table not fully parsed (CLTC EREV combined 1350-1690 km).",
+   "notes": "Launched 23 Sep 2025; wheelbase 3030 mm; 2- or 3-row. zh article does not cover the second generation. en table not fully parsed (CLTC EREV combined 1350-1690 km). 25.12: removed, not stated in the article: gearbox «1-speed reduction (not stated)».",
    "miit_names": [
     "问界M7"
    ]
@@ -3810,7 +3810,7 @@
      "name": "1.5T HG15T generator 118 kW; front motor 165 kW + rear 227 kW = 392 kW; 36 kWh LFP (CLTC e-range 201 km) or 52 kWh NMC (310 km)",
      "ps": 533,
      "kw": 392,
-     "gearbox": "1-speed reduction (not stated)",
+     "gearbox": null,
      "drive": "AWD",
      "market": "CN"
     },
@@ -3820,7 +3820,7 @@
      "name": "BEV AWD (launch): output within 227-392 kW range per infobox; battery sizes 75.4 / 100 / 120 kWh NMC listed in infobox, CLTC 625-800 km",
      "ps": null,
      "kw": null,
-     "gearbox": "1-speed reduction (not stated)",
+     "gearbox": null,
      "drive": "AWD",
      "market": "CN"
     },
@@ -3839,7 +3839,7 @@
     "https://en.wikipedia.org/wiki/AITO_M8",
     "(no zh article; zh brand page https://zh.wikipedia.org/wiki/问界 lists 问界M8（2025年至今）)"
    ],
-   "notes": "Launched 16 Apr 2025 (reservations 6 Mar). 'kw' in row 1 is combined motor power 392 kW (gives ps 533); engine ps not given in hp. Wheelbase 3105 mm; 5-seat (2-row) and 6-seat variants. No zh model article. BEV motor split not extracted.",
+   "notes": "Launched 16 Apr 2025 (reservations 6 Mar). 'kw' in row 1 is combined motor power 392 kW (gives ps 533); engine ps not given in hp. Wheelbase 3105 mm; 5-seat (2-row) and 6-seat variants. No zh model article. BEV motor split not extracted. 25.12: removed, not stated in the article: gearbox «1-speed reduction (not stated)».",
    "miit_names": [
     "问界M8"
    ]
@@ -3867,7 +3867,7 @@
      "name": "1.5T H15RT generator 112 kW (2023-25) / HG15T 118 kW (2025-26); front 165 kW + rear 200 kW = 365 kW; 42 kWh or 52 kWh NMC CATL (42 kWh dropped for 2025)",
      "ps": 496,
      "kw": 365,
-     "gearbox": "1-speed reduction (not stated)",
+     "gearbox": null,
      "drive": "AWD",
      "market": "CN"
     },
@@ -3877,7 +3877,7 @@
      "name": "BEV 800 V: front 160 kW + rear 230 kW = 390 kW; 100 kWh NMC CATL; CLTC 605-630 km",
      "ps": 530,
      "kw": 390,
-     "gearbox": "1-speed reduction (not stated)",
+     "gearbox": null,
      "drive": "AWD",
      "market": "CN"
     }
@@ -3886,7 +3886,7 @@
     "https://en.wikipedia.org/wiki/AITO_M9",
     "https://zh.wikipedia.org/wiki/问界M9"
    ],
-   "notes": "en: production Oct 2023 - 2026; sales launch 26 Dec 2023 (zh gives 2023年12月26日 with Max 469,800 and Ultra 569,800 yuan; zh says production 2023年至今). 5-seat version added Sep 2024. zh wheelbase 3110 mm. 'kw' = total motor power.",
+   "notes": "en: production Oct 2023 - 2026; sales launch 26 Dec 2023 (zh gives 2023年12月26日 with Max 469,800 and Ultra 569,800 yuan; zh says production 2023年至今). 5-seat version added Sep 2024. zh wheelbase 3110 mm. 'kw' = total motor power. 25.12: removed, not stated in the article: gearbox «1-speed reduction (not stated)».",
    "miit_names": [
     "问界M9"
    ]
@@ -3911,7 +3911,7 @@
      "name": "1.5T HG15T generator; dual-motor; 60 kWh NMC CATL; power 497-664 kW across range",
      "ps": null,
      "kw": null,
-     "gearbox": "1-speed reduction (not stated)",
+     "gearbox": null,
      "drive": "AWD",
      "market": "CN"
     },
@@ -3921,7 +3921,7 @@
      "name": "Ultimate: 2.0T HG20T generator, tri-motor",
      "ps": null,
      "kw": null,
-     "gearbox": "1-speed reduction (not stated)",
+     "gearbox": null,
      "drive": "AWD",
      "market": "CN"
     },
@@ -3931,7 +3931,7 @@
      "name": "BEV dual motor AWD, CLTC 700-750 km",
      "ps": null,
      "kw": null,
-     "gearbox": "1-speed reduction (not stated)",
+     "gearbox": null,
      "drive": "AWD",
      "market": "CN"
     }
@@ -3939,7 +3939,7 @@
    "sources": [
     "https://en.wikipedia.org/wiki/AITO_M9"
    ],
-   "notes": "Production May 2026-present per en; infobox powerout 497-664 kW (EREV/BEV mapping per row not extracted); EREV CLTC e-range 340-422 km, WLTP total 1100-1245 km. zh covers only the first generation.",
+   "notes": "Production May 2026-present per en; infobox powerout 497-664 kW (EREV/BEV mapping per row not extracted); EREV CLTC e-range 340-422 km, WLTP total 1100-1245 km. zh covers only the first generation. 25.12: removed, not stated in the article: gearbox «1-speed reduction (not stated)».",
    "miit_names": [
     "问界M9"
    ]
@@ -4033,7 +4033,7 @@
      "name": "Y 410/430-class (2023-): motor 134 hp (176 Nm), 51.9/49.8 kWh LFP, CLTC 430 km",
      "ps": 134,
      "kw": null,
-     "gearbox": "1-speed reduction (not stated)",
+     "gearbox": null,
      "drive": "FWD",
      "market": "CN"
     },
@@ -4043,7 +4043,7 @@
      "name": "Y 510-class: 134 hp (176 Nm), 58.9 kWh, CLTC 510 km; 61.7 kWh LFP version 2023-25 with 201 hp (225 Nm)",
      "ps": 201,
      "kw": null,
-     "gearbox": "1-speed reduction (not stated)",
+     "gearbox": null,
      "drive": "FWD",
      "market": "CN"
     },
@@ -4053,7 +4053,7 @@
      "name": "Y 610: 68.2 kWh, CLTC 610 km (2024-)",
      "ps": null,
      "kw": null,
-     "gearbox": "1-speed reduction (not stated)",
+     "gearbox": null,
      "drive": "FWD",
      "market": "CN"
     },
@@ -4063,7 +4063,7 @@
      "name": "Y Plus: PMSM 150 kW, 225 Nm; Plus 70 = 63.98 kWh LFP (510 km), Plus 80 = 76.8 kWh NMC (610 km)",
      "ps": 204,
      "kw": 150,
-     "gearbox": "1-speed reduction (not stated)",
+     "gearbox": null,
      "drive": "FWD",
      "market": "CN"
     }
@@ -4072,7 +4072,7 @@
     "https://en.wikipedia.org/wiki/Aion_Y",
     "https://zh.wikipedia.org/wiki/埃安Y"
    ],
-   "notes": "CONFLICT: zh says formally on sale April 2021 (presale 29 Mar 2021 per en); en lead says launched second half of 2021 - kept zh (Apr 2021). zh says four range versions 460/500/503/600 km (NEDC), five grade levels (names not given). en early text: 60 kWh + 100 kW = 460 km NEDC; 70/80 kWh with 135 kW, 225 Nm (peak torque also written as 350 Nm in the same article). Infobox: 70-150 kW, 37.9-68.2 kWh LFP / 59-76.8 kWh NMC. Hycan Z03 is a rebadge. Where the article gives 'hp' (via convert templates or plain text) the figure is copied into ps unconverted; article unit may be mechanical hp.",
+   "notes": "CONFLICT: zh says formally on sale April 2021 (presale 29 Mar 2021 per en); en lead says launched second half of 2021 - kept zh (Apr 2021). zh says four range versions 460/500/503/600 km (NEDC), five grade levels (names not given). en early text: 60 kWh + 100 kW = 460 km NEDC; 70/80 kWh with 135 kW, 225 Nm (peak torque also written as 350 Nm in the same article). Infobox: 70-150 kW, 37.9-68.2 kWh LFP / 59-76.8 kWh NMC. Hycan Z03 is a rebadge. Where the article gives 'hp' (via convert templates or plain text) the figure is copied into ps unconverted; article unit may be mechanical hp. 25.12: removed, not stated in the article: gearbox «1-speed reduction (not stated)».",
    "miit_names": [
     "埃安Y"
    ]
@@ -8634,7 +8634,7 @@
      "name": "Rear motor 245 kW TZ184QY301 PMSM, 320 Nm, 63.8 kWh LFP CATL Shenxing TT (CLTC 640 km), 800V",
      "ps": 328,
      "kw": null,
-     "gearbox": "1-speed reduction (not stated)",
+     "gearbox": null,
      "drive": "RWD",
      "market": "CN"
     },
@@ -8644,7 +8644,7 @@
      "name": "Rear motor 245 kW TZ184QY301 PMSM, 320 Nm, 75.2 kWh LFP CATL (CLTC 725 km), 800V",
      "ps": 328,
      "kw": null,
-     "gearbox": "1-speed reduction (not stated)",
+     "gearbox": null,
      "drive": "RWD",
      "market": "CN"
     },
@@ -8654,7 +8654,7 @@
      "name": "Dual motor: front 180 kW YS190XYE04 induction + rear 245 kW TZ184QY301, combined 425 kW (570 hp), 597 Nm, 75.2 kWh LFP CATL (CLTC 650 km)",
      "ps": 570,
      "kw": 425,
-     "gearbox": "1-speed reduction (not stated)",
+     "gearbox": null,
      "drive": "AWD",
      "market": "CN"
     },
@@ -8673,7 +8673,7 @@
     "https://en.wikipedia.org/wiki/Geely_Galaxy_TT",
     "(no zh article found)"
    ],
-   "notes": "Performance variant of the Galaxy E8, SEA PMA2+ platform; TT Ultra pre-sales July 2026, regular TT August 2026. ps = hp from the table, unconverted (rear-motor rows: 328 hp; 245 kW would be 333 PS). 52.4 kWh pack only in text, not in spec table. Gearbox not stated in article.",
+   "notes": "Performance variant of the Galaxy E8, SEA PMA2+ platform; TT Ultra pre-sales July 2026, regular TT August 2026. ps = hp from the table, unconverted (rear-motor rows: 328 hp; 245 kW would be 333 PS). 52.4 kWh pack only in text, not in spec table. Gearbox not stated in article. 25.12: removed, not stated in the article: gearbox «1-speed reduction (not stated)».",
    "miit_names": [
     "吉利银河TT"
    ]
@@ -10355,7 +10355,7 @@
      "name": "Rear motor, 235 hp, 300 Nm, 51.2 kWh LFP VREMT, CLTC 430 km (2025-26)",
      "ps": 235,
      "kw": null,
-     "gearbox": "1-speed reduction (not stated)",
+     "gearbox": null,
      "drive": "RWD",
      "market": "CN"
     },
@@ -10365,7 +10365,7 @@
      "name": "Rear motor, 335 hp, 373 Nm, 61.47 kWh LFP VREMT, CLTC 530 km (2024-26)",
      "ps": 335,
      "kw": null,
-     "gearbox": "1-speed reduction (not stated)",
+     "gearbox": null,
      "drive": "RWD",
      "market": "CN"
     },
@@ -10404,7 +10404,7 @@
     "https://en.wikipedia.org/wiki/Lynk_%26_Co_Z20",
     "https://zh.wikipedia.org/wiki/領克20"
    ],
-   "notes": "Code E335, SEA2 platform, related Zeekr X, Smart #1, Volvo EX30; launched in China 22 Dec 2024; renamed Lynk & Co 20 from the 2026 update; marketed in Europe as Lynk & Co 02 with a different powertrain (EU row). ps = hp unconverted. The 2026 update text mentions integrated gear reduction; earlier rows: gearbox not stated in article. zh adds: launched first as Lynk & Co 02 in Milan on 11 Oct 2024, from 35,495 EUR.",
+   "notes": "Code E335, SEA2 platform, related Zeekr X, Smart #1, Volvo EX30; launched in China 22 Dec 2024; renamed Lynk & Co 20 from the 2026 update; marketed in Europe as Lynk & Co 02 with a different powertrain (EU row). ps = hp unconverted. The 2026 update text mentions integrated gear reduction; earlier rows: gearbox not stated in article. zh adds: launched first as Lynk & Co 02 in Milan on 11 Oct 2024, from 35,495 EUR. 25.12: removed, not stated in the article: gearbox «1-speed reduction (not stated)».",
    "miit_names": [
     "领克20"
    ]
@@ -29189,7 +29189,7 @@
      "ps": 238,
      "kw": null,
      "gearbox": null,
-     "drive": "AWD (3.2 AWD; plain 3.2 drive not stated)",
+     "drive": null,
      "market": "global"
     },
     {
@@ -29199,7 +29199,7 @@
      "ps": 243,
      "kw": null,
      "gearbox": null,
-     "drive": "AWD (3.2 AWD; plain 3.2 drive not stated)",
+     "drive": null,
      "market": "global"
     },
     {
@@ -29239,7 +29239,7 @@
      "ps": 245,
      "kw": null,
      "gearbox": null,
-     "drive": "AWD (T5 AWD; plain T5 drive not stated)",
+     "drive": null,
      "market": "global"
     },
     {
@@ -29249,7 +29249,7 @@
      "ps": 306,
      "kw": null,
      "gearbox": null,
-     "drive": "AWD (T6 AWD; plain T6 drive not stated)",
+     "drive": null,
      "market": "global"
     },
     {
@@ -29369,7 +29369,7 @@
      "ps": 136,
      "kw": null,
      "gearbox": null,
-     "drive": "AWD (D3 AWD; plain D3 drive not stated)",
+     "drive": null,
      "market": "global"
     },
     {
@@ -29447,7 +29447,7 @@
     "https://en.wikipedia.org/wiki/Volvo_XC60",
     "https://zh.wikipedia.org/wiki/富豪XC60"
    ],
-   "notes": "Compact luxury crossover on the Volvo P3 platform, unveiled Geneva 2008; built in Ghent (Belgium), Bengaluru (India), Chengdu (China; zh: China production 2014 onward) and Shah Alam (Malaysia). The articles tie no engine to China (no Chinese version or naming), so no CN engine; D5244T16 is 'Netherlands only' (market NL); all other engines from the en tables without a market: global. Outputs are PS only (table), kw null; cc and years as in the en tables. Drive only where the model name says AWD; mixed names (T5 / T5 AWD etc.) give AWD for the AWD version, the plain version's drive is not stated (infobox: FWD or AWD overall). Gearbox only where the table names manual and automatic for that engine; infobox gearboxes (6-speed Volvo M66 manual, 6-speed AW TF-80SC automatic, 8-speed Aisin TG-81 SC automatic) are not tied to engines; 'Geartronic' in D5 label kept as written. Doubt: en length 4644 mm vs zh 4628 mm; en tables name the D5 / D4 2.4 L engines 2400 cc. Plug-in hybrid concept (2012 Detroit) never produced, not listed. native_name zh-hans from zh noteTA (zh-hant title 富豪XC60).",
+   "notes": "Compact luxury crossover on the Volvo P3 platform, unveiled Geneva 2008; built in Ghent (Belgium), Bengaluru (India), Chengdu (China; zh: China production 2014 onward) and Shah Alam (Malaysia). The articles tie no engine to China (no Chinese version or naming), so no CN engine; D5244T16 is 'Netherlands only' (market NL); all other engines from the en tables without a market: global. Outputs are PS only (table), kw null; cc and years as in the en tables. Drive only where the model name says AWD; mixed names (T5 / T5 AWD etc.) give AWD for the AWD version, the plain version's drive is not stated (infobox: FWD or AWD overall). Gearbox only where the table names manual and automatic for that engine; infobox gearboxes (6-speed Volvo M66 manual, 6-speed AW TF-80SC automatic, 8-speed Aisin TG-81 SC automatic) are not tied to engines; 'Geartronic' in D5 label kept as written. Doubt: en length 4644 mm vs zh 4628 mm; en tables name the D5 / D4 2.4 L engines 2400 cc. Plug-in hybrid concept (2012 Detroit) never produced, not listed. native_name zh-hans from zh noteTA (zh-hant title 富豪XC60). 25.12: removed, not stated in the article: drive «AWD (3.2 AWD; plain 3.2 drive not stated)»; drive «AWD (D3 AWD; plain D3 drive not stated)»; drive «AWD (T5 AWD; plain T5 drive not stated)»; drive «AWD (T6 AWD; plain T6 drive not stated)».",
    "miit_names": [
     "沃尔沃XC60",
     "富豪XC60"
