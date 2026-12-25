@@ -1,5 +1,5 @@
 {
- "source": "Wikipedia (en, zh), collected 2026-12-08 (MediaWiki API; index.php?action=raw where rate-limited); 2026-12-24: 46 generations of Haval, Geely, LEVC, Baojun, Huajing, Wuling, Lynk & Co added (models of the manufacturer tables from VIN Check without a catalog row); 2026-12-24: 33 generations of BYD, Changan, Xpeng added (same reason); 2026-12-24: 17 generations of Aito, Arcfox, Fang Cheng Bao added (same reason); Aiways U5, U6 (24.12); 2026-12-25: 23 generations of Cadillac, Ora, Tank, Wey (same reason); 2026-12-25: 41 generations of Ford, Lincoln, Avatr, Deepal, Skyworth, GAC Trumpchi (same reason); 2026-12-25: 27 China-market generations of Chevrolet, Honda, Hyundai (same reason); 2026-12-25: 49 generations of GAC Aion, Hyptec, Luxeed, Maextro, SAIC, Stelato, BMW, Exeed, SWM, Volvo (same reason); 2026-12-25: 28 generations of China-market Hyundai, Chevrolet, Beijing, Voyah (same reason); 2026-12-25: 6 generations of IM Motors (same reason)",
+ "source": "Wikipedia (en, zh), collected 2026-12-08 (MediaWiki API; index.php?action=raw where rate-limited); 2026-12-24: 46 generations of Haval, Geely, LEVC, Baojun, Huajing, Wuling, Lynk & Co added (models of the manufacturer tables from VIN Check without a catalog row); 2026-12-24: 33 generations of BYD, Changan, Xpeng added (same reason); 2026-12-24: 17 generations of Aito, Arcfox, Fang Cheng Bao added (same reason); Aiways U5, U6 (24.12); 2026-12-25: 23 generations of Cadillac, Ora, Tank, Wey (same reason); 2026-12-25: 41 generations of Ford, Lincoln, Avatr, Deepal, Skyworth, GAC Trumpchi (same reason); 2026-12-25: 27 China-market generations of Chevrolet, Honda, Hyundai (same reason); 2026-12-25: 49 generations of GAC Aion, Hyptec, Luxeed, Maextro, SAIC, Stelato, BMW, Exeed, SWM, Volvo (same reason); 2026-12-25: 28 generations of China-market Hyundai, Chevrolet, Beijing, Voyah (same reason); 2026-12-25: 6 generations of IM Motors (same reason); 2026-12-25: 18 generations of Borgward, Geometry, China-market Toyota and Volkswagen (same reason)",
  "rows": [
   {
    "brand": "BYD",
@@ -26062,6 +26062,1553 @@
    "notes": "Model code S31L, IM's first EREV-only model and flagship; first shown 23 September 2025, launched 12 November 2025, Shanghai. Doubt: battery 69.5 kWh (infobox) vs 65.9 kWh (text). No zh article.",
    "miit_names": [
     "智己LS9"
+   ]
+  },
+  {
+   "brand": "Borgward",
+   "model": "BX3",
+   "native_name": null,
+   "generation": "first generation (2019)",
+   "years": "2019–2020",
+   "facelifts": [],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1400,
+     "name": "1.4 L BWE414A turbo direct-injection I4 (derived from VW EA211, shared with BX5); engine output 110 kW",
+     "ps": 150,
+     "kw": 110,
+     "gearbox": "6-speed Aisin automatic (a 6-speed manual was listed at launch but never priced)",
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Borgward_BX3",
+    "https://zh.wikipedia.org/wiki/博格瓦德"
+   ],
+   "notes": "Built in Miyun, Beijing; premiere late December 2019, sales from early 2020; article says production 2019–2020, possibly into 2021. China sales: 195 in 2020, 2 in 2021; also exported to some markets such as Malaysia. Four-wheel drive not offered. No zh article on the model: native name built from the zh-cn brand name 宝沃 (zh article 博格瓦德), not stated as a model name. Chinese name not given by Wikipedia (25.12: a name composed from 宝沃 removed).",
+   "miit_names": []
+  },
+  {
+   "brand": "Borgward",
+   "model": "BX5",
+   "native_name": null,
+   "generation": "first generation (2017)",
+   "years": "2017–2021",
+   "facelifts": [],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1395,
+     "name": "BWE414A 1.4 L turbo I4, \"20T GDI\" (08/2017–08/2021), 250 Nm at 1,750–4,000 rpm; engine output 110 kW at 5,500 rpm",
+     "ps": 150,
+     "kw": 110,
+     "gearbox": "6-speed manual or 6-speed automatic",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1797,
+     "name": "BWE418A 1.8 L turbo I4 (Saab H engine origin), \"25T GDI\" (03/2017–08/2021), 280 Nm at 1,750–4,500 rpm; engine output 140 kW at 5,500 rpm",
+     "ps": 190,
+     "kw": 140,
+     "gearbox": "6-speed automatic",
+     "drive": "FWD, optional AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1981,
+     "name": "BWE420B 2.0 L turbo I4 (Saab H engine origin, from the BX7), \"28T GDI\" (11/2017–08/2021), 300 Nm at 1,500–4,500 rpm; engine output 165 kW at 5,500 rpm",
+     "ps": 224,
+     "kw": 165,
+     "gearbox": "6-speed automatic",
+     "drive": "AWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Borgward_BX5",
+    "https://zh.wikipedia.org/wiki/博格瓦德"
+   ],
+   "notes": "Produced by Foton Motor in Miyun, Beijing for the Chinese market; premiere Geneva 2016, market launch 24 March 2017; Borgward production ended 2021, bankruptcy 2022. The coupe-styled BX6 (on sale May 2018, halted 2019) is a derivative, not listed separately. The article also says the BX5 in Germany was to be sold only with an electric motor; no electric data given. Native name built from the zh-cn brand name 宝沃 (no zh model article). Chinese name not given by Wikipedia (25.12: a name composed from 宝沃 removed).",
+   "miit_names": []
+  },
+  {
+   "brand": "Borgward",
+   "model": "BX7",
+   "native_name": null,
+   "generation": "first generation (2016)",
+   "years": "2016–2021",
+   "facelifts": [],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [
+    "28T",
+    "TS (Touring Sedan)"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 2000,
+     "name": "2.0 L BWE420B turbo I4 (Saab H engine origin); engine output 168 kW (infobox; text says 225 hp)",
+     "ps": 228,
+     "kw": 168,
+     "gearbox": "6-speed Aisin automatic",
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 2000,
+     "name": "2.0 L turbo I4 + 1XM permanent magnet synchronous motor (motor 131 kW), 13.2 kWh Li-ion, 55 km electric range; system output 299 kW (combined; text says 401 hp)",
+     "ps": 407,
+     "kw": 299,
+     "gearbox": "6-speed automatic (infobox, not split)",
+     "drive": "AWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Borgward_BX7",
+    "https://zh.wikipedia.org/wiki/博格瓦德"
+   ],
+   "notes": "First model of the revived Borgward, unveiled at Frankfurt 2015, built by Foton in Beijing, sold in China from July 2016; model years 2017–2021. Based on the Senova X65 (GM2900 platform from the Saab 9-3). Seating for 5, 6 or 7 announced. Doubt: the PHEV was \"to be added at a later date\"; the article does not confirm it went on sale. Doubt: BWE420B gives 168 kW here but 165 kW in the BX5 article. Native name built from the zh-cn brand name 宝沃 (no zh model article). Chinese name not given by Wikipedia (25.12: a name composed from 宝沃 removed).",
+   "miit_names": []
+  },
+  {
+   "brand": "Geely Geometry",
+   "model": "A",
+   "native_name": "吉利几何A",
+   "generation": "first generation (2019)",
+   "years": "2019–present",
+   "facelifts": [
+    "Geometry A Pro (teased February 2021)",
+    "Geometry G6 (facelifted variant, September 2022)"
+   ],
+   "bodies": [
+    "sedan"
+   ],
+   "trims": [
+    "Standard",
+    "Long Range"
+   ],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Permanent magnet synchronous reluctance motor, 250 Nm, 51.9 kWh Li-ion, 410 km NEDC (Standard); motor output 120 kW",
+     "ps": 163,
+     "kw": 120,
+     "gearbox": "1-speed fixed gear",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Permanent magnet synchronous reluctance motor, 250 Nm, 61.9 kWh Li-ion, 500 km NEDC (Long Range); motor output 120 kW",
+     "ps": 163,
+     "kw": 120,
+     "gearbox": "1-speed fixed gear",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Geometry A Pro (facelift, 2021), 310 Nm, 600 km NEDC, battery capacity not stated; motor output 150 kW",
+     "ps": 204,
+     "kw": 150,
+     "gearbox": "1-speed fixed gear",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Geometry G6 (2022), 480 km or 620 km range, battery capacity not stated; motor output 150 kW",
+     "ps": 204,
+     "kw": 150,
+     "gearbox": "1-speed fixed gear",
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Geometry_A",
+    "https://zh.wikipedia.org/wiki/吉利几何"
+   ],
+   "notes": "Model code GE11; first Geometry model, unveiled 2019 (Shanghai per the model article, Beijing per the brand article), based on the Emgrand GL; Cd 0.237. China sales 2020–2025: 5,051 / 14,986 / 53,361 / 18,481 / 17,484 / 12,027 (A), G6 3,140 / 6,021 / 3,072 (2022–2024). Geometry merged into Geely Galaxy in October 2024 (zh). Drive from the infobox layout. Doubt: G6 range figures have no test cycle stated. No own zh article; 几何A from the zh brand article.",
+   "miit_names": [
+    "吉利几何A"
+   ]
+  },
+  {
+   "brand": "Geely Geometry",
+   "model": "E",
+   "native_name": "吉利几何E",
+   "generation": "first generation (2022)",
+   "years": "2022–present",
+   "facelifts": [],
+   "bodies": [
+    "crossover SUV"
+   ],
+   "trims": [
+    "Cute Tiger",
+    "Linglong Tiger",
+    "Thunder Tiger"
+   ],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "TZ160XS601 permanent magnet synchronous reluctance motor (GLB Intelligent Power), 130 Nm, 33.5 kWh LFP, 320 km NEDC; motor output 60 kW",
+     "ps": 82,
+     "kw": 60,
+     "gearbox": "1-speed fixed gear",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "TZ160XS601 permanent magnet synchronous reluctance motor, 130 Nm, 39.4 kWh LFP, 400 km NEDC (text says 401 km); motor output 60 kW",
+     "ps": 82,
+     "kw": 60,
+     "gearbox": "1-speed fixed gear",
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Geometry_E",
+    "https://zh.wikipedia.org/wiki/吉利几何"
+   ],
+   "notes": "Built in Qiantang, Hangzhou; replaced the Geometry EX3; same platform as Geely Vision X3. Base price 86,800 yuan. Infobox body style says 5-door hatchback, class subcompact crossover SUV. China sales: 29,362 (2022), 33,136 (2023), 21,384 (2024), 206 (2025). No own zh article; 几何E from the zh brand article.",
+   "miit_names": [
+    "吉利几何E"
+   ]
+  },
+  {
+   "brand": "Toyota",
+   "model": "Corolla",
+   "native_name": "丰田卡罗拉",
+   "generation": "E210 (2018)",
+   "years": "2018–present",
+   "facelifts": [
+    "2022 facelift (Japan 3 October 2022; North America 2023 model year, announced 1 June 2022; South Africa November 2022; Europe)",
+    "China: 2026 model year Corolla unveiled November 2025 (Guangzhou Auto Show) with the long wheelbase; Levin L unveiled December 2025, replacing the Levin GT"
+   ],
+   "bodies": [
+    "sedan",
+    "hatchback",
+    "station wagon"
+   ],
+   "trims": [
+    "Pioneer (Corolla, China)",
+    "Elite (Corolla, China)",
+    "Deluxe (Corolla, China)",
+    "Sport (Corolla, China)",
+    "Ultimate (Corolla, China)",
+    "Progressive (Levin, China)",
+    "Deluxe (Levin, China)",
+    "Sports (Levin, China)",
+    "Technology (Levin, China)",
+    "Premium (Levin, China)",
+    "L (US)",
+    "LE (US)",
+    "XLE (US)",
+    "SE (US)",
+    "XSE (US)",
+    "Hybrid LE (US)"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1200,
+     "name": "9NR-FTS 1.2 L turbo I4, \"185T\" (185 Nm), regular Corolla and Levin; engine output 117 PS",
+     "ps": 117,
+     "kw": null,
+     "gearbox": "CVT",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1500,
+     "name": "M15B-FKS 1.5 L I3 (added January 2021); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1500,
+     "name": "M15C-FKS 1.5 L I3 (Levin, added January 2021); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "hybrid",
+     "cc": 1800,
+     "name": "8ZR-FXE 1.8 L I4 with Hybrid Synergy Drive (\"Shuangqing\" 双擎 models), 105 lb-ft; output 123 PS (article does not say system or engine)",
+     "ps": 123,
+     "kw": null,
+     "gearbox": "eCVT",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2000,
+     "name": "M20C-FKS 2.0 L I4 (Levin GT, long wheelbase, GAC Toyota), 210 Nm; engine output 178 PS",
+     "ps": 178,
+     "kw": null,
+     "gearbox": "CVT",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": null,
+     "name": "Plug-in hybrid Corolla and Levin (China); engine and output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "hybrid",
+     "cc": 1800,
+     "name": "1.8 L naturally aspirated hybrid, NMC battery (2026 model year facelift, China); engine output 72 kW",
+     "ps": 98,
+     "kw": 72,
+     "gearbox": null,
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2000,
+     "name": "2.0 L naturally aspirated petrol (2026 model year facelift, China); engine output 126 kW",
+     "ps": 171,
+     "kw": 126,
+     "gearbox": null,
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1200,
+     "name": "8NR-FTS 1.2 L turbo I4 (Europe); engine output 85 kW",
+     "ps": 116,
+     "kw": 85,
+     "gearbox": null,
+     "drive": null,
+     "market": "EU"
+    },
+    {
+     "fuel": "hybrid",
+     "cc": 1800,
+     "name": "2ZR-FXE 1.8 L I4 hybrid, HSD Gen 4 (2018–2022); combustion engine 72 kW; system output 90 kW",
+     "ps": 122,
+     "kw": 90,
+     "gearbox": "eCVT",
+     "drive": null,
+     "market": "EU"
+    },
+    {
+     "fuel": "hybrid",
+     "cc": 1800,
+     "name": "2ZR-FXE 1.8 L I4 hybrid, HSD Gen 5 (2023–, facelift); system output 103 kW (facelift text: combined 140 PS)",
+     "ps": 140,
+     "kw": 103,
+     "gearbox": "eCVT",
+     "drive": null,
+     "market": "EU"
+    },
+    {
+     "fuel": "hybrid",
+     "cc": 2000,
+     "name": "M20A-FXS 2.0 L Dynamic Force I4 hybrid; system output 144 kW (facelift text: combined 196 PS)",
+     "ps": 196,
+     "kw": 144,
+     "gearbox": "eCVT",
+     "drive": null,
+     "market": "EU"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1800,
+     "name": "2ZR-FAE 1.8 L I4 (Base/L, LE, XLE, 2019–2023), 126 lb-ft; engine output 139 hp",
+     "ps": 139,
+     "kw": null,
+     "gearbox": "6-speed manual (except US) or K313 CVT",
+     "drive": "FWD",
+     "market": "US"
+    },
+    {
+     "fuel": "hybrid",
+     "cc": 1800,
+     "name": "2ZR-FXE 1.8 L I4 Hybrid Synergy Drive (Hybrid LE), 105 lb-ft; output 121 hp (article does not say system or engine)",
+     "ps": 121,
+     "kw": null,
+     "gearbox": "eCVT",
+     "drive": "FWD",
+     "market": "US"
+    },
+    {
+     "fuel": "hybrid",
+     "cc": 1800,
+     "name": "2ZR-FXE 1.8 L I4 Hybrid Synergy Drive with eFour (Hybrid LE/SE AWD, from 2023 model year); system output 138 hp (net)",
+     "ps": 138,
+     "kw": null,
+     "gearbox": "eCVT",
+     "drive": "AWD",
+     "market": "US"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2000,
+     "name": "M20A-FKS 2.0 L Dynamic Force I4 (SE, XSE; LE and XLE from 2023 model year), 151 lb-ft at 4,400 rpm; engine output 169 hp at 6,600 rpm",
+     "ps": 169,
+     "kw": null,
+     "gearbox": "6-speed manual (2019–2023 in US) or K120 CVT with physical first gear",
+     "drive": null,
+     "market": "US"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Toyota_Corolla_(E210)",
+    "https://zh.wikipedia.org/wiki/丰田卡罗拉",
+    "https://zh.wikipedia.org/wiki/广汽丰田",
+    "https://zh.wikipedia.org/wiki/一汽丰田"
+   ],
+   "notes": "China: the \"Prestige\" Corolla is built and sold by FAW Toyota (Tianjin), the \"Sporty\" Levin (雷凌) by GAC Toyota (Guangzhou); both released 8 August 2019, each as petrol, hybrid and plug-in hybrid. Long-wheelbase derivatives from November 2020: Allion (亚洲狮, FAW Toyota; zh FAW Toyota article gives 2020–2025) and Levin GT (凌尚, GAC Toyota), wheelbase 2,750 mm; Levin GT replaced by Levin L in December 2025 (no Chinese name given). The M20E-FKS row is the Allion, kept because it is the FAW long-wheelbase Corolla; drop it if Allion is a separate catalog model. Doubt: 8ZR-FXE 123 PS is not marked system or engine; the zh China section gives 73 kW / 99 PS for the 8ZR-FXE but that paragraph is garbled (it invents a \"Rolls Fn757Be\" engine), so it was not used. Drive for China rows only where the article layout is FWD and no AWD is mentioned for China; facelift China rows have no gearbox or drive stated. Other markets have engines without stated output (1ZR-FE/1ZR-FBE 1.6 L and 2ZR-FE/2ZR-FBE 1.8 L in Southeast Asia, Taiwan, Vietnam; M20A-FKB flex-fuel in Brazil; M15A-FKS in Japan after the facelift); not listed. GR Corolla has its own article, not listed. M20E-FKS row of the Allion (a separate FAW Toyota model) removed 25.12.",
+   "miit_names": [
+    "丰田卡罗拉",
+    "丰田雷凌"
+   ]
+  },
+  {
+   "brand": "Toyota",
+   "model": "Highlander",
+   "native_name": "丰田汉兰达",
+   "generation": "Fourth generation (XU70; 2019)",
+   "years": "2019–present",
+   "facelifts": [],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [
+    "L (US)",
+    "LE (US)",
+    "XLE (US)",
+    "XSE (US)",
+    "Limited (US)",
+    "Platinum (US)",
+    "Bronze Edition (US)",
+    "GX (Kluger, Australia)",
+    "Limited ZR (Japan, New Zealand)"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 2500,
+     "name": "A25C-FKS 2.5 L Dynamic Force I4 (China, GAC Toyota Highlander per en infobox; zh infobox gives A25A-FKS for China); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "8-speed UA80F automatic (infobox, not split by market)",
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2500,
+     "name": "A25G-FKS 2.5 L Dynamic Force I4 (FAW Toyota Crown Kluger); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "8-speed UA80F automatic (infobox, not split by market)",
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "hybrid",
+     "cc": 2500,
+     "name": "A25D-FXS 2.5 L I4 hybrid (China, GAC Toyota Highlander per en infobox; zh infobox gives A25B-FXS for China), 1.6 kWh Ni-MH; output not stated for China",
+     "ps": null,
+     "kw": null,
+     "gearbox": "eCVT",
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "hybrid",
+     "cc": 2500,
+     "name": "A25H-FXS 2.5 L I4 hybrid (FAW Toyota Crown Kluger); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "eCVT",
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "hybrid",
+     "cc": 2500,
+     "name": "A25A-FXS 2.5 L Dynamic Force I4 hybrid, two permanent magnet synchronous motors (5NM + 4NM 40 kW), 1.6 kWh Ni-MH; system output 179–184 kW (range in infobox, not split)",
+     "ps": null,
+     "kw": null,
+     "gearbox": "eCVT with sequential shift mode",
+     "drive": "FWD or AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 3500,
+     "name": "2GR-FKS 3.5 L V6 (2020–2022); engine output 218–220 kW (range in infobox)",
+     "ps": null,
+     "kw": null,
+     "gearbox": "8-speed UA80F \"Direct Shift\" automatic",
+     "drive": "FWD or AWD",
+     "market": "US"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2400,
+     "name": "T24A-FTS 2.4 L turbo I4 (2023 model year on, replaced the V6 in the US); engine output 197.5 kW",
+     "ps": 269,
+     "kw": 197.5,
+     "gearbox": "8-speed UA80F automatic",
+     "drive": "FWD or AWD",
+     "market": "US"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2000,
+     "name": "S20A-FTS 2.0 L turbo I4 (2022–present; infobox, market not stated); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "global"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Toyota_Highlander",
+    "https://zh.wikipedia.org/wiki/丰田汉兰达",
+    "https://zh.wikipedia.org/wiki/一汽丰田"
+   ],
+   "notes": "China launch 19 April 2021 (Auto Shanghai): GAC Toyota Highlander 汉兰达 and the FAW Toyota twin Crown Kluger 皇冠陆放 (based on the US Highlander XSE, Crown badges); both with a 2.5 L engine, hybrid optional. Doubt: China engine codes differ between en (A25C-FKS, A25G-FKS, A25D-FXS, A25H-FXS) and zh (A25A-FKS, A25B-FXS). No China output, gearbox or drive stated; the gearbox on China rows is the infobox list, not split by market. Ranges (V6 218–220 kW, hybrid 179–184 kW system) left as text, numbers null. Europe (from January 2021), GCC (2020), South Korea (25 July 2023) got the hybrid only. Model years 2020–2026; a fifth generation (2026, electric) follows.",
+   "miit_names": [
+    "丰田汉兰达",
+    "丰田皇冠陆放"
+   ]
+  },
+  {
+   "brand": "Toyota",
+   "model": "bZ3X",
+   "native_name": "丰田铂智3X",
+   "generation": "first generation (2025)",
+   "years": "2025–present",
+   "facelifts": [],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [
+    "430 Air+",
+    "520 Pro+",
+    "620 Max"
+   ],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "TZ175XSAY501 (YEGM10L) motor, 50.03 kWh LFP Magazine Battery; motor output 150 kW (single infobox figure, not split by battery)",
+     "ps": 204,
+     "kw": 150,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "TZ175XSAY501 (YEGM10L) motor, 58 kWh LFP Magazine Battery; motor output 150 kW (single infobox figure, not split by battery)",
+     "ps": 204,
+     "kw": 150,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "TZ175XSAY501 (YEGM10L) motor, 67.9 kWh LFP Magazine Battery; motor output 150 kW (single infobox figure, not split by battery)",
+     "ps": 204,
+     "kw": 150,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Toyota_bZ3X"
+   ],
+   "notes": "Model code EG10 (development AY502); GAC Toyota, Guangzhou; on GAC Aion AEP 3.0 platform, related to the Aion V; jointly developed by Toyota, GAC Group and GAC Toyota. Pre-booking December 2024, deliveries from March 2025; Macau and Hong Kong from 27 September 2025 (right-hand drive). Range 430–620 km CLTC, 430–610 km NEDC. China sales 69,032 (2025). Doubt: the article gives one 150 kW output for all three batteries. No zh article; Chinese name 铂智3X from the en article.",
+   "miit_names": [
+    "丰田铂智3X"
+   ]
+  },
+  {
+   "brand": "Toyota",
+   "model": "bZ4X",
+   "native_name": "丰田铂智4X",
+   "generation": "first generation (2022)",
+   "years": "2022–present",
+   "facelifts": [
+    "China update November 2023 (AWD added, 50.3 kWh battery dropped, Chinese name 铂智4X)",
+    "2025 mid-cycle facelift (announced May 2025)"
+   ],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [
+    "Z (Japan)",
+    "G (Japan, facelift)",
+    "XLE FWD (US, facelift)",
+    "XLE FWD Plus (US, facelift)",
+    "XLE AWD (US, facelift)",
+    "Limited FWD (US, facelift)",
+    "Limited AWD (US, facelift)"
+   ],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "1XM single motor, 50.3 kWh CATL NMC, 400 km CLTC (China, 2022–2023); motor output 150 kW (zh: single-motor FWD 150 kW)",
+     "ps": 204,
+     "kw": 150,
+     "gearbox": "BluE Nexus eAxle",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "1XM single motor, 66.7 kWh CATL NMC, up to 615 km CLTC (China, 2022–present); motor output 150 kW (zh: single-motor FWD 150 kW)",
+     "ps": 204,
+     "kw": 150,
+     "gearbox": "BluE Nexus eAxle",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Dual-motor AWD, 66.7 kWh CATL NMC (China, from November 2023; zh also lists dual-motor 4WD at launch); output not stated for China",
+     "ps": null,
+     "kw": null,
+     "gearbox": "BluE Nexus eAxle",
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "XEAM10, 1XM motor, 266 Nm, 71.4 kWh PPES Li-ion (FWD), 567 km WLTP; motor output 150 kW",
+     "ps": 204,
+     "kw": 150,
+     "gearbox": "BluE Nexus eAxle",
+     "drive": "FWD",
+     "market": "global"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "YEAM15, 2x 1YM motors (80 kW each), 338 Nm, 71.4 kWh PPES (Europe) or 72.8 kWh CATL (North America), 487–542 km WLTP; system output 160 kW",
+     "ps": 218,
+     "kw": 160,
+     "gearbox": "BluE Nexus eAxle",
+     "drive": "AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Facelift Standard Range FWD, 2XM motor, 57.7 kWh LGES LFP; motor output 122 kW (en infobox; zh says 123 kW for Europe)",
+     "ps": 166,
+     "kw": 122,
+     "gearbox": "BluE Nexus eAxle",
+     "drive": "FWD",
+     "market": "global"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Facelift Long Range FWD, 2XM motor, 73.1 kWh PPES NMC (Europe and Asia) or 74.4/74.7 kWh (North America); motor output 165 kW",
+     "ps": 224,
+     "kw": 165,
+     "gearbox": "BluE Nexus eAxle",
+     "drive": "FWD",
+     "market": "global"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Facelift Long Range AWD, 2x 3XM motors, 73.1 kWh PPES NMC (Europe and Asia) or 74.4/74.7 kWh (North America); system output 252 kW (US: 338 hp)",
+     "ps": 343,
+     "kw": 252,
+     "gearbox": "BluE Nexus eAxle",
+     "drive": "AWD",
+     "market": "global"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Toyota_bZ4X",
+    "https://zh.wikipedia.org/wiki/丰田bZ4X"
+   ],
+   "notes": "Model code EA10, e-TNGA. China: built by GAC Toyota (Guangzhou, Nansha) and FAW Toyota (Tianjin, 2022–2023, then discontinued); GAC launch 10 October 2022 (199,800–287,800 yuan), FAW 25 October 2022; CATL batteries; CLTC ranges 400, 500, 560 and 615 km (zh). From November 2023 GAC sells it as 铂智4X. Doubts: China AWD output not stated; North America facelift battery 74.4 kWh in the table vs 74.7 kWh in infobox and text. Called Toyota bZ in North America and Ireland from 2025. The bZ4X Touring / bZ Woodland is a separate model, not listed. Subaru Solterra is the twin.",
+   "miit_names": [
+    "丰田bZ4X",
+    "丰田铂智4X"
+   ]
+  },
+  {
+   "brand": "Toyota",
+   "model": "bZ7",
+   "native_name": "丰田铂智7",
+   "generation": "first generation (2026)",
+   "years": "2026–present",
+   "facelifts": [],
+   "bodies": [
+    "sedan"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Huawei DriveONE single rear motor, 71.35 kWh CALB LFP, 600 km CLTC; motor output 207 kW",
+     "ps": 282,
+     "kw": 207,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Huawei DriveONE single rear motor, 88.13 kWh CALB LFP, 680–710 km CLTC; motor output 207 kW",
+     "ps": 282,
+     "kw": 207,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Toyota_bZ7"
+   ],
+   "notes": "Model code EP10; GAC Toyota, Guangzhou; based on the Hyptec A800; previewed by the bZ Satisfied Space concept (2023) and bZ7 Concept (Guangzhou 2024), production version at Auto Shanghai 2025, on sale 2026. First Toyota with Huawei HarmonyOS. Top speed 180 km/h. Doubt: battery capacities are marked \"citation needed\" in the infobox. No zh article; Chinese name 铂智7 from the en article.",
+   "miit_names": [
+    "丰田铂智7"
+   ]
+  },
+  {
+   "brand": "Volkswagen",
+   "model": "Arteon",
+   "native_name": "大众CC",
+   "generation": "first generation (2017)",
+   "years": "2017–2026",
+   "facelifts": [
+    "2020 facelift (added Shooting Brake, eHybrid and Arteon R)"
+   ],
+   "bodies": [
+    "liftback",
+    "shooting brake"
+   ],
+   "trims": [
+    "SE (US)",
+    "SEL (US)",
+    "Premium (US)",
+    "R-Line",
+    "R"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1498,
+     "name": "1.5 TSI Evo \"25 TSI\", 250 Nm at 1,500–3,500 rpm (Europe, 2017–); engine output 150 PS at 5,000–6,000 rpm",
+     "ps": 150,
+     "kw": null,
+     "gearbox": "6-speed manual or 7-speed DSG",
+     "drive": "FWD",
+     "market": "EU"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1984,
+     "name": "2.0 TSI, 320 Nm at 1,500–4,180 rpm (Europe, 2017–); engine output 190 PS at 4,180–6,000 rpm",
+     "ps": 190,
+     "kw": null,
+     "gearbox": "7-speed DSG",
+     "drive": "FWD",
+     "market": "EU"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1984,
+     "name": "2.0 TSI 4motion, 350 Nm at 1,700–5,600 rpm (Europe, 2017–); engine output 280 PS at 5,100–6,500 rpm",
+     "ps": 280,
+     "kw": null,
+     "gearbox": "7-speed DSG",
+     "drive": "AWD",
+     "market": "EU"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1984,
+     "name": "2.0 TSI (US, 2019–2021), 258 lb-ft; engine output 268 hp",
+     "ps": 268,
+     "kw": null,
+     "gearbox": "8-speed automatic",
+     "drive": "FWD or AWD (optional 4motion)",
+     "market": "US"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1984,
+     "name": "2.0 TSI (US, 2022–2023), 295 lb-ft at 2,000 rpm; engine output 300 hp at 5,350 rpm",
+     "ps": 300,
+     "kw": null,
+     "gearbox": "7-speed DSG",
+     "drive": "FWD or AWD (optional 4motion)",
+     "market": "US"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1984,
+     "name": "2.0 TSI Arteon R (2020–, not sold in the US), 310 lb-ft; engine output 316 bhp",
+     "ps": 316,
+     "kw": null,
+     "gearbox": "7-speed DSG",
+     "drive": "AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1395,
+     "name": "1.4 e-Hybrid TSI EA211 + permanent magnet synchronous motor (2020–), 400 Nm, 61 km electric range; system output 215 PS (combined)",
+     "ps": 215,
+     "kw": null,
+     "gearbox": "6-speed DSG (DQ400e)",
+     "drive": "FWD",
+     "market": "global"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 1968,
+     "name": "2.0 TDI SCR (2017–), 340 Nm at 1,750–3,000 rpm; engine output 150 PS at 3,500–4,000 rpm",
+     "ps": 150,
+     "kw": null,
+     "gearbox": "6-speed manual or 7-speed DSG",
+     "drive": "FWD",
+     "market": "EU"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 1968,
+     "name": "2.0 TDI SCR (2017–2020), 400 Nm at 1,900–3,300 rpm; engine output 190 PS at 3,500–4,000 rpm",
+     "ps": 190,
+     "kw": null,
+     "gearbox": "6-speed manual or 7-speed DSG",
+     "drive": "FWD",
+     "market": "EU"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 1968,
+     "name": "2.0 TDI SCR 4motion (2017–2020), 400 Nm; engine output 190 PS at 3,500–4,000 rpm",
+     "ps": 190,
+     "kw": null,
+     "gearbox": "7-speed DSG",
+     "drive": "AWD",
+     "market": "EU"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 1968,
+     "name": "2.0 TDI SCR 4motion (2020–), 400 Nm; engine output 200 PS at 3,500–4,000 rpm",
+     "ps": 200,
+     "kw": null,
+     "gearbox": "7-speed DSG",
+     "drive": "AWD",
+     "market": "EU"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 1968,
+     "name": "2.0 BiTDI SCR 4motion twin-turbo (2017–2020), 500 Nm at 1,750–2,500 rpm; engine output 240 PS at 4,000 rpm",
+     "ps": 240,
+     "kw": null,
+     "gearbox": "7-speed DSG",
+     "drive": "AWD",
+     "market": "EU"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Volkswagen_Arteon",
+    "https://zh.wikipedia.org/wiki/大众Arteon",
+    "https://zh.wikipedia.org/wiki/大众CC",
+    "https://zh.wikipedia.org/wiki/一汽-大众汽车"
+   ],
+   "notes": "In China built by FAW-VW in Changchun and sold as the Volkswagen CC (大众CC) and CC Shooting Brake (CC猎装车); the zh FAW-VW article gives 2018–2026 for both, the en infobox 2019–present, and zh says the China version stopped in 2026 and (2021 model) is front-wheel drive only. No article ties any engine or output to the China CC, so no CN rows. Liftback production 2017–2023, Shooting Brake 2020–2024 (en). Europe rows from the tables after the \"In Europe\" text; a 2.0 TSI 271 PS with 8-speed AWF8F35 appears only in the transmission table, not listed. Arteon R: 316 bhp put in ps as the stated figure.",
+   "miit_names": [
+    "大众CC",
+    "大众CC猎装车"
+   ]
+  },
+  {
+   "brand": "Volkswagen",
+   "model": "Bora",
+   "native_name": "大众宝来",
+   "generation": "Fourth generation (2018)",
+   "years": "2018–2026",
+   "facelifts": [
+    "2022 facelift (China, launched June 2022)"
+   ],
+   "bodies": [
+    "sedan"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1400,
+     "name": "1.4 L EA211 turbo I4, 250 Nm (2018–2026, pre- and post-facelift); engine output 148 hp",
+     "ps": 148,
+     "kw": null,
+     "gearbox": "6-speed 02M manual or 7-speed DSG (infobox); facelift text: 5-speed manual or 7-speed dual clutch",
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1500,
+     "name": "1.5 L EA211 I4, 150 Nm (2018–2022, dropped at the facelift); engine output 113 hp",
+     "ps": 113,
+     "kw": null,
+     "gearbox": "6-speed 02M manual or 7-speed DSG (infobox, not split by engine)",
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1200,
+     "name": "1.2 L turbo I4, 200 Nm (2022 facelift); engine output 114 hp",
+     "ps": 114,
+     "kw": null,
+     "gearbox": "5-speed manual or 7-speed dual clutch (facelift, not split by engine)",
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "e-Bora, 270 km electric range, 1,560 kg; motor, battery and output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Volkswagen_Bora_(China)",
+    "https://zh.wikipedia.org/wiki/大眾寶來 (中國)",
+    "https://zh.wikipedia.org/wiki/一汽-大众汽车"
+   ],
+   "notes": "FAW-Volkswagen Bora on the MQB platform, revealed April 2018, on sale September 2018 from about 115,000 yuan; built in Qingdao (zh adds Changchun); production ended 2026 (en and zh). Related to Lavida Plus and Sagitar S. Doubt: the en infobox calls the 1.5 L a turbo, zh lists a plain 1.5 L EA211 I4, and 113 hp / 150 Nm fits a non-turbo unit; marked non-turbo. Drive not stated for this generation. The en article \"Volkswagen Bora\" is the 1999 Jetta A4, not this car.",
+   "miit_names": [
+    "大众宝来"
+   ]
+  },
+  {
+   "brand": "Volkswagen",
+   "model": "Golf Mk8",
+   "native_name": "大众高尔夫",
+   "generation": "first generation (2019)",
+   "years": "2019–present",
+   "facelifts": [
+    "Mk8.5 facelift (January 2024)"
+   ],
+   "bodies": [
+    "hatchback",
+    "station wagon"
+   ],
+   "trims": [
+    "Style",
+    "GTI",
+    "GTI Clubsport",
+    "GTE",
+    "GTD",
+    "R",
+    "R Black Edition",
+    "R 20 Years Edition"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 999,
+     "name": "1.0 TSI EA211 I3, 175 Nm (to 2024); engine output 90 PS",
+     "ps": 90,
+     "kw": null,
+     "gearbox": "5-speed manual",
+     "drive": null,
+     "market": "EU"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 999,
+     "name": "1.0 TSI EA211 I3, 200 Nm (to 2024); engine output 110 PS",
+     "ps": 110,
+     "kw": null,
+     "gearbox": "6-speed manual",
+     "drive": null,
+     "market": "EU"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 999,
+     "name": "1.0 eTSI EA211 I3 48 V mild hybrid, 200 Nm; engine output 110 PS",
+     "ps": 110,
+     "kw": null,
+     "gearbox": "7-speed DSG",
+     "drive": null,
+     "market": "EU"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1498,
+     "name": "1.5 TSI EA211 Evo I4, 220 Nm (2024 on); engine output 115 PS",
+     "ps": 115,
+     "kw": null,
+     "gearbox": "6-speed manual",
+     "drive": null,
+     "market": "EU"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1498,
+     "name": "1.5 TSI EA211 Evo I4, 200 Nm (to 2024); engine output 130 PS",
+     "ps": 130,
+     "kw": null,
+     "gearbox": "6-speed manual",
+     "drive": null,
+     "market": "EU"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1498,
+     "name": "1.5 TSI EA211 Evo I4, 250 Nm; engine output 150 PS",
+     "ps": 150,
+     "kw": null,
+     "gearbox": "6-speed manual",
+     "drive": null,
+     "market": "EU"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1498,
+     "name": "1.5 eTSI EA211 Evo I4 48 V mild hybrid, 200 Nm; engine output 130 PS",
+     "ps": 130,
+     "kw": null,
+     "gearbox": "7-speed DSG",
+     "drive": null,
+     "market": "EU"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1498,
+     "name": "1.5 eTSI EA211 Evo I4 48 V mild hybrid, 250 Nm; engine output 150 PS",
+     "ps": 150,
+     "kw": null,
+     "gearbox": "7-speed DSG",
+     "drive": null,
+     "market": "EU"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1395,
+     "name": "1.4 TSI EA211 I4 (Euro 5 countries such as Australia and Tunisia), 250 Nm; engine output 110 kW",
+     "ps": 150,
+     "kw": 110,
+     "gearbox": "8-speed automatic",
+     "drive": null,
+     "market": "AU"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1984,
+     "name": "2.0 TSI EA888 I4 (only certain countries, selected trims), 320 Nm; engine output 190 PS (140 kW)",
+     "ps": 190,
+     "kw": 140,
+     "gearbox": "7-speed DSG",
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1395,
+     "name": "1.4 TSI eHybrid, 13 kWh Li-ion, about 60 km electric range, 350 Nm; system output 204 PS",
+     "ps": 204,
+     "kw": null,
+     "gearbox": "6-speed DSG",
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1395,
+     "name": "GTE 1.4 TSI plug-in hybrid, 13 kWh Li-ion, 400 Nm; system output 245 PS",
+     "ps": 245,
+     "kw": null,
+     "gearbox": "6-speed DSG",
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1500,
+     "name": "1.5 TSI eHybrid / GTE (Mk8.5, 2024), 19.7 kWh battery, motor 70 kW; system output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "DSG",
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1984,
+     "name": "GTI 2.0 TSI EA888, 370 Nm; engine output 245 PS (Mk8.5 GTI: 265 PS)",
+     "ps": 245,
+     "kw": null,
+     "gearbox": "6-speed manual or 7-speed DSG (manual dropped for Mk8.5)",
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1984,
+     "name": "GTI Clubsport 2.0 TSI EA888, 400 Nm; engine output 300 PS",
+     "ps": 300,
+     "kw": null,
+     "gearbox": "7-speed DSG (table also lists 6-speed manual; text says DSG only)",
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1984,
+     "name": "R 2.0 TSI EA888 Evo 4, 420 Nm (DSG) / 379 Nm (manual); engine output 320 PS (Mk8.5 R: 333 PS)",
+     "ps": 320,
+     "kw": null,
+     "gearbox": "7-speed DSG; 6-speed manual in North America (to 2024 model year)",
+     "drive": "AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 1968,
+     "name": "2.0 TDI EA288 evo 4 (Euro 6d-TEMP), 300 Nm; engine output 115 PS",
+     "ps": 115,
+     "kw": null,
+     "gearbox": "6-speed manual or 7-speed DSG (to 2024); from 2024 manual only",
+     "drive": null,
+     "market": "EU"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 1968,
+     "name": "2.0 TDI EA288 evo 4 (Euro 6d-TEMP), 360 Nm; engine output 150 PS (110 kW)",
+     "ps": 150,
+     "kw": 110,
+     "gearbox": "6-speed manual (to 2024) or 7-speed DSG",
+     "drive": null,
+     "market": "EU"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 1968,
+     "name": "GTD 2.0 TDI (to 2024), 400 Nm; engine output 200 PS (147 kW)",
+     "ps": 200,
+     "kw": 147,
+     "gearbox": "7-speed DSG",
+     "drive": null,
+     "market": "EU"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Volkswagen_Golf_Mk8",
+    "https://zh.wikipedia.org/wiki/大众高尔夫",
+    "https://zh.wikipedia.org/wiki/一汽-大众汽车"
+   ],
+   "notes": "Built in China by FAW-VW in Foshan since 2020 (en and zh; zh FAW-VW article: Golf 8th generation 2020–present), but neither article ties any engine or output to China, so no CN rows. Launched Wolfsburg 24 October 2019. EU market for 1.0/1.5 TSI and eTSI from the \"Euro 6d\" text and for TDI from the \"Euro 6d-TEMP\" notes; other rows have no market stated (global). 1.5 TGI (CNG) left out. Doubt: GTI Clubsport gearbox (table manual + DSG, text DSG only). Drive set only for the R (4motion AWD); the zh infobox says four-wheel drive is R-only, the en infobox only says FWD / 4motion, so other rows are null.",
+   "miit_names": [
+    "大众高尔夫"
+   ]
+  },
+  {
+   "brand": "Volkswagen",
+   "model": "ID. Aura L5",
+   "native_name": "大众ID. AURA L5",
+   "generation": "first generation (2026)",
+   "years": "2026–present",
+   "facelifts": [],
+   "bodies": [
+    "liftback"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Single motor; motor output 155 kW; battery not stated",
+     "ps": 211,
+     "kw": 155,
+     "gearbox": null,
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Dual motor, same 155 kW motor used in all variants; system output and battery not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Volkswagen_ID._Aura_L5",
+    "https://en.wikipedia.org/wiki/Volkswagen_ID._Aura",
+    "https://zh.wikipedia.org/wiki/一汽-大众汽车"
+   ],
+   "notes": "FAW-Volkswagen, Foshan, ID. Aura sub-brand; on the Compact Main Platform (CMP); previewed by the ID. Aura Concept (Auto Shanghai 2025); revealed in MIIT filings 17 October 2026. Top speed 175 km/h. Doubt: the article says all variants use the same 155 kW motor \"including dual-motor variants\"; dual-motor total not stated. Layout and drive not stated. No zh article; Chinese name 大众ID. AURA L5 from the en article.",
+   "miit_names": [
+    "大众ID. AURA L5"
+   ]
+  },
+  {
+   "brand": "Volkswagen",
+   "model": "ID. Aura T6",
+   "native_name": "大众ID. AURA T6",
+   "generation": "first generation (2026)",
+   "years": "2026–present",
+   "facelifts": [],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EGP rear permanent magnet synchronous motor, 345 Nm, 59.9 kWh Gotion LFP, 540 km CLTC; motor output 170 kW (infobox; text says 228 hp)",
+     "ps": 231,
+     "kw": 170,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EGP rear permanent magnet synchronous motor, 345 Nm, 77.5 kWh CATL LFP, 660 km CLTC; motor output 170 kW (infobox; text says 228 hp)",
+     "ps": 231,
+     "kw": 170,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Volkswagen_ID._Aura_T6",
+    "https://en.wikipedia.org/wiki/Volkswagen_ID._Aura",
+    "https://zh.wikipedia.org/wiki/一汽-大众汽车"
+   ],
+   "notes": "FAW-Volkswagen, Foshan; MEB platform with the China Electrical Architecture (CEA) 1.3 developed with XPeng; unveiled at Auto China 21 April 2026, launched 20 September 2026; 33,022 orders in the first month. Kerb weight 2,026–2,126 kg. Doubt: 170 kW = 231 PS, while the text says 228 hp. No zh article; Chinese name 大众ID. AURA T6 from the en article.",
+   "miit_names": [
+    "大众ID. AURA T6"
+   ]
+  },
+  {
+   "brand": "Volkswagen",
+   "model": "T-Roc",
+   "native_name": "大众探歌",
+   "generation": "first generation (2017)",
+   "years": "2017–2025",
+   "facelifts": [
+    "November 2021 facelift (global)",
+    "April 2023 facelift (China)"
+   ],
+   "bodies": [
+    "SUV",
+    "convertible"
+   ],
+   "trims": [
+    "R-Line",
+    "Design (cabriolet)",
+    "T-Roc R",
+    "Edition Grey (cabriolet)"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1197,
+     "name": "1.2 TSI \"200 TSI\" I4, 175 Nm (China); engine output 115 PS",
+     "ps": 115,
+     "kw": null,
+     "gearbox": "5-speed manual",
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1395,
+     "name": "1.4 TSI \"230 TSI\" I4, 225 Nm (China); engine output 130 PS",
+     "ps": 130,
+     "kw": null,
+     "gearbox": "7-speed DSG (DQ200 dry for 2WD, DQ381 wet for AWD versions)",
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1395,
+     "name": "1.4 TSI \"280 TSI\" EA211 I4, 250 Nm (China, also 2023 facelift); engine output 150 PS",
+     "ps": 150,
+     "kw": null,
+     "gearbox": "7-speed DSG (DQ200 dry for 2WD, DQ381 wet for AWD versions)",
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1498,
+     "name": "1.5 TSI \"300 TSI\" EA211 Evo2 turbo I4, 250 Nm (China, 2023 facelift); engine output 118 kW (160 PS)",
+     "ps": 160,
+     "kw": 118,
+     "gearbox": "7-speed DSG",
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 999,
+     "name": "1.0 TSI 115 I3, 200 Nm (Europe; also cabriolet); engine output 115 PS",
+     "ps": 115,
+     "kw": null,
+     "gearbox": "6-speed manual",
+     "drive": null,
+     "market": "EU"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1498,
+     "name": "1.5 TSI Evo 150 I4 with cylinder deactivation, 250 Nm (Europe; also cabriolet); engine output 150 PS",
+     "ps": 150,
+     "kw": null,
+     "gearbox": "6-speed manual or 7-speed DSG",
+     "drive": null,
+     "market": "EU"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1984,
+     "name": "2.0 TSI 190 4Motion I4, 320 Nm (Europe); engine output 190 PS",
+     "ps": 190,
+     "kw": null,
+     "gearbox": "7-speed DSG",
+     "drive": "AWD",
+     "market": "EU"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1984,
+     "name": "2.0 TSI EA888 4Motion I4, T-Roc R (from February 2019), 400 Nm (Europe); engine output 300 PS",
+     "ps": 300,
+     "kw": null,
+     "gearbox": "7-speed DSG",
+     "drive": "AWD",
+     "market": "EU"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 1598,
+     "name": "1.6 TDI 115 I4, 250 Nm (Europe); engine output 115 PS",
+     "ps": 115,
+     "kw": null,
+     "gearbox": "6-speed manual",
+     "drive": null,
+     "market": "EU"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 1968,
+     "name": "2.0 TDI 150 SCR 4Motion I4, 320 Nm (Europe); engine output 150 PS",
+     "ps": 150,
+     "kw": null,
+     "gearbox": "7-speed DSG",
+     "drive": "AWD",
+     "market": "EU"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Volkswagen_T-Roc",
+    "https://zh.wikipedia.org/wiki/一汽-大众汽车"
+   ],
+   "notes": "China: FAW-VW, Foshan; unveiled 23 March 2018, on sale 30 July 2018; Chinese version 90 mm longer wheelbase (2,680 mm), 84 mm longer, 9 mm taller. China drive split not stated (DQ381 wet DSG for AWD versions, DQ200 for 2WD). SUV production November 2017 to November 2025, cabriolet to 2027 (en); the zh FAW-VW article lists 探歌 2018 to present; the larger China T-Roc L (2027) is a separate second-generation model, not listed. \"200/230/280/300 TSI\" are the China labels. Chinese name 探歌 from the zh FAW-VW article (no own zh article). India: limited import from March 2020.",
+   "miit_names": [
+    "大众探歌"
+   ]
+  },
+  {
+   "brand": "Volkswagen",
+   "model": "Talagon",
+   "native_name": "大众揽境",
+   "generation": "first generation (2021)",
+   "years": "2021–present",
+   "facelifts": [
+    "2025 facelift (MIIT January 2025, debut Auto Shanghai 2025)"
+   ],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1984,
+     "name": "2.0 EA888 (DPL) TSI I4 \"330 TSI\", 320 Nm; engine output 137 kW (table: 186 PS)",
+     "ps": 186,
+     "kw": 137,
+     "gearbox": "7-speed wet DSG",
+     "drive": "FWD or AWD (infobox, not split by engine)",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1984,
+     "name": "2.0 EA888 (DKX) TSI I4 \"380 TSI\", 350 Nm; engine output 162 kW (table: 220 PS)",
+     "ps": 220,
+     "kw": 162,
+     "gearbox": "7-speed wet DSG",
+     "drive": "FWD or AWD (infobox, not split by engine)",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2000,
+     "name": "2.0 L TSI \"450 TSI\" (from the 2025 facelift); engine output 200 kW (infobox; text says 268 hp); engine code not stated",
+     "ps": 272,
+     "kw": 200,
+     "gearbox": "7-speed DSG",
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2492,
+     "name": "2.5 EA390 (DPK/DDK) VR6 \"530 V6\", 500 Nm; engine output 220 kW (table: 299 PS)",
+     "ps": 299,
+     "kw": 220,
+     "gearbox": "7-speed wet DSG",
+     "drive": "FWD or AWD (infobox, not split by engine)",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Volkswagen_Talagon",
+    "https://zh.wikipedia.org/wiki/一汽-大众汽车"
+   ],
+   "notes": "FAW-VW, Tianjin; three-row full-size SUV on MQB Evo, largest Volkswagen SUV; previewed by the SMV concept (April 2019), unveiled Auto Shanghai April 2021. Sister of the Teramont/Atlas, about 110 mm longer. China sales: 30,939 (2023), 20,136 (2024), 11,651 (2025). Chinese name 揽境 from the en article and the zh FAW-VW list.",
+   "miit_names": [
+    "大众揽境"
+   ]
+  },
+  {
+   "brand": "Volkswagen",
+   "model": "Tavendor",
+   "native_name": "大众揽巡",
+   "generation": "first generation (2022)",
+   "years": "2022–present",
+   "facelifts": [
+    "2025 facelift (MIIT photos 8 August 2025, debut Auto Guangzhou 2025)"
+   ],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1984,
+     "name": "2.0 EA888 (DPL) TSI I4 \"330 TSI\", 320 Nm; engine output 137 kW (table: 186 PS)",
+     "ps": 186,
+     "kw": 137,
+     "gearbox": "7-speed DSG",
+     "drive": "FWD or AWD (4Motion)",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1984,
+     "name": "2.0 EA888 (DKX) TSI I4 \"380 TSI\", 350 Nm; engine output 162 kW (table: 220 PS)",
+     "ps": 220,
+     "kw": 162,
+     "gearbox": "7-speed DSG",
+     "drive": "FWD or AWD (4Motion)",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2000,
+     "name": "2.0 L turbo I4 \"450 TSI\" (from the 2025 facelift); engine output 270 hp; engine code not stated",
+     "ps": 270,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Volkswagen_Tavendor",
+    "https://zh.wikipedia.org/wiki/一汽-大众汽车"
+   ],
+   "notes": "FAW-VW, Tianjin; three-row mid-size SUV on MQB Evo, unveiled August 2022, between Talagon and Tayron. China sales: 30,308 (2023), 34,794 (2024), 24,907 (2025). Middle East export: first unit built in Changchun 10 November 2026, launch planned 2027. Doubt: 450 TSI given only as 270 horsepower (put in ps); the Talagon article gives 200 kW for its 450 TSI. Chinese name 揽巡 from the en article and the zh FAW-VW list.",
+   "miit_names": [
+    "大众揽巡"
    ]
   }
  ]

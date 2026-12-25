@@ -401,6 +401,8 @@
 
 ## 8. Журнал
 
+- 2026-12-25 — Китай: 18 поколений из Википедии — Borgward BX3 / BX5 / BX7, Geometry A и E, китайские Toyota (Corolla E210, Highlander XU70, bZ3X, bZ4X, bZ7) и Volkswagen (CC = Arteon, Bora, Golf 8, T-Roc, Talagon, Tavendor, ID. Aura L5 и T6); 105 моторов, CN у 52; у CC и Golf 8 статьи не называют моторы Китая; китайские имена Borgward, составленные помощником, убраны (в Википедии их нет), строка Allion убрана из Corolla; справочник — 430 поколений (Claude).
+
 - 2026-12-25 — Корея (после приёмки «как есть»): «техника» проставил «감속기» (редуктор) у электромобилей и водородных, где завод пишет его в листе (Ioniq 5 / 6 / 9 и N, Nexo, Kona Electric OS, Porter II и Bongo III EV, GV60, G80 EV, GV70 EV; `vin-asia-full` `f4ddc859`); у Kia EV3–EV9, Niro EV, Soul EV, PV5, Casper Electric, Kona Electric SX2, ST1, Staria Electric, GV90, Bolt, Zoe в листе слова нет — «не указано»; Equus VI 5.0 — только в листах 2012 и 2015 годов. Корея с 2015: коробка 69 → 71 %, мотор 94, привод 79 %. Китай: по просьбе «техники» данные коммитов `6ac8ae59`, `efa7bdce`, `b48e6178` (FAW-VW, BMW Brilliance, GAC Toyota) не берём — в кэше их нет (Claude).
 
 - 2026-12-25 — Китай: «техника» отложил таблицы BMW Brilliance и новые GAC Toyota (условия сайтов, `vin-asia-full` `45925a4e`); кэш — 587 таблиц, у Toyota остался снимок 09.12; топ-30 без изменений (44 / 20 / 25 %) (Claude).
