@@ -424,6 +424,8 @@
 
 ## 8. Журнал
 
+- 2026-12-25 — Китай: первые таблицы прошлых лет из web.archive.org — Geely Binrui 2022, Binyue (Coolray) 2022, Boyue 2022, Boyue Pro 2021, Boyue X 2022 (`vin-asia-full` `256bb316`), в кэше 637 таблиц; топ-30 без изменений 46 / 22 / 27 %: эти модели не в топ-30, а у Xingyue L (3-е место) таблицы 2025–2026 не совпадают с версиями Википедии — гибрид 1.5T у Википедии с общей мощностью 245 PS, у таблиц с мощностью мотора 120 кВт и двумя вариантами электромотора, plug-in в таблицах нет, 2.0T 200 кВт нет в Википедии (Claude).
+
 - 2026-12-25 — Китай: 20 таблиц geely.com с живых страниц (Xingyue L и L Plus, Preface, Boyue L 4, Emgrand 5, Binyue, Icon, Haoyue L, Radar RD6; `asia-china` `e3b1a5cb`), в кэше 617 таблиц; из Википедии — Cadillac CT6 I, Geely Emgrand SS11, Galaxy L7, Li L8 II, Lincoln Nautilus U540 (20 моторов, CN у 10; метанольный Emgrand не берём, как LPG и CNG); 7 новых поколений Geely и Radar — в сбор (Claude).
 
 - 2026-12-25 — Китай: Li Auto L8 2026, расход WLTC у GAC M8, чтение буклетов (`vin-asia-full` `d8b2c6b4`), в кэше 597 таблиц; топ-30 без изменений 46 / 22 / 27 %; 5 поколений без строки (Cadillac CT6 I, Geely Emgrand SS11, Galaxy L7, Li L8 II, Lincoln Nautilus U540) — в сбор из Википедии (Claude).
