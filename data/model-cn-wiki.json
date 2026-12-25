@@ -1,5 +1,5 @@
 {
- "source": "Wikipedia (en, zh), collected 2026-12-08 (MediaWiki API; index.php?action=raw where rate-limited); 2026-12-24: 46 generations of Haval, Geely, LEVC, Baojun, Huajing, Wuling, Lynk & Co added (models of the manufacturer tables from VIN Check without a catalog row); 2026-12-24: 33 generations of BYD, Changan, Xpeng added (same reason); 2026-12-24: 17 generations of Aito, Arcfox, Fang Cheng Bao added (same reason); Aiways U5, U6 (24.12); 2026-12-25: 23 generations of Cadillac, Ora, Tank, Wey (same reason); 2026-12-25: 41 generations of Ford, Lincoln, Avatr, Deepal, Skyworth, GAC Trumpchi (same reason); 2026-12-25: 27 China-market generations of Chevrolet, Honda, Hyundai (same reason); 2026-12-25: 49 generations of GAC Aion, Hyptec, Luxeed, Maextro, SAIC, Stelato, BMW, Exeed, SWM, Volvo (same reason); 2026-12-25: 28 generations of China-market Hyundai, Chevrolet, Beijing, Voyah (same reason); 2026-12-25: 6 generations of IM Motors (same reason); 2026-12-25: 18 generations of Borgward, Geometry, China-market Toyota and Volkswagen (same reason); 2026-12-25: 15 generations of Changan Nevo and Lumin, Xpeng P7+, Zotye (same reason)",
+ "source": "Wikipedia (en, zh), collected 2026-12-08 (MediaWiki API; index.php?action=raw where rate-limited); 2026-12-24: 46 generations of Haval, Geely, LEVC, Baojun, Huajing, Wuling, Lynk & Co added (models of the manufacturer tables from VIN Check without a catalog row); 2026-12-24: 33 generations of BYD, Changan, Xpeng added (same reason); 2026-12-24: 17 generations of Aito, Arcfox, Fang Cheng Bao added (same reason); Aiways U5, U6 (24.12); 2026-12-25: 23 generations of Cadillac, Ora, Tank, Wey (same reason); 2026-12-25: 41 generations of Ford, Lincoln, Avatr, Deepal, Skyworth, GAC Trumpchi (same reason); 2026-12-25: 27 China-market generations of Chevrolet, Honda, Hyundai (same reason); 2026-12-25: 49 generations of GAC Aion, Hyptec, Luxeed, Maextro, SAIC, Stelato, BMW, Exeed, SWM, Volvo (same reason); 2026-12-25: 28 generations of China-market Hyundai, Chevrolet, Beijing, Voyah (same reason); 2026-12-25: 6 generations of IM Motors (same reason); 2026-12-25: 18 generations of Borgward, Geometry, China-market Toyota and Volkswagen (same reason); 2026-12-25: 15 generations of Changan Nevo and Lumin, Xpeng P7+, Zotye (same reason); 2026-12-25: Lotus Eletre and Emeya (same reason)",
  "rows": [
   {
    "brand": "BYD",
@@ -28452,6 +28452,127 @@
    "notes": "Model code C390, on sale 9 November 2025 (en Nevo A06; zh 长安启源: A06E, A06R). Infobox also gives a dual-motor AWD EREV and power 163–286 PS, not tied to versions. Drive of the EREV not stated.",
    "miit_names": [
     "长安启源A06"
+   ]
+  },
+  {
+   "brand": "Lotus",
+   "model": "Eletre",
+   "native_name": "莲花 Eletre",
+   "generation": "first generation (2022)",
+   "years": "2022–present",
+   "facelifts": [],
+   "bodies": [
+    "5-door coupe SUV"
+   ],
+   "trims": [
+    "Base",
+    "S",
+    "R",
+    "Eletre X (PHEV, Europe)",
+    "For Me (PHEV, China)"
+   ],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "2 permanent magnet synchronous motors (Eletre, Eletre S), 112 kWh lithium-ion (infobox: 107 kWh usable / 112 kWh total, LiPo), 800 V; ps/kw = system output 450 kW (text: 603 hp, 524 lb-ft)",
+     "ps": 612,
+     "kw": 450,
+     "gearbox": "1-speed direct-drive",
+     "drive": "AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "2 permanent magnet synchronous motors with uprated rear motor (Eletre R), 112 kWh lithium-ion (infobox: 107 kWh usable / 112 kWh total, LiPo), 800 V; ps/kw = system output 675 kW (text: 905 hp, 726 lb-ft)",
+     "ps": 918,
+     "kw": 675,
+     "gearbox": "1-speed direct-drive, 2-speed on rear motor",
+     "drive": "AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 2000,
+     "name": "For Me: 2.0 L DHE20-PFZ turbocharged I4 (text: generator engine 279 hp) plus 150 kW motor generator on the crankshaft, 2 permanent magnet synchronous motors, 70 kWh CATL NMC; works as series hybrid (EREV) or parallel hybrid, engine can drive the front wheels via clutch and single-speed gearbox above about 50 mph; electric range 214 to 221 mi CLTC; ps/kw = system output 710 kW (infobox; text: up to 952 hp)",
+     "ps": 966,
+     "kw": 710,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 2000,
+     "name": "Eletre X: 2.0 L DHE20-PFZ turbocharged I4 (text: generator engine 279 hp) plus 150 kW motor generator on the crankshaft, 2 permanent magnet synchronous motors, 70 kWh CATL NMC; works as series hybrid (EREV) or parallel hybrid, engine can drive the front wheels via clutch and single-speed gearbox above about 50 mph; electric range 214 to 221 mi CLTC; ps/kw = system output 710 kW (infobox; text: up to 952 hp)",
+     "ps": 966,
+     "kw": 710,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "EU"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lotus_Eletre",
+    "https://zh.wikipedia.org/wiki/蓮花Eletre",
+    "https://en.wikipedia.org/wiki/Lotus_Cars",
+    "https://en.wikipedia.org/wiki/Sustainable_Experience_Architecture",
+    "https://zh.wikipedia.org/wiki/SEA浩瀚架构",
+    "https://zh.wikipedia.org/wiki/莲花汽车"
+   ],
+   "notes": "Type 132, SEA-S platform (PHEV: SEA-R), revealed 29 March 2022, Lotus's first SUV and first car built in China (Wuhan Lotus Technology, Wuhan). Electric versions are not tied to any market in the article (launched in China, Europe, India per en Lotus Cars), so market global; they are built in China. Trims base, S and R are stated for model year 2024 only. Doubt: en infobox has no transmission; 1-speed direct drive and 2-speed rear motor of the R are from the zh infobox and en text. Doubt: battery 112.0 kWh in text, 107/112 kWh usable/total in infobox, charging 350 kW in text but 430 kW DC in infobox. Doubt PHEV: en calls it plug-in hybrid, sold as Lotus For Me in China (2026–present) and Eletre X in Europe ('now available'); zh calls For Me a range-extended (增程式) version coming in 2026, China only, with dual or triple motors (en: dual motor). Same specs given for both, no separate data for China and Europe. Engine 279 hp is the engine alone, kW not stated; system 710 kW from infobox, 966 PS = round(710 x 1.36). Text 952 hp is an estimate ('up to'). PHEV gearbox not named beyond the single-speed gearbox for the engine. Names: en infobox s = 莲花 Eletre, altname 路特斯 Eletre; zh SEA article writes 路特斯Eletre; China name Lotus NYO Eletre (路特斯NYO Eletre) 2022–2024, brand regained the Lotus (莲花) name in China from 2025. China sales: 2,929 (2023), 1,025 (2024), 1,333 (2025).",
+   "miit_names": [
+    "莲花 Eletre",
+    "路特斯Eletre",
+    "路特斯NYO Eletre"
+   ]
+  },
+  {
+   "brand": "Lotus",
+   "model": "Emeya",
+   "native_name": "路特斯Emeya",
+   "generation": "first generation (2024)",
+   "years": "2024–present",
+   "facelifts": [],
+   "bodies": [
+    "5-door liftback sedan"
+   ],
+   "trims": [
+    "R"
+   ],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "2 permanent magnet synchronous motors; battery not stated; ps = system output 592 hp (hp only)",
+     "ps": 592,
+     "kw": null,
+     "gearbox": "1-speed direct-drive",
+     "drive": "AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "2 permanent magnet synchronous motors with uprated rear motor (R-series); battery not stated; range up to 610 km; ps = system output 905 hp (hp only)",
+     "ps": 905,
+     "kw": null,
+     "gearbox": "1-speed direct-drive, 2-speed on rear motor",
+     "drive": "AWD",
+     "market": "global"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lotus_Emeya",
+    "https://zh.wikipedia.org/wiki/SEA浩瀚架构",
+    "https://en.wikipedia.org/wiki/Sustainable_Experience_Architecture",
+    "https://en.wikipedia.org/wiki/Lotus_Cars",
+    "https://zh.wikipedia.org/wiki/莲花汽车"
+   ],
+   "notes": "Type 133 hyper GT, SEA-S platform, revealed 7 September 2023 in New York, production from 2024 in Wuhan (Wuhan Lotus Technology), model year 2024. Versions are not tied to a market in the article (orders in UK from 94,950 pounds and EU from 106,400 euro; China name Lotus NYO Emeya, 2024), so market global; built in China. Doubt: battery capacity not stated in the article; range 610 km (379 mi) not tied to a version, put on the R row as written next to it but may belong to the base car. Power in hp only, so kW empty and ps holds the hp number. Base trim name not stated, only R. No zh article; native name 路特斯Emeya as written in zh SEA浩瀚架构 article (brand used the 路特斯 name in China until 2024). China sales: 1,256 (2024), 1,083 (2025).",
+   "miit_names": [
+    "路特斯Emeya"
    ]
   }
  ]
