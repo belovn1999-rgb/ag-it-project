@@ -1,5 +1,5 @@
 {
- "source": "Wikipedia (en, zh), collected 2026-12-08 (MediaWiki API; index.php?action=raw where rate-limited); 2026-12-24: 46 generations of Haval, Geely, LEVC, Baojun, Huajing, Wuling, Lynk & Co added (models of the manufacturer tables from VIN Check without a catalog row); 2026-12-24: 33 generations of BYD, Changan, Xpeng added (same reason); 2026-12-24: 17 generations of Aito, Arcfox, Fang Cheng Bao added (same reason); Aiways U5, U6 (24.12); 2026-12-25: 23 generations of Cadillac, Ora, Tank, Wey (same reason); 2026-12-25: 41 generations of Ford, Lincoln, Avatr, Deepal, Skyworth, GAC Trumpchi (same reason); 2026-12-25: 27 China-market generations of Chevrolet, Honda, Hyundai (same reason); 2026-12-25: 49 generations of GAC Aion, Hyptec, Luxeed, Maextro, SAIC, Stelato, BMW, Exeed, SWM, Volvo (same reason); 2026-12-25: 28 generations of China-market Hyundai, Chevrolet, Beijing, Voyah (same reason); 2026-12-25: 6 generations of IM Motors (same reason); 2026-12-25: 18 generations of Borgward, Geometry, China-market Toyota and Volkswagen (same reason); 2026-12-25: 15 generations of Changan Nevo and Lumin, Xpeng P7+, Zotye (same reason); 2026-12-25: Lotus Eletre and Emeya (same reason); 2026-12-25: 5 Denza generations (same reason); 2026-12-25: Cadillac ATS, Volvo EX90, Volvo XC60 first generation (same reason); 2026-12-25: Cadillac CT6 I, Geely Emgrand SS11, Galaxy L7, Li L8 II, Lincoln Nautilus U540 (same reason); 2026-12-25: 7 generations of Geely (Boyue REV, Emgrand SS21, Haoyue L, Icon, Preface L Plus, Xingyue L Plus) and Radar RD6 (same reason); 2026-12-25: 11 older BYD generations (F3, Qin, Qin Pro, Song, Song Max, Yuan, e1, e2, e3, e5) (same reason); 2026-12-25: 20 generations (Dayun, Ford Edge/Escape/Everest, Geely Binrui, Hyundai Creta/Elantra XD/Mingyu/Santa Fe DM/Tucson LM, Livan 7, Onvo, Rising, Yuanhang) (same reason; «RWD or AWD» drive left empty); 2026-12-25: 9 Dongfeng Aeolus generations (same reason); 2026-12-25: Aeolus AX7 II, EX1, Yixuan GS, Yixuan Max, BAW Ruisheng M8 and Wangpai M7, Ford Territory CX743 (same reason); 2026-12-25: 8 older Dongfeng Aeolus generations and Dongfeng A9 (same reason); 2026-12-25: Enovate ME5 and ME7, GAC Trumpchi Emkoo, GS4 Plus, GS4 Max, M-Hero 917, M817, X700 (same reason); 2026-12-25: 10 old Geely generations 2005-2015 (same reason); 2026-12-25: Denza N7 and X, Geely Emgrand L/S/III, Haoyue I, Jiaji, Yuanjing X3, Yuanjing X6 II (same reason); 2026-12-25: BYD G5, G6, S6, e6 (same reason); 2026-12-25: BYD F0, L3, M6 (2010), Changan Alsvin III, CS15, CS35, CS55, CS85, CS95, Raeton, Raeton CC (same reason; several gearboxes or drives for one version left empty); 2026-12-25: Kia Cerato LD, Forte BD (K3), K5 JF for Kia China tables (same reason); 2026-12-25: Changan Oshan Changxing, X70A, Changan Alsvin V5, BenBen II, CX70, Eado DT and Alsvin V7, Honor S, Linmax (same reason); 2026-12-25: Kia Forte TD and Furuidi, Rio QB and FB/UC (China/Russia), Wey Lanshan, Mocha (same reason); 2026-12-25: Kia Forte YD, K4 (China), K5 TF, KX3, KX7, Pegas, Rio JB, Soul AM, Sportage KM, SL, QL, NP (same reason); 2026-12-25: Kia Carnival KA4, K5 DL3, Seltos SP2, Sonet, Sportage NQ5, Stonic (KX1), Suzuki Liana A6 (same reason)",
+ "source": "Wikipedia (en, zh), collected 2026-12-08 (MediaWiki API; index.php?action=raw where rate-limited); 2026-12-24: 46 generations of Haval, Geely, LEVC, Baojun, Huajing, Wuling, Lynk & Co added (models of the manufacturer tables from VIN Check without a catalog row); 2026-12-24: 33 generations of BYD, Changan, Xpeng added (same reason); 2026-12-24: 17 generations of Aito, Arcfox, Fang Cheng Bao added (same reason); Aiways U5, U6 (24.12); 2026-12-25: 23 generations of Cadillac, Ora, Tank, Wey (same reason); 2026-12-25: 41 generations of Ford, Lincoln, Avatr, Deepal, Skyworth, GAC Trumpchi (same reason); 2026-12-25: 27 China-market generations of Chevrolet, Honda, Hyundai (same reason); 2026-12-25: 49 generations of GAC Aion, Hyptec, Luxeed, Maextro, SAIC, Stelato, BMW, Exeed, SWM, Volvo (same reason); 2026-12-25: 28 generations of China-market Hyundai, Chevrolet, Beijing, Voyah (same reason); 2026-12-25: 6 generations of IM Motors (same reason); 2026-12-25: 18 generations of Borgward, Geometry, China-market Toyota and Volkswagen (same reason); 2026-12-25: 15 generations of Changan Nevo and Lumin, Xpeng P7+, Zotye (same reason); 2026-12-25: Lotus Eletre and Emeya (same reason); 2026-12-25: 5 Denza generations (same reason); 2026-12-25: Cadillac ATS, Volvo EX90, Volvo XC60 first generation (same reason); 2026-12-25: Cadillac CT6 I, Geely Emgrand SS11, Galaxy L7, Li L8 II, Lincoln Nautilus U540 (same reason); 2026-12-25: 7 generations of Geely (Boyue REV, Emgrand SS21, Haoyue L, Icon, Preface L Plus, Xingyue L Plus) and Radar RD6 (same reason); 2026-12-25: 11 older BYD generations (F3, Qin, Qin Pro, Song, Song Max, Yuan, e1, e2, e3, e5) (same reason); 2026-12-25: 20 generations (Dayun, Ford Edge/Escape/Everest, Geely Binrui, Hyundai Creta/Elantra XD/Mingyu/Santa Fe DM/Tucson LM, Livan 7, Onvo, Rising, Yuanhang) (same reason; «RWD or AWD» drive left empty); 2026-12-25: 9 Dongfeng Aeolus generations (same reason); 2026-12-25: Aeolus AX7 II, EX1, Yixuan GS, Yixuan Max, BAW Ruisheng M8 and Wangpai M7, Ford Territory CX743 (same reason); 2026-12-25: 8 older Dongfeng Aeolus generations and Dongfeng A9 (same reason); 2026-12-25: Enovate ME5 and ME7, GAC Trumpchi Emkoo, GS4 Plus, GS4 Max, M-Hero 917, M817, X700 (same reason); 2026-12-25: 10 old Geely generations 2005-2015 (same reason); 2026-12-25: Denza N7 and X, Geely Emgrand L/S/III, Haoyue I, Jiaji, Yuanjing X3, Yuanjing X6 II (same reason); 2026-12-25: BYD G5, G6, S6, e6 (same reason); 2026-12-25: BYD F0, L3, M6 (2010), Changan Alsvin III, CS15, CS35, CS55, CS85, CS95, Raeton, Raeton CC (same reason; several gearboxes or drives for one version left empty); 2026-12-25: Kia Cerato LD, Forte BD (K3), K5 JF for Kia China tables (same reason); 2026-12-25: Changan Oshan Changxing, X70A, Changan Alsvin V5, BenBen II, CX70, Eado DT and Alsvin V7, Honor S, Linmax (same reason); 2026-12-25: Kia Forte TD and Furuidi, Rio QB and FB/UC (China/Russia), Wey Lanshan, Mocha (same reason); 2026-12-25: Kia Forte YD, K4 (China), K5 TF, KX3, KX7, Pegas, Rio JB, Soul AM, Sportage KM, SL, QL, NP (same reason); 2026-12-25: Kia Carnival KA4, K5 DL3, Seltos SP2, Sonet, Sportage NQ5, Stonic (KX1), Suzuki Liana A6 (same reason); 2026-12-25: BYD Seal 2022 (same reason)",
  "rows": [
   {
    "brand": "BYD",
@@ -39792,6 +39792,111 @@
    ],
    "notes": "Maker: the articles say Changhe-Suzuki (昌河鈴木, Jiujiang), not Changan Suzuki (doubt in the task list). zh text: 2013 Shanghai show \"利亞納A6\", on sale the following January; A6 dropped the 1.6 M16A, kept the 1.4 K14B-G with a 5-speed manual and added the 1.5 4G15M with a 4-speed automatic. en infobox also marks the K14B-G and 4G15M as \"(China)\". native_name 利亞納A6 as written in the zh article (traditional characters); zh aka \"鈴木利亞納/A6（中國）\". Drive not stated for the A6: the model layouts (en FWD / four-wheel drive, zh FF / 4WD) give two values, so null. cc not stated. Bodies: en says the Liana was facelifted for sedan and hatchback with China-unique styling in April 2013; gallery shows Liana A6 hatchback and sedan. en infobox successor in China: Changhe A6 (a separate model, not this row). en text: Changhe-Suzuki added a 1.4 Liana a+ hatchback in October 2010, before the A6.",
    "miit_names": []
+  },
+  {
+   "brand": "BYD",
+   "model": "Seal",
+   "native_name": "比亚迪海豹",
+   "generation": "first generation (2022)",
+   "years": "Production August 2022 – 2026 (China), 2023–present (export); model years 2022–2025 (China). Announced in China May 2022, on sale July 2022, deliveries August 2022",
+   "facelifts": [
+    "May 2023 Champion Edition (China): lower price, upgraded equipment (leather seats, rear privacy glass), added '700 km Prestige' trim",
+    "March 2024 Honor Edition (China): price lowered by 5 percent",
+    "August 2024 refresh (China): new wheels, roof-mounted RoboSense LiDAR, BYD logo with red backlight instead of 'Build Your Dreams' badge; infobox platform e-Platform 3.0 Evo (China, 2024–present); planned rename to Seal 07 EV abandoned"
+   ],
+   "bodies": [
+    "4-door sedan"
+   ],
+   "trims": [
+    "China: Elite (精英型), Prestige (尊贵型), Performance (性能型), 4WD Performance (四驱性能型); Champion Edition (2023) with 700 km Prestige; Honor Edition (2024)",
+    "Powertrain table names: Standard Range, 700 km Prestige, Extended (Design), Performance (Excellence)",
+    "Thailand, Singapore, Hong Kong, Indonesia, Australia: Dynamic RWD, Premium RWD, Performance AWD (Australia: Dynamic dropped in 2026)",
+    "Malaysia: Premium RWD, Performance AWD; Dynamic RWD added September 2024, discontinued August 2025",
+    "Brunei: Performance AWD only; Philippines: Performance AWD, Advanced RWD from January 2025; Vietnam: Advance, Performance",
+    "Brazil: dual-motor AWD only; Mexico: RWD (61.44 kWh) and 4WD (82.56 kWh); South Africa: Lux EXT RWD, Lux Performance AWD",
+    "Europe (Euro NCAP test car): Design RWD"
+   ],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV Elite (精英型), China: single rear PMSM 150 kW, 310 Nm; 61.44 kWh Blade LFP (table 'Standard Range', 550 km CLTC); motor output",
+     "ps": 204,
+     "kw": 150,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV Prestige (尊贵型), China: single rear PMSM 170 kW, 330 Nm; 82.56 kWh Blade LFP (table '700 km Prestige', 700 km CLTC, China only); motor output",
+     "ps": 231,
+     "kw": 170,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV Performance (性能型), China: single rear PMSM 230 kW, 360 Nm; 82.56 kWh Blade LFP (table 'Extended (Design)', 700 km CLTC); motor output",
+     "ps": 313,
+     "kw": 230,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV 4WD Performance (四驱性能型), China: front induction asynchronous motor 160 kW (310 Nm) + rear PMSM 230 kW (360 Nm), combined 670 Nm; 82.56 kWh Blade LFP (650 km CLTC); system output",
+     "ps": 530,
+     "kw": 390,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV Dynamic RWD (export: Thailand, Singapore, Hong Kong, Indonesia, Malaysia from September 2024, Australia; Mexico RWD 61.44 kWh): single rear motor 150 kW; 61.4 kWh Blade LFP; motor output",
+     "ps": 204,
+     "kw": 150,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "global"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV Premium RWD (export: Thailand, Singapore, Hong Kong, Indonesia, Malaysia, Australia): single rear motor 230 kW; 82.5 kWh Blade LFP; motor output",
+     "ps": 313,
+     "kw": 230,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "global"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV Performance AWD ('3.8s' badge; export: Thailand, Singapore, Hong Kong, Indonesia, Malaysia, Brunei, Philippines, Australia, Brazil (only variant), Mexico 4WD 82.56 kWh, South Africa 'Lux Performance AWD'): dual motor, 82.5 kWh Blade LFP; system output",
+     "ps": 530,
+     "kw": 390,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "global"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/BYD_Seal",
+    "https://zh.wikipedia.org/wiki/比亞迪海豹",
+    "https://en.wikipedia.org/wiki/List_of_vehicles_named_BYD_Seal"
+   ],
+   "notes": "Battery electric only; model code EK; e-Platform 3.0, 800 V; assembly Changzhou and Xi'an. No DM-i row: the en and zh Seal articles describe only the EV; the 'Seal DM-i' picture in the list of vehicles named BYD Seal belongs to the BYD Seal 07 (Seal 07 DM-i), a separate catalog model. Power, torque, battery and drive tied per version in the en powertrain table (same table in zh); China trim names and outputs from the en 'China' section (zh same). ps = round(kW*1.36): 150 = 204, 170 = 231, 230 = 313, 390 = 530 (front motor 160 kW = 218). Gearbox null: only the zh infobox gives one value for the whole model (單速自动档, single-speed automatic), not tied to a version; en gives no gearbox. Doubt, Prestige 170 kW: the text says the 2022 China line-up had a 'Prestige' 170 kW RWD and the May 2023 Champion Edition added a '700 km Prestige' trim; the table lists 170 kW, 330 Nm, 82.56 kWh only as '700 km Prestige', 2023–2026 (zh table: 2023 to present), China only. Battery of the 2022 Prestige not stated, merged into one row. Doubt, China Performance 230 kW RWD is matched to the table row 'Extended (Design)' only by equal output and drive; table name 'Design'/'Excellence' markets not stated (Euro NCAP tested a 'Design RWD'). Export rows marked global: the article names many markets with the same versions (listed in the row name); Europe on sale from September 2023 (11 kW AC charging) without versions or outputs; South Africa Lux EXT RWD output and battery not stated (not used for a row); Vietnam Advance, Philippines Advanced RWD outputs not stated. Range 460–570 km WLTP, CLTC 550–700 km; 0–100 km/h 7.5 s (standard), 5.9 s (230 kW), 3.8 s (AWD); top speed 180 km/h. Weight en 1885–2185 kg, zh 1885–2150 kg. Class: en mid-size (D-segment), zh 緊湊型行政車; zh lead calls it a fastback sedan (斜背轎車), infobox 4-door sedan. Name: en says plans to sell it as 'BYD Atto 4' abroad were dropped (citation needed); zh lead says the left-hand-drive version is called Atto 4 in several overseas markets, contradiction. native_name 比亚迪海豹 from the en lead (simplified); zh article title is traditional 比亞迪海豹. Successor BYD Seal 07 EV (China). Seal 05, 06, 06 GT, 07, 08 and Seal U are other models, not included.",
+   "miit_names": [
+    "比亚迪海豹"
+   ]
   }
  ]
 }
