@@ -40284,7 +40284,7 @@
      "name": "GW4C20NT 2.0 L turbo I4; 147 kW, 345 Nm engine output",
      "ps": 200,
      "kw": 147,
-     "gearbox": null,
+     "gearbox": "7-speed DCT (wet clutches, GWM)",
      "drive": "FWD",
      "market": "global"
     }
@@ -40292,7 +40292,7 @@
    "sources": [
     "https://en.wikipedia.org/wiki/Haval_F7"
    ],
-   "notes": "Introduced in China and Russia; engines are not tied to either market, so market global. Generation infobox: single transmission 7-speed DCT and layout FF; text: power sent to the front wheels through the 7-speed DCT, so FWD and DCT for both engines. Doubt: the model-level infobox (covering both generations) says front-wheel drive or all-wheel drive. 147 kW tied to the 2.0 L in text; the 2.0 code GW4C20NT is from the infobox. No zh article. 25.12: gearbox «7-speed DCT (wet clutches, GWM)».",
+   "notes": "Introduced in China and Russia; engines are not tied to either market, so market global. Generation infobox: single transmission 7-speed DCT and layout FF; text: power sent to the front wheels through the 7-speed DCT, so FWD and DCT for both engines. Doubt: the model-level infobox (covering both generations) says front-wheel drive or all-wheel drive. 147 kW tied to the 2.0 L in text; the 2.0 code GW4C20NT is from the infobox. No zh article.",
    "miit_names": []
   },
   {
