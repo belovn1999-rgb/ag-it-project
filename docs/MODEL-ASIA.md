@@ -424,6 +424,8 @@
 
 ## 8. Журнал
 
+- 2026-12-25 — Китай: Dongfeng Aeolus 2014–2018 (A30, A60, AX3, AX4, AX5, AX7, L60, S30, E70) и Dongfeng A9 из web.archive.org (`asia-china` `b5bb55de`), в кэше 716 таблиц; 8 поколений без строки — в сбор из Википедии (Claude).
+
 - 2026-12-25 — Китай: 9 поколений Dongfeng Aeolus из Википедии (A60, E80, Haohan, Haoji, L7, L8 с L8+, L8Y — в статье одна фраза, моторов нет, SKY EV01, Yixuan; 20 моторов, все CN); справочник — 507 поколений (Claude).
 
 - 2026-12-25 — Китай: 15 таблиц прошлых лет Dongfeng Aeolus (AX7, Yixuan, Yixuan GS и др.; `asia-china` `f9e40797`), BAW Ruisheng M8, M7, E-M7, Ford Territory S 2021 (`vin-asia-full` `2bd37ab9`); в кэше 706 таблиц; топ-30 без изменений 47 / 23 / 28 %; 7 новых поколений без строки — в сбор из Википедии (Claude).
