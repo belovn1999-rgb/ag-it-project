@@ -1,5 +1,5 @@
 {
- "source": "Wikipedia (en, zh), collected 2026-12-08 (MediaWiki API; index.php?action=raw where rate-limited); 2026-12-24: 46 generations of Haval, Geely, LEVC, Baojun, Huajing, Wuling, Lynk & Co added (models of the manufacturer tables from VIN Check without a catalog row); 2026-12-24: 33 generations of BYD, Changan, Xpeng added (same reason); 2026-12-24: 17 generations of Aito, Arcfox, Fang Cheng Bao added (same reason); Aiways U5, U6 (24.12); 2026-12-25: 23 generations of Cadillac, Ora, Tank, Wey (same reason); 2026-12-25: 41 generations of Ford, Lincoln, Avatr, Deepal, Skyworth, GAC Trumpchi (same reason); 2026-12-25: 27 China-market generations of Chevrolet, Honda, Hyundai (same reason); 2026-12-25: 49 generations of GAC Aion, Hyptec, Luxeed, Maextro, SAIC, Stelato, BMW, Exeed, SWM, Volvo (same reason); 2026-12-25: 28 generations of China-market Hyundai, Chevrolet, Beijing, Voyah (same reason); 2026-12-25: 6 generations of IM Motors (same reason); 2026-12-25: 18 generations of Borgward, Geometry, China-market Toyota and Volkswagen (same reason); 2026-12-25: 15 generations of Changan Nevo and Lumin, Xpeng P7+, Zotye (same reason); 2026-12-25: Lotus Eletre and Emeya (same reason); 2026-12-25: 5 Denza generations (same reason); 2026-12-25: Cadillac ATS, Volvo EX90, Volvo XC60 first generation (same reason); 2026-12-25: Cadillac CT6 I, Geely Emgrand SS11, Galaxy L7, Li L8 II, Lincoln Nautilus U540 (same reason); 2026-12-25: 7 generations of Geely (Boyue REV, Emgrand SS21, Haoyue L, Icon, Preface L Plus, Xingyue L Plus) and Radar RD6 (same reason); 2026-12-25: 11 older BYD generations (F3, Qin, Qin Pro, Song, Song Max, Yuan, e1, e2, e3, e5) (same reason); 2026-12-25: 20 generations (Dayun, Ford Edge/Escape/Everest, Geely Binrui, Hyundai Creta/Elantra XD/Mingyu/Santa Fe DM/Tucson LM, Livan 7, Onvo, Rising, Yuanhang) (same reason; «RWD or AWD» drive left empty); 2026-12-25: 9 Dongfeng Aeolus generations (same reason); 2026-12-25: Aeolus AX7 II, EX1, Yixuan GS, Yixuan Max, BAW Ruisheng M8 and Wangpai M7, Ford Territory CX743 (same reason); 2026-12-25: 8 older Dongfeng Aeolus generations and Dongfeng A9 (same reason); 2026-12-25: Enovate ME5 and ME7, GAC Trumpchi Emkoo, GS4 Plus, GS4 Max, M-Hero 917, M817, X700 (same reason); 2026-12-25: 10 old Geely generations 2005-2015 (same reason); 2026-12-25: Denza N7 and X, Geely Emgrand L/S/III, Haoyue I, Jiaji, Yuanjing X3, Yuanjing X6 II (same reason); 2026-12-25: BYD G5, G6, S6, e6 (same reason); 2026-12-25: BYD F0, L3, M6 (2010), Changan Alsvin III, CS15, CS35, CS55, CS85, CS95, Raeton, Raeton CC (same reason; several gearboxes or drives for one version left empty); 2026-12-25: Kia Cerato LD, Forte BD (K3), K5 JF for Kia China tables (same reason); 2026-12-25: Changan Oshan Changxing, X70A, Changan Alsvin V5, BenBen II, CX70, Eado DT and Alsvin V7, Honor S, Linmax (same reason); 2026-12-25: Kia Forte TD and Furuidi, Rio QB and FB/UC (China/Russia), Wey Lanshan, Mocha (same reason)",
+ "source": "Wikipedia (en, zh), collected 2026-12-08 (MediaWiki API; index.php?action=raw where rate-limited); 2026-12-24: 46 generations of Haval, Geely, LEVC, Baojun, Huajing, Wuling, Lynk & Co added (models of the manufacturer tables from VIN Check without a catalog row); 2026-12-24: 33 generations of BYD, Changan, Xpeng added (same reason); 2026-12-24: 17 generations of Aito, Arcfox, Fang Cheng Bao added (same reason); Aiways U5, U6 (24.12); 2026-12-25: 23 generations of Cadillac, Ora, Tank, Wey (same reason); 2026-12-25: 41 generations of Ford, Lincoln, Avatr, Deepal, Skyworth, GAC Trumpchi (same reason); 2026-12-25: 27 China-market generations of Chevrolet, Honda, Hyundai (same reason); 2026-12-25: 49 generations of GAC Aion, Hyptec, Luxeed, Maextro, SAIC, Stelato, BMW, Exeed, SWM, Volvo (same reason); 2026-12-25: 28 generations of China-market Hyundai, Chevrolet, Beijing, Voyah (same reason); 2026-12-25: 6 generations of IM Motors (same reason); 2026-12-25: 18 generations of Borgward, Geometry, China-market Toyota and Volkswagen (same reason); 2026-12-25: 15 generations of Changan Nevo and Lumin, Xpeng P7+, Zotye (same reason); 2026-12-25: Lotus Eletre and Emeya (same reason); 2026-12-25: 5 Denza generations (same reason); 2026-12-25: Cadillac ATS, Volvo EX90, Volvo XC60 first generation (same reason); 2026-12-25: Cadillac CT6 I, Geely Emgrand SS11, Galaxy L7, Li L8 II, Lincoln Nautilus U540 (same reason); 2026-12-25: 7 generations of Geely (Boyue REV, Emgrand SS21, Haoyue L, Icon, Preface L Plus, Xingyue L Plus) and Radar RD6 (same reason); 2026-12-25: 11 older BYD generations (F3, Qin, Qin Pro, Song, Song Max, Yuan, e1, e2, e3, e5) (same reason); 2026-12-25: 20 generations (Dayun, Ford Edge/Escape/Everest, Geely Binrui, Hyundai Creta/Elantra XD/Mingyu/Santa Fe DM/Tucson LM, Livan 7, Onvo, Rising, Yuanhang) (same reason; «RWD or AWD» drive left empty); 2026-12-25: 9 Dongfeng Aeolus generations (same reason); 2026-12-25: Aeolus AX7 II, EX1, Yixuan GS, Yixuan Max, BAW Ruisheng M8 and Wangpai M7, Ford Territory CX743 (same reason); 2026-12-25: 8 older Dongfeng Aeolus generations and Dongfeng A9 (same reason); 2026-12-25: Enovate ME5 and ME7, GAC Trumpchi Emkoo, GS4 Plus, GS4 Max, M-Hero 917, M817, X700 (same reason); 2026-12-25: 10 old Geely generations 2005-2015 (same reason); 2026-12-25: Denza N7 and X, Geely Emgrand L/S/III, Haoyue I, Jiaji, Yuanjing X3, Yuanjing X6 II (same reason); 2026-12-25: BYD G5, G6, S6, e6 (same reason); 2026-12-25: BYD F0, L3, M6 (2010), Changan Alsvin III, CS15, CS35, CS55, CS85, CS95, Raeton, Raeton CC (same reason; several gearboxes or drives for one version left empty); 2026-12-25: Kia Cerato LD, Forte BD (K3), K5 JF for Kia China tables (same reason); 2026-12-25: Changan Oshan Changxing, X70A, Changan Alsvin V5, BenBen II, CX70, Eado DT and Alsvin V7, Honor S, Linmax (same reason); 2026-12-25: Kia Forte TD and Furuidi, Rio QB and FB/UC (China/Russia), Wey Lanshan, Mocha (same reason); 2026-12-25: Kia Forte YD, K4 (China), K5 TF, KX3, KX7, Pegas, Rio JB, Soul AM, Sportage KM, SL, QL, NP (same reason)",
  "rows": [
   {
    "brand": "BYD",
@@ -36607,7 +36607,7 @@
      "name": "1.6 L Gamma II MPi I4 (link G4FG); engine output 128 PS at 6,300 rpm, 15.8 kgm",
      "ps": 128,
      "kw": null,
-     "gearbox": "6-speed manual / 6-speed automatic",
+     "gearbox": null,
      "drive": "FWD",
      "market": "global"
     },
@@ -36647,7 +36647,7 @@
      "name": "2.0 L Nu MPi I4 (link G4NH), carried over from the second generation; engine output 149 PS at 6,200 rpm, 18.3 kgm",
      "ps": 149,
      "kw": null,
-     "gearbox": "6-speed manual / 6-speed automatic / CVT",
+     "gearbox": null,
      "drive": "FWD",
      "market": "global"
     },
@@ -36657,7 +36657,7 @@
      "name": "2.0 L Nu I4 (Australia, lower trims); engine output 112 kW, 192 Nm",
      "ps": 152,
      "kw": 112,
-     "gearbox": "6-speed manual / 6-speed automatic",
+     "gearbox": null,
      "drive": "FWD",
      "market": "AU"
     },
@@ -36677,7 +36677,7 @@
     "https://zh.wikipedia.org/wiki/起亞福瑞迪",
     "https://zh.wikipedia.org/wiki/悦达起亚"
    ],
-   "notes": "China: the en \"China\" section says the Chinese Kia K3 was launched in June 2019, produced by Yueda Kia (assembly Yancheng), with a redesigned front and rear, engines 1.5 L I4 and 1.4 L turbo I4, and a PHEV version; China dimensions 4660 x 1780 x 1450 mm, weight 1230–1265 kg, PHEV 1545 kg. CN rows take power, cc and gearbox from the \"Powertrain\" table, which sits under the Australia heading but names no market and includes the Chinese 1.4 T and 1.5 engines; exactly one table row matches each (1.4 Kappa II T-GDI, 1.5 Smartstream G1.5, 1.6 GDI PHEV), so taken (doubt: table not tied to China). PHEV: table says 141 PS with 6-speed DCT and does not say whether it is system or engine output; battery not stated; the table names it \"Smartstream D1.6\" while the infobox says Smartstream G1.6 GDi PHEV (petrol), doubt. Only PS given in the tables, so kw null on those rows. Global rows (1.6 Gamma MPI 128 PS, 2.0 Nu 149 PS): same table, no market. KR rows: the 2021 facelift text names the 1.6 petrol and GT 1.6 turbo for South Korea and the facelift powertrain table lists exactly those two (123 PS IVT, 204 PS 7-speed DCT); the same table has no market, so KR is from the text (the facelift also went to the US, Mexico, Canada). AU rows from the Australia text (kW given, ps = round(kW x 1.36): 150 kW = 204, 112 kW = 152). US: the text says the Forte has the 2.0 L I4 mated to 6-speed manual, 6-speed automatic, 7-speed DCT or CVT (IVT) and the 2020 update dropped the manual; power not stated for the US, so no separate US row (doubt: the 7-speed DCT is tied to the 1.6 turbo elsewhere). The pre-facelift table also gives the 1.6 Gamma T-GDI with 6-speed manual or 7-speed DCT (no market). Diesel 1.6 CRDi: infobox only, no output. Drive FWD from the model-level infobox layout (front-engine, front-wheel-drive); the generation infobox has no layout. Hatchback markets listed in text (Australia, Canada, Mexico, NZ, South Korea, Singapore and others), not China. Names: Kia Cerato (outside South Korea and China), Kia K3 (South Korea, Vietnam, China). native_name null: zh has no article on this generation; the zh langlink article 起亞福瑞迪 covers the whole Forte and gives aka Kia K3; the zh Kia list has 福瑞迪／K3 (discontinued) and the zh Yueda Kia product list has \"K3\" (Latin), so no Chinese name for the BD K3 is stated.",
+   "notes": "China: the en \"China\" section says the Chinese Kia K3 was launched in June 2019, produced by Yueda Kia (assembly Yancheng), with a redesigned front and rear, engines 1.5 L I4 and 1.4 L turbo I4, and a PHEV version; China dimensions 4660 x 1780 x 1450 mm, weight 1230–1265 kg, PHEV 1545 kg. CN rows take power, cc and gearbox from the \"Powertrain\" table, which sits under the Australia heading but names no market and includes the Chinese 1.4 T and 1.5 engines; exactly one table row matches each (1.4 Kappa II T-GDI, 1.5 Smartstream G1.5, 1.6 GDI PHEV), so taken (doubt: table not tied to China). PHEV: table says 141 PS with 6-speed DCT and does not say whether it is system or engine output; battery not stated; the table names it \"Smartstream D1.6\" while the infobox says Smartstream G1.6 GDi PHEV (petrol), doubt. Only PS given in the tables, so kw null on those rows. Global rows (1.6 Gamma MPI 128 PS, 2.0 Nu 149 PS): same table, no market. KR rows: the 2021 facelift text names the 1.6 petrol and GT 1.6 turbo for South Korea and the facelift powertrain table lists exactly those two (123 PS IVT, 204 PS 7-speed DCT); the same table has no market, so KR is from the text (the facelift also went to the US, Mexico, Canada). AU rows from the Australia text (kW given, ps = round(kW x 1.36): 150 kW = 204, 112 kW = 152). US: the text says the Forte has the 2.0 L I4 mated to 6-speed manual, 6-speed automatic, 7-speed DCT or CVT (IVT) and the 2020 update dropped the manual; power not stated for the US, so no separate US row (doubt: the 7-speed DCT is tied to the 1.6 turbo elsewhere). The pre-facelift table also gives the 1.6 Gamma T-GDI with 6-speed manual or 7-speed DCT (no market). Diesel 1.6 CRDi: infobox only, no output. Drive FWD from the model-level infobox layout (front-engine, front-wheel-drive); the generation infobox has no layout. Hatchback markets listed in text (Australia, Canada, Mexico, NZ, South Korea, Singapore and others), not China. Names: Kia Cerato (outside South Korea and China), Kia K3 (South Korea, Vietnam, China). native_name null: zh has no article on this generation; the zh langlink article 起亞福瑞迪 covers the whole Forte and gives aka Kia K3; the zh Kia list has 福瑞迪／K3 (discontinued) and the zh Yueda Kia product list has \"K3\" (Latin), so no Chinese name for the BD K3 is stated. 25.12: left empty, several values not tied to one version: gearbox «6-speed manual / 6-speed automatic / CVT»; gearbox «6-speed manual / 6-speed automatic».",
    "miit_names": []
   },
   {
@@ -36711,7 +36711,7 @@
      "name": "2.0 L Nu MPi I4 (link G4ND); engine output 163 PS at 6,500 rpm, 20 kgm (2015–2019)",
      "ps": 163,
      "kw": null,
-     "gearbox": "6-speed manual / 6-speed automatic",
+     "gearbox": null,
      "drive": "FWD",
      "market": "global"
     },
@@ -36761,7 +36761,7 @@
      "name": "1.6 L U II CRDi I4 (link D4FB); engine output 136 PS at 4,000 rpm, 32.6 kgm (2018–2019)",
      "ps": 136,
      "kw": null,
-     "gearbox": "6-speed manual / 7-speed DCT",
+     "gearbox": null,
      "drive": "FWD",
      "market": "global"
     },
@@ -36771,7 +36771,7 @@
      "name": "1.7 L U II CRDi I4 (link D4FD); engine output 141 PS at 4,000 rpm, 34.7 kgm (2015–2018)",
      "ps": 141,
      "kw": null,
-     "gearbox": "6-speed manual / 7-speed DCT",
+     "gearbox": null,
      "drive": "FWD",
      "market": "global"
     }
@@ -36781,7 +36781,7 @@
     "https://zh.wikipedia.org/wiki/起亚",
     "https://zh.wikipedia.org/wiki/悦达起亚"
    ],
-   "notes": "China: the en JF section only lists assembly in Yancheng, China (Yueda Kia, DYK); it does not describe a Chinese K5 version, its sale years (2015–2017 not stated) or a Chinese K5 hybrid, and ties no engine to China, so no CN rows (no market CN). The en Sales table gives Chinese K5 sales only for 2023–2025 (later generation). zh has no K5 article: the zh Kia list has a red link 起亚远舰 for Kia K5 (远舰 is not tied to this generation) and the zh Yueda Kia product list has \"K5\" (Latin), so native_name null. Power and gearbox from the JF \"Powertrain\" table (no market, years per row; each engine has exactly one row), PS only, so kw null; market global. Hybrid 205 PS: the table does not say system or engine output (doubt). PHEV: unveiled at the 2016 Chicago Auto Show, US retail deliveries from January 2017, 9.8 kWh, all-electric range 27 mi, 50 kW motor with 2.0 Nu GDI and 6-speed automatic; market US because only the US sales start is named. Malaysia: launched May 2017 with the 2.0 Theta II turbo and 6-speed automatic (same as the global row). LPG 2.0 Nu LPi (2015–2021, 153 / 151 PS) left out (LPG). Drive FWD from the model-level infobox layout (front-engine, front-wheel-drive; four-wheel drive only 2020–present); the generation infobox has no layout. cc not stated. Names: aka Kia Optima. Related Hyundai Sonata (LF). Assembly also Hwaseong, West Point (KMMG), Gurun (Naza), Oskemen, Kaliningrad, Batna. No trims named for this generation.",
+   "notes": "China: the en JF section only lists assembly in Yancheng, China (Yueda Kia, DYK); it does not describe a Chinese K5 version, its sale years (2015–2017 not stated) or a Chinese K5 hybrid, and ties no engine to China, so no CN rows (no market CN). The en Sales table gives Chinese K5 sales only for 2023–2025 (later generation). zh has no K5 article: the zh Kia list has a red link 起亚远舰 for Kia K5 (远舰 is not tied to this generation) and the zh Yueda Kia product list has \"K5\" (Latin), so native_name null. Power and gearbox from the JF \"Powertrain\" table (no market, years per row; each engine has exactly one row), PS only, so kw null; market global. Hybrid 205 PS: the table does not say system or engine output (doubt). PHEV: unveiled at the 2016 Chicago Auto Show, US retail deliveries from January 2017, 9.8 kWh, all-electric range 27 mi, 50 kW motor with 2.0 Nu GDI and 6-speed automatic; market US because only the US sales start is named. Malaysia: launched May 2017 with the 2.0 Theta II turbo and 6-speed automatic (same as the global row). LPG 2.0 Nu LPi (2015–2021, 153 / 151 PS) left out (LPG). Drive FWD from the model-level infobox layout (front-engine, front-wheel-drive; four-wheel drive only 2020–present); the generation infobox has no layout. cc not stated. Names: aka Kia Optima. Related Hyundai Sonata (LF). Assembly also Hwaseong, West Point (KMMG), Gurun (Naza), Oskemen, Kaliningrad, Batna. No trims named for this generation. 25.12: left empty, several values not tied to one version: gearbox «6-speed manual / 6-speed automatic»; gearbox «6-speed manual / 7-speed DCT».",
    "miit_names": []
   },
   {
@@ -37635,6 +37635,1149 @@
     "https://zh.wikipedia.org/wiki/魏牌"
    ],
    "notes": "Mid-size luxury SUV, Wey brand of Great Wall Motor, named after mocha coffee; presented with the Latte and Macchiato at Auto Shanghai 2021; aka Wey Coffee 01 (Europe until end of 2023), GWM Wey 05 (Europe from 2024); predecessor Wey VV7. Article has no generation sections: everything is taken as the first generation. 2.0 petrol: the text says at the market launch (mainland China) the SUV was only available with a 157 kW 2.0-litre petrol engine; the infobox has exactly one 2.0 petrol non-hybrid code (GW4E20CB), so the code is matched to the 157 kW (doubt); ps = round(157 x 1.36) = 214; marked CN. PHEV rows: the text says a PHEV with about 200 km electric range was to follow; PHEVs are not tied to a market, and the article names Europe (Coffee 01 PHEV at IAA 2021, Euro NCAP 2022 Coffee 01 Prestige LHD 5 stars), so marked global (doubt: probably also sold in China, the 2023 facelift photos are a DHT-PHEV). Infobox motor 85 kW and batteries 45 kWh Li-ion (2021–23) / 35.04 kWh NMC (2024 to present) are not tied to engine codes (years of GW4E15BD 2022–24 and of the 45 kWh pack 2021–23 do not match), so kept only in the names as infobox data. Gearbox: infobox \"9-speed DCT\" and \"Multi-mode DHT (Hybrid)\"; DHT tied to hybrids, so set on PHEV rows; the 9-speed DCT is not tied to an engine in words, so the 2.0 petrol gearbox is null (doubt: probably the 9DCT). Drive null: infobox layout \"front-engine, front-wheel-drive or all-wheel-drive\", not tied. Infobox range 600 km; dimensions 4875 x 1960 x 1690 mm, wheelbase 2915 mm. Sales China 2023: 5,037; 2024: 2,924; 2025: 1,915. native_name 魏牌摩卡 written in the en article (lang-zh) and in the zh 魏牌 gallery; zh has no article on the model. Price: the citation title says presale from 17.98万元 (citation title only, not used).",
+   "miit_names": []
+  },
+  {
+   "brand": "Kia",
+   "model": "Forte",
+   "native_name": null,
+   "generation": "Second generation (YD; 2012)",
+   "years": "Production 2012–2018; model years 2014–2018 (North America), 2017–2020 (Mexico); images released late July 2012 together with the Korean K3; first shown outside South Korea at the Santiago Motor Show 3 October 2012; Koup introduced mid-2014 (2015 model year, discontinued after 2016 model year)",
+   "facelifts": [
+    "2016 facelift for the 2017 model year (restyled headlights, grille and bumper); Malaysia facelift December 2016"
+   ],
+   "bodies": [
+    "2-door coupe (Koup)",
+    "4-door sedan",
+    "5-door hatchback"
+   ],
+   "trims": [
+    "LX, S (from 2017), EX, EX Premium, SX (later SX Turbo; Koup and Forte5 only) (US)",
+    "EX, SX (Forte Koup, US)",
+    "EX, SX (Singapore, Forte K3)",
+    "1.6, 2.0, 1.6 KX (from July 2014), Koup 1.6 T-GDI (from November 2015) (Malaysia, Cerato)"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.6 L Gamma MPi I4 (link G4FC); output not stated in a market-free place",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.6 L Gamma MPi I4, naturally aspirated (Singapore Forte K3, the only engine there; code not stated, infobox MPi link is G4FC); 128 hp (130 PS)",
+     "ps": 130,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "SG"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.6 L Gamma GDI I4 (link G4FD); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.6 L Gamma turbo I4 (link G4FJ); output not stated outside North America",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.6 L turbocharged I4 (Forte Koup SX, Forte5 SX / SX Turbo; code not stated, infobox turbo link G4FJ); engine output 201 hp in North American trim",
+     "ps": 201,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "US"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.6 L Gamma II (Malaysia Cerato 1.6 and 1.6 KX; MPi or GDI not stated); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "MY"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.6 L Gamma T-GDI turbo I4 (Malaysia Cerato Koup, from November 2015); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "MY"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.8 L Nu MPi DOHC I4 (link G4NB); engine output 148 hp, 131 lb-ft",
+     "ps": 148,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "2.0 L Nu MPi I4 (link G4ND); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "2.0 L Nu MPi I4 (Malaysia Cerato 2.0); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "MY"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "2.0 L Nu GDI DOHC I4 (link G4NC); engine output 173 hp, 154 lb-ft",
+     "ps": 173,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "global"
+    },
+    {
+     "fuel": "diesel",
+     "cc": null,
+     "name": "1.6 L U II CRDi I4 (link D4FB); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "global"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kia_Forte",
+    "https://zh.wikipedia.org/wiki/起亞福瑞迪",
+    "https://zh.wikipedia.org/wiki/起亚",
+    "https://zh.wikipedia.org/wiki/悦达起亚"
+   ],
+   "notes": "China: the YD infobox gives aka \"Kia K3 (South Korea, China and Vietnam)\" and assembly in Yancheng (DYK); the section has no China text, no Chinese version and ties no engine to China, so no CN rows. China sale years (2013–2018 in the brief) are not stated for this generation; the Sales table has a China \"K3\" column from 2012 on but is not split by generation. Gearboxes: infobox lists 6-speed manual, 6-speed automatic and 7-speed DCT, not tied to engines, so null. US: LX had the 2.0 L I4 with 6-speed manual and optional 6-speed automatic; SX 1.6 turbo had a 6-speed automatic (MY2014–2016) or 7-speed DCT (MY2017+), so two gearboxes, null. 1.8 Nu 148 hp and 2.0 Nu GDI 173 hp come from text with no market named (cited to Car and Driver \"2014 Kia Forte Sedan\", likely US, doubt), so market global; hp numbers put in ps, kw null. Singapore: 128 hp (130 PS), ps 130. Drive FWD from the model-level infobox layout (front-engine, front-wheel-drive); the generation infobox has no layout. cc not stated. native_name null: zh has no article on this generation; 起亞福瑞迪 covers the whole Forte (aka Kia K3) and the zh Kia list has 福瑞迪／K3, the zh Yueda Kia list \"K3\" (Latin). Names: Kia Cerato, Kia K3, Forte K3 (Singapore), Cerato Koup / K3 Koup. Platform Hyundai-Kia J5.",
+   "miit_names": []
+  },
+  {
+   "brand": "Kia",
+   "model": "K4",
+   "native_name": "起亚凯绅",
+   "generation": "first generation (2014)",
+   "years": "Production 2014–2020; previewed by the K4 Concept at Auto China (Beijing) 2014; unveiled August 2014 at the Chengdu Auto Show; market launch October 2014 (lead also says launched in the second half of 2014)",
+   "facelifts": [
+    "2018 facelift \"Kia K4 Cachet\" (new front and rear end styling)"
+   ],
+   "bodies": [
+    "4-door sedan"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.6 L Gamma T-GDi turbo I4 (link G4FJ); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.8 L Nu MPi I4 (link G4NB); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "2.0 L Nu MPi I4 (link G4ND); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kia_K4_(China)",
+    "https://zh.wikipedia.org/wiki/起亚",
+    "https://zh.wikipedia.org/wiki/悦达起亚"
+   ],
+   "notes": "Article \"Kia K4 (China)\" (the en \"Kia K4\" article is the 2024 CL4 car). China-only sedan produced by Dongfeng Yueda Kia in Yancheng, model code PF, positioned between K3 and K5, platform shared with Hyundai Mistra (CF). Market CN because the article says it was designed exclusively for China. Gearboxes: infobox lists 6-speed manual, 6-speed automatic and 7-speed DCT, not tied to engines, so null. Drive FWD from the infobox layout. No power, cc or trims stated. native_name 起亚凯绅 from the en lead (zh template); the zh Kia list only has \"K4（中國）\" (discontinued). The article is tagged \"one source\".",
+   "miit_names": []
+  },
+  {
+   "brand": "Kia",
+   "model": "K5",
+   "native_name": null,
+   "generation": "Third generation (TF; 2010)",
+   "years": "Production 2010–2015; model years 2011–2015 (North America); world debut 2010 New York Auto Show; South Korea release 29 April 2010; US sales from fall 2010, West Point (Georgia) production from 2011 for the 2012 model; Australia from January 2011; Malaysia launch 27 December 2011",
+   "facelifts": [
+    "2014 model facelift (unveiled at the New York Auto Show, March 2013); Malaysia facelift January 2014"
+   ],
+   "bodies": [
+    "4-door sedan"
+   ],
+   "trims": [
+    "LX, EX, SX (US)",
+    "Platinum, Si (from 2012 model year) (Australia)"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "2.0 L Nu MPi I4 (link G4ND), 2013–2015; table gives two outputs, 165 PS at 6,500 rpm and 172 PS at 6,700 rpm",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "2.0 L Theta II MPi I4 (link G4KD), 2010–2013; engine output 165 PS at 6,200 rpm, 20.2 kgm",
+     "ps": 165,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "2.0 L Theta II MPI (Malaysia, launched 27 December 2011); engine output 165 PS per the powertrain table",
+     "ps": 165,
+     "kw": null,
+     "gearbox": "6-speed automatic",
+     "drive": "FWD",
+     "market": "MY"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "2.0 L Theta II T-GDI turbo I4 (link G4KH), 2011–2015; engine output 278 PS at 6,000 rpm, 37.2 kgm",
+     "ps": 278,
+     "kw": null,
+     "gearbox": "6-speed automatic",
+     "drive": "FWD",
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "2.0 L turbo (North American model; same powertrain as Hyundai Sonata 2.0T); engine output 274 hp, 269 lb-ft",
+     "ps": 274,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "US"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "2.4 L Theta II MPI I4 (link G4KE), 2010–2015; engine output 180 PS at 6,000 rpm, 23.6 kgm",
+     "ps": 180,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "2.4 L Theta II GDI I4 (link G4KJ), 2010–2015; engine output 201 PS at 6,300 rpm, 25.5 kgm",
+     "ps": 201,
+     "kw": null,
+     "gearbox": "6-speed automatic",
+     "drive": "FWD",
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "2.4 L GDI (Australia, Platinum and Si); engine output 201 PS per the powertrain table",
+     "ps": 201,
+     "kw": null,
+     "gearbox": "6-speed automatic",
+     "drive": "FWD",
+     "market": "AU"
+    },
+    {
+     "fuel": "hybrid",
+     "cc": null,
+     "name": "2.0 L Nu MPi HEV I4, 2011–2015 (powertrain table); 190 PS at 5,500 rpm, system or engine output not stated",
+     "ps": 190,
+     "kw": null,
+     "gearbox": "6-speed automatic",
+     "drive": "FWD",
+     "market": "global"
+    },
+    {
+     "fuel": "hybrid",
+     "cc": null,
+     "name": "Optima Hybrid (US, from June 2011): 2.4 L MPI engine + 30 kW electric motor, lithium polymer battery (kWh not stated), Hyundai Sonata Hybrid powertrain; system output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "6-speed automatic",
+     "drive": "FWD",
+     "market": "US"
+    },
+    {
+     "fuel": "diesel",
+     "cc": null,
+     "name": "1.7 L U II CRDi I4 (link D4FD), 2010–2015; engine output 136 PS at 4,000 rpm, 33.1 kgm",
+     "ps": 136,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "global"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kia_K5",
+    "https://zh.wikipedia.org/wiki/起亚",
+    "https://zh.wikipedia.org/wiki/悦达起亚"
+   ],
+   "notes": "China: the text says the Kia K5 name was introduced \"in the South Korean and Chinese markets only\" for this generation, and the infobox lists assembly in Yancheng (citation needed); no Chinese version, launch date or engine is tied to China, so no CN rows; the model-level infobox gives the first generation (MS) \"2004–2011 (China)\", not this one. Power and gearbox from the TF powertrain table (no market, years per row; each code has exactly one row), PS only, so kw null. 2.0 Nu MPi: one table row but two outputs (165 and 172 PS), so ps null. Gearboxes null where the table gives 6-speed manual and 6-speed automatic. US 2.4 GDI: text says 6-speed automatic or a 6-speed manual standard only on LX, so not split into a US row. Hybrid: table says 2.0 Nu MPi HEV 190 PS, but the text says the Optima Hybrid uses a 2.4 MPI engine with a 30 kW motor (US) and that Korean and European markets \"will get\" it with a 2.0 turbo engine; contradictory, both kept as stated (doubt). LPG engines (2.0 Nu LPi, 2.0 Theta II LPi) left out. Drive FWD from the model-level infobox layout (front-wheel-drive; four-wheel-drive only 2020–present); the generation infobox has no layout. cc not stated. native_name null: zh has no K5 article; the zh Kia list red link 起亚远舰 (Kia K5) is not tied to this generation, the zh Yueda Kia list has \"K5\" (Latin). Wagon and coupe versions were planned but never released. Iraq CKD assembly from 2015.",
+   "miit_names": []
+  },
+  {
+   "brand": "Kia",
+   "model": "KX3",
+   "native_name": null,
+   "generation": "First generation (KC; 2015)",
+   "years": "Production 2015–2019; concept at Auto Guangzhou 2014; production version debuted March 2015",
+   "facelifts": [
+    "Facelift launched at the 2016 Chengdu Auto Show (updated front and rear bumpers)"
+   ],
+   "bodies": [
+    "5-door SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.6 L Gamma MPi I4 (link G4FC); engine output 123 hp, 151 Nm",
+     "ps": 123,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.6 L Gamma T-GDi turbo I4 (link G4FJ); engine output 200 hp, 264 Nm",
+     "ps": 200,
+     "kw": null,
+     "gearbox": "7-speed DCT",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "2.0 L Nu MPi I4 (link G4NA); engine output 202 hp, 192 Nm as stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "KX3 EV (launched in China 2018): electric drivetrain 81 kW (109 hp), 285 Nm; battery kWh not stated; NEDC consumption 16.4 kWh/100 km, top speed 150 km/h",
+     "ps": 110,
+     "kw": 81,
+     "gearbox": null,
+     "drive": null,
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kia_KX3",
+    "https://zh.wikipedia.org/wiki/起亚"
+   ],
+   "notes": "Built exclusively for China by Dongfeng Yueda Kia (Yancheng), based on the Hyundai ix25 (GC) platform, so all rows CN. Drive: text says all 1.6 L models are front-wheel drive and only the 2.0 L offers optional all-wheel drive, so 2.0 drive null; EV drive not stated. Gearbox: 6-speed manual or 6-speed automatic for the non-turbo models (two options, null); 7-speed DCT for the 1.6 turbo. 2.0 L 202 hp with 192 Nm is as written and looks inconsistent (doubt). Only hp given for petrol engines, so number in ps, kw null; EV: 81 kW given, ps = round(81 x 1.36) = 110. Price 112,800–186,800 yuan (text calls it \"Kia KX3 Ao Pao\"). native_name null: the lead says the name KX3 Aopao (起亚KX3傲跑) is used since 2019, and the second-generation section says the Chinese name Aopao (傲跑) came with the second generation (Seltos-based), so it is not tied to KC; zh has no article (search found none). cc not stated. 25.12: 202 hp for the 2.0 Nu with 192 Nm looks wrong, power left empty.",
+   "miit_names": []
+  },
+  {
+   "brand": "Kia",
+   "model": "KX7",
+   "native_name": null,
+   "generation": "first generation (2017)",
+   "years": "Production 2017–2021; unveiled at Auto Guangzhou 2016; on sale in China from 16 March 2017",
+   "facelifts": [],
+   "bodies": [
+    "5-door SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "2.0 L Nu GDi I4 (link G4NC); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "2.0 L Theta II T-GDi turbo I4 (link G4KH); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "2.4 L Theta II GDi I4 (link G4KJ); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kia_KX7",
+    "https://zh.wikipedia.org/wiki/起亚"
+   ],
+   "notes": "Three-row mid-size crossover produced in China only by Dongfeng Yueda Kia (Yancheng), based on the third-generation Sorento (UM), so all rows CN. Gearbox: text says the engines are \"both mated to a six-speed manual or a six-speed automatic with optional 4WD\" (says \"both\" although the infobox lists three engines), so gearbox and drive null (infobox layout FWD and AWD). No power, cc or trims. native_name null: zh has no article; the zh Kia list only has \"KX7（索兰托兄弟车）\" (discontinued). Article tagged \"one source\".",
+   "miit_names": []
+  },
+  {
+   "brand": "Kia",
+   "model": "Pegas",
+   "native_name": "起亚焕驰",
+   "generation": "first generation (2017)",
+   "years": "Production 2017–present (model years 2018–present); debut at Auto Shanghai 2017; on sale in China August 2017; Egypt late 2018; Philippines (Soluto) 30 January 2019; Vietnam (Soluto) September 2019; Brunei 18 September 2020; South Africa 14 June 2021",
+   "facelifts": [
+    "No facelift (the article says the Pegas/Soluto did not receive a facelift)"
+   ],
+   "bodies": [
+    "4-door sedan"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.4 L Kappa II MPI I4 (link G4LC); engine output 94 hp, 95 lb-ft",
+     "ps": 94,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kia_Pegas",
+    "https://zh.wikipedia.org/wiki/起亚",
+    "https://zh.wikipedia.org/wiki/悦达起亚"
+   ],
+   "notes": "Model code AB, made in China by Yueda Kia (also assembled in Ecuador and Vietnam), PB platform shared with the Kia K2 (Rio QB). Market CN: the 1.4 is the only engine the article lists; it is described right after the Auto Shanghai debut and is not split by market (the same car is sold as Pegas in Africa and the Middle East and as Soluto in Latin America and Southeast Asia), doubt whether CN-only. Gearbox: infobox lists 5-speed manual and 4-speed automatic, not tied, so null. Drive FWD: text says the engine sends power \"to the front wheels\" and the infobox layout is front-wheel drive. Only hp given, number in ps, kw null. native_name 起亚焕驰 from the en lead (zh template); the zh Yueda Kia list writes 煥馳（Pegas）, the zh Kia list has 锐欧／K2／焕驰 under one red link. cc not stated. China sales: 1,179 (2023), 404 (2024), 203 (2025).",
+   "miit_names": []
+  },
+  {
+   "brand": "Kia",
+   "model": "Rio",
+   "native_name": null,
+   "generation": "Second generation (JB; 2005)",
+   "years": "Production 2005–2011; model years 2006–2011 (North America); introduced early 2005 (model year 2005) in Europe; Malaysia launch 7 September 2005",
+   "facelifts": [
+    "2010 model year facelift in late 2009 (Tiger nose grille, revised headlights, steering wheel and gauges)"
+   ],
+   "bodies": [
+    "5-door hatchback",
+    "4-door sedan"
+   ],
+   "trims": [
+    "Rio, Rio LX, SX (sedan from 2007) (US)",
+    "Rio5 SX, Rio5 LX (from 2008), Rio5 SX Tuner (limited, 2008) (US)",
+    "single trim, hatchback only (Malaysia)"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.4 L Alpha II DOHC CVVT I4 (G4EE); engine output 96 hp",
+     "ps": 96,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.4 L 16-valve DOHC (Malaysia, hatchback, imported from South Korea); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "4-speed automatic",
+     "drive": "FWD",
+     "market": "MY"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.4 L DOHC 16-valve I4 (UK, 2010 facelift, hatchback); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "5-speed manual",
+     "drive": "FWD",
+     "market": "GB"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.6 L Alpha II DOHC CVVT I4 (G4ED); engine output 110 hp (the only engine in the US)",
+     "ps": 110,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "global"
+    },
+    {
+     "fuel": "diesel",
+     "cc": null,
+     "name": "1.5 L U-Line CRDi-VGT I4 turbo diesel; engine output 109 hp",
+     "ps": 109,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "global"
+    },
+    {
+     "fuel": "diesel",
+     "cc": null,
+     "name": "1.5 L common rail diesel (European version); engine output 110 PS",
+     "ps": 110,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "EU"
+    },
+    {
+     "fuel": "diesel",
+     "cc": null,
+     "name": "1.5 L DOHC 16-valve diesel (UK, 2010 facelift, hatchback); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "5-speed manual",
+     "drive": "FWD",
+     "market": "GB"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kia_Rio",
+    "https://zh.wikipedia.org/wiki/起亚",
+    "https://zh.wikipedia.org/wiki/悦达起亚"
+   ],
+   "notes": "China: the JB infobox lists assembly in Yancheng and the gallery shows \"Sedan (China)\"; no Chinese version, launch date or engine is tied to China, so no CN rows. The model-level aka \"Kia K2 (China; 2011–2020)\" belongs to the later QB/FB cars. Powers come from text listing three engines with no market named (1.6 110 hp, 1.4 96 hp, 1.5 diesel 109 hp), so global; \"in the US market only the 1.6-litre gasoline engine is offered\". hp numbers put in ps, kw null. Gearboxes: infobox lists 5-speed manual and 4-speed automatic, not tied, so null except Malaysia (4-speed automatic) and the UK facelift (both engines 5-speed manual, market GB). Drive FWD from the model-level infobox layout; the generation infobox has no layout. cc not stated. A Rio hybrid was only tested in South Korea (about 4,000 pre-production cars, 2007), no row. native_name null: zh has no Rio article; the zh Kia list has a red link 起亚锐欧 for the whole Kia Rio, shown as 锐欧／K2／焕驰, not tied to this generation. Aka Kia Pride, Kia Sephia Sport (Colombia, taxi).",
+   "miit_names": []
+  },
+  {
+   "brand": "Kia",
+   "model": "Soul",
+   "native_name": "起亞秀爾",
+   "generation": "First generation (AM; 2008)",
+   "years": "Production 2008–2013; model years 2010–2013 (US); shown at the 2008 Paris Motor Show (zh); North American sales from 2010",
+   "facelifts": [
+    "2011 update (pull-out door handles, new instrument cluster, switchblade key)",
+    "2012 model year: revised exterior and interior styling, new engines and 6-speed gearboxes",
+    "2013 North American update (bulged hood, revised grille, LED lights)"
+   ],
+   "bodies": [
+    "5-door hatchback"
+   ],
+   "trims": [
+    "Soul, Soul+, ! (Exclaim), Sport (US)",
+    "Special editions: Denim, Ignition, Shadow Dragon, Ghost (2010); White Tiger (2011)",
+    "Soul Flex (Brazil, 2010, flexible-fuel E20–E100)"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.6 L Gamma MPI I4 (link G4FC), 2008–2011; engine output 126 PS at 6,300 rpm, 15.9 kgm",
+     "ps": 126,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.6 L Gamma MPI (North America 2010–2011, base model); engine output 122 hp at 6,300 rpm",
+     "ps": 122,
+     "kw": null,
+     "gearbox": "5-speed manual",
+     "drive": "FWD",
+     "market": "US"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.6 L Gamma MPI dual VVT, 2012–2013; engine output 95 kW at 6,300 rpm, 16 kgm",
+     "ps": 129,
+     "kw": 95,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.6 L Gamma MPI dual VVT (North America, 2012–2013); engine output 128 hp",
+     "ps": 128,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "US"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.6 L Gamma GDi I4 (link G4FD), 2012–2013; engine output 140 PS at 6,300 rpm, 17 kgm",
+     "ps": 140,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.6 L direct-injection (North America, 2012 model year); engine output 138 hp, 123 lb-ft",
+     "ps": 138,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "US"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.6 L GDI (European models, 2012 upgrade); output not stated (14 bhp more than before)",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "EU"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "2.0 L Beta II I4 (link G4GC), 2008–2011; engine output 142 PS at 6,000 rpm, 19 kgm",
+     "ps": 142,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "2.0 L Beta II (North America 2010–2011, higher trims); engine output 142 bhp",
+     "ps": 142,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "US"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "2.0 L Nu MPI I4 (link G4ND), 2012–2013; engine output 166 PS at 6,500 rpm, 20.5 kgm",
+     "ps": 166,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "2.0 L Nu (North America, 2012 model year); engine output 164 hp, 148 lb-ft",
+     "ps": 164,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "US"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "2.0 L Nu GDi I4 (link G4NC); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "global"
+    },
+    {
+     "fuel": "diesel",
+     "cc": null,
+     "name": "1.6 L U CRDi I4, 2008–2011; engine output 128 PS at 4,000 rpm, 26.5 kgm",
+     "ps": 128,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "global"
+    },
+    {
+     "fuel": "diesel",
+     "cc": null,
+     "name": "1.6 L diesel (European models 2008–2011, instead of the 2.0 petrol); engine output 126 PS, 260 Nm",
+     "ps": 126,
+     "kw": null,
+     "gearbox": "5-speed manual",
+     "drive": "FWD",
+     "market": "EU"
+    },
+    {
+     "fuel": "diesel",
+     "cc": null,
+     "name": "1.6 L U II CRDi I4 (link D4FB), 2011–2013; engine output 128 PS at 4,000 rpm, 26.5 kgm",
+     "ps": 128,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "global"
+    },
+    {
+     "fuel": "diesel",
+     "cc": null,
+     "name": "1.6 CRDi (European models, 2012 upgrade); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "EU"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kia_Soul",
+    "https://zh.wikipedia.org/wiki/起亞秀爾",
+    "https://zh.wikipedia.org/wiki/起亚"
+   ],
+   "notes": "China: the AM infobox lists assembly in Yancheng (DYK); no Chinese version or engine is tied to China, so no CN rows. Global rows from the \"Specs\" table (no market except notes), each code one row; PS only, kw null except the 2012–2013 1.6 MPI row given in kW (95 kW, ps = round(95 x 1.36) = 129). Gearboxes: table gives 5-speed manual / 4-speed automatic (2008–2011) and 6-speed manual / 6-speed automatic (2012–2013) per row, so null; the 2.0 Nu MPI table row lists only 6-speed manual while the text says 6-speed manual and 6-speed automatic replaced the old choices for 2012, so null (doubt). US 1.6 base 2010–2011: text says exclusively 5-speed manual; US 2.0: 5-speed manual standard, 4-speed automatic optional, so null. US 2012 1.6: text says the updated 1.6 has direct injection and 138 hp, while the table note says 128 hp in North America for the MPI; both kept as stated (doubt). Europe 2012: 1.6 GDI and 1.6 CRDi, each with automatic or a new 6-speed manual, so null. Table names the 2008–2011 diesel \"1.6 U CRDi\" without a code; the infobox links only U II D4FB. hp/bhp numbers put in ps, kw null. Soul Flex (Brazil): flexible-fuel engine not specified, no row. Drive FWD from the model-level infobox layout (front-engine, front-wheel-drive); body from the model-level infobox. cc not stated. zh article 起亞秀爾 (simplified 起亚秀尔 in its noteTA) describes the 2008 car: petrol or diesel 1.4 to 2.0 L (no 1.4 L in en), 6-speed automatic or manual from 2012, up to 164 hp; native_name taken from it since it only describes this generation (doubt: the article title is the model name). The zh Kia list has 秀尔 (discontinued).",
+   "miit_names": []
+  },
+  {
+   "brand": "Kia",
+   "model": "Sportage",
+   "native_name": "智跑",
+   "generation": "China model (NP; 2018)",
+   "years": "Production 2018–present; revealed at Auto Shanghai 2017 (text; the NP Concept preview is said to be from Auto Guangzhou 2017); available in China early 2018",
+   "facelifts": [
+    "Kia Sportage Ace (facelift launched at Auto Guangzhou 2020, 2021 model; redesigned front and rear, length +40 mm, 1.5 turbo engine)"
+   ],
+   "bodies": [
+    "5-door SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "2.0 L Nu I4 (infobox link G4NC, Nu GDi; text says 2.0-litre G4NJ); engine output 161 PS",
+     "ps": 161,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.5 L Smartstream G1.5 T-GDi turbo I4 (link G4FS), Sportage Ace facelift; engine output 147 kW",
+     "ps": 200,
+     "kw": 147,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kia_Sportage_(China)",
+    "https://zh.wikipedia.org/wiki/悦达起亚",
+    "https://zh.wikipedia.org/wiki/起亚"
+   ],
+   "notes": "China-exclusive model by Yueda Kia (Yancheng), based on the Chinese second-generation Hyundai ix35 (NU), so all rows CN. The en article calls it the third-generation Chinese Sportage (Sportage III). Engine code conflict: infobox links 2.0 Nu GDi G4NC, text says G4NJ (doubt). Gearbox: infobox lists 6-speed manual, 6-speed automatic and 7-speed DCT, not tied to engines, so null. Drive FWD from the article-level infobox layout (front-engine, front-wheel-drive), which covers the whole Chinese Sportage article, not only NP (doubt); the article category lists all-wheel-drive vehicles too (categories not used). 1.5 turbo: 147 kW given, ps = round(147 x 1.36) = 200. Dimensions length 4460 / 4530 mm, weight 1423–1498 kg. native_name 智跑: the zh Yueda Kia article captions the NP photo \"智跑（2018年）\" and lists 智跑（Sportage ace）; the zh Kia list has a red link 起亚狮跑 for Kia Sportage (China) shown as 狮跑／智跑. Note that the en article gives 起亚智跑 also for the earlier Sportage R (SL). China sales (Sportage China article, not split by generation): 10,482 (2023), 2,610 (2024), 993 (2025).",
+   "miit_names": []
+  },
+  {
+   "brand": "Kia",
+   "model": "Sportage",
+   "native_name": null,
+   "generation": "Fourth generation (QL; 2015)",
+   "years": "Production September 2015–2021 (Pakistan 2019–2025); model years 2017–2022; unveiled at Frankfurt September 2015, on sale 2016; China: sold as Kia KX5, China-only facelift available from March 2019",
+   "facelifts": [
+    "North American facelift mid-2019 for the 2020 model year (new headlights and bumpers, new S trim)",
+    "2019 Kia KX5 facelift by Dongfeng Yueda Kia, China only (restyled front with grille-integrated headlamps, slightly redesigned rear), from March 2019"
+   ],
+   "bodies": [
+    "5-door SUV"
+   ],
+   "trims": [
+    "LX, EX, SX; S added with the facelift (North America)",
+    "GT-Line, GT-Line S (UK, gallery captions)"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.6 L Gamma GDi I4 (link G4FD); engine output 97 kW, 161 Nm",
+     "ps": 132,
+     "kw": 97,
+     "gearbox": null,
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.6 L Gamma T-GDi turbo I4 (link G4FJ); engine output 130 kW, 265 Nm; optional 7-speed DCT",
+     "ps": 177,
+     "kw": 130,
+     "gearbox": null,
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "2.0 L Nu MPi I4 (link G4ND); output not tied (text gives a 2.0-litre petrol with 120 kW, 200 Nm without naming MPi or GDi)",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "2.0 L Nu GDi I4 (link G4NC); output not tied (see the 2.0 MPi row)",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "2.0 L Theta II T-GDi turbo I4 (link G4KH); output not stated outside North America",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "2.0 L turbocharged I4 (North America); engine output 240 hp, 260 lb-ft (small variations FWD / AWD)",
+     "ps": 240,
+     "kw": null,
+     "gearbox": "6-speed automatic",
+     "drive": null,
+     "market": "US"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "2.4 L Theta II MPi I4 (link G4KE); output not tied (text gives a 2.4-litre petrol with 138 kW, 241 Nm without naming MPi or GDi)",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "2.4 L Theta II GDi I4 (link G4KJ); output not tied (see the 2.4 MPi row)",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "2.4 L naturally aspirated I4 (North America; code not stated); engine output 181 hp, 175 lb-ft",
+     "ps": 181,
+     "kw": null,
+     "gearbox": "6-speed automatic",
+     "drive": null,
+     "market": "US"
+    },
+    {
+     "fuel": "diesel",
+     "cc": null,
+     "name": "1.6 L Smartstream D1.6 CRDi I4 (link D4FE); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "diesel",
+     "cc": null,
+     "name": "1.7 L U II CRDi I4 (link D4FD); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "diesel",
+     "cc": null,
+     "name": "2.0 L R II CRDi turbo diesel I4 (link written DH4A); engine output 135 kW, 400 Nm",
+     "ps": 184,
+     "kw": 135,
+     "gearbox": null,
+     "drive": null,
+     "market": "global"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kia_Sportage",
+    "https://zh.wikipedia.org/wiki/起亚",
+    "https://zh.wikipedia.org/wiki/悦达起亚"
+   ],
+   "notes": "China: aka \"Kia KX5 (China)\", assembly Yancheng (DYK), China dimensions length 4550 mm and height 1655 mm; the KX5 section gives no engines for China, so no CN rows. Sold in China alongside the Sportage R (SL) and the China-only Sportage (NP). Global powers from text naming no market (three petrol engines 1.6 / 2.0 / 2.4 and one 2.0 R diesel, plus the 1.6 T-GDi); kW given, ps = round(kW x 1.36): 97 = 132, 130 = 177, 135 = 184. The 2.0 (120 kW = 163 PS) and 2.4 (138 kW = 188 PS) petrol outputs are not put on rows because the infobox has two 2.0 NA codes (Nu MPi G4ND, Nu GDi G4NC) and two 2.4 codes (MPi G4KE, GDi G4KJ), doubt. Drive: text says FWD and AWD configurations are available, not split by engine, so null. Gearboxes: infobox lists 6-speed manual, 6-speed automatic, 7-speed DCT, 8-speed automatic, not tied, so null except North America (both engines 6-speed automatic). hp numbers put in ps, kw null on the US rows. Mild hybrid: infobox drivetrain \"Mild Hybrid (EcoDynamics+)\" with a Mild-Hybrid-Starter-Generator (MHSG), not tied to an engine and voltage not stated, so no separate row (doubt; likely a diesel). cc not stated. native_name null: zh has no KX5 article (zh search found only the Kia article).",
+   "miit_names": []
+  },
+  {
+   "brand": "Kia",
+   "model": "Sportage",
+   "native_name": "起亚智跑",
+   "generation": "Third generation (SL; 2010)",
+   "years": "Production March 2010–August 2015, China 2010–2018; model years 2011–2016; Asia and Europe from April 2010, North and Central America August 2010, Australia October 2010; China: released by Dongfeng Yueda Kia in October 2010 as the Sportage R, built and sold alongside the previous generation",
+   "facelifts": [
+    "2014 model year facelift (new grille with redesigned Kia logo, LED tail lights, new alloy wheels)",
+    "Sportage R (China) facelift in 2013"
+   ],
+   "bodies": [
+    "5-door SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1591,
+     "name": "1.6 L Gamma GDi I4 (G4FD); engine output 135 HP (engines table, 2011–present)",
+     "ps": 135,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1998,
+     "name": "2.0 L Theta II MPi I4 (G4KD); engine output 163 HP (engines table, 2010–present)",
+     "ps": 163,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "2.0 L Theta II T-GDi turbo I4 (link G4KH); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1998,
+     "name": "2.0 L G4NC (engines table only, 2014–present; not in the infobox); engine output 166 HP",
+     "ps": 166,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2359,
+     "name": "2.4 L Theta II MPi I4 (G4KE); engine output 177 HP (engines table, 2010–present)",
+     "ps": 177,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "2.4 L Theta II GDi I4 (link G4KJ); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "diesel",
+     "cc": null,
+     "name": "1.7 L U CRDi-VGT I4 (link D4FD); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 1995,
+     "name": "2.0 L R CRDi-VGT I4 (D4HA); engine output 184 hp (text); engines table gives 136–184 HP",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "global"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kia_Sportage",
+    "https://en.wikipedia.org/wiki/Kia_Sportage_(China)",
+    "https://zh.wikipedia.org/wiki/起亚",
+    "https://zh.wikipedia.org/wiki/悦达起亚"
+   ],
+   "notes": "China: sold as the Kia Sportage R (起亚智跑, en \"Kia Sportage (China)\" article), released October 2010 by Dongfeng Yueda Kia, China production 2010–2018, facelift 2013, sold briefly alongside the KX5; no engine is tied to China, so no CN rows. Powers and cc from the generation \"Engines\" table (no market, each code one row; HP only, kw null). 2.0 R diesel: table gives a range 136–184 HP; ps 184 from the text (\"2.0-litre Hyundai R diesel engine with 184 hp\"), other outputs of the range not split (doubt). G4NC 2.0 appears only in the table (2014–present), not in the infobox. Gearboxes: infobox lists 5/6-speed manual and 6-speed automatic, not tied, so null. Drive: infobox layout FWD and AWD, not split by engine, so null. native_name 起亚智跑 from the en Sportage (China) article (zh template); the zh Kia list has 狮跑／智跑 under one red link 起亚狮跑. Trims not stated. Engines table rows marked \"present\" are as written. 25.12: 2.0 R diesel 136-184 HP range in table, power left empty.",
+   "miit_names": []
+  },
+  {
+   "brand": "Kia",
+   "model": "Sportage",
+   "native_name": "起亚狮跑",
+   "generation": "second generation (KM; 2005)",
+   "years": "Production 2004–February 2010; model years 2005–2010, 2006–2015 (China); returned in model year 2005; China (起亚狮跑, Dongfeng Yueda Kia) sold 2005–2010 as the international version, then extended with a China-only facelift in 2013 to 2015",
+   "facelifts": [
+    "First facelift May 2008",
+    "Second facelift early 2009 (UK, a few months after the first)",
+    "China-only facelift 2013 (production and sales extended to 2015)"
+   ],
+   "bodies": [
+    "5-door SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1975,
+     "name": "2.0 L Beta II CVVT I4 (G4GC); engine output 141 HP (engines table, 2004–2010)",
+     "ps": 141,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2656,
+     "name": "2.7 L Delta V6 (G6BA); engine output 173 PS, 241 Nm (text); engines table gives 175 HP",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 1991,
+     "name": "2.0 L D CRDi-VGT I4 (D4EA); engine output 113 HP (engines table, 2005–2010)",
+     "ps": 113,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 1991,
+     "name": "2.0 CRDi (engines table, 2008–2010; code not stated); engine output 150 HP",
+     "ps": 150,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 1991,
+     "name": "2.0 CRDi 4WD (engines table, 2006–2010; code not stated); engine output 140 HP",
+     "ps": 140,
+     "kw": null,
+     "gearbox": null,
+     "drive": "4WD",
+     "market": "global"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kia_Sportage",
+    "https://en.wikipedia.org/wiki/Kia_Sportage_(China)",
+    "https://zh.wikipedia.org/wiki/起亚",
+    "https://zh.wikipedia.org/wiki/悦达起亚"
+   ],
+   "notes": "Generation string as given in the task; the en article heading is \"Second generation (JE/KM; 2004)\" (infobox model code JE/KM). China: en \"Kia Sportage (China)\" says the first Chinese Sportage (起亚狮跑) was the same as the international JE/KM, sold 2005–2010, with a China-only 2013 facelift extending production and sales to 2015; infobox model years \"2006–2015 (China)\", assembly Yancheng (DYK). No engine is tied to China, so no CN rows. Powers and cc from the generation \"Engines\" table (no market; HP only, kw null). V6: text gives 173 PS (strong seller in North America, not market-tied), the table 175 HP; ps 173 from the text (doubt). Diesel: three table rows for the 2.0 diesel (113, 150 and 140 HP); only the 113 HP row names the code D4EA; the 4WD row is the only one with a stated drive. A 2.0 diesel \"was available in the United Kingdom\" (no output). Gearboxes: infobox lists 5/6-speed manual and 4-speed automatic, not tied, so null. Drive: infobox layout FWD and AWD, not split by engine, so null except the 4WD table row. Related Hyundai Tucson (JM). Trims not stated (gallery captions only: XE CRDi 2WD, EX). 25.12: V6 173 PS in text vs 175 HP in table, power left empty.",
    "miit_names": []
   }
  ]

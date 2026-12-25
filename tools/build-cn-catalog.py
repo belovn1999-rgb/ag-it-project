@@ -292,6 +292,9 @@ def load_tables(path=TABLES):
     return out
 
 
+MULTI = re.compile(r" or | / |/| and |, ", re.I)
+
+
 def table_box(text):
     text = text or ""
     # 24.12: «混动专用变速箱» / «混合动力专用变速器» — the hybrid's dedicated gearbox (DHT) by its Chinese name.
@@ -434,6 +437,11 @@ def main():
                     status["коробка"] = kr.add_voice(status["коробка"] or "одна база: Википедия", src_t)
                 if kr.drives(engine.get("drive")) & {t.get("drive") for t in theirs_t}:
                     status["привод"] = kr.add_voice(status["привод"] or "одна база: Википедия", src_t)
+            # 25.12: «6-speed manual / 6-speed automatic», «FWD or AWD» — several values for one version are not a
+            # fact about that version; a second source matching one of them confirms nothing.
+            for name, field in (("коробка", "gearbox"), ("привод", "drive")):
+                if MULTI.search(engine.get(field) or "") and status[name].startswith("подтверждено"):
+                    status[name] = "одна база: Википедия (несколько значений)"
             for name, value in status.items():
                 if value:
                     counts[(name, value.split(":")[0])] += 1
