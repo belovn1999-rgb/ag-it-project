@@ -1,5 +1,5 @@
 {
- "source": "Wikipedia (en, zh), collected 2026-12-08 (MediaWiki API; index.php?action=raw where rate-limited); 2026-12-24: 46 generations of Haval, Geely, LEVC, Baojun, Huajing, Wuling, Lynk & Co added (models of the manufacturer tables from VIN Check without a catalog row); 2026-12-24: 33 generations of BYD, Changan, Xpeng added (same reason); 2026-12-24: 17 generations of Aito, Arcfox, Fang Cheng Bao added (same reason); Aiways U5, U6 (24.12); 2026-12-25: 23 generations of Cadillac, Ora, Tank, Wey (same reason); 2026-12-25: 41 generations of Ford, Lincoln, Avatr, Deepal, Skyworth, GAC Trumpchi (same reason); 2026-12-25: 27 China-market generations of Chevrolet, Honda, Hyundai (same reason); 2026-12-25: 49 generations of GAC Aion, Hyptec, Luxeed, Maextro, SAIC, Stelato, BMW, Exeed, SWM, Volvo (same reason); 2026-12-25: 28 generations of China-market Hyundai, Chevrolet, Beijing, Voyah (same reason); 2026-12-25: 6 generations of IM Motors (same reason); 2026-12-25: 18 generations of Borgward, Geometry, China-market Toyota and Volkswagen (same reason)",
+ "source": "Wikipedia (en, zh), collected 2026-12-08 (MediaWiki API; index.php?action=raw where rate-limited); 2026-12-24: 46 generations of Haval, Geely, LEVC, Baojun, Huajing, Wuling, Lynk & Co added (models of the manufacturer tables from VIN Check without a catalog row); 2026-12-24: 33 generations of BYD, Changan, Xpeng added (same reason); 2026-12-24: 17 generations of Aito, Arcfox, Fang Cheng Bao added (same reason); Aiways U5, U6 (24.12); 2026-12-25: 23 generations of Cadillac, Ora, Tank, Wey (same reason); 2026-12-25: 41 generations of Ford, Lincoln, Avatr, Deepal, Skyworth, GAC Trumpchi (same reason); 2026-12-25: 27 China-market generations of Chevrolet, Honda, Hyundai (same reason); 2026-12-25: 49 generations of GAC Aion, Hyptec, Luxeed, Maextro, SAIC, Stelato, BMW, Exeed, SWM, Volvo (same reason); 2026-12-25: 28 generations of China-market Hyundai, Chevrolet, Beijing, Voyah (same reason); 2026-12-25: 6 generations of IM Motors (same reason); 2026-12-25: 18 generations of Borgward, Geometry, China-market Toyota and Volkswagen (same reason); 2026-12-25: 15 generations of Changan Nevo and Lumin, Xpeng P7+, Zotye (same reason)",
  "rows": [
   {
    "brand": "BYD",
@@ -27609,6 +27609,849 @@
    "notes": "FAW-VW, Tianjin; three-row mid-size SUV on MQB Evo, unveiled August 2022, between Talagon and Tayron. China sales: 30,308 (2023), 34,794 (2024), 24,907 (2025). Middle East export: first unit built in Changchun 10 November 2026, launch planned 2027. Doubt: 450 TSI given only as 270 horsepower (put in ps); the Talagon article gives 200 kW for its 450 TSI. Chinese name 揽巡 from the en article and the zh FAW-VW list.",
    "miit_names": [
     "大众揽巡"
+   ]
+  },
+  {
+   "brand": "Changan",
+   "model": "Lumin",
+   "native_name": "长安Lumin",
+   "generation": "first generation (2022)",
+   "years": "2022–present",
+   "facelifts": [],
+   "bodies": [
+    "3-door hatchback",
+    "5-door hatchback (Lumin Plus)"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Permanent magnet motor, front, 12.92 kWh LFP (CATL), about 155 km range; motor output 41 hp (launch figure)",
+     "ps": 41,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Permanent magnet motor, front, 17.7 kWh LFP (CATL per text, Gotion per infobox), up to 210 km range; motor output 41 hp (launch figure)",
+     "ps": 41,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Permanent magnet motor, front, 28.08 kWh LFP (text: 27.98 to 28.08 kWh, two variants); output for this market not stated (infobox 41 to 48 hp, not split)",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "TH"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Permanent magnet motor, front, 27.98 kWh LFP, sole unnamed variant, locally assembled in Purwakarta; output for this market not stated (infobox 41 to 48 hp, not split)",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "ID"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Changan_Lumin",
+    "https://zh.wikipedia.org/wiki/长安启源"
+   ],
+   "notes": "Model code A158, EPA0 platform, city car built in Chongqing for the Chinese market; unveiled April 2022, on sale June 2022 (zh: 10 June 2022) from 48,900 yuan. zh 长安启源 article: moved into the Qiyuan (Nevo) line in 2025, production ended 2026; en says the 5-door Lumin Plus comes by late 2026. Text says the 28.1 kWh pack (301 km) is for international markets; the infobox lists 12.9 kWh CATL, 17.7 kWh Gotion, 28.1 kWh CATL without markets. Doubt: power range 41 to 48 hp in the infobox, which battery gets 48 hp is not stated; hp only, so kW left empty. Thailand launch 25 March 2024, Indonesia 21 November 2025. China sales: 59,679 (2022), 136,764 (2023), 145,142 (2024), 158,535 (2025). Native name 长安Lumin as written in the zh 长安启源 article; the zh 长安汽车 article lists 糯玉米 among models but does not tie it to Lumin, so not used.",
+   "miit_names": [
+    "长安Lumin"
+   ]
+  },
+  {
+   "brand": "Changan",
+   "model": "Nevo A06",
+   "native_name": "长安启源A06",
+   "generation": "first generation (2023)",
+   "years": "2023 (cancelled before launch; powertrain sold as UNI-V iDD from April 2024)",
+   "facelifts": [],
+   "bodies": [
+    "liftback sedan"
+   ],
+   "trims": [],
+   "engines": [],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Changan_Nevo_A06",
+    "https://en.wikipedia.org/wiki/Changan_UNI-V",
+    "https://en.wikipedia.org/wiki/Changan_Automobile",
+    "https://zh.wikipedia.org/wiki/长安启源"
+   ],
+   "notes": "Cancelled before launch (en Nevo A06); its planned powertrain was sold as the Changan UNI-V iDD from April 2024 — no engine written for a car that was not sold (25.12). Doubt (important): en Nevo A06 article says the first-generation A06 (2023) was a plug-in hybrid version of the UNI-V that was cancelled before launch and sold as the UNI-V iDD in 2024 (a few early production cars were built); en Changan Automobile says the A06, a rebadged UNI-V, debuted in November 2023; zh 长安启源 lists the 2023 A06 as announced 2 November 2023, PHEV, hatchback sedan, length 4720 mm, wheelbase 2750 mm, 1.5 L PHEV. Engine data above is the UNI-V iDD powertrain, not confirmed for an A06 sold as such. The car on sale as Nevo A06 is the second generation (model code C390, on sale 9 November 2025, SDA platform, Nanchang; zh: A06E and A06R): EV 510 with 51.48 kWh Gotion LFP 400 V and 161 hp / 190 Nm rear motor (RWD); EV 630 with 63.18 kWh Gotion LFP 800 V and 282 hp / 290 Nm rear motor; EREV with 1.5 L JL469Q1 Atkinson I4 range extender (94 hp, 125 Nm), TZ180XS002 161 hp motor, 28.39 kWh CATL LFP (table says 29.39), 180 km WLTP / 240 km CLTC; infobox also gives dual-motor AWD EREV and power 163 to 286 PS. Second generation not written as a row because the catalog generation is first generation (2023); 2025 China sales 15,982 (EV 12,304, EREV 3,678).",
+   "miit_names": [
+    "长安启源A06"
+   ]
+  },
+  {
+   "brand": "Changan",
+   "model": "Nevo A07",
+   "native_name": "长安启源A07",
+   "generation": "first generation (2023)",
+   "years": "2023–present",
+   "facelifts": [],
+   "bodies": [
+    "sedan"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Electric motor, 58 kWh battery (515 km CLTC) or 80 kWh (about 710 km CLTC), pairing of battery and motor not stated; motor output 218 hp",
+     "ps": 218,
+     "kw": null,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Electric motor, 58 kWh battery (515 km CLTC) or 80 kWh (about 710 km CLTC), pairing of battery and motor not stated; motor output 258 hp",
+     "ps": 258,
+     "kw": null,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "1.5 L petrol range extender (EREV); outputs and battery not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Changan_Nevo_A07",
+    "https://en.wikipedia.org/wiki/Changan_Automobile",
+    "https://zh.wikipedia.org/wiki/长安启源"
+   ],
+   "notes": "Model code C236, EPA1 platform shared with the Deepal SL03 / L07 and Mazda EZ-6 / 6e; built in Nanchang; first model of the Nevo brand, debut mid-2023, zh: on sale 26 September 2023, body hatchback sedan (掀背轿车; en infobox: 4-door sedan). China-only model in the article (sales only for China): CN used. Doubt: text says power goes to both axles through two motors of 218 hp and 258 hp \"respectively\", but the infobox layout is rear-motor RWD (EV) and front-engine rear-motor RWD (EREV); here read as two single-motor versions, drive RWD from the infobox. hp only, so kW left empty. China sales: 9,778 (2023), 54,734 (2024), 51,035 (2025).",
+   "miit_names": [
+    "长安启源A07"
+   ]
+  },
+  {
+   "brand": "Changan",
+   "model": "Nevo E07",
+   "native_name": "长安启源E07",
+   "generation": "first generation (2024)",
+   "years": "2024–present",
+   "facelifts": [],
+   "bodies": [
+    "SUV (crossover with pickup-style opening load bed)"
+   ],
+   "trims": [
+    "Plus RWD (Thailand)",
+    "Performance AWD (Thailand)",
+    "RWD (Australia)",
+    "AWD Performance (Australia)"
+   ],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Permanent magnet synchronous motor, rear, 89.98 kWh CATL NMC, 510 to 705 km CLTC; motor output 252 kW",
+     "ps": 343,
+     "kw": 252,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Two permanent magnet synchronous motors, 89.98 kWh CATL NMC; system output 440 kW (combined)",
+     "ps": 598,
+     "kw": 440,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "1.5 L JL473QJ I4 petrol range extender, rear motor, 210 km CLTC electric range; outputs and battery not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Permanent magnet synchronous motor, rear (Nepal version); motor output 190 kW; battery not stated for this market",
+     "ps": 258,
+     "kw": 190,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "NP"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Deepal E07 Plus RWD and Performance AWD, both 89.98 kWh; output for this market not stated (infobox 252 kW RWD / 440 kW AWD, not split by market)",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "RWD or AWD",
+     "market": "TH"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Deepal E07 RWD and AWD Performance; battery and output for this market not stated (infobox 252 kW RWD / 440 kW AWD, not split by market)",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "RWD or AWD",
+     "market": "AU"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Changan_Nevo_E07",
+    "https://en.wikipedia.org/wiki/Changan_Automobile",
+    "https://zh.wikipedia.org/wiki/长安启源"
+   ],
+   "notes": "Model code CD701 (prototype September 2023), SDA platform, built in Nanchang; series model debut early 2024, zh: on sale 21 October 2024. Sold as Deepal E07 in Thailand (from 28 November 2024) and Australia (from 9 September 2025). China rows: the specifications section gives 252 kW single motor or 440 kW for two motors without a market; China is the home market. The Nepal 190 kW figure is from the infobox. China sales: 708 (2024), 874 (2025); Australia 194 (2025).",
+   "miit_names": [
+    "长安启源E07"
+   ]
+  },
+  {
+   "brand": "Changan",
+   "model": "Nevo Q05",
+   "native_name": "长安启源Q05",
+   "generation": "Second generation (2025)",
+   "years": "2025–present",
+   "facelifts": [],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [
+    "Jiguang Ultra (激光极智, China)",
+    "Pro (Indonesia)",
+    "Max (Indonesia, Thailand)",
+    "Ultra (Thailand)",
+    "Comfort (Uzbekistan, UNI-E)",
+    "Tech (Uzbekistan, UNI-E)"
+   ],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "TZ180XS002 permanent magnet synchronous motor, front, 190 Nm, 40.3 kWh CATL LFP, 405 km CLTC; motor output 120 kW",
+     "ps": 163,
+     "kw": 120,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "TZ180XS002 permanent magnet synchronous motor, front, 190 Nm, about 51.9 kWh CATL LFP (capacity not officially disclosed), 506 km CLTC; motor output 120 kW",
+     "ps": 163,
+     "kw": 120,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Max and Ultra, 51.9 kWh, locally assembled in Rayong; output for this market not stated (infobox 120 kW, not split by market)",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "TH"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Pro and Max, 51.9 kWh, locally assembled in Purwakarta; output for this market not stated (infobox 120 kW, not split by market)",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "ID"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Changan UNI-E, Comfort 40.3 kWh and Tech 51.9 kWh; output for this market not stated (infobox 120 kW, not split by market)",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "UZ"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Changan_Nevo_Q05",
+    "https://en.wikipedia.org/wiki/Changan_Automobile",
+    "https://zh.wikipedia.org/wiki/长安启源"
+   ],
+   "notes": "All-new battery-electric model unrelated to the first-generation PHEV Q05 (CS55 Plus based); revealed in MIIT August 2025, launched at Auto Guangzhou 2025 (zh: 21 November 2025, Tianshu EV platform), built in Chongqing; seven trims for model year 2026. Also sold as Changan UNI-E in Uzbekistan (from 30 June 2026), Thailand (28 May 2026), Indonesia (29 July 2026); UK as Changan E06 from 2027 (not yet on sale, no row). Doubt: the larger battery capacity is only \"commonly cited\" as about 51.9 kWh. China sales: 6,540 (2025).",
+   "miit_names": [
+    "长安启源Q05"
+   ]
+  },
+  {
+   "brand": "Changan",
+   "model": "Nevo Q07",
+   "native_name": "长安启源Q07",
+   "generation": "first generation (2025)",
+   "years": "2025–present",
+   "facelifts": [
+    "2027 model year update (minor changes, ATDM09 motor, small battery dropped)"
+   ],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1500,
+     "name": "JL469Q1 1.5 L NA I4 (MPFI, 97 hp, 125 Nm) + 165 kW (221 hp) motor, 21.5 kWh CATL Freevoy LFP, 145 km CLTC / 111 km WLTP (2025); system output 318 hp (combined)",
+     "ps": 318,
+     "kw": null,
+     "gearbox": "eCVT",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1500,
+     "name": "JL469Q1 1.5 L NA I4 (97 hp) + 165 kW (221 hp) motor, 31.7 kWh CATL Freevoy LFP, 215 km CLTC / 166 km WLTP (2025 Long-range); system output 318 hp (combined)",
+     "ps": 318,
+     "kw": null,
+     "gearbox": "eCVT",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1500,
+     "name": "JL469ZQ1 1.5 L turbo I4 (direct injection, 148 hp, 220 Nm) + 165 kW (221 hp) motor, 31.7 kWh LFP, 215 km CLTC / 163 km WLTP (2025 Long-range 1.5 T); system output 369 hp (combined)",
+     "ps": 369,
+     "kw": null,
+     "gearbox": "eCVT",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1500,
+     "name": "JL469Q1 1.5 L NA I4 (97 hp) + ATDM09 motor (241 hp, 290 Nm), 31.7 kWh LFP (2027 model year); system output 338 hp (combined, 415 Nm)",
+     "ps": 338,
+     "kw": null,
+     "gearbox": "eCVT",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1500,
+     "name": "JL469ZQ1 1.5 L turbo I4 (148 hp) + ATDM09 motor (241 hp, 290 Nm), 31.7 kWh LFP (2027 model year); system output 389 hp (combined, 510 Nm)",
+     "ps": 389,
+     "kw": null,
+     "gearbox": "eCVT",
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Changan_Nevo_Q07",
+    "https://en.wikipedia.org/wiki/Changan_Automobile",
+    "https://zh.wikipedia.org/wiki/长安启源"
+   ],
+   "notes": "Model code C798 (renamed Q07 in January 2025), SDA platform, built in Nanchang; launched and delivered April 2025 (zh: on sale 23 April 2025 at Auto Shanghai). China-only in the article (sales only for China): CN used. Doubt: the text says front-wheel drive only, but the infobox layout says front-engine rear-motor RWD and dual-motor AWD, and calls it EREV while the text and lead call it plug-in hybrid (BlueCore 3.0); FWD and plug-in hybrid taken from the text. Power given only in hp, so kW left empty (motor 165 kW is in the text). China sales: 60,706 (2025).",
+   "miit_names": [
+    "长安启源Q07"
+   ]
+  },
+  {
+   "brand": "Xpeng",
+   "model": "P7+",
+   "native_name": "小鹏P7+",
+   "generation": "first generation (2024)",
+   "years": "2024–present",
+   "facelifts": [
+    "2025 update (Auto Shanghai, April 2025: Ultra Long Range Flagship with 74.9 kWh 5C battery)",
+    "2026 facelift (announced 29 December 2025, launched 8 January 2026, model code F57aES, adds range extender)"
+   ],
+   "bodies": [
+    "liftback sedan"
+   ],
+   "trims": [
+    "Long Range Max",
+    "Ultra Long Range Max",
+    "Limited Edition Max (500 units)",
+    "Ultra Long Range Flagship (2025)",
+    "615 EV (2026)",
+    "725 EV (2026)",
+    "430 EREV (2026)",
+    "Max / Ultra SE / Ultra ADAS options (2026)"
+   ],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Permanent magnet synchronous motor, rear, 450 Nm, 60.7 kWh Eve Energy LFP 800 V, 602 to 615 km CLTC (Long Range, 2024–2025); motor output 180 kW (table; text says 241 hp)",
+     "ps": 245,
+     "kw": 180,
+     "gearbox": "Single-speed gear reduction",
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Permanent magnet synchronous motor, rear, 450 Nm, 76.3 kWh Eve Energy LFP 800 V, 685 to 715 km CLTC (Ultra Long Range, 2024–2025); motor output 230 kW (table; text says 308 hp)",
+     "ps": 313,
+     "kw": 230,
+     "gearbox": "Single-speed gear reduction",
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Permanent magnet synchronous motor, rear, 450 Nm, 74.9 kWh Eve Energy LFP 5C, 685 km CLTC (Ultra Long Range Flagship, 2025); motor output 230 kW",
+     "ps": 313,
+     "kw": 230,
+     "gearbox": "Single-speed gear reduction",
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Permanent magnet synchronous motor, rear, 450 Nm, 61.7 kWh Eve Energy LFP 5C, 615 km CLTC / 455 km WLTP (615 EV, facelift 2026–); motor output 180 kW",
+     "ps": 245,
+     "kw": 180,
+     "gearbox": "Single-speed gear reduction",
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Permanent magnet synchronous motor, rear, 450 Nm, 74.9 kWh Eve Energy LFP, 725 km CLTC / 530 km WLTP (725 EV, facelift 2026–); motor output 230 kW",
+     "ps": 313,
+     "kw": 230,
+     "gearbox": "Single-speed gear reduction",
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "HDA 4G15T 1.5 L turbo I4 range extender (Kunpeng Super Range Extender; engine peak 148 hp, generates up to 114 hp), 49.2 kWh Eve Energy LFP, 430 km CLTC / 325 km WLTP electric, 1,550 km total CLTC (430 EREV, facelift 2026–); motor output 180 kW (table; text says 241 hp)",
+     "ps": 245,
+     "kw": 180,
+     "gearbox": "Single-speed gear reduction",
+     "drive": "RWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/XPeng_P7+"
+   ],
+   "notes": "Model code F57, SEPA 2.0 platform shared with the G6, built in Guangzhou; revealed in China 10 October 2024, Paris 14 October 2024, deliveries from November 2024; sold alongside the P7 / P7i, not a replacement. The 2026 facelift launched in China on 8 January 2026 and globally (36 new markets) on 9 January 2026, with production also at Magna Steyr in Graz, Austria; no separate export specs given, so facelift rows are CN. No zh article found (zh search finds only 小鹏P7); native name 小鹏P7+ as written in the en article. China sales: 17,507 (2024), 75,427 (2025, of which EREV 325). Doubt: the text gives 241 hp and 308 hp for the two motors, the table 180 kW and 230 kW; kW used.",
+   "miit_names": [
+    "小鹏P7+"
+   ]
+  },
+  {
+   "brand": "Zotye",
+   "model": "E200",
+   "native_name": null,
+   "generation": "first generation (2016)",
+   "years": "2016–2021",
+   "facelifts": [],
+   "bodies": [
+    "3-door hatchback",
+    "5-door hatchback"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Permanent-magnet synchronous motor, rear, 170 Nm, 24.52 or 31.9 kWh Li-ion, up to 220 km range; motor output 60 kW (infobox; text says 82 hp)",
+     "ps": 82,
+     "kw": 60,
+     "gearbox": "Single-speed automatic",
+     "drive": "RWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Zotye_E200",
+    "https://en.wikipedia.org/wiki/Zotye_Auto"
+   ],
+   "notes": "Electric city car built in Pukou, Nanjing; unveiled at the 2015 Shanghai Auto Show at 69,900 yuan. China-only in the article: CN used. Doubt: the Zotye Auto brand article gives different figures (82 Nm torque, top speed over 80 km/h, 120 km range) and calls it \"E20\" in one place; the model article says 170 Nm, 150 km/h, 220 km (marked citation needed). Brand article: 13,154 sold in 2016. No zh article; Chinese name not written anywhere, so native name left empty.",
+   "miit_names": []
+  },
+  {
+   "brand": "Zotye",
+   "model": "T300",
+   "native_name": null,
+   "generation": "first generation (2016)",
+   "years": "2016–2021",
+   "facelifts": [],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1500,
+     "name": "4G15 1.5 L turbo I4 (Mitsubishi Orion family), 143 Nm; engine output 82 kW (text also says 111 PS)",
+     "ps": 112,
+     "kw": 82,
+     "gearbox": "5-speed manual or CVT",
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Zotye_T300",
+    "https://en.wikipedia.org/wiki/Zotye_Auto",
+    "https://en.wikipedia.org/wiki/Mitsubishi_Orion_engine"
+   ],
+   "notes": "Subcompact crossover built in Chongqing, model years 2017–2021; concept at the 2016 Beijing Auto Show, production version early 2017, 60,800 to 80,000 yuan; brand article: styling inspired by the Mazda CX-3. Also built in Tehran by Pars Khodro as the DL5 (Iran); no engine data stated for Iran, so no IR row. 2025: the Chongqing factory was auctioned and nothing was built that year. China-only engine data: CN used. Doubt: 82 kW with 143 Nm looks like a naturally aspirated engine, but the infobox says turbo. ps computed from kW (112); the article writes 111 PS.",
+   "miit_names": []
+  },
+  {
+   "brand": "Zotye",
+   "model": "T500",
+   "native_name": null,
+   "generation": "first generation (2017)",
+   "years": "2017–2021",
+   "facelifts": [],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1500,
+     "name": "TNN4G15T 1.5 L turbo I4; engine output 156 hp",
+     "ps": 156,
+     "kw": null,
+     "gearbox": "5-speed manual (text); infobox also lists 6-speed automatic",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1600,
+     "name": "TNN4G16A 1.6 L I4; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "5-speed manual or 6-speed automatic (infobox, not split)",
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Zotye_T500",
+    "https://en.wikipedia.org/wiki/Zotye_Auto"
+   ],
+   "notes": "Compact crossover, model years 2018–2021; debut at the 2017 Shanghai Auto Show, production model March 2018, 78,800 to 149,800 yuan. China-only in the article: CN used. hp only for the 1.5 T, kW left empty. The Mitsubishi Orion engine article lists the T500 under the 4G15 (2018–present) without output.",
+   "miit_names": []
+  },
+  {
+   "brand": "Zotye",
+   "model": "T600",
+   "native_name": null,
+   "generation": "first generation (2013)",
+   "years": "2013–present (per infobox; brand bankrupt 2021)",
+   "facelifts": [
+    "2018 facelift (only the T600 Coupe stays on sale, renamed T600, front and rear redesigned)"
+   ],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [
+    "T600 Sport (2016–2020)",
+    "T600 Coupe (2017–2020)"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1500,
+     "name": "15S4G 1.5 L turbo I4 (T600, at launch); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "5-speed manual, 6-speed manual (Coupe), 6-speed automatic, 6-speed DCT or 7-speed DCT (infobox, not split)",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1500,
+     "name": "4G15 1.5 L turbo I4 (Mitsubishi Orion family); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "5-speed manual, 6-speed manual (Coupe), 6-speed automatic, 6-speed DCT or 7-speed DCT (infobox, not split)",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1800,
+     "name": "4G18 1.8 L turbo I4 (infobox; the Orion engine article gives 4G18 as 1,584 cc); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "5-speed manual, 6-speed manual (Coupe), 6-speed automatic, 6-speed DCT or 7-speed DCT (infobox, not split)",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2000,
+     "name": "4G63 2.0 L turbo I4 (T600, from 2015; Sirius engine article: 2014–2016); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "5-speed manual, 6-speed manual (Coupe), 6-speed automatic, 6-speed DCT or 7-speed DCT (infobox, not split)",
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Zotye_T600",
+    "https://en.wikipedia.org/wiki/Zotye_Auto",
+    "https://en.wikipedia.org/wiki/Mitsubishi_Orion_engine",
+    "https://en.wikipedia.org/wiki/Mitsubishi_Sirius_engine"
+   ],
+   "notes": "Compact crossover (brand article: mid-size), production car December 2013, model years 2014 on, 79,800 to 98,800 yuan; styling resembles the Audi Q5 and VW Touareg. T600 Sport from May 2016 (95,800 to 149,800 yuan), T600 Coupe from March 2017. Also sold in Iran as Rigan Coupa T210 (no engine data). An updated T600 with 1.6 L turbo and 6-speed automatic was planned for the US from 2020; the article does not say it went on sale, so no row. China-only engine data: CN used. Doubt: years \"present\" in the infobox although Zotye went into bankruptcy in 2021 (brand article: production reportedly restarted December 2022). Engine tables give no T600 output.",
+   "miit_names": []
+  },
+  {
+   "brand": "Zotye",
+   "model": "T700",
+   "native_name": null,
+   "generation": "first generation (2017)",
+   "years": "2017–2021",
+   "facelifts": [],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1800,
+     "name": "4G18 1.8 L turbo I4 (Mitsubishi; Orion engine article gives 4G18 as 1,584 cc); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "5-speed manual, 6-speed DCT (ZF per text) or 8-speed automatic (infobox, not split)",
+     "drive": "FWD or 4WD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2000,
+     "name": "4G63 2.0 L turbo I4 (Mitsubishi); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "5-speed manual, 6-speed DCT (ZF per text) or 8-speed automatic (infobox, not split)",
+     "drive": "FWD or 4WD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1800,
+     "name": "Zotye Z8: 4G18 1.8 L turbo I4, same engine and gearbox options as China; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "same options as China (not listed separately)",
+     "drive": null,
+     "market": "VN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2000,
+     "name": "Zotye Z8: 4G63 2.0 L turbo I4, same engine and gearbox options as China; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "same options as China (not listed separately)",
+     "drive": null,
+     "market": "VN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Zotye_T700",
+    "https://en.wikipedia.org/wiki/Zotye_Auto",
+    "https://en.wikipedia.org/wiki/Mitsubishi_Sirius_engine"
+   ],
+   "notes": "Mid-size crossover, production version of the T600 S concept (2015 Shanghai), revealed 2016, production from May 2017, 106,800 to 155,800 yuan; flagship SUV of the brand; C-NCAP five stars. The longer T800 is related (not listed). Sold in Vietnam as Zotye Z8. Doubt: the infobox lists a 1.8 L 4G18, but the Orion engine article gives the 4G18 as 1,584 cc; no output in any table.",
+   "miit_names": []
+  },
+  {
+   "brand": "Zotye",
+   "model": "Z500",
+   "native_name": null,
+   "generation": "first generation (2014)",
+   "years": "2014–2021",
+   "facelifts": [
+    "Facelift shortly after launch, renamed Z560"
+   ],
+   "bodies": [
+    "sedan"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1500,
+     "name": "Mitsubishi-sourced 1.5 L I4 (infobox: turbo; brand article: 4G15 or 4A91), 143 Nm; engine output 120 hp",
+     "ps": 120,
+     "kw": null,
+     "gearbox": "5-speed manual or 5-speed automatic (text); infobox: 5-speed automatic or CVT; brand article: 5-speed manual or CVT",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Z500 EV: electric motor 72 to 95 kW, 200 to 260 Nm, 200, 250 or 330 km range versions; output range not split by version, battery not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Zotye_Z500",
+    "https://en.wikipedia.org/wiki/Zotye_Auto"
+   ],
+   "notes": "Compact sedan, debut at the 2014 Beijing Auto Show, on sale in China November 2014 at 75,800 to 140,800 yuan; facelift renamed Z560 (aka Z560). Z500 EV sold alongside at 199,900 to 229,800 yuan. China-only in the article: CN used. Doubt: whether the 1.5 L is turbo (infobox) or the naturally aspirated 4G15 / 4A91 (brand article) is not clear; gearbox lists differ between text, infobox and brand article. hp only, kW left empty. Drive of the EV taken from the infobox layout (not stated for the EV).",
+   "miit_names": []
+  },
+  {
+   "brand": "Zotye",
+   "model": "Z700",
+   "native_name": null,
+   "generation": "first generation (2015)",
+   "years": "2015–2021",
+   "facelifts": [
+    "Z700H (2018 facelift, small interior and exterior updates)"
+   ],
+   "bodies": [
+    "sedan"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1800,
+     "name": "1.8 L turbo I4; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "5-speed manual or 6-speed DCT",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2000,
+     "name": "2.0 L turbo I4 (brand article only); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "6-speed DCT",
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Zotye_Z700",
+    "https://en.wikipedia.org/wiki/Zotye_Auto"
+   ],
+   "notes": "Flagship mid-size sedan (called Z600 in development), debut at the 2015 Shanghai Auto Show, on sale in China 2015 at 105,800 to 165,800 yuan (brand article: since 2016, 99,800 to 158,800 yuan); design based on the Audi A6. China-only: CN used. Doubt: the 2.0 L turbo is only in the Zotye Auto brand article, the model article names only the 1.8 L turbo.",
+   "miit_names": []
+  },
+  {
+   "brand": "Changan",
+   "model": "Nevo A06",
+   "native_name": "长安启源A06",
+   "generation": "second generation (2025)",
+   "years": "2025–",
+   "facelifts": [],
+   "bodies": [
+    "sedan"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV 510: rear motor 161 hp, 190 Nm, 51.48 kWh Gotion LFP 400 V; motor output",
+     "ps": 161,
+     "kw": null,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV 630: rear motor 282 hp, 290 Nm, 63.18 kWh Gotion LFP 800 V; motor output",
+     "ps": 282,
+     "kw": null,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "EREV: 1.5 L JL469Q1 Atkinson I4 range extender 94 hp, 125 Nm + TZ180XS002 motor 161 hp, 28.39 kWh CATL LFP (table 29.39), 240 km CLTC; ps = generator engine",
+     "ps": 94,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Changan_Nevo_A06",
+    "https://en.wikipedia.org/wiki/Changan_UNI-V",
+    "https://en.wikipedia.org/wiki/Changan_Automobile",
+    "https://zh.wikipedia.org/wiki/长安启源"
+   ],
+   "notes": "Model code C390, on sale 9 November 2025 (en Nevo A06; zh 长安启源: A06E, A06R). Infobox also gives a dual-motor AWD EREV and power 163–286 PS, not tied to versions. Drive of the EREV not stated.",
+   "miit_names": [
+    "长安启源A06"
    ]
   }
  ]
