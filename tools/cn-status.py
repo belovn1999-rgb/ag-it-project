@@ -30,7 +30,13 @@ def rank(row):
     return int(first[0]) if first and first[0].isdigit() else None
 
 
+def counts(row, field):
+    """Owner 25.12: the gearbox of an electric car (one speed) is not counted in the China measure."""
+    return not (field == "коробка" and row.get("Электрификация") == "EV")
+
+
 def share(rows, field):
+    rows = [r for r in rows if counts(r, field)]
     return round(100 * sum(krs.ok(r, field) for r in rows) / len(rows)) if rows else 0
 
 
@@ -46,7 +52,8 @@ def main():
         print(f"| {make} | {len(rs)} | " + " | ".join(str(share(rs, f)) for f in FIELDS) + " |")
     print(f"| все | {len(rows)} | " + " | ".join(f"**{share(rows, f)}**" for f in FIELDS) + " |")
     print()
-    print(f"топ-30 Китая, поколения в продаже с 2015: {len(top)} версий, %: "
+    print(f"топ-30 Китая, поколения в продаже с 2015: {len(top)} версий (коробка — без электромобилей, "
+          f"{sum(counts(r, 'коробка') for r in top)}), %: "
           + ", ".join(f"{f} {share(top, f)}" for f in FIELDS))
     low = [f"{f} {share(top, f)}" for f in GOAL_FIELDS if share(top, f) < 90]
     print("цель (топ-30 с 2015: мотор, коробка, привод >= 90 %): "
@@ -60,7 +67,7 @@ def main():
             gens[(r["Марка"], r["Модель"], r["Поколение"])].append(r)
         print()
         for key, rs in sorted(gens.items(), key=lambda kv: rank(kv[1][0])):
-            gaps = {f: sum(not krs.ok(r, f) for r in rs) for f in GOAL_FIELDS}
+            gaps = {f: sum(counts(r, f) and not krs.ok(r, f) for r in rs) for f in GOAL_FIELDS}
             print(f"{rank(rs[0]):>2} {' | '.join(key)[:80]:80} версий {len(rs):>2}, таблиц {tables.get(key, 0)}; "
                   "не подтверждено: " + ", ".join(f"{f} {n}" for f, n in gaps.items()))
     sys.exit(0 if not low else 1)
