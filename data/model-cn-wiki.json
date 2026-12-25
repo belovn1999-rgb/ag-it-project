@@ -1,5 +1,5 @@
 {
- "source": "Wikipedia (en, zh), collected 2026-12-08 (MediaWiki API; index.php?action=raw where rate-limited); 2026-12-24: 46 generations of Haval, Geely, LEVC, Baojun, Huajing, Wuling, Lynk & Co added (models of the manufacturer tables from VIN Check without a catalog row); 2026-12-24: 33 generations of BYD, Changan, Xpeng added (same reason); 2026-12-24: 17 generations of Aito, Arcfox, Fang Cheng Bao added (same reason); Aiways U5, U6 (24.12); 2026-12-25: 23 generations of Cadillac, Ora, Tank, Wey (same reason); 2026-12-25: 41 generations of Ford, Lincoln, Avatr, Deepal, Skyworth, GAC Trumpchi (same reason); 2026-12-25: 27 China-market generations of Chevrolet, Honda, Hyundai (same reason)",
+ "source": "Wikipedia (en, zh), collected 2026-12-08 (MediaWiki API; index.php?action=raw where rate-limited); 2026-12-24: 46 generations of Haval, Geely, LEVC, Baojun, Huajing, Wuling, Lynk & Co added (models of the manufacturer tables from VIN Check without a catalog row); 2026-12-24: 33 generations of BYD, Changan, Xpeng added (same reason); 2026-12-24: 17 generations of Aito, Arcfox, Fang Cheng Bao added (same reason); Aiways U5, U6 (24.12); 2026-12-25: 23 generations of Cadillac, Ora, Tank, Wey (same reason); 2026-12-25: 41 generations of Ford, Lincoln, Avatr, Deepal, Skyworth, GAC Trumpchi (same reason); 2026-12-25: 27 China-market generations of Chevrolet, Honda, Hyundai (same reason); 2026-12-25: 49 generations of GAC Aion, Hyptec, Luxeed, Maextro, SAIC, Stelato, BMW, Exeed, SWM, Volvo (same reason)",
  "rows": [
   {
    "brand": "BYD",
@@ -19379,6 +19379,3960 @@
     "https://en.wikipedia.org/wiki/Hyundai_ix35_(China)"
    ],
    "notes": "China-only compact SUV by Beijing Hyundai, revealed at Auto Shanghai 2017, on sale Q3 2017; successor of the China ix35 (LM). Infobox lists only 6-speed manual and 6-speed automatic and does not tie them to the 1.4 L turbo. Layout FWD or 4WD (infobox of the article), not mapped. No Chinese name in Wikipedia (zh ix35 redirects to 现代途胜).",
+   "miit_names": []
+  },
+  {
+   "brand": "GAC Aion",
+   "model": "N60",
+   "native_name": null,
+   "generation": "first generation (2026)",
+   "years": "2026–",
+   "facelifts": [],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV: single front amorphous-alloy SiC motor; 45.58 / 57.43 / 69.75 kWh LFP (Magazine Battery 2nd gen); 410 / 510 / 610 km CLTC; motor output",
+     "ps": 224,
+     "kw": 165,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Aion_N60"
+   ],
+   "notes": "Production from April 2026 in Guangzhou, launched 28 April 2026; China only (no other market named), marked CN. Only one output (165 kW) is given for all three batteries; 0-100 km/h 7.9 or 8.5 s depending on battery. Battery-swap version filed with regulators, not yet detailed. No Chinese name in the article and no zh article. Gearbox not stated.",
+   "miit_names": []
+  },
+  {
+   "brand": "GAC Aion",
+   "model": "RT",
+   "native_name": null,
+   "generation": "first generation (2024)",
+   "years": "2024–",
+   "facelifts": [],
+   "bodies": [
+    "sedan"
+   ],
+   "trims": [
+    "Super"
+   ],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV: front TZ180XYXOF51 PMSM (165 kW unit, derated); 55.1 kWh Danxia (Magazine) LFP CATL; 520 km CLTC; motor output (en 150 kW, table 201 hp)",
+     "ps": 204,
+     "kw": 150,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV: front TZ180XYXOF51 PMSM; 68.1 kWh Danxia LFP CATL, 400 V SiC; 650 km CLTC; motor output (en 165 kW, table 221 hp)",
+     "ps": 224,
+     "kw": 165,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "RT Super (battery swap, from 8 April 2026): front PMSM; 54.036 kWh Choco-SEB LFP CATL; 505 km CLTC; motor output 201 hp",
+     "ps": 201,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Aion_RT"
+   ],
+   "notes": "Model code AY3; production from September 2024 in Guangzhou; sales figures for China only, no other market named, so marked CN. Four trims at pre-sale, names not given. RT Super motor output given only in hp (201 hp), kW left null. Torque 240 Nm for all. No Chinese name and no zh article. Gearbox not stated.",
+   "miit_names": []
+  },
+  {
+   "brand": "GAC Aion",
+   "model": "S",
+   "native_name": "埃安S Plus",
+   "generation": "Aion S Plus",
+   "years": "2021–",
+   "facelifts": [],
+   "bodies": [
+    "sedan"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV: Nidec PMSM front motor, 350 Nm; 62 kWh battery (en text), 510 km NEDC; motor output 204 hp (zh 204 马力)",
+     "ps": 204,
+     "kw": null,
+     "gearbox": "single speed",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV: PMSM front motor, output range 100-165 kW (infobox) not mapped to batteries; LFP Magazine 50.6 / 59.4 / 60 kWh or NMC 58.8 / 65 / 68 / 69.9 kWh (CALB per zh); 510-610 km CLTC, 410 / 510 / 602 km NEDC (zh)",
+     "ps": null,
+     "kw": null,
+     "gearbox": "single speed",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Aion ES (export, Thailand and others, also built in Rayong): 55.2 kWh LFP Magazine; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "single speed",
+     "drive": "FWD",
+     "market": "global"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Aion_S",
+    "https://zh.wikipedia.org/wiki/埃安S"
+   ],
+   "notes": "S Plus shown at Chongqing Auto Show June 2021, on sale 23 June 2021, sold alongside the original S; 410 km NEDC version dropped for MY2022 (zh). Gearbox single speed per the S Plus infobox. Battery-to-power mapping not given, so the 100-165 kW range row has ps/kw null. The 204 hp row: only hp/马力 given, kw null. Export as Aion ES to Thailand and other markets from end of 2023 (zh); ES output not stated. Doubt: en text says 62 kWh battery, the infobox list has no 62 kWh entry.",
+   "miit_names": [
+    "埃安S Plus",
+    "埃安ES"
+   ]
+  },
+  {
+   "brand": "GAC Aion",
+   "model": "UT",
+   "native_name": "鹦鹉龙",
+   "generation": "first generation (2025)",
+   "years": "2025–",
+   "facelifts": [],
+   "bodies": [
+    "hatchback",
+    "crossover hatchback (UT Cross, export, 2027)"
+   ],
+   "trims": [
+    "320 Star Edition",
+    "330 Star Edition",
+    "420",
+    "530 Ningde Edition",
+    "UT Super",
+    "Standard",
+    "Premium",
+    "Luxury",
+    "Elite"
+   ],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV (China): front motor, 145 Nm; 32.24 kWh LFP Farasis (320 Star, 320 km CLTC), 34.8 kWh LFP (330 Star, 330 km), 44.1 kWh LFP Magazine (420, 420 km CLTC / 335 km WLTP), 55.68 kWh LFP CATL (530 Ningde Edition, 2027 MY, 530 km); motor output",
+     "ps": 136,
+     "kw": 100,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "UT Super (China, from November 2025): front motor; 54.036 kWh LFP CATL Choco-Swap, battery swap or BaaS; 500 km CLTC; motor output (table rowspan, 100 kW)",
+     "ps": 136,
+     "kw": 100,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Export Singapore / Indonesia / Thailand / Mexico / Philippines / Argentina / Brazil: 44.12 kWh LFP (Thailand 50.27 kWh); 145 Nm; 335 km WLTP, 400-420 km NEDC; motor output",
+     "ps": 136,
+     "kw": 100,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "global"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Europe (built by Magna Steyr in Graz, sold in Portugal, Greece, Poland, Finland, Spain, Premium and Luxury): 60 kWh LFP Magazine; 167 Nm; 420 km WLTP; 0-100 km/h 7.3 s; motor output per table 100 kW (doubt, see notes)",
+     "ps": 136,
+     "kw": 100,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "EU"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Export Asia-Pacific / Australia / Singapore 60 kWh and UT Cross: 60 kWh LFP; 210 Nm; 410-430 km WLTP, 500 km NEDC; motor output",
+     "ps": 204,
+     "kw": 150,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "global"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Aion_UT"
+   ],
+   "notes": "Model code AY2; Chinese launch 28 February 2025; also sold as UMO 3 in Russia; marketed in China as Aion UT Yingwulong (鹦鹉龙). Trims: China 320 Star, 330 Star, 420, 530 Ningde Edition, UT Super; export Standard, Premium, Luxury, Elite. A sodium-ion UT Super variant planned for Q2 2026, no figures. Doubt: the export table gives the Europe 60 kWh car 100 kW (rowspan) with 167 Nm and 7.3 s 0-100, while the infobox lists 100 and 150 kW and the UT Cross text says the 60 kWh Extended Range model has a 150 kW motor; Europe power should be checked before use. No zh article. Gearbox not stated.",
+   "miit_names": [
+    "鹦鹉龙"
+   ]
+  },
+  {
+   "brand": "GAC Aion",
+   "model": "V",
+   "native_name": "霸王龙",
+   "generation": "Second generation (2024)",
+   "years": "2024–",
+   "facelifts": [],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [
+    "Exclusive",
+    "Premium",
+    "Luxury",
+    "Elite",
+    "500 Premium",
+    "602 Luxury"
+   ],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV (China): front PMSM, fully liquid-cooled drive; 62 / 75 kWh LFP CATL Magazine 2.0 or 90 kWh NMC; 520-750 km CLTC; output range 100-165 kW, not mapped to batteries",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Europe (from September 2025): 75.3 kWh LFP, heat pump; 485-510 km WLTP range for the model; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "EU"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Export Asia, Latin America, Australia (Indonesia, Philippines, Singapore, Thailand, Argentina, Brazil, Australia): 64.5 or 75.3 kWh LFP; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "global"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Aion_V"
+   ],
+   "notes": "Model code AY5; debut Beijing Auto Show 2024, China sales from July 2024; built in Guangzhou, Rayong, Purwakarta, Graz (Magna Steyr) and Karachi. In China marketed as Aion V 霸王龙 (Tyrannosaurus Rex). The article gives only an output range of 100-165 kW for the whole generation, so ps/kw null. A photo caption mentions a 2025 facelift, not described in the text, so facelifts left empty. Drive is not stated for this generation, left null. Trims named are export ones. No zh article. Gearbox not stated.",
+   "miit_names": [
+    "埃安V霸王龙"
+   ]
+  },
+  {
+   "brand": "GAC Aion",
+   "model": "i60",
+   "native_name": "埃安i60",
+   "generation": "first generation (2025)",
+   "years": "2025–",
+   "facelifts": [
+    "2027 model year update (15 September 2026)"
+   ],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [
+    "Max"
+   ],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV 2026 MY: front PMSM; 62.268 kWh LFP Inpow (205 Nm) or 64.619 kWh LFP CATL (240 Nm); 530 km CLTC; motor output (text 150 kW, table 201 hp)",
+     "ps": 204,
+     "kw": 150,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV 2026 MY: front PMSM, 205 Nm; 74.96/75.26 kWh LFP CALB/Inpow; 650 km CLTC; motor output (text 165 kW, table 221 hp)",
+     "ps": 224,
+     "kw": 165,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV 2027 MY: front PMSM, 205 Nm; 56.68 kWh LFP CATL (520 km CLTC) or 77.65 kWh LFP Inpow (700 km CLTC); motor output (table 221 hp, i.e. the 165 kW motor)",
+     "ps": 224,
+     "kw": 165,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "EREV 2026 MY: 1.5 L 4A15K3 I4 generator (74 kW) + front PMSM; 29.165 kWh LFP (CALB); 160 km WLTP / 210 km CLTC EV; motor output per table 241 hp, 235 Nm (text says 150 or 165 kW motor, doubt)",
+     "ps": 241,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "EREV 2027 MY: 1.5 L 4A15K3 I4 generator (74 kW, 2026 MY figure) + front PMSM; 45.37 kWh LFP Zenergy/Inpow; 280 km WLTP / 350 km CLTC EV, 1738 km combined; motor output per table 215 hp, 280 Nm",
+     "ps": 215,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Aion_i60",
+    "https://zh.wikipedia.org/wiki/埃安i60"
+   ],
+   "notes": "Heavily based on the second-generation Aion V; first Aion with a range extender. Production from October 2025 in Guangzhou; Indonesia launch 7 November 2026 and Thailand 19 November 2026 (Max trim), powertrains of those not stated, so all rows are China (CN). Doubt: EREV motor output is 150 or 165 kW in the text but 241 hp (2026) and 215 hp (2027) in the table; table hp put in ps, kw null. Infobox power range 150-180 kW. The 2027 EV table row does not state which motor; the rowspan gives 221 hp. Generator output 74 kW stated only for the original version. Gearbox not stated.",
+   "miit_names": [
+    "埃安i60"
+   ]
+  },
+  {
+   "brand": "Hyptec",
+   "model": "GT",
+   "native_name": "广汽昊铂GT",
+   "generation": "Aion Ray 7",
+   "years": "2026–",
+   "facelifts": [],
+   "bodies": [
+    "sedan"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Aion Ray 7: rear Huawei DriveONE TZ180XYC01 PMSM, 235 Nm; 45.58 kWh LFP Inpow (530 km CLTC) or 62.98 kWh LFP CATL (702 km CLTC; 600 km with performance package); motor output (infobox 180 kW; text 242 hp)",
+     "ps": 245,
+     "kw": 180,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hyptec_GT"
+   ],
+   "notes": "The Aion Ray 7 is a restyled, cheaper version of the Hyptec GT (formerly Hyper GT, 2023-), first model of the Aion Ray series, launched 12 November 2026, built in Guangzhou; China only, marked CN. Same article as the \"Hyptec GT\" key, but the article gives Ray 7 its own section and specs (new Huawei motor 235 Nm, other batteries, 4960 mm long), so this row holds only the Ray 7 engines and the \"Hyptec GT\" row holds the 2023 car. Chinese name 广汽昊铂GT is for the Hyptec GT; the article gives no Chinese name for Ray 7. Output 180 kW from the motor field (text 242 hp), ps from kW. No zh article. Gearbox not stated.",
+   "miit_names": [
+    "广汽昊铂GT"
+   ]
+  },
+  {
+   "brand": "Hyptec",
+   "model": "GT",
+   "native_name": "广汽昊铂GT",
+   "generation": "Hyptec GT",
+   "years": "2023–",
+   "facelifts": [],
+   "bodies": [
+    "sedan"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV: rear PMSM 180 kW, 355 Nm; 60 kWh NMC Eve (2023-, 560 km CLTC), 60.046 kWh LFP Eve (2025-, 560 km), 70.05 kWh LFP CALB (2023-2024, 600 km) or 70.803 kWh NMC Eve (2024-, 630 km); motor output",
+     "ps": 245,
+     "kw": 180,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV: rear PMSM 250 kW, 430 Nm; 80.062 kWh NMC Yaoneng (Geely-Farasis JV, 2023-2025) or 83.326 kWh LFP Eve (2025-); 710 km CLTC; 0-100 km/h 4.9 s; motor output",
+     "ps": 340,
+     "kw": 250,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hyptec_GT"
+   ],
+   "notes": "Revealed 30 December 2022 at Auto Guangzhou, production from 2023 in Guangzhou on AEP 3.0; sold as Hyper GT 2023-2024, Hyptec GT after the August 2024 rename; sales figures China only, no other market named, marked CN. Drag coefficient 0.19. The restyled successor Aion Ray 7 (2026) is in the separate \"Aion Ray 7\" row with its own specs. No zh article. Gearbox not stated.",
+   "miit_names": [
+    "广汽昊铂GT"
+   ]
+  },
+  {
+   "brand": "Luxeed",
+   "model": "R7",
+   "native_name": "智界R7",
+   "generation": "first generation (2024)",
+   "years": "2024–",
+   "facelifts": [
+    "2025 (revealed 1 August 2025)",
+    "2027 model year (28 September 2026)"
+   ],
+   "bodies": [
+    "coupe SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "BEV 2024: rear Huawei DriveONE TZ210XYA02 PMSM 215 kW, 396 Nm; 82 kWh NMC CALB (667 km CLTC) or 100 kWh NMC CATL (802 km); 800 V; system = motor output (288 hp)",
+     "ps": 292,
+     "kw": 215,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "BEV 2024 AWD: front YS210XYA01 induction 150 kW + rear TZ210XYA02 PMSM 215 kW, 673 Nm; 100 kWh NMC CATL; 736 km CLTC; system output 489 hp",
+     "ps": 489,
+     "kw": null,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "BEV 2027 MY: rear QT67-TZ210D01 PMSM 227 kW, 305 Nm; 81 kWh LFP CALB (705 km CLTC) or 100 kWh NMC CATL (855 km); system = motor output (304 hp)",
+     "ps": 309,
+     "kw": 227,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "BEV 2027 MY AWD: front YS210XYA01 induction 150 kW + rear 227 kW PMSM, 582 Nm; 100 kWh NMC CATL; 785 km CLTC; system output 506 hp",
+     "ps": 506,
+     "kw": null,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "EREV 2025: 1.5 L SQRH4J15 I4 turbo generator (148 hp, 220 Nm) + rear DriveONE TZ210XYAP4 PMSM 227 kW, 320 Nm; 37 kWh LFP CATL (201 km WLTP / 251 km CLTC) or 53.4 kWh NMC CATL (284 / 360 km); system = motor output (304 hp)",
+     "ps": 309,
+     "kw": 227,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "EREV 2025 AWD: 1.5 L SQRH4J15 I4 turbo generator (148 hp) + front YS210XYA52 induction 155 kW + rear 227 kW PMSM, 550 Nm; 53.4 kWh NMC CATL; 258 km WLTP / 331 km CLTC; system output 512 hp",
+     "ps": 512,
+     "kw": null,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Luxeed_R7"
+   ],
+   "notes": "Model code EHY; Chery Luxeed with Huawei HIMA; built in Wuhu; sales figures China only, no other market named, so marked CN. Single-motor rows: kW is the rear motor, equal to the stated system hp. AWD rows: only the system hp is stated, kw null. Doubt: infobox lists 36 kWh LFP and an 82 kWh NMC-LFP mix CATL, the table 37 kWh and 82 kWh NMC CALB. No zh article (zh brand page only lists it). Gearbox not stated.",
+   "miit_names": [
+    "智界R7"
+   ]
+  },
+  {
+   "brand": "Luxeed",
+   "model": "RX",
+   "native_name": "智界RX",
+   "generation": "first generation (2026)",
+   "years": "2026–",
+   "facelifts": [],
+   "bodies": [
+    "coupe SUV"
+   ],
+   "trims": [
+    "Max",
+    "Ultra",
+    "Ultra AWD",
+    "Ultra+"
+   ],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV RWD: rear YY67-TZ210A05 PMSM 277 kW; 81.1 kWh LFP (672-702 km CLTC), 100.256 kWh NMC Max (822 km) or 100.424 kWh NMC Ultra (852 km), CATL x Huawei Giant Whale; system = motor output (372 hp)",
+     "ps": 377,
+     "kw": 277,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV AWD (Ultra AWD, Ultra+): front YY67-YS210A06 induction 160 kW (215 hp) + rear 277 kW PMSM; 100.424 kWh NMC; 753 km (Ultra+ 700 km) CLTC; system output (infobox 437 kW, table 586 hp)",
+     "ps": 594,
+     "kw": 437,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Luxeed_RX"
+   ],
+   "notes": "Model code EHX; launched 28 September 2026, deliveries from 25 October 2026. Export name Luxeed Stormax, but no export specification given; all rows China (CN). Assembly not stated. The 81.1 kWh base version has no trim name in the table. Gearbox not stated. No zh article.",
+   "miit_names": [
+    "智界RX"
+   ]
+  },
+  {
+   "brand": "Luxeed",
+   "model": "S7",
+   "native_name": "智界S7",
+   "generation": "first generation (2023)",
+   "years": "2023–",
+   "facelifts": [
+    "2025 (unveiled 30 August 2025)"
+   ],
+   "bodies": [
+    "sedan"
+   ],
+   "trims": [
+    "Pro",
+    "Max",
+    "Max+",
+    "Max RS",
+    "Ultra"
+   ],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV RWD (Pro, Max, Max+): rear PMSM 215 kW; 62 kWh (550 km CLTC, en text only), 82 kWh (705 km) or 100 kWh (855 km) CATL; 800 V SiC; system = motor output (en 288 hp; zh 215 kW)",
+     "ps": 292,
+     "kw": 215,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV AWD (Max RS, Ultra): front induction 150 kW + rear PMSM 215 kW; 82 kWh (630 km CLTC) or 100 kWh; 0-100 km/h 3.3 s (zh); system output (en 489 hp; zh 365 kW)",
+     "ps": 496,
+     "kw": 365,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Luxeed_S7",
+    "https://zh.wikipedia.org/wiki/智界S7"
+   ],
+   "notes": "Model code EH3; first Luxeed model (Chery with Huawei HIMA), built in Wuhu, China; sales figures China only, marked CN. Doubt: en text names a 62 kWh pack with 550 km, zh and both infoboxes list only 82 and 100 kWh (zh CLTC range 585-855 km). Gearbox not stated.",
+   "miit_names": [
+    "智界S7"
+   ]
+  },
+  {
+   "brand": "Maextro",
+   "model": "S800",
+   "native_name": "尊界S800",
+   "generation": "first generation (2025)",
+   "years": "2025–",
+   "facelifts": [],
+   "bodies": [
+    "sedan"
+   ],
+   "trims": [
+    "Pioneer Plan",
+    "Grand Design"
+   ],
+   "engines": [
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "EREV dual motor: 1.5 L M8000PHD I4 turbo range extender (engine 120 kW, generator 80 kW) + front YS210XYC01 160 kW + rear TZ210XYA03 230 kW, 673 Nm; 65 kWh (63.262 usable) NMC CATL Freevoy, 6C; 311 km WLTP / 400 km CLTC EV; system output",
+     "ps": 530,
+     "kw": 390,
+     "gearbox": "single speed",
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "EREV triple motor (5-seat, 4-seat): 1.5 L M8000PHD I4 turbo (engine 120 kW, generator 80 kW) + front 160 kW + 2x rear TZ210XYF01 237.5 kW (475 kW), 718 Nm; 65 kWh NMC CATL; 258-271 km WLTP / 340-365 km CLTC EV; system output",
+     "ps": 864,
+     "kw": 635,
+     "gearbox": "single speed",
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "EREV Grand Design (2026): 1.5 L M8100PHD I4 turbo (engine 122 kW, text 164 hp) + triple motor 160 kW + 2x 237.5 kW, 718 Nm; 63.3 kWh advertised NMC CATL; 276 km WLTP / 365 km CLTC EV; system output",
+     "ps": 864,
+     "kw": 635,
+     "gearbox": "single speed",
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "BEV dual motor (5-seat, 4-seat): front YS210XYA03 160 kW + rear TZ210XYA03 230 kW, 673 Nm; 97 kWh (94.364 usable) NMC CATL Qilin, 5C; 650-670 km CLTC; system output",
+     "ps": 530,
+     "kw": 390,
+     "gearbox": "single speed",
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "BEV Grand Design (2026): front 160 kW + rear 230 kW, 673 Nm; 120 kWh NMC CATL, 3C; 780 km CLTC; system output",
+     "ps": 530,
+     "kw": 390,
+     "gearbox": "single speed",
+     "drive": "AWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Maextro_S800",
+    "https://zh.wikipedia.org/wiki/尊界S800"
+   ],
+   "notes": "JAC with Huawei HIMA, built in Feixi, Hefei; launched 30 May 2025, mass production from 18 June 2025 (zh: from April 2025); China only, marked CN. Single-speed gear reduction (infobox). Doubt: en text says EV models come only with the triple-motor drive, but the en table and zh infobox give the BEV as dual motor 390 kW; table used. 2026 powertrain refresh: EREV battery advertised 63.3 kWh and new M8100PHD engine 164 hp; the table ties the 122 kW engine only to Grand Design. A March 2026 version with 896-line lidar has the same powertrains. 5-seat and 4-seat layouts.",
+   "miit_names": [
+    "尊界S800",
+    "尊界S800 Grand Design 典藏大观"
+   ]
+  },
+  {
+   "brand": "Maextro",
+   "model": "V800",
+   "native_name": "尊界V800",
+   "generation": "first generation (2026)",
+   "years": "2026–",
+   "facelifts": [],
+   "bodies": [
+    "minivan"
+   ],
+   "trims": [
+    "Prestige",
+    "Executive",
+    "Pilot"
+   ],
+   "engines": [
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "EREV: 1.5 L MP1800PHD I4 turbo range extender, 122 kW (127 kW gross) + front 160 kW + rear 230 kW motors, 604 Nm; 65 kWh (63.2 usable) NMC CATL Freevoy, 6C; 275 km WLTP / 330-340 km CLTC EV, up to 1335 km combined (V680 1208 km); system output",
+     "ps": 530,
+     "kw": 390,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Maextro_V800",
+    "https://zh.wikipedia.org/wiki/尊界V800"
+   ],
+   "notes": "JAC with Huawei HIMA, built in Feixi, Hefei (Maextro factory); launched 5 August 2026, deliveries from 31 August 2026; aimed at the Chinese market (zh), marked CN. Trims Prestige / Executive / Pilot (尊享版、行政版、领航版). The shorter V680 (5320 mm, wheelbase 3290 mm) has the same powertrain, covered by the same article. Drive AWD inferred from the stated front and rear motors (layout field empty). Engine power: zh gives 127 kW as max engine power, en 122 kW net and 127 kW gross; kw in the row is the system 390 kW. December 2026 recall of 3,667 V800 for brake pedal bracket. Gearbox not stated.",
+   "miit_names": [
+    "尊界V800",
+    "尊界V680"
+   ]
+  },
+  {
+   "brand": "SAIC",
+   "model": "H5",
+   "native_name": "尚界H5",
+   "generation": "first generation (2025)",
+   "years": "2025–",
+   "facelifts": [],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV lower versions: rear motor; 64.6 or 80 kWh LFP CATL (battery split not stated); up to 655 km; motor output 200 hp",
+     "ps": 200,
+     "kw": null,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV higher versions: rear motor; 64.6 or 80 kWh LFP CATL; up to 655 km; motor output 240 hp",
+     "ps": 240,
+     "kw": null,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "EREV: 1.5 L 15FMC I4 naturally aspirated generator (97 hp) + rear motor; 32.6 kWh LFP CATL; 235 km EV, 1360 km total; motor output 200 hp",
+     "ps": 200,
+     "kw": null,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/SAIC_H5"
+   ],
+   "notes": "Model code ES39; first model of the SAIC (尚界, Shangjie) marque of Huawei HIMA, built in Lingang, Shanghai; launched 23 September 2025; China only, marked CN. Related to the MG S6 EV (separate model). Outputs given only in hp, kw null. Which battery goes with which motor is not stated. No zh article. Gearbox not stated.",
+   "miit_names": [
+    "尚界H5"
+   ]
+  },
+  {
+   "brand": "SAIC",
+   "model": "Z7",
+   "native_name": "尚界Z7",
+   "generation": "first generation (2026)",
+   "years": "2026–",
+   "facelifts": [],
+   "bodies": [
+    "sedan",
+    "shooting brake (Z7T)"
+   ],
+   "trims": [
+    "standard",
+    "Max",
+    "Ultra",
+    "Z7T Starfield Edition"
+   ],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV RWD: rear motor; 81 kWh LFP (standard) or 100 kWh ternary NMC (Max, Ultra); range up to 562 (unit doubtful, see notes); motor output 354 hp",
+     "ps": 354,
+     "kw": null,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV AWD: front motor 228 hp + rear motor 354 hp; 100 kWh ternary; system output 582 hp",
+     "ps": 582,
+     "kw": null,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/SAIC_Z7"
+   ],
+   "notes": "SAIC (尚界) marque of Huawei HIMA, built in Shanghai, on the Huawei Tuling platform; pre-sales 23 March 2026; China only, marked CN. Z7T shooting brake (revealed 4 March 2026) and Z7T Starfield Edition (November 2026, +10 mm ground clearance). Outputs only in hp, kw null. Doubt: range is written as 562 miles (about 904 km), probably meant 562 km; not used as a number. Which trim is AWD is not stated. No zh article. Gearbox not stated.",
+   "miit_names": [
+    "尚界Z7",
+    "尚界Z7T"
+   ]
+  },
+  {
+   "brand": "Stelato",
+   "model": "G9",
+   "native_name": "享界G9",
+   "generation": "first generation (2026)",
+   "years": "2026–",
+   "facelifts": [],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [
+    "Ultra",
+    "Ultra+"
+   ],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "BEV AWD: front YS210XYA03 induction 160 kW (215 hp) + rear YY67-TZ210A05 PMSM 277 kW (371 hp); 120 kWh NMC CATL Qilin / Giant Whale, 800 V; 728 km CLTC; system output 586 hp",
+     "ps": 586,
+     "kw": null,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "EREV AWD: 1.5 L S15T0PH I4 turbo generator (158 hp, 154 hp usable) + front YS210XYC54 induction 160 kW + rear 277 kW PMSM; 56 kWh LFP CATL Freevoy (220-238 km WLTP) or 75.4 kWh NMC (285-312 km WLTP / 405 km CLTC); at least 1300 km total; system output 586 hp",
+     "ps": 586,
+     "kw": null,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Stelato_G9"
+   ],
+   "notes": "BAIC BluePark with Huawei HIMA, built in Beijing; launched 20 August 2026 with 10 variants; first off-road HIMA model; 5-seat and 6-seat versions; China only, marked CN. System output only in hp, kw null (motors 160 kW + 277 kW stated). 95% of first locked orders were Ultra or Ultra+. Gearbox not stated. No zh article (only a red link on the zh brand page).",
+   "miit_names": [
+    "享界G9"
+   ]
+  },
+  {
+   "brand": "Stelato",
+   "model": "S9",
+   "native_name": "享界S9",
+   "generation": "first generation (2024)",
+   "years": "2024–",
+   "facelifts": [
+    "2025 (revealed 7 November 2025, launched 20 November 2025)"
+   ],
+   "bodies": [
+    "sedan",
+    "station wagon (S9T)"
+   ],
+   "trims": [
+    "Max",
+    "Ultra"
+   ],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV RWD (S9, S9T): rear Huawei DriveONE TZ210XYA03 PMSM 227 kW, 396 Nm; 100 kWh (97.6 usable) NMC Giant Whale CATL, 800 V; 816 km CLTC (S9T 801 km); system = motor output (zh 227 kW; zh infobox 230 kW)",
+     "ps": 309,
+     "kw": 227,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV AWD (S9, S9T): front YS210XYA03 induction 158 kW + rear 227 kW PMSM, 673 Nm; 100 kWh NMC; 721 km CLTC; system output (en 385 kW; zh infobox 390 kW)",
+     "ps": 524,
+     "kw": 385,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "EREV RWD (S9, S9T, from April 2025): 1.5 L A156T2H I4 turbo generator (118 kW, text 158 hp) + rear TZ210XYAP4 PMSM 227 kW, 320 Nm; 37 kWh LFP CATL (256 km CLTC / 204 km WLTC) or 53.4 kWh NMC CATL (365 / 290 km; S9T 354 km); 400 V; system = motor output",
+     "ps": 309,
+     "kw": 227,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Stelato_S9",
+    "https://zh.wikipedia.org/wiki/享界S9"
+   ],
+   "notes": "Model code X4; first Stelato model (BAIC BluePark with Huawei HIMA), built in Beijing (Miyun per zh); launched 6 August 2024 in Max and Ultra; EREV launched 16 April 2025; S9T wagon pre-orders from 18 August 2025; China only, marked CN. Doubt: infobox lists 36 kWh LFP and 51.9 kWh NMC for EREV, text and table 37 and 53.4 kWh; zh infobox 230 / 390 kW against 227 / 385 kW in en and zh text (en used). Gearbox not stated.",
+   "miit_names": [
+    "享界S9",
+    "享界S9T"
+   ]
+  },
+  {
+   "brand": "Stelato",
+   "model": "V8",
+   "native_name": "享界V8",
+   "generation": "first generation (2026)",
+   "years": "2026–",
+   "facelifts": [],
+   "bodies": [
+    "minivan"
+   ],
+   "trims": [
+    "Max",
+    "Ultra"
+   ],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV RWD: rear QT67-TZ210D01 PMSM 227 kW (305 hp), 320 Nm; 120 kWh NMC CATL; 830 km CLTC; system = motor output",
+     "ps": 309,
+     "kw": 227,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV AWD: front YS210XYA03 induction 160 kW + rear 227 kW PMSM, 597 Nm; 120 kWh NMC CATL; 775 km CLTC; system output 519 hp",
+     "ps": 519,
+     "kw": null,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "EREV RWD: 1.5 L S15T0PH I4 turbo direct injection generator (154 hp, 158 hp gross) + rear 227 kW PMSM, 320 Nm; 56 kWh LFP CATL; 275 km WLTP / 355 km CLTC; system = motor output",
+     "ps": 309,
+     "kw": 227,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "EREV AWD: 1.5 L S15T0PH generator (154 hp) + front YS210XYC54 induction 160 kW + rear 227 kW, 528 Nm; 56 kWh LFP (260 / 330 km) or 75.4 kWh NMC (339 km WLTP / 430 km CLTC); system output 519 hp",
+     "ps": 519,
+     "kw": null,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Stelato_V8"
+   ],
+   "notes": "BAIC BluePark with Huawei HIMA, built in Beijing; debut Chengdu Auto Show 21 August 2026, launched 20 November 2026; 7 seats, 5 trim levels (only Max and Ultra named); China only, marked CN. Doubts: the article gives the Chinese name as 享界V9 with pinyin Xiangjie V8 (zh brand page lists 享界V8, used); one sentence calls all three batteries LFP, infobox and table say 56 LFP, 75.4 and 120 kWh NMC. AWD system output only in hp, kw null. Gearbox not stated. No zh article.",
+   "miit_names": [
+    "享界V8"
+   ]
+  },
+  {
+   "brand": "BMW",
+   "model": "2 Series Gran Coupe",
+   "native_name": null,
+   "generation": "F78 (2024)",
+   "years": "2024–",
+   "facelifts": [],
+   "bodies": [
+    "sedan (4-door Gran Coupe, LWB in China)"
+   ],
+   "trims": [
+    "M235L"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1500,
+     "name": "1.5 L B38 I3 turbo; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "7-speed M-DCT dual-clutch",
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2000,
+     "name": "2.0 L B46/B48 I4 turbo; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "7-speed M-DCT dual-clutch",
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 1500,
+     "name": "1.5 L B37 I3 turbo; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "7-speed M-DCT dual-clutch",
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 2000,
+     "name": "2.0 L B47 I4 turbo; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "7-speed M-DCT dual-clutch",
+     "drive": null,
+     "market": "global"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/BMW_2_Series_Gran_Coupé"
+   ],
+   "notes": "Second generation, model codes F74 (global, built in Leipzig, Kulim, Jakarta) and F78 (long-wheelbase, China, built by BMW Brilliance in Tiexi, Shenyang; wheelbase 2780 mm, length 4663 mm); revealed 15 October 2024, production from November 2024; F78 replaces the China 1 Series F52. The article lists only the generation engine list (no outputs, no market split) and names the China car only in photo captions (2 Series Gran Coupe L, M235L), so no row is marked CN: the China engines are not stated. All engine rows are the generation list, marked global. No zh article for this generation (zh BMW 2系列 has nothing on it).",
+   "miit_names": []
+  },
+  {
+   "brand": "BMW",
+   "model": "3 Series",
+   "native_name": null,
+   "generation": "G20 (2018)",
+   "years": "2018–2026",
+   "facelifts": [
+    "LCI facelift (announced May 2022, July 2022)"
+   ],
+   "bodies": [
+    "sedan (G20)",
+    "station wagon (G21 Touring)",
+    "long-wheelbase sedan (G28, China)"
+   ],
+   "trims": [
+    "320Li",
+    "325Li",
+    "i3 eDrive35L",
+    "i3 eDrive40L",
+    "M Sport"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 2000,
+     "name": "320Li (G28 LWB, China, later added): 2.0 L B48 I4 turbo, same as global 318i, 250 Nm (text 154 hp)",
+     "ps": 156,
+     "kw": 115,
+     "gearbox": "8-speed automatic",
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2000,
+     "name": "325Li (G28 LWB, China, from April 2019): 2.0 L B48 I4 turbo, same as global 320i, 300 Nm (text 184 hp)",
+     "ps": 184,
+     "kw": 135,
+     "gearbox": "8-speed automatic",
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "i3 eDrive35L (G28 BEV, China, from March 2022): rear motor, 400 Nm; 70.3 kWh (66.1 usable); 526 km CLTC; motor output",
+     "ps": 286,
+     "kw": 210,
+     "gearbox": "single speed",
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "i3 eDrive40L (G28 BEV, China, from February 2023): rear motor from i4 eDrive40, 430 Nm; 592 km CLTC; motor output",
+     "ps": 340,
+     "kw": 250,
+     "gearbox": "single speed",
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2000,
+     "name": "318i: 2.0 L B48 I4 turbo, 250 Nm (2020-)",
+     "ps": 156,
+     "kw": 115,
+     "gearbox": "8-speed ZF 8HP automatic",
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2000,
+     "name": "320i: 2.0 L B48 I4 turbo, 300 Nm",
+     "ps": 184,
+     "kw": 135,
+     "gearbox": "8-speed ZF 8HP automatic",
+     "drive": "RWD or AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1600,
+     "name": "320i (Turkey, Tunisia): 1.6 L B48 I4 turbo, 250 Nm",
+     "ps": 170,
+     "kw": 125,
+     "gearbox": "8-speed ZF 8HP automatic",
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2000,
+     "name": "330i / 330Li (330Li LWB: India, Thailand, Malaysia): 2.0 L B48 I4 turbo, 400 Nm (text 330Li 258 hp)",
+     "ps": 258,
+     "kw": 190,
+     "gearbox": "8-speed ZF 8HP automatic",
+     "drive": "RWD or AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 3000,
+     "name": "M340i: 3.0 L B58 I6 turbo",
+     "ps": 388,
+     "kw": 285,
+     "gearbox": "8-speed ZF 8HP automatic",
+     "drive": "RWD or AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 2000,
+     "name": "320e: 2.0 L B48 I4 turbo + electric motor, 350 Nm; 12 kWh; system output",
+     "ps": 204,
+     "kw": 150,
+     "gearbox": "8-speed ZF 8HP automatic",
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 2000,
+     "name": "330e: 2.0 L B48 I4 turbo + electric motor (50 kW 2018-2019, 80 kW 2020-), 420 Nm; 12 kWh; system output",
+     "ps": 292,
+     "kw": 215,
+     "gearbox": "8-speed ZF 8HP automatic",
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 2000,
+     "name": "316d: 2.0 L B47 I4 turbo, 300 Nm (2019-2024)",
+     "ps": 122,
+     "kw": 90,
+     "gearbox": "8-speed ZF 8HP automatic",
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 2000,
+     "name": "318d: 2.0 L B47 I4 turbo, 320 Nm",
+     "ps": 150,
+     "kw": 110,
+     "gearbox": "8-speed ZF 8HP automatic",
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 2000,
+     "name": "320d / 320Ld (320Ld: India): 2.0 L B47 I4 turbo, 400 Nm; mild hybrid from 2020",
+     "ps": 190,
+     "kw": 140,
+     "gearbox": "8-speed ZF 8HP automatic",
+     "drive": "RWD or AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 3000,
+     "name": "330d (2019-2020): 3.0 L B57 I6 turbo, 580 Nm",
+     "ps": 265,
+     "kw": 195,
+     "gearbox": "8-speed ZF 8HP automatic",
+     "drive": "RWD or AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 3000,
+     "name": "330d MHEV (2020-): 3.0 L B57 I6 turbo + 48 V starter-generator (11 hp), 650 Nm",
+     "ps": 286,
+     "kw": 210,
+     "gearbox": "8-speed ZF 8HP automatic",
+     "drive": "RWD or AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 3000,
+     "name": "M340d (2020-): 3.0 L B57 I6 twin-turbo, 700 Nm",
+     "ps": 340,
+     "kw": 250,
+     "gearbox": "8-speed ZF 8HP automatic",
+     "drive": null,
+     "market": "global"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/BMW_3_Series_(G20)",
+    "https://zh.wikipedia.org/wiki/BMW_3系列"
+   ],
+   "notes": "China: long-wheelbase G28 built by BMW Brilliance in Tiexi, Shenyang, wheelbase +110 mm; launched April 2019 as the single 325Li, later the cheaper 320Li; both with the 8-speed automatic as the only drivetrain (drive not stated). The i3 sedan (G28 BEV) is the China-only electric G28, built in Lydia, Shenyang; its successor is the separate BMW i3 (NA0) row. Global engines: 6-speed manual on some versions until 2022, 8-speed ZF 8HP automatic standard from the facelift; xDrive AWD stated for 320d, 320i, 330d, 330i and M340i. kW from the en table, ps from kW. Alpina B3 / D3 and M3 not included (separate makes or models). No Chinese name for the G28 is given in en or zh.",
+   "miit_names": []
+  },
+  {
+   "brand": "BMW",
+   "model": "5 Series",
+   "native_name": null,
+   "generation": "G60 (2023)",
+   "years": "2023–",
+   "facelifts": [],
+   "bodies": [
+    "sedan (G60)",
+    "station wagon (G61 Touring)",
+    "long-wheelbase sedan (G68, China)"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "hybrid",
+     "cc": 1998,
+     "name": "520i: 2.0 L B48 I4 turbo, 48 V mild hybrid (motor 18 hp), 330 Nm (table 205 hp)",
+     "ps": 208,
+     "kw": 153,
+     "gearbox": "8-speed ZF 8HP automatic",
+     "drive": "RWD",
+     "market": "global"
+    },
+    {
+     "fuel": "hybrid",
+     "cc": 1998,
+     "name": "530i / 530i xDrive: 2.0 L B48 I4 turbo, 48 V mild hybrid, 400 Nm (table 255 hp)",
+     "ps": 258,
+     "kw": 190,
+     "gearbox": "8-speed ZF 8HP automatic",
+     "drive": "RWD or AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "hybrid",
+     "cc": 2998,
+     "name": "540i xDrive: 3.0 L B58 I6 turbo, 48 V mild hybrid, 520 Nm (table 375 hp)",
+     "ps": 381,
+     "kw": 280,
+     "gearbox": "8-speed ZF 8HP automatic",
+     "drive": "AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1998,
+     "name": "530e / 530e xDrive: 2.0 L B48 I4 turbo (190 hp) + PMSM (184 hp); 22.1 kWh (18.7 usable); 87-101 km electric range; system output (table 295 hp, 450 Nm)",
+     "ps": 299,
+     "kw": 220,
+     "gearbox": "8-speed ZF 8HP automatic",
+     "drive": "RWD or AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 2998,
+     "name": "550e xDrive: 3.0 L B58 I6 turbo (313 hp) + PMSM (197 hp); 22.1 kWh; system output (table 489 hp, 700 Nm)",
+     "ps": 496,
+     "kw": 365,
+     "gearbox": "8-speed ZF 8HP automatic",
+     "drive": "AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 1995,
+     "name": "520d / 520d xDrive: 2.0 L B47 I4 turbo diesel, 48 V mild hybrid, 400 Nm (table 194 hp); Europe except UK",
+     "ps": 197,
+     "kw": 145,
+     "gearbox": "8-speed ZF 8HP automatic",
+     "drive": "RWD or AWD",
+     "market": "EU"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 2995,
+     "name": "540d xDrive: 3.0 L B57 I6 turbo diesel, 48 V mild hybrid, 670 Nm (table 300 hp)",
+     "ps": 305,
+     "kw": 224,
+     "gearbox": "8-speed ZF 8HP automatic",
+     "drive": "AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "i5 eDrive40: rear EESM, 430 Nm; 84.3 kWh (81.2 usable); 497-582 km WLTP; motor output",
+     "ps": 340,
+     "kw": 250,
+     "gearbox": "single speed",
+     "drive": "RWD",
+     "market": "global"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "i5 xDrive40 (from March 2024): two EESM, 590 Nm; 84.3 kWh; system output",
+     "ps": 394,
+     "kw": 290,
+     "gearbox": "single speed",
+     "drive": "AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "i5 M60 xDrive: two EESM, 820 Nm; 84.3 kWh; system output",
+     "ps": 601,
+     "kw": 442,
+     "gearbox": "single speed",
+     "drive": "AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "i5 eDrive35L LWB (India, Chennai, September 2026): 81.6 kWh; 669 km MIDC; 268 hp",
+     "ps": 268,
+     "kw": null,
+     "gearbox": "single speed",
+     "drive": null,
+     "market": "global"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/BMW_5_Series_(G60)",
+    "https://zh.wikipedia.org/wiki/BMW_5系列"
+   ],
+   "notes": "The long-wheelbase G68 is made exclusively for China (unveiled 8 August 2023, built by BMW Brilliance in Dadong, Shenyang), but neither en nor zh names its versions or engines (no 525Li / 530Li in the articles), so no row is marked CN. Mild hybrid petrol rows use fuel \"hybrid\", mild hybrid diesel rows stay \"diesel\" (48 V MHEV noted in the name). kW from the infobox list, the table gives hp only; ps from kW. M5 (G90) not included. 2024 US line-up: 530i, 530i xDrive, 540i xDrive, 550e xDrive, i5 eDrive40, i5 M60.",
+   "miit_names": []
+  },
+  {
+   "brand": "BMW",
+   "model": "X1",
+   "native_name": null,
+   "generation": "U11 (2022)",
+   "years": "2022–",
+   "facelifts": [],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [
+    "sDrive18Li",
+    "sDrive20Li",
+    "xDrive20Li",
+    "iX1 xDrive30L",
+    "iX1 eDrive25L"
+   ],
+   "engines": [
+    {
+     "fuel": null,
+     "cc": null,
+     "name": "sDrive18Li (U12 LWB, China): engine and output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": null,
+     "cc": null,
+     "name": "sDrive20Li (U12 LWB, China): engine and output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": null,
+     "cc": null,
+     "name": "xDrive20Li (U12 LWB, China): engine and output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "iX1 xDrive30L (U12 LWB, China): dual motor; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "single speed",
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "iX1 eDrive25L (U12 LWB, China, from March 2024): front motor; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "single speed",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "iX1 eDrive20L (built in China, sold in Thailand from 3 July 2025): output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "single speed",
+     "drive": "FWD",
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1499,
+     "name": "sDrive16i (some Asian and African countries): 1.5 L B38 I3 turbo, 230 Nm (text 122 hp)",
+     "ps": 124,
+     "kw": 91,
+     "gearbox": "7-speed Steptronic dual-clutch",
+     "drive": "FWD",
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1499,
+     "name": "sDrive18i: 1.5 L B38 I3 turbo, 230 Nm (text 136 hp)",
+     "ps": 136,
+     "kw": 100,
+     "gearbox": "7-speed Steptronic dual-clutch",
+     "drive": "FWD",
+     "market": "global"
+    },
+    {
+     "fuel": "hybrid",
+     "cc": 1499,
+     "name": "sDrive20i: 1.5 L B38 I3 turbo, 48 V mild hybrid (14 kW), 240 Nm (text 170 hp)",
+     "ps": 170,
+     "kw": 125,
+     "gearbox": "7-speed Steptronic dual-clutch",
+     "drive": "FWD",
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1999,
+     "name": "sDrive20i (Brazil): 2.0 L B48 I4 turbo, 300 Nm",
+     "ps": 205,
+     "kw": 151,
+     "gearbox": "7-speed Steptronic dual-clutch",
+     "drive": "FWD",
+     "market": "global"
+    },
+    {
+     "fuel": "hybrid",
+     "cc": 1998,
+     "name": "xDrive23i: 2.0 L B48 I4 turbo, 48 V mild hybrid (14 kW), 320 Nm (text 218 hp)",
+     "ps": 218,
+     "kw": 160,
+     "gearbox": "7-speed Steptronic dual-clutch",
+     "drive": "AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1998,
+     "name": "xDrive28i (North America): 2.0 L B48 I4 turbo, 400 Nm",
+     "ps": 245,
+     "kw": 180,
+     "gearbox": "7-speed Steptronic dual-clutch",
+     "drive": "AWD",
+     "market": "US"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1998,
+     "name": "M35i (2024-): 2.0 L B48 I4 turbo, 400 Nm (233 kW in some countries such as the US)",
+     "ps": 301,
+     "kw": 221,
+     "gearbox": "7-speed Steptronic dual-clutch",
+     "drive": "AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 1995,
+     "name": "sDrive18d: 2.0 L B47 I4 turbo, 360 Nm (text 150 hp)",
+     "ps": 150,
+     "kw": 110,
+     "gearbox": "7-speed Steptronic dual-clutch",
+     "drive": "FWD",
+     "market": "global"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 1995,
+     "name": "xDrive20d: 2.0 L B47 I4 turbo, 48 V mild hybrid (14 kW), 360 Nm (text 163 hp)",
+     "ps": 163,
+     "kw": 120,
+     "gearbox": "7-speed Steptronic dual-clutch",
+     "drive": "AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 1995,
+     "name": "xDrive23d: 2.0 L B47 I4 turbo, 48 V mild hybrid, 400 Nm (text 211 hp)",
+     "ps": 211,
+     "kw": 155,
+     "gearbox": "7-speed Steptronic dual-clutch",
+     "drive": "AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1499,
+     "name": "xDrive25e: 1.5 L B38A15M0 I3 turbo (100 kW) + PMSM (80 kW); 16.3 kWh; 71-83 km WLTP; system output (text 245 hp; infobox 183 kW)",
+     "ps": 245,
+     "kw": 180,
+     "gearbox": "7-speed Steptronic dual-clutch",
+     "drive": "AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1499,
+     "name": "xDrive30e: 1.5 L B38A15M0 I3 turbo (110 kW) + PMSM (130 kW); 16.3 kWh; 70-82 km WLTP; system output (text 326 hp)",
+     "ps": 326,
+     "kw": 240,
+     "gearbox": "7-speed Steptronic dual-clutch",
+     "drive": "AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "iX1 eDrive20 (from September 2023): single front motor, 247 Nm; 64.7 kWh; 430-475 km WLTP; output 201 hp",
+     "ps": 201,
+     "kw": null,
+     "gearbox": "single speed",
+     "drive": "FWD",
+     "market": "global"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "iX1 xDrive30 (from November 2022): front M170SF + rear M170SR motors (188 hp each), 494 Nm; 64.7 kWh; 417-440 km WLTP; system output (infobox 233 kW, table 309 hp)",
+     "ps": 317,
+     "kw": 233,
+     "gearbox": "single speed",
+     "drive": "AWD",
+     "market": "global"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/BMW_X1_(U11)",
+    "https://zh.wikipedia.org/wiki/BMW_X1"
+   ],
+   "notes": "China gets only the long-wheelbase U12 (built by BMW Brilliance in Tiexi, Shenyang; wheelbase 2802 mm, length 4616 mm): sDrive18Li, sDrive20Li, xDrive20Li, iX1 xDrive30L and iX1 eDrive25L. The article gives no engine or output for these China names, so those rows have fuel null for the Li petrol-named versions (fuel not stated; BMW naming suggests petrol, not confirmed) and null outputs; drive from the article rule sDrive = FWD, xDrive = AWD. Doubt: the table has an unlabelled second sDrive18i line at 115 kW. Gearbox: table says 7-speed Steptronic automatic, infobox 7-speed wet dual-clutch Getrag 7DCT300. Mild hybrid petrol rows use fuel \"hybrid\". No zh article for U11 (zh BMW X1 is about older generations).",
+   "miit_names": []
+  },
+  {
+   "brand": "BMW",
+   "model": "X3",
+   "native_name": null,
+   "generation": "G45 (2024)",
+   "years": "2024–",
+   "facelifts": [],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [
+    "xDrive25L",
+    "xDrive30L",
+    "Luxury Line",
+    "M Sport"
+   ],
+   "engines": [
+    {
+     "fuel": null,
+     "cc": null,
+     "name": "xDrive25L (G48 LWB, China): engine and output not stated (named in photo captions)",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": null,
+     "cc": null,
+     "name": "xDrive30L (G48 LWB, China): engine and output not stated (named in photo captions and C-NCAP test 2025 xDrive30L)",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "hybrid",
+     "cc": 1998,
+     "name": "20 xDrive: 2.0 L B48 I4 turbo 187 hp + 48 V booster 18 hp, 310 Nm; system 205 hp, 330 Nm",
+     "ps": 205,
+     "kw": null,
+     "gearbox": "8-speed ZF 8HP automatic",
+     "drive": "AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "hybrid",
+     "cc": 1998,
+     "name": "30 xDrive: 2.0 L B48 I4 turbo 251 hp + 48 V booster, 400 Nm; system 251 hp",
+     "ps": 251,
+     "kw": null,
+     "gearbox": "8-speed ZF 8HP automatic",
+     "drive": "AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "hybrid",
+     "cc": 2998,
+     "name": "M50 xDrive (not in Europe): 3.0 L B58 I6 turbo 376 hp + 48 V booster 18 hp, 540 Nm; system 393 hp, 580 Nm",
+     "ps": 393,
+     "kw": null,
+     "gearbox": "8-speed ZF 8HP automatic",
+     "drive": "AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1998,
+     "name": "30e xDrive: 2.0 L B48 I4 turbo 187 hp + synchronous motor 181 hp; 19.7 kWh usable; up to 90 km WLTP; system 295 hp, 450 Nm",
+     "ps": 295,
+     "kw": null,
+     "gearbox": "8-speed Steptronic automatic",
+     "drive": "AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 1995,
+     "name": "20d xDrive: 2.0 L B47 I4 turbo, 48 V mild hybrid (11 hp), 400 Nm; system 194 hp",
+     "ps": 194,
+     "kw": null,
+     "gearbox": "8-speed ZF 8HP automatic",
+     "drive": "AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 2993,
+     "name": "40d xDrive: 3.0 L B57D30b I6 turbo 282 hp + 48 V booster 18 hp, 650 Nm; system 299 hp, 670 Nm",
+     "ps": 299,
+     "kw": null,
+     "gearbox": "8-speed ZF 8HP automatic",
+     "drive": "AWD",
+     "market": "global"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/BMW_X3_(G45)",
+    "https://zh.wikipedia.org/wiki/BMW_X3"
+   ],
+   "notes": "China: long-wheelbase G48 exclusive to China, unveiled 7 August 2024, sales from February 2025, built only at Plant Lydia, Shenyang (BMW Brilliance); wheelbase 2975 mm (+110 mm), length 4865 mm. The article names xDrive25L and xDrive30L only in captions and the C-NCAP entry and gives no engine or output for them: those CN rows have fuel and output null (BMW naming suggests petrol, not confirmed); drive AWD from xDrive. Global outputs are in hp only (table), kw null; ps holds the combined system figure, engine figure in the name. Infobox lists sDrive RWD layout but no sDrive version in the table. Mild hybrid petrol rows use fuel \"hybrid\".",
+   "miit_names": []
+  },
+  {
+   "brand": "BMW",
+   "model": "X5",
+   "native_name": null,
+   "generation": "G05 (2018)",
+   "years": "2018–2026",
+   "facelifts": [
+    "LCI facelift (production from March 2023, 2024 MY)"
+   ],
+   "bodies": [
+    "SUV",
+    "long-wheelbase SUV (G18, China)"
+   ],
+   "trims": [
+    "xDrive30Li",
+    "xDrive40Li",
+    "xLine",
+    "M Sport"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 2000,
+     "name": "xDrive30Li (G18 LWB, China): 2.0 L B48 I4 turbo, 400 Nm (table lists it from 2019)",
+     "ps": 265,
+     "kw": 195,
+     "gearbox": "8-speed ZF 8HP automatic",
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": null,
+     "cc": null,
+     "name": "xDrive40Li (G18 LWB, China): engine and output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "8-speed ZF 8HP automatic",
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 3000,
+     "name": "sDrive40i / xDrive40i (2018-2023): 3.0 L B58 I6 turbo, 450 Nm",
+     "ps": 340,
+     "kw": 250,
+     "gearbox": "8-speed ZF 8HP automatic",
+     "drive": "RWD or AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 3000,
+     "name": "xDrive40i (2023-, facelift): 3.0 L B58 I6 turbo, 520 Nm (one table line also gives 245 kW for 2021-2023)",
+     "ps": 381,
+     "kw": 280,
+     "gearbox": "8-speed ZF 8HP automatic",
+     "drive": "AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 3000,
+     "name": "xDrive45e (2019-2023): 3.0 L B58 I6 turbo + electric motor (113 hp), 600 Nm; 24 kWh (Europe 21.6 kWh usable); system output",
+     "ps": 394,
+     "kw": 290,
+     "gearbox": "8-speed ZF 8HP automatic",
+     "drive": "AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 3000,
+     "name": "xDrive50e (2023-): 3.0 L B58 I6 turbo + electric motor, 700 Nm; system output (2024 US text 483 hp)",
+     "ps": 490,
+     "kw": 360,
+     "gearbox": "8-speed ZF 8HP automatic",
+     "drive": "AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 4400,
+     "name": "xDrive50i (2018-2020): 4.4 L N63 V8 twin-turbo, 650 Nm",
+     "ps": 462,
+     "kw": 340,
+     "gearbox": "8-speed ZF 8HP automatic",
+     "drive": "AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 4400,
+     "name": "M50i (2020-2023): 4.4 L N63 V8 twin-turbo, 750 Nm",
+     "ps": 530,
+     "kw": 390,
+     "gearbox": "8-speed ZF 8HP automatic",
+     "drive": "AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "hybrid",
+     "cc": 4400,
+     "name": "M60i (2023-): 4.4 L S68 V8 twin-turbo, 48 V mild hybrid, 750 Nm",
+     "ps": 530,
+     "kw": 390,
+     "gearbox": "8-speed ZF 8HP automatic",
+     "drive": "AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 4400,
+     "name": "X5 M (F95, 2020-2023): 4.4 L S63 V8 twin-turbo, 750 Nm",
+     "ps": 600,
+     "kw": 441,
+     "gearbox": "8-speed ZF 8HP automatic",
+     "drive": "AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 4400,
+     "name": "X5 M Competition (F95, 2020-2023 S63; 2024- S68 mild hybrid): 4.4 L V8 twin-turbo, 750 Nm",
+     "ps": 626,
+     "kw": 460,
+     "gearbox": "8-speed ZF 8HP automatic",
+     "drive": "AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 2000,
+     "name": "xDrive25d (2018-2023): 2.0 L B47 I4 turbo, 450 Nm",
+     "ps": 231,
+     "kw": 170,
+     "gearbox": "8-speed ZF 8HP automatic",
+     "drive": "AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 3000,
+     "name": "xDrive30d (2018-2026): 3.0 L B57 I6 turbo, 620 Nm",
+     "ps": 265,
+     "kw": 195,
+     "gearbox": "8-speed ZF 8HP automatic",
+     "drive": "AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 3000,
+     "name": "xDrive40d (2018-2026): 3.0 L B57 I6 turbo, 700 Nm",
+     "ps": 340,
+     "kw": 250,
+     "gearbox": "8-speed ZF 8HP automatic",
+     "drive": "AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 3000,
+     "name": "M50d (2018-2020): 3.0 L B57 I6 quad-turbo, 760 Nm",
+     "ps": 400,
+     "kw": 294,
+     "gearbox": "8-speed ZF 8HP automatic",
+     "drive": "AWD",
+     "market": "global"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/BMW_X5_(G05)",
+    "https://zh.wikipedia.org/wiki/BMW_X5_(G05)"
+   ],
+   "notes": "China: long-wheelbase G18 (wheelbase +130 mm, 3105 mm; length 5060 mm), marketed as xDrive30Li and xDrive40Li, built by BMW Brilliance in Dadong, Shenyang since April 2022. The table gives xDrive30Li 195 kW from a 2.0 L B48 (doubt: high for a B48, and the year 2019 predates G18 production in 2022); xDrive40Li engine not stated, fuel null. Drive AWD from xDrive. iX5 hydrogen fuel-cell demonstration fleet (295 kW, under 100 cars) not included, fuel type outside the list. Gearbox 8-speed ZF 8HP automatic for all (infobox).",
+   "miit_names": []
+  },
+  {
+   "brand": "BMW",
+   "model": "i3",
+   "native_name": null,
+   "generation": "NA0 (2026)",
+   "years": "2026–",
+   "facelifts": [],
+   "bodies": [
+    "sedan",
+    "long-wheelbase sedan (NA8, China)"
+   ],
+   "trims": [
+    "40L",
+    "50L",
+    "40 xDrive",
+    "50 xDrive",
+    "M60 xDrive",
+    "First Edition"
+   ],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "i3 40L (NA8 LWB, China, production planned from January 2027): rear EESM; 87 kWh NMC CATL; output 335 hp",
+     "ps": 335,
+     "kw": null,
+     "gearbox": "single speed",
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "i3 50L (NA8 LWB, China): rear EESM; 113.4 kWh 800 V NMC Gen6 cylindrical cells; over 1000 km CLTC claimed (up to 1213 km CLTC infobox); output 463 hp",
+     "ps": 463,
+     "kw": null,
+     "gearbox": "single speed",
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "i3 40 xDrive: front AC induction + rear EESM; 87 kWh NMC CATL; system output 374 hp",
+     "ps": 374,
+     "kw": null,
+     "gearbox": "single speed",
+     "drive": "AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "i3 50 xDrive: front induction HF1001N0 + rear EESM HD1002N0, 476 lb-ft; 108.7 kWh NMC (108 kWh usable) EVE Energy, 800 V, DC 400 kW; up to 912 km WLTP / 440 mi EPA; system output 463 hp",
+     "ps": 463,
+     "kw": null,
+     "gearbox": "single speed",
+     "drive": "AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "i3 M60 xDrive M Performance (2027): dual motor; system output 603 hp",
+     "ps": 603,
+     "kw": null,
+     "gearbox": "single speed",
+     "drive": "AWD",
+     "market": "global"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/BMW_i3_(NA0)"
+   ],
+   "notes": "Neue Klasse electric 3 Series (codes NA0, NA8 LWB, ZA0 M3); revealed 18 March 2026, production in Munich from August 2026, Mexico for North America from 2027; US sales 2027 (first i3 50 xDrive). China gets only the long-wheelbase NA8 (wheelbase 3006 mm, +108 mm, pocket door handles), built by BMW Brilliance in Dadong; first details 22 April 2026, on sale late 2026; the 40L / 50L rows are the China versions (layout field ties them to RWD), marked CN. Outputs only in hp, kw null. The M3 (ZA0, quad motor, 100 kWh) has no output stated and is not included. Predecessor in China: i3 (G28 BEV), see the 3 Series G20 row. No zh article for NA0 (zh 宝马i3 covers the I01 hatchback).",
+   "miit_names": []
+  },
+  {
+   "brand": "BMW",
+   "model": "iX3",
+   "native_name": null,
+   "generation": "NA5 / NA6 (2025)",
+   "years": "2025–",
+   "facelifts": [],
+   "bodies": [
+    "SUV",
+    "long-wheelbase SUV (NA6, iX3 L, China)"
+   ],
+   "trims": [
+    "30L",
+    "40L xDrive",
+    "50L xDrive",
+    "40",
+    "50 xDrive",
+    "M60 xDrive",
+    "M Sport"
+   ],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "iX3 30L (NA6 LWB, China): rear BMW HD1001N0 EESM, 500 Nm; 77 kWh LFP CATL; 630 km CLTC; motor output",
+     "ps": 265,
+     "kw": 195,
+     "gearbox": "single speed",
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "iX3 40L xDrive (NA6 LWB, China; also exported to Thailand): front ZF HF1002N0 induction + rear HD1001N0 EESM, 565 Nm; 86.9 kWh NMC CATL; 702 km CLTC; DC 300 kW; system output",
+     "ps": 374,
+     "kw": 275,
+     "gearbox": "single speed",
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "iX3 50L xDrive (NA6 LWB, China): front induction + rear EESM, 645 Nm; 113.4 kWh NMC Eve Energy; 919 km CLTC; DC 400 kW; system output",
+     "ps": 469,
+     "kw": 345,
+     "gearbox": "single speed",
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "iX3 50 xDrive (NA5, from October 2025, Debrecen): front AC induction + rear EESM, 645 Nm (en 473 lb-ft); 108.7 kWh usable NMC, 4695 cylindrical cells, 800 V; 679-805 km WLTP (zh), up to 434 mi EPA; DC 400 kW; system output (en 463 hp; zh 345 kW)",
+     "ps": 469,
+     "kw": 345,
+     "gearbox": "single speed",
+     "drive": "AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "iX3 40 (NA5, from March 2026): single rear motor, 500 Nm; 82.6 kWh usable; up to 637 km WLTP; DC 300 kW; motor output (zh 235 kW)",
+     "ps": 320,
+     "kw": 235,
+     "gearbox": "single speed",
+     "drive": "RWD",
+     "market": "global"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "iX3 M60 xDrive: dual motor; output not stated by version (infobox range 261-603 hp)",
+     "ps": null,
+     "kw": null,
+     "gearbox": "single speed",
+     "drive": "AWD",
+     "market": "global"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/BMW_iX3",
+    "https://zh.wikipedia.org/wiki/BMW_iX3"
+   ],
+   "notes": "Second-generation iX3 on the Neue Klasse platform (NA5), succeeding the X3-based G08; revealed at IAA Munich 2025, production in Debrecen from end of October 2025, Shenyang (Dadong, BMW Brilliance, LWB) and San Luis Potosi from 2027. China receives only the long-wheelbase iX3 L (NA6), revealed 22 April 2026: wheelbase 3005 mm (+107 mm), pocket door handles, Alibaba and DeepSeek AI, Momenta R7 ADAS; 30L, 40L xDrive and 50L xDrive, the first two differ from international versions; marked CN. Thailand sells the NA5 50 xDrive (from Hungary) and the NA6 40L xDrive imported from China. Gearbox single-speed (zh). Doubt: en infobox lists 82.7 kWh NMC, zh says 82.6 kWh usable for the iX3 40.",
+   "miit_names": []
+  },
+  {
+   "brand": "Exeed",
+   "model": "Sterra ES",
+   "native_name": "星纪元ES",
+   "generation": "first generation (2023)",
+   "years": "2023–",
+   "facelifts": [
+    "2025 model year powertrain update (August 2024)"
+   ],
+   "bodies": [
+    "sedan",
+    "station wagon (ES7 GT)"
+   ],
+   "trims": [
+    "Pro",
+    "Plus",
+    "Max",
+    "Max+",
+    "Ultra",
+    "Pro 4WD",
+    "Ultra 4WD"
+   ],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Pro (2024): rear 1XM PMSM, 356 Nm; 60.7 kWh LFP BYD Blade (FinDreams); 550 km CLTC; motor output",
+     "ps": 252,
+     "kw": 185,
+     "gearbox": "single speed",
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Plus (2024): rear PMSM, 356 Nm; 66.4 kWh LFP FinDreams, 400 V; 605 km CLTC; motor output",
+     "ps": 252,
+     "kw": 185,
+     "gearbox": "single speed",
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Max (2024): rear PMSM, 425 Nm; 79.9 kWh NMC-LFP CATL; 720 km CLTC; motor output",
+     "ps": 313,
+     "kw": 230,
+     "gearbox": "single speed",
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Max+ (2024): rear PMSM, 425 Nm; 97.7 kWh NMC CATL; 905 km CLTC; motor output",
+     "ps": 313,
+     "kw": 230,
+     "gearbox": "single speed",
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Ultra 4WD (2024, from December 2023): front 123 kW + rear 230 kW 1YM PMSM, 663 Nm; 79.9 kWh NMC-LFP CATL; 650 km CLTC; system output",
+     "ps": 480,
+     "kw": 353,
+     "gearbox": "single speed",
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Pro (2025-): rear PMSM, 425 Nm; 77 kWh LFP Shenxing CATL, 800 V; 680 km CLTC; motor output",
+     "ps": 313,
+     "kw": 230,
+     "gearbox": "single speed",
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Pro 4WD (2025-): dual motor, 663 Nm; 77 kWh LFP Shenxing CATL; 605 km CLTC; system output",
+     "ps": 480,
+     "kw": 353,
+     "gearbox": "single speed",
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Ultra (2025-): dual motor, 663 Nm; 100 kWh NMC Qilin CATL; 710 km CLTC; system output",
+     "ps": 480,
+     "kw": 353,
+     "gearbox": "single speed",
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "EREV Plus / Pro / Max (2025-): SQRH4J15 1.5 L I4 turbo Miller cycle generator (115 kW, 220 Nm, does not drive the wheels) + rear motor 324 Nm; 34.7 kWh LFP Gotion; 205 km electric CLTC, 1645 km total; motor output",
+     "ps": 265,
+     "kw": 195,
+     "gearbox": "single speed",
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "EREV Ultra 4WD (2025-): SQRH4J15 1.5 L I4 turbo Miller cycle generator (115 kW) + dual motor, 634 Nm; 41.16 kWh LFP Gotion; 205 km electric CLTC, 1570 km total; system output",
+     "ps": 469,
+     "kw": 345,
+     "gearbox": "single speed",
+     "drive": "AWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Exeed_Sterra_ES",
+    "https://zh.wikipedia.org/wiki/星途"
+   ],
+   "notes": "Chery premium brand Exeed, built in Wuhu; sold outside China as Exlantix ES (Euro NCAP 2025), aka Exeed ES (2026) and ES7 (2025). The powertrain table uses China trims and CLTC ranges (C-NCAP tested), so rows are marked CN; the article gives no separate export outputs. Doubts: EREV battery is 34.7 kWh in the text and table but 32.7 kWh in the infobox; the EREV engine is 115 kW here but 105 kW in the Sterra ET article (same SQRH4J15 engine). The 2025 Ultra AWD sits in a merged cell with Pro 4WD (353 kW, 663 Nm). zh: no own article, only listed in zh 星途 (2024-, full-size sedan).",
+   "miit_names": [
+    "星纪元ES",
+    "星途星纪元ES"
+   ]
+  },
+  {
+   "brand": "Exeed",
+   "model": "Sterra ET",
+   "native_name": "星纪元ET",
+   "generation": "first generation (2024)",
+   "years": "January 2024–",
+   "facelifts": [
+    "Exeed EX7 restyled front (China, 2026-)"
+   ],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [
+    "Pro",
+    "Pro AWD",
+    "Max",
+    "Ultra",
+    "ET5",
+    "ET5 AWD",
+    "EX7",
+    "EX7 AWD"
+   ],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "ET Pro / 2025 ET Pro: rear PMSM, 425 Nm; 77 kWh LFP Shenxing CATL, 800 V; 625 km CLTC; motor output",
+     "ps": 313,
+     "kw": 230,
+     "gearbox": "single-speed gear reduction",
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EX7 (77 kWh, 2026-): rear PMSM, 425 Nm; 77 kWh LFP CATL; 600 km CLTC; motor output",
+     "ps": 313,
+     "kw": 230,
+     "gearbox": "single-speed gear reduction",
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Pro AWD: front induction 123 kW + rear 230 kW, 663 Nm; 77 kWh LFP CATL; 540 km CLTC, 411 km WLTP; system output",
+     "ps": 480,
+     "kw": 353,
+     "gearbox": "single-speed gear reduction",
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Max / EX7: rear PMSM, 425 Nm; 100.26 kWh NMC Qilin CATL; 760 km CLTC (EX7 726 km); motor output",
+     "ps": 313,
+     "kw": 230,
+     "gearbox": "single-speed gear reduction",
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Ultra: front 183 kW + rear 230 kW, 691 Nm; 100.26 kWh NMC CATL; 655 km CLTC, 530 km WLTP, 443 km NRCan; system output",
+     "ps": 562,
+     "kw": 413,
+     "gearbox": "single-speed gear reduction",
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EX7 AWD (100.26 kWh): front 123 kW + rear 230 kW, 663 Nm; 682 km CLTC; system output",
+     "ps": 480,
+     "kw": 353,
+     "gearbox": "single-speed gear reduction",
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "ET5 EREV: SQRH4J15 1.5 L I4 turbo Miller cycle generator (105 kW, 220 Nm) + rear motor 324 Nm; 32 kWh LFP CATL, 400 V; 200 km electric / 1518 km total CLTC; motor output",
+     "ps": 265,
+     "kw": 195,
+     "gearbox": "single-speed gear reduction",
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "2025 ET5 EREV: SQRH4J15 1.5 L I4 turbo Miller cycle generator + rear motor 324 Nm; 34.37 kWh or 41.16 kWh LFP Gotion; 230 / 265 km electric CLTC; motor output",
+     "ps": 265,
+     "kw": 195,
+     "gearbox": "single-speed gear reduction",
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "EX7 EREV: SQRH4J15 1.5 L I4 turbo Miller cycle generator + rear motor 332 Nm; 41.16 kWh LFP Gotion; 245 km electric / 1520 km total CLTC; motor output",
+     "ps": 309,
+     "kw": 227,
+     "gearbox": "single-speed gear reduction",
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "ET5 AWD EREV (Snow Leopard 4WD, from December 2024): SQRH4J15 1.5 L I4 turbo Miller cycle generator + front 150 kW + rear 195 kW, 634 Nm; 41.16 kWh LFP Gotion; 240 km electric / 1500 km total CLTC; system output",
+     "ps": 469,
+     "kw": 345,
+     "gearbox": "single-speed gear reduction",
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "EX7 AWD EREV: SQRH4J15 1.5 L I4 turbo Miller cycle generator + front 150 kW + rear 227 kW, 642 Nm; 41.16 kWh LFP Gotion; 225 km electric / 1300 km total CLTC; system output",
+     "ps": 513,
+     "kw": 377,
+     "gearbox": "single-speed gear reduction",
+     "drive": "AWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Exeed_Sterra_ET",
+    "https://zh.wikipedia.org/wiki/星途"
+   ],
+   "notes": "Built in Wuhu; China sales from 9 May 2024 (pure EV and EREV); sold as Exlantix ET abroad (export from January 2025, mostly EREV; Norway EV only; Russia), Jaecoo ET in Canada; Exeed EX7 is the China name from 2026. Rows marked CN because the table is built on China trims and CLTC figures; some trims also carry WLTP / NRCan figures, so the same versions are sold abroad too (no separate export outputs). Doubts: the table labels the EREV rows \"ET5\", although the Exeed ET5 is the TX-based model; the EREV engine is given as 105 kW here and 115 kW in the Sterra ES article. Merged table cells: Pro, 2025 Pro and EX7 share 230 kW / 425 Nm.",
+   "miit_names": [
+    "星纪元ET",
+    "星途星纪元ET"
+   ]
+  },
+  {
+   "brand": "Exeed",
+   "model": "TX",
+   "native_name": "星途凌云",
+   "generation": "first generation (2019)",
+   "years": "2019–",
+   "facelifts": [
+    "2021 TXL facelift",
+    "Exeed ET5 restyled version (unveiled 29 August 2025)",
+    "2026 Lingyun update (renamed back from ET5)"
+   ],
+   "bodies": [
+    "SUV (TX, 5 seats)",
+    "SUV (TXL, 7 seats, 3 rows)"
+   ],
+   "trims": [
+    "TX",
+    "TXL",
+    "Platinum",
+    "Lingyun",
+    "ET5"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1600,
+     "name": "1.6 L Acteco F4J16 I4 turbo direct injection, 290 Nm (China VI); TX Platinum AWD",
+     "ps": 197,
+     "kw": 145,
+     "gearbox": "7-speed dual-clutch",
+     "drive": "FWD or AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2000,
+     "name": "2.0 L Acteco F4J20C I4 turbo, 40.8 kgm (text 257 hp; later added; also the 2026 Lingyun update)",
+     "ps": 261,
+     "kw": 192,
+     "gearbox": "7-speed dual-clutch",
+     "drive": "FWD or AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "Exeed ET5 EREV (2025-): 1.5 L I4 turbo generator only + rear PMSM; output and battery not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Exeed_TX",
+    "https://zh.wikipedia.org/wiki/星途"
+   ],
+   "notes": "Exeed TX / TXL, in China Exeed Lingyun (星途凌云, name added August 2021). Built in Wuhu, China, and by MVM in Bam, Iran (Xtrim TX/TXL); also sold in Russia (Cheryexeed TX 2020-2021, Esteo MX) and exported as Exeed MX; the cancelled US Vantas TX never went on sale. Engine rows marked CN: the article describes them at the China launch (Shanghai 2019, China VI) and the 2026 Lingyun update, export outputs are not given separately (doubt: the same engines may be sold abroad). Drive: FWD, AWD only on the TX Platinum (1.6); for the 2.0 the drive is not stated. The ET5 EREV rear-motor output is not given in this article; the Sterra ET article has EREV rows labelled ET5 (195 kW), which may be a mix-up, so not copied here. zh: no own article, listed in zh 星途 (TX 2019-, TXL / Lingyun).",
+   "miit_names": [
+    "星途凌云",
+    "星途TX",
+    "星途TXL"
+   ]
+  },
+  {
+   "brand": "Exeed",
+   "model": "VX",
+   "native_name": "星途揽月",
+   "generation": "first generation (2021)",
+   "years": "March 2021–",
+   "facelifts": [
+    "2023 model year update"
+   ],
+   "bodies": [
+    "SUV (7 seats)"
+   ],
+   "trims": [
+    "290T",
+    "390T",
+    "400T",
+    "C-DM"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1600,
+     "name": "290T: 1.6 L Acteco F4J16 I4 turbo, 290 Nm (dropped with the 2023 model year)",
+     "ps": 197,
+     "kw": 145,
+     "gearbox": "7-speed dual-clutch",
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2000,
+     "name": "390T: 2.0 L Acteco F4J20 I4 turbo, 390 Nm",
+     "ps": 254,
+     "kw": 187,
+     "gearbox": "7-speed dual-clutch",
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2000,
+     "name": "400T: 2.0 L F4J20 I4 turbo higher output, 400 Nm, 65 L tank (7-speed DCT, Aisin 8-speed automatic from the 2023 model year)",
+     "ps": 261,
+     "kw": 192,
+     "gearbox": "7-speed dual-clutch / 8-speed Aisin automatic (2023-)",
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1500,
+     "name": "VX C-DM (2025-): SQRH4J15 1.5 L I4 turbo (115 kW, 220 Nm) + 3-speed DHT with two motors (165 kW) + rear motor 175 kW; 34.46 kWh LFP CATL; 143 km WLTP / 180 km CLTC electric; system output (920 Nm)",
+     "ps": 619,
+     "kw": 455,
+     "gearbox": "3-speed DHT",
+     "drive": "AWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Exeed_VX",
+    "https://zh.wikipedia.org/wiki/星途"
+   ],
+   "notes": "Exeed VX, in China Exeed Lanyue (星途揽月, name added January 2021); flagship SUV, built in Wuhu, also assembled in Egypt (EGA) and Iran (MVM, Xtrim VX/QX). Rows marked CN: the 290T / 390T / 400T names and the C-DM are described for China (China sales table), export outputs not given separately. Drive for petrol versions is not tied to a version (infobox lists FWD and AWD), left null. C-DM is AWD only; first units 7 February 2025.",
+   "miit_names": [
+    "星途揽月",
+    "星途VX"
+   ]
+  },
+  {
+   "brand": "Exeed",
+   "model": "Yaoguang",
+   "native_name": "星途瑶光",
+   "generation": "first generation (2022)",
+   "years": "2022–",
+   "facelifts": [],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [
+    "2.0T",
+    "C-DM"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 2000,
+     "name": "2.0 L Acteco F4J20C I4 turbo (TGDI), 400 Nm (text 261 hp)",
+     "ps": 265,
+     "kw": 195,
+     "gearbox": "7-speed wet dual-clutch",
+     "drive": "FWD or AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1500,
+     "name": "C-DM AWD: Acteco SQRH4J15 1.5 L I4 turbo (105 kW) + 3 motors (340 kW); 19.43 or 34.46 kWh LFP CATL M3P; 182 km CLTC electric; system output (infobox 449 kW)",
+     "ps": 605,
+     "kw": 445,
+     "gearbox": "3-speed DHT",
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2000,
+     "name": "Omoda C9 400T (South Africa from October 2024; Malaysia, built in Shah Alam): 2.0 L turbo; output not stated for these markets",
+     "ps": null,
+     "kw": null,
+     "gearbox": "Aisin 8-speed automatic (South Africa)",
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1500,
+     "name": "Omoda 9 SHS (Europe, UK from April 2025: PHEV only): 1.5 L turbo PHEV, AWD; output not stated for Europe",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "EU"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1500,
+     "name": "Omoda 9 / C9 SHS (Australia, New Zealand, South Africa, Malaysia): 1.5 L turbo PHEV, AWD; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "global"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Exeed_Yaoguang",
+    "https://zh.wikipedia.org/wiki/星途"
+   ],
+   "notes": "Production car launched February 2023 (production 2022-); built in Qingdao, Egypt (EGA), Malaysia (Shah Alam) and Iran (MVM, Xtrim MX); Exeed RX in Russia, Exeed EX6 in China from 2026, Omoda C9 / 9 in Africa, Asia and Europe. China rows (petrol 2.0T and C-DM) marked CN: described with China figures (WLTC, CLTC) and China sales; export versions get their own rows without outputs. Doubt: C-DM combined output is 445 kW in the text and 449 kW in the infobox; which battery goes with which C-DM version is not stated.",
+   "miit_names": [
+    "星途瑶光"
+   ]
+  },
+  {
+   "brand": "Hyptec",
+   "model": "A800",
+   "native_name": "广汽昊铂A800",
+   "generation": "first generation (2026)",
+   "years": "2026–",
+   "facelifts": [],
+   "bodies": [
+    "sedan (fastback)"
+   ],
+   "trims": [
+    "RWD",
+    "Tri-motor AWD"
+   ],
+   "engines": [
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "RWD: 4A15M3 1.5 L I4 turbo generator (154 hp net, 158 hp gross, 220 Nm, 14.4:1) + rear PMSM 305 Nm; 35.027 kWh LFP Magazine (Zenergy); 178 km WLTP / 220 km CLTC electric; motor output 268 hp",
+     "ps": 268,
+     "kw": null,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "Tri-motor AWD: same 1.5 L generator + front induction motor (188 hp) + two rear PMSM (402 hp together), 650 Nm; 35.027 kWh LFP; 163 km WLTP / 200 km CLTC electric; system output 590 hp",
+     "ps": 590,
+     "kw": null,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hyptec_A800"
+   ],
+   "notes": "GAC Aion Hyptec, co-developed with Huawei (Qiankun ADS), sister of the Toyota bZ7; built in Guangzhou, pre-sales December 2025, sales from 4 March 2026; available only as EREV. Only China is named (sales table China), so the rows are China market (CN) by the China-only rule. Outputs in hp only, kw null. Gearbox not stated. No zh article.",
+   "miit_names": [
+    "广汽昊铂A800"
+   ]
+  },
+  {
+   "brand": "Hyptec",
+   "model": "HL",
+   "native_name": "广汽昊铂HL",
+   "generation": "first generation (2025)",
+   "years": "April 2025–",
+   "facelifts": [],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [
+    "EV RWD",
+    "EV AWD",
+    "EREV"
+   ],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV RWD: rear permanent magnet motor, 800 V, 5C charging; battery 60.33, 95.9 or 108.35 kWh NMC (not tied to version); up to 750 km CLTC; motor output",
+     "ps": 340,
+     "kw": 250,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV AWD: dual permanent magnet motors; system output",
+     "ps": 381,
+     "kw": 280,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "EREV (deliveries from August 2025): 4A15J2 1.5 L I4 turbo generator + rear permanent magnet motor; electric range 350 km (text) or 282 km (infobox); over 1200 km total; motor output",
+     "ps": 340,
+     "kw": 250,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hyptec_HL"
+   ],
+   "notes": "Code AH8; first announced 2021 as a GAC-Huawei project, Huawei left; revealed at Auto Guangzhou November 2024, pre-sales March 2025, EV deliveries April 2025. Built in Guangzhou; only China is named (China sales), so CN by the China-only rule. Doubts: EREV electric range 350 km in the text vs 282 km in the infobox; which battery goes with which version is not stated; gearbox not stated. No zh article.",
+   "miit_names": [
+    "广汽昊铂HL"
+   ]
+  },
+  {
+   "brand": "Hyptec",
+   "model": "HT",
+   "native_name": "广汽昊铂HT",
+   "generation": "first generation (2023)",
+   "years": "2023–",
+   "facelifts": [
+    "refresh renamed Hyptec S600 (2026, separate row)"
+   ],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [
+    "Premium",
+    "Luxury",
+    "Ultra",
+    "Luxury Gull-Wing"
+   ],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "70 kWh LFP CALB (2023-2025): rear PMSM, 355 Nm; 550 km CLTC; motor output",
+     "ps": 245,
+     "kw": 180,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "72.7 kWh LFP CALB (2023-2025): rear PMSM, 355 Nm; 600 km CLTC; motor output",
+     "ps": 245,
+     "kw": 180,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "80 kWh NMC Yaoneng (2023-2025): rear PMSM, 430 Nm; 670 km CLTC; motor output",
+     "ps": 340,
+     "kw": 250,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "93 kWh NMC Yaoneng (2023-2025): rear PMSM, 430 Nm; 770 km CLTC; motor output",
+     "ps": 340,
+     "kw": 250,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "83.3 kWh LFP EVE Energy (2024-2026): rear PMSM, 430 Nm; 672 km CLTC; motor output",
+     "ps": 340,
+     "kw": 250,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "99.5 kWh NMC CALB (2024-2026): rear PMSM, 430 Nm; 825 km CLTC; motor output",
+     "ps": 340,
+     "kw": 250,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Export with 83.3 kWh LFP (Thailand from 19 September 2024, Indonesia from 8 November 2024, built locally by National Assemblers; Singapore 2025; Philippines October 2025): rear PMSM, 430 Nm; output from the table for this battery",
+     "ps": 340,
+     "kw": 250,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "global"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Export with 72.7 kWh LFP (Mexico from 1 October 2025): rear PMSM, 355 Nm; output from the table for this battery",
+     "ps": 245,
+     "kw": 180,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "global"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hyptec_HT"
+   ],
+   "notes": "Formerly Hyper HT (brand renamed Hyptec in August 2024); built in Guangzhou and Purwakarta (Indonesia). The battery table is not split by market; China rows carry CLTC ranges and are marked CN, export rows are taken from the market sections (battery named there, output read from the table row with that battery). Infobox output range 241-335 hp; the infobox also lists an asynchronous motor, but the table is RWD only. Gearbox not stated. No zh article.",
+   "miit_names": [
+    "广汽昊铂HT"
+   ]
+  },
+  {
+   "brand": "Hyptec",
+   "model": "S600",
+   "native_name": null,
+   "generation": "first generation (2026)",
+   "years": "2026–",
+   "facelifts": [],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [
+    "EREV",
+    "EREV Dual-motor",
+    "EV",
+    "EV Long Range",
+    "Ultra"
+   ],
+   "engines": [
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "EREV: 4A15M3 1.5 L I4 turbo generator (154 hp) + rear PMSM 396 Nm; 36.028 kWh LFP Magazine CALB; 180 km WLTP / 230 km CLTC electric, 1260 km total CLTC; motor output 309 hp",
+     "ps": 309,
+     "kw": null,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "EREV Dual-motor: same generator + front induction 174 hp + rear PMSM 309 hp, 634 Nm; 36.028 kWh LFP; 170 km WLTP / 215 km CLTC electric; system output 496 hp",
+     "ps": 496,
+     "kw": null,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV: rear PMSM, 430 Nm, 800 V; 83.326 kWh LFP Magazine EVE Energy; 660 km CLTC; motor output 335 hp",
+     "ps": 335,
+     "kw": null,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV Long Range: 99.456 kWh NMC; 800 km CLTC; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hyptec_HT"
+   ],
+   "notes": "Updated Hyptec HT, launched April 2026, described in the Hyptec HT article (section Hyptec S600); built in Guangzhou, only China named, so CN by the China-only rule. Outputs in hp only, kw null. The text says the dual-motor AWD Ultra variant has air suspension, but does not say whether it is EV or EREV; the table has only the EREV dual-motor. Gearbox not stated. No Chinese name for the S600 in the article text. No zh article.",
+   "miit_names": []
+  },
+  {
+   "brand": "Hyptec",
+   "model": "SSR",
+   "native_name": "广汽昊铂SSR",
+   "generation": "first generation (2023)",
+   "years": "2023–",
+   "facelifts": [],
+   "bodies": [
+    "sports car (2-door)"
+   ],
+   "trims": [
+    "SSR",
+    "Sprint Speed",
+    "Ultimate Track",
+    "Ultimate"
+   ],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "SSR: 1230 Nm; 74.69 kWh lithium-ion; 506 km CLTC; system output (table lists layout RWD)",
+     "ps": 1224,
+     "kw": 900,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "SSR Sprint Speed / Ultimate Track: mid-motor four-wheel drive, 1230 Nm; 74.69 kWh; 0-100 km/h 1.9 s; system output",
+     "ps": 1224,
+     "kw": 900,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hyptec_SSR"
+   ],
+   "notes": "Formerly Hyper SSR (2023-2024), from the GAC Enpulse concept (2020); built in Guangzhou, deliveries from October 2023; Thailand sells the Chinese-built left-hand-drive car (launched December 2023, first delivery 9 December 2024), so it is the same car abroad. Rows marked CN (China price RMB 1.3 million, Ultimate 1.7 million). Doubts: the table gives the standard SSR as RWD with the same 900 kW as the AWD versions; the number of motors is not stated. No zh article.",
+   "miit_names": [
+    "广汽昊铂SSR"
+   ]
+  },
+  {
+   "brand": "SWM",
+   "model": "G01",
+   "native_name": null,
+   "generation": "first generation (2018)",
+   "years": "2018–",
+   "facelifts": [
+    "G01 F / F-Edition (May 2019)",
+    "G01 FF",
+    "G01 Pro"
+   ],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [
+    "G01 F",
+    "G01 FF",
+    "G01 Pro"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1500,
+     "name": "G01: 1.5 L I4 turbo developed by Brilliance; top speed 180 km/h; output 156 hp",
+     "ps": 156,
+     "kw": null,
+     "gearbox": "6-speed manual or 6-speed automatic",
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1500,
+     "name": "G01 F (from May 2019): 1.5 L I4 turbo, 220 Nm",
+     "ps": 156,
+     "kw": 115,
+     "gearbox": "6-speed manual or 6-speed automatic",
+     "drive": null,
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/SWM_G01"
+   ],
+   "notes": "SWM Motors (Shineray Group, Brilliance partner), built in Chongqing; also Iran (Safe Khodro 2020-2021, KMC A5 since 2023), Russia (Avtotor, Kaliningrad), Italy (Cirelli 3), Spain, Germany (G01F from November 2022), Turkey, Ecuador. Rows marked CN: the engine is described with China prices (79,900 to 147,900 yuan; G01 F 95,900 to 125,900 yuan in the Chinese market); export outputs not given. Gearbox from the infobox, not tied to a version. No Chinese model name in the article.",
+   "miit_names": []
+  },
+  {
+   "brand": "SWM",
+   "model": "G05",
+   "native_name": null,
+   "generation": "first generation (2019)",
+   "years": "September 2019–",
+   "facelifts": [
+    "G05 Pro facelift (February 2021; text also says upgraded version launched 16 October 2020)"
+   ],
+   "bodies": [
+    "SUV (7 seats)"
+   ],
+   "trims": [
+    "G05 Pro"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1500,
+     "name": "1.5 L I4 turbo, 220 Nm (text 154 hp)",
+     "ps": 156,
+     "kw": 115,
+     "gearbox": "6-speed manual or 6-speed automatic",
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2000,
+     "name": "2.0 L I4 (naturally aspirated); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "6-speed manual only (text)",
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1500,
+     "name": "G05 Pro (2021): 1.5 L I4 turbo, 230 Nm, fuel consumption 10% lower; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/SWM_G05",
+    "https://en.wikipedia.org/wiki/SWM_Motors"
+   ],
+   "notes": "Built in Chongqing on the SWM G platform (updated X7 platform); China launch September 2019; Italy Cirelli 6; Turkey (2023). Rows marked CN: engines described with China prices in yuan. Doubts: the engine paragraph names the \"SWM X7\" by mistake (it sits in the G05 article and repeats the G05 launch); the infobox lists a 5-speed manual, the text a 6-speed manual; the G05 Pro date is February 2021 in this article and 16 October 2020 in the SWM Motors article. No Chinese model name in the article.",
+   "miit_names": []
+  },
+  {
+   "brand": "SWM",
+   "model": "Tiger",
+   "native_name": "大虎",
+   "generation": "first generation (2022)",
+   "years": "August 2022–",
+   "facelifts": [],
+   "bodies": [
+    "SUV (7 seats, 2+2+3)",
+    "SUV (5 seats, Tiger EDi)"
+   ],
+   "trims": [
+    "Tiger EDi"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1500,
+     "name": "DG15 1.5 L I4; MIIT fuel consumption 6.90 L/100 km (text 116 hp)",
+     "ps": 116,
+     "kw": 85,
+     "gearbox": "5-speed manual",
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "Tiger EDi (from 3 February 2023): 1.5 L I4 generator only (powertrain with FinDreams, BYD) + front motor 210 Nm; LFP battery (capacity not stated); 51 km electric, over 1000 km total; motor output",
+     "ps": 143,
+     "kw": 105,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/SWM_Tiger",
+    "https://en.wikipedia.org/wiki/SWM_Motors"
+   ],
+   "notes": "SWM Tiger (大虎, Big Tiger, also SWM Dahu), built in Chongqing, successor of SWM X2 / X3; sold in Italy from October 2024 as SWM G03F (Cirelli 1), the Tiger EDi there as XL30 EV (article wording); Turkey G03F (2023). Rows marked CN: the petrol engine is given with the MIIT figure and China prices (59,900 to 78,900 yuan), the EDi with its China launch; export outputs not given. The article says there are three engine options but describes only the DG15.",
+   "miit_names": [
+    "大虎"
+   ]
+  },
+  {
+   "brand": "SWM",
+   "model": "X3",
+   "native_name": null,
+   "generation": "first generation (2018)",
+   "years": "2018–2023",
+   "facelifts": [],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1500,
+     "name": "DG15 1.5 L I4 (developed by Brilliance); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "5-speed manual",
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "DG16 engine (developed by Brilliance); displacement and output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "5-speed manual",
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1500,
+     "name": "DG15T 1.5 L I4 turbo (developed by Brilliance); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "5-speed manual",
+     "drive": null,
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/SWM_X3",
+    "https://en.wikipedia.org/wiki/SWM_Motors"
+   ],
+   "notes": "Launched at Shanghai Auto Show 2017, production 2018-2023, built in Chongqing; platform of SWM X2 (rebadged Jinbei 750); succeeded by SWM Tiger. Only China named (prices 55,000 to 82,900 yuan), so CN by the China-only rule. No outputs in the article. The SWM Motors article calls it a compact SUV, this article mid-size. No Chinese model name in the article.",
+   "miit_names": []
+  },
+  {
+   "brand": "SWM",
+   "model": "X7",
+   "native_name": null,
+   "generation": "first generation (2016)",
+   "years": "2016–2021",
+   "facelifts": [],
+   "bodies": [
+    "SUV (7 seats)"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1500,
+     "name": "1.5 L I4 turbo, 230 Nm; output 156 hp",
+     "ps": 156,
+     "kw": null,
+     "gearbox": "5-speed manual or CVT (text); infobox 6-speed automatic",
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1800,
+     "name": "1.8 L I4, 258 Nm; output 137 hp",
+     "ps": 137,
+     "kw": null,
+     "gearbox": "5-speed manual or CVT (text); infobox 6-speed automatic",
+     "drive": null,
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/SWM_X7",
+    "https://en.wikipedia.org/wiki/SWM_Motors"
+   ],
+   "notes": "First SWM production car (development name SWM X5), launched December 2016 in China, built in Chongqing, production 2016-2021; succeeded by SWM G05. Only China named (prices 85,900 to 118,900 yuan), so CN by the China-only rule. Doubt: the text says 5-speed manual or CVT, the infobox 5-speed manual or 6-speed automatic. Outputs in hp only, kw null. No Chinese model name in the article.",
+   "miit_names": []
+  },
+  {
+   "brand": "Volvo",
+   "model": "EM90",
+   "native_name": null,
+   "generation": "first generation (2024)",
+   "years": "2024–",
+   "facelifts": [],
+   "bodies": [
+    "MPV (minivan)"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EM90: rear motor; 116 kWh CATL; 459 mi (about 739 km) CLTC; SEA1 platform (related Zeekr 009); motor output",
+     "ps": 272,
+     "kw": 200,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Volvo_EM90"
+   ],
+   "notes": "Introduced 12 November 2023, built in Ningbo, China; the article names only China (China sales table), so CN by the China-only rule (the external link is the global Volvo site). Gearbox not stated. No zh article.",
+   "miit_names": []
+  },
+  {
+   "brand": "Volvo",
+   "model": "ES90",
+   "native_name": null,
+   "generation": "first generation (2025)",
+   "years": "September 2025–",
+   "facelifts": [],
+   "bodies": [
+    "sedan / liftback (saloon with hatchback)"
+   ],
+   "trims": [
+    "Single Motor",
+    "Twin Motor",
+    "Twin Motor Performance",
+    "Base",
+    "RWD",
+    "AWD"
+   ],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "China Base: 77 kWh LFP; 608 km CLTC; output 322 hp",
+     "ps": 322,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "China RWD: 92 kWh NMC; 777 / 720 km CLTC; output 329 hp",
+     "ps": 329,
+     "kw": null,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "China AWD: 106 kWh NMC; 848 / 815 km CLTC; output 671 hp",
+     "ps": 671,
+     "kw": null,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Single Motor: rear PMSM, 480 Nm; CATL 92 kWh gross (88 usable), 800 V, DC 300 kW; 650 km WLTP; motor output",
+     "ps": 333,
+     "kw": 245,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "global"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Twin Motor: dual PMSM, 670 Nm; CATL 106 kWh gross (102 usable), DC 350 kW; 700 km WLTP; system output",
+     "ps": 449,
+     "kw": 330,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Twin Motor Performance: dual PMSM, 870 Nm; 106 kWh gross; 0-100 km/h 4.0 s; system output",
+     "ps": 680,
+     "kw": 500,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "global"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Volvo_ES90"
+   ],
+   "notes": "Code V551, SPA2 platform (related EX90, Polestar 3), successor of the S90; revealed 5 March 2025, built in Chengdu, China and Shah Alam, Malaysia. The article has a separate \"Powertrains (China)\" table (marked CN, outputs in hp only, kw null; drive for the 77 kWh Base not stated) and a WLTP table (marked global; official links UK and US). Doubt: China AWD 671 hp is much higher than the WLTP Twin Motor 330 kW and close to the Performance 500 kW; China Base 322 hp is close to the 245 kW Single Motor. Gearbox not stated. No zh article.",
+   "miit_names": []
+  },
+  {
+   "brand": "Volvo",
+   "model": "EX30",
+   "native_name": null,
+   "generation": "first generation (2023)",
+   "years": "2023–",
+   "facelifts": [],
+   "bodies": [
+    "SUV",
+    "SUV (Cross Country, 2025-)"
+   ],
+   "trims": [
+    "Single Motor",
+    "Single Motor Extended Range",
+    "Twin Motor Performance",
+    "Cross Country Twin Motor Performance",
+    "Essential"
+   ],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Single Motor (global): rear PMSM, 343 Nm; LFP 51 kWh gross (49 usable) Rept Battero; 344 km WLTP, 410 km CLTC; motor output",
+     "ps": 272,
+     "kw": 200,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "global"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Single Motor (US): rear PMSM, 343 Nm; LFP 51 kWh; motor output",
+     "ps": 252,
+     "kw": 185,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "US"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Single Motor (Turkey): rear PMSM, 343 Nm; LFP 51 kWh; motor output",
+     "ps": 204,
+     "kw": 150,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "global"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Single Motor (Singapore Category A): rear PMSM, 343 Nm; motor output",
+     "ps": 150,
+     "kw": 110,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "global"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Single Motor Extended Range: rear PMSM, 343 Nm; NMC 69 kWh gross (64 usable) Sunwoda; 480 km WLTP, 590 km CLTC, 257-261 mi EPA; motor output (global 200 kW; also US 185 kW, Singapore 110 kW in the merged cell)",
+     "ps": 272,
+     "kw": 200,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "global"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Twin Motor Performance: dual PMSM, 543 Nm; NMC 69 kWh; 460 km WLTP, 540 km CLTC, 250-253 mi EPA; system output",
+     "ps": 428,
+     "kw": 315,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Cross Country Twin Motor Performance (2025-): dual PMSM, 543 Nm; NMC 69 kWh; 436 km WLTP, 530 km CLTC; system output",
+     "ps": 428,
+     "kw": 315,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "global"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Volvo_EX30"
+   ],
+   "notes": "SEA2 platform (related Smart #1, Zeekr X); revealed 7 June 2023, built in China since launch (Zhangjiakou, final assembly Chengdu ZAMC), Ghent and Shah Alam from 2025; the article says it is sold globally. The power cell lists Global 200 kW, US 185 kW, Turkey 150 kW and Singapore Category A 110 kW; there is no China-specific version, only CLTC ranges (cited to a Chinese config site) and China sales, so no row is marked CN. Doubt: the US EPA 200 mi for the 51 kWh car is marked citation needed. Gearbox not stated. No zh article.",
+   "miit_names": []
+  },
+  {
+   "brand": "Volvo",
+   "model": "S60",
+   "native_name": "沃尔沃S60",
+   "generation": "Third generation (2018)",
+   "years": "2018–",
+   "facelifts": [],
+   "bodies": [
+    "sedan"
+   ],
+   "trims": [
+    "Core",
+    "Plus",
+    "Ultimate",
+    "Polestar Engineered",
+    "R-Design",
+    "Inscription",
+    "Momentum"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 2000,
+     "name": "T4: 2.0 L VEP4 I4 turbo; output 187 / 190 hp (text)",
+     "ps": 190,
+     "kw": null,
+     "gearbox": "8-speed Aisin automatic",
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2000,
+     "name": "T5: 2.0 L VEP4 I4 turbo; front-wheel drive, all-wheel drive in some markets as an option; output 252 hp",
+     "ps": 252,
+     "kw": null,
+     "gearbox": "8-speed Aisin automatic",
+     "drive": "FWD or AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2000,
+     "name": "T6: 2.0 L VEP4 I4 twincharged (turbo and supercharger); output 316 hp",
+     "ps": 316,
+     "kw": null,
+     "gearbox": "8-speed Aisin automatic",
+     "drive": "AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 2000,
+     "name": "T8 Twin Engine (2018-2021): 2.0 L VEP4 twincharged I4 + rear electric motor, 472 lb-ft; 11.6 kWh (text; infobox 9.2 kWh); 22 mi electric; system output 400 hp",
+     "ps": 400,
+     "kw": null,
+     "gearbox": "8-speed Aisin automatic",
+     "drive": "AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 2000,
+     "name": "T8 Recharge (2022-): 2.0 L I4 turbo without supercharger + rear electric motor, 523 lb-ft; 18.8 kWh; 41 mi electric; system output 455 hp",
+     "ps": 455,
+     "kw": null,
+     "gearbox": "8-speed Aisin automatic",
+     "drive": "AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "hybrid",
+     "cc": 2000,
+     "name": "Mild hybrid base engine (US from 2023): 2.0 L I4; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "8-speed Aisin automatic",
+     "drive": null,
+     "market": "US"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Volvo_S60",
+    "https://zh.wikipedia.org/wiki/沃尔沃S60"
+   ],
+   "notes": "SPA platform; on sale October 2018 (2019 model year). Production in Ridgeville, South Carolina ended June 2024 and sales ended in North America and Europe; production continues in Daqing, China (DVCM) for Asian markets and Australia, model years 2019- in China and select Asia-Pacific countries. The article gives no long-wheelbase or China-specific version for this generation (S60L is described only for the second generation; the sales table column \"China S60L\" runs to 2025 without explanation), so no row is marked CN. Outputs in hp only, kw null. Infobox also lists a T6 TE (Twin Engine) plug-in variant without figures. zh 沃尔沃S60 only mentions the third generation in a photo caption.",
+   "miit_names": [
+    "沃尔沃S60"
+   ]
+  },
+  {
+   "brand": "Volvo",
+   "model": "S90",
+   "native_name": "沃尔沃S90",
+   "generation": "second generation (2016)",
+   "years": "2016–",
+   "facelifts": [
+    "first facelift (2020)",
+    "second facelift (17 April 2025; China, South Korea, Vietnam only)"
+   ],
+   "bodies": [
+    "sedan",
+    "long-wheelbase sedan (S90L, built in Daqing)"
+   ],
+   "trims": [
+    "Momentum",
+    "Inscription",
+    "R-Design",
+    "Plus",
+    "Ultimate",
+    "Honour edition (荣誉版, China)"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1969,
+     "name": "T4 (B4 in zh): B4204T44 2.0 L I4 turbo, 350 Nm; only for the S90 long wheelbase (and V90)",
+     "ps": 190,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1969,
+     "name": "T5 (zh also B5): B4204T20 2.0 L I4 turbo, 350 Nm",
+     "ps": 249,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1969,
+     "name": "T5: B4204T23 2.0 L I4 turbo, 350 Nm",
+     "ps": 254,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1969,
+     "name": "T6 AWD (zh also B6): B4204T27 2.0 L I4 turbo and supercharger, 400 Nm",
+     "ps": 320,
+     "kw": null,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 1969,
+     "name": "D3: D4204T9 2.0 L I4 turbo, 320 Nm (2016-)",
+     "ps": 150,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 1969,
+     "name": "D4 / D4 AWD: D4204T14 2.0 L I4 twin-turbo, 400 Nm",
+     "ps": 190,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD or AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 1969,
+     "name": "D5 AWD: D4204T23 2.0 L I4 twin-turbo PowerPulse, 480 Nm",
+     "ps": 235,
+     "kw": null,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1969,
+     "name": "T8 AWD / T8 Twin Engine (2017-): B4204T28 2.0 L I4 turbo and supercharger 318 PS + rear electric motor 87 PS (64 kW); battery 9.2 / 10.4 / 11.6 kWh (infobox, not tied); 45 km NEDC; engine output",
+     "ps": 318,
+     "kw": null,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1969,
+     "name": "T8 AWD / T8 Twin Engine / Recharge T8 (2016-): B4204T35 2.0 L I4 turbo and supercharger 320 PS + rear electric motor 87 PS; engine output",
+     "ps": 320,
+     "kw": null,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1969,
+     "name": "Recharge (2022-): B4204T35 2.0 L I4 317 PS + electric motor 143 PS, 400 + 309 Nm; system output 460 PS (UK 2022: T8 AWD 455 hp, AWD only)",
+     "ps": 460,
+     "kw": null,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "hybrid",
+     "cc": null,
+     "name": "Mild hybrid (from 2020; US base engine from 2023): output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "global"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Volvo_S90",
+    "https://zh.wikipedia.org/wiki/沃尔沃S90"
+   ],
+   "notes": "SPA platform; unveiled January 2016 (Detroit). Production in Torslanda until mid-2017, then mainly Daqing, China (the infobox note says Daqing builds the S90L only), also CKD in Shah Alam and Bengaluru. Long wheelbase (+12 cm behind the B pillar) made in China primarily for China from the 2017 model year (not badged S90L at first); it replaced the standard car in the US from 2018 and was offered in Europe and the Middle East too, so only the T4 (LWB only) is marked CN, with that doubt. Production for the US, Australia, Canada, Europe and India ended late 2024 (2025 last model year); China, South Korea and Vietnam keep it with the 2025 facelift. Outputs in PS only, kw null. Gearbox: infobox lists 6-speed M66 / M76 manual and 8-speed Aisin TG-81SC automatic, not tied to versions. B4 / B5 / B6 names only in the zh table, beside T4 / T5 / T6, without separate figures. 沃尔沃S90L: zh says \"中国存在S90L\". Doubt: the UK 2022 S90 Recharge is called a mild hybrid in the text but is the T8 plug-in. The successor is the Volvo ES90.",
+   "miit_names": [
+    "沃尔沃S90",
+    "沃尔沃S90L"
+   ]
+  },
+  {
+   "brand": "Volvo",
+   "model": "XC40",
+   "native_name": "沃尔沃XC40",
+   "generation": "first generation (2017)",
+   "years": "November 2017–",
+   "facelifts": [
+    "2023 facelift",
+    "2028 facelift (section without text)"
+   ],
+   "bodies": [
+    "SUV",
+    "coupe SUV (C40 / EC40, separate electric derivative)"
+   ],
+   "trims": [
+    "T2",
+    "T3",
+    "T4",
+    "T5",
+    "B4",
+    "Recharge",
+    "EX40"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1477,
+     "name": "T2: B3154T9 1.5 L I3 turbo, 245 Nm (2020-)",
+     "ps": 129,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1477,
+     "name": "T3: B3154T7 1.5 L I3 turbo, 265 Nm (156 PS until 2019) (2018-)",
+     "ps": 163,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1969,
+     "name": "T4 / T4 AWD: B4204T47 2.0 L I4 turbo, 300 Nm (2018-)",
+     "ps": 190,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD or AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1969,
+     "name": "T5 AWD: B4204T14 2.0 L I4 turbo, 350 Nm (2017-)",
+     "ps": 247,
+     "kw": null,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1969,
+     "name": "T5 AWD: B4204T36 2.0 L I4 turbo, 350 Nm",
+     "ps": 249,
+     "kw": null,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1969,
+     "name": "T5 AWD: B4204T18 2.0 L I4 turbo, 350 Nm",
+     "ps": 252,
+     "kw": null,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "hybrid",
+     "cc": null,
+     "name": "B4 and other mild hybrids (from 2022; US base engine from 2023): output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 1969,
+     "name": "D3 / D3 AWD: D4204T9 2.0 L I4 turbo, 320 Nm (2018-2020)",
+     "ps": 150,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD or AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 1969,
+     "name": "D4 AWD: D4204T12 2.0 L I4 turbo, 400 Nm (2017-2020)",
+     "ps": 190,
+     "kw": null,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1477,
+     "name": "T4 Recharge (2020-2023): B3154T10 1.5 L I3 turbo 129 PS + motor 82 PS (60 kW in infobox), 245 + 160 Nm; 10.7 kWh; system output 214 PS",
+     "ps": 214,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "global"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1477,
+     "name": "T5 Twin Engine / T5 Recharge (2019-2023): B3154T5 1.5 L I3 turbo 180 PS + motor 82 PS, 265 + 160 Nm; 10.7 kWh; system output 265 PS",
+     "ps": 265,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "global"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1477,
+     "name": "T5 Recharge AWD (2019-2023): B3154T10 1.5 L I3 turbo 129 PS + two motors 178 PS (131 kW in infobox); system output 309 PS",
+     "ps": 309,
+     "kw": null,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "XC40 Recharge Pure Electric single motor (June 2022-2023): front motor, 329 Nm; 69 kWh; 425 km WLTP; DC 150 kW",
+     "ps": 231,
+     "kw": null,
+     "gearbox": "single speed",
+     "drive": "FWD",
+     "market": "global"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "XC40 Recharge / EX40 Single motor (2023-): rear motor, 330 Nm; 69 kWh; 474 km WLTP; DC 175 kW",
+     "ps": 238,
+     "kw": null,
+     "gearbox": "single speed",
+     "drive": "RWD",
+     "market": "global"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "XC40 Recharge / EX40 Extended Range (2023-): rear motor, 420 Nm; 82 kWh; 569 km WLTP; DC 175 kW",
+     "ps": 252,
+     "kw": null,
+     "gearbox": "single speed",
+     "drive": "RWD",
+     "market": "global"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "XC40 P8 AWD Recharge (2020-2023): dual motors, 660 Nm; 78 kWh (75 usable); 418 km WLTP; DC 150 kW; system output",
+     "ps": 408,
+     "kw": null,
+     "gearbox": "single speed",
+     "drive": "AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "XC40 Recharge / EX40 Twin motor (2023-): dual motors, 670 Nm; 82 kWh; 536 km WLTP; DC 175 kW; system output",
+     "ps": 408,
+     "kw": null,
+     "gearbox": "single speed",
+     "drive": "AWD",
+     "market": "global"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Volvo_XC40",
+    "https://zh.wikipedia.org/wiki/富豪XC40"
+   ],
+   "notes": "CMA platform (related Polestar 2, Lynk & Co 01); unveiled 21 September 2017. Built in Ghent, Luqiao / Taizhou (China, CMA Super Factory), Shah Alam and Hoskote. Neither en nor zh gives a China-specific version or output, so no row is marked CN. Battery electric XC40 renamed EX40 in 2024; the C40 / EC40 coupe rows of the table are left out (separate body). Outputs in PS only, kw null. Gearbox: infobox lists 6-speed M76 manual, 7-speed 7DCT, 8-speed Aisin TG-81SC automatic and single-speed for EV; not tied to versions. Diesel orders stopped June 2020. In the US only the 2.0 T4 and T5 were offered. zh title is 富豪XC40 (zh-hans 沃尔沃XC40).",
+   "miit_names": [
+    "沃尔沃XC40",
+    "富豪XC40"
+   ]
+  },
+  {
+   "brand": "Volvo",
+   "model": "XC60",
+   "native_name": "沃尔沃XC60",
+   "generation": "Second generation (2017–present)",
+   "years": "March 2017–",
+   "facelifts": [
+    "2026 facelift (no mechanical changes)",
+    "2028 facelift (section without text)"
+   ],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [
+    "Core",
+    "Plus",
+    "Ultimate",
+    "Polestar Engineered",
+    "Recharge"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1969,
+     "name": "T4: B4204T44 2.0 L I4 turbo, 350 Nm (2018-2021)",
+     "ps": 190,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1969,
+     "name": "T5 / T5 AWD: B4204T26 2.0 L I4 turbo, 350 Nm (2017-2021)",
+     "ps": 250,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD or AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1969,
+     "name": "T5 AWD: B4204T20 2.0 L I4 turbo, 350 Nm (2017-2021)",
+     "ps": 249,
+     "kw": null,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1969,
+     "name": "T5 AWD: B4204T23 2.0 L I4 turbo, 350 Nm (2017-2021)",
+     "ps": 254,
+     "kw": null,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1969,
+     "name": "T6 AWD: B4204T27 2.0 L I4 turbo and supercharger, 400 Nm (2017-2021)",
+     "ps": 320,
+     "kw": null,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1969,
+     "name": "T6 AWD: B4204T29 2.0 L I4 turbo and supercharger, 400 Nm (2017-2021)",
+     "ps": 310,
+     "kw": null,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "hybrid",
+     "cc": 1969,
+     "name": "Petrol mild hybrid (from 2020; US base engine from 2023; 2026 facelift): 2.0 L I4 turbo, 48 V, 360 Nm; output 250 hp (2026 facelift text)",
+     "ps": 250,
+     "kw": null,
+     "gearbox": "8-speed automatic",
+     "drive": "AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 1969,
+     "name": "Diesel mild hybrid (from 2020): 2.0 L I4 with ISG; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 1969,
+     "name": "D4 AWD: D4204T14 2.0 L I4 twin-turbo, 400 Nm (2017-)",
+     "ps": 190,
+     "kw": null,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 1969,
+     "name": "D5 AWD: D4204T23 2.0 L I4 twin-turbo (second variable geometry), 480 Nm (2017-)",
+     "ps": 235,
+     "kw": null,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1969,
+     "name": "T8 AWD / T8 Twin Engine (2017-2021): B4204T28 2.0 L I4 turbo and supercharger 318 PS + rear motor 87 PS, 400 + 240 Nm; 10.4 kWh (9.2 usable), 11.6 kWh from MY2020; engine output (text: system 407 hp)",
+     "ps": 318,
+     "kw": null,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1969,
+     "name": "T8 AWD / T8 Twin Engine (2017-2021): B4204T35 2.0 L I4 turbo and supercharger 320 PS + rear motor 87 PS; engine output",
+     "ps": 320,
+     "kw": null,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1969,
+     "name": "T8 eAWD / T8 Polestar Engineered (2018-2021): B4204T34 2.0 L I4 turbo and supercharger 320 PS + rear motor 87 PS; engine output",
+     "ps": 320,
+     "kw": null,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1969,
+     "name": "T8 Recharge (2022-, Extended Range): B4204TSH 2.0 L I4 turbo 317 PS + rear motor 144 PS (text 142 hp); 18.7 kWh (14.8 usable); 77 km electric; system output 455 hp (text)",
+     "ps": 455,
+     "kw": null,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "global"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Volvo_XC60",
+    "https://zh.wikipedia.org/wiki/富豪XC60"
+   ],
+   "notes": "SPA platform; unveiled at Geneva 2017, production from March 2017 in Torslanda, Chengdu (China, ZAMC), Bengaluru and Shah Alam, Ridgeville from late 2026. Neither en nor zh gives a China-specific version (no long wheelbase, no Chinese names such as B5), so no row is marked CN. Outputs in PS / hp only, kw null. Infobox layout: front-engine AWD; gearbox 6-speed M66R manual and 8-speed Aisin TG-81SC automatic, not tied to versions; 2026 facelift: 8-speed automatic and AWD standard. Diesel mild hybrid kept as fuel \"diesel\" (output not stated). Doubt: T8 rear motor 87 PS in the table, 87 hp in the text; Recharge motor 144 PS in the table vs 142 hp in the text. zh 富豪XC60 adds nothing China-specific.",
+   "miit_names": [
+    "沃尔沃XC60",
+    "富豪XC60"
+   ]
+  },
+  {
+   "brand": "Volvo",
+   "model": "XC70",
+   "native_name": null,
+   "generation": "first generation (2025)",
+   "years": "August 2025–",
+   "facelifts": [],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [
+    "FWD",
+    "AWD"
+   ],
+   "engines": [
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1500,
+     "name": "XC70 FWD: BHE15-BFZ 1.5 L I4 turbo + P1+P3 motors, series-parallel; 21.2 kWh LFP; 72 mi electric (text); system output",
+     "ps": 318,
+     "kw": 234,
+     "gearbox": "3-speed DHT",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1500,
+     "name": "XC70 AWD: BHE15-BFZ 1.5 L I4 turbo + P1+P3 and P4 rear motor; 39.6 kWh (infobox 39.63 kWh NMC, text LFP); 131 mi electric (text); system output",
+     "ps": 462,
+     "kw": 340,
+     "gearbox": "3-speed DHT",
+     "drive": "AWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Volvo_XC70_(2025)"
+   ],
+   "notes": "Code V446K, built at Volvo Taizhou (Luqiao), China, on SMA (rebadged Geely CMA), related Lynk & Co 08; production from August 2025; only China named (China sales), so CN by the China-only rule. Doubts: battery chemistry (text: both LFP; infobox: 21.22 kWh LFP and 39.63 kWh NMC); electric range (text up to 124 mi, FWD 72 mi, AWD 131 mi; infobox 61-112 mi CLTC). Not the old XC70 (V70-based, 2003-2016). No zh article.",
    "miit_names": []
   }
  ]

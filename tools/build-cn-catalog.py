@@ -122,15 +122,18 @@ def box_type(text):
     text = BOX_CODE.get(str(text or ""), text or "").upper()
     if "减速器" in text or "固定速比" in text or "固定齿比" in text or "单速" in text:
         return "single"
-    if "MT" in text and "AMT" not in text or "手动" in text:
+    if ("MT" in text and "AMT" not in text or "手动" in text
+            or "MANUAL" in text and "AUTO" not in text and "手自一体" not in text):
         return "m"
     if "CVT" in text or "无级" in text:
         return "cvt"
-    if "DCT" in text or "DSG" in text or "双离合" in text or "WDCT" in text:
+    # 25.12: «7-speed Steptronic dual-clutch» (Wikipedia, BMW) is a DCT too.
+    if "DCT" in text or "DSG" in text or "双离合" in text or "WDCT" in text or "DUAL-CLUTCH" in text or "DUAL CLUTCH" in text:
         return "dct"
     if "DHT" in text or "E-CVT" in text or "ECVT" in text or "单速" in text or "REDUCTION" in text or "1-SPEED" in text:
         return "single"
-    if "AT" in text or "自动" in text:
+    # 25.12: «8速手自一体变速箱» (BMW, Volvo tables) — an automatic with manual mode, «手自一体».
+    if "AT" in text or "自动" in text or "手自一体" in text:
         return "at"
     return ""
 
