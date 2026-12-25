@@ -1,5 +1,5 @@
 {
- "source": "Wikipedia (en, zh), collected 2026-12-08 (MediaWiki API; index.php?action=raw where rate-limited); 2026-12-24: 46 generations of Haval, Geely, LEVC, Baojun, Huajing, Wuling, Lynk & Co added (models of the manufacturer tables from VIN Check without a catalog row); 2026-12-24: 33 generations of BYD, Changan, Xpeng added (same reason); 2026-12-24: 17 generations of Aito, Arcfox, Fang Cheng Bao added (same reason); Aiways U5, U6 (24.12); 2026-12-25: 23 generations of Cadillac, Ora, Tank, Wey (same reason)",
+ "source": "Wikipedia (en, zh), collected 2026-12-08 (MediaWiki API; index.php?action=raw where rate-limited); 2026-12-24: 46 generations of Haval, Geely, LEVC, Baojun, Huajing, Wuling, Lynk & Co added (models of the manufacturer tables from VIN Check without a catalog row); 2026-12-24: 33 generations of BYD, Changan, Xpeng added (same reason); 2026-12-24: 17 generations of Aito, Arcfox, Fang Cheng Bao added (same reason); Aiways U5, U6 (24.12); 2026-12-25: 23 generations of Cadillac, Ora, Tank, Wey (same reason); 2026-12-25: 41 generations of Ford, Lincoln, Avatr, Deepal, Skyworth, GAC Trumpchi (same reason)",
  "rows": [
   {
    "brand": "BYD",
@@ -14588,6 +14588,2739 @@
    "notes": "Model code DE9; first model on GWM ONE Platform (Guiyuan S); name confirmed 3 February 2026 (teasers on Weibo), production from March 2026 in Tianjin. No market other than China implied, marked CN (doubt: not stated explicitly). Doubts: text battery 56.3 / 77.7 kWh vs infobox 55.4-80 kWh; system output only as ranges in the infobox, not mapped to batteries, so ps holds the engine output (235 hp) and kw null. Range text 149 and 225.5 mi (infobox 149-225 mi) without cycle named. The V9X EV appears only in the infobox battery line and the lead.",
    "miit_names": [
     "魏牌V9X"
+   ]
+  },
+  {
+   "brand": "Ford",
+   "model": "Bronco Basecamp",
+   "native_name": "福特智趣烈马",
+   "generation": "first generation (2025)",
+   "years": "2025–",
+   "facelifts": [],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV: front 130 kW + rear 202 kW motors; 105.4 kWh LFP Blade (FinDreams); 650 km CLTC (610 km NEDC); system output (en 445 hp; zh 332 kW)",
+     "ps": 452,
+     "kw": 332,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "EREV: 1.5 L GE15A6L I4 turbo generator (en 147 hp; zh 110 kW) + front 130 kW / rear 180 kW motors; 43.7 kWh LFP Blade; 220 km EV / 1220 km total CLTC (180 / 1150 km NEDC); system output (en 416 hp; zh 310 kW)",
+     "ps": 422,
+     "kw": 310,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ford_Bronco_Basecamp",
+    "https://zh.wikipedia.org/wiki/福特智趣烈马"
+   ],
+   "notes": "Model code CX835, also called Ford Bronco New Energy; built by Jiangling Ford in Nanchang, presale 2 October 2025, production from December 2025, shown at the 2025 Chengdu Auto Show. China-only so far (export to Australia planned for the second half of 2027), both powertrains marked CN. kW from zh (its conversion), ps = kW x 1.36. Infobox power 415-445 hp (zh 309-332 kW); top speed 170 km/h. Gearbox not stated.",
+   "miit_names": [
+    "福特智趣烈马"
+   ]
+  },
+  {
+   "brand": "Ford",
+   "model": "Bronco",
+   "native_name": "福特烈马",
+   "generation": "sixth generation (U725; 2021)",
+   "years": "2021– (China sales from January 2024)",
+   "facelifts": [],
+   "bodies": [
+    "SUV",
+    "convertible SUV (2-door and 4-door)"
+   ],
+   "trims": [
+    "Base",
+    "Badlands",
+    "Everglades"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 2300,
+     "name": "2.3 L EcoBoost I4 turbo, the only engine in China (4-door only); generic figures 300 hp, 441 Nm (zh 224 kW); China-specific output not stated",
+     "ps": 305,
+     "kw": 224,
+     "gearbox": null,
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2700,
+     "name": "2.7 L EcoBoost V6 twin-turbo, 563 Nm (en 330 hp; zh 246 kW)",
+     "ps": 335,
+     "kw": 246,
+     "gearbox": "10-speed 10R60 automatic",
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 3000,
+     "name": "Raptor: 3.0 L EcoBoost V6 twin-turbo, 597 Nm (en 418 hp; zh 312 kW)",
+     "ps": 424,
+     "kw": 312,
+     "gearbox": "10-speed automatic",
+     "drive": null,
+     "market": "global"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ford_Bronco",
+    "https://zh.wikipedia.org/wiki/福特烈马"
+   ],
+   "notes": "China: Chinese name 烈马, sold from January 2024, built by Jiangling Ford in Nanchang, solely the 2.3 EcoBoost and the 4-door body; China trims base, Badlands, Everglades. The 300 hp / 224 kW figure is the general one, the article does not give a China output (doubt). Gearbox for China not stated (generally 10-speed 10R60 automatic or 7-speed Getrag manual), left null. Doubt: zh infobox gives the 3.0 V6 as 298 kW (400 hp), the text 418 hp / 312 kW; text used.",
+   "miit_names": [
+    "福特烈马"
+   ]
+  },
+  {
+   "brand": "Ford",
+   "model": "EcoSport",
+   "native_name": "福特翼搏",
+   "generation": "second generation (B515; 2012)",
+   "years": "2012–2022 (China 2013–2020)",
+   "facelifts": [
+    "2017 (2018 model year)",
+    "2021 (India, cancelled)"
+   ],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1000,
+     "name": "1.0 L EcoBoost I3 turbo, 170 Nm (200 Nm overboost); versions 74 kW and 88-92 kW (120 PS in some countries); stated as available in China, output not mapped to China",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1500,
+     "name": "1.5 L Ti-VCT I4, 108 bhp, 140 Nm (China and India)",
+     "ps": 108,
+     "kw": null,
+     "gearbox": "5-speed manual or 6-speed PowerShift DCT (not mapped)",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1600,
+     "name": "1.6 L Sigma (Brazil), 113 bhp",
+     "ps": 113,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1600,
+     "name": "1.6 L (Russia), 122 bhp, 148 Nm",
+     "ps": 122,
+     "kw": null,
+     "gearbox": "5-speed manual or 6-speed PowerShift",
+     "drive": "FWD",
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2000,
+     "name": "2.0 L (Russia), 140 bhp, 186 Nm",
+     "ps": 140,
+     "kw": null,
+     "gearbox": "manual",
+     "drive": "AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2000,
+     "name": "2.0 L naturally aspirated (US)",
+     "ps": null,
+     "kw": null,
+     "gearbox": "6-speed automatic",
+     "drive": "4WD",
+     "market": "US"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 1500,
+     "name": "1.5 L TDCi (India), 98 bhp, 215 Nm",
+     "ps": 98,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "global"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ford_EcoSport",
+    "https://zh.wikipedia.org/wiki/福特翼搏"
+   ],
+   "notes": "Built by Changan Ford in Chongqing for China (2013-2020). The article says the 1.0 EcoBoost was available in China but does not say which output; kw/ps left null for it. Infobox also lists 1.5 Dragon, EcoBlue 1.5 and DLD-415 diesel without figures (not added). Gearboxes in the infobox: 5- and 6-speed manual, 4-speed and 6-speed automatic, 6-speed DCT; only partly mapped to engines.",
+   "miit_names": [
+    "福特翼搏"
+   ]
+  },
+  {
+   "brand": "Ford",
+   "model": "Edge",
+   "native_name": "福特锐界L",
+   "generation": "Third generation (CDX706; 2023)",
+   "years": "2023–",
+   "facelifts": [
+    "2026 (2027 model year, launched 29 October 2026, powertrain unchanged)"
+   ],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 2000,
+     "name": "2.0 L CAF484WQC4 EcoBoost I4 turbo, 378 Nm (en 245 hp; zh 183 kW)",
+     "ps": 249,
+     "kw": 183,
+     "gearbox": "8-speed automatic",
+     "drive": "FWD or AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "hybrid",
+     "cc": 2000,
+     "name": "2.0 L CAF484WQH0 EcoBoost hybrid + motor 140 kW, 320 Nm; Li-NMC battery (BYD); system output (en 268 hp; zh 200 kW)",
+     "ps": 272,
+     "kw": 200,
+     "gearbox": "planetary eCVT",
+     "drive": "FWD or AWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ford_Edge",
+    "https://zh.wikipedia.org/wiki/福特锐界"
+   ],
+   "notes": "Third generation (Edge L, 锐界L) is built only in China by Changan Ford Hangzhou, revealed 23 February 2023; exported to some Latin American markets (hybrid only to Panama and Mexico). Both engines marked CN. kW from zh, ps = kW x 1.36. Seats 2-3-2 or 2-2-3.",
+   "miit_names": [
+    "福特锐界L"
+   ]
+  },
+  {
+   "brand": "Ford",
+   "model": "Equator",
+   "native_name": "福特领裕",
+   "generation": "first generation (2021)",
+   "years": "2021–",
+   "facelifts": [],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 2000,
+     "name": "2.0 L 4G20D6L EcoBoost I4 turbo (based on JX4G20), 221 hp",
+     "ps": 221,
+     "kw": null,
+     "gearbox": "6-speed wet DCT",
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ford_Equator",
+    "https://zh.wikipedia.org/wiki/福特领裕"
+   ],
+   "notes": "Model code CX756, 6-seater, built by Jiangling Ford in Nanchang for China. Output given only in hp, kw null. The article section \"Facelift and PHEV\" is empty, so no PHEV row.",
+   "miit_names": [
+    "福特领裕"
+   ]
+  },
+  {
+   "brand": "Ford",
+   "model": "Escape",
+   "native_name": "福特锐际",
+   "generation": "Fourth generation (2020)",
+   "years": "2019–2026 (model years 2020–2026)",
+   "facelifts": [],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [
+    "S",
+    "SE",
+    "SEL",
+    "Titanium (US)",
+    "ST-Line (China)"
+   ],
+   "engines": [
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1500,
+     "name": "China PHEV: CAF384WQ2P 1.5 L I3 turbo 170 hp (zh 127 kW), 210 Nm + TZ236XYHF45 PMSM 131 PS (zh 96 kW), 235 Nm; 15.1 kWh liquid-cooled 400 V NMC, 77 km NEDC; system output (en 165 hp; zh 123 kW)",
+     "ps": 167,
+     "kw": 123,
+     "gearbox": "eCVT",
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1500,
+     "name": "1.5 L EcoBoost I3 turbo (en 181 hp; zh 135 kW)",
+     "ps": 184,
+     "kw": 135,
+     "gearbox": "8-speed automatic",
+     "drive": "FWD or AWD",
+     "market": "US"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2000,
+     "name": "2.0 L EcoBoost I4 turbo (en 250 hp; zh 186 kW)",
+     "ps": 253,
+     "kw": 186,
+     "gearbox": "8-speed automatic",
+     "drive": "AWD",
+     "market": "US"
+    },
+    {
+     "fuel": "hybrid",
+     "cc": 2500,
+     "name": "2.5 L hybrid, 1.1 kWh; system output (en 200 hp; zh 149 kW)",
+     "ps": 203,
+     "kw": 149,
+     "gearbox": "eCVT",
+     "drive": null,
+     "market": "US"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 2500,
+     "name": "2.5 L PHEV, 14.4 kWh (10.7 kWh usable); system output 209 hp",
+     "ps": 209,
+     "kw": null,
+     "gearbox": "eCVT",
+     "drive": "FWD",
+     "market": "US"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ford_Escape",
+    "https://zh.wikipedia.org/wiki/福特锐际"
+   ],
+   "notes": "Chinese name 锐际, built by Changan Ford in Chongqing. Only the PHEV is described in a China section; the China petrol engines are not stated, so the petrol and hybrid rows come from the generic (US) powertrain section and are marked US. Taiwan sells it as Kuga with 1.5 and 2.0. Infobox motor 88 kW vs China text 96 kW (doubt; text used). kW from zh, ps = kW x 1.36.",
+   "miit_names": [
+    "福特锐际"
+   ]
+  },
+  {
+   "brand": "Ford",
+   "model": "Escort",
+   "native_name": "福特福睿斯",
+   "generation": "first generation (2015)",
+   "years": "2015–2023",
+   "facelifts": [
+    "April 2018",
+    "2021"
+   ],
+   "bodies": [
+    "sedan"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1500,
+     "name": "1.5 L Ti-VCT I4, 142 Nm (en 113 hp; zh 84 kW)",
+     "ps": 114,
+     "kw": 84,
+     "gearbox": "5-speed manual or 6-speed automatic",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1500,
+     "name": "2018 facelift: newly added 1.5 L Ti-VCT; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1500,
+     "name": "2021 facelift: 1.5 L I4 naturally aspirated (en 122 hp; zh 91 kW)",
+     "ps": 124,
+     "kw": 91,
+     "gearbox": "6-speed manual or automatic",
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ford_Escort_(China)",
+    "https://zh.wikipedia.org/wiki/福特福睿斯_(中国)"
+   ],
+   "notes": "China-only sedan by Changan Ford (2015-2023), all engines CN. kW from zh, ps = kW x 1.36.",
+   "miit_names": [
+    "福特福睿斯"
+   ]
+  },
+  {
+   "brand": "Ford",
+   "model": "Explorer",
+   "native_name": "福特探险者",
+   "generation": "sixth generation (U625; 2019)",
+   "years": "2019–",
+   "facelifts": [
+    "2023 model year (China only, unveiled August 2022)",
+    "2027 model year (China, 2026)"
+   ],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [
+    "XLT RWD",
+    "XLT 4WD",
+    "Limited",
+    "ST-Line",
+    "Platinum",
+    "Timberline (昆仑巅峰版, from 2023 MY)"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 2300,
+     "name": "China: 2.3 L CAF484WQMA EcoBoost I4 turbo with GPF, 276 hp (2020 launch)",
+     "ps": 276,
+     "kw": null,
+     "gearbox": "10-speed 10R60 automatic (imported)",
+     "drive": "RWD or 4WD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2300,
+     "name": "China: new-generation 2.3 L EcoBoost I4 turbo, 289 hp (2024 model year)",
+     "ps": 289,
+     "kw": null,
+     "gearbox": "10-speed automatic",
+     "drive": "RWD or 4WD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2300,
+     "name": "2.3 L EcoBoost I4 turbo, 300 hp",
+     "ps": 300,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "US"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 3000,
+     "name": "3.0 L EcoBoost V6 twin-turbo, 400 hp (ST) / 365 hp (Platinum 2020-2021)",
+     "ps": 400,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "US"
+    },
+    {
+     "fuel": "hybrid",
+     "cc": 3300,
+     "name": "3.3 L V6 hybrid, 318 hp",
+     "ps": 318,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "US"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 3300,
+     "name": "3.3 L V6 FFV, 285 hp (police and fleet)",
+     "ps": 285,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "US"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 3000,
+     "name": "PHEV: 3.0 L V6 350 hp + 100 hp motor, 13.6 kWh; system output 450 hp",
+     "ps": 450,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "EU"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ford_Explorer",
+    "https://zh.wikipedia.org/wiki/福特探险者"
+   ],
+   "notes": "The en article heads this generation \"U625; 2020\"; the caller string is kept. China: built by Changan Ford Hangzhou; en infobox lists \"2.3L CAF484WQMA turbo I4 (China)\", the China section says the 2.3 turbo with a 10-speed automatic is the sole option. China outputs from the zh China section (276 匹 in 2020, 289 匹 for 2024 MY), hp only so kw null. US/EU rows from the en engine table; hp only.",
+   "miit_names": [
+    "福特探险者"
+   ]
+  },
+  {
+   "brand": "Ford",
+   "model": "Focus",
+   "native_name": "福特福克斯",
+   "generation": "fourth generation (2018)",
+   "years": "2018–2025 (China 2018–2024)",
+   "facelifts": [],
+   "bodies": [
+    "hatchback",
+    "sedan",
+    "estate (Shooting Brake, China from November 2020)",
+    "crossover (Focus Active)"
+   ],
+   "trims": [
+    "ST-Line (China)",
+    "Titanium (China)"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1500,
+     "name": "1.5 L EcoBoost I4 turbo (China market, infobox only); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1000,
+     "name": "1.0 L EcoBoost I3 turbo, 85 / 100 / 125 PS, 170 Nm",
+     "ps": 125,
+     "kw": null,
+     "gearbox": "6-speed manual or 8-speed automatic (not mapped)",
+     "drive": "FWD",
+     "market": "EU"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1500,
+     "name": "1.5 L Dragon I3 naturally aspirated, 123 PS, 150 Nm",
+     "ps": 123,
+     "kw": null,
+     "gearbox": "6-speed manual or 6-speed automatic",
+     "drive": "FWD",
+     "market": "EU"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1500,
+     "name": "1.5 L EcoBoost I3 turbo, 150 / 182 PS, 240 Nm",
+     "ps": 182,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "EU"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2300,
+     "name": "ST: 2.3 L EcoBoost I4 turbo, 280 PS, 420 Nm (2019-2025)",
+     "ps": 280,
+     "kw": null,
+     "gearbox": "6-speed manual or 7-speed automatic",
+     "drive": "FWD",
+     "market": "EU"
+    },
+    {
+     "fuel": "hybrid",
+     "cc": 1000,
+     "name": "mHEV 48 V: 1.0 L EcoBoost, 125 PS (210 Nm) / 155 PS (240 Nm), 2020-2025",
+     "ps": 155,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "EU"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 1500,
+     "name": "1.5 L EcoBlue, 95 / 120 PS, 300 Nm",
+     "ps": 120,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "EU"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 2000,
+     "name": "2.0 L EcoBlue, 150 PS (370 Nm) / 190 PS (400 Nm)",
+     "ps": 190,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "EU"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ford_Focus_(fourth_generation)",
+    "https://zh.wikipedia.org/wiki/福特福克斯"
+   ],
+   "notes": "Model code C519; China production by Changan Ford Chongqing (Focus Active in Harbin), China trims only ST-Line and Titanium. The only China engine named is \"1.5 L EcoBoost turbo I4 (China market)\" in the infobox, with no figures. zh says the 2022 Changan facelift switched to a four-cylinder and China production ended in 2023 (doubt vs en 2018-2024). European engines from the en table; where several outputs exist, ps holds the highest and all are in the name. Gearboxes listed: 6-speed manual, 6-speed automatic, 7F40 (ST), 8F24, 8F35, 7-speed PowerShift, not fully mapped.",
+   "miit_names": [
+    "福特福克斯"
+   ]
+  },
+  {
+   "brand": "Ford",
+   "model": "Focus",
+   "native_name": "福特福克斯",
+   "generation": "third generation (2010)",
+   "years": "2010–2019 (China from May 2012)",
+   "facelifts": [
+    "2014 (Mk 3.5)"
+   ],
+   "bodies": [
+    "hatchback",
+    "sedan",
+    "estate"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1600,
+     "name": "1.6 L Ti-VCT, 125 PS (Taiwan)",
+     "ps": 125,
+     "kw": null,
+     "gearbox": "PowerShift DCT",
+     "drive": "FWD",
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2000,
+     "name": "2.0 L GDI, 170 PS (Taiwan)",
+     "ps": 170,
+     "kw": null,
+     "gearbox": "PowerShift DCT",
+     "drive": "FWD",
+     "market": "global"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 2000,
+     "name": "2.0 L TDCi, 163 PS (Taiwan; Korea 140 and 163 hp)",
+     "ps": 163,
+     "kw": null,
+     "gearbox": "PowerShift DCT",
+     "drive": "FWD",
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1000,
+     "name": "1.0 L EcoBoost I3, 100 PS, 170 Nm",
+     "ps": 100,
+     "kw": null,
+     "gearbox": "5-speed manual",
+     "drive": "FWD",
+     "market": "EU"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1600,
+     "name": "1.6 L Ti-VCT, 85 PS, 141 Nm",
+     "ps": 85,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "EU"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1600,
+     "name": "1.6 L EcoBoost, 150 PS, 240 Nm",
+     "ps": 150,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "EU"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1500,
+     "name": "facelift: 1.5 L EcoBoost, 110 / 132 kW (177 hp), 240 Nm",
+     "ps": 180,
+     "kw": 132,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "EU"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2000,
+     "name": "ST: 2.0 L EcoBoost, 250 PS, 360 Nm",
+     "ps": 250,
+     "kw": null,
+     "gearbox": "6-speed manual",
+     "drive": "FWD",
+     "market": "EU"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2300,
+     "name": "RS: 2.3 L EcoBoost, 350 hp",
+     "ps": 350,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "EU"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 1600,
+     "name": "1.6 L Duratorq, 95 PS (230 Nm) / 105 PS Econetic (270 Nm)",
+     "ps": 105,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "EU"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 1500,
+     "name": "1.5 L TDCi, 95 / 120 hp",
+     "ps": 120,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "EU"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 2000,
+     "name": "2.0 L TDCi, 115 PS (300 Nm) / 163 PS (370 Nm) / 185 PS (400 Nm)",
+     "ps": 185,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "EU"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ford_Focus_(third_generation)",
+    "https://zh.wikipedia.org/wiki/福特福克斯"
+   ],
+   "notes": "Model code C346. Built in Chongqing (Changan Ford) for China from May 2012, also Harbin. The article does not say which engines the China version has, so no CN rows. Taiwan and Korea rows marked global, European table rows EU; where several outputs exist ps holds the highest.",
+   "miit_names": [
+    "福特福克斯"
+   ]
+  },
+  {
+   "brand": "Ford",
+   "model": "Kuga",
+   "native_name": "福特翼虎",
+   "generation": "Second generation (C520; 2012)",
+   "years": "2012–2019 (Europe), 2013–2021 (China)",
+   "facelifts": [
+    "February 2016"
+   ],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1500,
+     "name": "1.5 L EcoBoost I4 turbo, 150 PS (zh 110 kW)",
+     "ps": 150,
+     "kw": 110,
+     "gearbox": null,
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1600,
+     "name": "1.6 L EcoBoost I4 turbo, 150 PS (zh 110 kW)",
+     "ps": 150,
+     "kw": 110,
+     "gearbox": null,
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1600,
+     "name": "1.6 L EcoBoost I4 turbo, 182 PS (zh 134 kW)",
+     "ps": 182,
+     "kw": 134,
+     "gearbox": null,
+     "drive": "FWD or AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2000,
+     "name": "2.0 L EcoBoost I4 turbo, 242 PS (zh 178 kW)",
+     "ps": 242,
+     "kw": 178,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 2000,
+     "name": "2.0 L Duratorq TDCi, 140 PS (zh 103 kW) / 150 PS (110 kW) / 163 PS (120 kW) / 180 PS (132 kW)",
+     "ps": 180,
+     "kw": 132,
+     "gearbox": null,
+     "drive": null,
+     "market": "global"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ford_Kuga",
+    "https://zh.wikipedia.org/wiki/福特翼虎"
+   ],
+   "notes": "Chinese name 翼虎, built by Changan Ford in Chongqing 2013-2021. Neither en nor zh says which engines the China version had, so all rows global. Infobox also lists 2.5 Duratec and 1.5 TDCi without figures (not added). Gearboxes listed: 6-speed manual, 6F35 automatic, 6-speed PowerShift; not mapped. kW from zh, ps = kW x 1.36 (diesel: highest output).",
+   "miit_names": [
+    "福特翼虎"
+   ]
+  },
+  {
+   "brand": "Ford",
+   "model": "Mondeo Sport",
+   "native_name": "福特蒙迪欧 运动",
+   "generation": "first generation (2021)",
+   "years": "2021–",
+   "facelifts": [
+    "September 2024 (renamed from Evos to Mondeo Sport, hybrid only)"
+   ],
+   "bodies": [
+    "coupe SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 2000,
+     "name": "Evos (2021-2024): 2.0 L CAF488WQC EcoBoost I4 turbo, 376 Nm; 175 kW (text 235 hp)",
+     "ps": 238,
+     "kw": 175,
+     "gearbox": "8-speed automatic",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "hybrid",
+     "cc": 2000,
+     "name": "Mondeo Sport hybrid (late 2024): 2.0 L CAF484WQH1 I4 turbo (284 hp, 403 Nm) + motor 140 kW, 320 Nm; BYD Li-NMC; system output 227 kW (text 304 hp)",
+     "ps": 309,
+     "kw": 227,
+     "gearbox": "planetary eCVT",
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ford_Mondeo_Sport",
+    "(no zh article found)"
+   ],
+   "notes": "Formerly Ford Evos (en \"Ford Evos\" redirects here), renamed Mondeo Sport in September 2024; built by Changan Ford in Chongqing for China, all CN. Doubt: engine 284 hp is close to the 304 hp system figure; as stated.",
+   "miit_names": [
+    "福特蒙迪欧 运动"
+   ]
+  },
+  {
+   "brand": "Ford",
+   "model": "Mondeo",
+   "native_name": "福特蒙迪欧",
+   "generation": "fifth generation (2022)",
+   "years": "2022–",
+   "facelifts": [
+    "November 2025"
+   ],
+   "bodies": [
+    "sedan"
+   ],
+   "trims": [
+    "Fashion",
+    "Comfort",
+    "Deluxe",
+    "Extreme",
+    "Luxury",
+    "ST-Line"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1500,
+     "name": "1.5 L EcoBoost 180 I4 turbo, 140 kW, 258 Nm",
+     "ps": 190,
+     "kw": 140,
+     "gearbox": "8-speed automatic",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2000,
+     "name": "2.0 L EcoBoost 245 CAF488WQC I4 turbo, 187 kW, 393 Nm (2022-2024)",
+     "ps": 254,
+     "kw": 187,
+     "gearbox": "8-speed automatic",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2000,
+     "name": "2.0 L CAF484WQC1 I4 turbo, 187 kW, 390 Nm (2025 model year, from 2024)",
+     "ps": 254,
+     "kw": 187,
+     "gearbox": "8-speed automatic",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "hybrid",
+     "cc": 1500,
+     "name": "1.5 L E Hybrid + 96 kW PMSM; low-nickel Li-ion (60 cells); system output 153 kW",
+     "ps": 208,
+     "kw": 153,
+     "gearbox": "planetary eCVT",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2000,
+     "name": "Middle East (sold as Taurus): 2.0 L, 238 hp, 382 Nm",
+     "ps": 238,
+     "kw": null,
+     "gearbox": "8-speed automatic",
+     "drive": "FWD",
+     "market": "global"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ford_Mondeo_(fifth_generation)",
+    "https://zh.wikipedia.org/wiki/福特蒙迪欧"
+   ],
+   "notes": "Produced only in China by Changan Ford Chongqing from 2022; sold as Taurus in the Middle East and Cambodia. Trims: 2022 Fashion, Sport, ST-Line; later Fashion, Comfort, Deluxe, Extreme, Luxury, ST-Line.",
+   "miit_names": [
+    "福特蒙迪欧"
+   ]
+  },
+  {
+   "brand": "Ford",
+   "model": "Mondeo",
+   "native_name": "福特蒙迪欧",
+   "generation": "fourth generation (2013)",
+   "years": "2013–2022 (China June 2013 – December 2021)",
+   "facelifts": [
+    "2017 model year (China, previewed 2016)",
+    "2019 (Europe, 2020 model year)"
+   ],
+   "bodies": [
+    "sedan",
+    "liftback",
+    "estate"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1000,
+     "name": "1.0 L EcoBoost I3, 92 kW, 170 Nm (2015-2018)",
+     "ps": 125,
+     "kw": 92,
+     "gearbox": "6-speed manual",
+     "drive": "FWD",
+     "market": "EU"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1500,
+     "name": "1.5 L EcoBoost I4, 118 kW, 240 Nm (2014-2018)",
+     "ps": 160,
+     "kw": 118,
+     "gearbox": "6-speed manual or 6-speed automatic",
+     "drive": "FWD",
+     "market": "EU"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1500,
+     "name": "1.5 L EcoBoost I4, 121 kW, 240 Nm (2018)",
+     "ps": 165,
+     "kw": 121,
+     "gearbox": "6-speed manual",
+     "drive": "FWD",
+     "market": "EU"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2000,
+     "name": "2.0 L EcoBoost I4, 177 kW, 345 Nm (2014-2018)",
+     "ps": 241,
+     "kw": 177,
+     "gearbox": "6-speed automatic",
+     "drive": "FWD",
+     "market": "EU"
+    },
+    {
+     "fuel": "hybrid",
+     "cc": 2000,
+     "name": "2.0 L Duratec Atkinson 143 PS, 173 Nm + motor; 1.4 kWh Li-ion; system 138 kW, 300 Nm (2014-2022)",
+     "ps": 188,
+     "kw": 138,
+     "gearbox": "eCVT",
+     "drive": "FWD",
+     "market": "EU"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 1600,
+     "name": "1.6 L Duratorq, 84 kW, 285 Nm (2014-2015)",
+     "ps": 114,
+     "kw": 84,
+     "gearbox": "6-speed manual",
+     "drive": "FWD",
+     "market": "EU"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 1500,
+     "name": "1.5 L Duratorq, 88 kW, 270 Nm (2015-2018)",
+     "ps": 120,
+     "kw": 88,
+     "gearbox": "6-speed manual",
+     "drive": "FWD",
+     "market": "EU"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 2000,
+     "name": "2.0 L Duratorq, 110 kW, 350 Nm (2014-2018)",
+     "ps": 150,
+     "kw": 110,
+     "gearbox": "6-speed manual or 6-speed automatic",
+     "drive": "FWD or AWD",
+     "market": "EU"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 2000,
+     "name": "2.0 L Duratorq, 132 kW, 400 Nm (2015-2018)",
+     "ps": 180,
+     "kw": 132,
+     "gearbox": "6-speed manual or 6-speed automatic",
+     "drive": "FWD or AWD",
+     "market": "EU"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 2000,
+     "name": "2.0 L Duratorq twin-turbo, 154 kW, 450 Nm (2015-2018)",
+     "ps": 209,
+     "kw": 154,
+     "gearbox": "6-speed automatic",
+     "drive": "FWD",
+     "market": "EU"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 2000,
+     "name": "2.0 L EcoBlue, 142 kW, 400 Nm (2019-2022)",
+     "ps": 193,
+     "kw": 142,
+     "gearbox": "8-speed automatic",
+     "drive": "FWD",
+     "market": "EU"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 2000,
+     "name": "2.0 L EcoBlue, 110 kW, 370 Nm (2019-2022)",
+     "ps": 150,
+     "kw": 110,
+     "gearbox": "6-speed manual or 8-speed automatic",
+     "drive": "FWD",
+     "market": "EU"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ford_Mondeo_(fourth_generation)",
+    "https://zh.wikipedia.org/wiki/福特蒙迪欧"
+   ],
+   "notes": "Model code CD391; China production by Changan Ford Chongqing June 2013 - December 2021, China launch August 2013 (first market). Neither en nor zh says which engines the China version had (the zh engine table for Changan Ford is for the 2011 model of the previous generation), so all rows come from the en specification table, which is based on Spanish production, marked EU. China facelift (2017 MY) adds SYNC 3; powertrain not described.",
+   "miit_names": [
+    "福特蒙迪欧"
+   ]
+  },
+  {
+   "brand": "Ford",
+   "model": "Mustang Mach-E",
+   "native_name": "福特野马Mach-E",
+   "generation": "first generation (2020)",
+   "years": "2020– (China 2021–2025)",
+   "facelifts": [],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [
+    "Select",
+    "Premium",
+    "California Route 1",
+    "First Edition",
+    "GT",
+    "GT Performance Edition",
+    "Rally"
+   ],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "2020-22 Standard Range RWD/AWD: 75.7 kWh (68 kWh usable), 266 hp",
+     "ps": 266,
+     "kw": null,
+     "gearbox": null,
+     "drive": "RWD or AWD",
+     "market": "US"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "2020-22 Extended Range RWD: 98.8 kWh (88 kWh usable), 290 hp",
+     "ps": 290,
+     "kw": null,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "US"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "2020-22 Extended Range AWD: 98.8 kWh, 346 hp",
+     "ps": 346,
+     "kw": null,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "US"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "GT / GT Performance Edition: 98.8 kWh, 480 hp",
+     "ps": 480,
+     "kw": null,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "US"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "2024- Standard Range RWD: 75.7-78 kWh (70-72.6 kWh usable), 264 hp",
+     "ps": 264,
+     "kw": null,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "US"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "2024- Standard Range AWD: 75.7-78 kWh, 325 hp",
+     "ps": 325,
+     "kw": null,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "US"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "2024- Extended Range RWD: 98.8 kWh (88 kWh usable), 272 hp",
+     "ps": 272,
+     "kw": null,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "US"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "2024- Extended Range AWD: 98.8 kWh (88-91 kWh usable), 370 hp",
+     "ps": 370,
+     "kw": null,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "US"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ford_Mustang_Mach-E",
+    "https://zh.wikipedia.org/wiki/福特野馬Mach-E"
+   ],
+   "notes": "Built for China by Changan Ford in Chongqing 2021-2025, then discontinued in China due to poor sales. The specification tables are for US trims (EPA ranges), China versions are not described, so all rows US. zh infobox: 68-88 kWh, 198-358 kW. Outputs in hp only, kw null. Gearbox not stated.",
+   "miit_names": [
+    "福特野马Mach-E"
+   ]
+  },
+  {
+   "brand": "Ford",
+   "model": "Ranger",
+   "native_name": "福特游骑侠",
+   "generation": "fourth generation (P703; 2022)",
+   "years": "2022–",
+   "facelifts": [],
+   "bodies": [
+    "pickup"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 2300,
+     "name": "China: 2.3 L EcoBoost I4 turbo, base engine (en 260 hp; zh 194 kW)",
+     "ps": 264,
+     "kw": 194,
+     "gearbox": "6-speed manual (standard) or 8-speed automatic",
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 2300,
+     "name": "China: 2.3 L Duratorq diesel, 186 hp",
+     "ps": 186,
+     "kw": null,
+     "gearbox": "6-speed manual (standard) or 8-speed automatic",
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2300,
+     "name": "2.3 L EcoBoost I4 turbo, 270 hp (201 kW), 420 Nm",
+     "ps": 273,
+     "kw": 201,
+     "gearbox": "10-speed automatic",
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2700,
+     "name": "2.7 L EcoBoost V6 twin-turbo, 315 hp (235 kW), 542 Nm (2024-)",
+     "ps": 320,
+     "kw": 235,
+     "gearbox": "10-speed automatic",
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 3000,
+     "name": "Raptor: 3.0 L EcoBoost V6 twin-turbo, output market-dependent",
+     "ps": null,
+     "kw": null,
+     "gearbox": "10-speed automatic",
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 2000,
+     "name": "2.0 L EcoBlue I4 turbo, 170 hp (127 kW), 405 Nm",
+     "ps": 173,
+     "kw": 127,
+     "gearbox": "6-speed manual or 10-speed automatic",
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 2000,
+     "name": "2.0 L EcoBlue I4 twin-turbo, 205 hp (150 kW), 500 Nm",
+     "ps": 204,
+     "kw": 150,
+     "gearbox": "6-speed manual or 10-speed automatic",
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 3000,
+     "name": "3.0 L Power Stroke V6 turbo, 241 hp (179 kW), 600 Nm",
+     "ps": 243,
+     "kw": 179,
+     "gearbox": "10-speed automatic",
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 2300,
+     "name": "PHEV: 2.3 L EcoBoost + 75 kW motor, 11.7 kWh, 45 km EV; system 202 kW, 690 Nm (built in South Africa)",
+     "ps": 275,
+     "kw": 202,
+     "gearbox": null,
+     "drive": null,
+     "market": "global"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ford_Ranger_(T6)",
+    "https://zh.wikipedia.org/wiki/福特游骑侠_(T6)"
+   ],
+   "notes": "en \"Ford Ranger (fourth generation)\" redirects to Ford Ranger (T6), section Second generation (P703/RA; 2022); China model code P789, built by Jiangling Ford in Nanchang, introduced in China 2023. The China section says the 2.3 EcoBoost (260 hp, zh 194 kW) and the 2.3 Duratorq diesel (186 hp) with rear-wheel drive, 6-speed manual standard and optional 8-speed automatic, a layout not offered outside China. Doubt: the en text ties RWD grammatically to the diesel; zh says both are RWD. Global rows from the en powertrain table (kW given there).",
+   "miit_names": [
+    "福特游骑侠"
+   ]
+  },
+  {
+   "brand": "Ford",
+   "model": "Taurus",
+   "native_name": "福特金牛座",
+   "generation": "seventh generation, China (2015)",
+   "years": "2015–2022 (model years 2016–2022)",
+   "facelifts": [
+    "August 2019"
+   ],
+   "bodies": [
+    "sedan"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 2000,
+     "name": "2.0 L EcoBoost I4 turbo, 245 hp, 350 Nm (launch)",
+     "ps": 245,
+     "kw": null,
+     "gearbox": "6-speed automatic",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2700,
+     "name": "2.7 L EcoBoost V6 twin-turbo, 325 hp, 475 Nm (optional)",
+     "ps": 325,
+     "kw": null,
+     "gearbox": "6-speed automatic",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1500,
+     "name": "1.5 L CAF479QA3 I4 (added in 2016); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "6-speed automatic",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2000,
+     "name": "2019 facelift: 2.0 L turbo, 245 hp, 390 Nm",
+     "ps": 245,
+     "kw": null,
+     "gearbox": "8-speed automatic",
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ford_Taurus_(China)",
+    "https://zh.wikipedia.org/wiki/福特金牛座"
+   ],
+   "notes": "en \"Ford Taurus (seventh generation)\" redirects to Ford Taurus (China). Built by Changan Ford Hangzhou on the CD4 platform for China and (from 2020) GCC export; all engines described for the China car, marked CN. Outputs hp only, kw null.",
+   "miit_names": [
+    "福特金牛座"
+   ]
+  },
+  {
+   "brand": "Ford",
+   "model": "Territory",
+   "native_name": "福特领睿",
+   "generation": "Second generation (CX743MCA; 2022)",
+   "years": "2022–",
+   "facelifts": [],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1500,
+     "name": "China (Equator Sport 领睿): 1.5 L EcoBoost 4G15F6C I4 turbo, 125 kW (168 hp)",
+     "ps": 170,
+     "kw": 125,
+     "gearbox": "7-speed Magna wet DCT",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1500,
+     "name": "Export Territory: 1.5 L EcoBoost uprated by 17 PS to 160 PS",
+     "ps": 160,
+     "kw": null,
+     "gearbox": "7-speed wet DCT",
+     "drive": "FWD",
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1800,
+     "name": "1.8 L EcoBoost 4G18F6E I4 turbo (Americas and Middle East); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "7-speed wet DCT",
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "hybrid",
+     "cc": 1500,
+     "name": "1.5 L I4 Miller-cycle power-split hybrid (Mexico, Philippines, Taiwan, Laos); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "2-speed DHT",
+     "drive": null,
+     "market": "global"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ford_Territory_(China)",
+    "https://zh.wikipedia.org/wiki/福特领界"
+   ],
+   "notes": "Built by Jiangling Ford in Nanchang; in China it is the Equator Sport (领睿, two-row version of the Equator 领裕), Territory is the export name (also built in Taiwan and Vietnam). China output 125 kW from the Equator article (doubt: cross-article). Not stated whether the 160 PS figure applies in China, marked global.",
+   "miit_names": [
+    "福特领睿"
+   ]
+  },
+  {
+   "brand": "Ford",
+   "model": "Tourneo Custom",
+   "native_name": null,
+   "generation": "second generation",
+   "years": "2023–",
+   "facelifts": [],
+   "bodies": [
+    "MPV",
+    "van"
+   ],
+   "trims": [
+    "Active"
+   ],
+   "engines": [
+    {
+     "fuel": "diesel",
+     "cc": 2000,
+     "name": "2.0 L EcoBlue I4 diesel; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "6-speed manual or 8-speed automatic",
+     "drive": "FWD or 4WD",
+     "market": "EU"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 2500,
+     "name": "2.5 L Duratec PHEV I4; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "EU"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV: EKRA permanent magnet motor 100 or 160 kW, 415 Nm; 82.5 kWh NMC (64 kWh usable per infobox, 74 kWh usable per E-Transit Custom text), 380 km WLTP target",
+     "ps": 218,
+     "kw": 160,
+     "gearbox": null,
+     "drive": "RWD or AWD",
+     "market": "EU"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ford_Transit_Custom",
+    "(no zh article found)"
+   ],
+   "notes": "en \"Ford Tourneo Custom\" redirects to Ford Transit Custom, section Second generation (2023), built by Ford Otosan in Golcuk, Turkey; the article gives no China data for this generation. The China model in the article is the first generation (JMC Nanchang, from 2016; February 2023 facelift Transit V362 with 2.0 turbodiesel, 5-speed manual or 9-speed automatic), not this one, so no CN rows. EV figures are from the E-Transit Custom (panel van) paragraph; the text says the Tourneo MPV also gets an electric version. Doubt: usable battery 64 vs 74 kWh. No zh article.",
+   "miit_names": []
+  },
+  {
+   "brand": "Lincoln",
+   "model": "Aviator",
+   "native_name": "林肯飞行家",
+   "generation": "second generation (U611; 2019)",
+   "years": "2019–",
+   "facelifts": [
+    "2024 (2025 model year; Grand Touring PHEV dropped)"
+   ],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [
+    "Grand Touring"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 3000,
+     "name": "3.0 L EcoBoost V6 twin-turbo, 400 hp, 415 lbft",
+     "ps": 400,
+     "kw": null,
+     "gearbox": "10-speed 10R80 automatic",
+     "drive": "RWD or AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 3000,
+     "name": "Grand Touring PHEV: 3.0 L EcoBoost V6 twin-turbo + 75 kW PMSM; 13.6 kWh NMC (LGES); system 494 hp, 630 lbft",
+     "ps": 494,
+     "kw": null,
+     "gearbox": "10-speed modular hybrid transmission",
+     "drive": "AWD",
+     "market": "global"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lincoln_Aviator",
+    "https://zh.wikipedia.org/wiki/林肯飞行家"
+   ],
+   "notes": "Built in Chicago and by Changan Ford in Hangzhou; sold in China as 飞行家 after North America. The powertrain text is not tied to a market and does not say which versions China gets, so rows marked global. The Aviator EX8 (CX810, 2027) is a separate China-only PHEV/EREV and is not part of this row.",
+   "miit_names": [
+    "林肯飞行家"
+   ]
+  },
+  {
+   "brand": "Lincoln",
+   "model": "Corsair",
+   "native_name": "林肯冒险家",
+   "generation": "first generation (2019)",
+   "years": "2019– (US August 2019 – December 2025, China 2020–)",
+   "facelifts": [
+    "2022 (2023 model year; China version with own fascias and 27-inch display)",
+    "2026 (2027 model year, North America)"
+   ],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [
+    "Standard / Premiere",
+    "Reserve",
+    "Grand Touring"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 2000,
+     "name": "2.0 L EcoBoost I4 turbo, 250 hp, 275 lbft",
+     "ps": 250,
+     "kw": null,
+     "gearbox": "8-speed SelectShift 8F35/8F40 automatic",
+     "drive": "FWD or AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2300,
+     "name": "2.3 L EcoBoost I4 turbo, 295 hp, 310 lbft (dropped for 2023 in North America)",
+     "ps": 295,
+     "kw": null,
+     "gearbox": "8-speed automatic",
+     "drive": "AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 2500,
+     "name": "Grand Touring PHEV: 2.5 L Duratec iVCT Atkinson I4 163 hp + 96 kW front + 50 kW rear motors; 14.4 kWh NMC (Samsung SDI), 28 mi EPA; system 266 hp",
+     "ps": 266,
+     "kw": null,
+     "gearbox": "eCVT",
+     "drive": "AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "hybrid",
+     "cc": 2000,
+     "name": "2027 MY (North America, imported from Chongqing): 2.0 L I4 + two motors, system 305 hp",
+     "ps": 305,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "US"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lincoln_Corsair",
+    "https://zh.wikipedia.org/wiki/林肯冒险家"
+   ],
+   "notes": "Built in Louisville and by Changan Ford in Chongqing; China deliveries (冒险家) from May 2020. The powertrain section does not say which engines the China version has, so rows marked global. Outputs hp only, kw null.",
+   "miit_names": [
+    "林肯冒险家"
+   ]
+  },
+  {
+   "brand": "Lincoln",
+   "model": "Nautilus",
+   "native_name": "林肯航海家",
+   "generation": "Second generation (CDX707; 2024)",
+   "years": "2023–",
+   "facelifts": [
+    "2026 (2027 model year, revealed 13 August 2026)"
+   ],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 2000,
+     "name": "2.0 L EcoBoost I4 turbo, 250 hp, 280 lbft",
+     "ps": 250,
+     "kw": null,
+     "gearbox": "8-speed 8F35 automatic",
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "hybrid",
+     "cc": 2000,
+     "name": "Hybrid: 2.0 L EcoBoost I4 turbo (207 kW) + 140 kW PMSM; 1.1 kWh Li-ion; system 285 hp",
+     "ps": 285,
+     "kw": null,
+     "gearbox": "planetary eCVT (HF55)",
+     "drive": "AWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lincoln_Nautilus",
+    "https://zh.wikipedia.org/wiki/林肯航海家"
+   ],
+   "notes": "Built only by Changan Ford in Hangzhou; released in 2023 for the Chinese market, North America (from early 2024) and GCC import it from China. Both powertrains are stated for this China-built model, marked CN; the hp figures and EPA consumption in the same paragraph look like US data (doubt). All models AWD.",
+   "miit_names": [
+    "林肯航海家"
+   ]
+  },
+  {
+   "brand": "Lincoln",
+   "model": "Z",
+   "native_name": "林肯Z",
+   "generation": "first generation (2022)",
+   "years": "2022–",
+   "facelifts": [],
+   "bodies": [
+    "sedan"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 2000,
+     "name": "2.0 L CAF488WQC EcoBoost I4 turbo, 243 hp, 376 Nm",
+     "ps": 243,
+     "kw": null,
+     "gearbox": "8-speed automatic",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2000,
+     "name": "2024 MY: 2.0 L CAF484WQC1 I4 turbo; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "8-speed automatic",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "hybrid",
+     "cc": 2000,
+     "name": "Hybrid (2024): 2.0 L CAF484WQH1 I4 turbo; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "HF55 eCVT",
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lincoln_Z",
+    "https://zh.wikipedia.org/wiki/林肯Z"
+   ],
+   "notes": "English name Lincoln Zephyr; built by Changan Ford in Chongqing, on sale in China as Lincoln Z from March 2022. China-only, all CN. Output hp only.",
+   "miit_names": [
+    "林肯Z"
+   ]
+  },
+  {
+   "brand": "Avatr",
+   "model": "06",
+   "native_name": "阿维塔06",
+   "generation": "first generation (2025)",
+   "years": "2025–",
+   "facelifts": [
+    "2026 update (2027 model year: sedan cut to two powertrains, 45.06 kWh EREV and EV AWD dropped)"
+   ],
+   "bodies": [
+    "sedan",
+    "station wagon (06T, from 2026)"
+   ],
+   "trims": [
+    "06",
+    "06T"
+   ],
+   "engines": [
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "Kunlun EREV: 1.5 L JL469ZQ1 I4 turbo generator 115 kW + rear 231 kW ATDM01 PMSM, 367 Nm; 31.7 kWh (32.3 kWh gross) CATL Freevoy LFP, 230 km CLTC / 170 km WLTP; or 45.06 kWh (2025-26), 330 km CLTC; motor output",
+     "ps": 314,
+     "kw": 231,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV RWD: 252 kW XTDM39 PMSM, 365 Nm; 72.88 kWh (75.46 kWh gross) CATL Shenxing LFP, 800 V, 650 km CLTC",
+     "ps": 343,
+     "kw": 252,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV AWD (2025-26): 252 kW rear + 188 kW XTDM05 induction front, 645 Nm (table 590 hp); 72.88 kWh, 610 km CLTC (table 600 km); system output",
+     "ps": 598,
+     "kw": 440,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "06T EREV: JL469ZQ1 generator + 2x185 kW ATDM06 rear motors (Taihang), 690 Nm; 45.65 kWh Freevoy, 245 km WLTP / 330 km CLTC; system 496 hp",
+     "ps": 496,
+     "kw": null,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "06T EV RWD: 2x251 kW ATDM05 rear motors, 750 Nm; 75.46 kWh Shenxing, 652 km CLTC: 604 hp; with 89.33 kWh, 741 km CLTC: 673 hp",
+     "ps": 673,
+     "kw": null,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "06T EV AWD: 2x251 kW rear + 210 kW AYDM03 induction front, 996 Nm (text 955 hp); 89.33 kWh, 680 km CLTC; system output (infobox max 712 kW)",
+     "ps": 968,
+     "kw": 712,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Avatr_06",
+    "(no zh article found)"
+   ],
+   "notes": "Built in Chongqing by Avatr Technology (Changan, CATL, Huawei). No market other than China described, all CN. Infobox: EREV 231-370 kW, EV 252-712 kW. Doubt: EV AWD range 610 km (text) vs 600 km (table); 06T EV RWD outputs only in hp. After the 2026 update batteries listed as 32.3 kWh (EREV) and 75.46 kWh (EV), ranges unchanged. Single-speed reduction not stated for 06, gearbox null.",
+   "miit_names": [
+    "阿维塔06"
+   ]
+  },
+  {
+   "brand": "Avatr",
+   "model": "07",
+   "native_name": "阿维塔07",
+   "generation": "first generation (2024)",
+   "years": "2024–",
+   "facelifts": [],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [
+    "07",
+    "07L"
+   ],
+   "engines": [
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "Kunlun EREV RWD: 1.5 L JL469ZQ1 I4 turbo generator (en 154 hp; zh 115 kW) + rear 231 kW ATDM01 PMSM (310 hp), 367 Nm; 39.05 kWh CATL Freevoy LFP/Na-ion, 245 km CLTC (table 230 km); 52.4 kWh Shenxing expected 2025 (325 km); motor output",
+     "ps": 314,
+     "kw": 231,
+     "gearbox": "single-speed reduction",
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "Kunlun EREV AWD: JL469ZQ1 generator + rear 231 kW + front 131 kW AYDM01 induction (176 hp); 39.05 kWh, 245 km CLTC (table 220 km); combined output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "single-speed reduction",
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV RWD: 252 kW XTDM39 PMSM (338 hp), 365 Nm; 82.16 kWh CATL Shenxing LFP, 800 V, 650 km CLTC",
+     "ps": 343,
+     "kw": 252,
+     "gearbox": "single-speed reduction",
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV AWD: 252 kW rear + 188 kW XYDM05 induction front (252 hp), 280 Nm front; 82.16 kWh, 610 km CLTC; system output (infobox max 440 kW)",
+     "ps": 598,
+     "kw": 440,
+     "gearbox": "single-speed reduction",
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "07L EV RWD: ATDM14 PMSM 409 hp, 435 Nm; 89.33 kWh Shenxing LFP, 725 km CLTC",
+     "ps": 409,
+     "kw": null,
+     "gearbox": "single-speed reduction",
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "07L EV tri-motor AWD: 2x ATDM05 rear + AYDM03 front, 955 hp, 996 Nm; 89.33 kWh, 650 km CLTC",
+     "ps": 955,
+     "kw": null,
+     "gearbox": "single-speed reduction",
+     "drive": "AWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Avatr_07",
+    "https://zh.wikipedia.org/wiki/阿维塔科技"
+   ],
+   "notes": "Unveiled at Chengdu Auto Show 30 August 2024, launched 26 September 2024, built in Chongqing; all CN. No own zh article, the zh Avatr Technology article (section 阿维塔07) gives 115 kW range extender and motors 231 kW or 131+231 kW (EREV), 252 kW or 188+252 kW (EV). Doubt: EREV CLTC electric range 245 km (text) vs 230 / 220 km (table). 07L outputs hp only.",
+   "miit_names": [
+    "阿维塔07"
+   ]
+  },
+  {
+   "brand": "Avatr",
+   "model": "11",
+   "native_name": "阿维塔11",
+   "generation": "first generation (2022)",
+   "years": "2022–",
+   "facelifts": [],
+   "bodies": [
+    "coupe SUV"
+   ],
+   "trims": [
+    "Avatr 011 MMW (limited, 500 units)"
+   ],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV RWD: single motor 230 kW; 90.38 kWh or 116.79 kWh CATL NMC, 750 V, 555-730 km CLTC",
+     "ps": 313,
+     "kw": 230,
+     "gearbox": "1-speed direct-drive reduction",
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV AWD: front 261 hp + rear 309 hp = 570 hp, 650 Nm; 90.38 / 116.79 kWh NMC, 555 / 680 km CLTC; system output (infobox 425 kW)",
+     "ps": 578,
+     "kw": 425,
+     "gearbox": "1-speed direct-drive reduction",
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "Kunlun EREV: 1.5 L JL469ZQ1 I4 turbo generator; CATL Freevoy battery, 1065 km combined CLTC, 6.2 L/100 km WLTC charge-sustaining (zh); outputs and capacity not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "1-speed direct-drive reduction",
+     "drive": null,
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Avatr_11",
+    "https://zh.wikipedia.org/wiki/阿維塔11"
+   ],
+   "notes": "Formerly Avatr E11; launched in China 8 August 2022, built in Chongqing; exported (Thailand, Nepal, Qatar, Brunei, Pakistan) with the same batteries. EREV appears only in the en infobox; details from the zh Avatr Technology article. zh text gives 578 hp total (265 + 313 hp) vs en 570 hp (doubt).",
+   "miit_names": [
+    "阿维塔11"
+   ]
+  },
+  {
+   "brand": "Avatr",
+   "model": "12",
+   "native_name": "阿维塔12",
+   "generation": "first generation (2023)",
+   "years": "2023–",
+   "facelifts": [
+    "2026 update (revealed 20 March 2026, sales from 8 April 2026)"
+   ],
+   "bodies": [
+    "sedan"
+   ],
+   "trims": [
+    "Avatr 012 (limited, 700 units)"
+   ],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV RWD 2023-24: 230 kW TZ210XY584 PMSM (table 309 hp, text 313 hp), 370 Nm; 94.53 kWh CATL NMC, 700 km CLTC",
+     "ps": 313,
+     "kw": 230,
+     "gearbox": "1-speed direct-drive",
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV AWD 2023-24: + 195 kW YS210XY584 induction front, 650 Nm; 94.53 kWh, 650 km CLTC; system 570 hp (table; text 578 hp)",
+     "ps": 570,
+     "kw": null,
+     "gearbox": "1-speed direct-drive",
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV RWD 2025-26: 237 kW TZ210XYA02 PMSM (318 hp), 396 Nm; 94.53 kWh, 755 km CLTC",
+     "ps": 322,
+     "kw": 237,
+     "gearbox": "1-speed direct-drive",
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV AWD 2025-26: + 165 kW YS210XYA01 induction front, 687 Nm; 705 km CLTC; system 539 hp",
+     "ps": 539,
+     "kw": null,
+     "gearbox": "1-speed direct-drive",
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV 2026-: 2x251 kW ATDM05 rear motors (Taihang 2.0), 750 Nm; 98.07 kWh CATL NMC, 6C, 735 km CLTC; system 673 hp",
+     "ps": 673,
+     "kw": null,
+     "gearbox": "1-speed direct-drive",
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV tri-motor 2026-: 2x251 kW rear + 210 kW AYDM03 front, 996 Nm; 98.07 kWh, 670 km CLTC; system 955 hp",
+     "ps": 955,
+     "kw": null,
+     "gearbox": "1-speed direct-drive",
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "EREV RWD (2025-): 1.5 L JL469ZQ1 I4 turbo generator 154 hp (up to 110 kW) + 231 kW ATDM01/ATDM03 PMSM (310 hp); 39.05 kWh LFP 245 km CLTC, from 2026 52.01 kWh 356 km; motor output",
+     "ps": 314,
+     "kw": 231,
+     "gearbox": "1-speed direct-drive",
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "EREV dual rear motor (2026-): JL469ZQ1 + 2x200 kW ATDM06, 690 Nm; 52.01 kWh, 350 km CLTC; system 536 hp",
+     "ps": 536,
+     "kw": null,
+     "gearbox": "1-speed direct-drive",
+     "drive": "RWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Avatr_12",
+    "https://zh.wikipedia.org/wiki/阿维塔科技"
+   ],
+   "notes": "Created for the Chinese market (debut August 2023; shown at IAA 2023; Qatar from 2025); built in Chongqing; all CN. No own zh article, zh Avatr Technology article has a short section without powertrain data. Doubts: launch AWD 570 hp (table) vs 578 hp (text); RWD 309 vs 313 hp. Avatr 012: dual motor 402 kW, 93.4 kWh, 650 km CLTC (not added as a row).",
+   "miit_names": [
+    "阿维塔12"
+   ]
+  },
+  {
+   "brand": "Deepal",
+   "model": "G318",
+   "native_name": "深蓝G318",
+   "generation": "first generation (2024)",
+   "years": "2024–",
+   "facelifts": [
+    "2026 model year (refreshed front and rear, Huawei Qiankun ADS 5 Pro)"
+   ],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "EREV RWD: 1.5 L JL469ZQ1 I4 turbo generator 148 hp + rear 185 kW XTDM33 motor (248 hp); 18.4 or 35.1 kWh",
+     "ps": 252,
+     "kw": 185,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "EREV 4WD: JL469ZQ1 generator + front 131 kW AYDM01 + rear 185 kW; 18.4 or 35.1 kWh; system 424 hp",
+     "ps": 424,
+     "kw": null,
+     "gearbox": null,
+     "drive": "4WD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Deepal_G318",
+    "https://zh.wikipedia.org/wiki/深蓝汽车"
+   ],
+   "notes": "Sales from Q1 2024 (zh: launched 18 March 2024), built in Nanjing; China only, all CN. No own zh article, zh Deepal brand article gives launch date and class. Batteries not mapped to layouts.",
+   "miit_names": [
+    "深蓝G318"
+   ]
+  },
+  {
+   "brand": "Deepal",
+   "model": "L06",
+   "native_name": "深蓝L06",
+   "generation": "first generation (2025)",
+   "years": "2025–",
+   "facelifts": [],
+   "bodies": [
+    "sedan"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV: 268 hp motor; 56.12 kWh LFP (560 km CLTC) or 68.82 kWh LFP CATL (670 km CLTC); 163-227 kW DC",
+     "ps": 268,
+     "kw": null,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "EREV: 1.5 L I4 naturally aspirated generator 97 hp + 235 hp motor; 28.39 kWh LFP, 180 km CLTC (text 112 mi)",
+     "ps": 235,
+     "kw": null,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Deepal_L06",
+    "https://zh.wikipedia.org/wiki/深蓝汽车"
+   ],
+   "notes": "Model code C518; pre-sales from 31 October 2025; China, all CN. Outputs hp only. Doubt: EREV electric range 180 km (infobox, CLTC) vs 112 mi = 180 km (text) consistent; cycle for text not stated.",
+   "miit_names": [
+    "深蓝L06"
+   ]
+  },
+  {
+   "brand": "Deepal",
+   "model": "L07",
+   "native_name": "深蓝L07",
+   "generation": "first generation (2024)",
+   "years": "2024–",
+   "facelifts": [
+    "2026 model year update (13 August 2025)"
+   ],
+   "bodies": [
+    "liftback"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV 2024-25: 185 kW XTDM33 PMSM, 310 Nm; 56.1 kWh CATL LFP, 530 km CLTC",
+     "ps": 252,
+     "kw": 185,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "EREV 2024-25: 1.5 L JL469Q1 port-injected I4 generator 72 kW + XTDM16 motor 160 kW (28.4 kWh CATL LFP, 230 km CLTC) or 190 kW (35.1 kWh, 300 km); motor output (higher)",
+     "ps": 258,
+     "kw": 190,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV 2026: 200 kW XTDM67, 290 Nm; 56.12 kWh (550 km CLTC) or 68.82 kWh LFP (660 km; table 62.8 kWh)",
+     "ps": 272,
+     "kw": 200,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "EREV 2026: JL469Q1 generator + XTDM67 motor, 290 Nm; 28.4 kWh, 240 km CLTC, 1500 km total; motor 200 kW (text) / 175 kW (table)",
+     "ps": 272,
+     "kw": 200,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Deepal_SL03#Deepal_L07",
+    "https://zh.wikipedia.org/wiki/深蓝汽车"
+   ],
+   "notes": "en \"Deepal L07\" redirects to the Deepal L07 section of the Deepal SL03 article: Huawei-equipped sister model of the SL03, introduced September 2024, sold in China. The Thai \"L07\" (58.89 / 66.8 kWh) is the SL03, not this model, so it is in the SL03 row. Doubts: 2024-25 EREV text says 190 kW XTDM16 with both batteries, table 160 kW with 28.4 kWh; 2026 EREV motor 200 kW (text) vs 175 kW (table); 2026 big battery 68.82 kWh (text) vs 62.8 kWh (table). Gearbox not stated.",
+   "miit_names": [
+    "深蓝L07"
+   ]
+  },
+  {
+   "brand": "Deepal",
+   "model": "S07",
+   "native_name": "深蓝S07",
+   "generation": "first generation (2023)",
+   "years": "2023–",
+   "facelifts": [
+    "July 2024 (renamed S7 to S07)",
+    "2025 (Huawei Qiankun variants)",
+    "2026 model year (major styling update)"
+   ],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [
+    "Iconic Edition"
+   ],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV 2023: 218 hp or 258 hp motor; 66.8 kWh NMC CALB / 79.97 kWh NMC CALB / 68.8 kWh LFP CATL (from 2024); 520 or 620 km CLTC",
+     "ps": 258,
+     "kw": null,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "EREV 2023: 1.5 L JL473QJ I4 generator 95 hp + 238 hp motor; 18.99 kWh LFP CALB or 31.73 kWh LFP CATL, 121 or 200 km CLTC; 4.95 L/100 km",
+     "ps": 238,
+     "kw": null,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "EREV 2024 facelift: JL473QJ generator 70 kW + 175 kW motor; 39.05 kWh CATL Shenxing, 215 or 285 km; motor output",
+     "ps": 238,
+     "kw": 175,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV 2024 facelift: 160 kW motor",
+     "ps": 218,
+     "kw": 160,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Export (Thailand, Australia, Mexico, South Africa, Indonesia, Brunei): 66.8 or 79.97 kWh NMC; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "global"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Deepal_S07",
+    "https://zh.wikipedia.org/wiki/深蓝汽车"
+   ],
+   "notes": "Formerly Deepal S7 (until 2024), model code C673; production from 31 May 2023 in Nanjing (also Rayong, Thailand and Purwakarta, Indonesia). China-launched model; the article does not split the launch powertrains by market, marked CN. 2026 facelift: EREV 31.73 / 39.05 kWh (230 / 300 km CLTC), EV 68.82 kWh (550 km), motors not stated. Europe EREV battery 18.4 kWh CALB (infobox). Infobox EV 218-258 hp. Hydrogen version mentioned only in the zh brand article.",
+   "miit_names": [
+    "深蓝S07",
+    "深蓝S7"
+   ]
+  },
+  {
+   "brand": "Deepal",
+   "model": "S09",
+   "native_name": "深蓝S09",
+   "generation": "first generation (2025)",
+   "years": "2025–",
+   "facelifts": [],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "EREV RWD: 1.5 L JL469ZQ1 I4 turbo generator + rear 231 kW ATMD02 motor (310 hp); 40.18 kWh CATL LFP, 800 V; motor output",
+     "ps": 314,
+     "kw": 231,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "EREV AWD: JL469ZQ1 generator + rear 231 kW + front 131 kW AYDM01 (176 hp); 40.18 kWh; combined output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Deepal_S09",
+    "https://zh.wikipedia.org/wiki/深蓝汽车"
+   ],
+   "notes": "Model code D587; launched 22 May 2025, EREV only, China; all CN. Infobox writes the battery as \"40.18 kW\", text \"40.18 kW LFP battery\" (read as kWh, doubt). Generator output not stated.",
+   "miit_names": [
+    "深蓝S09"
+   ]
+  },
+  {
+   "brand": "Deepal",
+   "model": "SL03",
+   "native_name": "深蓝SL03",
+   "generation": "first generation (2022)",
+   "years": "2022–",
+   "facelifts": [],
+   "bodies": [
+    "liftback"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV: 218 hp motor; 56.12 kWh CATL LFP, up to 700 km (infobox 515-705 km)",
+     "ps": 218,
+     "kw": null,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "EREV: 1.5 L JL473QJ I4 naturally aspirated generator + motor, 258 hp; NMC battery by Changan New Energy (infobox 18.99 kWh NMC CALB), up to 1200 km total",
+     "ps": 258,
+     "kw": null,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Hydrogen fuel cell (FCEV) version with hydrogen electrochemical generator, 200 km; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Thailand (sold as L07 S): 160 kW, 320 Nm; 58.89 kWh LFP CALB, 475 km NEDC",
+     "ps": 218,
+     "kw": 160,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "global"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Thailand (sold as L07): 190 kW, 320 Nm; 66.8 kWh NMC CALB, 540 km NEDC",
+     "ps": 258,
+     "kw": 190,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "global"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Deepal_SL03",
+    "https://zh.wikipedia.org/wiki/深蓝汽车"
+   ],
+   "notes": "Model code C385; first Deepal model (zh: announced 13 April 2022, launched 25 July 2022, pure EV, EREV and hydrogen versions); built in Chongqing. FCEV is a hydrogen fuel cell car; the allowed fuel list has no hydrogen, written as electric with the type in the name (doubt). The EREV 258 hp is stated for \"generator and electric motor\" together (doubt whether system or motor). Thai rows from the L07 table (outside China), marked global. Infobox also lists JL469Q1 and batteries 28.39-79.97 kWh, which belong to the L07 versions.",
+   "miit_names": [
+    "深蓝SL03"
+   ]
+  },
+  {
+   "brand": "Skyworth",
+   "model": "EV6",
+   "native_name": "创维EV6",
+   "generation": "first generation (2021)",
+   "years": "2021–",
+   "facelifts": [
+    "2023 model year (86 kWh battery)"
+   ],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV: front motor 150 kW (204 hp); 55 kWh (base, 410 km NEDC) / 72 kWh (520 km NEDC) / 86 kWh (2023 MY, 620 km CLTC); 88 kWh announced",
+     "ps": 204,
+     "kw": 150,
+     "gearbox": "1-speed direct drive",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1500,
+     "name": "HT-i PHEV (2022): 1.5 L DFSK F31A I4 naturally aspirated 81 kW, 135 Nm + 130 kW motor; 21.68 kWh (115 km) or 32.76 kWh (205 km); engine output",
+     "ps": 110,
+     "kw": 81,
+     "gearbox": "1-speed direct drive",
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Skyworth_EV6",
+    "(no zh article found)"
+   ],
+   "notes": "Introduced as Skywell ET5 (revealed October 2020, renamed April 2021, launched July 2021), built in Nanjing; abroad as Skywell ET5 (Poland etc.), BE11 (UK), Elaris Beo, Imperium SEV and others. The text says all models have the 150 kW motor; export battery choices (72 / 86 kWh) are described for \"some markets\". Marked CN. Doubt: the text calls the HT-i system \"DM-i by BYD\", the infobox gives a DFSK F31A engine. zh \"創維EV6\" is a red link (no article).",
+   "miit_names": [
+    "创维EV6",
+    "创维HT-i"
+   ]
+  },
+  {
+   "brand": "GAC Trumpchi",
+   "model": "Empow",
+   "native_name": "影豹",
+   "generation": "first generation (2021)",
+   "years": "2021–",
+   "facelifts": [],
+   "bodies": [
+    "sedan"
+   ],
+   "trims": [
+    "270T",
+    "R 400T",
+    "R x ABT",
+    "Hybrid"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1500,
+     "name": "270T: 1.5 L 4A15J2 I4 turbo, 125 kW (table also 130 kW), 270 Nm",
+     "ps": 170,
+     "kw": 125,
+     "gearbox": "7-speed DCT",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2000,
+     "name": "R 400T (from April 2023): 2.0 L 4B20J3 I4 turbo, 195 kW, 400 Nm",
+     "ps": 265,
+     "kw": 195,
+     "gearbox": "8-speed Aisin automatic",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "hybrid",
+     "cc": 2000,
+     "name": "Hybrid (late 2022): 2.0 L 4B20L1 Atkinson I4 103 kW, 180 Nm + 134 kW PMSM, 300 Nm; 2.076 kWh Li-ion; system output 175 kW",
+     "ps": 238,
+     "kw": 175,
+     "gearbox": "e-CVT",
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Trumpchi_Empow",
+    "(no zh article found)"
+   ],
+   "notes": "Chinese name 影豹; GAC Empow abroad, Dodge Attitude in Mexico (2024). China prices given for all three versions, marked CN. Table gives 125 and 130 kW for the 1.5 turbo (two ratings, not explained). Front-wheel drive only.",
+   "miit_names": [
+    "影豹"
+   ]
+  },
+  {
+   "brand": "GAC Trumpchi",
+   "model": "GS3",
+   "native_name": "影速",
+   "generation": "Second generation (2023)",
+   "years": "2023–",
+   "facelifts": [],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1500,
+     "name": "1.5 L 4A15J2 I4 turbo, 130 kW, 270 Nm",
+     "ps": 177,
+     "kw": 130,
+     "gearbox": "7-speed DCT",
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1500,
+     "name": "Australia (GAC Emzoom): 1.5 L turbo, 125 kW, 270 Nm",
+     "ps": 170,
+     "kw": 125,
+     "gearbox": "7-speed DCT",
+     "drive": null,
+     "market": "global"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Trumpchi_GS3",
+    "(no zh article found)"
+   ],
+   "notes": "Launched in China 20 February 2023 as Trumpchi GS3 Yingsu (影速); abroad GS3 Emzoom / Emzoom, Itala 35 (Italy); built in Guangzhou and Kuala Lumpur. Drive not stated.",
+   "miit_names": [
+    "影速"
+   ]
+  },
+  {
+   "brand": "GAC Trumpchi",
+   "model": "GS4",
+   "native_name": null,
+   "generation": "Fifth generation (2026)",
+   "years": "2026–",
+   "facelifts": [],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1500,
+     "name": "1.5 L 4A15J2 I4 turbo (Guangzhou Qisheng), 1497 cc, 174 hp (168 hp net)",
+     "ps": 174,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Trumpchi_GS4",
+    "(no zh article found)"
+   ],
+   "notes": "Infobox name Trumpchi GS4 V; debuted June 2026, a rebadged Aion i60 with a petrol engine. Doubt: the paragraph calls it \"the fourth generation\" in the dimension text although it is the Fifth generation section. Gearbox and drive not stated. Output hp only.",
+   "miit_names": []
+  },
+  {
+   "brand": "GAC Trumpchi",
+   "model": "GS8",
+   "native_name": "传祺GS8",
+   "generation": "Second generation (2021)",
+   "years": "2021–",
+   "facelifts": [],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [
+    "GS8 2.0T",
+    "GS8 Hybrid",
+    "ES9 (PHEV)"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 2000,
+     "name": "2.0 L 4B20J1 I4 turbo, 185 kW, 400 Nm",
+     "ps": 252,
+     "kw": 185,
+     "gearbox": "8-speed Aisin AWF8F35 automatic",
+     "drive": "FWD or AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "hybrid",
+     "cc": 2000,
+     "name": "GS8 Hybrid: 2.0 L 4B20J2 I4 turbo + Toyota THS, 134 kW + 40 kW motors (zh); 1.6 kWh NiMH; system 174 kW, 391 Nm",
+     "ps": 237,
+     "kw": 174,
+     "gearbox": "Toyota e-CVT",
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 2000,
+     "name": "ES9 PHEV (2023-): 2.0 L turbo + 134 kW motor; 25.57 kWh NMC, 110 km WLTC / 143 km CLTC; system 274 kW, 630 Nm",
+     "ps": 373,
+     "kw": 274,
+     "gearbox": "2-speed DHT",
+     "drive": null,
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Trumpchi_GS8",
+    "https://zh.wikipedia.org/wiki/传祺GS8"
+   ],
+   "notes": "Unveiled July 2021 on GPMA-L (ES9 on i-GPMA). Exported (Mexico, Middle East, Italy as Itala 61); the article does not split engines by market, the car is a China-made Trumpchi, marked CN. Doubt: zh infobox gives 274 kW for the hybrid (油電混合版) and 250 kW for the ES9, en gives 174 kW hybrid and 274 kW ES9; en used. AWD stated only for the 2.0T (top speed by FWD/AWD).",
+   "miit_names": [
+    "传祺GS8",
+    "传祺ES9"
+   ]
+  },
+  {
+   "brand": "GAC Trumpchi",
+   "model": "Xiangwang S7",
+   "native_name": "向往S7",
+   "generation": "first generation (2025)",
+   "years": "2025–",
+   "facelifts": [],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1500,
+     "name": "GMC 3.0 PHEV: 1.5 L 4A15J1/4A15M3 I4 turbo 118 kW + front motor 170 kW (dual motors 250 kW); 21.3 / 36.3 kWh LFP (infobox 36.3-38.8 kWh), up to 205 km CLTC; system 288-368 kW",
+     "ps": 500,
+     "kw": 368,
+     "gearbox": "single-speed DHT",
+     "drive": "FWD or AWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Trumpchi_Xiangwang_S7",
+    "(no zh article found)"
+   ],
+   "notes": "Presented November 2024 (Guangzhou), sold in China from March 2025; GAC GS7 abroad. Combined output range 288-368 kW (infobox), not mapped to layouts; kw holds the top value. Doubt: battery 21.3 / 36.3 kWh (text) vs 36.3-38.8 kWh (infobox); the text calls CLTC a WLTP cycle.",
+   "miit_names": [
+    "向往S7"
+   ]
+  },
+  {
+   "brand": "GAC Trumpchi",
+   "model": "Xiangwang S9",
+   "native_name": "向往S9",
+   "generation": "first generation (2025)",
+   "years": "2025–",
+   "facelifts": [],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [
+    "5-seater",
+    "6-seater"
+   ],
+   "engines": [
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1500,
+     "name": "GMC 3.0 PHEV: 1.5 L 4A15J1/4A15M3 I4 turbo (infobox 118 kW, text 160 hp) + two motors (base motor 231 hp); 44.5 kWh LFP Magazine Battery, 252 km CLTC; system 392 hp (base) / 501 hp (top), infobox 288-368 kW",
+     "ps": 500,
+     "kw": 368,
+     "gearbox": "single-speed DHT",
+     "drive": "AWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Trumpchi_Xiangwang_S9",
+    "(no zh article found)"
+   ],
+   "notes": "Presented April 2025 (Shanghai), launched in China September 2025; based on the GS8/ES9 with Huawei technology. Infobox lists FWD and AWD layouts, the text gives AWD outputs. kw holds the infobox top value; hp figures in the name.",
+   "miit_names": [
+    "向往S9"
+   ]
+  },
+  {
+   "brand": "GAC Trumpchi",
+   "model": "Yue 7",
+   "native_name": "传祺越7",
+   "generation": "first generation (2026)",
+   "years": "2026–",
+   "facelifts": [],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1500,
+     "name": "GMC 3.0 PHEV FWD: 1.5 L 4A15J4 I4 turbo 161 hp (167 hp gross), 245 Nm + front 275 hp PMSM (205 kW TZ210XYT751); 28.3 kWh LFP Zenergy, 116 km WLTP / 161 km CLTC",
+     "ps": 279,
+     "kw": 205,
+     "gearbox": "2-speed DHT",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1500,
+     "name": "GMC 3.0 PHEV AWD: 4A15J4 + front 205 kW + rear 220 kW TZ220XYYX11 (295 hp); 46.0 kWh CATL NMC (infobox 45.975 kWh), up to 189 km WLTP / 261 km CLTC; system 570 hp",
+     "ps": 570,
+     "kw": null,
+     "gearbox": "2-speed DHT",
+     "drive": "AWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/GAC_Yue_7",
+    "(no zh article found)"
+   ],
+   "notes": "en \"Trumpchi Yue 7\" redirects to GAC Yue 7; model code T75; Chinese name 传祺越7 (pinyin yue 7); debut 2026 Beijing Auto Show, on sale 22 September 2026; GAC XT80 in GCC. FWD kw is the front motor (no system figure); AWD total in hp only. Doubt: the text says the 46.0 kWh pack is used by \"all other variants\", not only AWD.",
+   "miit_names": [
+    "传祺越7"
    ]
   }
  ]
