@@ -49395,7 +49395,7 @@
    "brand": "Dorcen",
    "model": "G60",
    "native_name": null,
-   "generation": "first generation",
+   "generation": "first generation (2018)",
    "years": "Production 2018–2021; launched March 2019 in China at 59,900–69,900 yuan; G60E revealed at the 2019 Shanghai Auto Show, single trim at 181,800 yuan",
    "facelifts": [],
    "bodies": [
@@ -49429,14 +49429,14 @@
    "sources": [
     "https://en.wikipedia.org/wiki/Dorcen_G60"
    ],
-   "notes": "Only the en article; no zh article on the model (zh brand article 大乘汽車 shows the model name only in a photo caption, so native_name null). Based on the Zotye Domy X5. Gearbox null: infobox lists 5-speed manual and CVT, not tied to engines. Drive FWD from the infobox layout (front-engine, front-wheel drive) on the petrol rows; G60E left null because the layout is written for the engine car. G60E: kW given, ps = round(85*1.36) = 116. Doubt: the G60E text says revealed at the 2019 Shanghai show with a single trim priced 181,800 yuan, a start of sales is not stated in other words. Market CN: China-only, launched in China, no other market named. cc not stated. 25.12: G60E removed: shown at a 2019 show, start of sales not stated.",
+   "notes": "Only the en article; no zh article on the model (zh brand article 大乘汽車 shows the model name only in a photo caption, so native_name null). Based on the Zotye Domy X5. Gearbox null: infobox lists 5-speed manual and CVT, not tied to engines. Drive FWD from the infobox layout (front-engine, front-wheel drive) on the petrol rows; G60E left null because the layout is written for the engine car. G60E: kW given, ps = round(85*1.36) = 116. Doubt: the G60E text says revealed at the 2019 Shanghai show with a single trim priced 181,800 yuan, a start of sales is not stated in other words. Market CN: China-only, launched in China, no other market named. cc not stated. 25.12: G60E removed: shown at a 2019 show, start of sales not stated. 25.12: generation key renamed to match the factory tables (asia-small 5cc83535).",
    "miit_names": []
   },
   {
    "brand": "Dorcen",
    "model": "G60s",
    "native_name": null,
-   "generation": "first generation",
+   "generation": "first generation (2019)",
    "years": "Production 2019–2021 (model years 2019–2021); introduced at the brand debut in 2018, production version launched January 2019",
    "facelifts": [],
    "bodies": [
@@ -49458,14 +49458,14 @@
    "sources": [
     "https://en.wikipedia.org/wiki/Dorcen_G60s"
    ],
-   "notes": "Only the en article; no zh article on the model, Chinese name only in citation titles, so native_name null. Based on the Hanteng X5. ps = round(110*1.36) = 150. Gearbox null: 6-speed manual and 8-speed semi-automatic both offered for the one engine. Drive FWD from the infobox layout. Market null: the article does not name the market of the Dorcen G60s (assembly Jiangxi, China) and names Europe for the Elaris Leo (aka), for which it gives no powertrain data, so no Elaris row. cc not stated.",
+   "notes": "Only the en article; no zh article on the model, Chinese name only in citation titles, so native_name null. Based on the Hanteng X5. ps = round(110*1.36) = 150. Gearbox null: 6-speed manual and 8-speed semi-automatic both offered for the one engine. Drive FWD from the infobox layout. Market null: the article does not name the market of the Dorcen G60s (assembly Jiangxi, China) and names Europe for the Elaris Leo (aka), for which it gives no powertrain data, so no Elaris row. cc not stated. 25.12: generation key renamed to match the factory tables (asia-small 5cc83535).",
    "miit_names": []
   },
   {
    "brand": "Dorcen",
    "model": "G70S",
    "native_name": null,
-   "generation": "first generation",
+   "generation": "first generation (2018)",
    "years": "Production 2018–2021; revealed September 2018 in China, priced 119,900–149,900 yuan (Dorcen brand article: put on sale immediately at the brand launch, September 2018); design previewed as the Zotye Domy X7 S in November 2017",
    "facelifts": [],
    "bodies": [
@@ -49488,7 +49488,7 @@
     "https://en.wikipedia.org/wiki/Dorcen_G70S",
     "https://en.wikipedia.org/wiki/Dorcen"
    ],
-   "notes": "Only the en article; no zh article on the model, Chinese name only in citation titles and photo captions, so native_name null. Based on the Zotye Domy X7. Power only in hp, put in ps, kw null. Gearbox: one gearbox in the infobox and the text ties the 8-speed automatic to this engine. Drive FWD from the infobox layout. Market CN: revealed in China with prices in yuan, no other market named. cc not stated. Doubt: the text sentence says the gearbox is 'producing 177hp', read as the engine output.",
+   "notes": "Only the en article; no zh article on the model, Chinese name only in citation titles and photo captions, so native_name null. Based on the Zotye Domy X7. Power only in hp, put in ps, kw null. Gearbox: one gearbox in the infobox and the text ties the 8-speed automatic to this engine. Drive FWD from the infobox layout. Market CN: revealed in China with prices in yuan, no other market named. cc not stated. Doubt: the text sentence says the gearbox is 'producing 177hp', read as the engine output. 25.12: generation key renamed to match the factory tables (asia-small 5cc83535).",
    "miit_names": []
   }
  ]
