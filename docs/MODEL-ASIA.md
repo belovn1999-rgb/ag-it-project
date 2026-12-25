@@ -424,6 +424,8 @@
 
 ## 8. Журнал
 
+- 2026-12-25 — Китай: 10 таблиц Dongfeng Aeolus (L7, L8, L8+, L8Y, E80, Haohan, Haoji, Yixuan и др.; `asia-china` `e55f72ee`), в кэше 687 таблиц; 9 поколений Aeolus без строки — в сбор из Википедии (Claude).
+
 - 2026-12-25 — Китай: 33 таблицы BYD 2018–2023 из web.archive.org (Tang, Qin, Qin Pro, Song, Song Max, Song Pro, Yuan, F3, e1, e2, e3, e5; `asia-china` `f56b8e09`), в кэше 677 таблиц; топ-30 с 2015: мотор 47, мощность 27, коробка 23, привод 28 % (было 46 / 26 / 22 / 27); 11 старых поколений BYD без строки — в сбор из Википедии; у главных моделей топ-30 (Song Plus, Seagull первого поколения, Yuan Plus, Han, Destroyer 05) архивных таблиц пока нет (Claude).
 
 - 2026-12-25 — Китай: таблицы Rising F7 и R7, Ford Edge Plus 2021–2022, Hyundai Santa Fe 2016, Elantra XD, Mingyu и другие (`vin-asia-full` `f702f19a`), в кэше 644 таблицы; 20 поколений без строки (Dayun, Ford Edge, Escape, Everest, Geely Binrui, Hyundai Creta, Elantra XD, Mingyu, Santa Fe DM, Tucson LM, Livan 7, Onvo L60 и L90, Rising F7 и R7, Yuanhang H8, H9, Y6, Y7) — в сбор из Википедии (Claude).
