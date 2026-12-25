@@ -1,5 +1,5 @@
 {
- "source": "Wikipedia (en, zh), collected 2026-12-08 (MediaWiki API; index.php?action=raw where rate-limited); 2026-12-24: 46 generations of Haval, Geely, LEVC, Baojun, Huajing, Wuling, Lynk & Co added (models of the manufacturer tables from VIN Check without a catalog row); 2026-12-24: 33 generations of BYD, Changan, Xpeng added (same reason); 2026-12-24: 17 generations of Aito, Arcfox, Fang Cheng Bao added (same reason); Aiways U5, U6 (24.12); 2026-12-25: 23 generations of Cadillac, Ora, Tank, Wey (same reason); 2026-12-25: 41 generations of Ford, Lincoln, Avatr, Deepal, Skyworth, GAC Trumpchi (same reason); 2026-12-25: 27 China-market generations of Chevrolet, Honda, Hyundai (same reason); 2026-12-25: 49 generations of GAC Aion, Hyptec, Luxeed, Maextro, SAIC, Stelato, BMW, Exeed, SWM, Volvo (same reason); 2026-12-25: 28 generations of China-market Hyundai, Chevrolet, Beijing, Voyah (same reason); 2026-12-25: 6 generations of IM Motors (same reason); 2026-12-25: 18 generations of Borgward, Geometry, China-market Toyota and Volkswagen (same reason); 2026-12-25: 15 generations of Changan Nevo and Lumin, Xpeng P7+, Zotye (same reason); 2026-12-25: Lotus Eletre and Emeya (same reason); 2026-12-25: 5 Denza generations (same reason); 2026-12-25: Cadillac ATS, Volvo EX90, Volvo XC60 first generation (same reason); 2026-12-25: Cadillac CT6 I, Geely Emgrand SS11, Galaxy L7, Li L8 II, Lincoln Nautilus U540 (same reason); 2026-12-25: 7 generations of Geely (Boyue REV, Emgrand SS21, Haoyue L, Icon, Preface L Plus, Xingyue L Plus) and Radar RD6 (same reason); 2026-12-25: 11 older BYD generations (F3, Qin, Qin Pro, Song, Song Max, Yuan, e1, e2, e3, e5) (same reason); 2026-12-25: 20 generations (Dayun, Ford Edge/Escape/Everest, Geely Binrui, Hyundai Creta/Elantra XD/Mingyu/Santa Fe DM/Tucson LM, Livan 7, Onvo, Rising, Yuanhang) (same reason; «RWD or AWD» drive left empty); 2026-12-25: 9 Dongfeng Aeolus generations (same reason); 2026-12-25: Aeolus AX7 II, EX1, Yixuan GS, Yixuan Max, BAW Ruisheng M8 and Wangpai M7, Ford Territory CX743 (same reason); 2026-12-25: 8 older Dongfeng Aeolus generations and Dongfeng A9 (same reason); 2026-12-25: Enovate ME5 and ME7, GAC Trumpchi Emkoo, GS4 Plus, GS4 Max, M-Hero 917, M817, X700 (same reason)",
+ "source": "Wikipedia (en, zh), collected 2026-12-08 (MediaWiki API; index.php?action=raw where rate-limited); 2026-12-24: 46 generations of Haval, Geely, LEVC, Baojun, Huajing, Wuling, Lynk & Co added (models of the manufacturer tables from VIN Check without a catalog row); 2026-12-24: 33 generations of BYD, Changan, Xpeng added (same reason); 2026-12-24: 17 generations of Aito, Arcfox, Fang Cheng Bao added (same reason); Aiways U5, U6 (24.12); 2026-12-25: 23 generations of Cadillac, Ora, Tank, Wey (same reason); 2026-12-25: 41 generations of Ford, Lincoln, Avatr, Deepal, Skyworth, GAC Trumpchi (same reason); 2026-12-25: 27 China-market generations of Chevrolet, Honda, Hyundai (same reason); 2026-12-25: 49 generations of GAC Aion, Hyptec, Luxeed, Maextro, SAIC, Stelato, BMW, Exeed, SWM, Volvo (same reason); 2026-12-25: 28 generations of China-market Hyundai, Chevrolet, Beijing, Voyah (same reason); 2026-12-25: 6 generations of IM Motors (same reason); 2026-12-25: 18 generations of Borgward, Geometry, China-market Toyota and Volkswagen (same reason); 2026-12-25: 15 generations of Changan Nevo and Lumin, Xpeng P7+, Zotye (same reason); 2026-12-25: Lotus Eletre and Emeya (same reason); 2026-12-25: 5 Denza generations (same reason); 2026-12-25: Cadillac ATS, Volvo EX90, Volvo XC60 first generation (same reason); 2026-12-25: Cadillac CT6 I, Geely Emgrand SS11, Galaxy L7, Li L8 II, Lincoln Nautilus U540 (same reason); 2026-12-25: 7 generations of Geely (Boyue REV, Emgrand SS21, Haoyue L, Icon, Preface L Plus, Xingyue L Plus) and Radar RD6 (same reason); 2026-12-25: 11 older BYD generations (F3, Qin, Qin Pro, Song, Song Max, Yuan, e1, e2, e3, e5) (same reason); 2026-12-25: 20 generations (Dayun, Ford Edge/Escape/Everest, Geely Binrui, Hyundai Creta/Elantra XD/Mingyu/Santa Fe DM/Tucson LM, Livan 7, Onvo, Rising, Yuanhang) (same reason; «RWD or AWD» drive left empty); 2026-12-25: 9 Dongfeng Aeolus generations (same reason); 2026-12-25: Aeolus AX7 II, EX1, Yixuan GS, Yixuan Max, BAW Ruisheng M8 and Wangpai M7, Ford Territory CX743 (same reason); 2026-12-25: 8 older Dongfeng Aeolus generations and Dongfeng A9 (same reason); 2026-12-25: Enovate ME5 and ME7, GAC Trumpchi Emkoo, GS4 Plus, GS4 Max, M-Hero 917, M817, X700 (same reason); 2026-12-25: 10 old Geely generations 2005-2015 (same reason)",
  "rows": [
   {
    "brand": "BYD",
@@ -34489,6 +34489,671 @@
    "notes": "Chinese name 猛士X700 from the en lead; no zh article. Developed with Huawei Qiankun, first M-Hero on a unibody (Tianyuan Architecture). System power only in hp (694 hp PHEV, 288 hp EREV), so the hp figure is in ps and kw is null; the infobox kW figures are motor outputs (front 190 kW, rear 215 kW), not a system total. Drive and gearbox per version from the infobox and the text (EREV rear-wheel drive only with single-speed gear reduction; PHEV dual-motor AWD with 1-speed series-parallel DHT). Doubts: engine codes written DMFC15TPE / DMFC15TE3 in the infobox and text but DFMC15TPE / DFMC15TE3 in the table; the infobox ties 51.46 kWh to the EREV and 68.1 kWh to the PHEV, but the text and table give 51.46 kWh to both and 68.1 kWh as a PHEV upgrade (text and table used); PHEV 51.46 kWh WLTP range 215–228 km in the table vs 215–288 km in the text. Market CN: built in Xiangyang, no market other than the domestic launch named (China-only). cc not stated.",
    "miit_names": [
     "猛士X700"
+   ]
+  },
+  {
+   "brand": "Geely",
+   "model": "CK",
+   "native_name": "自由舰",
+   "generation": "first generation (2005)",
+   "years": "Produced May 2005 to January 2016 (en); zh: first car off the line 28 January 2005; sold as Geely Otaka in Russia 2007-2008",
+   "facelifts": [
+    "CK II facelift, 2008 (modified headlights and bumpers)",
+    "2015 facelift (statement marked citation needed in en)"
+   ],
+   "bodies": [
+    "4-door sedan"
+   ],
+   "trims": [
+    "CK Work (Colombia, taxi)"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.0 L I3 petrol; engine code not stated; output not stated (Gleagle CK 1.0, Chinese domestic market)",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.3 L MR479Q I4 petrol; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": null
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1342,
+     "name": "1.3 L (1342 cc) I4 petrol, CK Work taxi version; 85 PS; engine output; engine code not stated",
+     "ps": 85,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CO"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.5 L MR479QA I4 petrol (Toyota design, also licensed to Xiali); 94 hp (70 kW) at 6000 rpm; engine output (Gleagle CK 1.5, Chinese domestic market)",
+     "ps": 95,
+     "kw": 70,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.6 L MR481QA I4 petrol; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": null
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Geely_CK",
+    "https://zh.wikipedia.org/wiki/吉利自由艦",
+    "https://en.wikipedia.org/wiki/Gleagle",
+    "https://en.wikipedia.org/wiki/List_of_Geely_vehicles"
+   ],
+   "notes": "Subcompact sedan, aka Geely Free Cruiser / Ziyoujian, Gleagle CK (China), Geely Otaka (Russia), Geely Echo (Turkey), Shanghai Englon SC3. Market CN only for the 1.0 and 1.5 rows: the Gleagle article lists the 2011 Gleagle CK '1.0 L & 1.5 L', and the CK article says the Gleagle CK was sold in the Chinese domestic market; 1.5 code MR479QA taken because the infobox has exactly one 1.5 engine; the 94 hp (70 kW) figure is given in the text for 'its 1.5 L engine' with no market, ps = round(70*1.36) = 95. 1.0 I3 has no code in the infobox. 1.3 MR479Q and 1.6 MR481QA rows: infobox only, no output, no market (zh infobox lists 1.3 L and 1.5 L DOHC 16V, no market), so market null. CK Work row: Colombia (taxi), 1342 cc, 85 PS (PS only, kw null); the article does not say it is the MR479Q, although that is the only 1.3 in the infobox. Gearbox null on all rows: infobox gives 5-speed manual and 4-speed automatic without tying them to engines (text: the 4-speed automatic is built in China, the first made there). Drive FWD from the infobox layout (FF layout, only one). Assembly also Ukraine (KrASZ), Uruguay (Nordex), Russia (Amur 2007-2008); exports to Cuba named. Native name 自由舰 from the List of Geely vehicles table; zh article title 吉利自由艦 (traditional), zh calls it co-developed with Daewoo International, code CK-1. Doubt: zh infobox weight 1377 kg vs en 1042 kg.",
+   "miit_names": [
+    "自由舰",
+    "吉利自由艦"
+   ]
+  },
+  {
+   "brand": "Geely",
+   "model": "Emgrand EC8",
+   "native_name": "帝豪EC8",
+   "generation": "first generation",
+   "years": "Debuted at the 2010 Beijing Auto Show (formerly Emgrand EC825); production 2010-2014, model years 2011-2015; zh: released October 2010, last model year 2012",
+   "facelifts": [],
+   "bodies": [
+    "4-door sedan"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "2.0 L Mitsubishi 4G63 I4 petrol; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "2.0 L GeTec I4 petrol; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "2.4 L Mitsubishi 4G69 I4 petrol; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "2.4 L GeTec I4 petrol; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Emgrand_EC8",
+    "https://en.wikipedia.org/wiki/Emgrand",
+    "https://zh.wikipedia.org/wiki/帝豪",
+    "https://en.wikipedia.org/wiki/List_of_Geely_vehicles",
+    "https://en.wikipedia.org/wiki/Geely_Emgrand"
+   ],
+   "notes": "Mid-size (D-segment) sedan, aka Emgrand EC820; successor Geely Borui. The article is a stub: engines are the infobox list only, no power figures. Market CN: the text says it competes with Camry, Magotan, Accord, Teana and Riich G5 'in the Chinese market'; no engine is tied to another market. Doubt for market: the Geely Emgrand article says the EC8 is also assembled in Iraq by SCAI, and the EC8 gallery has photos from Vietnam. Gearbox null: infobox lists 5-speed manual and 6-speed automatic, not tied to engines. Drive FWD from the infobox layout (only one). No zh article on the EC8 (帝豪EC8 is a red link in zh 帝豪, which only gives the launch date October 2010 and last model year 2012). Native name 帝豪EC8 from the List of Geely vehicles table and zh 帝豪.",
+   "miit_names": [
+    "帝豪EC8"
+   ]
+  },
+  {
+   "brand": "Geely",
+   "model": "Emgrand",
+   "native_name": "帝豪EC7",
+   "generation": "First generation (FE-1/FE-2 2009)",
+   "years": "Emgrand brand launched July 2009, first retail EC7 completed July 2009 in Ningbo; zh: on sale in China mid-August 2009 (帝豪EC718 launched 28 August 2009); production 2009-2014 (China), 2009-2021 (international); 2013 update",
+   "facelifts": [
+    "2013 update (slightly smoked headlights, no other changes)"
+   ],
+   "bodies": [
+    "4-door sedan (FE-1)",
+    "5-door hatchback (FE-2, EC7-RV)"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.3 L JLB-4G13T turbo I4 petrol (2014-2017); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "6-speed manual",
+     "drive": "FWD",
+     "market": null
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.5 L JLy-4G15 I4 petrol; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.8 L JL-4G18 I4 petrol (text: JLy-4G18); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Permanent magnet synchronous motor, one motor, 100 kW (Emgrand EC7 EV 400 with 45.3 kWh and EV 500 with 52.7 kWh ternary lithium battery); motor output",
+     "ps": 136,
+     "kw": 100,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": null
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Geely_Emgrand",
+    "https://zh.wikipedia.org/wiki/帝豪",
+    "https://en.wikipedia.org/wiki/Emgrand",
+    "https://en.wikipedia.org/wiki/List_of_Geely_vehicles"
+   ],
+   "notes": "Emgrand EC7, model codes FE-1 (sedan) and FE-2 (hatchback); aka Tobe M'way (sedan, Taiwan), Tobe Q'way (hatchback, Taiwan), Matchedje X3 (Mozambique). Market CN for the 1.5 and 1.8 rows: en says the EC7 'was originally launched' with the 1.5 JLy-4G15 and 1.8 JLy-4G18, and zh 帝豪 says the first EC7 went on sale in China in mid-August 2009. Doubt: infobox code JL-4G18 vs text JLy-4G18. 1.3 turbo row: infobox only, 2014-2017, 6-speed manual is marked '1.3 variants only', so gearbox tied; market not named (China production of this generation ended 2014, international to 2021), so null. 1.5 and 1.8 gearbox null: infobox gives 5-speed manual (2009-) and CVT (2014-) without tying them. EV row: 100 kW from the generation infobox (kW given, ps = round(100*1.36) = 136), no market named, so null. Doubt: the EV 400 / 500 also appear in the second generation infobox and gallery (2017 Emgrand EV facelift), so the EV may belong to the second generation only. Drive FWD from the model infobox layout (front-engine, front-wheel-drive, the only one). Markets named: Europe (Euro NCAP 4 stars, UK launch planned for late 2012, about 10,000 pounds for the 1.5), Iraq, Iran, Namibia, Russia (Derways CKD from May 2012), South Africa (2013), Sri Lanka (Micro), Taiwan (Tobe M'way from May 2012); none tied to an engine. Native name 帝豪EC7 from the List of Geely vehicles table and zh 帝豪 (which also lists 帝豪EC718 and 帝豪EC7-RV); no zh article on this model (zh 帝豪 is the brand article).",
+   "miit_names": [
+    "帝豪EC7",
+    "帝豪EC718",
+    "帝豪EC7-RV"
+   ]
+  },
+  {
+   "brand": "Geely",
+   "model": "Emgrand",
+   "native_name": "吉利帝豪",
+   "generation": "Second generation (FE-3; 2014)",
+   "years": "Shown at the 2014 Beijing Auto Show with the new Geely emblem; production 2014-2018; Belarus (BelGee) from autumn 2018; Russia (Derways) from February 2016",
+   "facelifts": [
+    "2016 facelift for model year 2017 (Cosmos grille, redesigned taillights)"
+   ],
+   "bodies": [
+    "4-door sedan",
+    "5-door hatchback (EC7-RV)"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.3 L JLB-4G13T turbo I4 petrol (2014-2017); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "6-speed manual",
+     "drive": "FWD",
+     "market": null
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.5 L JLy-4G15 I4 petrol; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": null
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Permanent magnet synchronous motor (Emgrand EC7 EV 400 and EV 500, ternary lithium battery); output not stated in this generation infobox",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": null
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Geely_Emgrand",
+    "https://zh.wikipedia.org/wiki/帝豪",
+    "https://en.wikipedia.org/wiki/List_of_Geely_vehicles"
+   ],
+   "notes": "Model code FE-3, same platform as the EC7; aka Geely Emgrand EC7, Geely Emgrand 7. No engine is tied to a market: assembly China (Ningbo) and Belarus (BelGee, Emgrand 7, from autumn 2018), sold in Russia as Emgrand EC7 (Derways, from February 2016), so all markets null. 1.3 turbo: 6-speed manual marked '1.3 variants only' in the infobox, so gearbox tied. 1.5: infobox gives 5-speed manual and CVT (2014-) without tying, so null. EV row: the generation infobox names the motor but gives no output (the 100 kW figure is in the first generation infobox only); gallery shows a 2017 Emgrand EV facelift. Gallery also shows the EC7-RV hatchback facelift (Auto China 2014). Drive FWD from the model infobox layout (only one). Native name 吉利帝豪 from the en lead (lang-zh); no zh article on this generation (zh 帝豪 is the brand article and says from April 2014 Emgrand is no longer a sub-brand but a Geely model line).",
+   "miit_names": [
+    "吉利帝豪",
+    "帝豪EC7"
+   ]
+  },
+  {
+   "brand": "Geely",
+   "model": "GX9",
+   "native_name": "豪情SUV",
+   "generation": "first generation (2014)",
+   "years": "Previewed as a concept in 2009, Emgrand EX8 (2010; semi-concept at Shanghai 2013), renamed GX9 in 2014 and sold as Haoqing SUV; unveiled at the 2014 Beijing Auto Show, production early 2014-2017",
+   "facelifts": [],
+   "bodies": [
+    "5-door crossover SUV (7 seats)"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "2.4 L I4 petrol; 162 hp, 210 Nm; engine output; engine code not stated",
+     "ps": 162,
+     "kw": null,
+     "gearbox": "6-speed automatic or 5-speed manual",
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "diesel",
+     "cc": null,
+     "name": "2.0 L turbodiesel, for export (country not named); output not stated; engine code not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": null
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.5 L 3G15TDB G-Power turbo I3 petrol; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "7-speed dual-clutch",
+     "drive": null,
+     "market": null
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.8 L 4G18TDB G-Power turbo I4 petrol; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "7-speed dual-clutch",
+     "drive": null,
+     "market": null
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Geely_GX9",
+    "https://en.wikipedia.org/wiki/List_of_Geely_vehicles",
+    "https://zh.wikipedia.org/wiki/吉利汽車"
+   ],
+   "notes": "Mid-size 7-seat SUV on the Geely CV platform, aka Emgrand EX8; successor Geely Haoyue; five stars in C-NCAP; prices 100,000 to 150,000 yuan. Strong doubt: the infobox and the text disagree. The text (Powertrain) gives a 2.4 petrol (162 hp, 210 Nm) with a 6-speed automatic or 5-speed manual and a 2.0 turbodiesel 'for export'; the infobox gives only 1.5 3G15TDB and 1.8 4G18TDB G-Power turbo engines with a 7-speed dual-clutch (one gearbox only, so written on those two rows). The 1.5T / 1.8T may belong to the successor Haoyue; check the manufacturer table. 2.4 row: market CN because the article contrasts it with the diesel 'for export' and gives yuan prices only; hp only, so ps = 162, kw null; the cited source is about the 2013 EX8 concept (150 hp in its title). Diesel row: export with no country named, so market null. Drive null on all rows: the infobox layout is front-wheel drive or all-wheel drive, not tied to engines. Assembly Ningbo (China). Native name 豪情SUV from the List of Geely vehicles table; zh 吉利汽車 lists 豪情SUV among discontinued models; no zh article.",
+   "miit_names": [
+    "豪情SUV"
+   ]
+  },
+  {
+   "brand": "Geely",
+   "model": "LC",
+   "native_name": "熊猫",
+   "generation": "first generation (2008)",
+   "years": "Produced November 2008 to 2016 (en); zh: production 2009-2016; replaced in 2017 by the facelifted Geely Yuanjing X1",
+   "facelifts": [],
+   "bodies": [
+    "5-door hatchback"
+   ],
+   "trims": [
+    "Gleagle GX2 / Panda Cross (crossover-styled version, 2010)",
+    "LC Cross"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.0 L JL3G10A I3 petrol (CVVT); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.3 L MR479Q I4 petrol (CVVT); 63 kW (zh infobox); engine output",
+     "ps": 86,
+     "kw": 63,
+     "gearbox": null,
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1498,
+     "name": "1.5 L MR479A I4 petrol, 1498 cc; 70 kW at 5500 rpm, 128 Nm at 3400 rpm; engine output",
+     "ps": 95,
+     "kw": 70,
+     "gearbox": null,
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Induction motor, 15-30 kW (range given in the infobox, no version named); 22 kWh LiFePO4 battery; motor output",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": null
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Geely_LC",
+    "https://zh.wikipedia.org/wiki/吉利熊猫",
+    "https://en.wikipedia.org/wiki/Gleagle",
+    "https://en.wikipedia.org/wiki/List_of_Geely_vehicles"
+   ],
+   "notes": "City car sold in China as Geely Panda or Gleagle Panda (also Gleagle GX2, Geely GC2 in Brazil and Uruguay, Tobe M'Car / W'Car in Taiwan, Micro Panda in Sri Lanka, Geely Pandino in Egypt, Kandi Panda EV). Market CN: the Gleagle article lists the Gleagle Panda (熊猫) with 1.0 L and 1.3 L CVVT and the Gleagle GX2 (Panda Cross) with 1.3 L and 1.5 L, and the LC article says the car is sold 'in its home market' as Geely Panda or Gleagle Panda. Codes taken from the infobox because it has exactly one engine of each size (1.0 JL3G10A, 1.3 MR479Q, 1.5 MR479A). 1.3 output 63 kW only in the zh infobox (cited to Geely New Zealand, no market), ps = round(63*1.36) = 86. 1.5 output from the 'Geely LC 1.5' spec table (no market; one 1.5 engine), ps = round(70*1.36) = 95. Doubt: Gleagle says 1.3 L for the Panda, but the GX2 1.5 is the only Chinese tie for the 1.5. Electric row: infobox only, motor range 15-30 kW, so kw and ps null, market null (aka Kandi Panda EV; the Yulu EV2 is a separate Dongfeng Yulon car and is left out). Gearbox null: infobox gives 5-speed manual and 4-speed automatic without tying (Brunei: only 5-speed manual). Drive null: neither en nor zh infobox gives a layout. Other markets: Brunei, Indonesia, New Zealand, Sri Lanka, Egypt, Taiwan, Cuba, Argentina (2016-2018). Native name 熊猫 from the List of Geely vehicles table; zh article 吉利熊猫 (zh class says compact car).",
+   "miit_names": [
+    "熊猫",
+    "吉利熊猫"
+   ]
+  },
+  {
+   "brand": "Geely",
+   "model": "MK",
+   "native_name": "金刚",
+   "generation": "first generation (2006)",
+   "years": "Production and model years 2006-2020; Englon SC6-RV concept 2010, production 2012; Englon SC6 production version at the April 2012 Beijing Auto Show",
+   "facelifts": [
+    "Englon EC6 facelift, late 2015 for model year 2016 (new front and rear, renamed Geely Jingang under the Geely brand)"
+   ],
+   "bodies": [
+    "4-door sedan",
+    "5-door hatchback",
+    "crossover-styled hatchback (Jinying Cross / Englon SC6-RV)"
+   ],
+   "trims": [
+    "Englon SC6 (sedan)",
+    "Englon SC6-RV (crossover hatchback)",
+    "Jinying Cross"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.5 L Mitsubishi 4G15 I4 petrol; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": null
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.5 L MR479QA I4 petrol; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": null
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.5 L MR479QN I4 petrol; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": null
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.6 L MR481QA I4 petrol; 78 kW; engine output",
+     "ps": 106,
+     "kw": 78,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": null
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.8 L I4 petrol, code given as MR481QA (same as the 1.6); 80 kW; engine output",
+     "ps": 109,
+     "kw": 80,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": null
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.3 L petrol, Englon SC6 sedan; output and code not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "6-speed tiptronic",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.5 L petrol, Englon SC6 sedan; output and code not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "6-speed tiptronic",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.8 L petrol, Englon SC6 sedan; output and code not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "6-speed tiptronic",
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Geely_MK",
+    "https://zh.wikipedia.org/wiki/吉利金剛",
+    "https://en.wikipedia.org/wiki/List_of_Geely_vehicles"
+   ],
+   "notes": "Supermini sedan and hatchback, a reverse-engineered first-generation Toyota Vios; aka Geely Jingang / KingKong 金刚 (sedan), Geely Jinying 金鹰 (hatchback), Geely LG, Englon SC6, Englon EC6, Geely EC6; zh code LG-1. Infobox engine rows: no market named (assembly China, Russia (Derways), Ukraine, Iran, Indonesia; ANCAP 3 stars 2011), so market null; kW given in the infobox, ps = round(kW*1.36) (78 kW = 106, 80 kW = 109). Doubt: the infobox gives the code MR481QA for both the 1.6 and the 1.8. Englon SC6 rows: market CN (prices 53,800 to 60,800 yuan, Car News China 'hits the China auto market'); the text says three engines (1.3, 1.5, 1.8) 'mated to a six-speed tiptronic gearbox', so that gearbox is written on them; no output and no code given, so not merged with the infobox rows. Gearbox null on infobox rows: 5-speed manual and 4-speed automatic not tied (zh the same). Drive FWD from the infobox layout (only one). Native name 金刚 from the List of Geely vehicles (sedan row; the hatchback row is 金鹰); zh article 吉利金剛 (1.5 L and 1.8 L DOHC 16V, no output).",
+   "miit_names": [
+    "金刚",
+    "金鹰",
+    "吉利金剛"
+   ]
+  },
+  {
+   "brand": "Geely",
+   "model": "SC3",
+   "native_name": null,
+   "generation": "first generation",
+   "years": null,
+   "facelifts": [],
+   "bodies": [],
+   "trims": [],
+   "engines": [],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Geely_CK",
+    "https://en.wikipedia.org/wiki/List_of_Geely_vehicles",
+    "https://zh.wikipedia.org/wiki/吉利汽車"
+   ],
+   "notes": "No article describes the SC3 on its own. en 'Englon SC3' redirects to Geely CK; the CK infobox lists 'Shanghai Englon SC3' as another name of the CK, and the List of Geely vehicles lists 'Englon SC3' as an aka of the CK (自由舰, 2005-2016). zh 吉利汽車 lists 'SC3' under the discontinued 英伦 (Englon) brand, with no link and no data. No engine, year or body data is stated for the SC3 itself, so engines empty and native_name null (no Chinese name for it is written anywhere); see the Geely CK row. Doubt: whether the catalog SC3 is the same car as the CK cannot be settled from Wikipedia.",
+   "miit_names": []
+  },
+  {
+   "brand": "Geely",
+   "model": "Yuanjing X6",
+   "native_name": "GX7",
+   "generation": "First generation (GX7; 2012)",
+   "years": "Launched 2012 as Gleagle GX7 (and Shanghai Englon SX7); officially introduced to the market 3 March 2014; renamed Geely GX7 when Gleagle was shut down in 2015; production and model years 2012-2016",
+   "facelifts": [
+    "Post-facelift Gleagle GX7 (gallery, 2014; no details in text)"
+   ],
+   "bodies": [
+    "5-door crossover SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.4 L JLB-4G14TB turbo I4 petrol; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": null
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.8 L 4G18 I4 petrol; 133 PS; engine output",
+     "ps": 133,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": null
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.8 L 4G18 I4 petrol, second 1.8 version; 139 PS; engine output",
+     "ps": 139,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": null
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "2.0 L Mitsubishi 4G63 I4 petrol; 141 PS; engine output",
+     "ps": 141,
+     "kw": null,
+     "gearbox": "6-speed automatic",
+     "drive": "FWD",
+     "market": null
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "2.4 L Mitsubishi 4G64 I4 petrol; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": null
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Geely_Yuanjing_X6",
+    "https://en.wikipedia.org/wiki/List_of_Geely_vehicles",
+    "https://en.wikipedia.org/wiki/Gleagle",
+    "https://zh.wikipedia.org/wiki/吉利汽車"
+   ],
+   "notes": "Compact SUV on the Geely NL platform; aka Gleagle GX7, Geely Emgrand X7, Geely Emgrand GX7, Englon SX7. Power from the Powertrain text for the Gleagle GX7 and Geely GX7, given as hp-metric (PS), so ps only, kw null. Code 4G18 on both 1.8 rows because the infobox has exactly one 1.8; the article does not say how the 133 PS and 139 PS versions differ. Gearbox: the text says the 2.0 (141 PS) is 'with a 6-speed automatic'; the other rows null because the infobox lists 5-speed manual, 6-speed manual, 6-speed automatic and 8-speed CVT without tying them. Market null on all rows: assembly China (Chengdu) and Belarus (Barysaw), the article ties no engine to a market (the Emgrand X7 name is listed but no country is given for it). Drive FWD from the model-level infobox layout (front-engine, front-wheel-drive; the generation infobox has none). Doubt: weight given as 1514-1310 kg. Native name: the List of Geely vehicles writes just 'GX7' in its Chinese-name column; zh 吉利汽車 lists GX7 under the discontinued 全球鹰 (Gleagle) brand; no zh article.",
+   "miit_names": [
+    "GX7"
+   ]
+  },
+  {
+   "brand": "Geely",
+   "model": "Yuanjing",
+   "native_name": "远景",
+   "generation": "first generation (2006)",
+   "years": "First introduced 2006 (named Geely FC-1, Tiger, Biaowang, Luhu, then Vision 远景); on sale 18 May 2007 after tuning by Magna Steyr; first generation FC1 2007-2013",
+   "facelifts": [],
+   "bodies": [
+    "4-door sedan"
+   ],
+   "trims": [
+    "Gleagle FC (FC1, gallery)"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.3 L Mitsubishi 4G13 I4 petrol; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.5 L Mitsubishi 4G15 I4 petrol; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.8 L Mitsubishi 4G18 I4 petrol (zh: DOHC 16V CVVT); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Geely_Yuanjing",
+    "https://zh.wikipedia.org/wiki/吉利遠景",
+    "https://en.wikipedia.org/wiki/List_of_Geely_vehicles"
+   ],
+   "notes": "Compact sedan (code FC / FC1), aka Geely Vision, Geely FC, Geely SC7, Gleagle FC, Gleagle GC7; first car with a Chinese-made CVVT engine. Engines from the model-level infobox, which covers the whole nameplate 2006-2021 (FC2 2013-2018 and FC3 2018-2021 are extensive facelifts on the same platform, written as separate generations in the article); no generation-level engine list, no output. Market CN: assembly Ningbo, China only, and no other market is named. Gearbox null: zh infobox gives the 1.8 CVVT with a 5-speed manual, but en (Haijing paragraph) says the Yuanjing has the same 6-speed tiptronic or 5-speed automatic as the Haijing, so it is unclear. Drive FWD from the infobox layout (only one; zh the same). The Geely Haijing / Englon SC7 (from SMA Haijing, 1.5 and 1.8 DVVT, 1.8T with DSI 6-speed automatic) is a related but separate car in the same article and is left out. Note: en lists 'Gleagle GC7' for the FC2, and zh 吉利遠景 links to en 'Gleagle GC7'. Native name 远景 from the en text ('Vision' 远景) and the List of Geely vehicles; zh article title 吉利遠景 (traditional), zh code FC-1.",
+   "miit_names": [
+    "远景",
+    "吉利遠景"
    ]
   }
  ]
