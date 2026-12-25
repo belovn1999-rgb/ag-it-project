@@ -1,5 +1,5 @@
 {
- "source": "Wikipedia (en, zh), collected 2026-12-08 (MediaWiki API; index.php?action=raw where rate-limited); 2026-12-24: 46 generations of Haval, Geely, LEVC, Baojun, Huajing, Wuling, Lynk & Co added (models of the manufacturer tables from VIN Check without a catalog row); 2026-12-24: 33 generations of BYD, Changan, Xpeng added (same reason); 2026-12-24: 17 generations of Aito, Arcfox, Fang Cheng Bao added (same reason); Aiways U5, U6 (24.12); 2026-12-25: 23 generations of Cadillac, Ora, Tank, Wey (same reason); 2026-12-25: 41 generations of Ford, Lincoln, Avatr, Deepal, Skyworth, GAC Trumpchi (same reason); 2026-12-25: 27 China-market generations of Chevrolet, Honda, Hyundai (same reason); 2026-12-25: 49 generations of GAC Aion, Hyptec, Luxeed, Maextro, SAIC, Stelato, BMW, Exeed, SWM, Volvo (same reason); 2026-12-25: 28 generations of China-market Hyundai, Chevrolet, Beijing, Voyah (same reason); 2026-12-25: 6 generations of IM Motors (same reason); 2026-12-25: 18 generations of Borgward, Geometry, China-market Toyota and Volkswagen (same reason); 2026-12-25: 15 generations of Changan Nevo and Lumin, Xpeng P7+, Zotye (same reason); 2026-12-25: Lotus Eletre and Emeya (same reason)",
+ "source": "Wikipedia (en, zh), collected 2026-12-08 (MediaWiki API; index.php?action=raw where rate-limited); 2026-12-24: 46 generations of Haval, Geely, LEVC, Baojun, Huajing, Wuling, Lynk & Co added (models of the manufacturer tables from VIN Check without a catalog row); 2026-12-24: 33 generations of BYD, Changan, Xpeng added (same reason); 2026-12-24: 17 generations of Aito, Arcfox, Fang Cheng Bao added (same reason); Aiways U5, U6 (24.12); 2026-12-25: 23 generations of Cadillac, Ora, Tank, Wey (same reason); 2026-12-25: 41 generations of Ford, Lincoln, Avatr, Deepal, Skyworth, GAC Trumpchi (same reason); 2026-12-25: 27 China-market generations of Chevrolet, Honda, Hyundai (same reason); 2026-12-25: 49 generations of GAC Aion, Hyptec, Luxeed, Maextro, SAIC, Stelato, BMW, Exeed, SWM, Volvo (same reason); 2026-12-25: 28 generations of China-market Hyundai, Chevrolet, Beijing, Voyah (same reason); 2026-12-25: 6 generations of IM Motors (same reason); 2026-12-25: 18 generations of Borgward, Geometry, China-market Toyota and Volkswagen (same reason); 2026-12-25: 15 generations of Changan Nevo and Lumin, Xpeng P7+, Zotye (same reason); 2026-12-25: Lotus Eletre and Emeya (same reason); 2026-12-25: 5 Denza generations (same reason)",
  "rows": [
   {
    "brand": "BYD",
@@ -28573,6 +28573,369 @@
    "notes": "Type 133 hyper GT, SEA-S platform, revealed 7 September 2023 in New York, production from 2024 in Wuhan (Wuhan Lotus Technology), model year 2024. Versions are not tied to a market in the article (orders in UK from 94,950 pounds and EU from 106,400 euro; China name Lotus NYO Emeya, 2024), so market global; built in China. Doubt: battery capacity not stated in the article; range 610 km (379 mi) not tied to a version, put on the R row as written next to it but may belong to the base car. Power in hp only, so kW empty and ps holds the hp number. Base trim name not stated, only R. No zh article; native name 路特斯Emeya as written in zh SEA浩瀚架构 article (brand used the 路特斯 name in China until 2024). China sales: 1,256 (2024), 1,083 (2025).",
    "miit_names": [
     "路特斯Emeya"
+   ]
+  },
+  {
+   "brand": "Denza",
+   "model": "N8L",
+   "native_name": "腾势N8L",
+   "generation": "first generation (2025)",
+   "years": "2025–present",
+   "facelifts": [
+    "2026 (PHEV refreshed with 75.26 kWh Blade 2.0 battery; BEV version launched in China 14 September 2026)"
+   ],
+   "bodies": [
+    "5-door SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 2000,
+     "name": "2.0 L BYD479ZQA turbo I4 (engine 201 hp per table, 204 hp per text) + front 200 kW TZ210XYD PMSM + 2x 360 kW TZ220XYBM PMSM rear, tri-motor, 46.992 kWh LFP (original 2025 version), 170 km WLTP / 230 km CLTC; system output 751 hp (table; text says 955 hp combined); ps = engine output (hp per table)",
+     "ps": 201,
+     "kw": null,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 2000,
+     "name": "2.0 L BYD479ZQA turbo I4 (engine 201 hp per table) + front 200 kW TZ210XYD + 2x 360 kW TZ220XYBM rear, tri-motor, 75.264 kWh Blade 2.0 LFP (2026 refresh), 320 km WLTP / 430 km CLTC, DC up to 728 kW; system output 751 hp (table); ps = engine output",
+     "ps": 201,
+     "kw": null,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Single rear 370 kW TZ226QYD PMSM, 130.15 kWh Blade 2.0 LFP, 960 km CLTC (BEV launched 14 September 2026); motor output = system output (table 496 hp, 500 Nm)",
+     "ps": 503,
+     "kw": 370,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Denza_N8L",
+    "https://zh.wikipedia.org/wiki/腾势汽车"
+   ],
+   "notes": "Full-size 5-door SUV (zh: 全尺寸SUV), e3 platform, built in Jinan; pre-sales 26 September 2025, launch 28 October 2025; BEV version launched in China 14 September 2026 (299,800 and 329,800 yuan for the two variants, article does not say which is which). Only China launch and China sales (12,834 in 2025) named, no other market: CN. Doubt: engine 201 hp (table) vs 204 hp (text); system 751 hp (table) vs 955 hp combined (text, front 268 hp + rear 483 hp + engine 204 hp, a simple sum); infobox power 496-955 hp; WLTP range 160-320 km (infobox) vs 170 km (text, 47 kWh). Gearbox not stated. Seat count not stated in this article (N8 article calls the N8L three-row). native_name from en Lang-zh; zh brand article lists 腾势N8L (2025–, EV and PHEV), no own zh article.",
+   "miit_names": [
+    "腾势N8L"
+   ]
+  },
+  {
+   "brand": "Denza",
+   "model": "N8",
+   "native_name": "腾势N8",
+   "generation": "Second generation (2026)",
+   "years": "2026–present",
+   "facelifts": [],
+   "bodies": [
+    "5-door SUV (two-row, five seats)"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1500,
+     "name": "1.5 L BYD472ZQB turbo I4 (engine output not stated) + front 160 kW PMSM + 2x 180 kW PMSM rear, tri-motor, 75.26 kWh Blade 2.0 LFP, 330 km WLTP / 435 km CLTC, 1,567 km total range; ps = system output 697 hp (table, 816 Nm)",
+     "ps": 697,
+     "kw": null,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Single rear 320 kW TZ226QYC PMSM (table; text says single motor 310 kW), 105.79 kWh Blade 2.0 LFP (text: 105.97 kWh), 800 km CLTC; motor output = system output (table 429 hp, 500 Nm)",
+     "ps": 435,
+     "kw": 320,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "High-performance single rear 370 kW TZ226QYD PMSM, 130.15 kWh Blade 2.0 LFP, 970 km CLTC; motor output = system output (table 496 hp, 500 Nm)",
+     "ps": 503,
+     "kw": 370,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Tri-motor: front 270 kW TZ226QYA + 2x 310 kW TZ226XYB rear, 130.15 kWh Blade 2.0 LFP, 840 km CLTC; system output 890 kW (text; table 1,193 hp, 1,080 Nm)",
+     "ps": 1210,
+     "kw": 890,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Denza_N8",
+    "https://zh.wikipedia.org/wiki/腾势汽车"
+   ],
+   "notes": "Revealed 10 July 2026 as the smaller two-row five-seat variant of the N8L; launched in China 12 November 2026, EV deliveries one week later, PHEV expected 1-2 months later. Built in Jinan. Only China named: CN. Earlier cars (Denza X 2019-2021, first-generation N8 2023-2024, a facelifted Denza X) are other generations, not in this row. Doubt: single motor 310 kW (text) vs 320 kW TZ226QYC (table, 429 hp = 320 kW, table used); battery 105.79 kWh (table and infobox) vs 105.97 kWh (text); text says up to 1,003 km CLTC, table maximum 970 km; PHEV engine output not stated, so ps is the system output in hp (kw left empty). Gearbox not stated. native_name from en Lang-zh; zh brand article lists 腾势N8 (2026–, EV and PHEV), no own zh article.",
+   "miit_names": [
+    "腾势N8"
+   ]
+  },
+  {
+   "brand": "Denza",
+   "model": "N9",
+   "native_name": "腾势N9",
+   "generation": "first generation (2025)",
+   "years": "2025–present",
+   "facelifts": [],
+   "bodies": [
+    "5-door SUV (three rows, six seats)"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 2000,
+     "name": "2.0 L BYD479ZQA turbo I4 (engine up to 152 kW) + front 200 kW TZ210XYD + 2x 240 kW TZ220XYAM rear (one per rear wheel), tri-motor, 47 kWh Blade LFP (infobox 46.9 kWh), 165 km electric, 1,300 km combined; system output 680 kW; ps/kw = engine output",
+     "ps": 207,
+     "kw": 152,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "N9 EV, three motors (article: will have slightly more powerful motors); battery not stated; system output 710 kW",
+     "ps": 966,
+     "kw": 710,
+     "gearbox": null,
+     "drive": null,
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Denza_N9",
+    "https://zh.wikipedia.org/wiki/腾势汽车"
+   ],
+   "notes": "Debuted 15 November 2024 at Auto Guangzhou; pre-orders 21 February 2025, on sale 21 March 2025; built in Jinan; e3 platform. Only China named (China sales 21,834 in 2025): CN. Doubt: the en article writes the N9 EV in future tense ('will have'), no launch date or battery; zh brand article says the N9 has EV and PHEV versions. Drive for the EV taken as AWD from 'three-motor setup' (layout of EV not in infobox). Gearbox not stated. native_name from en Lang-zh; no own zh article. EV drive not stated (25.12: «AWD» guessed from «three-motor» removed).",
+   "miit_names": [
+    "腾势N9"
+   ]
+  },
+  {
+   "brand": "Denza",
+   "model": "Z9S",
+   "native_name": "腾势Z9S",
+   "generation": "first generation (2026)",
+   "years": "2026–present",
+   "facelifts": [],
+   "bodies": [
+    "4-door sedan"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "RWD: single rear 370 kW TZ226QYD (rated 185 kW), 102.326 kWh Blade 2.0 LFP, 920 km CLTC; motor output = system output (496 hp, 500 Nm)",
+     "ps": 503,
+     "kw": 370,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "RWD Long Range: single rear 370 kW TZ226QYD (rated 185 kW), 122.496 kWh Blade 2.0 LFP, 1,100 km CLTC; motor output = system output (496 hp, 500 Nm)",
+     "ps": 503,
+     "kw": 370,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Tri-motor AWD (Yisanfang): front 270 kW TZ226QYA (rated 90 kW) + 2x 310 kW TZ226XYB rear (rated 80 kW each), 102.326 kWh Blade 2.0 LFP, 780 km CLTC; ps = system output 1,194 hp (1,080 Nm), system kW not stated",
+     "ps": 1194,
+     "kw": null,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Denza_Z9S",
+    "https://zh.wikipedia.org/wiki/腾势汽车"
+   ],
+   "notes": "Battery electric only, shorter (145 mm) and lower-priced sedan companion of the Z9 for the Chinese market (article ties it to China); revealed in MIIT filings published 11 May 2026, official images 17 July 2026, release scheduled 2026; built in Shenzhen; e-Platform 3.0 Evo. Doubt: text says both configurations use the 102.326 kWh battery, while the table and infobox add a 122.496 kWh RWD Long Range (1,100 km CLTC, beyond the infobox range of 780-920 km). Gearbox not stated. Infobox calls it the successor of the Z9 sedan. native_name from en Lang-zh; zh brand article lists 腾势Z9S (2026–, EV only), no own zh article.",
+   "miit_names": [
+    "腾势Z9S"
+   ]
+  },
+  {
+   "brand": "Denza",
+   "model": "Z9",
+   "native_name": "腾势Z9",
+   "generation": "first generation (2024)",
+   "years": "2024–2026 (Z9 sedan); 2024–present (Z9 GT)",
+   "facelifts": [
+    "2026 model year (Blade 2.0 batteries, RWD single-motor EV added)"
+   ],
+   "bodies": [
+    "4-door sedan (Z9)",
+    "5-door shooting brake (Z9 GT)"
+   ],
+   "trims": [
+    "Pro (PHEV)",
+    "Max (PHEV)",
+    "Ultra (PHEV)",
+    "Limited First Edition (PHEV, Max and Ultra, 2,010 units)",
+    "Premium (Malaysia, BEV)",
+    "Performance AWD (Thailand, BEV)"
+   ],
+   "engines": [
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 2000,
+     "name": "2.0 L BYD479ZQA turbo I4 (engine 150 kW net, 152 kW gross) + three motors, fifth-generation DM, 38.5 kWh Blade LFP (2024), 161 km WLTP / 201 km CLTC (Z9 GT), DC 82 kW; system output 640 kW (table 858 hp, 1,035 Nm); ps/kw = engine net output",
+     "ps": 204,
+     "kw": 150,
+     "gearbox": "e-CVT",
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 2000,
+     "name": "2.0 L BYD479ZQA turbo I4 (engine 150 kW net, 152 kW gross) + three motors, 63.8 kWh Blade 2.0 LFP (2026; infobox 63.4 kWh), 301 km WLTP / 401 km CLTC (Z9 GT); system output 640 kW (table 858 hp); ps/kw = engine net output",
+     "ps": 204,
+     "kw": 150,
+     "gearbox": "e-CVT",
+     "drive": "AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Three motors (e-Platform 3.0 Evo), 100 kWh Blade LFP (2024), 630 km CLTC (Z9 GT), DC 270 kW; system output 710 kW (text; table 952 hp, 1,150 Nm)",
+     "ps": 966,
+     "kw": 710,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Single rear motor (2026), 102.3 kWh Blade 2.0 LFP, 880 km CLTC (Z9 GT); ps = system output 496 hp (500 Nm), kW for this version not stated (infobox EV range starts at 370 kW)",
+     "ps": 496,
+     "kw": null,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "global"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Single rear motor (2026), 122.5 kWh Blade 2.0 LFP, 1,036 km CLTC (Z9 GT), DC 1,100 kW; ps = system output 496 hp (500 Nm), kW not stated",
+     "ps": 496,
+     "kw": null,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "global"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Three motors (2026), 122.5 kWh Blade 2.0 LFP, 599 km WLTP / 701 km NEDC / 820 km CLTC (Z9 GT; text: about 600 km WLTP), DC 1,100 kW; ps = system output 1,140 hp (1,210 Nm), kW not stated (infobox EV maximum 850 kW)",
+     "ps": 1140,
+     "kw": null,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 2000,
+     "name": "Z9 GT PHEV, Europe (from April 2026): 2.0 L BYD479ZQA turbo I4 + three motors; battery and output for this market not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "e-CVT",
+     "drive": "AWD",
+     "market": "EU"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Z9 GT BEV, Europe (from April 2026); battery and output for this market not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "EU"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Z9 GT BEV, Malaysia (from 15 July 2026, Premium trim only); battery and output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "MY"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Z9 GT BEV, Thailand (from 16 September 2026, Performance AWD only); battery and output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "TH"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Danza Z9 GT BEV, Indonesia (from 14 October 2026, sole unnamed variant); battery and output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "ID"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Z9 GT BEV, India (from November 2026, 1.57 crore rupees ex-showroom); battery and output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "IN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Denza_Z9",
+    "https://zh.wikipedia.org/wiki/腾势汽车"
+   ],
+   "notes": "One en article covers both the Z9 sedan and the Z9 GT shooting brake (en 'Denza Z9 GT' redirects to it), so both bodies are in this row; zh brand article lists them separately: 腾势Z9 GT (2024–, EV and PHEV) and 腾势Z9 (2024–2026), and says 腾势Z9GT passed the MIIT product catalog in April 2024 (hence 腾势Z9GT in miit_names). Introduced April 2024 at Auto China Beijing; China pricing 20 August 2024, on sale a month later; the sedan has the same trims and prices as the GT. Built in Shenzhen. 2024 versions marked CN (only China until the European debut in April 2026; China sales 10,767 in 2024, 8,698 in 2025); 2026 table versions marked global because the table does not tie them to a market. Ranges in the table are for the Z9 GT. Doubt: PHEV 2026 battery 63.8 kWh (table) vs 63.4 kWh (infobox); EV infobox output 370-850 kW while the text gives 710 kW for the three-motor EV and the 2026 table 1,140 hp (about 850 kW); single-motor RWD kW not stated in this article (496 hp, same figure the Z9S article gives for its 370 kW motor); which battery the Europe, Malaysia, Thailand, Indonesia and India cars have is not stated. Indonesia name 'Danza Z9 GT' as written in the article (aka). native_name from en Lang-zh; no own zh article.",
+   "miit_names": [
+    "腾势Z9",
+    "腾势Z9GT"
    ]
   }
  ]
