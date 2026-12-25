@@ -1,5 +1,5 @@
 {
- "source": "Wikipedia (en, zh), collected 2026-12-08 (MediaWiki API; index.php?action=raw where rate-limited); 2026-12-24: 46 generations of Haval, Geely, LEVC, Baojun, Huajing, Wuling, Lynk & Co added (models of the manufacturer tables from VIN Check without a catalog row); 2026-12-24: 33 generations of BYD, Changan, Xpeng added (same reason); 2026-12-24: 17 generations of Aito, Arcfox, Fang Cheng Bao added (same reason); Aiways U5, U6 (24.12)",
+ "source": "Wikipedia (en, zh), collected 2026-12-08 (MediaWiki API; index.php?action=raw where rate-limited); 2026-12-24: 46 generations of Haval, Geely, LEVC, Baojun, Huajing, Wuling, Lynk & Co added (models of the manufacturer tables from VIN Check without a catalog row); 2026-12-24: 33 generations of BYD, Changan, Xpeng added (same reason); 2026-12-24: 17 generations of Aito, Arcfox, Fang Cheng Bao added (same reason); Aiways U5, U6 (24.12); 2026-12-25: 23 generations of Cadillac, Ora, Tank, Wey (same reason)",
  "rows": [
   {
    "brand": "BYD",
@@ -13283,6 +13283,1311 @@
    "notes": "Collected 2026-12-24 from en Wikipedia infobox (battery 63 kWh, motor 150 kW, single speed, front-motor FWD); production 2021–2023; no zh article read.",
    "sources": [
     "https://en.wikipedia.org/wiki/Aiways_U6"
+   ]
+  },
+  {
+   "brand": "Cadillac",
+   "model": "CT4",
+   "native_name": "凯迪拉克CT4",
+   "generation": "first generation (2019)",
+   "years": "2019–2026",
+   "facelifts": [],
+   "bodies": [
+    "sedan"
+   ],
+   "trims": [
+    "25T (China)",
+    "28T (China)",
+    "Luxury",
+    "Premium Luxury",
+    "Sport",
+    "CT4-V",
+    "CT4-V Blackwing"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1500,
+     "name": "25T (China only): 1.5 L LDF I4 turbo; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2000,
+     "name": "28T (China): 2.0 L LSY I4 turbo; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2700,
+     "name": "2.7 L L3B I4 turbo; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 3600,
+     "name": "CT4-V Blackwing: 3.6 L LF4 V6 twin-turbo; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "6-speed TR-6060 manual or 8-speed 8L45 automatic",
+     "drive": "RWD",
+     "market": "global"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cadillac_CT4",
+    "https://zh.wikipedia.org/wiki/凱迪拉克CT4"
+   ],
+   "notes": "Production 2019–2026 in China (SAIC-GM Jinqiao), 2020–2026 in the US; production ended 25 June 2026. Neither en nor zh gives any power figure for any engine, so ps/kw null. China naming from infobox: 1.5 L LDF = 25T (China only), 2.0 L LSY = 28T (in China). The 2.7 L L3B and the 3.6 L LF4 (Blackwing) have no market named in the article, marked global; it is not stated whether they were sold in China. Infobox lists 8-speed 8L45 as the automatic and TR-6060 manual for CT4-V Blackwing; the article does not say that the 8L45 is fitted to the 25T, so gearbox is left null for all engines except the Blackwing. Layout RWD or 4WD (infobox), not mapped to engines.",
+   "miit_names": [
+    "凯迪拉克CT4"
+   ]
+  },
+  {
+   "brand": "Cadillac",
+   "model": "CT5",
+   "native_name": "凯迪拉克CT5",
+   "generation": "first generation (2019)",
+   "years": "2019–",
+   "facelifts": [
+    "2023 (2025 model year facelift; launched in China December 2023, powertrain unchanged)"
+   ],
+   "bodies": [
+    "sedan"
+   ],
+   "trims": [
+    "Luxury",
+    "Premium Luxury",
+    "Sport",
+    "V",
+    "V-Blackwing"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 2000,
+     "name": "2.0 L LSY I4 turbo, 350 Nm; engine output (en 237 hp; zh 177 kW)",
+     "ps": 241,
+     "kw": 177,
+     "gearbox": "10-speed 10L90 automatic",
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 3000,
+     "name": "3.0 L LGY V6 twin-turbo, 549 Nm (standard CT5); engine output (en 335 hp; zh 250 kW)",
+     "ps": 340,
+     "kw": 250,
+     "gearbox": "10-speed 10L90 automatic",
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 3000,
+     "name": "CT5-V: 3.0 L LGY V6 twin-turbo, 549 Nm; engine output (en 360 hp; zh 268 kW)",
+     "ps": 364,
+     "kw": 268,
+     "gearbox": "10-speed 10L90 automatic",
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 6200,
+     "name": "CT5-V Blackwing: 6.2 L LT4 V8 supercharged, 893 Nm; engine output (en 668 hp; zh 498 kW)",
+     "ps": 677,
+     "kw": 498,
+     "gearbox": "6-speed TR-6060 manual or 10-speed automatic",
+     "drive": "RWD",
+     "market": "global"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cadillac_CT5",
+    "https://zh.wikipedia.org/wiki/凱迪拉克CT5"
+   ],
+   "notes": "Built in Lansing (US) and Jinqiao, Shanghai (SAIC-GM). The powertrain text is written for the US car (US prices, trims); neither en nor zh says which engines the China version has (no 25T/28T naming in this article), so all engines marked global. kW from the zh article (its conversion of the en hp figures), ps = kW x 1.36. Infobox gives 10-speed Hydra-Matic 10L90 as the only automatic. Layout FR or F4 (infobox), not mapped to engines; Blackwing FMR layout (RWD).",
+   "miit_names": [
+    "凯迪拉克CT5"
+   ]
+  },
+  {
+   "brand": "Cadillac",
+   "model": "CT6",
+   "native_name": "凯迪拉克CT6",
+   "generation": "Second generation (2023)",
+   "years": "2023–",
+   "facelifts": [],
+   "bodies": [
+    "sedan"
+   ],
+   "trims": [
+    "28T"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1998,
+     "name": "28T: 2.0 L LSY I4 turbo, 350 Nm; engine output (en 237 hp; zh 177 kW)",
+     "ps": 241,
+     "kw": 177,
+     "gearbox": "10-speed automatic",
+     "drive": "RWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cadillac_CT6",
+    "https://zh.wikipedia.org/wiki/凱迪拉克CT6"
+   ],
+   "notes": "Second generation debuted 28 May 2023, sold exclusively in China, built at SAIC-GM Jinqiao, Shanghai, on GM VSS-R (O1XX), model code O1SL-2. Powertrain table has one version only (28T). kW from zh table (177 kW, 240 hp), en table gives 237 hp; zh kW used, ps = kW x 1.36.",
+   "miit_names": [
+    "凯迪拉克CT6"
+   ]
+  },
+  {
+   "brand": "Cadillac",
+   "model": "GT4",
+   "native_name": "凯迪拉克GT4",
+   "generation": "first generation (2023)",
+   "years": "2023–2026",
+   "facelifts": [],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [
+    "25T",
+    "28T"
+   ],
+   "engines": [
+    {
+     "fuel": "hybrid",
+     "cc": 1498,
+     "name": "25T: 1.5 L I4 turbo, 48 V mild hybrid (MHEV), 270 Nm; engine output (table 211 hp; zh table 157 kW)",
+     "ps": 214,
+     "kw": 157,
+     "gearbox": "9-speed 9T50 automatic",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "hybrid",
+     "cc": 1998,
+     "name": "28T: 2.0 L LSY I4 turbo, 48 V mild hybrid (MHEV), 350 Nm; engine output (table 237 hp; zh table 177 kW)",
+     "ps": 241,
+     "kw": 177,
+     "gearbox": "9-speed 9T50 automatic",
+     "drive": "AWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cadillac_GT4",
+    "https://zh.wikipedia.org/wiki/凯迪拉克GT4"
+   ],
+   "notes": "Sold exclusively in China, built by SAIC-GM in Yantai, unveiled 29 May 2023; zh says production has ended (infobox 2023–2026). Doubt: en text gives 208 hp (1.5) and 233 hp (2.0), the engine table gives 211 hp and 237 hp; zh text gives 155 kW and 174 kW, zh table 157 kW and 177 kW. Tables used. Fuel set to hybrid because both engines are 48 V mild hybrids (MHEV). Layout per table: 25T FWD, 28T AWD.",
+   "miit_names": [
+    "凯迪拉克GT4"
+   ]
+  },
+  {
+   "brand": "Cadillac",
+   "model": "Lyriq",
+   "native_name": "IQ锐歌",
+   "generation": "first generation (2022)",
+   "years": "2022–",
+   "facelifts": [],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [
+    "Tech (US, dropped for 2025 MY)",
+    "Lyriq-V"
+   ],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV RWD (China launch 2022): single rear PMSM, same motor setup as other markets (en 340 hp, 440 Nm; zh 253 kW); 95.7 kWh, 653 km CLTC; motor output",
+     "ps": 344,
+     "kw": 253,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV AWD (China, deliveries December 2022): dual motor, same setup as other markets (en est. 500 hp, 610 Nm; zh 373 kW); 95.7 kWh, 600 km CLTC; system output",
+     "ps": 507,
+     "kw": 373,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV base version (China, Auto Guangzhou November 2023): single motor 335 hp, 440 lbft (zh 250 kW, 597 Nm); battery not stated, 502 km CLTC; motor output",
+     "ps": 340,
+     "kw": 250,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV RWD (US 2025 MY): single motor 365 hp (zh 272 kW); 102 kWh Ultium NCMA LGES; motor output",
+     "ps": 370,
+     "kw": 272,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "US"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV AWD (US 2025 MY): dual motor 515 hp (zh 384 kW); 102 kWh Ultium NCMA LGES; system output",
+     "ps": 522,
+     "kw": 384,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "US"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV AWD (Europe): dual motor 528 hp (zh 394 kW); 102 kWh; system output",
+     "ps": 536,
+     "kw": 394,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "EU"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Lyriq-V: dual motor, peak 615 hp in Velocity Max mode, 650 lbft (zh 459 kW, 881 Nm); 102 kWh; system output",
+     "ps": 624,
+     "kw": 459,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "global"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cadillac_Lyriq",
+    "https://zh.wikipedia.org/wiki/凱迪拉克Lyriq"
+   ],
+   "notes": "Chinese name IQ锐歌, built by SAIC-GM in Shanghai/Yantai (en: new EV-only plant in Yantai; infobox: Shanghai). China section: pre-orders November 2021, deliveries October 2022 (AWD December 2022), 95.7 kWh pack with the same motor setup as other markets; the CN outputs of the first two rows are therefore the generic Powertrain section figures (single motor 340 hp, dual motor estimated 500 hp), not China-specific numbers (doubt). The single motor is rear-mounted per infobox layout. Lyriq-V unveiled in China March 2025, produced locally, sold as 2026 MY, but the article gives only the generic V figures, so marked global. Infobox power 325-515 hp (zh 242-384 kW). kW from zh (its conversions of en hp), ps = kW x 1.36. Gearbox not stated, left null.",
+   "miit_names": [
+    "IQ锐歌"
+   ]
+  },
+  {
+   "brand": "Cadillac",
+   "model": "Optiq",
+   "native_name": "IQ傲歌",
+   "generation": "first generation (2023)",
+   "years": "2023–",
+   "facelifts": [],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV FWD, front PMSM 150 kW; 68.4 kWh; motor output",
+     "ps": 204,
+     "kw": 150,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV FWD, front PMSM 180 kW; 68.4 kWh; motor output",
+     "ps": 245,
+     "kw": 180,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV AWD 211 kW; 79.7 kWh; system output",
+     "ps": 287,
+     "kw": 211,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV AWD (North America): front PMSM + rear induction motor, total 300 hp (zh 224 kW), 480 Nm; 85.0 kWh usable Ultium NMC, 400 V; system output",
+     "ps": 305,
+     "kw": 224,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "US"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cadillac_Optiq",
+    "https://zh.wikipedia.org/wiki/凯迪拉克Optiq"
+   ],
+   "notes": "Chinese name IQ傲歌; built by SAIC-GM in Wuhan (China) and in Ramos Arizpe (Mexico). On sale in China since late 2023 (pre-orders Auto Guangzhou November 2023); infobox production 2023–2026 (China). China trims per text: two FWD with 68.4 kWh (150 and 180 kW) and one AWD with 79.7 kWh (211 kW); trim names not given. Infobox also lists a single-motor RWD layout \"after 2026\" with no data. Gearbox not stated. CLTC range 536-600 km (infobox), not mapped to versions.",
+   "miit_names": [
+    "IQ傲歌"
+   ]
+  },
+  {
+   "brand": "Cadillac",
+   "model": "Vistiq",
+   "native_name": "凯威德",
+   "generation": "first generation (2025)",
+   "years": "2025–",
+   "facelifts": [],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [
+    "Luxury",
+    "Sport",
+    "Premium Luxury"
+   ],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV AWD dual motor PMSM, 615 hp (zh 459 kW); 102.0 kWh Ultium NCMA; system output",
+     "ps": 624,
+     "kw": 459,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "global"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cadillac_Vistiq",
+    "https://zh.wikipedia.org/wiki/凯迪拉克Vistiq"
+   ],
+   "notes": "Chinese name 凯威德; built in Spring Hill (US) and Shanghai (SAIC-GM). China: pre-orders Auto Shanghai April 2025, launched April 2026. The only powertrain in the article is the infobox one (615 hp, 102 kWh); the article does not say it is the China specification, so marked global. Trims Luxury, Sport, Premium Luxury are named for the Middle East. Gearbox not stated.",
+   "miit_names": [
+    "凯威德"
+   ]
+  },
+  {
+   "brand": "Cadillac",
+   "model": "XT4",
+   "native_name": "凯迪拉克XT4",
+   "generation": "first generation (2018)",
+   "years": "2018–",
+   "facelifts": [
+    "2023 (2024 model year: restyled front, 33-inch curved display)"
+   ],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [
+    "Luxury",
+    "Premium Luxury",
+    "Sport"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 2000,
+     "name": "2.0 L LSY I4 turbo, 350 Nm (258 lbft), Active Fuel Management, start-stop; engine output (en 237 hp; zh 177 kW)",
+     "ps": 241,
+     "kw": 177,
+     "gearbox": "9-speed 9T50 automatic",
+     "drive": "FWD or AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 2000,
+     "name": "2.0 L Multijet II diesel (Europe only, from September 2020), 380 Nm per zh (en says 280 lbft); engine output (en 172 hp; zh 128 kW)",
+     "ps": 174,
+     "kw": 128,
+     "gearbox": "9-speed 9T50 automatic",
+     "drive": null,
+     "market": "EU"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cadillac_XT4",
+    "https://zh.wikipedia.org/wiki/凯迪拉克XT4"
+   ],
+   "notes": "Chinese-market XT4 built by SAIC-GM in Shanghai; model years 2019– in China, 2019–2025 in North America (US production ended January 2025, the XT4 continues in China). The 2.0 L LSY is the only petrol engine listed, but the article does not say explicitly that the China version uses it, so marked global (probably the China engine; check against manufacturer tables). kW from zh, ps = kW x 1.36. Diesel torque doubt: en 280 lbft (about 380 Nm), zh 380 Nm; diesel figure marked citation needed.",
+   "miit_names": [
+    "凯迪拉克XT4"
+   ]
+  },
+  {
+   "brand": "Cadillac",
+   "model": "XT5",
+   "native_name": "凯迪拉克XT5",
+   "generation": "First generation (2016)",
+   "years": "2016–2024 (China)",
+   "facelifts": [
+    "2020 model year update (LSY engine, Y trims)"
+   ],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [
+    "Luxury",
+    "Premium Luxury",
+    "Platinum",
+    "Sport"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 2000,
+     "name": "2.0 L LTG I4 turbo (China, 2016–2019), estimated 258 hp, 295 lbft (zh 193 kW, 400 Nm); engine output",
+     "ps": 262,
+     "kw": 193,
+     "gearbox": "8-speed AF50-8 automatic (2017–2019)",
+     "drive": "FWD or AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2000,
+     "name": "2.0 L LSY I4 turbo (China from 2020 MY, replaced the LTG; also US base engine), 237 hp, 258 lbft (zh 177 kW, 350 Nm); engine output",
+     "ps": 241,
+     "kw": 177,
+     "gearbox": "9-speed 9T65 automatic (2020–)",
+     "drive": "FWD or AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 3600,
+     "name": "3.6 L LGX V6 (US), 310 hp, 271 lbft (zh 231 kW, 367 Nm), start-stop and cylinder deactivation; engine output",
+     "ps": 314,
+     "kw": 231,
+     "gearbox": "8-speed AF50-8 (2017–2019), 9-speed 9T65 (2020–)",
+     "drive": "FWD or AWD",
+     "market": "US"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cadillac_XT5",
+    "https://zh.wikipedia.org/wiki/凱迪拉克XT5"
+   ],
+   "notes": "Chinese-market XT5 built by SAIC-GM in Shanghai; infobox production 2016–2024 for South Korea and China. China engines named in text: LTG 2.0 turbo (estimated output) and from 2020 MY the new 2.0 turbo (LSY per infobox). Gearbox: infobox gives AF50-8 for 2017–2019 and 9T65 for 2020–, not tied to market; mapped by years (doubt). kW from zh, ps = kW x 1.36.",
+   "miit_names": [
+    "凯迪拉克XT5"
+   ]
+  },
+  {
+   "brand": "Cadillac",
+   "model": "XT5",
+   "native_name": "凯迪拉克XT5",
+   "generation": "Second generation (2024)",
+   "years": "2024–",
+   "facelifts": [],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "hybrid",
+     "cc": 2000,
+     "name": "2.0 L LXH I4 turbo, 48 V mild hybrid (MHEV); engine output (en 227 hp; zh 169 kW)",
+     "ps": 230,
+     "kw": 169,
+     "gearbox": "9-speed 9T65 automatic",
+     "drive": "FWD or AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1500,
+     "name": "PHEV (launched 7 September 2026), Super plug-in hybrid P1+P3 and P4: 1.5 L LD3 I4 turbo, engine 148 hp (zh 115 kW / 156 hp); front 160 kW PMSM + rear 110 kW induction motor; total 516 hp, 740 Nm; 35.5 kWh Ultium NMC (Zenergy), 215 km CLTC; system output",
+     "ps": 516,
+     "kw": null,
+     "gearbox": "2-speed DHT",
+     "drive": "AWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cadillac_XT5",
+    "https://zh.wikipedia.org/wiki/凱迪拉克XT5"
+   ],
+   "notes": "Unveiled in China August 2024, built by SAIC-GM Shanghai on GM VSS-S (C1-2); MIIT filing of the PHEV May 2026, Chengdu Auto Show August 2026. Doubt: PHEV engine power en 148 hp vs zh 115 kW (156 hp); system output only in en (516 hp), so ps 516 with kw null. MHEV: kW from zh (169 kW), ps = kW x 1.36. Second generation is described only for China in the article.",
+   "miit_names": [
+    "凯迪拉克XT5"
+   ]
+  },
+  {
+   "brand": "Cadillac",
+   "model": "XT6",
+   "native_name": "凯迪拉克XT6",
+   "generation": "first generation (2019)",
+   "years": "2019–",
+   "facelifts": [],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [
+    "Luxury",
+    "Premium Luxury",
+    "Sport"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 2000,
+     "name": "2.0 L LSY I4 turbo; engine output (en 237 hp; zh 177 kW)",
+     "ps": 241,
+     "kw": 177,
+     "gearbox": "9-speed 9T50 automatic",
+     "drive": "FWD or AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 3600,
+     "name": "3.6 L LGX V6 (North America); engine output (en 310 hp; zh 231 kW)",
+     "ps": 314,
+     "kw": 231,
+     "gearbox": "9-speed 9T50 automatic",
+     "drive": "FWD or AWD",
+     "market": "US"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cadillac_XT6",
+    "https://zh.wikipedia.org/wiki/凱迪拉克XT6"
+   ],
+   "notes": "Chinese-market XT6 built by SAIC-GM in Shanghai (Jinqiao); North American model years 2020–2025. Infobox marks the V6 as North America; the 2.0 L LSY has no market note and the article does not name the China engine explicitly, so marked global (it is the only engine listed outside North America). Gearbox: infobox 9-speed 9T50 (text: nine-speed automatic for both engines). kW from zh, ps = kW x 1.36.",
+   "miit_names": [
+    "凯迪拉克XT6"
+   ]
+  },
+  {
+   "brand": "Ora",
+   "model": "5",
+   "native_name": "欧拉5",
+   "generation": "first generation (2025)",
+   "years": "2025–",
+   "facelifts": [],
+   "bodies": [
+    "SUV",
+    "hatchback",
+    "sedan",
+    "station wagon"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV FWD, front motor 150 kW (text 201 hp); 45.3 or 58.3 kWh SVOLT LFP, 480 or 580 km CLTC; motor output",
+     "ps": 204,
+     "kw": 150,
+     "gearbox": "1-speed",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1500,
+     "name": "ICE: 1.5 L GW4B15 I4 turbo, 118–135 kW (infobox range, not split by version)",
+     "ps": null,
+     "kw": null,
+     "gearbox": "7-speed DCT",
+     "drive": "FWD",
+     "market": "global"
+    },
+    {
+     "fuel": "hybrid",
+     "cc": 1500,
+     "name": "HEV: 1.5 L GW4B15 GDIT EVO I4 turbo + 130 kW DHT130 BorgWarner PMSM, 1.09 kWh SVOLT; system 164 kW",
+     "ps": 223,
+     "kw": 164,
+     "gearbox": "multi-mode DHT",
+     "drive": "FWD",
+     "market": "global"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1500,
+     "name": "PHEV: 1.5 L GW4B15 GDIT EVO I4 turbo (infobox only, no figures)",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "global"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ora_5",
+    "(no zh article found)"
+   ],
+   "notes": "Revealed 25 September 2025, sold in China since 16 December 2025, built in Taizhou (China) and Rayong (Thailand). The Specifications section describes the EV with CLTC ranges, which is the China version; ICE, HEV and PHEV are named only in the infobox and in export markets (Brunei, Mexico, South Africa, Thailand, Argentina, Malaysia), so marked global. Body styles from infobox (hatchback, sedan, Plus station wagon in Thailand, SUV); it is unclear which bodies are sold in China. Infobox NEDC 520 km not mapped.",
+   "miit_names": [
+    "欧拉5"
+   ]
+  },
+  {
+   "brand": "Ora",
+   "model": "Ballet Cat",
+   "native_name": "欧拉芭蕾猫",
+   "generation": "first generation (2022)",
+   "years": "2022–",
+   "facelifts": [
+    "2026 (motor 150 kW, per infobox only)"
+   ],
+   "bodies": [
+    "hatchback"
+   ],
+   "trims": [
+    "Alice Edition",
+    "Nutcracker Edition",
+    "Sleeping Beauty Edition",
+    "Swan Lake Edition"
+   ],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV FWD, front PMSM 126 kW; 49.92 kWh LFP (401 km CLTC, Alice/Nutcracker) or 60.5 kWh LFP (500 km CLTC, Sleeping Beauty/Swan Lake); motor output",
+     "ps": 171,
+     "kw": 126,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV FWD (2026–), front PMSM 150 kW; battery not stated; motor output",
+     "ps": 204,
+     "kw": 150,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ora_Ballet_Cat",
+    "(no zh article found)"
+   ],
+   "notes": "Previewed as Ora Punk Cat concept (Auto Shanghai April 2021), production model revealed August 2022; trims and prices in RMB (China). Battery: infobox 49.93 kWh, text 49.92 kWh; text used. The 150 kW motor (2026–) appears only in the infobox. Gearbox not stated.",
+   "miit_names": [
+    "欧拉芭蕾猫"
+   ]
+  },
+  {
+   "brand": "Ora",
+   "model": "Good Cat",
+   "native_name": "欧拉好猫",
+   "generation": "first generation (2020)",
+   "years": "2020–",
+   "facelifts": [
+    "2025 (June 2025)"
+   ],
+   "bodies": [
+    "hatchback"
+   ],
+   "trims": [
+    "Tech",
+    "Pro",
+    "Ultra",
+    "GT"
+   ],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV FWD, front motor 143 PS, 210 Nm; 47.8 kWh LFP CATL (400 km NEDC, Tech/Pro) or 63.1 kWh NMC CATL (500 km NEDC, Ultra); motor output",
+     "ps": 143,
+     "kw": null,
+     "gearbox": "1-speed direct drive",
+     "drive": "FWD",
+     "market": "global"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "GT: motor 170 hp, 210 Nm (infobox 171 hp); range 300-400 km; battery not stated; motor output",
+     "ps": 170,
+     "kw": null,
+     "gearbox": "1-speed direct drive",
+     "drive": "FWD",
+     "market": "global"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "2025 facelift (China, CLTC): front motor 126 kW (171 PS), 220 Nm; LFP battery, 430 km CLTC, capacity not stated; motor output",
+     "ps": 171,
+     "kw": 126,
+     "gearbox": "1-speed direct drive",
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ora_Good_Cat",
+    "(no zh article found)"
+   ],
+   "notes": "Model code ES11, aka Haomao, Funky Cat, GWM Ora, GWM Ora 03. Only the 2025 facelift is tied to China (CLTC range); the Powertrain section (Tech/Pro/Ultra, NEDC) and the GT have no market named, so marked global. Doubt: infobox gives 143 hp, text 143 PS; text used (ps 143, kw null). Other batteries in infobox: 57.7 kWh LFP SVOLT (Thailand-built 2025 for Australia/Malaysia) and 59.1 kWh NMC CATL (not mapped).",
+   "miit_names": [
+    "欧拉好猫"
+   ]
+  },
+  {
+   "brand": "Ora",
+   "model": "Lightning Cat",
+   "native_name": "欧拉闪电猫",
+   "generation": "first generation (2022)",
+   "years": "2022–",
+   "facelifts": [
+    "2026 (renamed Ora 7 / 欧拉7, Ora 7 Touring wagon added; launched 24 November 2026)"
+   ],
+   "bodies": [
+    "sedan",
+    "fastback sedan",
+    "station wagon"
+   ],
+   "trims": [
+    "Lightning Cat",
+    "Ora 7",
+    "Ora 7 Touring"
+   ],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Lightning Cat EV FWD: front 150 kW TZ210XS000 PMSM, 201 hp, 340 Nm; 63.87 kWh LFP SVOLT or 64.31 kWh LFP CATL, 555 km CLTC; motor output",
+     "ps": 204,
+     "kw": 150,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Lightning Cat EV FWD: front 150 kW TZ210XS000 PMSM, 201 hp, 340 Nm; 83.49 kWh NMC CATL, 705 km CLTC; motor output",
+     "ps": 204,
+     "kw": 150,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Lightning Cat EV AWD: front + rear 150 kW TZ210XS000 PMSM, 402 hp (text 300 kW), 680 Nm; 83.49 kWh NMC CATL, 600 km CLTC; system output",
+     "ps": 408,
+     "kw": 300,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Ora 7 EV FWD: front 160 kW QT36-TZ220001 PMSM, table power 201 hp, 260 Nm; 58.3 kWh LFP SVOLT, 560 km CLTC; output per power column",
+     "ps": 201,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Ora 7 / Ora 7 Touring EV FWD: front 160 kW QT36-TZ220001 PMSM, 214 hp, 260 Nm; 68.9 kWh LFP SVOLT, 660 km (sedan) / 630 km (Touring) CLTC; motor output",
+     "ps": 218,
+     "kw": 160,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Ora 7 Touring EV AWD: front 160 kW QT36-TZ220001 + rear 150 kW TZ210XS000, 416 hp (infobox max 310 kW); 68.9 kWh LFP SVOLT, 535 km CLTC; system output",
+     "ps": 422,
+     "kw": 310,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ora_Lightning_Cat",
+    "(no zh article found)"
+   ],
+   "notes": "Article title Ora Lightning Cat, infobox name Ora 7 (Lightning Cat until 2026, GWM Ora 07 for export, Grand Cat shown in Thailand). Concept April 2021; Touring unveiled April 2025. All rows from the Specifications table (CLTC, China). Doubts: (1) Ora 7 58.3 kWh row: motor column 160 kW but power column 201 hp (about 150 kW); power column used, ps 201, kw null. (2) Ora 7 Touring AWD row: torque cell reads 600 km, range 535 km; torque not used. (3) Text says 83.5 kWh pack with 300 kW and 680 Nm, NEDC up to 640 km (matches the AWD row). Gearbox not stated (infobox empty). Ora 7 vs Lightning Cat treated as one generation because the article has one infobox; whether the 2026 change is a new generation is not stated.",
+   "miit_names": [
+    "欧拉闪电猫",
+    "欧拉7"
+   ]
+  },
+  {
+   "brand": "Tank",
+   "model": "300",
+   "native_name": "坦克300",
+   "generation": "First generation (2020)",
+   "years": "2020–",
+   "facelifts": [],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [
+    "City Edition",
+    "Off-Road Edition",
+    "Ranger",
+    "Wind Forest Iron Cavalry Edition",
+    "Yunliang",
+    "Cybertank",
+    "Frontier Edition",
+    "Tank 330"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1967,
+     "name": "2.0 L GW4C20NT I4 turbo, 380-387 Nm; table 162 kW (text 167 kW); engine output",
+     "ps": 220,
+     "kw": 162,
+     "gearbox": "8-speed ZF 8HP automatic",
+     "drive": "4WD",
+     "market": "CN"
+    },
+    {
+     "fuel": "hybrid",
+     "cc": 2993,
+     "name": "Tank 330 (China, from March 2024): 3.0 L E30Z V6 twin-turbo + 48 V motor (mild hybrid), 265 kW, 500 Nm; engine output",
+     "ps": 360,
+     "kw": 265,
+     "gearbox": "9-speed automatic",
+     "drive": "4WD",
+     "market": "CN"
+    },
+    {
+     "fuel": "hybrid",
+     "cc": 1998,
+     "name": "HEV: 2.0 L GW4N20 HEV I4 turbo Miller cycle 180 kW / 380 Nm + 78 kW / 268 Nm TZ290XH003 3-in-1 motor, 1.75 kWh Li-ion; system 258 kW, 615 Nm",
+     "ps": 351,
+     "kw": 258,
+     "gearbox": "9-speed 9HAT automatic",
+     "drive": "4WD",
+     "market": "global"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 2370,
+     "name": "2.4 L GW4D24 I4 turbodiesel, 135 kW, 480 Nm (2025–); engine output",
+     "ps": 184,
+     "kw": 135,
+     "gearbox": "9-speed automatic",
+     "drive": "4WD or RWD",
+     "market": "global"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/GWM_Tank_300",
+    "(no zh article found)"
+   ],
+   "notes": "Introduced as Wey Tank 300 at Chengdu July 2020, on sale in China 17 December 2020, Tank brand from April 2021; built in Chongqing and Rayong. CN marking: the petrol 2.0T is the engine of the 2020 China launch (table years 2020–); Tank 330 V6 is stated as China. The HEV (Thailand concept March 2022, shown at Chengdu August 2022, sold in Thailand, Australia, Mexico, South Africa, Indonesia, Malaysia) and the diesel (Australia, Thailand, Indonesia, South Africa) have no China sale stated, so marked global. Doubts: petrol output text 167 kW vs table 162 kW, table used; infobox battery line also lists 37.11 kWh NMC PHEV and 105 km CLTC for this generation without any other PHEV data (not used, probably belongs to the 300L Hi4-T). Tank 330 V6 fuel set to hybrid (48 V mild hybrid). Gearbox and drive from the table (4WD rowspan covers petrol, MHEV, HEV).",
+   "miit_names": [
+    "坦克300",
+    "坦克330"
+   ]
+  },
+  {
+   "brand": "Tank",
+   "model": "300",
+   "native_name": "坦克300",
+   "generation": "Second generation (300L, 2026)",
+   "years": "2026–",
+   "facelifts": [],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [
+    "Hi4-T",
+    "Hi4-Z"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 2000,
+     "name": "ICE: 2.0 L GW4C20NT/E20NB I4 turbo, 241 hp (248 hp gross) at 6000 rpm, 385 Nm; engine output",
+     "ps": 241,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 2000,
+     "name": "Hi4-T PHEV: 2.0 L I4 turbo 241 hp + PMSM 174 hp / 495 Nm; total 416 hp, 750 Nm; 37.1 kWh NMC SVOLT (in the trunk), 105 km WLTP; mechanical 4WD with centre locking differential; system output",
+     "ps": 416,
+     "kw": null,
+     "gearbox": "9-speed automatic",
+     "drive": "4WD",
+     "market": "CN"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 2000,
+     "name": "Hi4-Z PHEV: 2.0 L I4 turbo 241 hp + front motor 242 hp / 400 Nm + rear motor 268 hp / 415 Nm; total 751 hp, 1195 Nm; 59.6 kWh NMC SVOLT, 200 km WLTP; electronically controlled 4WD; system output",
+     "ps": 751,
+     "kw": null,
+     "gearbox": "3-speed DHT",
+     "drive": "AWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/GWM_Tank_300",
+    "(no zh article found)"
+   ],
+   "notes": "Second generation dubbed 300L, previewed by the Tank 300 Hooke Edition (Auto Shanghai 2025); presales July 2026 with ICE, Hi4-T and Hi4-Z (volume seller). Built only in Chongqing, China. Marked CN because the article names no other market, but it does not say \"China\" for the presales explicitly (doubt); ranges are quoted as WLTP. All outputs in hp only, so kw null. ICE gearbox and drive not stated. A solid-front-axle version is announced, no data.",
+   "miit_names": [
+    "坦克300"
+   ]
+  },
+  {
+   "brand": "Tank",
+   "model": "400",
+   "native_name": "坦克400",
+   "generation": "first generation (2023)",
+   "years": "2023–",
+   "facelifts": [],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [
+    "Hi4-T"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 2000,
+     "name": "2.0 L I4 turbo petrol, 252 hp, 380 Nm; engine code not stated; engine output",
+     "ps": 252,
+     "kw": null,
+     "gearbox": "9-speed automatic",
+     "drive": "4WD",
+     "market": "CN"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 2000,
+     "name": "Hi4-T PHEV: 2.0 L GW4N20 PHEV I4 turbo + motor, 408 hp, 750 Nm; 105 km WLTC; battery not stated; system output (text calls it a 408 hp electric motor, infobox powerout 408 hp PHEV)",
+     "ps": 408,
+     "kw": null,
+     "gearbox": "9-speed 9HAT automatic",
+     "drive": "4WD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/GWM_Tank_400",
+    "(no zh article found)"
+   ],
+   "notes": "Debuted at Auto Shanghai 2021 with the Tank 500, sales began 25 August 2023 in China, built in Tianjin. Specifications are not tied to a market, but China is the only market named in the article, so marked CN (doubt). Doubt: the article says the Tank 400 has a monocoque frame, the infobox says ladder frame. Text describes 408 hp as the electric motor output; infobox gives 408 hp as PHEV power; treated as system output. Layout longitudinal front-engine 4WD (infobox).",
+   "miit_names": [
+    "坦克400"
+   ]
+  },
+  {
+   "brand": "Tank",
+   "model": "500",
+   "native_name": "坦克500",
+   "generation": "first generation (2021)",
+   "years": "2021–",
+   "facelifts": [],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [
+    "business version",
+    "sport version",
+    "customized version",
+    "black warrior version",
+    "Hi4-T",
+    "Hi4-Z"
+   ],
+   "engines": [
+    {
+     "fuel": "hybrid",
+     "cc": 2993,
+     "name": "3.0 L E30Z (infobox GW6Z30) V6 twin-turbo with 48 V belt-driven ISG (mild hybrid), table 265 kW, 500 Nm (text 349 hp, 369 lbft); engine output",
+     "ps": 360,
+     "kw": 265,
+     "gearbox": "9-speed 9AT automatic",
+     "drive": "RWD or 4WD",
+     "market": "global"
+    },
+    {
+     "fuel": "hybrid",
+     "cc": 1998,
+     "name": "HEV: 2.0 L E20N (GW4N20 HEV) I4 turbo 180 kW / 380 Nm + 78 kW / 268 Nm TZ290XH003 3-in-1 motor, 1.75 kWh; combined 258 kW, 648 Nm (infobox 345 hp)",
+     "ps": 351,
+     "kw": 258,
+     "gearbox": "9-speed 9HAT automatic",
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1998,
+     "name": "Hi4-T PHEV: 2.0 L E20NA (GW4N20 PHEV) I4 turbo 180 kW + P2 motor 120 kW (text: 150 kW); combined 300 kW, 750 Nm; 37.1 kWh; system output",
+     "ps": 408,
+     "kw": 300,
+     "gearbox": "9-speed 9HAT automatic",
+     "drive": "4WD",
+     "market": "global"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1998,
+     "name": "Hi4-Z PHEV: 2.0 L E20NB (GW4E20NB PHEV) I4 turbo 185 kW + dual motors 454 kW; combined 635 kW, 1195 Nm; 59.05 kWh; system output",
+     "ps": 864,
+     "kw": 635,
+     "gearbox": "3-speed DHT",
+     "drive": "AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 2370,
+     "name": "2.4 L E24D (GW4D24) I4 VGT turbodiesel, 137 kW, 480 Nm; engine output",
+     "ps": 186,
+     "kw": 137,
+     "gearbox": "9-speed 9AT automatic",
+     "drive": "RWD or 4WD",
+     "market": "global"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 2994,
+     "name": "3.0 L 4F30 (GW4F30) I4 VGT turbodiesel, 170 kW, 620 Nm (2026–, Australia, South Africa, Thailand); engine output",
+     "ps": 231,
+     "kw": 170,
+     "gearbox": "9-speed 9AT automatic",
+     "drive": "RWD or 4WD",
+     "market": "global"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/GWM_Tank_500",
+    "(no zh article found)"
+   ],
+   "notes": "Model code P03; revealed Chengdu 29 August 2021, launched in China 18 March 2022; built in Tianjin, Rayong, Lahore, Jizzakh. The article does not say which engines the China version has (no China section; markets section covers only exports), so all engines marked global; the V6 and the Hi4-T/Hi4-Z are probably sold in China (home market) but this is not stated. Doubts: V6 code GW6Z30 (infobox) vs E30Z (table); Hi4-T motor 150 kW (text) vs 120 kW (table), combined 300 kW in both, infobox 402 hp; Hi4-Z infobox 865 hp vs table 635 kW (864 PS); HEV infobox 345 hp vs table 258 kW. Russia: V6 detuned to 299 hp, later 349 hp. V6 fuel set to hybrid (infobox: mild hybrid with 48 V BSG), the table calls it petrol.",
+   "miit_names": [
+    "坦克500"
+   ]
+  },
+  {
+   "brand": "Tank",
+   "model": "700",
+   "native_name": "坦克700",
+   "generation": "first generation (2024)",
+   "years": "2024–",
+   "facelifts": [],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [
+    "Hi4-T"
+   ],
+   "engines": [
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 3000,
+     "name": "Hi4-T PHEV: 3.0 L E30Z PHEV V6 twin-turbo + P2 motor; combined 516 hp, 800 Nm (850 Nm limited edition); 37.1 kWh; 90 km WLTC (infobox) / 100 km NEDC (text); system output",
+     "ps": 516,
+     "kw": null,
+     "gearbox": "9-speed 9HAT automatic",
+     "drive": "4WD",
+     "market": "CN"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 2400,
+     "name": "2.4 L GW4D24 I4 turbodiesel (infobox only, no figures)",
+     "ps": null,
+     "kw": null,
+     "gearbox": "9-speed automatic",
+     "drive": "4WD",
+     "market": "global"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tank_700",
+    "(no zh article found)"
+   ],
+   "notes": "Sales began February 2024 in China, three variants (not named), built in Tianjin. The V6 PHEV is described in the same paragraph as the China launch, marked CN. The diesel appears only in the infobox, no market named, marked global. Doubt: electric range 90 km WLTC (infobox) vs 100 km NEDC (text). A V8 PHEV is mentioned without data. Gearbox from infobox (9-speed 9AT/9HAT).",
+   "miit_names": [
+    "坦克700"
+   ]
+  },
+  {
+   "brand": "Wey",
+   "model": "Lanshan",
+   "native_name": "魏牌蓝山",
+   "generation": "Second generation (2026)",
+   "years": "2026–",
+   "facelifts": [],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [
+    "2-row 5-seater",
+    "3-row 6-seater"
+   ],
+   "engines": [
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 2000,
+     "name": "Hi4 PHEV: 2.0 L E20NB I4 turbo 238 hp (244 hp gross), 390 Nm + front 134 hp / 170 Nm + rear 322 hp / 312 Nm; total 697 hp, 872 Nm; 55.4 kWh NMC SVOLT (table 53.6 kWh), 400 V, 220 km WLTP / 285 km CLTC; system output",
+     "ps": 697,
+     "kw": null,
+     "gearbox": "4-speed Hi4 DHT",
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 2000,
+     "name": "Hi4 PHEV: 2.0 L E20NB I4 turbo 238 hp, 390 Nm + front 147 hp / 170 Nm + rear 295 hp / 380 Nm; total 684 hp, 940 Nm; 66.6 kWh NMC SVOLT (table 64.7 kWh), 800 V, 270 km WLTP / 350 km CLTC; system output",
+     "ps": 684,
+     "kw": null,
+     "gearbox": "4-speed Hi4 DHT",
+     "drive": "AWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Wey_Lanshan",
+    "(no zh article found)"
+   ],
+   "notes": "Second generation on the Haval H10 platform (ONE Platform / Guiyuan S), MIIT filings September 2026, launched 30 November 2026 at Auto Guangzhou from 269,800 yuan; built in Tianjin. A full hybrid is expected later (no data). Doubt: battery text says 55.4 kWh (53.6 kWh gross) and 66.6 kWh (64.7 kWh gross), the table lists 53.6 and 64.7 kWh; infobox 55.4 and 66.6 kWh. Infobox capacities used in the names. All outputs in hp only, kw null.",
+   "miit_names": [
+    "魏牌蓝山"
+   ]
+  },
+  {
+   "brand": "Wey",
+   "model": "V8X",
+   "native_name": "魏牌V8X",
+   "generation": "first generation (2026)",
+   "years": "2026–",
+   "facelifts": [],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "plug-in hybrid",
+     "cc": null,
+     "name": "V8X PHEV (Hi4): petrol I4 turbo (infobox lists 1.5 L and 2.0 L, not mapped to models) + 2 motors (front UAES YS220QY234, rear SVOLT QT70TZ220001); system 450-500 kW (range shared with V9X SWB PHEV); battery not stated for V8X",
+     "ps": null,
+     "kw": null,
+     "gearbox": "4-speed DHT",
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "V8X EV: dual motor 540 kW; 66.6 kWh SVOLT NMC or 100 kWh SVOLT semi-solid-state (Dragon Scale Armour); system output",
+     "ps": 734,
+     "kw": 540,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Wey_V9X",
+    "(no zh article found)"
+   ],
+   "notes": "No own article: en \"Wey V8X\" redirects to Wey V9X, where the V8X is the 5-seater (aka) with wheelbase 2968 mm and length 5125 mm. Data only from the V9X infobox. Built in Tianjin, China; no other market named, marked CN (doubt: the article never says \"China market\" explicitly). Chinese name 魏牌V8X is formed by analogy with 魏牌V9X and is not written in the article (doubt). Infobox charging 6C.",
+   "miit_names": []
+  },
+  {
+   "brand": "Wey",
+   "model": "V9X",
+   "native_name": "魏牌V9X",
+   "generation": "first generation (2026)",
+   "years": "2026–",
+   "facelifts": [],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [
+    "SWB",
+    "LWB"
+   ],
+   "engines": [
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 2000,
+     "name": "Super Hi4 PHEV: 2.0 L I4 turbo 235 hp + 2 motors (front UAES YS220QY234, rear SVOLT QT70TZ220001); 56.3 kWh SVOLT NMC (lower trims, 149 mi) or 77.7 kWh SVOLT NMC (higher trims, 225.5 mi), 800 V; system 450-500 kW (SWB) / 500-550 kW (LWB) per infobox; ps = engine output",
+     "ps": 235,
+     "kw": null,
+     "gearbox": "4-speed DHT",
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "V9X EV 900 V: 100 kWh SVOLT semi-solid-state (Dragon Scale Armour), infobox only; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Wey_V9X",
+    "(no zh article found)"
+   ],
+   "notes": "Model code DE9; first model on GWM ONE Platform (Guiyuan S); name confirmed 3 February 2026 (teasers on Weibo), production from March 2026 in Tianjin. No market other than China implied, marked CN (doubt: not stated explicitly). Doubts: text battery 56.3 / 77.7 kWh vs infobox 55.4-80 kWh; system output only as ranges in the infobox, not mapped to batteries, so ps holds the engine output (235 hp) and kw null. Range text 149 and 225.5 mi (infobox 149-225 mi) without cycle named. The V9X EV appears only in the infobox battery line and the lead.",
+   "miit_names": [
+    "魏牌V9X"
    ]
   }
  ]
