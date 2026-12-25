@@ -1,5 +1,5 @@
 {
- "source": "Wikipedia (en, zh), collected 2026-12-08 (MediaWiki API; index.php?action=raw where rate-limited); 2026-12-24: 46 generations of Haval, Geely, LEVC, Baojun, Huajing, Wuling, Lynk & Co added (models of the manufacturer tables from VIN Check without a catalog row); 2026-12-24: 33 generations of BYD, Changan, Xpeng added (same reason); 2026-12-24: 17 generations of Aito, Arcfox, Fang Cheng Bao added (same reason); Aiways U5, U6 (24.12); 2026-12-25: 23 generations of Cadillac, Ora, Tank, Wey (same reason); 2026-12-25: 41 generations of Ford, Lincoln, Avatr, Deepal, Skyworth, GAC Trumpchi (same reason); 2026-12-25: 27 China-market generations of Chevrolet, Honda, Hyundai (same reason); 2026-12-25: 49 generations of GAC Aion, Hyptec, Luxeed, Maextro, SAIC, Stelato, BMW, Exeed, SWM, Volvo (same reason)",
+ "source": "Wikipedia (en, zh), collected 2026-12-08 (MediaWiki API; index.php?action=raw where rate-limited); 2026-12-24: 46 generations of Haval, Geely, LEVC, Baojun, Huajing, Wuling, Lynk & Co added (models of the manufacturer tables from VIN Check without a catalog row); 2026-12-24: 33 generations of BYD, Changan, Xpeng added (same reason); 2026-12-24: 17 generations of Aito, Arcfox, Fang Cheng Bao added (same reason); Aiways U5, U6 (24.12); 2026-12-25: 23 generations of Cadillac, Ora, Tank, Wey (same reason); 2026-12-25: 41 generations of Ford, Lincoln, Avatr, Deepal, Skyworth, GAC Trumpchi (same reason); 2026-12-25: 27 China-market generations of Chevrolet, Honda, Hyundai (same reason); 2026-12-25: 49 generations of GAC Aion, Hyptec, Luxeed, Maextro, SAIC, Stelato, BMW, Exeed, SWM, Volvo (same reason); 2026-12-25: 28 generations of China-market Hyundai, Chevrolet, Beijing, Voyah (same reason)",
  "rows": [
   {
    "brand": "BYD",
@@ -23334,6 +23334,2173 @@
    ],
    "notes": "Code V446K, built at Volvo Taizhou (Luqiao), China, on SMA (rebadged Geely CMA), related Lynk & Co 08; production from August 2025; only China named (China sales), so CN by the China-only rule. Doubts: battery chemistry (text: both LFP; infobox: 21.22 kWh LFP and 39.63 kWh NMC); electric range (text up to 124 mi, FWD 72 mi, AWD 131 mi; infobox 61-112 mi CLTC). Not the old XC70 (V70-based, 2003-2016). No zh article.",
    "miit_names": []
+  },
+  {
+   "brand": "Chevrolet",
+   "model": "Cruze",
+   "native_name": "雪佛兰科鲁兹",
+   "generation": "International version (2016–2019, D2LC/D2LC-K)",
+   "years": "2016–2023",
+   "facelifts": [
+    "2019 (mid-cycle facelift, debut April 2018)"
+   ],
+   "bodies": [
+    "sedan",
+    "hatchback"
+   ],
+   "trims": [
+    "L (US)",
+    "LS (US)",
+    "LT (US)",
+    "Premier (US)",
+    "RS package (US)",
+    "LS (Holden Astra sedan)",
+    "LS+ (Holden)",
+    "LT (Holden)",
+    "LTZ (Holden)"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1500,
+     "name": "1.5 L SGE I4 (China, infobox); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "6-speed M32 manual, 6-speed 6T35 automatic or 7-speed DCG DCT (infobox, not split by engine)",
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1400,
+     "name": "1.4 L LE2 I4 turbo (North America), 177 lb-ft; engine output 153 hp",
+     "ps": 153,
+     "kw": null,
+     "gearbox": "6-speed manual or 6-speed automatic (US trims; manual dropped for 2019)",
+     "drive": null,
+     "market": "US"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1399,
+     "name": "1.4 L turbo direct injection (Holden Astra sedan, Australia), 235 Nm at 1,600–4,000 rpm; engine output 110 kW at 5,600 rpm",
+     "ps": 150,
+     "kw": 110,
+     "gearbox": "6-speed manual or 6-speed automatic",
+     "drive": null,
+     "market": "AU"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 1600,
+     "name": "1.6 L MDE I4 turbo-diesel (US, from 2017); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "9-speed automatic or 6-speed manual",
+     "drive": null,
+     "market": "US"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chevrolet_Cruze",
+    "https://zh.wikipedia.org/wiki/雪佛兰车型列表"
+   ],
+   "notes": "Built by SAIC-GM Shenyang for China 2017 to February 2020 (production ended after stronger Monza sales); US/Mexico to March 2019, South Korea to 2018, Argentina to December 2023. Only the 1.5 L SGE is tied to China, with no output. Drive not stated. Chinese name 科鲁兹 from the zh Chevrolet model list (no zh Cruze article). Years cover all production; the generation label says 2016–2019.",
+   "miit_names": [
+    "雪佛兰科鲁兹"
+   ]
+  },
+  {
+   "brand": "Chevrolet",
+   "model": "Equinox",
+   "native_name": "雪佛兰探界者",
+   "generation": "Third generation (2018)",
+   "years": "2017–2024",
+   "facelifts": [
+    "2022 model year refresh (unveiled 6 February 2020, on sale Q1 2021)"
+   ],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [
+    "L",
+    "LS",
+    "LT",
+    "Premier",
+    "RS (2022 refresh)",
+    "Redline Edition",
+    "Midnight Edition",
+    "Sport Edition",
+    "LS (Holden)",
+    "LS+ (Holden)",
+    "LT (Holden)",
+    "LTZ (Holden)",
+    "LTZ-V (Holden)"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1500,
+     "name": "1.5 L LYX turbo I4 (2018–2022), 203 lb-ft; engine output 170 hp",
+     "ps": 170,
+     "kw": null,
+     "gearbox": "6-speed automatic",
+     "drive": "FWD or AWD (AWD on LS and higher)",
+     "market": "US"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1500,
+     "name": "1.5 L LSD turbo I4 (2023–2024), 203 lb-ft; engine output 175 hp",
+     "ps": 175,
+     "kw": null,
+     "gearbox": "6-speed automatic",
+     "drive": "FWD or AWD",
+     "market": "US"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2000,
+     "name": "2.0 L LTG turbo I4 (2018–2020, LT and Premier), 260 lb-ft; engine output 252 hp",
+     "ps": 252,
+     "kw": null,
+     "gearbox": "9-speed automatic",
+     "drive": "FWD or AWD",
+     "market": "US"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 1600,
+     "name": "1.6 L LH7 turbo-diesel I4 (2018–2019, LT and Premier), 240 lb-ft; engine output 137 hp (table; text says 136 hp)",
+     "ps": 137,
+     "kw": null,
+     "gearbox": "6-speed automatic",
+     "drive": "FWD or AWD",
+     "market": "US"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chevrolet_Equinox",
+    "https://zh.wikipedia.org/wiki/雪佛兰车型列表"
+   ],
+   "notes": "Assembled in China by SAIC-GM Wuhan (infobox), but the article has no China section and ties no engine to China; powers are from the North American table. Holden Equinox (Australia/NZ, 2017–2020) had the 1.5 L, 2.0 L and 1.6 L diesel without separate outputs, not listed. Chinese name 探界者 from the zh Chevrolet model list (no own zh article).",
+   "miit_names": [
+    "雪佛兰探界者"
+   ]
+  },
+  {
+   "brand": "Chevrolet",
+   "model": "Menlo",
+   "native_name": "雪佛兰畅巡",
+   "generation": "first generation (2020)",
+   "years": "2020–2026",
+   "facelifts": [],
+   "bodies": [
+    "station wagon"
+   ],
+   "trims": [
+    "Starshare",
+    "Galaxy",
+    "Nebula",
+    "Starlux"
+   ],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Permanent magnet motor, 350 Nm, 52.5 kWh Li-ion, 410 km NEDC (2020–2021); motor output 110 kW",
+     "ps": 150,
+     "kw": 110,
+     "gearbox": "fixed gear ratio",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Permanent magnet motor, 61.1 kWh Li-ion, 518 km (2022–2026); motor output 130 kW",
+     "ps": 177,
+     "kw": 130,
+     "gearbox": "fixed gear ratio",
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chevrolet_Menlo",
+    "https://zh.wikipedia.org/wiki/雪佛蘭暢巡",
+    "https://zh.wikipedia.org/wiki/雪佛兰车型列表"
+   ],
+   "notes": "SAIC-GM Wuhan, sold only in China, first Chevrolet EV in China; deliveries from 20 February 2020 (zh). Discontinued after sales collapse (2025: 104 units). The zh model list calls it a hatchback/wagon.",
+   "miit_names": [
+    "雪佛兰畅巡"
+   ]
+  },
+  {
+   "brand": "Chevrolet",
+   "model": "Monza",
+   "native_name": "雪佛兰科鲁泽",
+   "generation": "first generation (2019)",
+   "years": "2019–2026",
+   "facelifts": [
+    "2023 (China; added a mild-hybrid version)"
+   ],
+   "bodies": [
+    "sedan"
+   ],
+   "trims": [
+    "320",
+    "Redline 320T",
+    "RS 330T",
+    "330T",
+    "LS (Mexico, Cavalier Turbo)",
+    "LT (Mexico)",
+    "RS (Mexico)"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1000,
+     "name": "1.0 L LIW I3 turbo (320T), 170 Nm at 2,000–4,000 rpm; engine output 125 PS",
+     "ps": 125,
+     "kw": null,
+     "gearbox": "6-speed manual or 6-speed DCT",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1300,
+     "name": "1.3 L LIY I3 turbo (330T), 230 Nm at 1,800–4,400 rpm; engine output 163 PS",
+     "ps": 163,
+     "kw": null,
+     "gearbox": "6-speed automatic",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1500,
+     "name": "1.5 L L2B DVVT I4 (320, added 2021), 141 Nm at 4,400 rpm; engine output 113 PS (infobox names the 1.5 L as L3A)",
+     "ps": 113,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "mild-hybrid version added with the 2023 facelift; engine and output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chevrolet_Monza_(China)",
+    "https://en.wikipedia.org/wiki/Chevrolet_Monza",
+    "https://zh.wikipedia.org/wiki/雪佛兰车型列表"
+   ],
+   "notes": "SAIC-GM Wuhan, GM-PATAC K platform; China sales from 21 March 2019; exported to Mexico as Cavalier Turbo (2021–2025) and from 2025 to the Middle East as Cruze; discontinued in China with Chevrolet's withdrawal. Doubt: 1.5 L engine code L2B (table) vs L3A (infobox). No zh article; the zh model list gives 科鲁泽.",
+   "miit_names": [
+    "雪佛兰科鲁泽"
+   ]
+  },
+  {
+   "brand": "Chevrolet",
+   "model": "Sail",
+   "native_name": "雪佛兰赛欧",
+   "generation": "Third generation (2014)",
+   "years": "2014–2023",
+   "facelifts": [],
+   "bodies": [
+    "sedan"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1300,
+     "name": "1.3 L LEW VVT I4 with start-stop, 127 Nm, 5.3 L/100 km; engine output 76 kW",
+     "ps": 103,
+     "kw": 76,
+     "gearbox": "5-speed manual or 4-speed automatic (en infobox; zh says 5-speed manual and an automated manual with start-stop)",
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1500,
+     "name": "1.5 L L2B DVVT I4 with start-stop, 141 Nm, 5.4 L/100 km; engine output 83 kW",
+     "ps": 113,
+     "kw": 83,
+     "gearbox": "5-speed manual or 4-speed automatic (en infobox; zh says 5-speed manual and an automated manual with start-stop)",
+     "drive": null,
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chevrolet_Sail",
+    "https://zh.wikipedia.org/wiki/雪佛蘭賽歐"
+   ],
+   "notes": "SAIC-GM Yantai with PATAC, shown at Guangzhou November 2014, production from December 2014; discontinued in the Chinese domestic market in 2019, exported to Chile, Philippines, Peru, Myanmar and Mexico (as Aveo, from November 2017) until 2023. Doubt: automatic type (4-speed automatic in en vs AMT in zh). Drive not stated.",
+   "miit_names": [
+    "雪佛兰赛欧"
+   ]
+  },
+  {
+   "brand": "Chevrolet",
+   "model": "Seeker",
+   "native_name": "雪佛兰星迈罗",
+   "generation": "first generation (2022)",
+   "years": "2022–present",
+   "facelifts": [
+    "2027 model year (Trax facelift unveiled 9 October 2026)"
+   ],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [
+    "LS (North America)",
+    "1RS",
+    "LT",
+    "2RS",
+    "Activ",
+    "RS (South Korea)"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1500,
+     "name": "1.5 L LYX turbo I4 (China); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "CVT",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1200,
+     "name": "1.2 L LIH turbo I3, 162 lb-ft; engine output 137 hp",
+     "ps": 137,
+     "kw": null,
+     "gearbox": "6-speed automatic",
+     "drive": "FWD",
+     "market": "US"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1200,
+     "name": "1.2 L LBP turbo I3 flex-fuel, 162 lb-ft; engine output 137 hp",
+     "ps": 137,
+     "kw": null,
+     "gearbox": "6-speed automatic",
+     "drive": "FWD",
+     "market": "US"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chevrolet_Trax",
+    "https://zh.wikipedia.org/wiki/雪佛兰车型列表"
+   ],
+   "notes": "en \"Chevrolet Seeker\" redirects to the Trax article, section Second generation (2023): debuted in China July 2022 as Chevrolet Seeker (星迈罗), SAIC-GM; North America sells it as Trax (built by GM Korea, Changwon). Infobox layout FWD only; AWD not offered in North America. The zh model list also gives 星迈罗.",
+   "miit_names": [
+    "雪佛兰星迈罗"
+   ]
+  },
+  {
+   "brand": "Chevrolet",
+   "model": "Tracker",
+   "native_name": "雪佛兰创酷",
+   "generation": "2019 generation (GEM platform)",
+   "years": "2019–present",
+   "facelifts": [
+    "2025 (Latin America, unveiled 2 July 2025)"
+   ],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1000,
+     "name": "1.0 L turbo I3 (China); engine output 84 kW",
+     "ps": 114,
+     "kw": 84,
+     "gearbox": "6-speed manual, 6-speed automatic, 6-speed DCT or CVT (infobox, not split by engine)",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1300,
+     "name": "1.3 L L3Z turbo I3 (China); engine output 121 kW",
+     "ps": 165,
+     "kw": 121,
+     "gearbox": "6-speed manual, 6-speed automatic, 6-speed DCT or CVT (infobox, not split by engine)",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1200,
+     "name": "1.2 L L4H turbo I3 (Argentina, imported from Brazil; Uzbekistan \"Tracker 2\"); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1500,
+     "name": "1.5 L LJV turbo I4 (infobox; market not stated); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "global"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chevrolet_Tracker_(2019)",
+    "https://zh.wikipedia.org/wiki/雪佛兰车型列表"
+   ],
+   "notes": "SAIC-GM Shenyang 2019–2025 (discontinued in China in 2025 after the Shenyang plant closed); also Brazil, Argentina, Uzbekistan, Azerbaijan. Revealed in China 2019 with the Trailblazer; replaced the Trax in China and kept its Chinese name 创酷.",
+   "miit_names": [
+    "雪佛兰创酷"
+   ]
+  },
+  {
+   "brand": "Chevrolet",
+   "model": "Trailblazer",
+   "native_name": "雪佛兰创界",
+   "generation": "first generation (2020)",
+   "years": "2020–present",
+   "facelifts": [
+    "2024 (February 2024)"
+   ],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [
+    "L (US)",
+    "LS",
+    "LT",
+    "ACTIV",
+    "RS"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1200,
+     "name": "1.2 L LIH turbo I3; engine output 102 kW (infobox); in the US standard on FWD L, LS, LT",
+     "ps": 139,
+     "kw": 102,
+     "gearbox": "CVT (FWD)",
+     "drive": "FWD",
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1300,
+     "name": "1.3 L L3T turbo I3; engine output 115.5 kW (infobox); in the US on LS/LT AWD, optional LT FWD, all RS and Activ",
+     "ps": 157,
+     "kw": 115.5,
+     "gearbox": "CVT (FWD) or 9-speed 9T65 automatic (AWD)",
+     "drive": "FWD or AWD",
+     "market": "global"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chevrolet_Trailblazer_(crossover)",
+    "https://zh.wikipedia.org/wiki/雪佛兰Trailblazer (跨界车)"
+   ],
+   "notes": "Launched at Auto Shanghai 16 April 2019 with the Tracker; developed by GM Korea (Incheon), China model built by SAIC-GM Yantai. No China-specific engine data, so both rows global. Doubt: the caller hint says GEM, but both en and zh give the GM VSS-F (9BYC) platform; the GEM car is the Tracker (创酷). zh name 雪佛兰创界; the zh model list also uses 创界 for the old body-on-frame Trailblazer.",
+   "miit_names": [
+    "雪佛兰创界"
+   ]
+  },
+  {
+   "brand": "Chevrolet",
+   "model": "Trax",
+   "native_name": "雪佛兰创酷",
+   "generation": "First generation (U200; 2013)",
+   "years": "2013–2022",
+   "facelifts": [
+    "2017 model year refresh (unveiled 12 February 2016)"
+   ],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [
+    "L (US)",
+    "LS",
+    "LT",
+    "LTZ",
+    "Premier"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1400,
+     "name": "1.4 L turbo I4 (US version), 148 lb-ft at 1,850 rpm; engine output 138 bhp",
+     "ps": 138,
+     "kw": null,
+     "gearbox": "6-speed automatic",
+     "drive": "FWD or AWD",
+     "market": "US"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1364,
+     "name": "1364 cc A14NET turbo I4 (Family 0), 200 Nm; engine output 140 PS (engine table, one 1.4 turbo row; text: 1.4 turbo in Canada, US, Mexico, Australia, Europe)",
+     "ps": 140,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1598,
+     "name": "1598 cc A16XER I4, 155 Nm; engine output 115 PS (engine table; text: 1.6 petrol in Europe)",
+     "ps": 115,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "EU"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1796,
+     "name": "1796 cc A18XER I4, 175 Nm; engine output 140 PS (engine table; text: 1.8 in Latin America, Mexico, Australia)",
+     "ps": 140,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 1686,
+     "name": "1686 cc CDTI turbo-diesel I4 (Circle L), 300 Nm, 2013–2014; engine output 130 PS (engine table; text: 1.7 diesel in Europe)",
+     "ps": 130,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "EU"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 1598,
+     "name": "1598 cc CDTI turbo-diesel I4 (MDE, Korea), 320 Nm, 2015–2022; engine output 136 PS",
+     "ps": 136,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "KR"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chevrolet_Trax",
+    "https://en.wikipedia.org/wiki/Chevrolet_Tracker_(2019)"
+   ],
+   "notes": "SAIC-GM Yantai built it for China from the 2015 model year until 2020 (sold in China from late 2014); no China engine named. Chinese name 创酷 comes from the Tracker (2019) article, which says the Chinese Tracker shares its Chinese name with the Trax; the zh model list gives 星迈罗 for Trax/Seeker, which is the second generation. Gearboxes in infobox: 5-speed manual, 6-speed manual, 6-speed automatic (not split). Sold as Chevrolet Tracker in Russia and South America, Holden Trax in Australia.",
+   "miit_names": [
+    "雪佛兰创酷"
+   ]
+  },
+  {
+   "brand": "Hyundai",
+   "model": "Accent",
+   "native_name": null,
+   "generation": "Fifth generation (HC/YC; 2017)",
+   "years": "2016–2026",
+   "facelifts": [
+    "China facelift (revealed October 2019)",
+    "India facelift (March 2020)",
+    "Russia restyle (2020)"
+   ],
+   "bodies": [
+    "sedan",
+    "hatchback"
+   ],
+   "trims": [
+    "SE (US)",
+    "SEL (US)",
+    "Limited (US)",
+    "1.4 GL (Philippines)",
+    "1.4 GLS-V (Philippines)",
+    "1.6 GL CRDi (Philippines)"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1600,
+     "name": "1.6 L Gamma GDi I4 (US/Canada); engine output 130 hp (engine table: 1.6 Gamma II GDi 132 PS)",
+     "ps": 130,
+     "kw": null,
+     "gearbox": "6-speed manual or 6-speed automatic",
+     "drive": null,
+     "market": "US"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1600,
+     "name": "1.6 L Smartstream DPi I4 (US, 2020 MY on); engine output 120 hp (engine table: 122 PS)",
+     "ps": 120,
+     "kw": null,
+     "gearbox": "6-speed manual (to 2021) or CVT",
+     "drive": null,
+     "market": "US"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1600,
+     "name": "1.6 L petrol (India, HCi, 2017), 151 Nm; engine output 121 PS",
+     "ps": 121,
+     "kw": null,
+     "gearbox": "6-speed manual or 6-speed automatic",
+     "drive": null,
+     "market": "IN"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 1600,
+     "name": "1.6 L diesel (India, 2017), 260 Nm; engine output 128 PS",
+     "ps": 128,
+     "kw": null,
+     "gearbox": "6-speed manual or 6-speed automatic",
+     "drive": null,
+     "market": "IN"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 1400,
+     "name": "1.4 L diesel (India, from 2018), 220 Nm; engine output 90 PS",
+     "ps": 90,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "IN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1500,
+     "name": "1.5 L Smartstream MPi I4 (India facelift 2020), 144 Nm; engine output 115 PS",
+     "ps": 115,
+     "kw": null,
+     "gearbox": "6-speed manual or CVT",
+     "drive": null,
+     "market": "IN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1000,
+     "name": "1.0 L Kappa II T-GDi I3 (India facelift 2020), 172 Nm; engine output 120 PS",
+     "ps": 120,
+     "kw": null,
+     "gearbox": "7-speed DCT",
+     "drive": null,
+     "market": "IN"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 1500,
+     "name": "1.5 L U2 CRDi I4 (India facelift 2020), 250 Nm; engine output 115 PS",
+     "ps": 115,
+     "kw": null,
+     "gearbox": "6-speed manual or 6-speed automatic",
+     "drive": null,
+     "market": "IN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1400,
+     "name": "1.4 L Kappa I4 (Russia, Solaris); engine output 100 PS",
+     "ps": 100,
+     "kw": null,
+     "gearbox": "6-speed manual or 6-speed automatic",
+     "drive": null,
+     "market": "RU"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1600,
+     "name": "1.6 L Gamma II I4 (Russia, Solaris); engine output 123 PS",
+     "ps": 123,
+     "kw": null,
+     "gearbox": "6-speed manual or 6-speed automatic",
+     "drive": null,
+     "market": "RU"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1400,
+     "name": "1.4 L petrol (Philippines); engine output 100 PS from the engine table (one 1.4 Kappa II MPi row)",
+     "ps": 100,
+     "kw": null,
+     "gearbox": "6-speed manual or 6-speed automatic",
+     "drive": null,
+     "market": "PH"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 1600,
+     "name": "1.6 L CRDi diesel (Philippines); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "6-speed manual or 6-speed automatic",
+     "drive": null,
+     "market": "PH"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hyundai_Accent",
+    "https://zh.wikipedia.org/wiki/现代雅绅特",
+    "https://en.wikipedia.org/wiki/Hyundai_Reina"
+   ],
+   "notes": "China (YC): sold as Verna from October 2016 (en; zh says late 2016), Beijing Hyundai, sedan and 5-door hatchback Verna RV (zh infobox adds a 5-door wagon for China); China production 2016–2022. No China engine named in en or zh, so no CN rows. Chinese name not stated: the caller hint 瑞纳 is the Hyundai Reina (现代瑞纳, a separate PB-platform car positioned under the Verna), although the zh Accent article says the Korean-market Verna is 现代瑞纳; 悦纳 is not in either article, so native_name null. Not sold in South Korea. Drive not stated.",
+   "miit_names": []
+  },
+  {
+   "brand": "Hyundai",
+   "model": "Creta",
+   "native_name": null,
+   "generation": "Second generation (SU2; 2019)",
+   "years": "2019–present",
+   "facelifts": [
+    "2024 (India, 16 January 2024)",
+    "2025 (Indonesia 9 January 2025; other markets 2025)"
+   ],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [
+    "Smart (GCC)",
+    "Comfort (GCC)",
+    "GL (Mexico)",
+    "GLS IVT",
+    "GLS Premium",
+    "Limited Turbo",
+    "Prime (Russia)",
+    "Classic",
+    "Family",
+    "Lifestyle",
+    "Prestige",
+    "Comfort (Brazil)",
+    "Limited",
+    "Platinum",
+    "N Line",
+    "Ultimate",
+    "Active (Indonesia)",
+    "Trend",
+    "Style",
+    "Prime",
+    "Alpha"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1497,
+     "name": "1.5 L Smartstream G1.5 MPi I4 (SU2c, China ix25; also SU2i/SU2id), 14.7 kgm at 4,500 rpm; engine output 115 PS",
+     "ps": 115,
+     "kw": null,
+     "gearbox": "6-speed manual or CVT (table)",
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1353,
+     "name": "1.4 L Kappa II T-GDi I4 (India 2020–2023), 242 Nm; engine output 140 PS",
+     "ps": 140,
+     "kw": null,
+     "gearbox": "6-speed manual or 7-speed DCT (table)",
+     "drive": null,
+     "market": "IN"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 1493,
+     "name": "1.5 L U II CRDi VGT I4 (India), 250 Nm; engine output 115 PS",
+     "ps": 115,
+     "kw": null,
+     "gearbox": "6-speed manual or 6-speed automatic (table)",
+     "drive": null,
+     "market": "IN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Creta Electric (India, 2025), 42 kWh, up to 420 km MIDC; motor output 99 kW",
+     "ps": 135,
+     "kw": 99,
+     "gearbox": null,
+     "drive": null,
+     "market": "IN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Creta Electric (India, 2025), 51.4 kWh, up to 510 km MIDC; motor output 126 kW",
+     "ps": 171,
+     "kw": 126,
+     "gearbox": null,
+     "drive": null,
+     "market": "IN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 998,
+     "name": "1.0 L Kappa II T-GDi I3 flex (Brazil, SU2b); engine output 122 PS (text; table 120 PS)",
+     "ps": 122,
+     "kw": null,
+     "gearbox": "6-speed automatic (table)",
+     "drive": null,
+     "market": "BR"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1999,
+     "name": "2.0 L Smartstream G2.0 MPi I4 flex (Brazil); engine output 169 PS (table: 159 or 169 PS)",
+     "ps": 169,
+     "kw": null,
+     "gearbox": "6-speed automatic (table)",
+     "drive": null,
+     "market": "BR"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1600,
+     "name": "1.6 L T-GDi petrol (Brazil facelift, Ultimate trim); engine output 196 PS",
+     "ps": 196,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "BR"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1591,
+     "name": "1.6 L Gamma MPi I4 (Russia, SU2r); engine output 123 PS (table: 121 PS manual, 123 PS automatic)",
+     "ps": 123,
+     "kw": null,
+     "gearbox": "6-speed manual or 6-speed automatic",
+     "drive": "FWD or AWD",
+     "market": "RU"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1999,
+     "name": "2.0 L Nu MPi I4 (Russia, SU2r); engine output 149 PS",
+     "ps": 149,
+     "kw": null,
+     "gearbox": "6-speed automatic",
+     "drive": "FWD or AWD",
+     "market": "RU"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1482,
+     "name": "1.5 L Smartstream G1.5 T-GDi I4 (SU2i 2024 on, SU2id N Line 2025 on); engine output 160 PS",
+     "ps": 160,
+     "kw": null,
+     "gearbox": "6-speed manual or 7-speed DCT (table)",
+     "drive": null,
+     "market": "global"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hyundai_Creta"
+   ],
+   "notes": "China: first shown as ix25 at Auto Shanghai April 2019, on sale October 2019, Beijing Hyundai, codename SU2c, only the 1.5 L 115 PS; China production ended 2021. Chinese characters for ix25 not given (no zh article), so native_name null. Mexico, South Africa, Brunei, Philippines, Thailand, Vietnam, Malaysia use the same 1.5 L (and some the 1.4 T-GDi, 1.5 diesel) without separate figures; not repeated. Drive not stated except Russia.",
+   "miit_names": []
+  },
+  {
+   "brand": "Hyundai",
+   "model": "Mistra",
+   "native_name": "现代名图",
+   "generation": "First generation (CF; 2013)",
+   "years": "2013–2020",
+   "facelifts": [
+    "2017 (Auto Shanghai April 2017, on sale May 2017)"
+   ],
+   "bodies": [
+    "sedan"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1800,
+     "name": "1.8 L Nu MPI I4; engine output 143 hp",
+     "ps": 143,
+     "kw": null,
+     "gearbox": "6-speed manual, 6-speed automatic or 7-speed DCT (infobox, not split by engine)",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2000,
+     "name": "2.0 L Nu MPI I4; engine output 155 hp",
+     "ps": 155,
+     "kw": null,
+     "gearbox": "6-speed manual, 6-speed automatic or 7-speed DCT (infobox, not split by engine)",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1600,
+     "name": "1.6 L Gamma T-GDI I4 (infobox); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "6-speed manual, 6-speed automatic or 7-speed DCT (infobox, not split by engine)",
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hyundai_Mistra"
+   ],
+   "notes": "Beijing Hyundai, developed for China, between Elantra and Sonata; 2014–2020 model years. Drive from the model-level infobox (FWD). No zh article.",
+   "miit_names": [
+    "现代名图"
+   ]
+  },
+  {
+   "brand": "Hyundai",
+   "model": "Reina",
+   "native_name": "现代瑞纳",
+   "generation": "first generation (2017)",
+   "years": "2017–2021",
+   "facelifts": [],
+   "bodies": [
+    "sedan"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1400,
+     "name": "1.4 L Kappa II MPi I4, 93 lb-ft; engine output 97 hp",
+     "ps": 97,
+     "kw": null,
+     "gearbox": "5-speed manual or 4-speed automatic",
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hyundai_Reina"
+   ],
+   "notes": "Model code CB, PB platform (related to Accent RB/RC); Beijing Hyundai Chongqing plant, on sale September 2017, positioned slightly under the Verna. Sold as Verna in Costa Rica, Chile, Peru from 2019; Philippines from March 2019. No zh article.",
+   "miit_names": [
+    "现代瑞纳"
+   ]
+  },
+  {
+   "brand": "Hyundai",
+   "model": "Santa Fe",
+   "native_name": "胜达",
+   "generation": "Fourth generation (TM; 2018)",
+   "years": "2018–2023",
+   "facelifts": [
+    "2020 (revealed 3 June 2020 for 2021 MY, N3 platform, adds hybrid and plug-in hybrid)"
+   ],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [
+    "SE (US)",
+    "SEL",
+    "SEL Plus",
+    "Limited",
+    "Ultimate",
+    "Calligraphy",
+    "Active (Australia)",
+    "Elite",
+    "Highlander",
+    "Standard (Vietnam)",
+    "Special",
+    "Premium",
+    "GLS (Philippines)",
+    "Smart (Pakistan)",
+    "Signature"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 2000,
+     "name": "2.0 L Theta II T-GDi I4 (2018–2020; South Korea text), 36 kgm; engine output 235–238 PS (lower value kept)",
+     "ps": 235,
+     "kw": null,
+     "gearbox": "8-speed automatic",
+     "drive": null,
+     "market": "KR"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2000,
+     "name": "2.0 L turbo petrol (North America, 2019–2020 MY); engine output 235 hp",
+     "ps": 235,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "US"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2400,
+     "name": "2.4 L GDi petrol (North America base, 2019–2020 MY); engine output 185 hp",
+     "ps": 185,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "US"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2500,
+     "name": "2.5 L Smartstream petrol (North America, 2021 MY refresh); engine output 191 hp",
+     "ps": 191,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "US"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2500,
+     "name": "2.5 L Smartstream turbo petrol (North America, 2021 MY refresh); engine output 277 hp",
+     "ps": 277,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "US"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 2000,
+     "name": "2.0 L diesel (Europe), low output; engine output 152 hp (article flags these Europe figures as not matching the table)",
+     "ps": 152,
+     "kw": null,
+     "gearbox": "6-speed or 8-speed automatic",
+     "drive": null,
+     "market": "EU"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 2000,
+     "name": "2.0 L diesel (Europe), high output; engine output 180 hp (flagged)",
+     "ps": 180,
+     "kw": null,
+     "gearbox": "6-speed or 8-speed automatic",
+     "drive": null,
+     "market": "EU"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 2200,
+     "name": "2.2 L diesel (Europe); engine output 197 hp (flagged)",
+     "ps": 197,
+     "kw": null,
+     "gearbox": "6-speed or 8-speed automatic",
+     "drive": null,
+     "market": "EU"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2400,
+     "name": "2.4 L petrol (Europe); engine output 185 hp (flagged)",
+     "ps": 185,
+     "kw": null,
+     "gearbox": "6-speed or 8-speed automatic",
+     "drive": null,
+     "market": "EU"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2000,
+     "name": "2.0 L Smartstream G2.0 T-GDi I4 (2020–2024, table), 36 kgm; engine output 230 PS",
+     "ps": 230,
+     "kw": null,
+     "gearbox": "8-speed automatic",
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2400,
+     "name": "2.4 L Theta II MPi I4 (2018–2020, table), 22.9 kgm; engine output 172 PS",
+     "ps": 172,
+     "kw": null,
+     "gearbox": "6-speed manual or 6-speed automatic",
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2400,
+     "name": "2.4 L Theta II GDi I4 (2018–2020, table), 24.6 kgm; engine output 188 PS",
+     "ps": 188,
+     "kw": null,
+     "gearbox": "6-speed or 8-speed automatic",
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2500,
+     "name": "2.5 L Smartstream G2.5 MPi I4 (2020–2023, table), 23.7 kgm; engine output 180 PS",
+     "ps": 180,
+     "kw": null,
+     "gearbox": "6-speed automatic",
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2500,
+     "name": "2.5 L Smartstream G2.5 GDi I4 (2020–2023, table), 25 kgm; engine output 194 PS",
+     "ps": 194,
+     "kw": null,
+     "gearbox": "8-speed automatic",
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2500,
+     "name": "2.5 L Smartstream G2.5 T-GDi I4 (2020–2023, table), 43 kgm; engine output 281 PS",
+     "ps": 281,
+     "kw": null,
+     "gearbox": "8-speed DCT",
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 3500,
+     "name": "3.5 L Lambda II MPi V6 (2018–2020, table), 34.3 kgm; engine output 280 PS",
+     "ps": 280,
+     "kw": null,
+     "gearbox": "8-speed automatic",
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 3500,
+     "name": "3.5 L Smartstream G3.5 MPi V6 (2020–2023, table; Australia reintroduced a 3.5 L MPi in 2020), 33.8 kgm; engine output 272 PS",
+     "ps": 272,
+     "kw": null,
+     "gearbox": "8-speed automatic",
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "hybrid",
+     "cc": 1600,
+     "name": "1.6 L Smartstream G1.6 T-GDi hybrid (2020 on; US, Malaysia, Pakistan, Thailand), 1.49 kWh; engine 180 PS, motor 60 PS (44.2 kW); system output 230 PS",
+     "ps": 230,
+     "kw": null,
+     "gearbox": "6-speed automatic",
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1600,
+     "name": "1.6 L Smartstream G1.6 T-GDi plug-in hybrid (2020–2023; US), 13.8 kWh; engine 180 PS, motor 91 PS (66.9 kW); system output 265 PS",
+     "ps": 265,
+     "kw": null,
+     "gearbox": "6-speed automatic",
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 2000,
+     "name": "2.0 L R II CRDi I4 (2018–2020, table; South Korea, Europe), 40.8–41 kgm; engine output 185–186 PS (lower value kept)",
+     "ps": 185,
+     "kw": null,
+     "gearbox": "6-speed manual or 8-speed automatic",
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 2200,
+     "name": "2.2 L R II CRDi I4 (2018–2020, table; Australia, Malaysia, South Korea), 45 kgm; engine output 193–202 PS (lower value kept)",
+     "ps": 193,
+     "kw": null,
+     "gearbox": "6-speed manual or 8-speed automatic",
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 2200,
+     "name": "2.2 L Smartstream D2.2 CRDi I4 (2020–2023, table; Philippines, Vietnam, Malaysia), 45 kgm; engine output 202 PS",
+     "ps": 202,
+     "kw": null,
+     "gearbox": "8-speed DCT",
+     "drive": null,
+     "market": "global"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hyundai_Santa_Fe",
+    "https://zh.wikipedia.org/wiki/北京现代汽车"
+   ],
+   "notes": "China: introduced 2019 as \"Shengda\" (胜达), Beijing Hyundai, rear styled like the DN8 Sonata, 160 mm longer (4930 mm, facelift 4945 mm) with 100 mm longer wheelbase (2865 mm); no China engine stated, so no CN rows. The zh Beijing Hyundai article lists 新胜达（Santa Fe）. Table rows have no market (markets in brackets come from the market texts). Drive: table gives FWD and AWD times, not mapped to engines. LPG versions not listed. No own zh article.",
+   "miit_names": [
+    "胜达",
+    "新胜达"
+   ]
+  },
+  {
+   "brand": "Hyundai",
+   "model": "Santa Fe",
+   "native_name": null,
+   "generation": "Fifth generation (MX5; 2023)",
+   "years": "2023–present",
+   "facelifts": [
+    "2027 (unveiled 9 December 2026 for the 2028 model year)"
+   ],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [
+    "SE (US)",
+    "SEL",
+    "XRT",
+    "Limited",
+    "Calligraphy",
+    "Preferred (Canada)",
+    "Luxury",
+    "Ultimate Calligraphy"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 2000,
+     "name": "2.0 L Smartstream G2.0 T-GDi I4 (2024 on, table; market not stated), 36 kgm; engine output 247 PS",
+     "ps": 247,
+     "kw": null,
+     "gearbox": "8-speed automatic",
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2500,
+     "name": "2.5 L Smartstream G2.5 GDi I4 (table; GCC, Brunei, Indonesia, Philippines, Vietnam, Laos), 25.1 kgm; engine output 194 PS",
+     "ps": 194,
+     "kw": null,
+     "gearbox": "8-speed automatic",
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2500,
+     "name": "2.5 L Smartstream G2.5 T-GDi I4 (table; North America, Mexico, Argentina, GCC, Australia, Malaysia and others), 43 kgm; engine output 281 PS",
+     "ps": 281,
+     "kw": null,
+     "gearbox": "8-speed DCT (North America 2026 MY on: 8-speed automatic)",
+     "drive": "FWD or AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "hybrid",
+     "cc": 1600,
+     "name": "1.6 L Smartstream G1.6 T-GDi hybrid (Europe, North America, Australia and others), 1.49 kWh, motor 44.2 kW; system output 230 PS",
+     "ps": 230,
+     "kw": null,
+     "gearbox": "6-speed automatic",
+     "drive": "FWD or AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1600,
+     "name": "1.6 L Smartstream G1.6 T-GDi plug-in hybrid (Europe, Laos), 13.8 kWh, motor 66.9 kW; system output 265 PS",
+     "ps": 265,
+     "kw": null,
+     "gearbox": "6-speed automatic",
+     "drive": null,
+     "market": "global"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hyundai_Santa_Fe"
+   ],
+   "notes": "Assembled in China by Beijing Hyundai (infobox), but the article has no China section and no China engine; all rows global. Chinese name not given. No diesel or V6 in this generation. An EREV version is reported for 2026–2027 (not listed).",
+   "miit_names": []
+  },
+  {
+   "brand": "Hyundai",
+   "model": "Sonata",
+   "native_name": "现代索纳塔",
+   "generation": "Eighth generation (DN8; 2019)",
+   "years": "2019–present",
+   "facelifts": [
+    "2023 (Seoul Mobility Show 26 March 2023; Sonata The Edge in Korea)"
+   ],
+   "bodies": [
+    "sedan"
+   ],
+   "trims": [
+    "SE (US)",
+    "SEL",
+    "SEL Plus",
+    "Limited",
+    "N Line",
+    "SEL Sport",
+    "Blue Hybrid",
+    "SEL Hybrid",
+    "Limited Hybrid",
+    "Preferred (Canada)",
+    "Sport",
+    "Luxury",
+    "Ultimate",
+    "Sonata Sensuous (Korea)"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1500,
+     "name": "1.5 L Smartstream G1.5 T-GDi I4 (2020–2023, table), 25.8 kgm; engine output 170 PS",
+     "ps": 170,
+     "kw": null,
+     "gearbox": "7-speed DCT",
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1600,
+     "name": "1.6 L Smartstream G1.6 T-GDi I4 (table; US, Canada, South Korea; US text 180 hp), 27 kgm; engine output 180 PS",
+     "ps": 180,
+     "kw": null,
+     "gearbox": "8-speed automatic (en table; zh table says 8-speed DCT)",
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2000,
+     "name": "2.0 L Smartstream G2.0 T-GDi I4 (table), 36 kgm; engine output 240 PS",
+     "ps": 240,
+     "kw": null,
+     "gearbox": "8-speed automatic (en table; zh table says 8-speed DCT)",
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2000,
+     "name": "2.0 L Smartstream G2.0 MPi I4 (table; South Korea, Pakistan), 19.6 kgm; engine output 152 PS (table also gives 160 PS)",
+     "ps": 152,
+     "kw": null,
+     "gearbox": "6-speed automatic",
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2500,
+     "name": "2.5 L Smartstream G2.5 MPi I4 (table; Pakistan), 23.7 kgm; engine output 180 PS",
+     "ps": 180,
+     "kw": null,
+     "gearbox": "6-speed automatic",
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2500,
+     "name": "2.5 L Smartstream G2.5 GDi I4 (table; US/Canada text 191 hp), 25 kgm; engine output 194 PS",
+     "ps": 194,
+     "kw": null,
+     "gearbox": "8-speed automatic",
+     "drive": "FWD or AWD (HTRAC from the North American facelift)",
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2500,
+     "name": "2.5 L Smartstream G2.5 T-GDi I4 N Line (table; US text 290 hp), 43 kgm; engine output 290 PS",
+     "ps": 290,
+     "kw": null,
+     "gearbox": "8-speed wet DCT",
+     "drive": "FWD",
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2500,
+     "name": "2.5 L turbo N Line (Australia, the only Sonata there), 422 Nm; engine output 213 kW",
+     "ps": 290,
+     "kw": 213,
+     "gearbox": "8-speed wet DCT",
+     "drive": null,
+     "market": "AU"
+    },
+    {
+     "fuel": "hybrid",
+     "cc": 2000,
+     "name": "2.0 L Smartstream G2.0 GDi hybrid, 1.62 kWh; engine 152 PS, motor 52 PS; system output 195 PS",
+     "ps": 195,
+     "kw": null,
+     "gearbox": "6-speed automatic",
+     "drive": "FWD",
+     "market": "global"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hyundai_Sonata",
+    "https://zh.wikipedia.org/wiki/现代索纳塔"
+   ],
+   "notes": "Debuted for China at Auto Shanghai 2019, built by Beijing Hyundai (China wheelbase 2890 mm, length 4955 mm), but neither en nor zh ties an engine to China, so no CN rows (the 1.5 L T-GDi is also used in the China-only Mistra DU2 per that article, not stated here). Since April 2024 the Korean Sonata taxi (LPG 2.0, not listed) is imported from Beijing Hyundai. Doubt: zh infobox adds a PHEV (9.8 kWh battery, no output) that en does not list. LPG engine left out.",
+   "miit_names": [
+    "现代索纳塔"
+   ]
+  },
+  {
+   "brand": "Beijing",
+   "model": "BJ40",
+   "native_name": null,
+   "generation": "First generation (2014-present)",
+   "years": "2013–present",
+   "facelifts": [
+    "2016 (BJ40L previewed facelift, Beijing Auto Show 2016)",
+    "2019 (4-door renamed BJ40 Plus)",
+    "2020 (BJ40 Tribute)"
+   ],
+   "bodies": [
+    "SUV (2-door)",
+    "SUV (4-door)",
+    "pickup (F40)"
+   ],
+   "trims": [
+    "BJ40 S (Super)",
+    "BJ40 P (Professional)",
+    "BJ40 C (City)",
+    "BJ40 SE (Special Edition)",
+    "BJ40 Plus City Hunter Edition",
+    "BJ40 Tribute"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 2400,
+     "name": "2.4 L G4CA I4, 217 Nm; engine output 143 hp",
+     "ps": 143,
+     "kw": null,
+     "gearbox": "5-speed manual",
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2000,
+     "name": "2.0 L turbo direct injection I4 (2019 facelift; infobox lists B205R and HY4C20B 2.0 L turbos), 320 Nm; engine output 160 kW",
+     "ps": 218,
+     "kw": 160,
+     "gearbox": "6-speed ZF automatic (City Hunter Edition)",
+     "drive": "4WD (electronically controlled part-time, City Hunter Edition)",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2000,
+     "name": "2.0 L HYCET turbo I4 (foreign-market BJ40 Plus, e.g. Indonesia), 380 Nm; engine output 165 kW",
+     "ps": 224,
+     "kw": 165,
+     "gearbox": null,
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 2300,
+     "name": "2.3 L B235R turbo I4 (also in the F40 pickup); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Beijing_BJ40"
+   ],
+   "notes": "BAIC Motor, rebadged under the Beijing brand from 2019; BJ40L (4-door long wheelbase, 2016, 129,800–179,800 yuan) became BJ40 Plus in 2019; F40 pickup launched 16 September 2019. Also assembled in Algeria, Pakistan (Sazgar, from May 2021), Indonesia, Russia. Gearboxes in infobox: 5-speed manual, 6-speed and 8-speed automatic. Chinese characters not given (no zh article), so native_name null.",
+   "miit_names": []
+  },
+  {
+   "brand": "Beijing",
+   "model": "BJ40",
+   "native_name": null,
+   "generation": "Second generation (2023–present)",
+   "years": "2023–present",
+   "facelifts": [],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 2000,
+     "name": "2.0 L turbo I4, 395 Nm; engine output 180 kW",
+     "ps": 245,
+     "kw": 180,
+     "gearbox": "8-speed automatic",
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "BJ40e EREV (April 2025): 1.5 L turbo generator 138 kW + front 153 kW / rear 250 kW motors, 655 Nm, 40.3 kWh, 152 km EV, over 1,200 km total; system (motor) output 403 kW",
+     "ps": 548,
+     "kw": 403,
+     "gearbox": null,
+     "drive": "AWD (full-time 4WD)",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Beijing_BJ40"
+   ],
+   "notes": "Unveiled August 2023, planned launch November 2023; also built in Linares, Spain (Santana Cajal) and sold as B40e (Philippines). EREV also called B40e / BJ41e in some markets. No zh article.",
+   "miit_names": []
+  },
+  {
+   "brand": "Beijing",
+   "model": "BJ60",
+   "native_name": null,
+   "generation": "first generation (2022)",
+   "years": "2022–present",
+   "facelifts": [
+    "2024 (BJ60 Thunder EREV, August 2024)",
+    "2026 (variant renamed Beijing Titan 700, July 2026)"
+   ],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 2000,
+     "name": "2.0 L turbo I4 with 48 V mild hybrid; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "8-speed automatic",
+     "drive": "4WD",
+     "market": "CN"
+    },
+    {
+     "fuel": "diesel",
+     "cc": 2000,
+     "name": "2.0 L turbo-diesel I4 with 48 V mild hybrid; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "8-speed automatic",
+     "drive": "4WD",
+     "market": "CN"
+    },
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "BJ60 Thunder EREV: 1.5 L turbo range extender (infobox A156T2H) 185 hp + front 205 hp / rear 335 hp motors, 40.3 kWh NMC CALB, 152 km CLTC EV, 1,200 km total; combined output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "Titan 700 EREV (2026): 1.5 L turbo range extender 185 hp (174 hp net) + front 228 hp / rear 296 hp motors, 625 Nm, 49.4 kWh CATL Xiaoyao NMC, 165 km WLTP / 220 km CLTC; system output 525 hp",
+     "ps": 525,
+     "kw": null,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Beijing_BJ60"
+   ],
+   "notes": "Debuted at Auto China 2022 (Beijing), five- and seven-seat, body-on-frame, three locking differentials. Export name BAIC B60 Beaumont. Text says two 2.0 L turbo petrol engines are listed (outputs not given). Chinese characters for BJ60 not given; 泰钽 700 is the Titan 700 variant name (with Huawei Qiankun). No zh article.",
+   "miit_names": [
+    "泰钽 700"
+   ]
+  },
+  {
+   "brand": "Beijing",
+   "model": "U5",
+   "native_name": "北京U5",
+   "generation": "Second generation (2017)",
+   "years": "2017–present",
+   "facelifts": [
+    "2021 (U5 Plus and EU5 Plus, Auto Shanghai 2021)"
+   ],
+   "bodies": [
+    "sedan"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1500,
+     "name": "1.5 L A151 I4, 147 Nm (U5 Plus: 148 Nm); engine output 116 hp",
+     "ps": 116,
+     "kw": null,
+     "gearbox": "5-speed manual or CVT (U5 Plus also 6-speed manual)",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1500,
+     "name": "1.5 L turbo I4 (added later), 210 Nm; engine output 150 hp",
+     "ps": 150,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EU5 / EU5 Plus (2018–2025), single motor, 300 Nm, 53.5 / 60.2 / 60.7 kWh LFP, 416 / 460 / 501 km; motor output 160 kW",
+     "ps": 218,
+     "kw": 160,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Beijing_U5"
+   ],
+   "notes": "Formerly Senova D50 (绅宝D50) second generation, unveiled Auto Shanghai April 2017, launched 8 November 2017 (67,900–96,900 yuan); renamed Beijing U5 in 2020. Electric twin BJEV EU5, rebadged Beijing EU5 in 2020, used as a Beijing taxi. Drive from the infobox layout (FWD). No zh article.",
+   "miit_names": [
+    "北京U5",
+    "绅宝D50"
+   ]
+  },
+  {
+   "brand": "Beijing",
+   "model": "X7",
+   "native_name": null,
+   "generation": "first generation (2020)",
+   "years": "2020–present",
+   "facelifts": [
+    "2023 (for the 2024 model year)"
+   ],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 1500,
+     "name": "1.5 L turbo I4, 275 Nm (facelift engine code A156T2H, 188 hp); engine output 188 hp",
+     "ps": 188,
+     "kw": null,
+     "gearbox": "6-speed manual or 7-speed DCT",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1500,
+     "name": "plug-in hybrid with the 1.5 L turbo I4; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Beijing_X7"
+   ],
+   "notes": "BMFA platform; pre-sale May 2020, listed June 2020; built in Zengcheng, China and Kaliningrad, Russia; also BAIC X7 / X75, Beijing 7 (Poland), Tiger Eight (Italy). Chinese characters not given (no zh article), so native_name null.",
+   "miit_names": []
+  },
+  {
+   "brand": "Beijing",
+   "model": "Xingtan 5X",
+   "native_name": "北汽星钽5X",
+   "generation": "first generation (2026)",
+   "years": "2026–present",
+   "facelifts": [],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": 2000,
+     "name": "2.0 L Chery SQRF4J20 turbo I4; engine output 251 hp (242 hp net, table)",
+     "ps": 251,
+     "kw": null,
+     "gearbox": null,
+     "drive": "4WD (infobox layout)",
+     "market": "CN"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1500,
+     "name": "PHEV 2WD: 1.5 L A156T2H turbo I4 Miller cycle 141 hp (134 hp net) + one motor 268 hp peak (94 hp rated), 50.4 kWh Sunwoda LFP, 232 km WLTP / 310 km CLTC; ps is the table Power value (motor peak)",
+     "ps": 268,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1500,
+     "name": "PHEV AWD: same engine + two 268 hp motors, 285 km CLTC; system output 536 hp (table)",
+     "ps": 536,
+     "kw": null,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "BEV: PMSM motor 305 hp (98 hp rated), 81.9 kWh Eve Energy LFP, 800 V, 625 km CLTC; motor output 305 hp",
+     "ps": 305,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Beijing_Xingtan_5X"
+   ],
+   "notes": "BAIC Off-Road brand; MIIT filings 7 August 2026, pre-sales 21 October 2026 (17,876 pre-orders in 24 hours, only EV and PHEV available). Chinese name per en is 北汽星钽5X (Star Tantalum), not 星探 as in the hint. EV drive not stated (text mentions AWD electric versions). No zh article.",
+   "miit_names": [
+    "北汽星钽5X"
+   ]
+  },
+  {
+   "brand": "Voyah",
+   "model": "Courage",
+   "native_name": "岚图知音",
+   "generation": "first generation (2024)",
+   "years": "2024–present",
+   "facelifts": [
+    "2025 refresh (28 August 2025)",
+    "2027 model year update (13 November 2026)"
+   ],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "RWD (2024), 215 kW TZ220XSP02 PMSM, 420 Nm, 77 kWh LFP, 625 km CLTC; motor output 215 kW (288 hp)",
+     "ps": 292,
+     "kw": 215,
+     "gearbox": "1-speed direct-drive",
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "AWD (2024), front and rear 160 kW TZ200XSP08 PMSM, 620 Nm, 77 kWh LFP, 570 km CLTC; system output 429 hp (table; text says the top AWD has 543 hp)",
+     "ps": 429,
+     "kw": null,
+     "gearbox": "1-speed direct-drive",
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "RWD, 230 kW TZ225XYH01 PMSM, 395 Nm, 79 / 81 kWh LFP (650 km) or 109 / 112 kWh NMC (901 km CLTC); motor output 230 kW (308 hp)",
+     "ps": 313,
+     "kw": 230,
+     "gearbox": "1-speed direct-drive",
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "AWD (2025), rear 230 kW PMSM + front 175 kW YS225XYH02 induction, 770 Nm, 81 kWh LFP, 600 km CLTC; system output 543 hp",
+     "ps": 543,
+     "kw": null,
+     "gearbox": "1-speed direct-drive",
+     "drive": "AWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Voyah_Courage",
+    "https://zh.wikipedia.org/wiki/岚图"
+   ],
+   "notes": "Dongfeng Voyah, Wuhan, ESSA platform, aka Voyah Zhiyin; also sold in Europe (Euro NCAP 2025, 5 stars). Doubt: AWD 2024 power 429 hp (table) vs 543 hp (text). No own zh article; zh Voyah article lists 岚图知音 (2024 on).",
+   "miit_names": [
+    "岚图知音"
+   ]
+  },
+  {
+   "brand": "Voyah",
+   "model": "Free",
+   "native_name": "岚图FREE",
+   "generation": "First generation (2021)",
+   "years": "2021–2025",
+   "facelifts": [
+    "facelift (date not stated; interior photos only)"
+   ],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [
+    "Voyah Free DNA (limited edition)",
+    "318"
+   ],
+   "engines": [
+    {
+     "fuel": "range extender",
+     "cc": 1498,
+     "name": "EREV 2021–2023: SC15TDR 1.5 L turbo I4 generator 80 kW + front/rear 255 kW motors, 1,040 Nm, 33 kWh; system output 510 kW (text says 500 kW / 1,000 Nm for the EREV; DNA also 510 kW)",
+     "ps": 694,
+     "kw": 510,
+     "gearbox": "1-speed reduction gear",
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "range extender",
+     "cc": 1498,
+     "name": "EREV 2023–2025: 1.5 L turbo I4 generator 110 kW / 220 Nm + front 160 kW / rear 200 kW motors, 720 Nm, 39 kWh; system output 360 kW",
+     "ps": 490,
+     "kw": 360,
+     "gearbox": "1-speed reduction gear",
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "EREV \"318\" (2025): DAM15NTDE 1.5 L turbo I4 generator + rear 200 kW motor, 410 Nm, 43 kWh; system output 200 kW",
+     "ps": 272,
+     "kw": 200,
+     "gearbox": "1-speed reduction gear",
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV 2021–2023: rear 255 kW motor, 520 Nm, 88 kWh, 505 km NEDC; motor output 255 kW",
+     "ps": 347,
+     "kw": 255,
+     "gearbox": "1-speed reduction gear",
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV 2023–2025: front and rear 255 kW motors, 1,040 Nm, 88 kWh, 475 km NEDC; system output 510 kW",
+     "ps": 694,
+     "kw": 510,
+     "gearbox": "1-speed reduction gear",
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV 2025: front 163 kW / rear 203 kW motors, 720 Nm, 106 kWh, 631 km; system output 365 kW",
+     "ps": 496,
+     "kw": 365,
+     "gearbox": "1-speed reduction gear",
+     "drive": "AWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Voyah_Free",
+    "https://zh.wikipedia.org/wiki/岚图"
+   ],
+   "notes": "Voyah's first model, launched 18 December 2020, series production from late January 2021, co-designed with Italdesign; built in Wuhan, also Lipetsk (Russia) and Abu Dhabi (UAE, as Rabdan One). Doubt: text says the EV was discontinued in August 2023, but the EV table lists 2023–2025 versions. Infobox range-extender codes SC15TDR and DAM15NTDE (text: C15TDR, rated 60 kW, peak 80 kW).",
+   "miit_names": [
+    "岚图FREE"
+   ]
+  },
+  {
+   "brand": "Voyah",
+   "model": "Free",
+   "native_name": "岚图FREE",
+   "generation": "Second generation (2025)",
+   "years": "2025–present",
+   "facelifts": [],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "EREV RWD: DAM15NTEDU 1.5 L turbo I4 generator 95 kW (text 127 hp) + rear 215 kW motor, 43.2 kWh CATL LFP, 318 km CLTC EV / 1,458 km total, 235 km WLTP; motor output 215 kW",
+     "ps": 292,
+     "kw": 215,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "range extender",
+     "cc": 1500,
+     "name": "EREV AWD: same generator + front 135 kW / rear 215 kW motors, 259 km CLTC EV / 1,357 km total, 196 km WLTP; system output 350 kW",
+     "ps": 476,
+     "kw": 350,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Voyah_Free",
+    "https://zh.wikipedia.org/wiki/岚图"
+   ],
+   "notes": "Marketed as Voyah Free+ (FREE+), revealed Auto Shanghai 2025, launched 12 July 2025 (11,583 firm orders in 15 minutes); range extender only; Huawei ADS 4 and HarmonySpace 5; Wuhan.",
+   "miit_names": [
+    "岚图FREE"
+   ]
+  },
+  {
+   "brand": "Voyah",
+   "model": "Passion S",
+   "native_name": "岚图追光S",
+   "generation": "first generation (2026)",
+   "years": "2026–present",
+   "facelifts": [],
+   "bodies": [
+    "coupe SUV"
+   ],
+   "trims": [
+    "Ultra+ (AWD)"
+   ],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "RWD, single rear 1XM PMSM, 800 V, 98 kWh Amber Battery 2.0 NMC, 740 km CLTC (text); motor output 300 kW (text 408 hp)",
+     "ps": 408,
+     "kw": 300,
+     "gearbox": "1-speed direct-drive",
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "AWD, dual 1XM PMSM, 700 km CLTC (text); system output 475 kW (text 646 hp)",
+     "ps": 646,
+     "kw": 475,
+     "gearbox": "1-speed direct-drive",
+     "drive": "AWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Voyah_Passion_S"
+   ],
+   "notes": "Teased as Voyah FE on 22 May 2026, pre-sales from 24 July, launch at Chengdu Auto Show August 2026; fastback SUV, Huawei ADS 5, 5C charging; Wuhan. Doubt: infobox electric range 570–901 km and batteries 81 / 98.1 kWh look copied from the Courage; the text gives 740 / 700 km with 98 kWh. No zh article.",
+   "miit_names": [
+    "岚图追光S"
+   ]
+  },
+  {
+   "brand": "Voyah",
+   "model": "Passion",
+   "native_name": "岚图追光",
+   "generation": "first generation (2022)",
+   "years": "2022–present",
+   "facelifts": [
+    "Passion L (2025, updated version, 岚图追光L)"
+   ],
+   "bodies": [
+    "sedan"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV: front 160 kW / rear 215 kW PMSM, 730 Nm, 82.1 kWh semi-solid NMC Farasis (580 km CLTC) or 108.7 kWh NMC CATL (730 km); system output 375 kW",
+     "ps": 510,
+     "kw": 375,
+     "gearbox": "1-speed direct-drive",
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1467,
+     "name": "PHEV (December 2023): DFMC15TE2 1.5 L turbo I4 100 kW + front 130 kW / rear 160 kW motors, 810 Nm, 43 kWh NMC SVOLT, 202 km WLTP / 262 km CLTC EV, 1,260 km total; system output with engine 390 kW",
+     "ps": 530,
+     "kw": 390,
+     "gearbox": "1-speed direct-drive",
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1497,
+     "name": "Passion L PHEV (2025): DFMC15TE3 1.5 L turbo I4 110 kW + front 150 kW / rear 230 kW motors, SVOLT NMC, about 300 km EV; system output 490 kW",
+     "ps": 666,
+     "kw": 490,
+     "gearbox": "1-speed direct-drive",
+     "drive": "AWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Voyah_Passion",
+    "https://zh.wikipedia.org/wiki/岚图"
+   ],
+   "notes": "Model code H53, aka Voyah Zhuiguang; introduced December 2022, EV on sale April 2023 (from 322,900 yuan, battery subscription available); Wuhan, ESSA platform. Passion L has 10 mm longer wheelbase and Huawei technology. Article category says rear-wheel drive, but all specified versions are dual-motor AWD.",
+   "miit_names": [
+    "岚图追光"
+   ]
+  },
+  {
+   "brand": "Voyah",
+   "model": "Taishan",
+   "native_name": "岚图泰山",
+   "generation": "first generation (2025)",
+   "years": "2025–present",
+   "facelifts": [],
+   "bodies": [
+    "SUV"
+   ],
+   "trims": [
+    "Max",
+    "Max+",
+    "Ultra",
+    "Black Warrior",
+    "X8 PHEV Max",
+    "X8 PHEV Ultra",
+    "X8 PHEV Ultra+",
+    "X8 EV Ultra",
+    "X8 EV Ultra+"
+   ],
+   "engines": [
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1500,
+     "name": "PHEV (text): DFMC15TE3 1.5 L turbo I4 147 hp + front 201 hp / rear 308 hp motors, 65 kWh CATL NMC, 800 V; system output 657 hp",
+     "ps": 657,
+     "kw": null,
+     "gearbox": "1-speed DHT",
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1500,
+     "name": "PHEV Max / Max+ / Ultra (table): 65.1 kWh CATL/SVOLT NMC, 705 Nm, 290 km WLTP / 350 km CLTC; system output 510 hp",
+     "ps": 510,
+     "kw": null,
+     "gearbox": "1-speed DHT",
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1500,
+     "name": "PHEV Black Warrior (table): 65.1 kWh; system output 550 hp",
+     "ps": 550,
+     "kw": null,
+     "gearbox": "1-speed DHT",
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV (launched 27 November 2026): front 235 hp induction / rear 402 hp PMSM, 765 Nm, 119.6 kWh CATL NMC, 705 km CLTC; system output 637 hp",
+     "ps": 637,
+     "kw": null,
+     "gearbox": "single-speed reduction",
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1500,
+     "name": "Taishan X8 PHEV Max (5-seat): 44.5 kWh Sunwoda LFP, 910 Nm, 190 km WLTP / 245 km CLTC; system output 637 hp (489 hp before 22 May 2026)",
+     "ps": 637,
+     "kw": null,
+     "gearbox": "1-speed DHT",
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1500,
+     "name": "Taishan X8 PHEV Ultra / Ultra+: 64.8 kWh CATL/SVOLT NMC, 915 Nm, 300–310 km WLTP / 370 km CLTC; system output 657 hp (510 hp before 22 May 2026)",
+     "ps": 657,
+     "kw": null,
+     "gearbox": "1-speed DHT",
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Taishan X8 EV Ultra / Ultra+: front 235 hp / rear 402 hp, 765 Nm, 98.1 kWh CATL LFP (603 km CLTC) or 119.6 kWh CATL NMC (727 km); system output 637 hp",
+     "ps": 637,
+     "kw": null,
+     "gearbox": "single-speed reduction",
+     "drive": "AWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Voyah_Taishan",
+    "https://zh.wikipedia.org/wiki/岚图"
+   ],
+   "notes": "Flagship six-seat (2+2+2) SUV on the Tianyuan Architecture, Wuhan; pre-orders 26 September 2025, launched 18 November 2025; MIIT photos showed it as Voyah 9L; export name Voyah Titan. Taishan X8 (5-seat, 岚图泰山X8) unveiled 19 March 2026, launched 22 May 2026. Doubt: Taishan PHEV total 657 hp (text) vs 510 / 550 hp (table). Engine size given only as 1.5 L.",
+   "miit_names": [
+    "岚图泰山",
+    "岚图泰山X8"
+   ]
   }
  ]
 }

@@ -34,7 +34,8 @@ _spec.loader.exec_module(kr)
 WIKI = os.path.join(ROOT, "data", "model-cn-wiki.json")
 OUT = os.path.join(ROOT, "data", "model-engines-cn.csv")
 FUEL = {"gasoline": "бензин", "diesel": "дизель", "hybrid": "гибрид", "plug-in hybrid": "plug-in гибрид",
-        "range extender": "EREV (электро с генератором)", "electric": "электро"}
+        "range extender": "EREV (электро с генератором)", "electric": "электро",
+        "mild hybrid": "бензин"}  # tables: all MHEV there are petrol turbos (25.12)
 ELECTRIC = {"hybrid": "HEV", "plug-in hybrid": "PHEV", "range extender": "EREV", "electric": "EV"}
 COLUMNS = ["Марка", "Модель", "Название (родное)", "Поколение", "Годы", "Рестайлинг, год", "Кузов", "Версия", "Топливо",
            "Электрификация", "Объём, см³", "Мощность, л.с.", "Мощность, кВт", "Коробка", "Привод", "Рынок",
@@ -101,7 +102,26 @@ def energy(rec):
     return "ice" if cc else ""
 
 
+# 25.12: a mild hybrid (48 V, MHEV, eAssist) — Wikipedia batches wrote it now as «hybrid», now as «gasoline»/«diesel».
+# The catalog keeps the fuel the portals show (petrol or diesel, PROJECT_BRAIN §5) and marks «MHEV» in «Электрификация»
+# (the preferential excise of a hybrid needs it); the manufacturer table writes it as «MHEV», matched as a combustion engine.
+MILD = re.compile(r"mild[- ]?hybrid|\bm?HEV 48|\bMHEV\b|\bmHEV\b|(?<![\d.])48 ?V\b|eAssist", re.I)
+
+
+def is_mild(engine):
+    return bool(MILD.search(engine.get("name") or ""))
+
+
+def fuel_of(engine):
+    fuel = (engine.get("fuel") or "").lower()
+    if is_mild(engine) and fuel in ("hybrid", "gasoline", "diesel", ""):
+        return "diesel" if fuel == "diesel" or re.search(r"diesel|CRDi|\bTDI\b|\d0d\b|B47|B57", engine.get("name") or "", re.I) else "gasoline"
+    return fuel
+
+
 def fam_of(engine):
+    if is_mild(engine):
+        return "ice"
     fuel = (engine.get("fuel") or "").lower()
     if fuel in ("plug-in hybrid", "range extender"):
         return "phev"
@@ -422,8 +442,8 @@ def main():
                 "Марка": gen["brand"], "Модель": gen["model"], "Название (родное)": gen.get("native_name", ""),
                 "Поколение": gen.get("generation", ""), "Годы": gen.get("years", ""),
                 "Рестайлинг, год": ", ".join(map(str, gen.get("facelifts") or [])), "Кузов": ", ".join(gen.get("bodies") or []),
-                "Версия": engine.get("name", ""), "Топливо": FUEL.get((engine.get("fuel") or "").lower(), engine.get("fuel") or ""),
-                "Электрификация": ELECTRIC.get((engine.get("fuel") or "").lower(), ""),
+                "Версия": engine.get("name", ""), "Топливо": FUEL.get(fuel_of(engine), engine.get("fuel") or ""),
+                "Электрификация": "MHEV" if is_mild(engine) else ELECTRIC.get((engine.get("fuel") or "").lower(), ""),
                 "Объём, см³": engine.get("cc") or "", "Мощность, л.с.": ps or "", "Мощность, кВт": kw or "",
                 "Коробка": engine.get("gearbox") or "", "Привод": engine.get("drive") or "", "Рынок": engine.get("market", ""),
                 "Линии (комплектации)": "; ".join(gen.get("trims") or []),
@@ -464,7 +484,7 @@ def main():
                     "Поколение": gen.get("generation", ""), "Годы": gen.get("years", ""),
                     "Рестайлинг, год": ", ".join(map(str, gen.get("facelifts") or [])), "Кузов": ", ".join(gen.get("bodies") or []),
                     "Версия": name, "Топливо": FUEL.get((t.get("fuel") or "").lower(), t.get("fuel") or ""),
-                    "Электрификация": {"PHEV": "PHEV", "EV": "EV", "HEV": "HEV", "EREV": "EREV"}.get(kind, ""),
+                    "Электрификация": {"PHEV": "PHEV", "EV": "EV", "HEV": "HEV", "EREV": "EREV", "MHEV": "MHEV"}.get(kind, ""),
                     "Объём, см³": t.get("cc") or "", "Мощность, л.с.": ps, "Мощность, кВт": kw or "",
                     "Коробка": t.get("transmission_native") or "", "Привод": t.get("drive") or "", "Рынок": "CN",
                     "Линии (комплектации)": "; ".join(tr.get("name_native") or tr.get("name") or "" for tr in tab.get("trims") or []
