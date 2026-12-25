@@ -1,5 +1,5 @@
 {
- "source": "Wikipedia (en, zh), collected 2026-12-08 (MediaWiki API; index.php?action=raw where rate-limited); 2026-12-24: 46 generations of Haval, Geely, LEVC, Baojun, Huajing, Wuling, Lynk & Co added (models of the manufacturer tables from VIN Check without a catalog row); 2026-12-24: 33 generations of BYD, Changan, Xpeng added (same reason); 2026-12-24: 17 generations of Aito, Arcfox, Fang Cheng Bao added (same reason); Aiways U5, U6 (24.12); 2026-12-25: 23 generations of Cadillac, Ora, Tank, Wey (same reason); 2026-12-25: 41 generations of Ford, Lincoln, Avatr, Deepal, Skyworth, GAC Trumpchi (same reason); 2026-12-25: 27 China-market generations of Chevrolet, Honda, Hyundai (same reason); 2026-12-25: 49 generations of GAC Aion, Hyptec, Luxeed, Maextro, SAIC, Stelato, BMW, Exeed, SWM, Volvo (same reason); 2026-12-25: 28 generations of China-market Hyundai, Chevrolet, Beijing, Voyah (same reason); 2026-12-25: 6 generations of IM Motors (same reason); 2026-12-25: 18 generations of Borgward, Geometry, China-market Toyota and Volkswagen (same reason); 2026-12-25: 15 generations of Changan Nevo and Lumin, Xpeng P7+, Zotye (same reason); 2026-12-25: Lotus Eletre and Emeya (same reason); 2026-12-25: 5 Denza generations (same reason); 2026-12-25: Cadillac ATS, Volvo EX90, Volvo XC60 first generation (same reason); 2026-12-25: Cadillac CT6 I, Geely Emgrand SS11, Galaxy L7, Li L8 II, Lincoln Nautilus U540 (same reason); 2026-12-25: 7 generations of Geely (Boyue REV, Emgrand SS21, Haoyue L, Icon, Preface L Plus, Xingyue L Plus) and Radar RD6 (same reason)",
+ "source": "Wikipedia (en, zh), collected 2026-12-08 (MediaWiki API; index.php?action=raw where rate-limited); 2026-12-24: 46 generations of Haval, Geely, LEVC, Baojun, Huajing, Wuling, Lynk & Co added (models of the manufacturer tables from VIN Check without a catalog row); 2026-12-24: 33 generations of BYD, Changan, Xpeng added (same reason); 2026-12-24: 17 generations of Aito, Arcfox, Fang Cheng Bao added (same reason); Aiways U5, U6 (24.12); 2026-12-25: 23 generations of Cadillac, Ora, Tank, Wey (same reason); 2026-12-25: 41 generations of Ford, Lincoln, Avatr, Deepal, Skyworth, GAC Trumpchi (same reason); 2026-12-25: 27 China-market generations of Chevrolet, Honda, Hyundai (same reason); 2026-12-25: 49 generations of GAC Aion, Hyptec, Luxeed, Maextro, SAIC, Stelato, BMW, Exeed, SWM, Volvo (same reason); 2026-12-25: 28 generations of China-market Hyundai, Chevrolet, Beijing, Voyah (same reason); 2026-12-25: 6 generations of IM Motors (same reason); 2026-12-25: 18 generations of Borgward, Geometry, China-market Toyota and Volkswagen (same reason); 2026-12-25: 15 generations of Changan Nevo and Lumin, Xpeng P7+, Zotye (same reason); 2026-12-25: Lotus Eletre and Emeya (same reason); 2026-12-25: 5 Denza generations (same reason); 2026-12-25: Cadillac ATS, Volvo EX90, Volvo XC60 first generation (same reason); 2026-12-25: Cadillac CT6 I, Geely Emgrand SS11, Galaxy L7, Li L8 II, Lincoln Nautilus U540 (same reason); 2026-12-25: 7 generations of Geely (Boyue REV, Emgrand SS21, Haoyue L, Icon, Preface L Plus, Xingyue L Plus) and Radar RD6 (same reason); 2026-12-25: 11 older BYD generations (F3, Qin, Qin Pro, Song, Song Max, Yuan, e1, e2, e3, e5) (same reason)",
  "rows": [
   {
    "brand": "BYD",
@@ -30227,6 +30227,788 @@
    "notes": "Battery electric mid-size pickup on SEA (MAP) platform, model code KO11, built in Zibo, Shandong (China); aka Riddara R6 / RD6 overseas. CN rows: launch, Horizon, King Kong and EM-P versions are described as launched in China (EM-P: announced at Auto Shanghai 2025, launched 28 May 2025). Export rows take the market the article names (TH, SG, NZ, PH, ZA); their sections give battery and drive but no power, so ps null. Power: launch RWD 268 hp given as hp, so ps 268, kw null (infobox RWD range 149-200 kW); Horizon 315 kW, King Kong 180 kW and 280 kW, EM-P 260 kW given in kW, ps = round(kW*1.36). EM-P engine code GEP3 from the infobox (text: 1.5-litre turbo inline 3), 3-speed DHT and AWD stated in text; battery 19.09 kWh LFP from infobox (PHEV). EV batteries (66 kWh NMC; 60, 63, 73.9 kWh Gotion LFP; 83, 86, 100 kWh VREMT NMC) are listed in the infobox without ties to Chinese versions, so not put on CN rows. EV gearbox not stated. Doubts: King Kong 2WD drive stated only as 2WD (infobox two-wheel layout is rear-motor RWD); Thailand 73 vs Singapore 73.9 kWh likely the same pack, written as stated; New Zealand name 'Riddara R6' vs Singapore/Thailand 'Riddara RD6'. Pre-launch reports (200 to nearly 400 hp, 600 km) not used. native_name 雷达地平线 is the Chinese name the article gives for Radar Horizon (the relaunched name); no Chinese name given for the original RD6 badge; no zh article. Trims: Philippine and South African variant names; Horizon and King Kong are model variants in China. 25.12: King Kong «2WD» — drive left empty (front or rear not stated).",
    "miit_names": [
     "雷达地平线"
+   ]
+  },
+  {
+   "brand": "BYD",
+   "model": "F3",
+   "native_name": "比亚迪F3",
+   "generation": "First generation (2005)",
+   "years": "Production September 2005–2021 (zh: first car off the line 16 April 2005, on sale December 2005; production ended October 2021)",
+   "facelifts": [
+    "2014 facelift (March 2014, sold as \"all-new F3\" 全新F3 per zh: new grille, headlights, tail lights, bumpers, wheels, mirrors; 1.5 turbo added)",
+    "2016 facelift (model years 2016–2020; zh: second facelift \"third-generation F3\" 第三代F3 launched 26 October 2016; rebadged as the updated BYD L3 in foreign markets)",
+    "2019 return (2020 model year, single Classic trim)"
+   ],
+   "bodies": [
+    "4-door sedan",
+    "5-door hatchback (F3R)"
+   ],
+   "trims": [
+    "GL-i",
+    "GL-X",
+    "GL-Xi",
+    "Classic (2020 model year)"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.5 L 4G15S I4 (Mitsubishi Orion, Bosch ignition, fuel injection; 2005–2010); engine output 78 kW",
+     "ps": 106,
+     "kw": 78,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.6 L 4G18 I4 (Mitsubishi Orion; 2005–2010); engine output 73.5 kW",
+     "ps": 100,
+     "kw": 73.5,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.8 L BYD483QA I4 (2007); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.5 L BYD473QB I4 (zh: from November 2009, all versions except automatic); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.5 L BYD473QE I4 with VVL (zh: all 2012 model year F3 from October 2011; en: standard engine since 2011); engine output 107 hp (stated for the 2014 facelift)",
+     "ps": 107,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.5 L BYD476ZQA turbo I4 (\"1.5TI\" in zh; 2014 facelift, discontinued mid-2015); engine output 151 hp",
+     "ps": 151,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.5 L I4 of the 2016 facelift (en: \"the same 1.5 liter inline-four\", code not named); engine output 109 hp",
+     "ps": 109,
+     "kw": null,
+     "gearbox": "5-speed manual / 6-speed automatic",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.5 L BYD473QF I4 (2020 model year Classic); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "5-speed manual",
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/BYD_F3",
+    "https://zh.wikipedia.org/wiki/比亚迪F3"
+   ],
+   "notes": "Market CN: built in Xi'an for China; the en article also says the F3 was assembled in Russia at TagAZ 2011–2013 and zh says it was exported, but no version is tied to those markets, so all rows CN. Drive FWD from the model infobox layout (Front-engine, front-wheel-drive), the only layout given. Power: 4G15S 78 kW and 4G18 73.5 kW from the en Specification section (ps = round(kW*1.36) = 106 and 100); doubt: the 1.5 L is given more power than the 1.6 L, and zh says the 2007 switch to the 4G15S kept the same output; check the manufacturer table. 107 hp (BYD473QE), 151 hp (BYD476ZQA) and 109 hp (2016 facelift) are given only in hp, so ps = that number and kw null. Gearboxes: generation infobox lists 5-speed MaTriX manual (2005–2021), 6-speed automatic (2014–present; zh says 6-speed DCT 2014–2018) and 4-speed automatic (2008–2010); the 2014 facelift text gives 5-speed manual, 6-speed manual or 6-speed automatic for the model, not per engine, so null there; only the 2016 facelift (5MT or 6AT) and the 2020 Classic BYD473QF (5MT) are tied to an engine. zh also names a CNG bi-fuel version (taxis in Xi'an); there is no CNG fuel type in the catalog, so no row. Doubt on structure: en puts the February 2015 facelift called \"third generation F3\" in the second-generation (Surui) section, while zh calls the October 2016 facelift of the F3 the \"third-generation F3\"; here the 2016 facelift is kept in the first generation as en does. F3DM (plug-in hybrid), L3 and G3 are separate models (not rows). cc not stated (only litres). Price not used.",
+   "miit_names": [
+    "比亚迪F3"
+   ]
+  },
+  {
+   "brand": "BYD",
+   "model": "F3",
+   "native_name": "比亚迪F3",
+   "generation": "Second generation (2012)",
+   "years": "Launched April 2012 at the Beijing Auto Show (on sale from August 2012 as Surui); production 2012–2020",
+   "facelifts": [
+    "2015 facelift (February 2015, en: called \"third generation\" F3; new headlights, tail lights, bumpers, dashboard; 2016 model year; turbo dropped)"
+   ],
+   "bodies": [
+    "4-door sedan"
+   ],
+   "trims": [
+    "Classic (2019)",
+    "Fashion (2019)",
+    "Elite (2019)",
+    "Exclusive (2019, only trim with automatic)"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.5 L BYD473QD / 473QE / 473QF I4 (2012–2018); output not stated in this section",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.5 L BYD476ZQA turbo I4 (2014); output not stated in this section",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.5 L BYD473QE I4 of the 2015 facelift (also the 2019 line-up); output not stated in this section",
+     "ps": null,
+     "kw": null,
+     "gearbox": "5-speed manual / 6-speed automatic",
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/BYD_F3",
+    "https://zh.wikipedia.org/wiki/比亚迪F3"
+   ],
+   "notes": "BYD F3 Plus, called Surui (速锐). Market CN: no other market tied to this version; the export \"New F3\" of 2013 (Laos, Chile, Oman) is the BYD L3, a separate model, so not a row. Drive FWD from the model infobox layout, the only layout given. Gearboxes: infobox gives 6-speed manual (2012–2014 Surui), 5-speed MaTriX manual (2012–2018) and 6-speed DCT (2013–2018) not tied to an engine, so null for the 2012–2014 rows; the 2015 facelift text ties the BYD473QE to a 5-speed manual or 6-speed automatic. Power: none stated in this section; the first-generation section gives 107 hp for BYD473QE and 151 hp for BYD476ZQA, not copied here. Doubt: the 2019 paragraph with trims Classic, Fashion, Elite, Exclusive says \"the F3 is still sold alongside the Surui\", so the trims may belong to the first-generation F3; they are kept here because the en article places them in this section. Infobox aka lists BYD Qin (2012–2019), BYD e5 (electric, 2015–2020) and BYD F5; Qin and e5 are separate catalog models. zh has no separate article on the Surui (比亞迪速銳 appears only as a red link in the zh F3 infobox). Price 55,900–77,900 CNY not used.",
+   "miit_names": [
+    "比亚迪F3",
+    "比亞迪速銳"
+   ]
+  },
+  {
+   "brand": "BYD",
+   "model": "Qin",
+   "native_name": "比亚迪秦",
+   "generation": "Qin (2012–2024)",
+   "years": "Concept April 2012 (Beijing); DM 2012–2019 (China deliveries from December 2013), EV 2016–2024, petrol 2019–2022",
+   "facelifts": [
+    "Facelift 2017 (post-facelift styling 2017–2019)",
+    "2019 refresh (\"all-new Qin\" 全新秦, Dragon Face, length 4675 mm; petrol or electric only)"
+   ],
+   "bodies": [
+    "4-door sedan"
+   ],
+   "trims": [
+    "EV300 (four versions, not named)",
+    "Travel (2019 EV)",
+    "High Endurance (2019 EV)"
+   ],
+   "engines": [
+    {
+     "fuel": "plug-in hybrid",
+     "cc": null,
+     "name": "Qin DM: 1.5 L BYD476ZQA turbo direct-injection I4 + two 110 kW permanent magnet synchronous motors, 13 kWh LFP battery, 70 km electric range (infobox; text: NEDC 82 km); 223 kW / 440 Nm is system output in hybrid mode",
+     "ps": 303,
+     "kw": 223,
+     "gearbox": "6-speed DCT",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Qin EV300 (March 2016): one permanent magnet synchronous motor 160.3 kW (text: 218 hp), battery not stated, 300 km range; motor output",
+     "ps": 218,
+     "kw": 160.3,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "Qin petrol (2019 refresh, 2019–2022): engine not stated in the text (infobox lists only 1.5 L BYD476ZQA turbo, which the text ties to the DM); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Qin EV (2019 refresh): one 160.3 kW motor (infobox, 2016–2024), 53.1 kWh LFP, 400 km (Travel) or 421 km (High Endurance); motor output",
+     "ps": 218,
+     "kw": 160.3,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/BYD_Qin",
+    "https://zh.wikipedia.org/wiki/比亚迪秦"
+   ],
+   "notes": "The original Qin sedan line (plug-in hybrid version of the BYD Surui / second-generation F3). Market CN: production in Xi'an, sold in China; en and zh also say retail sales began in Costa Rica in November 2013 with plans for Central and South America, but no separate version data, so CN. Drive FWD from the generation infobox (Front-engine, front-wheel-drive; Front-motor, front-wheel-drive for EV). Gearbox: the generation infobox lists only a 6-speed DCT; put on the DM row only; the article does not say which gearbox the 2019 petrol has. DM: system 223 kW, ps = round(223*1.36) = 303; engine alone output not stated. EV motor 160.3 kW from infobox (\"One 160.3 kW (2016–2024)\"), ps = round(160.3*1.36) = 218, matches the 218 hp in the EV300 text. Doubt: the text also gives an all-electric NEDC range of 520 km without naming the version. The 2019 petrol engine is not stated. Qin Pro, Qin Plus, Qin L, Qin Max are separate generations or models.",
+   "miit_names": [
+    "比亚迪秦"
+   ]
+  },
+  {
+   "brand": "BYD",
+   "model": "Qin",
+   "native_name": "比亚迪秦Pro",
+   "generation": "Qin Pro (2018)",
+   "years": "Debuted April 2018 (Beijing Auto Show); production September 2018–March 2021 (zh: petrol Qin Pro discontinued 2020); succeeded by Qin Plus",
+   "facelifts": [],
+   "bodies": [
+    "4-door sedan"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.5 L BYD476ZQA turbo I4 (2018–2021); output not stated for the petrol version",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": null,
+     "name": "Qin Pro DM: 1.5 L BYD476ZQA turbo I4 154 hp + permanent magnet synchronous motor 150 hp; 304 hp is total system output; battery not stated",
+     "ps": 304,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Qin Pro EV: permanent magnet synchronous motor, 69.5 kWh battery (top version); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/BYD_Qin#Qin_Pro_(2018)",
+    "https://zh.wikipedia.org/wiki/比亚迪秦",
+    "https://zh.wikipedia.org/wiki/比亚迪秦Pro"
+   ],
+   "notes": "Second-generation Qin, A+ class, designed under Wolfgang Egger; assembled in Xi'an and Hefei. Market CN: no other market named. Drive FWD from the generation infobox (Front-engine FWD; front-engine, front-motor FWD for DM; front-motor FWD for EV). Gearboxes: infobox lists 6-speed Mitsubishi W6MG1 manual and 6-speed DCT, not tied to a powertrain, so null. DM power given only in hp (154 + 150 = 304 hp total), so ps = 304 (system), kw null; the 154 hp engine figure is not copied to the petrol row because the text ties it to the DM. EV battery 69.5 kWh is only for the top version, other batteries not stated. The infobox is titled \"Qin Pro / Qin Plus\", but the Qin Plus (2021) has its own article and is not included here. zh 比亚迪秦Pro calls it a fuel car, price 79,800–115,800 CNY (not used).",
+   "miit_names": [
+    "比亚迪秦Pro"
+   ]
+  },
+  {
+   "brand": "BYD",
+   "model": "Song Max",
+   "native_name": "比亚迪宋MAX",
+   "generation": "first generation (2017)",
+   "years": "Preview April 2017, launched in China September 2017; Song Max production 2017–2024; export M6 / eMax 7 2024–present",
+   "facelifts": [
+    "2021 facelift (August 2020 for the 2021 model year: front bumper, redesigned rear, 12.8-inch screen, 6 and 7 seats)",
+    "Song Max DM-i (2022 model year update of the DM, extended roof models added)"
+   ],
+   "bodies": [
+    "5-door MPV"
+   ],
+   "trims": [
+    "M6 Standard Range",
+    "M6 Extended Range",
+    "eMax 7 Dynamic (India)",
+    "eMax 7 Extended (India)",
+    "eMax 7 Superior Captain (Philippines)",
+    "M6 Superior (Indonesia, Singapore)",
+    "M6 DM Classic Standard (Indonesia)",
+    "M6 DM Classic Dynamic (Indonesia)",
+    "M6 DM Cross Advanced (Indonesia)",
+    "M6 DM Cross Superior (Indonesia)",
+    "M6 DM Cross Superior Captain (Indonesia)"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.5 L BYD476ZQB turbo I4 (2017 launch), 240 Nm; engine output 156 hp",
+     "ps": 156,
+     "kw": null,
+     "gearbox": "6-speed manual / 6-speed DCT",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.5 L turbo I4 of the 2021 facelift (infobox lists only BYD476ZQB for petrol, 2017–2021), 245 Nm; engine output 110 kW; ICE production ended March 2022",
+     "ps": 150,
+     "kw": 110,
+     "gearbox": "6-speed DCT",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": null,
+     "name": "Song Max DM (April 2019): 1.5 L petrol I4 (infobox: BYD472QA/BYD476ZQB) 118 kW + electric motor 110 kW; 118 kW is engine output (infobox system output 299–306 hp, 2019–2021); battery not stated",
+     "ps": 160,
+     "kw": 118,
+     "gearbox": null,
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Song Max EV (Zhixing Limited Edition, Beijing from October 2019): 120 kW, 280 Nm, 59.1 kWh Blade LFP (infobox \"Song Max EV 163\"); motor output",
+     "ps": 163,
+     "kw": 120,
+     "gearbox": "1-speed automatic",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": null,
+     "name": "Song Max DM-i (2022–2024): 1.5 L BYD472QA I4 (no turbo) 81 kW + TZ220XYE permanent magnet synchronous motor, 8.3–18.3 kWh Blade LFP (range 51 km with 9.98 kWh, 81 km with 15.98 kWh); 145 kW is combined system output",
+     "ps": 197,
+     "kw": 145,
+     "gearbox": "E-CVT",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "BYD M6 / eMax 7 Standard Range (2024–): 55.4 kWh Blade LFP, 420 km NEDC, 310 Nm; motor output 120 kW",
+     "ps": 163,
+     "kw": 120,
+     "gearbox": "1-speed automatic",
+     "drive": "FWD",
+     "market": "global"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "BYD M6 / eMax 7 Extended Range (2024–): 71.8 kWh Blade LFP, 530 km NEDC, 310 Nm; motor output 150 kW",
+     "ps": 204,
+     "kw": 150,
+     "gearbox": "1-speed automatic",
+     "drive": "FWD",
+     "market": "global"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "BYD M6 Standard, locally assembled CKD (Subang, from 29 July 2026): 58 kWh Blade LFP; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "1-speed automatic",
+     "drive": "FWD",
+     "market": "ID"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": null,
+     "name": "BYD M6 DM (Indonesia, launched 12 June 2026): 1.5 L petrol I4 (infobox: BYD472QD, DM-i 2026–present) + 145 kW electric motor, 18.3 kWh Blade (Cross variants, 105 km NEDC) or 7.4 kWh (Classic variants); 145 kW is motor output",
+     "ps": 197,
+     "kw": 145,
+     "gearbox": null,
+     "drive": null,
+     "market": "ID"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/BYD_Song_Max",
+    "https://en.wikipedia.org/wiki/BYD_Song"
+   ],
+   "notes": "Model codes MEF (petrol), MEH (DM-i), MEE (EV). No zh article; native name 比亚迪宋MAX from the en lead. Market CN for Song Max rows (built in Changsha, sold in China; EV sold in Beijing). The M6 / eMax 7 is the export version of the same car (infobox aka, built in Shenzhen, from 2026 also in Subang, Indonesia); its EV rows are marked global because the article names Hong Kong, India and the Philippines (eMax 7), Indonesia, Malaysia, Singapore, Thailand and Vietnam with the same two batteries; per-market trims listed under trims. The related second-generation BYD e6 (fleet EV) is a separate model, not a row. Drive: infobox layout list FWD (petrol), front-engine front-motor FWD \"(DM-i)\" and front-motor FWD \"(EV)\"; the 2019 DM and the M6 DM are not labelled DM-i, so drive and gearbox null there. Gearboxes: petrol launch 6MT or 6DCT and facelift 6DCT from text; E-CVT \"(DM-i)\" and 1-speed automatic \"(BEV)\" from infobox. Power: 156 hp given only in hp (ps 156, kw null; infobox petrol range 152–158 hp 2017–2022); kW figures converted ps = round(kW*1.36): 110 kW = 150, 118 kW = 160, 120 kW = 163, 145 kW = 197, 150 kW = 204. Doubt: infobox powerout gives EV 161 hp for Song Max EV / M6 Standard, matching 120 kW; DM-i infobox system output 286–303 hp (2022–2024) is above the 145 kW in the text; battery list 8.3–18.3 kWh conflicts with the range list (9.98 / 15.98 kWh); check the manufacturer table. Indonesia M6 DM: engine code BYD472QD only from the infobox line \"DM-i, 2026–present\", the text says only 1.5-litre.",
+   "miit_names": [
+    "比亚迪宋MAX"
+   ]
+  },
+  {
+   "brand": "BYD",
+   "model": "Song",
+   "native_name": "比亚迪宋",
+   "generation": "first generation (2015)",
+   "years": "Debuted April 2015 (Shanghai Auto Show), on sale October 2015; production 2015–2022 (en; zh: 2015–2019); renamed Song Classic, petrol ended March 2022",
+   "facelifts": [
+    "2018 facelift (Dragon Face, connected tail lamps; marketed as \"brand new generation\" but same body)"
+   ],
+   "bodies": [
+    "5-door crossover SUV"
+   ],
+   "trims": [
+    "EV300",
+    "EV400"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.5 L BYD476ZQA turbo I4, 240 Nm; engine output 154 hp",
+     "ps": 154,
+     "kw": null,
+     "gearbox": "6-speed manual / 6-speed automatic",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "2.0 L BYD487ZQA turbo I4, 320 Nm; engine output 205 hp",
+     "ps": 205,
+     "kw": null,
+     "gearbox": "6-speed DCT",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": null,
+     "name": "Song DM (April 2017): 1.5 L turbo I4 + dual motors, up to 80 km electric range, battery not stated; 333 kW / 740 Nm is system output in HEV mode",
+     "ps": 453,
+     "kw": 333,
+     "gearbox": null,
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Song EV300: electric motor 218 hp, 310 Nm, 48 kWh battery, 270 km NEDC; motor output",
+     "ps": 218,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Song EV400: electric motor 218 hp, 310 Nm, 62 kWh battery; motor output",
+     "ps": 218,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/BYD_Song",
+    "https://zh.wikipedia.org/wiki/比亞迪宋"
+   ],
+   "notes": "Original Song, planned and first badged as BYD S3; aka BYD S5 (Egypt), but no version data for Egypt, so no export row. Market CN: no other market tied to a version. Drive FWD from the zh generation infobox layout 前置前驱 (the only layout given; en gives none); for the Song DM drive is left null because the en text says \"dual motors\" without saying where they are. Gearbox: en text says the 1.5 could have a 6-speed manual or a 6-speed automatic (infobox lists 6-speed manual and 6-speed DCT; doubt whether the automatic is the DCT) and the 2.0 only a 6-speed DCT; EV gearbox not stated. Power: petrol and EV figures given only in hp, so ps = hp and kw null; Song DM 333 kW system, ps = round(333*1.36) = 453. Song DM engine code not stated (only 1.5-litre turbo). Song Pro, Song Plus, Song L, Song Ultra and Song Max are separate generations or models. zh article has no data beyond the infobox.",
+   "miit_names": [
+    "比亚迪宋"
+   ]
+  },
+  {
+   "brand": "BYD",
+   "model": "Yuan",
+   "native_name": "比亚迪元",
+   "generation": "first generation (2016)",
+   "years": "Yuan nameplate from March 2016 (petrol sold since 2015 as BYD S1); production 2015–2021 (Yuan), 2021–2024 (Yuan Pro)",
+   "facelifts": [
+    "2018 facelift (Dragon Face; Yuan EV360 launched)",
+    "2020 Yuan EV (40.62 / 53.22 kWh)",
+    "Yuan Pro (2021 facelift: front in the style of the Han EV, Blade battery)"
+   ],
+   "bodies": [
+    "5-door crossover SUV"
+   ],
+   "trims": [
+    "EV360",
+    "EV535",
+    "Yuan Pro"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.5 L BYD473QE I4 (petrol Yuan / former BYD S1); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.5 L BYD476ZQA turbo I4; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": null,
+     "name": "Yuan plug-in hybrid (lead: \"previously ... a plug-in hybrid version\"); engine, motor and battery not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Yuan EV360 (2018): 43.2 kWh battery, up to 305 km; motor output not tied (infobox: 70 kW or 120 kW)",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Yuan EV535 (2018): 53.2 kWh battery; motor output not tied (infobox: 70 kW or 120 kW)",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "2020 Yuan EV: 40.62 kWh battery; motor output not tied (infobox: 70 kW or 120 kW)",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "2020 Yuan EV: 53.22 kWh battery, 410 km NEDC; motor output not tied (infobox: 70 kW or 120 kW)",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Yuan Pro (2021 facelift): single motor 136 hp, 210 Nm, 50.1 kWh LFP Blade battery, 401 km NEDC; motor output",
+     "ps": 136,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/BYD_Yuan",
+    "https://zh.wikipedia.org/wiki/比亚迪元"
+   ],
+   "notes": "The en section is titled \"Yuan / Yuan Pro (2015)\" and zh \"第一代（2015年）\"; Yuan Pro is put in this generation because both articles describe it as the 2021 facelift of the Yuan EV (the later Latin-American \"Yuan Pro\" is the Atto 2 / Yuan Up, not this car). The BYD S2 (rebadged, shorter Yuan EV, 40.62 kWh, 2019–2022) is listed as related and is not a row. Market CN: the S1 petrol was also offered in the Philippines and the EV was called S1 EV in some markets, but no version data, so no export rows. Drive FWD from the model infobox layout (en Front-engine, front-wheel-drive; zh 前置前驱), the only layout given. Gearboxes: infobox lists 5-speed manual, 6-speed DCT and CVT, not tied to an engine, so null. Motor 70 kW or 120 kW in the infobox is not tied to a battery, so EV power null except Yuan Pro: en 136 hp (ps 136, kw null); zh writes \"101km\" (apparently a typo for 101 kW, not used). Doubt: EV360 battery is 43.2 kWh in the 2018 section but \"42 kWh\" in the 2020 section. Infobox battery list: 53.22, 40.62, 42 kWh.",
+   "miit_names": [
+    "比亚迪元"
+   ]
+  },
+  {
+   "brand": "BYD",
+   "model": "e1",
+   "native_name": "比亞迪e1",
+   "generation": "first generation (2019)",
+   "years": "Introduced 2019; production 2019–2020 (en; zh: 2019–present)",
+   "facelifts": [],
+   "bodies": [
+    "5-door hatchback"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Front permanent magnet synchronous motor 45 kW, 110 Nm, 32.2 kWh battery (en infobox: Ni-Co lithium manganate); motor output",
+     "ps": 61,
+     "kw": 45,
+     "gearbox": "single-speed automatic",
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/BYD_F0#BYD_e1",
+    "https://zh.wikipedia.org/wiki/比亚迪F0"
+   ],
+   "notes": "Electric version of the BYD F0 city car (F0 clone of the first Toyota Aygo); no separate article, data from the BYD e1 section and infobox of the F0 article. Market CN: the F0 exports to Southeast Asia and Latin America are named only for the petrol F0, so e1 is treated as China-only (no other market named). Drive FWD: text says the motor powers the front wheels. Gearbox: en infobox \"Electric Automatic\", zh 單速自排（電動車）, so single-speed automatic. ps = round(45*1.36) = 61. Range not stated. Doubt: en infobox battery chemistry \"Ni-Co lithium manganate\", zh only 鋰電池.",
+   "miit_names": [
+    "比亞迪e1"
+   ]
+  },
+  {
+   "brand": "BYD",
+   "model": "e2",
+   "native_name": "比亚迪e2",
+   "generation": "first generation (2019)",
+   "years": "Unveiled April 2019 (Shanghai Auto Show); production 2019–present",
+   "facelifts": [
+    "2023 facelift (front fascia and interior, 43.2 kWh LFP, 8.8-inch digital display, heat pump)"
+   ],
+   "bodies": [
+    "5-door hatchback"
+   ],
+   "trims": [
+    "e2 400"
+   ],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Standard e2: BYD-1814-TZ-XS-A permanent magnet motor 70 kW (94 hp), 180 Nm, battery 35.2 kWh or 47.3 kWh LFP (305 / 405 km NEDC; not tied to the motor); motor output",
+     "ps": 95,
+     "kw": 70,
+     "gearbox": "single-speed automatic",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "e2 400: permanent magnet motor 100 kW (134 hp), 180 Nm, battery 35.2 kWh or 47.3 kWh LFP (not tied to the motor); motor output",
+     "ps": 136,
+     "kw": 100,
+     "gearbox": "single-speed automatic",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "2023 facelift: 43.2 kWh LFP, 405 km CLTC; motor 95 hp (motor output)",
+     "ps": 95,
+     "kw": null,
+     "gearbox": "single-speed automatic",
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/BYD_e2",
+    "https://zh.wikipedia.org/wiki/比亚迪e2"
+   ],
+   "notes": "Market CN: built in China, CLTC range and yuan prices; the Uruguayan-market \"BYD e2\" is the BYD Dolphin, another model. Drive FWD from the infobox layout (the only one). Gearbox: infobox \"Single-speed automatic (e2)\". ps = round(kW*1.36): 70 kW = 95, 100 kW = 136; facelift motor given only as 95 hp (ps 95, kw null). The article gives two batteries (35.2 and 47.3 kWh) and two motors (70 and 100 kW) without saying which battery goes with which motor; the name \"e2 400\" suggests the long-range battery but that is not stated. The sedan e3 is a separate catalog model (own row). Prices 89,800–144,800 CNY not used.",
+   "miit_names": [
+    "比亚迪e2"
+   ]
+  },
+  {
+   "brand": "BYD",
+   "model": "e3",
+   "native_name": "比亚迪e3",
+   "generation": "first generation (2019)",
+   "years": "Introduced 2019 (sedan version of the e2); production 2019–2022",
+   "facelifts": [],
+   "bodies": [
+    "4-door sedan"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "e3 with 70 kW permanent magnet motor (same performance as the standard e2), 180 Nm, battery 35.2 kWh or 47.3 kWh LFP (305 / 405 km NEDC; not tied to the motor); motor output",
+     "ps": 95,
+     "kw": 70,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "e3 with 100 kW permanent magnet motor (same as the e2 400), 180 Nm, battery 35.2 kWh or 47.3 kWh LFP (not tied to the motor); motor output",
+     "ps": 136,
+     "kw": 100,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/BYD_e2",
+    "https://zh.wikipedia.org/wiki/比亚迪e2"
+   ],
+   "notes": "No own article: en and zh \"BYD e2\" articles cover the e3 (en BYD e3 redirects to BYD e2). Text: \"the e3 has the same performance numbers\" as the e2, so the two e2 motors (70 and 100 kW) and two batteries are repeated; which pairs exist for the e3 is not stated. Market CN (built in China, yuan prices, no other market named). Drive FWD from the shared infobox layout. Gearbox null: en infobox says \"5-speed manual (e3)\", zh says 5速手动 only for the driving-school e3 (e3驾校) and single-speed automatic for the EV; doubt, check the manufacturer table. Weight 1330 kg (e3) in infobox. ps = round(kW*1.36): 95 and 136. Prices 103,800–164,800 CNY not used.",
+   "miit_names": [
+    "比亚迪e3"
+   ]
+  },
+  {
+   "brand": "BYD",
+   "model": "e5",
+   "native_name": "比亚迪e5",
+   "generation": "first generation (2015)",
+   "years": "Retail sales in China from September 2015; production 2015–2020 (model years 2016–2020); succeeded by the Qin EV",
+   "facelifts": [],
+   "bodies": [
+    "4-door sedan"
+   ],
+   "trims": [
+    "e5 300 (2016)"
+   ],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Single permanent magnet motor 160 kW, 65 Ah LFP battery (kWh not stated), 220 km range; motor output",
+     "ps": 218,
+     "kw": 160,
+     "gearbox": "Electric Automatic",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "e5 300 (2016): 300 km range version, shares many characteristics with the Qin EV300; motor 160 kW is the only motor in the infobox; battery not stated",
+     "ps": 218,
+     "kw": 160,
+     "gearbox": "Electric Automatic",
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/BYD_e5",
+    "https://zh.wikipedia.org/wiki/比亚迪e5"
+   ],
+   "notes": "Electric car based on the BYD Surui (second-generation F3; zh says based on the F3). Market CN: retail sales in China; en and zh also say it was exported to Latin America as a taxi (Santiago, Chile; Guayaquil, Ecuador), but no version data, so no export rows. Drive FWD from the infobox layout (Front-motor, front-wheel-drive). Gearbox as written in the en infobox (\"Electric Automatic\"). ps = round(160*1.36) = 218. Doubt: the e5 300 motor is not stated separately; 160 kW is taken because the infobox gives only one motor for the model. Battery kWh not stated (only 65 Ah).",
+   "miit_names": [
+    "比亚迪e5"
    ]
   }
  ]
