@@ -424,6 +424,8 @@
 
 ## 8. Журнал
 
+- 2026-12-25 — Китай: 15 таблиц прошлых лет Dongfeng Aeolus (AX7, Yixuan, Yixuan GS и др.; `asia-china` `f9e40797`), BAW Ruisheng M8, M7, E-M7, Ford Territory S 2021 (`vin-asia-full` `2bd37ab9`); в кэше 706 таблиц; топ-30 без изменений 47 / 23 / 28 %; 7 новых поколений без строки — в сбор из Википедии (Claude).
+
 - 2026-12-25 — Китай: 20 поколений из Википедии — Dayun Yuanzhi M1 и Yuehu ES3, Ford Edge CD539, Escape (Kuga) третьего поколения, Everest U375, Geely Binrui, Hyundai Creta (ix25), Elantra XD, Mingyu (Moinca), Santa Fe DM, Tucson LM (ix35), Livan 7, Onvo L60 и L90, Rising F7 и R7, Yuanhang H8, H9, Y6, Y7 (130 моторов, CN у 51); привод «RWD or AWD» без привязки к версии (Yuanhang H8, H9) — пустой; справочник — 498 поколений (Claude).
 
 - 2026-12-25 — Китай: 11 старых поколений BYD из Википедии (F3 первого и второго поколения, Qin, Qin Pro, Song, Song Max с экспортными M6 / eMax 7, Yuan с Yuan Pro, e1, e2, e3, e5; 48 моторов, CN у 44), к ним — архивные таблицы `f56b8e09` (Claude).
