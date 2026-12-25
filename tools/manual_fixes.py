@@ -13,7 +13,7 @@ own. A version whose own years ("Годы версии") were its generation's (
 none starts before the new start (Golf VI Cabriolet only from 2011).
 """
 # "copy": true — the matched row stays and a copy of it gets "set": a version no source gives as a row of its own
-# (Volvo XC40 B5 with 264 hp, 2026-12-25).
+# (Volvo XC40 B5 with 264 hp, 2026-12-25). "copy": "all" copies every matched row (Vito W447: the 2.0 beside the 2.1).
 import collections
 import json
 import os
@@ -77,7 +77,7 @@ def apply(rows):
         changed = 0
         found = [row for row in rows if _matches(row, fix["match"])]
         if fix.get("copy"):
-            found = [dict(row) for row in found[:1]]
+            found = [dict(row) for row in (found if fix["copy"] == "all" else found[:1])]
             rows.extend(found)
         for row in found:
             for column, value in fix["set"].items():
