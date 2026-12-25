@@ -424,6 +424,8 @@
 
 ## 8. Журнал
 
+- 2026-12-25 — Китай: таблицы Rising F7 и R7, Ford Edge Plus 2021–2022, Hyundai Santa Fe 2016, Elantra XD, Mingyu и другие (`vin-asia-full` `f702f19a`), в кэше 644 таблицы; 20 поколений без строки (Dayun, Ford Edge, Escape, Everest, Geely Binrui, Hyundai Creta, Elantra XD, Mingyu, Santa Fe DM, Tucson LM, Livan 7, Onvo L60 и L90, Rising F7 и R7, Yuanhang H8, H9, Y6, Y7) — в сбор из Википедии (Claude).
+
 - 2026-12-25 — Китай: 7 поколений из Википедии — Geely Boyue REV, Emgrand SS21, Haoyue L, Icon, Preface L Plus и Xingyue L Plus (у двух последних в статьях только анонс, моторов нет), Radar RD6 (26 моторов, CN у 13); привод King Kong 2WD — «2WD», догадка помощника «задний» убрана; справочник — 467 поколений; у новых строк Geely и Radar подтверждено 53 поля, только Википедия 48, только таблица 18 (Claude).
 
 - 2026-12-25 — Китай: первые таблицы прошлых лет из web.archive.org — Geely Binrui 2022, Binyue (Coolray) 2022, Boyue 2022, Boyue Pro 2021, Boyue X 2022 (`vin-asia-full` `256bb316`), в кэше 637 таблиц; топ-30 без изменений 46 / 22 / 27 %: эти модели не в топ-30, а у Xingyue L (3-е место) таблицы 2025–2026 не совпадают с версиями Википедии — гибрид 1.5T у Википедии с общей мощностью 245 PS, у таблиц с мощностью мотора 120 кВт и двумя вариантами электромотора, plug-in в таблицах нет, 2.0T 200 кВт нет в Википедии (Claude).
