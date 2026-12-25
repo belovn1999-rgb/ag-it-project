@@ -1,5 +1,5 @@
 {
- "source": "Wikipedia (en, zh), collected 2026-12-08 (MediaWiki API; index.php?action=raw where rate-limited); 2026-12-24: 46 generations of Haval, Geely, LEVC, Baojun, Huajing, Wuling, Lynk & Co added (models of the manufacturer tables from VIN Check without a catalog row); 2026-12-24: 33 generations of BYD, Changan, Xpeng added (same reason); 2026-12-24: 17 generations of Aito, Arcfox, Fang Cheng Bao added (same reason); Aiways U5, U6 (24.12); 2026-12-25: 23 generations of Cadillac, Ora, Tank, Wey (same reason); 2026-12-25: 41 generations of Ford, Lincoln, Avatr, Deepal, Skyworth, GAC Trumpchi (same reason); 2026-12-25: 27 China-market generations of Chevrolet, Honda, Hyundai (same reason); 2026-12-25: 49 generations of GAC Aion, Hyptec, Luxeed, Maextro, SAIC, Stelato, BMW, Exeed, SWM, Volvo (same reason); 2026-12-25: 28 generations of China-market Hyundai, Chevrolet, Beijing, Voyah (same reason); 2026-12-25: 6 generations of IM Motors (same reason); 2026-12-25: 18 generations of Borgward, Geometry, China-market Toyota and Volkswagen (same reason); 2026-12-25: 15 generations of Changan Nevo and Lumin, Xpeng P7+, Zotye (same reason); 2026-12-25: Lotus Eletre and Emeya (same reason); 2026-12-25: 5 Denza generations (same reason); 2026-12-25: Cadillac ATS, Volvo EX90, Volvo XC60 first generation (same reason); 2026-12-25: Cadillac CT6 I, Geely Emgrand SS11, Galaxy L7, Li L8 II, Lincoln Nautilus U540 (same reason); 2026-12-25: 7 generations of Geely (Boyue REV, Emgrand SS21, Haoyue L, Icon, Preface L Plus, Xingyue L Plus) and Radar RD6 (same reason); 2026-12-25: 11 older BYD generations (F3, Qin, Qin Pro, Song, Song Max, Yuan, e1, e2, e3, e5) (same reason); 2026-12-25: 20 generations (Dayun, Ford Edge/Escape/Everest, Geely Binrui, Hyundai Creta/Elantra XD/Mingyu/Santa Fe DM/Tucson LM, Livan 7, Onvo, Rising, Yuanhang) (same reason; «RWD or AWD» drive left empty); 2026-12-25: 9 Dongfeng Aeolus generations (same reason); 2026-12-25: Aeolus AX7 II, EX1, Yixuan GS, Yixuan Max, BAW Ruisheng M8 and Wangpai M7, Ford Territory CX743 (same reason); 2026-12-25: 8 older Dongfeng Aeolus generations and Dongfeng A9 (same reason)",
+ "source": "Wikipedia (en, zh), collected 2026-12-08 (MediaWiki API; index.php?action=raw where rate-limited); 2026-12-24: 46 generations of Haval, Geely, LEVC, Baojun, Huajing, Wuling, Lynk & Co added (models of the manufacturer tables from VIN Check without a catalog row); 2026-12-24: 33 generations of BYD, Changan, Xpeng added (same reason); 2026-12-24: 17 generations of Aito, Arcfox, Fang Cheng Bao added (same reason); Aiways U5, U6 (24.12); 2026-12-25: 23 generations of Cadillac, Ora, Tank, Wey (same reason); 2026-12-25: 41 generations of Ford, Lincoln, Avatr, Deepal, Skyworth, GAC Trumpchi (same reason); 2026-12-25: 27 China-market generations of Chevrolet, Honda, Hyundai (same reason); 2026-12-25: 49 generations of GAC Aion, Hyptec, Luxeed, Maextro, SAIC, Stelato, BMW, Exeed, SWM, Volvo (same reason); 2026-12-25: 28 generations of China-market Hyundai, Chevrolet, Beijing, Voyah (same reason); 2026-12-25: 6 generations of IM Motors (same reason); 2026-12-25: 18 generations of Borgward, Geometry, China-market Toyota and Volkswagen (same reason); 2026-12-25: 15 generations of Changan Nevo and Lumin, Xpeng P7+, Zotye (same reason); 2026-12-25: Lotus Eletre and Emeya (same reason); 2026-12-25: 5 Denza generations (same reason); 2026-12-25: Cadillac ATS, Volvo EX90, Volvo XC60 first generation (same reason); 2026-12-25: Cadillac CT6 I, Geely Emgrand SS11, Galaxy L7, Li L8 II, Lincoln Nautilus U540 (same reason); 2026-12-25: 7 generations of Geely (Boyue REV, Emgrand SS21, Haoyue L, Icon, Preface L Plus, Xingyue L Plus) and Radar RD6 (same reason); 2026-12-25: 11 older BYD generations (F3, Qin, Qin Pro, Song, Song Max, Yuan, e1, e2, e3, e5) (same reason); 2026-12-25: 20 generations (Dayun, Ford Edge/Escape/Everest, Geely Binrui, Hyundai Creta/Elantra XD/Mingyu/Santa Fe DM/Tucson LM, Livan 7, Onvo, Rising, Yuanhang) (same reason; «RWD or AWD» drive left empty); 2026-12-25: 9 Dongfeng Aeolus generations (same reason); 2026-12-25: Aeolus AX7 II, EX1, Yixuan GS, Yixuan Max, BAW Ruisheng M8 and Wangpai M7, Ford Territory CX743 (same reason); 2026-12-25: 8 older Dongfeng Aeolus generations and Dongfeng A9 (same reason); 2026-12-25: Enovate ME5 and ME7, GAC Trumpchi Emkoo, GS4 Plus, GS4 Max, M-Hero 917, M817, X700 (same reason)",
  "rows": [
   {
    "brand": "BYD",
@@ -34054,6 +34054,441 @@
    "notes": "Full-size executive (E-segment) sedan on the PSA EMP2 platform, essentially the same car as the China-only Citroën C6 (body, engine, dimensions); sold under the Dongfeng Passenger Vehicle (Fengshen/Aeolus) sub-brand, the car carries an 'Aeolus' name strip and an A9 badge. Market CN: launched on the Chinese auto market with yuan prices (177,900 to 219,700); no other market named. Only hp given (200 hp), so ps=200, kw null. Gearbox 6-speed automatic tied to the only engine in the text and infobox. Drive FWD from the infobox layout (FF). Weight 1,590 to 1,655 kg (infobox). cc not stated. Native name 东风A9 from the List of Dongfeng vehicles table (en); the article redirects from 'Dongfeng Fengshen A9' and the Commons category is 'Dongfeng Aeolus A9'. No zh article found (zh search for the Chinese name returned nothing relevant; the zh 东风风神 marque article has no data on this model).",
    "miit_names": [
     "东风A9"
+   ]
+  },
+  {
+   "brand": "Enovate",
+   "model": "ME5",
+   "native_name": null,
+   "generation": "first generation (2021)",
+   "years": "Launched July 2021 (carnewschina), sales from 27 August 2021; production 2021–2024 (Changsha)",
+   "facelifts": [],
+   "bodies": [
+    "5-door SUV"
+   ],
+   "trims": [
+    "ME5 1012",
+    "ME5 1012 Pro",
+    "Jingdong special edition (limited, JD.com)"
+   ],
+   "engines": [
+    {
+     "fuel": "range extender",
+     "cc": null,
+     "name": "EREV (iMES Smart Range Extender System): 1.5 L petrol I4 generator 72 kW (98 hp) + rear permanent magnet synchronous reluctance motor 150 kW (204 PS); 30.6 kWh Li-ion, 155 km electric, 1012 km total; 150 kW is motor output (text: combined power)",
+     "ps": 204,
+     "kw": 150,
+     "gearbox": "Automatic",
+     "drive": "RWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Enovate_ME5",
+    "https://en.wikipedia.org/wiki/Enovate_(marque)",
+    "https://zh.wikipedia.org/wiki/天际汽车"
+   ],
+   "notes": "Fuel: the lead and infobox call the ME5 a plug-in hybrid (PHEV), but the Overview describes a petrol range extender (iMES Smart Range Extender System, 1.5 L engine 72 kW) and the infobox layout is front-engine + rear-motor RWD, so fuel is range extender. Power: 150 kW (204 PS) motor; the Overview calls 150 kW the combined engine power. Doubt: the Specifications paragraph says the entry level version is powered only by the 150 kW motor with the 30.6 kWh battery and the top trim adds the range extender, which reads like a pure EV entry version; but the Sales section names only the ME5 1012 and 1012 Pro (both 1012 km with the extender), so no separate EV row was written. Gearbox 'Automatic' and RWD from the infobox (single values). Market CN: built in Changsha, prices in yuan, no other market named (China-only). Engine code and cc not stated. No Chinese name in en or zh (zh 天际汽车 is a company page and does not name the ME5), so native_name null.",
+   "miit_names": []
+  },
+  {
+   "brand": "Enovate",
+   "model": "ME7",
+   "native_name": null,
+   "generation": "first generation (2019)",
+   "years": "Concept January 2019 (ChinaEV100 Forum), production model unveiled at the 2019 Shanghai Auto Show, presale May 2019, market launch September 2020; production 2019–2024 (Shaoxing)",
+   "facelifts": [],
+   "bodies": [
+    "5-door SUV"
+   ],
+   "trims": [
+    "Standard Range",
+    "Long Range"
+   ],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV Standard Range: Bosch permanent magnet synchronous motor 170 kW, 330 Nm; 410 km NEDC; battery capacity not stated (Wanxiang); motor output",
+     "ps": 231,
+     "kw": 170,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV Long Range: Bosch permanent magnet synchronous motor 170 kW, 330 Nm; 530 km NEDC (text also 550 km); battery capacity not stated (Wanxiang, 511 kg, 160 Wh/kg); motor output",
+     "ps": 231,
+     "kw": 170,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Enovate_ME7",
+    "https://en.wikipedia.org/wiki/Enovate_(marque)",
+    "https://zh.wikipedia.org/wiki/天际汽车"
+   ],
+   "notes": "Power: text twice gives 170 kW for the permanent magnet synchronous motor (Bosch), ps = round(170*1.36) = 231; doubt: another paragraph (wattev2buy) says the drivetrain produces 215 hp (160 kW) and 330 Nm; 170 kW used, torque 330 Nm from that paragraph. The 170 kW is not tied to Standard or Long Range, it is given for the car in general, so both rows carry it. Range: infobox 530 km Long Range and 410 km Standard Range (NEDC); text says over 530 km and also 550 km for the long range, and a claimed maximum 700 km. Drive FWD: text says front-wheel-drive only, infobox front-motor FWD. Gearbox not stated. Battery capacity not stated. Market CN: launched on the Chinese market, prices in yuan, no other market named (Enovate (marque) says a Saudi Arabian factory was only planned). No Chinese name for the model in en or zh (zh 天际汽车 writes 'Enovate ME7' in Latin), so native_name null.",
+   "miit_names": []
+  },
+  {
+   "brand": "GAC Trumpchi",
+   "model": "Emkoo",
+   "native_name": "影酷",
+   "generation": "first generation (2022)",
+   "years": "Vision Emkoo concept November 2021 (Auto Guangzhou); production model debuted April 2022, on sale in China August 2022; production 2022–2025 (China), 2022–present (export)",
+   "facelifts": [],
+   "bodies": [
+    "5-door crossover SUV"
+   ],
+   "trims": [
+    "Premium (Malaysia)",
+    "Premium Pro (Malaysia)",
+    "GE (Mexico)",
+    "GL (Mexico)",
+    "HEV (Mexico)",
+    "Executive (South Africa)",
+    "Executive Plus (South Africa)"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.5 L 4A15J2 turbo I4, 130 kW at 5500 rpm, 270 Nm; engine output",
+     "ps": 177,
+     "kw": 130,
+     "gearbox": "7-speed DCT",
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "2.0 L 4B20J1 turbo I4, 185 kW at 5250 rpm, 400 Nm; engine output",
+     "ps": 252,
+     "kw": 185,
+     "gearbox": "8-speed automatic",
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "hybrid",
+     "cc": null,
+     "name": "Hybrid G-MC 2.0 (GAC and Toyota): 2.0 L 4B20L1 I4 + 1 PMSM motor, parallel; 2.076 kWh Li-ion; 175 kW is combined system output",
+     "ps": 238,
+     "kw": 175,
+     "gearbox": "2-speed DHT",
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "Brunei (from 6 February 2026, sole variant): 1.5 L turbo I4; 130 kW from the specs table; engine output",
+     "ps": 177,
+     "kw": 130,
+     "gearbox": "7-speed DCT",
+     "drive": null,
+     "market": "BN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "Malaysia (Premium, Premium Pro; assembled by Tan Chong in Kuala Lumpur, launched 3 October 2025): 1.5 L turbo I4; 130 kW from the specs table; engine output",
+     "ps": 177,
+     "kw": 130,
+     "gearbox": "7-speed DCT",
+     "drive": null,
+     "market": "MY"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "Mexico (GE, GL; launched 21 January 2025): 1.5 L turbo I4; 130 kW from the specs table; engine output",
+     "ps": 177,
+     "kw": 130,
+     "gearbox": "7-speed DCT",
+     "drive": null,
+     "market": "MX"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "South Africa (Executive, Executive Plus; launched 28 August 2024): 1.5 L turbo I4; 130 kW from the specs table; engine output",
+     "ps": 177,
+     "kw": 130,
+     "gearbox": "7-speed DCT",
+     "drive": null,
+     "market": "ZA"
+    },
+    {
+     "fuel": "hybrid",
+     "cc": null,
+     "name": "Mexico (HEV): 2.0 L hybrid; 175 kW combined system output from the specs table",
+     "ps": 238,
+     "kw": 175,
+     "gearbox": "2-speed DHT",
+     "drive": null,
+     "market": "MX"
+    },
+    {
+     "fuel": "hybrid",
+     "cc": null,
+     "name": "Philippines (sole variant, sales from 22 August 2024): 2.0 L hybrid; 175 kW combined system output from the specs table",
+     "ps": 238,
+     "kw": 175,
+     "gearbox": "2-speed DHT",
+     "drive": null,
+     "market": "PH"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/GAC_Emkoo",
+    "https://zh.wikipedia.org/wiki/传祺"
+   ],
+   "notes": "en 'Trumpchi Emkoo' redirects to GAC Emkoo. Sold as Trumpchi Emkoo in China and GAC Emkoo abroad; aka GAC GS4 (Brazil) and Itala 56 (Italy), no engine data for those. Chinese name 影酷 (literally Shadow Cool) from the en lead (lang-zh) and the zh 传祺 model list; no zh article. CN rows: the powertrain text and specs table are not split by market; the Trumpchi Emkoo is the China car and the 2.0 turbo is not named for any export market, so the three powertrains are marked CN (same approach as the GS8 row in G11). Gearbox per engine from the text and the table (1.5T 7-speed DCT, 2.0T 8-speed automatic, hybrid 2-speed DHT). Export rows: the market sections name only the engine size; power and gearbox come from the specs table, where exactly one row matches (one 1.5 Turbo row, one 2.0 Hybrid row). ps = round(kW*1.36): 177, 252, 238. Hybrid: infobox engine 4B20L1, motor 1x PMSM, battery 2.076 kWh, parallel drivetrain; text says combined 175 kW; fuel hybrid (not plug-in). Drive not stated (infobox layout empty). cc not stated. Successor in China: Trumpchi GS4 Max (2024).",
+   "miit_names": [
+    "影酷"
+   ]
+  },
+  {
+   "brand": "GAC Trumpchi",
+   "model": "GS4",
+   "native_name": null,
+   "generation": "Fourth generation (GS4 Max) (2024)",
+   "years": "Announced March 2024; production 2024–present",
+   "facelifts": [],
+   "bodies": [
+    "5-door SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.5 L 4A15J2 turbo I4, 130 kW at 5500 rpm, 270 Nm; engine output",
+     "ps": 177,
+     "kw": 130,
+     "gearbox": "7-speed DCT",
+     "drive": null,
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Trumpchi_GS4"
+   ],
+   "notes": "Marketed as GS4 Max, a redesigned variant of the Trumpchi Emkoo on GMPA; aka GAC GS4 Max (no export market or engine data named for it). Power 130 kW (ps = round(130*1.36) = 177), 270 Nm, 7-speed DCT from the text and the specs table (cites the gacmotor.com Chinese config table); 6.8 L/100 km WLTC. Market CN: Trumpchi announcement and Chinese official config table; it replaced the second generation GS4 and GS4 Plus in China. Doubt: the lead calls the GS4 Max 'the third generation' while the section heading and infobox (Trumpchi GS4 IV) call it the fourth. Drive not stated for this generation (only the model-level infobox says front-engine FWD for the whole nameplate). cc not stated. No zh article (zh 传祺 lists only 'GS4'), so native_name null.",
+   "miit_names": []
+  },
+  {
+   "brand": "GAC Trumpchi",
+   "model": "GS4",
+   "native_name": null,
+   "generation": "Third generation (GS4 Plus) (2021)",
+   "years": "Launched at the 2021 Shanghai Auto Show for the 2021 model year; production 2021–2025",
+   "facelifts": [],
+   "bodies": [
+    "5-door SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "2.0 L 4B20J1 turbo I4, 185 kW at 5250 rpm, 390 Nm; engine output",
+     "ps": 252,
+     "kw": 185,
+     "gearbox": "6-speed Aisin automatic",
+     "drive": null,
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Trumpchi_GS4",
+    "https://en.wikipedia.org/wiki/Trumpchi_GS5"
+   ],
+   "notes": "The GS4 Plus is a facelift of the second generation Trumpchi GS5 (redesigned front and rear, interior of the GS5 II); en 'Trumpchi GS4 Plus' redirects to the GS5 article, which points back to the GS4 article for details. Power 185 kW (ps = round(185*1.36) = 252), 390 Nm, 6-speed automatic (Aisin in the infobox) from the text and the specs table (cites the gacmotor.com Chinese config table). Market CN: launched at the Shanghai Auto Show, Chinese config table; the GS5 II export versions (GAC GS5, Dodge Journey in Mexico) are not called GS4 Plus. Doubt: the lead says the GS4 Max of 2024 is the third generation, the section heading calls the GS4 Plus the third. Drive not stated for this generation (only the model-level infobox says front-engine FWD for the whole nameplate). cc not stated. No zh article, native_name null.",
+   "miit_names": []
+  },
+  {
+   "brand": "M-Hero",
+   "model": "917",
+   "native_name": "猛士917",
+   "generation": "first generation (2023)",
+   "years": "M-Terrain concept August 2022; production version unveiled January 2023, production from 5 April 2023, launched for the Chinese market 25 August 2023 (zh: at the Chengdu Auto Show); 2023–present",
+   "facelifts": [],
+   "bodies": [
+    "5-door SUV"
+   ],
+   "trims": [
+    "EV",
+    "EREV"
+   ],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "EV: four permanent magnet motors, 197 kW each (one per wheel), 797 kW total system output (infobox 800 kW); 142.7 kWh CATL Li-ion, 505 km",
+     "ps": 1084,
+     "kw": 797,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "range extender",
+     "cc": null,
+     "name": "EREV: 1.5 L DFMC15TP1 turbo I4 petrol generator 145 kW + three motors (one front, two rear), 600 kW combined system output; 66 kWh, 200 km electric",
+     "ps": 816,
+     "kw": 600,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/M-Hero_917",
+    "https://zh.wikipedia.org/wiki/猛士917",
+    "https://en.wikipedia.org/wiki/M-Hero",
+    "https://zh.wikipedia.org/wiki/东风猛士"
+   ],
+   "notes": "Chinese name 猛士917 from the en lead and the zh article. Power: EV text 4 x 197 kW = 797 kW (ps = round(797*1.36) = 1084), infobox motor 800 kW; EREV 600 kW combined (ps 816), generator 145 kW. Drive AWD: infobox layouts are dual-motor four-wheel-drive (EV), front-motor four-wheel-drive (EREV) and quad-motor individual wheel drive, text says four motors on the EV and three on the EREV; doubt on the EV motor count (infobox dual-motor vs text four). Battery supplier CATL from the zh infobox (not tied to a version). Gearbox and cc not stated. Market CN: launched for the Chinese market; export name MHERO 1 (aka, shown at Auto Zürich 2024 and 2025 in photo captions) has no engine data. A long-wheelbase 917L is listed as 'to commence' in the M-Hero article, no data.",
+   "miit_names": [
+    "猛士917"
+   ]
+  },
+  {
+   "brand": "M-Hero",
+   "model": "M817",
+   "native_name": "猛士M817",
+   "generation": "first generation (2025)",
+   "years": "Previewed at the 2025 Shanghai Auto Show; production version unveiled at Auto Shenzhen 31 May 2025, pre-sales from 18 July 2025; production 2025–present",
+   "facelifts": [
+    "2026 update (announced May 2026, deliveries July 2026: three more trim levels, new colours and wheels, new 2.0 L engine option, more powerful motors, larger battery)"
+   ],
+   "bodies": [
+    "5-door SUV"
+   ],
+   "trims": [
+    "Max+",
+    "Ultra (2026)",
+    "Ultimate (from 17 November 2026)"
+   ],
+   "engines": [
+    {
+     "fuel": "range extender",
+     "cc": null,
+     "name": "2025–26: 1.5 L DFMC15TE6 turbo I4 (184 hp net, 290 Nm) + front motor 268 hp / 350 Nm + rear motor 275 hp / 410 Nm; 31.7 kWh LFP CATL; 110 km WLTP / 140 km CLTC; 677 hp is system output",
+     "ps": 677,
+     "kw": null,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": null,
+     "name": "2025 Max+ (from September 2025): 1.5 L DFMC15TE6 turbo I4 (184 hp net) + front 268 hp + rear 275 hp motors; 50.4 kWh Freevoy LFP CATL; 170 km WLTP / 215 km CLTC, 1365 km total; 677 hp is system output",
+     "ps": 677,
+     "kw": null,
+     "gearbox": "2-speed DHT",
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": null,
+     "name": "2026: 2.0 L DFMB20TE1 turbo I4 (214 hp net, 365 Nm) + front 268 hp + rear 313 hp motors; 51.9 kWh LFP CATL; 170 km WLTP / 215 km CLTC, 1365 km CLTC combined; 802 hp, 1175 Nm is system output",
+     "ps": 802,
+     "kw": null,
+     "gearbox": "2-speed DHT",
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": null,
+     "name": "2026 Ultra: 2.0 L DFMB20TE1 turbo I4 (214 hp net) + front 322 hp + rear 416 hp motors; 62.5 kWh NMC CATL, 800 V; 207 km WLTP / 301 km CLTC, 1450 km CLTC combined; 959 hp, 1241 Nm is system output",
+     "ps": 959,
+     "kw": null,
+     "gearbox": "2-speed DHT",
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": null,
+     "name": "2027 Ultimate: 2.0 L DFMB20TE3 turbo I4 (255 hp at 5000 rpm, 415 Nm) + front 322 hp + rear 416 hp motors; 62.5 kWh NMC CATL; 146 km WLTP / 220 km CLTC; 1014 hp, 1291 Nm is system output",
+     "ps": 1014,
+     "kw": null,
+     "gearbox": "2-speed DHT",
+     "drive": "AWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/M-Hero_M817",
+    "https://en.wikipedia.org/wiki/M-Hero"
+   ],
+   "notes": "Chinese name 猛士M817 from the en lead; no zh article. Rows follow the specifications table (rowspans resolved). Power only in hp, so the hp figure is in ps and kw is null. Fuel doubt: the lead and infobox call it a series-parallel plug-in hybrid, but the Powertrain text says that at launch it was confirmed to be an EREV and that a plug-in hybrid first became available with the Max+ (50.4 kWh) in September 2025, so the 31.7 kWh launch row is marked range extender and the others plug-in hybrid. Gearbox: the infobox gives one transmission, 2-speed DHT, not tied to a version; put on all rows (doubtful for the EREV row). Drive AWD: text says electric motors on both axles give all-wheel drive; infobox front-engine dual-motor AWD. Doubt: text says power ranges between 677 and 912 hp, 912 hp is not in the table. Market CN: launched at Auto Shenzhen, sales figures China only; export name MHERO 2 (aka) has no engine data. Related: Nissan Terrano (2027). cc not stated. 25.12: EREV gearbox left empty (infobox DHT is for the PHEV versions).",
+   "miit_names": [
+    "猛士M817"
+   ]
+  },
+  {
+   "brand": "M-Hero",
+   "model": "X700",
+   "native_name": "猛士X700",
+   "generation": "first generation (2026)",
+   "years": "On sale from 25 October 2026; production 2026–present (Xiangyang)",
+   "facelifts": [],
+   "bodies": [
+    "5-door SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "range extender",
+     "cc": null,
+     "name": "EREV: 1.5 L DMFC15TPE turbo I4 generator (121 hp net, 127 hp gross, 200 Nm) + rear PMSM 288 hp / 380 Nm; 51.46 kWh LFP CATL, 400 V; 244 km WLTP / 325 km CLTC; 288 hp is motor and system output",
+     "ps": 288,
+     "kw": null,
+     "gearbox": "Single-speed gear reduction",
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": null,
+     "name": "PHEV: 1.5 L DMFC15TE3 turbo I4 (148 hp net, 154 hp gross, 220 Nm) + front PMSM DY42TZ225190 190 kW (255 hp) + rear PMSM TZ225XYH11 215 kW (288 hp); 51.46 kWh LFP CATL, 400 V; 215–228 km WLTP / 285 km CLTC; 694 hp, 940 Nm is system output",
+     "ps": 694,
+     "kw": null,
+     "gearbox": "1-speed DHT",
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": null,
+     "name": "PHEV: 1.5 L DMFC15TE3 turbo I4 + front 190 kW + rear 215 kW PMSM; 68.1 kWh LFP CATL, 800 V; 285 km WLTP / 360 km CLTC; 694 hp, 940 Nm is system output",
+     "ps": 694,
+     "kw": null,
+     "gearbox": "1-speed DHT",
+     "drive": "AWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/M-Hero_X700",
+    "https://en.wikipedia.org/wiki/M-Hero"
+   ],
+   "notes": "Chinese name 猛士X700 from the en lead; no zh article. Developed with Huawei Qiankun, first M-Hero on a unibody (Tianyuan Architecture). System power only in hp (694 hp PHEV, 288 hp EREV), so the hp figure is in ps and kw is null; the infobox kW figures are motor outputs (front 190 kW, rear 215 kW), not a system total. Drive and gearbox per version from the infobox and the text (EREV rear-wheel drive only with single-speed gear reduction; PHEV dual-motor AWD with 1-speed series-parallel DHT). Doubts: engine codes written DMFC15TPE / DMFC15TE3 in the infobox and text but DFMC15TPE / DFMC15TE3 in the table; the infobox ties 51.46 kWh to the EREV and 68.1 kWh to the PHEV, but the text and table give 51.46 kWh to both and 68.1 kWh as a PHEV upgrade (text and table used); PHEV 51.46 kWh WLTP range 215–228 km in the table vs 215–288 km in the text. Market CN: built in Xiangyang, no market other than the domestic launch named (China-only). cc not stated.",
+   "miit_names": [
+    "猛士X700"
    ]
   }
  ]
