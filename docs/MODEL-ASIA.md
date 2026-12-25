@@ -424,6 +424,8 @@
 
 ## 8. Журнал
 
+- 2026-12-25 — Китай: 21 таблица GAC Trumpchi прошлых лет (Emkoo, GS3, GS4 Plus, GS4 Max, Empow, GS8, ES9, M6, M8, E8, E9, S7, S9; `asia-china` `2192f93b`) и Enovate, M-Hero (`vin-asia-full` `81fc554c`), в кэше 743 таблицы; топ-30 без изменений 47 / 23 / 28 %; 8 поколений без строки — в сбор из Википедии (Claude).
+
 - 2026-12-25 — Китай: из Википедии Aeolus AX7 второго поколения, EX1 (по статье Renault Kwid, раздел City K-ZE), Yixuan GS, Yixuan Max, BAW Ruisheng M8 и Wangpai M7 (статьи не привязывают версии к Китаю — рынок global), Ford Territory CX743 (28 моторов, CN у 9; газовые версии не берём); справочник — 514 поколений (Claude).
 
 - 2026-12-25 — Китай: Dongfeng Aeolus 2014–2018 (A30, A60, AX3, AX4, AX5, AX7, L60, S30, E70) и Dongfeng A9 из web.archive.org (`asia-china` `b5bb55de`), в кэше 716 таблиц; 8 поколений без строки — в сбор из Википедии (Claude).
