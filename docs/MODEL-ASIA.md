@@ -424,6 +424,8 @@
 
 ## 8. Журнал
 
+- 2026-12-25 — Китай: 9 старых поколений Changan из Википедии — Oshan Changxing (A600), X70A, Alsvin V5, BenBen II, CX70, Eado DT и Alsvin V7, Honor S, Linmax (27 моторов, CN у 26); китайские названия, которые есть только в заголовках ссылок, не взяты; справочник — 576 поколений (Claude).
+
 - 2026-12-25 — Китай: 33 таблицы Kia 2014–2019 из копий dyk.com.cn (`vin-asia-full` `7a2e953f`), в кэше 844 таблицы (Kia — 34); топ-30 без изменений 50 / 25 / 30 %; ещё 12 поколений Kia без строки (Forte YD, K4, K5 TF, KX3, KX7, Pegas, Rio JB, Soul AM, Sportage KM, SL, QL, NP) — в сбор из Википедии вместе с 15 поколениями прошлой волны (Claude).
 
 - 2026-12-25 — Китай: Changan CX70, BenBen, Eado DT, Linmax, V5, V7, Honor S, Oushang, X70A и Wey Mocha, Lanshan (`asia-china` `d22ab40d`), Kia Forte, Furuidi, K2 (копии dyk.com.cn, `vin-asia-full` `16370584`), в кэше 819 таблиц; топ-30 50 / 25 / 30 %. **Точка продолжения:** 15 поколений без строки справочника — Changan Oshan Changxing и X70A, Changan Alsvin V5, BenBen, CX70, Eado DT (две строки), Honor S, Linmax, Kia Forte TD и Furuidi, Kia Rio FB/UC и QB (Китай / Россия), Wey Lanshan и Mocha — собрать из Википедии тем же порядком (помощник, файл cn-wiki-G33.json), затем `build-cn-catalog.py`, `cn-status.py` (Claude).
