@@ -401,6 +401,8 @@
 
 ## 8. Журнал
 
+- 2026-12-25 — Китай: 9 таблиц Borgward и Geometry (`asia-china` `c7b9d435`) в кэше (613 таблиц); 18 поколений без строки справочника (Borgward, Geometry и таблицы FAW-VW / GAC Toyota 7.79: Corolla E210, Highlander XU70, bZ, Arteon = CC, Bora, Golf 8, T-Roc, Talagon, Tavendor, ID. Aura) — в сбор из Википедии; у Baojun E6 и Skyworth S710 статей нет (Claude).
+
 - 2026-12-25 — Китай: 6 поколений IM Motors из Википедии (39 моторов, CN у 31; экспорт MG IM5 = L6, MG IM6 = LS6 — со своим рынком, без мощностей); справочник — 412 поколений (Claude).
 
 - 2026-12-25 — Китай: 28 поколений из Википедии — китайские Hyundai и Chevrolet (Sonata DN8, Santa Fe, Equinox, Tracker, Monza…), Beijing (BJ40, BJ60, U5, X7, Xingtan 5X), Voyah (137 моторов, CN у 59; у Equinox 3, Trailblazer, Trax U200, Accent HC, Santa Fe TM и MX5, Sonata DN8 статьи не называют моторы Китая). **Мягкие гибриды в справочнике Китая — одним правилом:** пакеты Википедии писали их то «hybrid», то «gasoline»; теперь у 48 версий (48 В, MHEV, eAssist) «Электрификация» — MHEV, топливо — бензин или дизель, как на порталах (§5 мозга), сверка с таблицей — как у ДВС; раньше 32 такие версии стояли как полный гибрид HEV, 16 — без пометки. Справочник — 406 поколений, 1 869 версий; топ-30 с 2015: 44 / 21 / 25 % (Claude).
