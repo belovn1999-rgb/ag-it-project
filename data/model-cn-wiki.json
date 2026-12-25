@@ -1,5 +1,5 @@
 {
- "source": "Wikipedia (en, zh), collected 2026-12-08 (MediaWiki API; index.php?action=raw where rate-limited); 2026-12-24: 46 generations of Haval, Geely, LEVC, Baojun, Huajing, Wuling, Lynk & Co added (models of the manufacturer tables from VIN Check without a catalog row); 2026-12-24: 33 generations of BYD, Changan, Xpeng added (same reason); 2026-12-24: 17 generations of Aito, Arcfox, Fang Cheng Bao added (same reason); Aiways U5, U6 (24.12); 2026-12-25: 23 generations of Cadillac, Ora, Tank, Wey (same reason); 2026-12-25: 41 generations of Ford, Lincoln, Avatr, Deepal, Skyworth, GAC Trumpchi (same reason); 2026-12-25: 27 China-market generations of Chevrolet, Honda, Hyundai (same reason); 2026-12-25: 49 generations of GAC Aion, Hyptec, Luxeed, Maextro, SAIC, Stelato, BMW, Exeed, SWM, Volvo (same reason); 2026-12-25: 28 generations of China-market Hyundai, Chevrolet, Beijing, Voyah (same reason); 2026-12-25: 6 generations of IM Motors (same reason); 2026-12-25: 18 generations of Borgward, Geometry, China-market Toyota and Volkswagen (same reason); 2026-12-25: 15 generations of Changan Nevo and Lumin, Xpeng P7+, Zotye (same reason); 2026-12-25: Lotus Eletre and Emeya (same reason); 2026-12-25: 5 Denza generations (same reason); 2026-12-25: Cadillac ATS, Volvo EX90, Volvo XC60 first generation (same reason)",
+ "source": "Wikipedia (en, zh), collected 2026-12-08 (MediaWiki API; index.php?action=raw where rate-limited); 2026-12-24: 46 generations of Haval, Geely, LEVC, Baojun, Huajing, Wuling, Lynk & Co added (models of the manufacturer tables from VIN Check without a catalog row); 2026-12-24: 33 generations of BYD, Changan, Xpeng added (same reason); 2026-12-24: 17 generations of Aito, Arcfox, Fang Cheng Bao added (same reason); Aiways U5, U6 (24.12); 2026-12-25: 23 generations of Cadillac, Ora, Tank, Wey (same reason); 2026-12-25: 41 generations of Ford, Lincoln, Avatr, Deepal, Skyworth, GAC Trumpchi (same reason); 2026-12-25: 27 China-market generations of Chevrolet, Honda, Hyundai (same reason); 2026-12-25: 49 generations of GAC Aion, Hyptec, Luxeed, Maextro, SAIC, Stelato, BMW, Exeed, SWM, Volvo (same reason); 2026-12-25: 28 generations of China-market Hyundai, Chevrolet, Beijing, Voyah (same reason); 2026-12-25: 6 generations of IM Motors (same reason); 2026-12-25: 18 generations of Borgward, Geometry, China-market Toyota and Volkswagen (same reason); 2026-12-25: 15 generations of Changan Nevo and Lumin, Xpeng P7+, Zotye (same reason); 2026-12-25: Lotus Eletre and Emeya (same reason); 2026-12-25: 5 Denza generations (same reason); 2026-12-25: Cadillac ATS, Volvo EX90, Volvo XC60 first generation (same reason); 2026-12-25: Cadillac CT6 I, Geely Emgrand SS11, Galaxy L7, Li L8 II, Lincoln Nautilus U540 (same reason)",
  "rows": [
   {
    "brand": "BYD",
@@ -29451,6 +29451,348 @@
    "miit_names": [
     "沃尔沃XC60",
     "富豪XC60"
+   ]
+  },
+  {
+   "brand": "Cadillac",
+   "model": "CT6",
+   "native_name": "凯迪拉克CT6",
+   "generation": "First generation (2016)",
+   "years": "January 2016–May 2023 (model years 2016–2020 North America, 2016–2023 China); US production ended February 2020, continued in China by SAIC-GM",
+   "facelifts": [
+    "2019 model year (styling refresh, most visible changes to front and rear lamps; length 204.1 in to 205.8 in)"
+   ],
+   "bodies": [
+    "4-door sedan"
+   ],
+   "trims": [
+    "standard (renamed Luxury for 2019)",
+    "Luxury",
+    "Premium Luxury",
+    "Platinum",
+    "Sport (2019-)",
+    "CT6-V (2019-2020)",
+    "CT6 PHEV (2017-2018 model years)"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "2.0T: 2.0 L LTG turbo I4 (LSY from 2019), 198 kW / 265 hp, 400 Nm (295 lb-ft), 2016-2023; China version is this engine with RWD; engine output",
+     "ps": 269,
+     "kw": 198,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": null,
+     "name": "CT6 PHEV (badge 2.0E): 2.0 L turbo direct-injection I4 (table: LTG; infobox: LNF) 266 hp (zh: 198 kW / 270 PS) + two permanent magnet motors 100 hp each (zh: 75 kW each), GM Voltec, 18.4 kWh liquid-cooled lithium-ion; system output 250 kW / 432 lb-ft (586 Nm); 2017-2018 model years; EPA electric range 31 mi",
+     "ps": 340,
+     "kw": 250,
+     "gearbox": "electronic CVT (dual electric motor)",
+     "drive": null,
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "3.6: 3.6 L LGX V6, naturally aspirated, 250 kW / 335 hp, 385 Nm (284 lb-ft), 2016-2020; engine output",
+     "ps": 340,
+     "kw": 250,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "3.0T / 3.0TT: 3.0 L LGW twin-turbo V6, cylinder deactivation, 301 kW / 404 hp at 5700 rpm, 542 Nm (400 lb-ft) at 2500 rpm, 2016-2020; engine output",
+     "ps": 409,
+     "kw": 301,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "4.2TT / 800T (Platinum): 4.2 L LTA Blackwing twin-turbo hot-vee V8, 373 kW / 500 hp, 750 Nm (553 lb-ft in table; text 574 lb-ft, zh text 778 Nm), 2019-2020; engine output",
+     "ps": 507,
+     "kw": 373,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "CT6-V: 4.2 L LTA Blackwing twin-turbo hot-vee V8, 410 kW / 550 hp at 5700 rpm, 850 Nm (2019) / 868 Nm (640 lb-ft, 2020), 2019-2020; engine output",
+     "ps": 558,
+     "kw": 410,
+     "gearbox": "10-speed automatic",
+     "drive": "AWD (40:60 torque bias, rear steering, mechanical LSD)",
+     "market": "global"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cadillac_CT6",
+    "https://zh.wikipedia.org/wiki/凱迪拉克CT6"
+   ],
+   "notes": "Full-size luxury sedan, GM Omega platform (model code O1SL), built at Detroit/Hamtramck (US) and Jinqiao, Shanghai (SAIC-GM). Primary markets North America and China, also offered in Europe, South Korea, Japan and the Middle East. CN for the 2.0T because the article says 'the version sold in China has RWD with the four-cylinder turbo engine' (it was also sold in North America); CN for the PHEV because it debuted at Auto Shanghai 2015, final assembly by SAIC-GM in Jinqiao and was released in China in December 2016 (CNY 558,800 and 658,800); it was also sold in the US from March 2017 (model years 2017-2018). The V6 and V8 versions are not tied to China (the article implies China got only the four-cylinder), so global. kW from the zh powertrain table (en gives hp only); ps = round(kW*1.36). Drive: article states four-cylinder models RWD, six- and eight-cylinder models AWD; PHEV drive left null (it is a four-cylinder, but the article does not say the PHEV drive explicitly). Gearbox: infobox lists 8-speed 8L45, 8-speed 8L90, 10-speed 10L90 automatics and electronic CVT (PHEV) without tying them to engines, so null except the PHEV (eCVT) and CT6-V (10-speed, stated in CT6-V section). cc not stated anywhere (only 2.0 / 3.0 / 3.6 / 4.2 L), so null. Doubts: PHEV engine code LTG (table and text) vs LNF (infobox); PHEV engine output 266 hp (en) vs 270 PS (zh); 3.0TT 404 hp in en and zh table but zh text says 410 hp; 4.2TT Platinum torque 553 lb-ft (table) vs 574 lb-ft (text) vs 778 Nm (zh text); CT6-V 2019 850 Nm vs 2020 868 Nm. China trim names (28T etc.) are not in either article. Second generation (2023, China only) is a separate generation, not in this row. native_name: zh infobox 凯迪拉克CT6 (page title 凱迪拉克CT6).",
+   "miit_names": [
+    "凯迪拉克CT6"
+   ]
+  },
+  {
+   "brand": "Geely",
+   "model": "Emgrand",
+   "native_name": "吉利帝豪",
+   "generation": "Fourth generation (SS11; 2021)",
+   "years": "August 2021–present (China launch; news surfaced May 2021); Proton S70 Malaysia 2023–present",
+   "facelifts": [
+    "2025 model year (unveiled in Egypt 15 January 2025, built at the Bavarian company's plant in 6th of October City)"
+   ],
+   "bodies": [
+    "4-door sedan"
+   ],
+   "trims": [
+    "Executive (Proton S70, Malaysia)",
+    "Premium (Proton S70, Malaysia)",
+    "Flagship (Proton S70, Malaysia)",
+    "Flagship X (Proton S70, Malaysia)",
+    "S70 Lite (Proton S70, Malaysia, 2026-)",
+    "S70 Prime (Proton S70, Malaysia, 2026-)"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.5 L JLC-4G15B I4, naturally aspirated, 114 hp (China, 2021-2022); engine output",
+     "ps": 114,
+     "kw": null,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.5 L BHE15-AFD GDI I4, naturally aspirated (Volvo Engine Architecture), 120 to 124 hp, single value not given (China, 2023-2025); engine output",
+     "ps": null,
+     "kw": null,
+     "gearbox": "5-speed manual or CVT (infobox: 8-speed CVT)",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.5 L BHE15-CFN I4, naturally aspirated, slightly detuned, 115 to 118 hp, single value not given (China, 2026-); engine output",
+     "ps": null,
+     "kw": null,
+     "gearbox": "5-speed manual or CVT (infobox: 8-speed CVT)",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.5 L BHE15-EFZ GDI I4 turbo (China, 2026-); output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "7-speed dual-clutch",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1500,
+     "name": "2025 facelift: 1.5 L (stated as 1,500cc) four-cylinder, naturally aspirated, 122 hp, 180 Nm, average 5.8 L/100 km; engine code not stated; engine output",
+     "ps": 122,
+     "kw": null,
+     "gearbox": "6-speed automatic (Zhejiang Xuanfu)",
+     "drive": "FWD",
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1477,
+     "name": "Proton S70: 1.5 L JLH-3G15T PFI I3 turbo, 110 kW (150 PS) at 5500 rpm (2023-2025; Malaysia only, not offered in Emgrand models in China); engine output",
+     "ps": 150,
+     "kw": 110,
+     "gearbox": "7-speed wet dual-clutch",
+     "drive": "FWD",
+     "market": "MY"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1499,
+     "name": "Proton S70 MC1: 1.5 L BHE15-EFZ (S70 article: BHE15TD i-GT) GDI I4 turbo, 133 kW (181 PS) at 5500 rpm, 290 Nm (Malaysia, 2025/2026-); engine output",
+     "ps": 181,
+     "kw": 133,
+     "gearbox": "7-speed wet dual-clutch",
+     "drive": "FWD",
+     "market": "MY"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": 1499,
+     "name": "Proton S70 Lite / Prime: 1.5 L naturally aspirated I4 (Emgrand article: BHE15-AFD GDI; Proton S70 article: BHE15-CFN DOHC i-GT), 87 kW (stated 120 PS) at 6100 rpm, 150 Nm (Malaysia, 2025/2026-); engine output",
+     "ps": 118,
+     "kw": 87,
+     "gearbox": "8-speed CVT (Proton S70 article); Emgrand infobox lists XuanFu 6AT18 6-speed automatic for Malaysia 2025-present",
+     "drive": "FWD",
+     "market": "MY"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Geely_Emgrand",
+    "https://en.wikipedia.org/wiki/Proton_S70",
+    "https://zh.wikipedia.org/wiki/帝豪"
+   ],
+   "notes": "Compact (C-segment per model infobox; text calls it B-segment) sedan on Geely BMA platform, built in Huzhou (China), Proton City (Malaysia, as Proton S70) and 6th of October City (Egypt); aka BelGee S50 (Belarus). zh has no article on this generation: 帝豪 (brand article) only lists 第4代帝豪 and 第4代帝豪醇电混动 as models on sale. CN where the en article says 'China'. Drive FWD from the model infobox layout (Front-engine, front-wheel-drive; the only layout given) and the Proton S70 infobox. Power: 4G15B 114 hp and the 2025 facelift 122 hp given in hp only, so ps = hp and kw null; BHE15-AFD and BHE15-CFN given only as ranges (120 to 124 hp, 115 to 118 hp), ps null. Gearbox: text says the AFD and CFN 'are mated to either a five-speed manual or a CVT'; 4G15B gearbox not stated (infobox China list: 5-speed manual, 8-speed CVT, 7-speed DCT 2026-, 3-speed DHT methanol hybrid), so null. Methanol hybrid (1.8 L JLC-4M18H methanol/electric, 97 kW / 132 hp, 3-speed DHT, 2022-, taxi fleets in Guiyang) left out as an alternative-fuel version (like LPG/CNG). 2025 facelift row: the paragraph does not name a market; it is followed by the Egypt launch and the 6-speed Xuanfu automatic is listed in the infobox for Malaysia, so market global, not CN. Malaysian rows (Proton S70) take power, cc and gearbox from the Proton S70 article table, matched by engine code; ps = round(kW*1.36), so the NA engine shows 118 although the article states 120 PS. Doubts: Malaysian NA engine code AFD (Emgrand infobox) vs CFN (Proton S70 article) and its gearbox 6-speed automatic (Emgrand infobox) vs 8-speed CVT (Proton S70 article); MC1 date 2025 (Emgrand infobox) vs 12 February 2026 (Proton S70 article); Proton trims are badge-engineered S70, not Geely Emgrand trims. China trim names not stated. A fifth generation (SS21; 2025) is in the same article as a separate generation. cc for China engines not stated (only 1.5 L).",
+   "miit_names": [
+    "吉利帝豪"
+   ]
+  },
+  {
+   "brand": "Geely",
+   "model": "Galaxy L7",
+   "native_name": "吉利银河L7",
+   "generation": "first generation (2023)",
+   "years": "April 2023–2026 (replaced by Galaxy M7)",
+   "facelifts": [
+    "2025 model year update (article does not call it a facelift: EM-i powertrain becomes standard, 3DHT NordThor kept only for top configurations; infotainment upgraded to Flyme Auto from 2025)"
+   ],
+   "bodies": [
+    "5-door SUV (compact crossover)"
+   ],
+   "trims": [
+    "1.5T 115km Max (C-NCAP test vehicle name)"
+   ],
+   "engines": [
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1499,
+     "name": "NordThor Hybrid 8848 (3DHT / EM-P), single motor: 1.5 L BHE15-BFZ turbo I4 120 kW / 255 Nm + front PMSM motor 107 kW / 338 Nm; battery not tied to version (infobox lists 18.4, 18.7 and 29.8 kWh LFP); system output 390 hp",
+     "ps": 390,
+     "kw": null,
+     "gearbox": "3-speed DHT (NordThor 3DHT)",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1499,
+     "name": "NordThor Hybrid 8848 (3DHT / EM-P), dual motor: 1.5 L BHE15-BFZ turbo I4 120 kW + front PMSM 107 kW + second motor (output not stated); battery not tied to version; system output 660 hp, 0-100 km/h 6.9 s, top speed 200 km/h",
+     "ps": 660,
+     "kw": null,
+     "gearbox": "3-speed DHT (NordThor 3DHT)",
+     "drive": "AWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": 1499,
+     "name": "EM-i (standard from 2025 model year): 1.5 L BHE15-BFN I4 naturally aspirated 82 kW / 136 Nm + front PMSM motor 160 kW / 262 Nm; battery not tied to version; system output not stated, ps/kw are engine output",
+     "ps": 112,
+     "kw": 82,
+     "gearbox": "1-speed DHT (E-DHT)",
+     "drive": null,
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Geely_Galaxy_L7",
+    "https://zh.wikipedia.org/wiki/吉利银河"
+   ],
+   "notes": "Plug-in hybrid compact crossover SUV, codename FX12, CMA platform, built in Baoji, Shaanxi; first model of the Geely Galaxy series. China-only as far as the article goes (assembly China, sales table China only, no other market named), so all engines CN. zh has no own article: 吉利银河 brand page only lists 吉利银河L7 (2023-2026, compact SUV, PHEV, replaced by M7). Power: 3DHT system outputs given in hp only (390 and 660), so ps = hp and kw null; engine and motor kW from the en powertrain table; EM-i ps = round(82*1.36) engine output. cc 1,499 from the powertrain table. Drive: article states the FWD variant uses one motor and the four-wheel-drive variant adds a second motor; EM-i drive not stated (table lists only a front motor), so null. Doubts: 390 hp for the single-motor version is more than engine 120 kW plus motor 107 kW (227 kW, about 309 PS); 660 hp for the dual-motor version; which battery (18.4 / 18.7 / 29.8 kWh) goes with which version is not stated; thermal efficiency claim 44.26 percent. Trim names not listed apart from the C-NCAP test car.",
+   "miit_names": [
+    "吉利银河L7"
+   ]
+  },
+  {
+   "brand": "Li Auto",
+   "model": "L8",
+   "native_name": "理想L8",
+   "generation": "Second generation (2026)",
+   "years": "June 2026–present (unveiled 12 June 2026, launched in China 23 June 2026)",
+   "facelifts": [],
+   "bodies": [
+    "5-door crossover SUV (two-row, five-seat)"
+   ],
+   "trims": [
+    "Ultra",
+    "Livis"
+   ],
+   "engines": [
+    {
+     "fuel": "range extender",
+     "cc": null,
+     "name": "1.5 L L3E15CA turbo I4 petrol range extender + front induction motor + rear PMSM motor, 800 V, 72.7 kWh NMC 5C battery (Sunwoda), CLTC electric range 430 km (WLTC 343-353 km); system output 420 kW / 710 Nm; range extender engine output not stated",
+     "ps": 571,
+     "kw": 420,
+     "gearbox": null,
+     "drive": "AWD (dual-motor)",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Li_L8",
+    "https://zh.wikipedia.org/wiki/理想L8"
+   ],
+   "notes": "Wikipedia (en) does describe the second generation: section 'Second generation (2026)' of the Li L8 article. Mid-size luxury range-extender SUV built in Changzhou, Jiangsu; launched in China (no other market named for this generation), so CN. zh article 理想L8 covers only the first generation (three-row six-seat, Air / Pro / Max), nothing on the 2026 car. ps = round(420*1.36) system output. Gearbox not stated, so null. Ultra: dual-valve continuously variable damping, steer-by-wire, rear-wheel steering; Livis adds 800 V active suspension and electro-mechanical brake-by-wire and a second Mach M100 chip. Length 5135 mm, wheelbase 3045 mm, weight 2740-2805 kg. Doubt: none on numbers; cc not stated (1.5 L).",
+   "miit_names": [
+    "理想L8"
+   ]
+  },
+  {
+   "brand": "Lincoln",
+   "model": "Nautilus",
+   "native_name": "林肯航海家",
+   "generation": "First generation (U540; 2019)",
+   "years": "2018–2023 (model years 2019–2023); revealed November 2017 as midcycle revision of the second-generation MKX; China production by Changan Ford 2021–2023",
+   "facelifts": [
+    "2021 model year (new interior with 13.2-inch touchscreen and SYNC 4, minor front bumper changes)"
+   ],
+   "bodies": [
+    "5-door SUV (mid-size luxury crossover)"
+   ],
+   "trims": [
+    "Reserve (image caption)"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "2.0 L EcoBoost turbo I4, 245 hp, start-stop (standard engine); engine output",
+     "ps": 245,
+     "kw": null,
+     "gearbox": "8-speed 8F35 automatic",
+     "drive": null,
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "2.7 L EcoBoost V6, 335 hp, start-stop (optional, carried over from MKX); engine output",
+     "ps": 335,
+     "kw": null,
+     "gearbox": "8-speed 8F35 automatic",
+     "drive": null,
+     "market": "global"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lincoln_Nautilus",
+    "https://zh.wikipedia.org/wiki/林肯航海家",
+    "https://en.wikipedia.org/wiki/Lincoln_MKX"
+   ],
+   "notes": "Renamed second-generation MKX (U540, Ford CD4 platform) for the 2019 model year; built at Oakville Assembly (Canada) and, 2021-2023, by Changan Ford in Hangzhou, Zhejiang (China). Neither en nor zh ties any engine to China: both articles give only the 2.0 EcoBoost I4 (245 hp) and 2.7 EcoBoost V6 (335 hp) for all markets, so market global, no CN row. China sales column in the sales table (2018: 12,396; 2021: 27,918; 2023: 27,409). Power in hp only, so ps = hp, kw null. Gearbox: eight-speed automatic paired to both engines (8F35 per infobox). Drive: the model infobox lists front-wheel drive and all-wheel drive for the model (both generations) without tying them to engines, so null; image caption shows a 'Reserve AWD'. cc not stated. Lincoln MKX article (second generation U540; 2016) gives MKX-era engines (3.7 V6 303 hp, 2.7 EcoBoost V6 335 hp, 6-speed) and trims Premiere, Select, Reserve, Black Label, not repeated for Nautilus. native_name 林肯航海家 from zh article (en gives 航海家 for the second generation).",
+   "miit_names": [
+    "林肯航海家"
    ]
   }
  ]

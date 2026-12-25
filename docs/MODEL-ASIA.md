@@ -424,6 +424,8 @@
 
 ## 8. Журнал
 
+- 2026-12-25 — Китай: 20 таблиц geely.com с живых страниц (Xingyue L и L Plus, Preface, Boyue L 4, Emgrand 5, Binyue, Icon, Haoyue L, Radar RD6; `asia-china` `e3b1a5cb`), в кэше 617 таблиц; из Википедии — Cadillac CT6 I, Geely Emgrand SS11, Galaxy L7, Li L8 II, Lincoln Nautilus U540 (20 моторов, CN у 10; метанольный Emgrand не берём, как LPG и CNG); 7 новых поколений Geely и Radar — в сбор (Claude).
+
 - 2026-12-25 — Китай: Li Auto L8 2026, расход WLTC у GAC M8, чтение буклетов (`vin-asia-full` `d8b2c6b4`), в кэше 597 таблиц; топ-30 без изменений 46 / 22 / 27 %; 5 поколений без строки (Cadillac CT6 I, Geely Emgrand SS11, Galaxy L7, Li L8 II, Lincoln Nautilus U540) — в сбор из Википедии (Claude).
 
 - 2026-12-25 — Китай: ветка `asia-china` `daa4e5d5` (слита с `vin-asia-full`), в кэше 592 таблицы; топ-30 с 2015: мотор 44 → 46, мощность 24 → 26, коробка 20 → 22, привод 25 → 27 % (Claude).
