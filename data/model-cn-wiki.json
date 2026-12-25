@@ -1,5 +1,5 @@
 {
- "source": "Wikipedia (en, zh), collected 2026-12-08 (MediaWiki API; index.php?action=raw where rate-limited); 2026-12-24: 46 generations of Haval, Geely, LEVC, Baojun, Huajing, Wuling, Lynk & Co added (models of the manufacturer tables from VIN Check without a catalog row); 2026-12-24: 33 generations of BYD, Changan, Xpeng added (same reason); 2026-12-24: 17 generations of Aito, Arcfox, Fang Cheng Bao added (same reason); Aiways U5, U6 (24.12); 2026-12-25: 23 generations of Cadillac, Ora, Tank, Wey (same reason); 2026-12-25: 41 generations of Ford, Lincoln, Avatr, Deepal, Skyworth, GAC Trumpchi (same reason); 2026-12-25: 27 China-market generations of Chevrolet, Honda, Hyundai (same reason); 2026-12-25: 49 generations of GAC Aion, Hyptec, Luxeed, Maextro, SAIC, Stelato, BMW, Exeed, SWM, Volvo (same reason); 2026-12-25: 28 generations of China-market Hyundai, Chevrolet, Beijing, Voyah (same reason); 2026-12-25: 6 generations of IM Motors (same reason); 2026-12-25: 18 generations of Borgward, Geometry, China-market Toyota and Volkswagen (same reason); 2026-12-25: 15 generations of Changan Nevo and Lumin, Xpeng P7+, Zotye (same reason); 2026-12-25: Lotus Eletre and Emeya (same reason); 2026-12-25: 5 Denza generations (same reason); 2026-12-25: Cadillac ATS, Volvo EX90, Volvo XC60 first generation (same reason); 2026-12-25: Cadillac CT6 I, Geely Emgrand SS11, Galaxy L7, Li L8 II, Lincoln Nautilus U540 (same reason)",
+ "source": "Wikipedia (en, zh), collected 2026-12-08 (MediaWiki API; index.php?action=raw where rate-limited); 2026-12-24: 46 generations of Haval, Geely, LEVC, Baojun, Huajing, Wuling, Lynk & Co added (models of the manufacturer tables from VIN Check without a catalog row); 2026-12-24: 33 generations of BYD, Changan, Xpeng added (same reason); 2026-12-24: 17 generations of Aito, Arcfox, Fang Cheng Bao added (same reason); Aiways U5, U6 (24.12); 2026-12-25: 23 generations of Cadillac, Ora, Tank, Wey (same reason); 2026-12-25: 41 generations of Ford, Lincoln, Avatr, Deepal, Skyworth, GAC Trumpchi (same reason); 2026-12-25: 27 China-market generations of Chevrolet, Honda, Hyundai (same reason); 2026-12-25: 49 generations of GAC Aion, Hyptec, Luxeed, Maextro, SAIC, Stelato, BMW, Exeed, SWM, Volvo (same reason); 2026-12-25: 28 generations of China-market Hyundai, Chevrolet, Beijing, Voyah (same reason); 2026-12-25: 6 generations of IM Motors (same reason); 2026-12-25: 18 generations of Borgward, Geometry, China-market Toyota and Volkswagen (same reason); 2026-12-25: 15 generations of Changan Nevo and Lumin, Xpeng P7+, Zotye (same reason); 2026-12-25: Lotus Eletre and Emeya (same reason); 2026-12-25: 5 Denza generations (same reason); 2026-12-25: Cadillac ATS, Volvo EX90, Volvo XC60 first generation (same reason); 2026-12-25: Cadillac CT6 I, Geely Emgrand SS11, Galaxy L7, Li L8 II, Lincoln Nautilus U540 (same reason); 2026-12-25: 7 generations of Geely (Boyue REV, Emgrand SS21, Haoyue L, Icon, Preface L Plus, Xingyue L Plus) and Radar RD6 (same reason)",
  "rows": [
   {
    "brand": "BYD",
@@ -29793,6 +29793,440 @@
    "notes": "Renamed second-generation MKX (U540, Ford CD4 platform) for the 2019 model year; built at Oakville Assembly (Canada) and, 2021-2023, by Changan Ford in Hangzhou, Zhejiang (China). Neither en nor zh ties any engine to China: both articles give only the 2.0 EcoBoost I4 (245 hp) and 2.7 EcoBoost V6 (335 hp) for all markets, so market global, no CN row. China sales column in the sales table (2018: 12,396; 2021: 27,918; 2023: 27,409). Power in hp only, so ps = hp, kw null. Gearbox: eight-speed automatic paired to both engines (8F35 per infobox). Drive: the model infobox lists front-wheel drive and all-wheel drive for the model (both generations) without tying them to engines, so null; image caption shows a 'Reserve AWD'. cc not stated. Lincoln MKX article (second generation U540; 2016) gives MKX-era engines (3.7 V6 303 hp, 2.7 EcoBoost V6 335 hp, 6-speed) and trims Premiere, Select, Reserve, Black Label, not repeated for Nautilus. native_name 林肯航海家 from zh article (en gives 航海家 for the second generation).",
    "miit_names": [
     "林肯航海家"
+   ]
+  },
+  {
+   "brand": "Geely",
+   "model": "Boyue REV",
+   "native_name": "吉利博越REV",
+   "generation": "P658 (first generation; 2026)",
+   "years": "Revealed in China 9 February 2026; sales from 31 March 2026–present",
+   "facelifts": [],
+   "bodies": [
+    "5-door coupe SUV"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "range extender",
+     "cc": null,
+     "name": "EREV: 1.5 L BHE15-BFN I4 (generator only) + permanent magnet synchronous front motor, 28.3 kWh Aegis Gold brick LFP battery; 160 kW is the power output stated for the REEV (engine drives the generator only, so this is the drive motor output)",
+     "ps": 218,
+     "kw": 160,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "range extender",
+     "cc": null,
+     "name": "EREV: 1.5 L BHE15-BFN I4 (generator only) + permanent magnet synchronous front motor, 50.4 kWh Aegis Gold brick LFP battery; 160 kW is the power output stated for the REEV (engine drives the generator only, so this is the drive motor output)",
+     "ps": 218,
+     "kw": 160,
+     "gearbox": null,
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Geely_Boyue",
+    "https://en.wikipedia.org/wiki/Livan_7",
+    "https://zh.wikipedia.org/wiki/睿蓝7"
+   ],
+   "notes": "The Geely Boyue article has only one sentence on the Boyue REV (based on the Livan 7 EREV, revealed in China 9 February 2026) and points to Livan 7 as main article; all technical data come from the Livan 7 article (en), section 'Geely Boyue REV' and its infobox REEV lines: rebadged range-extended Livan 7, unveiled 9 February 2026, sales from 31 March 2026, first shown as MIIT photos of the 'Geely Haoyue R7'. Market CN: only China is named (revealed in China), no other market, so China-only. Drive FWD from the Livan 7 infobox layout 'Front-engine, front-motor, front-wheel-drive (EREV)'. Power 160 kW from the infobox powerout line '(REEV)', ps = round(160*1.36) = 218; it is not split by battery, so both battery rows carry it. Electric range 220-375 km (REEV) not split by battery in the article (the carnewschina reference title says 375 km pure EV, 1525 km total). Gearbox not stated. Body 5-door coupe SUV is the Livan 7 infobox body style. Model code P658 does not appear in either article (taken from the generation name given by the catalog). zh: 睿蓝7 has one sentence (EREV version sold as 吉利博越REV), no data; no zh article on 吉利博越. Price (autohome reference title) not used.",
+   "miit_names": [
+    "吉利博越REV"
+   ]
+  },
+  {
+   "brand": "Geely",
+   "model": "Emgrand",
+   "native_name": "吉利帝豪",
+   "generation": "Fifth generation (SS21; 2025)",
+   "years": "Unveiled 11 October 2025; production 2025–present, model years 2026–present",
+   "facelifts": [],
+   "bodies": [
+    "4-door sedan"
+   ],
+   "trims": [],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.5 L BHE15-EFZ turbo I4 (Volvo Engine Architecture), 133 kW (178 hp), 290 Nm, carried over from the fourth generation; engine output",
+     "ps": 181,
+     "kw": 133,
+     "gearbox": "7-speed dual-clutch",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.5 L BHE15-CFN GDI I4, naturally aspirated, carried over from the fourth generation; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "8-speed CVT",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "hybrid",
+     "cc": null,
+     "name": "Hybrid: 1.5 L BHE15-BFN I4 petrol + one 140 kW electric motor, 18.4 kWh LFP battery; 140 kW is motor output, system output not stated",
+     "ps": 190,
+     "kw": 140,
+     "gearbox": "1-speed DHT",
+     "drive": "FWD",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Geely_Emgrand",
+    "https://zh.wikipedia.org/wiki/帝豪"
+   ],
+   "notes": "Compact sedan on Geely BMA platform; model code SS21 from the generation infobox. Market CN: the section names no market; the hatnote says the similar model marketed as 'Emgrand EM-i outside China' is the Geely Galaxy Starshine 6, so this generation is treated as China-only (no other market named). Gearbox per engine is stated in the text ('Each engine is paired with a solo transmission option': 1-speed DHT hybrid, 7-speed DCT turbo, 8-speed CVT naturally aspirated); first Emgrand with no manual. Drive FWD from the model infobox layout (Front-engine, front-wheel-drive, the only layout given). Power: turbo 133 kW (178 hp) in text, ps = round(133*1.36) = 181; NA engine output not stated in this section (fourth-generation values not carried over). Hybrid: infobox gives one 140 kW motor and 18.4 kWh LFP; article calls it 'hybrid petrol' and 'new hybrid powertrain' and does not say plug-in, so fuel hybrid; doubt: an 18.4 kWh battery is plug-in size, check the manufacturer table. Hybrid engine output and system output not stated. cc not stated (only 1.5 L). zh 帝豪 is a brand article listing only 第4代帝豪 models on sale, nothing on the fifth generation. Trim names not stated.",
+   "miit_names": [
+    "吉利帝豪"
+   ]
+  },
+  {
+   "brand": "Geely",
+   "model": "Haoyue",
+   "native_name": "吉利豪越",
+   "generation": "Second generation (Haoyue L; 2023–present)",
+   "years": "Launched December 2022 in China (production 2023–present); Okavango Vietnam 5 June 2026, Indonesia 20 November 2026",
+   "facelifts": [
+    "2026 facelift (revised exterior, new 1.5-litre four-cylinder turbo, 14.6-inch Flyme Auto screen; five-, six- and seven-seat layouts retained)"
+   ],
+   "bodies": [
+    "5-door crossover SUV"
+   ],
+   "trims": [
+    "Executive (Okavango, Vietnam)",
+    "Premium (Okavango, Vietnam)"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "2.0 L JLH-4G20TDJ turbo I4 (Volvo Drive-E series), 215 hp, 325 Nm (China launch, December 2022); engine output",
+     "ps": 215,
+     "kw": null,
+     "gearbox": "7-speed dual-clutch",
+     "drive": "FWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "2026 facelift: 1.5 L BHE15-EFZ turbo I4, 181 PS, 290 Nm; engine output",
+     "ps": 181,
+     "kw": null,
+     "gearbox": "7-speed dual-clutch",
+     "drive": "FWD",
+     "market": "global"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "Okavango (Vietnam, Executive and Premium): 1.5 L BHE15-EFZ turbo I4; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "7-speed dual-clutch",
+     "drive": "FWD",
+     "market": "VN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "Okavango (Indonesia, sole unnamed variant): 1.5 L BHE15-EFZ turbo I4; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": "7-speed dual-clutch",
+     "drive": "FWD",
+     "market": "ID"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Geely_Haoyue",
+    "https://zh.wikipedia.org/wiki/吉利豪越"
+   ],
+   "notes": "Mid-size SUV, exported as Geely Okavango; assembled in Baoji (Shaanxi) and Ningbo (Zhejiang), China, and Proton City, Malaysia (infobox; the Malaysian model is not described in this section). Gearbox 7-speed DCT and drive FWD from the Haoyue L infobox (the only transmission and the only layout given), not tied per engine in the text. 2.0 row: CN because the text describes the China launch (December 2022, CNY prices in references); 215 hp given as hp, so ps = 215, kw null. Facelift row: the facelift paragraph names no market, so global; engine code BHE15-EFZ taken because the infobox has exactly one 1.5 L engine (BHE15-EFZ turbo I4); 181 PS given as PS only, kw null. Vietnam and Indonesia rows: the market sections name only the BHE15-EFZ engine, no output, so ps null (the 181 PS facelift figure is not tied to these markets by the article). Doubt: Haoyue L Chinese name is not given (only 吉利豪越 for the model); zh 吉利豪越 covers only the first generation (VX11). cc not stated. Seat layouts 5/6/7 only stated for the facelift.",
+   "miit_names": [
+    "吉利豪越"
+   ]
+  },
+  {
+   "brand": "Geely",
+   "model": "Icon",
+   "native_name": "吉利ICON",
+   "generation": "SX12 (first generation; 2020)",
+   "years": "Introduced 24 February 2020 (China, online launch)–present; Geely Cowboy variant from 2024",
+   "facelifts": [],
+   "bodies": [
+    "5-door crossover SUV"
+   ],
+   "trims": [
+    "Cowboy (variant, 2024)"
+   ],
+   "engines": [
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "1.5 L JLH-3G15TD turbo I3, 175 hp, 255 Nm; engine output",
+     "ps": 175,
+     "kw": null,
+     "gearbox": "7-speed dual-clutch",
+     "drive": "FWD or AWD (infobox, not split by version)",
+     "market": "CN"
+    },
+    {
+     "fuel": "gasoline",
+     "cc": null,
+     "name": "48 V mild hybrid: 1.5 L JLH-3G15TD turbo I3 with 48 V electric system, total 188 hp, 300 Nm (system output), claimed 17.5 km/L",
+     "ps": 188,
+     "kw": null,
+     "gearbox": "7-speed dual-clutch",
+     "drive": "FWD or AWD (infobox, not split by version)",
+     "market": "CN"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Geely_Icon",
+    "https://zh.wikipedia.org/wiki/吉利Icon"
+   ],
+   "notes": "Subcompact crossover on Geely BMA platform, model code SX12 (infobox). Market CN: the article names only China (launched online in China, assembled in Qiantang, Hangzhou), no export market, so China-only. Power in hp only (175 hp, 188 hp mild hybrid), so ps = hp, kw null. Gearbox: en says the sole transmission option is a seven-speed DCT; doubt: zh infobox lists a 6-speed automatic and a 7-speed DCT. Drive: infobox gives front-wheel-drive and all-wheel-drive layouts without tying them to versions. Doubt: assembly Qiantang, Hangzhou (en) vs Ningbo Economic and Technological Development Zone (zh). Geely Cowboy (2024) is described only as 'a variant', no data. native_name 吉利ICON from the en lang-zh template; zh article title 吉利Icon. cc not stated.",
+   "miit_names": [
+    "吉利ICON",
+    "吉利Icon"
+   ]
+  },
+  {
+   "brand": "Geely",
+   "model": "Preface",
+   "native_name": "吉利星瑞",
+   "generation": "FS21 (Preface L Plus; 2026)",
+   "years": "Revealed 10 July 2026; production 2026–present",
+   "facelifts": [],
+   "bodies": [
+    "4-door sedan"
+   ],
+   "trims": [],
+   "engines": [],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Geely_Xingrui",
+    "https://en.wikipedia.org/wiki/Geely_Galaxy_Starshine_7"
+   ],
+   "notes": "Covered only by one sentence in the Geely Xingrui article (en title 'Geely Preface' redirects there): the second generation (FS21, Compact Modular Architecture, related to Galaxy Starshine 7 and Galaxy A7) was revealed on 10 July 2026, marketed as Geely Xingrui L Plus and Geely Preface L Plus, the ICE/HEV variant of the Geely Galaxy Starshine 7. No engine data, so engines empty. The Galaxy Starshine 7 article only lists Preface L Plus as related, no engines. The autohome reference title calls it 星瑞L PLUS (not used as native name: it is a citation title). Body 4-door sedan from the model infobox. Market not named (the model article says Xingrui is produced for China). No zh article on 吉利星瑞.",
+   "miit_names": [
+    "吉利星瑞"
+   ]
+  },
+  {
+   "brand": "Geely",
+   "model": "Xingyue L",
+   "native_name": "吉利星越L",
+   "generation": "KX21 (second generation, Xingyue L Plus; 2026)",
+   "years": "Revealed 5 September 2026; production 2026 (to commence)",
+   "facelifts": [],
+   "bodies": [
+    "5-door SUV"
+   ],
+   "trims": [],
+   "engines": [],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Geely_Xingyue_L"
+   ],
+   "notes": "Covered only by one sentence in the Geely Xingyue L article: the second generation (KX21) was revealed on 5 September 2026, marketed as Xingyue L Plus; infobox gives assembly Xi'an, Shaanxi (China), production '2026 (to commence)', wheelbase 2900 mm, length 4955 mm, and engine, transmission, layout empty. No engine data, so engines empty. Doubt: infobox height 1960 mm and width 1769 mm look swapped. The autohome reference title calls it 吉利星越L PLUS (not used as native name). As of December 2026 sold alongside the first generation (Xingyue L, Dongfeng Yao, i-HEV). No zh article on 吉利星越L. Body 5-door SUV from the model infobox.",
+   "miit_names": [
+    "吉利星越L"
+   ]
+  },
+  {
+   "brand": "Radar",
+   "model": "RD6",
+   "native_name": "雷达地平线",
+   "generation": "KO11 (first generation; 2022)",
+   "years": "China launch 9 September 2022, production November 2022–present; relaunched as Radar Horizon April 2024; Thailand 29 October 2024, Singapore 30 July 2025, New Zealand 24 August 2025, Philippines 5 October 2025, South Africa 28 August 2026",
+   "facelifts": [
+    "April 2024 (relaunched in China as Radar Horizon, slightly revised styling, standard dual-motor 4WD)"
+   ],
+   "bodies": [
+    "4-door pickup truck"
+   ],
+   "trims": [
+    "Radar Horizon (2024-)",
+    "Radar King Kong / RD5 (cheaper variant, December 2024-)",
+    "Horizon EM-P / King Kong EM-P (2025-)",
+    "Econ 63 kWh RWD (Philippines)",
+    "Econ 73 kWh RWD (Philippines)",
+    "Econ 73 kWh 4WD (Philippines)",
+    "EM-P Comfort (Philippines)",
+    "EM-P Luxury (Philippines)",
+    "EM-P Elite (Philippines)",
+    "Econ Aspire RWD (South Africa)",
+    "Econ Aspire AWD (South Africa)",
+    "Apex AWD (South Africa)"
+   ],
+   "engines": [
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "RD6 EV launch version, single rear motor, 268 hp (2022); battery not tied; motor output",
+     "ps": 268,
+     "kw": null,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Radar Horizon EV, dual motor, combined 315 kW, 594 Nm (April 2024); battery not tied; system output",
+     "ps": 428,
+     "kw": 315,
+     "gearbox": null,
+     "drive": "AWD (dual-motor 4WD)",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Radar King Kong EV 2WD, single motor, 180 kW, 309 Nm (December 2024); battery not tied; motor output",
+     "ps": 245,
+     "kw": 180,
+     "gearbox": null,
+     "drive": "2WD",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Radar King Kong EV 4WD, dual motor, combined 280 kW, 485 Nm (December 2024); battery not tied; system output",
+     "ps": 381,
+     "kw": 280,
+     "gearbox": null,
+     "drive": "AWD (dual-motor 4WD)",
+     "market": "CN"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": null,
+     "name": "Horizon EM-P / King Kong EM-P: 1.5 L GEP3 turbo I3 + dual motors (Thor EM-P), 19.09 kWh LFP; 260 kW (infobox, EM-P), system output (2025)",
+     "ps": 354,
+     "kw": 260,
+     "gearbox": "3-speed DHT",
+     "drive": "AWD (front-engine, dual-motor 4WD)",
+     "market": "CN"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Riddara RD6 (Thailand) 63 kWh RWD and 73 kWh RWD; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "TH"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Riddara RD6 (Thailand) 73 kWh 4WD and 86 kWh 4WD; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "4WD",
+     "market": "TH"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Riddara RD6 (Singapore) 2WD, 73.9 kWh; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "2WD",
+     "market": "SG"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Riddara RD6 (Singapore) 4WD, 73.9 kWh; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "4WD",
+     "market": "SG"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Riddara R6 (New Zealand) sole variant, 73 kWh; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "NZ"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Radar RD6 Econ (Philippines) 63 kWh RWD and 73 kWh RWD; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "PH"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Radar RD6 Econ (Philippines) 73 kWh 4WD; output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "4WD",
+     "market": "PH"
+    },
+    {
+     "fuel": "plug-in hybrid",
+     "cc": null,
+     "name": "Radar RD6 EM-P (Philippines) Comfort, Luxury, Elite; output and battery not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": null,
+     "market": "PH"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Riddara R6 (South Africa) Econ Aspire RWD; battery and output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "RWD",
+     "market": "ZA"
+    },
+    {
+     "fuel": "electric",
+     "cc": null,
+     "name": "Riddara R6 (South Africa) Econ Aspire AWD and Apex AWD; battery and output not stated",
+     "ps": null,
+     "kw": null,
+     "gearbox": null,
+     "drive": "AWD",
+     "market": "ZA"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Radar_RD6"
+   ],
+   "notes": "Battery electric mid-size pickup on SEA (MAP) platform, model code KO11, built in Zibo, Shandong (China); aka Riddara R6 / RD6 overseas. CN rows: launch, Horizon, King Kong and EM-P versions are described as launched in China (EM-P: announced at Auto Shanghai 2025, launched 28 May 2025). Export rows take the market the article names (TH, SG, NZ, PH, ZA); their sections give battery and drive but no power, so ps null. Power: launch RWD 268 hp given as hp, so ps 268, kw null (infobox RWD range 149-200 kW); Horizon 315 kW, King Kong 180 kW and 280 kW, EM-P 260 kW given in kW, ps = round(kW*1.36). EM-P engine code GEP3 from the infobox (text: 1.5-litre turbo inline 3), 3-speed DHT and AWD stated in text; battery 19.09 kWh LFP from infobox (PHEV). EV batteries (66 kWh NMC; 60, 63, 73.9 kWh Gotion LFP; 83, 86, 100 kWh VREMT NMC) are listed in the infobox without ties to Chinese versions, so not put on CN rows. EV gearbox not stated. Doubts: King Kong 2WD drive stated only as 2WD (infobox two-wheel layout is rear-motor RWD); Thailand 73 vs Singapore 73.9 kWh likely the same pack, written as stated; New Zealand name 'Riddara R6' vs Singapore/Thailand 'Riddara RD6'. Pre-launch reports (200 to nearly 400 hp, 600 km) not used. native_name 雷达地平线 is the Chinese name the article gives for Radar Horizon (the relaunched name); no Chinese name given for the original RD6 badge; no zh article. Trims: Philippine and South African variant names; Horizon and King Kong are model variants in China. 25.12: King Kong «2WD» — drive left empty (front or rear not stated).",
+   "miit_names": [
+    "雷达地平线"
    ]
   }
  ]
