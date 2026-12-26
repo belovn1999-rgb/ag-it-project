@@ -50,7 +50,6 @@
     [ "Han I", "all", 2020, null, "Han", 2022 ]
    ],
    "versions": [
-    [ 0, "electric", 0, 333, 245, "", "r", 0, "", "", null, null ],
     [ 0, "electric", 0, 408, 300, "", "r", 0, "", "", null, null ],
     [ 0, "electric", 0, 707, 520, "", "4", 0, "", "", null, null ],
     [ 0, "plugin", 0, 0, 0, "", "r", 0, "", "", null, null ],
@@ -78,13 +77,6 @@
    ],
    "bodies": [],
    "proof": [
-    {
-     "engine": false,
-     "power": false,
-     "gearbox": false,
-     "drive": false,
-     "names": [ "single rear motor 245 kW (BYD7000CEBEV2), RWD" ]
-    },
     {
      "engine": false,
      "power": false,

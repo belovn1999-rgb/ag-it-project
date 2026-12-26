@@ -392,23 +392,6 @@
   ]
  },
  {
-  "market": "china",
-  "brand": "Changan",
-  "model": "CS75 Plus",
-  "generation": "second generation (CS75 Plus Gen.1-Gen.3, 2019)",
-  "engine": "1.5T JL473ZQ7 (2022 facelift, 300 Nm)",
-  "replace": [
-   {
-    "ps": 192,
-    "kw": 141
-   }
-  ],
-  "why": "Таблица производителя называет 141 кВт.",
-  "sources": [
-   "https://en.wikipedia.org/wiki/Changan_CS75_Plus"
-  ]
- },
- {
   "market": "korea",
   "brand": "Genesis",
   "model": "G80",
@@ -684,6 +667,51 @@
   "source_name": "CarNewsChina",
   "sources": [
    "https://carnewschina.com/2026/03/26/new-audi-a6l-started-sales-in-china-with-v6-powered-hev-system-for-386-hp/"
+  ]
+ },
+ {
+  "market": "korea",
+  "brand": "KG Mobility",
+  "model": "Tivoli",
+  "generation": "X100 (X150 facelift)",
+  "engine": "1.6 e-XDi LET (2019–)",
+  "replace": [
+   {
+    "gearbox": "6AT"
+   }
+  ],
+  "why": "После рестайлинга 2019 дизель в Корее только с автоматом.",
+  "sources": [
+   "https://www.top-rider.com/article/view/trd201906040004"
+  ]
+ },
+ {
+  "market": "china",
+  "brand": "Nissan",
+  "model": "Sylphy",
+  "generation": "G11 (sold in China as Sylphy Classic)",
+  "engine": "1.6L HR16DE",
+  "replace": [
+   {
+    "ps": null,
+    "kw": null
+   }
+  ],
+  "why": "Источники расходятся: у G11 называют 86 и 91 кВт, 93 кВт это мотор B17. Мощность убрана.",
+  "sources": [
+   "https://zh.wikipedia.org/wiki/%E6%97%A5%E4%BA%A7%E8%BD%A9%E9%80%B8"
+  ]
+ },
+ {
+  "market": "china",
+  "brand": "BYD",
+  "model": "Han",
+  "generation": "second generation (2026)",
+  "engine": "single rear motor 245 kW (BYD7000CEBEV2), RWD",
+  "replace": [],
+  "why": "На 26.12.2026 машина ещё не продаётся: есть только подача в министерство и анонс.",
+  "sources": [
+   "https://finance.sina.com.cn/tech/digi/2026-10-16/doc-inivmiip8413995.shtml"
   ]
  }
 ]

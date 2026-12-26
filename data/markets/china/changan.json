@@ -134,6 +134,7 @@
     [ 0, "petrol", 1500, 192, 141, "a", "f", 0, "", "", null, null ],
     [ 0, "petrol", 2000, 0, 0, "a", "f", 0, "", "", null, null ],
     [ 1, "petrol", 1500, 178, 131, "a", "f", 0, "", "", null, null ],
+    [ 1, "petrol", 1500, 188, 138, "a", "f", 0, "", "", null, null ],
     [ 1, "petrol", 1500, 192, 141, "a", "f", 0, "", "", null, null ],
     [ 1, "petrol", 2000, 233, 171, "a", "f", 0, "", "", null, null ]
    ],
@@ -169,11 +170,18 @@
      "names": [ "1.5T JL476ZQCA, '280T' (2019)" ]
     },
     {
-     "engine": true,
+     "engine": false,
      "power": false,
-     "gearbox": true,
-     "drive": true,
+     "gearbox": false,
+     "drive": false,
      "names": [ "1.5T JL473ZQ7 (2022 facelift, 300 Nm)" ]
+    },
+    {
+     "engine": false,
+     "power": false,
+     "gearbox": false,
+     "drive": false,
+     "names": [ "1.5T 141 kW FWD (500Bar超高压直喷新蓝鲸发动机)" ]
     },
     {
      "engine": true,

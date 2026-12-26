@@ -23,9 +23,7 @@
     [ 2, "petrol", 0, 139, 102, "a", "f", 0, "", "", null, null ],
     [ 2, "petrol", 0, 139, 102, "m", "f", 0, "", "", null, null ],
     [ 3, "petrol", 0, 0, 0, "a", "f", 0, "", "", null, null ],
-    [ 3, "petrol", 0, 0, 0, "m", "f", 0, "", "", null, null ],
-    [ 3, "petrol", 0, 126, 93, "a", "f", 0, "", "", null, null ],
-    [ 3, "petrol", 0, 126, 93, "m", "f", 0, "", "", null, null ]
+    [ 3, "petrol", 0, 0, 0, "m", "f", 0, "", "", null, null ]
    ],
    "trims": [
     [
@@ -102,32 +100,18 @@
      "names": [ "1.8L MRA8DE" ]
     },
     {
-     "engine": true,
+     "engine": false,
      "power": false,
      "gearbox": false,
-     "drive": true,
-     "names": [ "2.0L MR20DE" ]
-    },
-    {
-     "engine": true,
-     "power": false,
-     "gearbox": false,
-     "drive": true,
-     "names": [ "2.0L MR20DE" ]
+     "drive": false,
+     "names": [ "1.6L HR16DE", "2.0L MR20DE" ]
     },
     {
      "engine": false,
      "power": false,
      "gearbox": false,
      "drive": false,
-     "names": [ "1.6L HR16DE" ]
-    },
-    {
-     "engine": false,
-     "power": false,
-     "gearbox": false,
-     "drive": false,
-     "names": [ "1.6L HR16DE" ]
+     "names": [ "1.6L HR16DE", "2.0L MR20DE" ]
     }
    ],
    "notes": {

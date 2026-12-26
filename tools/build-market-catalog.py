@@ -116,7 +116,10 @@ def combos(gearbox, drive, model, phase, span):
                 continue
             own = (max(own[0] or since, since), own[1])
         source = awd_only.group(1) if d == "4" and awd_only else re.sub(r"\([^()]*4WD[^()]*\)", "", text)
-        out += [(box, d, own) for box in boxes(source)]
+        mine = boxes(source)
+        # «6MT/6AT» with «FWD/AWD» does not say that the manual came with all-wheel drive: its drive stays unknown.
+        unproven = d == "4" and len(set(mine)) > 1 and len(drives(drive, model)) > 1
+        out += [(box, "" if unproven and box == "m" else d, own) for box in mine]
     return out
 
 
