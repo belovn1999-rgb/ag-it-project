@@ -18,6 +18,7 @@ Nothing is invented: unknown is '' / 0 / null, and a generation with unknown sea
 
 import collections
 import csv
+import importlib.util
 import json
 import os
 import re
@@ -26,6 +27,9 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
 OUT = os.path.join(DATA, "markets")
+_spec = importlib.util.spec_from_file_location("cn_catalog", os.path.join(ROOT, "tools", "build-cn-catalog.py"))
+cn = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(cn)
 DATE = "2026-12-26"
 
 # Models of the first wave: (make, our model name in the source, extra names for search). Preface and Coolray are
@@ -52,7 +56,7 @@ SPLIT = {("Changan", "CS75 Plus"): ("pre-Plus", "CS75", "CS75")}
 FUEL = {"бензин": "petrol", "petrol": "petrol", "дизель": "diesel", "diesel": "diesel", "гибрид": "hybrid_petrol",
         "plug-in гибрид": "plugin", "EREV (электро с генератором)": "plugin", "электро": "electric",
         "газ (LPG)": "lpg"}
-PHASE = {"до рестайлинга": "pre", "рестайлинг": "fl", "второй рестайлинг": "fl2"}
+PHASE = {"до рестайлинга": "pre", "рестайлинг": "fl", "второй рестайлинг": "fl2", "2-й рестайлинг": "fl2"}
 ROMAN = {"first": "I", "second": "II", "third": "III", "fourth": "IV", "fifth": "V"}
 BODY = [("suv", "suv"), ("crossover", "suv"), ("sedan", "limousine"), ("hatchback", "hatchback"), ("wagon", "estate"),
         ("estate", "estate"), ("mpv", "van_minibus"), ("van", "van_minibus"), ("pickup", "pickup"), ("coupe", "coupe"),
@@ -112,7 +116,10 @@ def combos(gearbox, drive, model, phase, span):
                 continue
             own = (max(own[0] or since, since), own[1])
         source = awd_only.group(1) if d == "4" and awd_only else re.sub(r"\([^()]*4WD[^()]*\)", "", text)
-        out += [(box, d, own) for box in boxes(source)]
+        mine = boxes(source)
+        # «6MT/6AT» with «FWD/AWD» does not say that the manual came with all-wheel drive: its drive stays unknown.
+        unproven = d == "4" and len(set(mine)) > 1 and len(drives(drive, model)) > 1
+        out += [(box, "" if unproven and box == "m" else d, own) for box in mine]
     return out
 
 
@@ -285,12 +292,17 @@ def model_spec(model, rows, aliases=()):
             "trims": trims, "bodies": bodies, "proof": [versions[v] for v in order], "notes": notes}
 
 
+def hybrid_power(row):
+    """China: Wikipedia writes now the engine, now the motor, now the system for a hybrid. A hybrid's power is shown
+    only when a Chinese source confirms it — then it is the combustion engine's."""
+    if not re.search(r"гибрид|EREV", row["Топливо"]) or re.search(r"таблица|Китая", row.get("Подтверждение: мощность") or ""):
+        return row
+    return dict(row, **{"Мощность, л.с.": "", "Мощность, кВт": ""})
+
+
 def exported(row):
     """The same rule as in tools/build-cn-catalog.py: an export version is not sold on the home market."""
-    market, name = row.get("Рынок") or "", (row.get("Версия") or "").lower()
-    if market == "CN":
-        return False
-    return market not in ("", "global") or "export" in name or "not sold in china" in name or "europe-only" in name
+    return cn.abroad({"market": row.get("Рынок") or "", "name": row.get("Версия") or ""})
 
 
 def chosen(market, tables):
@@ -313,7 +325,7 @@ def build(market, models, tables):
         rows = [r for r in main if r["Марка"] == make and r["Модель"] == model]
         rows = rows or [r for r in imports if r["Марка"] == make and r["Модель"] == model]
         if market == "china":
-            rows = [r for r in rows if not exported(r)]
+            rows = [hybrid_power(r) for r in rows if not exported(r)]
         if not rows:
             sys.exit(f"нет строк: {make} {model}")
         parts = [(model, rows, aliases)]

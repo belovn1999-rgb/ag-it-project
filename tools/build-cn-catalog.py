@@ -284,6 +284,11 @@ TABLES = os.path.expanduser("~/.cache/autogood/vin-china/china-cn")
 OWN_TABLES = os.path.join(ROOT, "data", "cn-tables")
 
 
+# Sites whose tables the owner ordered out of the base (26.12: audi.cn forbids copying). The cached files stay where
+# the VIN Check chat put them; the build does not read them.
+REMOVED = ("audi.cn",)
+
+
 def load_tables(path=TABLES):
     """Makers' spec tables (配置表) collected by the VIN Check chat (mantexlab-tools, branch vin-option-lists,
     platform/resources/data/vin-options/china-cn; copy in ~/.cache/autogood/vin-china): {(brand, model, generation): [table]}.
@@ -294,6 +299,8 @@ def load_tables(path=TABLES):
             d = json.load(open(f, encoding="utf8"))
             # 26.12: some cached Ford links came with «?модель=» instead of «?model=» and do not open.
             d["source"] = (d.get("source") or "").replace("?модель=", "?model=")
+            if any(site in d["source"] for site in REMOVED):
+                continue
             if d.get("key") and d.get("engines"):
                 out[tuple(d["key"].split("|", 2))].append({**d, "file": os.path.relpath(f, folder)})
     return out
@@ -350,13 +357,24 @@ def table_same(t, engine, kw):
     return True
 
 
+# A version Wikipedia ties to another country («(Thailand)», «Pakistan launch») without naming China.
+ABROAD = re.compile(r"export|not sold in china|europe|thailand|pakistan|russia|australia|brazil|malaysia|indonesia|iran")
+
+
+def own_voice(status, source):
+    """The status of a field of an added engine: its own source plus the other bases, never Wikipedia."""
+    others = [v for v in status.partition(": ")[2].split(" + ") if v and "Википедия" not in v and "asia-fixes" not in v]
+    voices = [source] + [v for v in others if v != source]
+    return ("подтверждено: " if len(voices) > 1 else "одна база: ") + " + ".join(voices)
+
+
 def abroad(engine):
     """26.12: the makers' tables are the Chinese home range, so they say nothing about an export version. Wikipedia's
     «global» alone is not enough (it covers versions sold in China too): the name must say export."""
     market, name = engine.get("market") or "", (engine.get("name") or "").lower()
     if market == "CN":
         return False
-    return market not in ("", "global") or "export" in name or "not sold in china" in name or "europe-only" in name
+    return market not in ("", "global") or bool(ABROAD.search(name)) and ("china" not in name or "not sold in china" in name)
 
 
 def drive_fits(t, engine):
@@ -501,7 +519,10 @@ def main():
                 "Подтверждение: коробка": status["коробка"] or ("одна база: Википедия" if engine.get("gearbox") else ""),
                 "Подтверждение: привод": status["привод"] or ("одна база: Википедия" if engine.get("drive") else ""),
                 "Второй источник": "реестр MIIT: " + ", ".join(sorted({r.get("vehicleNumber") or r.get("vehicleModel") or "" for r in mine})[:3]) if mine else "",
-                "Примечание": gen.get("notes", ""), "Источник": " ".join(gen.get("sources") or []),
+                "Примечание": gen.get("notes", ""), "Источник": engine.get("sources") or " ".join(gen.get("sources") or []),
+                **({f"Подтверждение: {f}": own_voice(status[f], engine.get("source_name") or "список производителя") if have else ""
+                    for f, have in (("мотор", True), ("мощность", ps), ("коробка", engine.get("gearbox")), ("привод", engine.get("drive")))}
+                   if engine.get("added") else {}),
             })
     # Engines of the makers' tables that no Wikipedia engine matched: new versions (2026–2027 model years) or other
     # power figures — their own rows, one source, so nothing the maker publishes is lost.

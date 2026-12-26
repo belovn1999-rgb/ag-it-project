@@ -1031,6 +1031,8 @@ def main():
                         firsts.setdefault("регистрации Сеула", set()).add(int(r["first"][:4]))
                 hits = sorted(src for src, ys in firsts.items() if e_from and any(abs(e_from[0] - y) <= 1 for y in ys))
                 years_status = ("подтверждено: Википедия + " + " + ".join(hits)) if hits else "одна база: Википедия"
+            if engine.get("added"):
+                years_status = "одна база: прайс-лист" if years_status else ""
             bodies = gen.get("bodies_detail") or []
             seats_ours = set(engine.get("seats") or []) or {x for b in bodies for x in (b.get("seats") or [])}
             seats_status = ""
@@ -1083,6 +1085,10 @@ def main():
                 "Подтверждение: мотор": status["мотор"], "Подтверждение: мощность": status["мощность"] or "одна база: Википедия" if ps else "",
                 "Подтверждение: коробка": status["коробка"] or ("одна база: Википедия" if engine.get("gearbox") else ""),
                 "Подтверждение: привод": status["привод"] or ("одна база: Википедия" if engine.get("drive") else ""),
+                **({f"Подтверждение: {f}": status[f].replace("одна база: Википедия", "одна база: прайс-лист") if status[f] else
+                    ("одна база: прайс-лист" if have else "")
+                    for f, have in (("мощность", ps), ("коробка", engine.get("gearbox")), ("привод", engine.get("drive")))}
+                   if engine.get("added") else {}),
                 **({"Примечание": "Привод по прайс-листу и реестру Кореи; Википедия — не указано. " + gen.get("notes", "")}
                    if id(engine) in official_drive and id(engine) not in official else {}),
                 "Второй источник": " ".join(f.get("source", "") for f in listed_files[:1]) if other else "",

@@ -12,15 +12,12 @@
    ],
    "versions": [
     [ 0, "electric", 0, 309, 227, "", "r", 0, "", "", null, null ],
-    [ 0, "electric", 0, 519, 382, "", "4", 0, "", "", null, null ],
     [ 0, "electric", 0, 526, 387, "", "4", 0, "", "", null, null ],
     [ 0, "plugin", 1500, 0, 0, "", "4", 0, "", "", null, null ],
     [ 0, "plugin", 1500, 154, 113, "", "r", 0, "", "", null, null ],
-    [ 0, "plugin", 1500, 526, 387, "", "4", 0, "", "", null, null ],
     [ 1, "plugin", 0, 272, 200, "", "r", 0, "", "", null, null ],
     [ 1, "plugin", 0, 449, 330, "", "4", 0, "", "", null, null ],
-    [ 1, "plugin", 1500, 121, 89, "", "", 0, "", "", null, null ],
-    [ 1, "plugin", 1500, 148, 109, "", "", 0, "", "", null, null ]
+    [ 1, "plugin", 1500, 0, 0, "", "", 0, "", "", null, null ]
    ],
    "trims": [
     [
@@ -41,10 +38,10 @@
      "names": [ "EV 227 kW RWD · 100 kWh" ]
     },
     {
-     "engine": false,
+     "engine": true,
      "power": false,
      "gearbox": false,
-     "drive": false,
+     "drive": true,
      "names": [ "BEV: 100 kWh NMC, rear 227 kW; AWD adds 160 kW front, total 519 hp, 277 Nm; CLTC 710 km RWD / 635-660 km AWD" ]
     },
     {
@@ -52,14 +49,7 @@
      "power": false,
      "gearbox": false,
      "drive": false,
-     "names": [ "EV 387 kW AWD · 100 kWh" ]
-    },
-    {
-     "engine": false,
-     "power": false,
-     "gearbox": false,
-     "drive": false,
-     "names": [ "1.5T EREV 392 kW AWD · 37 kWh", "1.5T EREV 397 kW AWD · 56 kWh" ]
+     "names": [ "EREV AWD: + front 165 kW AC induction motor (243 Nm), total 526 hp, 563 Nm", "1.5T EREV 392 kW AWD · 37 kWh", "1.5T EREV 397 kW AWD · 56 kWh" ]
     },
     {
      "engine": true,
@@ -67,13 +57,6 @@
      "gearbox": false,
      "drive": true,
      "names": [ "1.5T HG15T generator engine 154 hp (158 gross); rear motor 227 kW (QT67TZ210D01, 320 Nm); 37 kWh LFP or 53.4 kWh NMC" ]
-    },
-    {
-     "engine": false,
-     "power": false,
-     "gearbox": false,
-     "drive": false,
-     "names": [ "EREV AWD: + front 165 kW AC induction motor (243 Nm), total 526 hp, 563 Nm" ]
     },
     {
      "engine": true,
@@ -94,14 +77,7 @@
      "power": false,
      "gearbox": false,
      "drive": false,
-     "names": [ "1.5T SFG15TR/H15RT Miller-cycle generator engine 2022: 121 hp (123 gross), 205 Nm; 40 kWh NMC" ]
-    },
-    {
-     "engine": false,
-     "power": false,
-     "gearbox": false,
-     "drive": false,
-     "names": [ "same engine 2023 update: 148 hp (150 gross), 216 Nm" ]
+     "names": [ "1.5T SFG15TR/H15RT Miller-cycle generator engine 2022: 121 hp (123 gross), 205 Nm; 40 kWh NMC", "same engine 2023 update: 148 hp (150 gross), 216 Nm" ]
     }
    ],
    "notes": {

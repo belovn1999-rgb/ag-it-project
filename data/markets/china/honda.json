@@ -12,12 +12,12 @@
     [ "CR-V RM", "all", 2012, 2018, "CR-V", null ]
    ],
    "versions": [
-    [ 0, "hybrid_petrol", 0, 207, 152, "a", "", 0, "", "", null, null ],
+    [ 0, "hybrid_petrol", 0, 0, 0, "a", "", 0, "", "", null, null ],
     [ 0, "petrol", 0, 190, 140, "a", "", 0, "", "", null, null ],
     [ 0, "plugin", 0, 0, 0, "a", "", 0, "", "", null, null ],
-    [ 1, "hybrid_petrol", 0, 215, 158, "a", "", 0, "", "", null, null ],
+    [ 1, "hybrid_petrol", 0, 0, 0, "a", "", 0, "", "", null, null ],
     [ 1, "petrol", 0, 193, 142, "a", "", 0, "", "", null, null ],
-    [ 1, "plugin", 0, 215, 158, "a", "", 0, "", "", null, null ],
+    [ 1, "plugin", 0, 0, 0, "a", "", 0, "", "", null, null ],
     [ 2, "petrol", 0, 0, 0, "", "", 0, "", "", null, null ]
    ],
    "trims": [],

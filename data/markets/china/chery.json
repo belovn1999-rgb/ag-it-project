@@ -17,12 +17,12 @@
     [ 0, "plugin", 1500, 0, 0, "a", "f", 0, "", "", null, null ],
     [ 1, "petrol", 1600, 0, 0, "a", "f", 0, "", "", null, null ],
     [ 1, "petrol", 2000, 0, 0, "a", "", 0, "", "", null, null ],
-    [ 1, "plugin", 1500, 154, 115, "a", "f", 0, "", "", null, null ],
+    [ 1, "plugin", 1500, 0, 0, "a", "f", 0, "", "", null, null ],
     [ 2, "petrol", 1500, 147, 108, "a", "f", 0, "", "", null, null ],
     [ 2, "petrol", 1500, 156, 115, "a", "f", 2018, "", "", null, null ],
     [ 2, "petrol", 1600, 197, 145, "a", "f", 0, "", "", null, null ],
     [ 2, "petrol", 2000, 254, 187, "a", "", 0, "", "", null, null ],
-    [ 2, "plugin", 1500, 347, 255, "a", "f", 0, "", "", null, null ]
+    [ 2, "plugin", 1500, 0, 0, "a", "f", 0, "", "", null, null ]
    ],
    "trims": [
     [

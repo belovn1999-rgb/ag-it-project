@@ -90,10 +90,9 @@
     [ "RAV4 XA40", "all", 2013, 2019, "RAV4", null ]
    ],
    "versions": [
-    [ 0, "hybrid_petrol", 0, 150, 112, "a", "", 0, "", "", null, null ],
-    [ 0, "hybrid_petrol", 0, 182, 136, "a", "", 0, "", "", null, null ],
+    [ 0, "hybrid_petrol", 0, 0, 0, "a", "", 0, "", "", null, null ],
     [ 0, "petrol", 0, 171, 126, "", "", 0, "", "", null, null ],
-    [ 1, "hybrid_petrol", 0, 222, 163, "a", "", 0, "", "", null, null ],
+    [ 1, "hybrid_petrol", 0, 0, 0, "a", "", 0, "", "", null, null ],
     [ 1, "petrol", 0, 0, 0, "", "", 0, "", "", null, null ],
     [ 1, "plugin", 0, 0, 0, "a", "", 0, "", "", null, null ],
     [ 2, "petrol", 0, 0, 0, "a", "", 0, "", "", null, null ],
@@ -107,14 +106,7 @@
      "power": false,
      "gearbox": false,
      "drive": false,
-     "names": [ "2.0L M20G-FXS" ]
-    },
-    {
-     "engine": true,
-     "power": false,
-     "gearbox": true,
-     "drive": false,
-     "names": [ "2.5L A25A-FXS (detuned for China)" ]
+     "names": [ "2.0L M20G-FXS", "2.5L A25A-FXS (detuned for China)" ]
     },
     {
      "engine": false,
