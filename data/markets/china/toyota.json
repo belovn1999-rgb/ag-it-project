@@ -11,23 +11,31 @@
    ],
    "versions": [
     [ 0, "hybrid_petrol", 1987, 0, 0, "a", "", 0, "", "", null, null ],
-    [ 0, "petrol", 1986, 171, 126, "a", "", 0, "", "", null, null ]
+    [ 0, "petrol", 1986, 0, 0, "a", "", 0, "", "", null, null ]
    ],
    "trims": [],
    "bodies": [],
    "proof": [
     {
-     "engine": true,
      "power": false,
      "gearbox": true,
      "drive": false,
+     "engine": true,
+     "why": {
+      "power": "нет в источнике",
+      "drive": "нет в источнике"
+     },
      "names": [ "2.0L M20G-FXS" ]
     },
     {
-     "engine": true,
      "power": false,
      "gearbox": true,
      "drive": false,
+     "engine": true,
+     "why": {
+      "power": "один источник",
+      "drive": "нет в источнике"
+     },
      "names": [ "2.0L M20E-FKS" ]
     }
    ],
@@ -56,17 +64,24 @@
    "bodies": [],
    "proof": [
     {
-     "engine": true,
      "power": false,
      "gearbox": true,
      "drive": false,
+     "engine": true,
+     "why": {
+      "power": "нет в источнике",
+      "drive": "нет в источнике"
+     },
      "names": [ "2.0L M20F-FXS" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": false,
+     "engine": true,
+     "why": {
+      "drive": "нет в источнике"
+     },
      "names": [ "2.0L M20C-FKS" ]
     }
    ],
@@ -90,64 +105,96 @@
     [ "RAV4 XA40", "all", 2013, 2019, "RAV4", null ]
    ],
    "versions": [
+    [ 0, "hybrid_petrol", 0, 0, 0, "", "", 0, "", "", null, null ],
     [ 0, "hybrid_petrol", 0, 0, 0, "a", "", 0, "", "", null, null ],
-    [ 0, "petrol", 0, 171, 126, "", "", 0, "", "", null, null ],
+    [ 0, "petrol", 0, 0, 0, "", "", 0, "", "", null, null ],
     [ 1, "hybrid_petrol", 0, 0, 0, "a", "", 0, "", "", null, null ],
     [ 1, "petrol", 0, 0, 0, "", "", 0, "", "", null, null ],
     [ 1, "plugin", 0, 0, 0, "a", "", 0, "", "", null, null ],
-    [ 2, "petrol", 0, 0, 0, "a", "", 0, "", "", null, null ],
-    [ 2, "petrol", 0, 0, 0, "m", "", 0, "", "", null, null ]
+    [ 2, "petrol", 0, 0, 0, "", "", 0, "", "", null, null ]
    ],
    "trims": [],
    "bodies": [],
    "proof": [
     {
-     "engine": false,
      "power": false,
      "gearbox": false,
      "drive": false,
-     "names": [ "2.0L M20G-FXS", "2.5L A25A-FXS (detuned for China)" ]
+     "engine": false,
+     "why": {
+      "power": "гибрид: лист производителя не называет мощность системы",
+      "gearbox": "один источник",
+      "drive": "нет в источнике"
+     },
+     "names": [ "2.0L M20G-FXS" ]
     },
     {
-     "engine": false,
+     "power": false,
+     "gearbox": true,
+     "drive": false,
+     "engine": true,
+     "why": {
+      "power": "гибрид: лист производителя не называет мощность системы",
+      "drive": "нет в источнике"
+     },
+     "names": [ "2.5L A25A-FXS (detuned for China)" ]
+    },
+    {
      "power": false,
      "gearbox": false,
      "drive": false,
+     "engine": false,
+     "why": {
+      "power": "один источник",
+      "gearbox": "нет в источнике",
+      "drive": "нет в источнике"
+     },
      "names": [ "2.0L M20D-FKS" ]
     },
     {
-     "engine": true,
      "power": false,
      "gearbox": true,
      "drive": false,
+     "engine": true,
+     "why": {
+      "power": "гибрид: лист производителя не называет мощность системы",
+      "drive": "нет в источнике"
+     },
      "names": [ "2.5L A25B-FXS (en powertrain table; infobox says A25F-FXS)" ]
     },
     {
-     "engine": false,
      "power": false,
      "gearbox": false,
      "drive": false,
+     "engine": false,
+     "why": {
+      "power": "нет в источнике",
+      "gearbox": "нет в источнике",
+      "drive": "нет в источнике"
+     },
      "names": [ "2.0L M20D-FKS", "2.5L A25G-FKS" ]
     },
     {
-     "engine": true,
      "power": false,
      "gearbox": true,
      "drive": false,
+     "engine": true,
+     "why": {
+      "power": "нет в источнике",
+      "drive": "нет в источнике"
+     },
      "names": [ "2.5L A25F-FXS" ]
     },
     {
-     "engine": false,
      "power": false,
      "gearbox": false,
      "drive": false,
-     "names": [ "2.0L 6ZR-FE", "2.5L 5AR-FE" ]
-    },
-    {
      "engine": false,
-     "power": false,
-     "gearbox": false,
-     "drive": false,
+     "why": {
+      "gearbox": "в источнике несколько значений",
+      "power": "нет в источнике",
+      "drive": "нет в источнике"
+     },
      "names": [ "2.0L 6ZR-FE", "2.5L 5AR-FE" ]
     }
    ],

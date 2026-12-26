@@ -19,55 +19,43 @@
    "versions": [
     [ 0, "hybrid_petrol", 1580, 157, 115, "a", "f", 0, "", "", 2026, null ],
     [ 0, "petrol", 1999, 0, 0, "a", "f", 0, "", "", 2026, null ],
-    [ 1, "hybrid_petrol", 1580, 105, 77, "a", "f", 0, "", "", 2023, 2026 ],
+    [ 1, "hybrid_petrol", 1580, 0, 0, "a", "f", 0, "", "", 2023, 2026 ],
     [ 1, "lpg", 1591, 120, 88, "a", "f", 0, "", "", 2023, 2026 ],
+    [ 1, "petrol", 1598, 123, 90, "", "f", 0, "", "", 2023, 2026 ],
     [ 1, "petrol", 1598, 123, 90, "a", "f", 0, "", "", 2023, 2026 ],
-    [ 1, "petrol", 1598, 123, 90, "m", "f", 0, "", "", 2023, 2026 ],
+    [ 1, "petrol", 1998, 280, 206, "", "f", 0, "", "", 2023, 2026 ],
     [ 1, "petrol", 1998, 280, 206, "a", "f", 0, "", "", 2023, 2026 ],
-    [ 1, "petrol", 1998, 280, 206, "m", "f", 0, "", "", 2023, 2026 ],
-    [ 2, "hybrid_petrol", 1580, 105, 77, "a", "f", 0, "", "", 2020, 2023 ],
+    [ 2, "hybrid_petrol", 1580, 0, 0, "a", "f", 0, "", "", 2020, 2023 ],
     [ 2, "lpg", 1591, 120, 88, "a", "f", 0, "", "", 2020, 2023 ],
-    [ 2, "petrol", 1598, 123, 90, "a", "f", 0, "", "", 2020, 2023 ],
-    [ 2, "petrol", 1598, 123, 90, "m", "f", 0, "", "", 2020, 2023 ],
-    [ 2, "petrol", 1598, 204, 150, "a", "f", 0, "", "", 2020, 2023 ],
-    [ 2, "petrol", 1598, 204, 150, "m", "f", 0, "", "", 2020, 2023 ],
-    [ 2, "petrol", 1998, 280, 206, "a", "f", 0, "", "", 2021, 2023 ],
-    [ 2, "petrol", 1998, 280, 206, "m", "f", 0, "", "", 2021, 2023 ],
-    [ 3, "diesel", 1582, 136, 100, "a", "f", 0, "", "", 2018, 2020 ],
-    [ 3, "diesel", 1582, 136, 100, "m", "f", 0, "", "", 2018, 2020 ],
+    [ 2, "petrol", 1598, 123, 90, "", "f", 0, "", "", 2020, 2023 ],
+    [ 2, "petrol", 1598, 204, 150, "", "f", 0, "", "", 2020, 2023 ],
+    [ 2, "petrol", 1998, 280, 206, "", "f", 0, "", "", 2021, 2023 ],
+    [ 3, "diesel", 1582, 136, 100, "", "f", 0, "", "", 2018, 2020 ],
     [ 3, "lpg", 1591, 120, 88, "a", "f", 0, "", "", 2018, 2020 ],
+    [ 3, "petrol", 1591, 204, 150, "", "f", 0, "", "", 2018, 2020 ],
     [ 3, "petrol", 1591, 204, 150, "a", "f", 0, "", "", 2018, 2020 ],
-    [ 3, "petrol", 1591, 204, 150, "m", "f", 0, "", "", 2018, 2020 ],
+    [ 3, "petrol", 1598, 123, 90, "", "f", 0, "", "", 2018, 2020 ],
     [ 3, "petrol", 1598, 123, 90, "a", "f", 0, "", "", 2018, 2020 ],
-    [ 3, "petrol", 1598, 123, 90, "m", "f", 0, "", "", 2018, 2020 ],
-    [ 4, "diesel", 1582, 136, 100, "a", "f", 0, "", "", 2015, 2018 ],
-    [ 4, "diesel", 1582, 136, 100, "m", "f", 0, "", "", 2015, 2018 ],
+    [ 4, "diesel", 1582, 136, 100, "", "f", 0, "", "", 2015, 2018 ],
     [ 4, "lpg", 1591, 120, 88, "a", "f", 0, "", "", 2015, 2018 ],
-    [ 4, "petrol", 1591, 0, 0, "a", "f", 0, "", "", 2015, 2018 ],
-    [ 4, "petrol", 1591, 0, 0, "m", "f", 0, "", "", 2015, 2018 ],
-    [ 4, "petrol", 1591, 204, 150, "a", "f", 0, "", "", 2016, 2018 ],
-    [ 4, "petrol", 1591, 204, 150, "m", "f", 0, "", "", 2016, 2018 ],
+    [ 4, "petrol", 1591, 0, 0, "", "f", 0, "", "", 2015, 2018 ],
+    [ 4, "petrol", 1591, 204, 150, "", "f", 0, "", "", 2016, 2018 ],
     [ 4, "petrol", 1999, 149, 110, "a", "f", 0, "", "", 2015, 2018 ],
+    [ 5, "diesel", 1582, 128, 94, "", "f", 0, "", "", 2013, 2015 ],
     [ 5, "diesel", 1582, 128, 94, "a", "f", 0, "", "", 2013, 2015 ],
-    [ 5, "diesel", 1582, 128, 94, "m", "f", 0, "", "", 2013, 2015 ],
-    [ 5, "lpg", 1591, 120, 88, "a", "f", 0, "", "", 2013, 2015 ],
-    [ 5, "lpg", 1591, 120, 88, "m", "f", 0, "", "", 2013, 2015 ],
+    [ 5, "lpg", 1591, 0, 0, "", "", 0, "", "", 2013, 2015 ],
+    [ 5, "petrol", 1591, 140, 103, "", "f", 0, "", "", 2013, 2015 ],
     [ 5, "petrol", 1591, 140, 103, "a", "f", 0, "", "", 2013, 2015 ],
-    [ 5, "petrol", 1591, 140, 103, "m", "f", 0, "", "", 2013, 2015 ],
     [ 5, "petrol", 1999, 175, 129, "a", "f", 0, "", "", 2013, 2015 ],
     [ 5, "petrol", 1999, 175, 129, "m", "f", 0, "", "", 2013, 2015 ],
-    [ 6, "lpg", 1591, 120, 88, "a", "f", 0, "", "", 2010, 2013 ],
-    [ 6, "lpg", 1591, 120, 88, "m", "f", 0, "", "", 2010, 2013 ],
+    [ 6, "lpg", 1591, 0, 0, "", "", 0, "", "", 2010, 2013 ],
+    [ 6, "petrol", 1591, 140, 103, "", "f", 0, "", "", 2010, 2013 ],
     [ 6, "petrol", 1591, 140, 103, "a", "f", 0, "", "", 2010, 2013 ],
-    [ 6, "petrol", 1591, 140, 103, "m", "f", 0, "", "", 2010, 2013 ],
     [ 6, "petrol", 1999, 175, 129, "a", "f", 0, "", "", 2013, 2013 ],
     [ 6, "petrol", 1999, 175, 129, "m", "f", 0, "", "", 2013, 2013 ],
-    [ 7, "diesel", 1582, 117, 86, "a", "f", 0, "", "", 2006, 2010 ],
-    [ 7, "diesel", 1582, 117, 86, "m", "f", 0, "", "", 2006, 2010 ],
-    [ 7, "petrol", 1591, 124, 91, "a", "f", 0, "", "", 2006, 2010 ],
-    [ 7, "petrol", 1591, 124, 91, "m", "f", 0, "", "", 2006, 2010 ],
-    [ 7, "petrol", 1975, 143, 105, "a", "f", 0, "", "", 2006, 2010 ],
-    [ 7, "petrol", 1975, 143, 105, "m", "f", 0, "", "", 2006, 2010 ]
+    [ 7, "diesel", 1582, 0, 0, "", "", 0, "", "", 2006, 2010 ],
+    [ 7, "petrol", 1591, 0, 0, "", "f", 0, "", "", 2006, 2010 ],
+    [ 7, "petrol", 1975, 143, 105, "", "f", 0, "", "", 2006, 2010 ]
    ],
    "trims": [
     [
@@ -182,360 +170,367 @@
    ],
    "proof": [
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "1.6 Kappa hybrid" ]
     },
     {
-     "engine": true,
      "power": false,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {
+      "power": "нет в источнике"
+     },
      "names": [ "2.0 Nu (improved) Atkinson MPI" ]
     },
     {
-     "engine": true,
-     "power": true,
+     "power": false,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {
+      "power": "гибрид: лист производителя не называет мощность системы"
+     },
      "names": [ "1.6 Kappa GDI hybrid (G4LE)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "1.6 Gamma LPI (L4FA)" ]
     },
     {
-     "engine": true,
      "power": true,
-     "gearbox": true,
+     "gearbox": false,
      "drive": true,
+     "engine": true,
+     "why": {
+      "gearbox": "в источнике несколько значений"
+     },
      "names": [ "Smartstream G1.6 MPi (G4FM)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Smartstream G1.6 MPi (G4FM)" ]
     },
     {
-     "engine": true,
      "power": true,
-     "gearbox": true,
+     "gearbox": false,
      "drive": true,
+     "engine": true,
+     "why": {
+      "gearbox": "в источнике несколько значений"
+     },
      "names": [ "2.0 T-GDI (Avante N, flat power)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "2.0 T-GDI (Avante N, flat power)" ]
     },
     {
-     "engine": true,
-     "power": true,
+     "power": false,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {
+      "power": "гибрид: лист производителя не называет мощность системы"
+     },
      "names": [ "1.6 Kappa GDI hybrid (G4LE)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "1.6 Gamma LPI (L4FA)" ]
     },
     {
-     "engine": true,
      "power": true,
-     "gearbox": true,
+     "gearbox": false,
      "drive": true,
+     "engine": true,
+     "why": {
+      "gearbox": "в источнике несколько значений"
+     },
      "names": [ "Smartstream G1.6 MPi (G4FM)" ]
     },
     {
-     "engine": true,
      "power": true,
-     "gearbox": true,
+     "gearbox": false,
      "drive": true,
-     "names": [ "Smartstream G1.6 MPi (G4FM)" ]
-    },
-    {
      "engine": true,
-     "power": true,
-     "gearbox": true,
-     "drive": true,
+     "why": {
+      "gearbox": "в источнике несколько значений"
+     },
      "names": [ "Smartstream G1.6 T-GDI (G4FP)" ]
     },
     {
-     "engine": true,
      "power": true,
-     "gearbox": true,
+     "gearbox": false,
      "drive": true,
-     "names": [ "Smartstream G1.6 T-GDI (G4FP)" ]
-    },
-    {
      "engine": true,
-     "power": true,
-     "gearbox": true,
-     "drive": true,
+     "why": {
+      "gearbox": "в источнике несколько значений"
+     },
      "names": [ "2.0 T-GDI (Avante N, flat power)" ]
     },
     {
-     "engine": true,
      "power": true,
-     "gearbox": true,
+     "gearbox": false,
      "drive": true,
-     "names": [ "2.0 T-GDI (Avante N, flat power)" ]
-    },
-    {
      "engine": true,
-     "power": true,
-     "gearbox": true,
-     "drive": true,
+     "why": {
+      "gearbox": "в источнике несколько значений"
+     },
      "names": [ "1.6 U II VGT (D4FB)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
-     "names": [ "1.6 U II VGT (D4FB)" ]
-    },
-    {
      "engine": true,
-     "power": true,
-     "gearbox": true,
-     "drive": true,
+     "why": {},
      "names": [ "1.6 Gamma LPI (L4FA)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": false,
      "drive": true,
+     "engine": true,
+     "why": {
+      "gearbox": "в источнике несколько значений"
+     },
      "names": [ "1.6 Gamma GDI turbo (G4FJ)" ]
     },
     {
+     "power": true,
+     "gearbox": true,
+     "drive": true,
      "engine": true,
+     "why": {},
+     "names": [ "1.6 Gamma GDI turbo (G4FJ)" ]
+    },
+    {
      "power": true,
      "gearbox": false,
      "drive": true,
-     "names": [ "1.6 Gamma GDI turbo (G4FJ)" ]
-    },
-    {
      "engine": true,
-     "power": true,
-     "gearbox": true,
-     "drive": true,
+     "why": {
+      "gearbox": "в источнике несколько значений"
+     },
      "names": [ "Smartstream G1.6 MPi (G4FM)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Smartstream G1.6 MPi (G4FM)" ]
     },
     {
-     "engine": true,
      "power": true,
-     "gearbox": true,
+     "gearbox": false,
      "drive": true,
+     "engine": true,
+     "why": {
+      "gearbox": "в источнике несколько значений"
+     },
      "names": [ "1.6 U II VGT (D4FB)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
-     "names": [ "1.6 U II VGT (D4FB)" ]
-    },
-    {
      "engine": true,
-     "power": true,
-     "gearbox": true,
-     "drive": true,
+     "why": {},
      "names": [ "1.6 Gamma LPI (L4FA)" ]
     },
     {
-     "engine": true,
      "power": false,
      "gearbox": false,
      "drive": true,
+     "engine": true,
+     "why": {
+      "gearbox": "в источнике несколько значений",
+      "power": "нет в источнике"
+     },
      "names": [ "1.6 Gamma GDI (G4FD)" ]
     },
     {
-     "engine": true,
-     "power": false,
-     "gearbox": false,
-     "drive": true,
-     "names": [ "1.6 Gamma GDI (G4FD)" ]
-    },
-    {
-     "engine": true,
      "power": true,
      "gearbox": false,
      "drive": true,
+     "engine": true,
+     "why": {
+      "gearbox": "в источнике несколько значений"
+     },
      "names": [ "1.6 Gamma GDI turbo (G4FJ)" ]
     },
     {
-     "engine": true,
-     "power": true,
-     "gearbox": false,
-     "drive": true,
-     "names": [ "1.6 Gamma GDI turbo (G4FJ)" ]
-    },
-    {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "2.0 Nu MPI (G4NH)" ]
     },
     {
-     "engine": true,
      "power": true,
-     "gearbox": true,
+     "gearbox": false,
      "drive": true,
+     "engine": true,
+     "why": {
+      "gearbox": "в источнике несколько значений"
+     },
      "names": [ "1.6 U II VGT (D4FB)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "1.6 U II VGT (D4FB)" ]
     },
     {
-     "engine": true,
      "power": false,
      "gearbox": false,
      "drive": false,
+     "engine": true,
+     "why": {
+      "gearbox": "в источнике несколько значений",
+      "power": "один источник",
+      "drive": "один источник"
+     },
      "names": [ "1.6 Gamma LPI (L4FA)" ]
     },
     {
+     "power": true,
+     "gearbox": false,
+     "drive": true,
      "engine": true,
+     "why": {
+      "gearbox": "в источнике несколько значений"
+     },
+     "names": [ "1.6 Gamma GDI (G4FD)" ]
+    },
+    {
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "engine": true,
+     "why": {},
+     "names": [ "1.6 Gamma GDI (G4FD)" ]
+    },
+    {
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "engine": true,
+     "why": {},
+     "names": [ "2.0 Nu GDI (G4NC)" ]
+    },
+    {
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "engine": true,
+     "why": {},
+     "names": [ "2.0 Nu GDI (G4NC)" ]
+    },
+    {
      "power": false,
      "gearbox": false,
      "drive": false,
+     "engine": true,
+     "why": {
+      "gearbox": "в источнике несколько значений",
+      "power": "один источник",
+      "drive": "один источник"
+     },
      "names": [ "1.6 Gamma LPI (L4FA)" ]
     },
     {
-     "engine": true,
      "power": true,
-     "gearbox": true,
+     "gearbox": false,
      "drive": true,
+     "engine": true,
+     "why": {
+      "gearbox": "в источнике несколько значений"
+     },
      "names": [ "1.6 Gamma GDI (G4FD)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "1.6 Gamma GDI (G4FD)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "2.0 Nu GDI (G4NC)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "2.0 Nu GDI (G4NC)" ]
     },
     {
-     "engine": true,
      "power": false,
      "gearbox": false,
      "drive": false,
-     "names": [ "1.6 Gamma LPI (L4FA)" ]
-    },
-    {
      "engine": true,
-     "power": false,
-     "gearbox": false,
-     "drive": false,
-     "names": [ "1.6 Gamma LPI (L4FA)" ]
-    },
-    {
-     "engine": true,
-     "power": true,
-     "gearbox": true,
-     "drive": true,
-     "names": [ "1.6 Gamma GDI (G4FD)" ]
-    },
-    {
-     "engine": true,
-     "power": true,
-     "gearbox": true,
-     "drive": true,
-     "names": [ "1.6 Gamma GDI (G4FD)" ]
-    },
-    {
-     "engine": true,
-     "power": true,
-     "gearbox": true,
-     "drive": true,
-     "names": [ "2.0 Nu GDI (G4NC)" ]
-    },
-    {
-     "engine": true,
-     "power": true,
-     "gearbox": true,
-     "drive": true,
-     "names": [ "2.0 Nu GDI (G4NC)" ]
-    },
-    {
-     "engine": true,
-     "power": false,
-     "gearbox": false,
-     "drive": false,
+     "why": {
+      "gearbox": "в источнике несколько значений",
+      "power": "один источник",
+      "drive": "один источник"
+     },
      "names": [ "1.6 U VGT (D4FB)" ]
     },
     {
-     "engine": true,
      "power": false,
      "gearbox": false,
-     "drive": false,
-     "names": [ "1.6 U VGT (D4FB)" ]
-    },
-    {
-     "engine": true,
-     "power": true,
-     "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {
+      "gearbox": "в источнике несколько значений",
+      "power": "расходится с листом производителя"
+     },
      "names": [ "1.6 Gamma MPI (G4FC)" ]
     },
     {
-     "engine": true,
      "power": true,
-     "gearbox": true,
+     "gearbox": false,
      "drive": true,
-     "names": [ "1.6 Gamma MPI (G4FC)" ]
-    },
-    {
      "engine": true,
-     "power": true,
-     "gearbox": true,
-     "drive": true,
-     "names": [ "2.0 Beta II (G4GC)" ]
-    },
-    {
-     "engine": true,
-     "power": true,
-     "gearbox": true,
-     "drive": true,
+     "why": {
+      "gearbox": "в источнике несколько значений"
+     },
      "names": [ "2.0 Beta II (G4GC)" ]
     }
    ],
@@ -553,9 +548,9 @@
     [ "Casper AX1", "pre", 2021, 2024, "Casper", null ]
    ],
    "versions": [
-    [ 0, "petrol", 0, 100, 74, "a", "f", 0, "", "", 2024, null ],
+    [ 0, "petrol", 0, 0, 0, "a", "f", 0, "", "", 2024, null ],
     [ 0, "petrol", 998, 76, 56, "a", "f", 0, "", "", 2024, null ],
-    [ 1, "petrol", 0, 100, 74, "a", "f", 0, "", "", 2021, 2024 ],
+    [ 1, "petrol", 0, 0, 0, "a", "f", 0, "", "", 2021, 2024 ],
     [ 1, "petrol", 998, 76, 56, "a", "f", 0, "", "", 2021, 2024 ]
    ],
    "trims": [
@@ -589,31 +584,39 @@
    ],
    "proof": [
     {
-     "engine": true,
      "power": false,
      "gearbox": true,
-     "drive": false,
+     "drive": true,
+     "engine": true,
+     "why": {
+      "power": "расходится с листом производителя"
+     },
      "names": [ "Kappa 1.0 T-GDi (G3LC), 'Active'" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Smartstream G1.0 MPi (G3LD)" ]
     },
     {
-     "engine": true,
      "power": false,
      "gearbox": true,
-     "drive": false,
+     "drive": true,
+     "engine": true,
+     "why": {
+      "power": "расходится с листом производителя"
+     },
      "names": [ "Kappa 1.0 T-GDi (G3LC), 'Active'" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Smartstream G1.0 MPi (G3LD)" ]
     }
    ],
@@ -642,41 +645,41 @@
     [ 0, "petrol", 2497, 198, 146, "a", "f", 0, "", "", 2026, null ],
     [ 0, "petrol", 3470, 300, 221, "a", "4", 0, "", "", 2026, null ],
     [ 0, "petrol", 3470, 300, 221, "a", "f", 0, "", "", 2026, null ],
-    [ 1, "hybrid_petrol", 1598, 230, 169, "a", "f", 0, "", "", 2022, 2026 ],
+    [ 1, "hybrid_petrol", 1598, 0, 0, "a", "f", 0, "", "", 2022, 2026 ],
     [ 1, "lpg", 3470, 240, 177, "a", "f", 0, "", "", 2022, 2026 ],
     [ 1, "petrol", 2497, 198, 146, "a", "f", 0, "", "", 2022, 2026 ],
     [ 1, "petrol", 3470, 300, 221, "a", "4", 0, "", "", 2022, 2026 ],
     [ 1, "petrol", 3470, 300, 221, "a", "f", 0, "", "", 2022, 2026 ],
-    [ 2, "hybrid_petrol", 2359, 159, 117, "a", "f", 0, "", "", 2019, 2022 ],
+    [ 2, "hybrid_petrol", 2359, 0, 0, "a", "f", 0, "", "", 2019, 2022 ],
     [ 2, "lpg", 2999, 235, 173, "a", "f", 0, "", "", 2019, 2022 ],
     [ 2, "petrol", 2497, 198, 146, "a", "f", 0, "", "", 2019, 2022 ],
     [ 2, "petrol", 3342, 290, 213, "a", "f", 0, "", "", 2019, 2022 ],
-    [ 3, "diesel", 2199, 202, 149, "a", "f", 0, "", "", 2016, 2019 ],
-    [ 3, "hybrid_petrol", 2359, 159, 117, "a", "f", 0, "", "", 2017, 2019 ],
+    [ 3, "diesel", 2199, 0, 0, "", "", 0, "", "", 2016, 2019 ],
+    [ 3, "hybrid_petrol", 2359, 0, 0, "a", "f", 0, "", "", 2017, 2019 ],
     [ 3, "lpg", 2999, 235, 173, "a", "f", 0, "", "", 2016, 2019 ],
     [ 3, "petrol", 2359, 190, 140, "a", "f", 0, "", "", 2016, 2019 ],
     [ 3, "petrol", 2999, 266, 196, "a", "f", 0, "", "", 2016, 2019 ],
     [ 3, "petrol", 3342, 290, 213, "a", "f", 0, "", "", 2016, 2019 ],
-    [ 4, "diesel", 2199, 202, 149, "a", "f", 0, "", "", 2014, 2016 ],
-    [ 4, "hybrid_petrol", 2359, 159, 117, "a", "f", 0, "", "", 2014, 2016 ],
-    [ 4, "lpg", 2999, 235, 173, "a", "f", 0, "", "", 2014, 2016 ],
+    [ 4, "diesel", 2199, 0, 0, "", "", 0, "", "", 2014, 2016 ],
+    [ 4, "hybrid_petrol", 2359, 0, 0, "", "", 0, "", "", 2014, 2016 ],
+    [ 4, "lpg", 2999, 0, 0, "", "", 0, "", "", 2014, 2016 ],
     [ 4, "petrol", 2359, 201, 148, "a", "f", 0, "", "", 2014, 2016 ],
     [ 4, "petrol", 2999, 270, 199, "a", "f", 0, "", "", 2014, 2016 ],
-    [ 5, "hybrid_petrol", 2359, 159, 117, "a", "f", 0, "", "", 2013, 2014 ],
-    [ 5, "lpg", 2999, 235, 173, "a", "f", 0, "", "", 2011, 2014 ],
+    [ 5, "hybrid_petrol", 2359, 0, 0, "", "", 0, "", "", 2013, 2014 ],
+    [ 5, "lpg", 2999, 0, 0, "", "", 0, "", "", 2011, 2014 ],
     [ 5, "petrol", 2359, 201, 148, "a", "f", 0, "", "", 2011, 2014 ],
     [ 5, "petrol", 2999, 270, 199, "a", "f", 0, "", "", 2011, 2014 ],
-    [ 5, "petrol", 3342, 294, 216, "a", "f", 0, "", "", 2011, 2014 ],
-    [ 6, "lpg", 2656, 165, 121, "a", "f", 0, "", "", 2008, 2009 ],
-    [ 6, "petrol", 2359, 179, 132, "a", "f", 0, "", "", 2008, 2009 ],
-    [ 6, "petrol", 2656, 192, 141, "a", "f", 0, "", "", 2009, 2009 ],
-    [ 6, "petrol", 2656, 195, 143, "a", "f", 0, "", "", 2008, 2008 ],
+    [ 5, "petrol", 3342, 0, 0, "a", "f", 0, "", "", 2011, 2014 ],
+    [ 6, "lpg", 2656, 0, 0, "", "", 0, "", "", 2008, 2009 ],
+    [ 6, "petrol", 2359, 179, 132, "", "f", 0, "", "", 2008, 2009 ],
+    [ 6, "petrol", 2656, 192, 141, "", "f", 0, "", "", 2009, 2009 ],
+    [ 6, "petrol", 2656, 195, 143, "", "f", 0, "", "", 2008, 2008 ],
     [ 6, "petrol", 3342, 259, 190, "a", "f", 0, "", "", 2008, 2009 ],
-    [ 7, "lpg", 2656, 165, 121, "a", "f", 0, "", "", 2005, 2008 ],
-    [ 7, "petrol", 2359, 179, 132, "a", "f", 0, "", "", 2007, 2008 ],
-    [ 7, "petrol", 2656, 195, 143, "a", "f", 0, "", "", 2005, 2008 ],
+    [ 7, "lpg", 2656, 0, 0, "", "", 0, "", "", 2005, 2008 ],
+    [ 7, "petrol", 2359, 179, 132, "", "f", 0, "", "", 2007, 2008 ],
+    [ 7, "petrol", 2656, 195, 143, "", "f", 0, "", "", 2005, 2008 ],
     [ 7, "petrol", 3342, 259, 190, "a", "f", 0, "", "", 2005, 2008 ],
-    [ 7, "petrol", 3778, 264, 194, "a", "f", 0, "", "", 2005, 2008 ]
+    [ 7, "petrol", 3778, 0, 0, "a", "f", 0, "", "", 2005, 2008 ]
    ],
    "trims": [
     [
@@ -784,283 +787,375 @@
    ],
    "proof": [
     {
-     "engine": true,
-     "power": false,
+     "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Smartstream G1.6 T-GDI hybrid" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Smartstream L3.5 LPi V6" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Smartstream G2.5 GDI" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Smartstream G3.5 GDI V6" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Smartstream G3.5 GDI V6" ]
     },
     {
-     "engine": true,
      "power": false,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {
+      "power": "гибрид: лист производителя не называет мощность системы"
+     },
      "names": [ "Smartstream G1.6 T-GDI hybrid" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Smartstream L3.5 LPi V6" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Smartstream G2.5 GDI" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Smartstream G3.5 GDI V6" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Smartstream G3.5 GDI V6" ]
     },
     {
-     "engine": true,
-     "power": true,
+     "power": false,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {
+      "power": "гибрид: лист производителя не называет мощность системы"
+     },
      "names": [ "2.4 Theta II MPI hybrid (G4KK)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "3.0 V6 Lambda II LPI (L6DB)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Smartstream G2.5 GDI (G4KN)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "3.3 V6 Lambda II GDI (G6DH)" ]
     },
     {
-     "engine": true,
      "power": false,
      "gearbox": false,
      "drive": false,
+     "engine": true,
+     "why": {
+      "power": "один источник",
+      "gearbox": "один источник",
+      "drive": "один источник"
+     },
      "names": [ "2.2 R e-VGT (D4HB)" ]
     },
     {
-     "engine": true,
-     "power": true,
+     "power": false,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {
+      "power": "гибрид: лист производителя не называет мощность системы"
+     },
      "names": [ "2.4 Theta II MPI hybrid (G4KK)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "3.0 V6 Lambda II LPI (L6DB)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "2.4 Theta II GDI (G4KJ)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "3.0 V6 Lambda II GDI (G6DG)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "3.3 V6 Lambda II GDI (G6DH)" ]
     },
     {
-     "engine": true,
      "power": false,
      "gearbox": false,
      "drive": false,
+     "engine": true,
+     "why": {
+      "power": "один источник",
+      "gearbox": "один источник",
+      "drive": "один источник"
+     },
      "names": [ "2.2 R e-VGT (D4HB)" ]
     },
     {
-     "engine": false,
      "power": false,
      "gearbox": false,
      "drive": false,
+     "engine": false,
+     "why": {
+      "power": "гибрид: лист производителя не называет мощность системы",
+      "gearbox": "один источник",
+      "drive": "один источник"
+     },
      "names": [ "2.4 Theta II MPI hybrid (G4KK)" ]
     },
     {
-     "engine": true,
      "power": false,
      "gearbox": false,
      "drive": false,
+     "engine": true,
+     "why": {
+      "power": "один источник",
+      "gearbox": "один источник",
+      "drive": "один источник"
+     },
      "names": [ "3.0 V6 Lambda II LPI (L6DB)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "2.4 Theta II GDI (G4KJ)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "3.0 V6 Lambda II GDI (G6DG)" ]
     },
     {
-     "engine": false,
      "power": false,
      "gearbox": false,
      "drive": false,
+     "engine": false,
+     "why": {
+      "power": "гибрид: лист производителя не называет мощность системы",
+      "gearbox": "один источник",
+      "drive": "один источник"
+     },
      "names": [ "2.4 Theta II MPI hybrid (G4KK)" ]
     },
     {
-     "engine": true,
      "power": false,
      "gearbox": false,
      "drive": false,
+     "engine": true,
+     "why": {
+      "power": "один источник",
+      "gearbox": "один источник",
+      "drive": "один источник"
+     },
      "names": [ "3.0 V6 Lambda II LPI (L6DB)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "2.4 Theta II GDI (G4KJ)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "3.0 V6 Lambda II GDI (G6DG)" ]
     },
     {
-     "engine": true,
      "power": false,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {
+      "power": "один источник"
+     },
      "names": [ "3.3 V6 Lambda GDI (G6DH)" ]
     },
     {
-     "engine": true,
      "power": false,
      "gearbox": false,
      "drive": false,
+     "engine": true,
+     "why": {
+      "power": "один источник",
+      "gearbox": "один источник",
+      "drive": "один источник"
+     },
      "names": [ "2.7 V6 Mu LPI (L6EA)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": false,
      "drive": true,
+     "engine": true,
+     "why": {
+      "gearbox": "один источник"
+     },
      "names": [ "2.4 Theta (G4KC) / Theta II (G4KE)" ]
     },
     {
-     "engine": true,
-     "power": false,
-     "gearbox": false,
-     "drive": true,
-     "names": [ "2.7 V6 Mu (G6EA)" ]
-    },
-    {
-     "engine": true,
      "power": true,
      "gearbox": false,
      "drive": true,
+     "engine": true,
+     "why": {
+      "gearbox": "один источник"
+     },
      "names": [ "2.7 V6 Mu (G6EA)" ]
     },
     {
+     "power": true,
+     "gearbox": false,
+     "drive": true,
      "engine": true,
+     "why": {
+      "gearbox": "один источник"
+     },
+     "names": [ "2.7 V6 Mu (G6EA)" ]
+    },
+    {
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "3.3 V6 Lambda (G6DB)" ]
     },
     {
-     "engine": true,
      "power": false,
      "gearbox": false,
      "drive": false,
+     "engine": true,
+     "why": {
+      "power": "один источник",
+      "gearbox": "один источник",
+      "drive": "один источник"
+     },
      "names": [ "2.7 V6 Mu LPI (L6EA)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": false,
      "drive": true,
+     "engine": true,
+     "why": {
+      "gearbox": "один источник"
+     },
      "names": [ "2.4 Theta (G4KC) / Theta II (G4KE)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": false,
      "drive": true,
+     "engine": true,
+     "why": {
+      "gearbox": "один источник"
+     },
      "names": [ "2.7 V6 Mu (G6EA)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "3.3 V6 Lambda (G6DB)" ]
     },
     {
-     "engine": true,
      "power": false,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {
+      "power": "один источник"
+     },
      "names": [ "3.8 V6 Lambda (G6DA)" ]
     }
    ],
@@ -1081,13 +1176,13 @@
     [ 0, "electric", 0, 228, 168, "", "r", 0, "", "", 2024, null ],
     [ 0, "electric", 0, 325, 239, "", "4", 0, "", "", 2024, null ],
     [ 0, "electric", 0, 609, 448, "", "4", 0, "", "", 2024, null ],
+    [ 1, "electric", 0, 0, 0, "", "4", 0, "", "", 2021, 2022 ],
+    [ 1, "electric", 0, 0, 0, "", "4", 0, "", "", 2021, 2024 ],
     [ 1, "electric", 0, 0, 0, "", "4", 0, "", "", 2022, 2024 ],
+    [ 1, "electric", 0, 0, 0, "", "r", 0, "", "", 2021, 2022 ],
     [ 1, "electric", 0, 0, 0, "", "r", 0, "", "", 2022, 2024 ],
     [ 1, "electric", 0, 170, 125, "", "r", 0, "", "", 2021, 2024 ],
-    [ 1, "electric", 0, 218, 160, "", "r", 0, "", "", 2021, 2022 ],
-    [ 1, "electric", 0, 235, 173, "", "4", 0, "", "", 2021, 2024 ],
-    [ 1, "electric", 0, 306, 225, "", "4", 0, "", "", 2021, 2022 ],
-    [ 1, "electric", 0, 609, 448, "", "4", 0, "", "", 2021, 2024 ]
+    [ 1, "electric", 0, 235, 173, "", "4", 0, "", "", 2021, 2024 ]
    ],
    "trims": [
     [
@@ -1101,74 +1196,109 @@
    "bodies": [],
    "proof": [
     {
-     "engine": true,
      "power": true,
-     "gearbox": true,
+     "gearbox": false,
      "drive": true,
+     "engine": true,
+     "why": {
+      "gearbox": "нет в источнике"
+     },
      "names": [ "84.0 kWh, 2WD (facelift)" ]
     },
     {
-     "engine": true,
      "power": true,
-     "gearbox": true,
+     "gearbox": false,
      "drive": true,
+     "engine": true,
+     "why": {
+      "gearbox": "нет в источнике"
+     },
      "names": [ "84.0 kWh, AWD (facelift)" ]
     },
     {
-     "engine": true,
      "power": true,
-     "gearbox": true,
+     "gearbox": false,
      "drive": true,
+     "engine": true,
+     "why": {
+      "gearbox": "нет в источнике"
+     },
      "names": [ "Ioniq 5 N, 84 kWh dual motor" ]
     },
     {
-     "engine": true,
      "power": false,
-     "gearbox": true,
+     "gearbox": false,
      "drive": true,
-     "names": [ "Long Range 77.4 kWh (2022 update)" ]
-    },
-    {
      "engine": true,
-     "power": false,
-     "gearbox": true,
-     "drive": true,
-     "names": [ "Long Range 77.4 kWh (2022 update)" ]
-    },
-    {
-     "engine": true,
-     "power": true,
-     "gearbox": true,
-     "drive": true,
-     "names": [ "Standard 58.0 kWh, 2WD" ]
-    },
-    {
-     "engine": true,
-     "power": true,
-     "gearbox": true,
-     "drive": true,
-     "names": [ "Long Range 72.6 kWh, 2WD" ]
-    },
-    {
-     "engine": true,
-     "power": true,
-     "gearbox": true,
-     "drive": true,
-     "names": [ "Standard 58.0 kWh, AWD" ]
-    },
-    {
-     "engine": true,
-     "power": true,
-     "gearbox": true,
-     "drive": true,
+     "why": {
+      "power": "расходится с листом производителя",
+      "gearbox": "нет в источнике"
+     },
      "names": [ "Long Range 72.6 kWh, AWD" ]
     },
     {
-     "engine": true,
-     "power": true,
-     "gearbox": true,
+     "power": false,
+     "gearbox": false,
      "drive": true,
+     "engine": true,
+     "why": {
+      "power": "расходится с листом производителя",
+      "gearbox": "нет в источнике"
+     },
      "names": [ "Ioniq 5 N, 84 kWh dual motor" ]
+    },
+    {
+     "power": false,
+     "gearbox": false,
+     "drive": true,
+     "engine": true,
+     "why": {
+      "power": "нет в источнике",
+      "gearbox": "нет в источнике"
+     },
+     "names": [ "Long Range 77.4 kWh (2022 update)" ]
+    },
+    {
+     "power": false,
+     "gearbox": false,
+     "drive": true,
+     "engine": true,
+     "why": {
+      "power": "расходится с листом производителя",
+      "gearbox": "нет в источнике"
+     },
+     "names": [ "Long Range 72.6 kWh, 2WD" ]
+    },
+    {
+     "power": false,
+     "gearbox": false,
+     "drive": true,
+     "engine": true,
+     "why": {
+      "power": "нет в источнике",
+      "gearbox": "нет в источнике"
+     },
+     "names": [ "Long Range 77.4 kWh (2022 update)" ]
+    },
+    {
+     "power": true,
+     "gearbox": false,
+     "drive": true,
+     "engine": true,
+     "why": {
+      "gearbox": "нет в источнике"
+     },
+     "names": [ "Standard 58.0 kWh, 2WD" ]
+    },
+    {
+     "power": true,
+     "gearbox": false,
+     "drive": true,
+     "engine": true,
+     "why": {
+      "gearbox": "нет в источнике"
+     },
+     "names": [ "Standard 58.0 kWh, AWD" ]
     }
    ],
    "notes": {
@@ -1193,21 +1323,21 @@
    "versions": [
     [ 0, "electric", 0, 135, 99, "", "", 0, "", "", 2023, null ],
     [ 0, "electric", 0, 203, 150, "", "", 0, "", "", 2023, null ],
-    [ 0, "hybrid_petrol", 1580, 141, 104, "a", "", 0, "", "", 2023, null ],
+    [ 0, "hybrid_petrol", 1580, 0, 0, "a", "", 0, "", "", 2023, null ],
     [ 0, "petrol", 1598, 198, 146, "a", "4", 0, "", "", 2023, null ],
     [ 0, "petrol", 1598, 198, 146, "a", "f", 0, "", "", 2023, null ],
     [ 0, "petrol", 1999, 149, 110, "a", "f", 0, "", "", 2023, null ],
-    [ 1, "hybrid_petrol", 1580, 105, 77, "a", "f", 0, "", "", 2020, 2023 ],
+    [ 1, "hybrid_petrol", 1580, 0, 0, "a", "f", 0, "", "", 2020, 2023 ],
     [ 1, "petrol", 1598, 198, 146, "a", "4", 0, "", "", 2020, 2023 ],
     [ 1, "petrol", 1598, 198, 146, "a", "f", 0, "", "", 2020, 2023 ],
-    [ 1, "petrol", 1998, 280, 206, "a", "", 0, "", "", 2021, 2023 ],
+    [ 1, "petrol", 1998, 0, 0, "a", "", 0, "", "", 2021, 2023 ],
     [ 1, "petrol", 1999, 149, 110, "a", "4", 0, "", "", 2021, 2023 ],
     [ 1, "petrol", 1999, 149, 110, "a", "f", 0, "", "", 2021, 2023 ],
     [ 2, "diesel", 1582, 136, 100, "a", "4", 0, "", "", 2017, 2020 ],
     [ 2, "diesel", 1582, 136, 100, "a", "f", 0, "", "", 2017, 2020 ],
     [ 2, "electric", 0, 136, 100, "", "f", 0, "", "", 2017, 2020 ],
     [ 2, "electric", 0, 204, 150, "", "f", 0, "", "", 2018, 2020 ],
-    [ 2, "hybrid_petrol", 1580, 105, 77, "a", "f", 0, "", "", 2019, 2020 ],
+    [ 2, "hybrid_petrol", 1580, 0, 0, "a", "f", 0, "", "", 2019, 2020 ],
     [ 2, "petrol", 1591, 177, 130, "a", "4", 0, "", "", 2017, 2020 ],
     [ 2, "petrol", 1591, 177, 130, "a", "f", 0, "", "", 2017, 2020 ]
    ],
@@ -1249,136 +1379,175 @@
    ],
    "proof": [
     {
-     "engine": true,
      "power": true,
-     "gearbox": true,
+     "gearbox": false,
      "drive": false,
+     "engine": true,
+     "why": {
+      "gearbox": "нет в источнике",
+      "drive": "нет в источнике"
+     },
      "names": [ "Standard 48.6 kWh" ]
     },
     {
-     "engine": true,
      "power": true,
-     "gearbox": true,
+     "gearbox": false,
      "drive": false,
+     "engine": true,
+     "why": {
+      "gearbox": "нет в источнике",
+      "drive": "нет в источнике"
+     },
      "names": [ "Long Range 64.8 kWh" ]
     },
     {
-     "engine": true,
      "power": false,
      "gearbox": true,
      "drive": false,
+     "engine": true,
+     "why": {
+      "power": "гибрид: лист производителя не называет мощность системы",
+      "drive": "нет в источнике"
+     },
      "names": [ "Smartstream G1.6 GDi Hybrid" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Smartstream G1.6 T-GDi" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Smartstream G1.6 T-GDi" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Smartstream G2.0 MPi (Atkinson)" ]
     },
     {
-     "engine": true,
-     "power": true,
+     "power": false,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {
+      "power": "гибрид: лист производителя не называет мощность системы"
+     },
      "names": [ "Kappa 1.6 GDi HEV (G4LE) + 32 kW motor" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Smartstream G1.6 T-GDi" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Smartstream G1.6 T-GDi" ]
     },
     {
-     "engine": true,
-     "power": true,
+     "power": false,
      "gearbox": true,
      "drive": false,
+     "engine": true,
+     "why": {
+      "power": "расходится с листом производителя",
+      "drive": "нет в источнике"
+     },
      "names": [ "Theta II 2.0 T-GDi (Kona N)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Nu 2.0 MPi Atkinson (G4NS)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Nu 2.0 MPi Atkinson (G4NS)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "U2 1.6 CRDi (D4FB), later D4FE 1598 cc" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "U2 1.6 CRDi (D4FB), later D4FE 1598 cc" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": false,
      "drive": true,
+     "engine": true,
+     "why": {
+      "gearbox": "нет в источнике"
+     },
      "names": [ "Electric 39.2 kWh (прайс-лист)" ]
     },
     {
-     "engine": true,
      "power": true,
-     "gearbox": true,
+     "gearbox": false,
      "drive": true,
+     "engine": true,
+     "why": {
+      "gearbox": "нет в источнике"
+     },
      "names": [ "64 kWh battery (Electric / Electric SEL in English table)" ]
     },
     {
-     "engine": true,
-     "power": true,
+     "power": false,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {
+      "power": "гибрид: лист производителя не называет мощность системы"
+     },
      "names": [ "Kappa 1.6 GDi HEV (G4LE) + 32 kW motor" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Gamma 1.6 T-GDi (G4FJ)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Gamma 1.6 T-GDi (G4FJ)" ]
     }
    ],
@@ -1402,8 +1571,8 @@
     [ "Palisade LX2", "pre", 2018, 2022, "Palisade", null ]
    ],
    "versions": [
-    [ 0, "hybrid_petrol", 2497, 262, 193, "a", "4", 0, "", "", 2024, null ],
-    [ 0, "hybrid_petrol", 2497, 262, 193, "a", "f", 0, "", "", 2024, null ],
+    [ 0, "hybrid_petrol", 2497, 0, 0, "a", "4", 0, "", "", 2024, null ],
+    [ 0, "hybrid_petrol", 2497, 0, 0, "a", "f", 0, "", "", 2024, null ],
     [ 0, "hybrid_petrol", 2497, 334, 246, "a", "4", 0, "", "", 2024, null ],
     [ 0, "hybrid_petrol", 2497, 334, 246, "a", "f", 0, "", "", 2024, null ],
     [ 0, "petrol", 2497, 281, 207, "a", "4", 0, "", "", 2024, null ],
@@ -1464,101 +1633,119 @@
    ],
    "proof": [
     {
-     "engine": true,
-     "power": true,
+     "power": false,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {
+      "power": "гибрид: лист производителя не называет мощность системы"
+     },
      "names": [ "Smartstream G2.5 T-GDi Hybrid (engine output; 1.65 kWh battery)" ]
     },
     {
-     "engine": true,
-     "power": true,
+     "power": false,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {
+      "power": "гибрид: лист производителя не называет мощность системы"
+     },
      "names": [ "Smartstream G2.5 T-GDi Hybrid (engine output; 1.65 kWh battery)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Smartstream G2.5 T-GDi Hybrid (system output)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Smartstream G2.5 T-GDi Hybrid (system output)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Smartstream G2.5 T-GDi (Theta III, MPI+GDI dual injection)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Smartstream G2.5 T-GDi (Theta III, MPI+GDI dual injection)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "R 2.2 e-VGT (D4HB)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "R 2.2 e-VGT (D4HB)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Lambda II 3.8 GDi V6 Atkinson (G6DN)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Lambda II 3.8 GDi V6 Atkinson (G6DN)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "R 2.2 e-VGT (D4HB)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "R 2.2 e-VGT (D4HB)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Lambda II 3.8 GDi V6 Atkinson (G6DN)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Lambda II 3.8 GDi V6 Atkinson (G6DN)" ]
     }
    ],
@@ -1587,8 +1774,8 @@
     [ 0, "petrol", 2497, 281, 207, "a", "f", 0, "", "", 2023, null ],
     [ 1, "diesel", 2151, 202, 149, "a", "4", 0, "", "", 2020, 2023 ],
     [ 1, "diesel", 2151, 202, 149, "a", "f", 0, "", "", 2020, 2023 ],
-    [ 1, "hybrid_petrol", 1598, 230, 169, "a", "4", 0, "", "", 2021, 2023 ],
-    [ 1, "hybrid_petrol", 1598, 230, 169, "a", "f", 0, "", "", 2021, 2023 ],
+    [ 1, "hybrid_petrol", 1598, 0, 0, "a", "4", 0, "", "", 2021, 2023 ],
+    [ 1, "hybrid_petrol", 1598, 0, 0, "a", "f", 0, "", "", 2021, 2023 ],
     [ 1, "petrol", 2497, 281, 207, "a", "4", 0, "", "", 2020, 2023 ],
     [ 1, "petrol", 2497, 281, 207, "a", "f", 0, "", "", 2020, 2023 ],
     [ 2, "diesel", 1995, 186, 137, "a", "4", 0, "", "", 2018, 2020 ],
@@ -1597,30 +1784,20 @@
     [ 2, "diesel", 2199, 202, 149, "a", "f", 0, "", "", 2018, 2020 ],
     [ 2, "petrol", 1998, 235, 173, "a", "4", 0, "", "", 2018, 2020 ],
     [ 2, "petrol", 1998, 235, 173, "a", "f", 0, "", "", 2018, 2020 ],
-    [ 3, "diesel", 1995, 186, 137, "a", "4", 0, "", "", 2015, 2018 ],
-    [ 3, "diesel", 1995, 186, 137, "a", "f", 0, "", "", 2015, 2018 ],
-    [ 3, "diesel", 2199, 202, 149, "a", "4", 0, "", "", 2015, 2018 ],
-    [ 3, "diesel", 2199, 202, 149, "a", "f", 0, "", "", 2015, 2018 ],
-    [ 3, "petrol", 1998, 240, 177, "a", "4", 0, "", "", 2017, 2018 ],
+    [ 3, "diesel", 1995, 186, 137, "a", "", 0, "", "", 2015, 2018 ],
+    [ 3, "diesel", 2199, 202, 149, "a", "", 0, "", "", 2015, 2018 ],
+    [ 3, "petrol", 1998, 240, 177, "a", "", 0, "", "", 2017, 2018 ],
     [ 3, "petrol", 1998, 240, 177, "a", "f", 0, "", "", 2017, 2018 ],
     [ 4, "diesel", 1995, 184, 135, "a", "4", 0, "", "", 2012, 2015 ],
     [ 4, "diesel", 1995, 184, 135, "a", "f", 0, "", "", 2012, 2015 ],
-    [ 4, "diesel", 2199, 200, 147, "a", "4", 0, "", "", 2012, 2015 ],
-    [ 4, "diesel", 2199, 200, 147, "a", "f", 0, "", "", 2012, 2015 ],
-    [ 4, "diesel", 2199, 200, 147, "m", "", 0, "", "", 2012, 2015 ],
-    [ 4, "diesel", 2199, 200, 147, "m", "f", 0, "", "", 2012, 2015 ],
+    [ 4, "diesel", 2199, 200, 147, "", "", 0, "", "", 2012, 2015 ],
     [ 5, "diesel", 1995, 184, 135, "a", "f", 0, "", "", 2009, 2012 ],
-    [ 5, "diesel", 2199, 200, 147, "a", "4", 0, "", "", 2009, 2012 ],
-    [ 5, "diesel", 2199, 200, 147, "a", "f", 0, "", "", 2009, 2012 ],
-    [ 5, "diesel", 2199, 200, 147, "m", "", 0, "", "", 2009, 2012 ],
-    [ 5, "diesel", 2199, 200, 147, "m", "f", 0, "", "", 2009, 2012 ],
-    [ 5, "lpg", 2656, 162, 119, "a", "f", 0, "", "", 2009, 2010 ],
-    [ 5, "petrol", 2359, 175, 129, "a", "f", 0, "", "", 2009, 2012 ],
+    [ 5, "diesel", 2199, 200, 147, "", "", 0, "", "", 2009, 2012 ],
+    [ 5, "lpg", 2656, 0, 0, "", "", 0, "", "", 2009, null ],
+    [ 5, "petrol", 2359, 0, 0, "a", "f", 0, "", "", 2009, null ],
     [ 6, "diesel", 1991, 151, 111, "a", "f", 0, "", "", 2005, 2009 ],
-    [ 6, "diesel", 2188, 153, 113, "a", "4", 0, "", "", 2005, 2009 ],
-    [ 6, "diesel", 2188, 153, 113, "a", "f", 0, "", "", 2005, 2009 ],
-    [ 6, "diesel", 2188, 153, 113, "m", "", 0, "", "", 2005, 2009 ],
-    [ 6, "diesel", 2188, 153, 113, "m", "f", 0, "", "", 2005, 2009 ],
+    [ 6, "diesel", 2188, 0, 0, "", "", 0, "", "", 2005, 2009 ],
+    [ 6, "diesel", 2188, 0, 0, "", "f", 0, "", "", 2005, 2009 ],
     [ 6, "diesel", 2188, 175, 129, "a", "", 0, "", "", 2008, 2009 ]
    ],
    "trims": [
@@ -1720,290 +1897,284 @@
    ],
    "proof": [
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Gamma 1.6 T-GDi hybrid" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Gamma 1.6 T-GDi hybrid" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Theta II 2.5 T-GDi" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Theta II 2.5 T-GDi" ]
     },
     {
-     "engine": true,
      "power": true,
-     "gearbox": false,
+     "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Smartstream D2.2 / R-2 2.2 CRDi (D4HE)" ]
     },
     {
-     "engine": true,
      "power": true,
-     "gearbox": false,
+     "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Smartstream D2.2 / R-2 2.2 CRDi (D4HE)" ]
     },
     {
-     "engine": true,
      "power": false,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {
+      "power": "гибрид: лист производителя не называет мощность системы"
+     },
      "names": [ "Gamma 1.6 T-GDi hybrid" ]
     },
     {
-     "engine": true,
      "power": false,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {
+      "power": "гибрид: лист производителя не называет мощность системы"
+     },
      "names": [ "Gamma 1.6 T-GDi hybrid" ]
     },
     {
-     "engine": true,
      "power": true,
-     "gearbox": false,
+     "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Theta II 2.5 T-GDi" ]
     },
     {
-     "engine": true,
      "power": true,
-     "gearbox": false,
+     "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Theta II 2.5 T-GDi" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "R 2.0 e-VGT (D4HA)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "R 2.0 e-VGT (D4HA)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "R 2.2 e-VGT (D4HB)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "R 2.2 e-VGT (D4HB)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Theta II 2.0 T-GDi (G4KH)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Theta II 2.0 T-GDi (G4KH)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
-     "drive": true,
+     "drive": false,
+     "engine": true,
+     "why": {
+      "drive": "в источнике несколько значений"
+     },
      "names": [ "R 2.0 e-VGT (D4HA), Euro 6" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
-     "drive": true,
-     "names": [ "R 2.0 e-VGT (D4HA), Euro 6" ]
-    },
-    {
+     "drive": false,
      "engine": true,
-     "power": true,
-     "gearbox": true,
-     "drive": true,
+     "why": {
+      "drive": "в источнике несколько значений"
+     },
      "names": [ "R 2.2 e-VGT (D4HB), Euro 6" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
-     "drive": true,
-     "names": [ "R 2.2 e-VGT (D4HB), Euro 6" ]
-    },
-    {
+     "drive": false,
      "engine": true,
-     "power": true,
-     "gearbox": true,
-     "drive": true,
+     "why": {
+      "drive": "в источнике несколько значений"
+     },
      "names": [ "Theta II 2.0 T-GDi (G4KH)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Theta II 2.0 T-GDi (G4KH)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "R 2.0 e-VGT (D4HA)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "R 2.0 e-VGT (D4HA)" ]
     },
     {
-     "engine": true,
      "power": true,
-     "gearbox": true,
-     "drive": true,
+     "gearbox": false,
+     "drive": false,
+     "engine": true,
+     "why": {
+      "gearbox": "в источнике несколько значений",
+      "drive": "в источнике несколько значений"
+     },
      "names": [ "R 2.2 e-VGT (D4HB)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
-     "names": [ "R 2.2 e-VGT (D4HB)" ]
-    },
-    {
      "engine": true,
-     "power": true,
-     "gearbox": true,
-     "drive": true,
-     "names": [ "R 2.2 e-VGT (D4HB)" ]
-    },
-    {
-     "engine": true,
-     "power": true,
-     "gearbox": true,
-     "drive": true,
-     "names": [ "R 2.2 e-VGT (D4HB)" ]
-    },
-    {
-     "engine": true,
-     "power": true,
-     "gearbox": true,
-     "drive": true,
+     "why": {},
      "names": [ "R 2.0 VGT (D4HA)" ]
     },
     {
-     "engine": true,
      "power": true,
-     "gearbox": true,
+     "gearbox": false,
      "drive": false,
+     "engine": true,
+     "why": {
+      "gearbox": "в источнике несколько значений",
+      "drive": "в источнике несколько значений"
+     },
      "names": [ "R 2.2 VGT (D4HB)" ]
     },
     {
-     "engine": true,
-     "power": true,
-     "gearbox": true,
-     "drive": false,
-     "names": [ "R 2.2 VGT (D4HB)" ]
-    },
-    {
-     "engine": true,
-     "power": true,
-     "gearbox": true,
-     "drive": false,
-     "names": [ "R 2.2 VGT (D4HB)" ]
-    },
-    {
-     "engine": true,
-     "power": true,
-     "gearbox": true,
-     "drive": false,
-     "names": [ "R 2.2 VGT (D4HB)" ]
-    },
-    {
-     "engine": true,
      "power": false,
      "gearbox": false,
      "drive": false,
+     "engine": true,
+     "why": {
+      "power": "один источник",
+      "gearbox": "один источник",
+      "drive": "один источник",
+      "to": "проверяющий не подтвердил: год окончания не подтверждён"
+     },
      "names": [ "Mu 2.7 LPI V6 (L6EA)" ]
     },
     {
-     "engine": true,
      "power": false,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {
+      "power": "один источник",
+      "to": "проверяющий не подтвердил: год окончания не подтверждён"
+     },
      "names": [ "Theta II 2.4 (G4KE)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "2.0 D VGT (D4EA)" ]
     },
     {
-     "engine": true,
-     "power": true,
-     "gearbox": true,
-     "drive": true,
-     "names": [ "2.2 D VGT (D4EB)" ]
-    },
-    {
-     "engine": true,
-     "power": true,
-     "gearbox": true,
-     "drive": true,
-     "names": [ "2.2 D VGT (D4EB)" ]
-    },
-    {
-     "engine": true,
-     "power": true,
-     "gearbox": true,
-     "drive": true,
-     "names": [ "2.2 D VGT (D4EB)" ]
-    },
-    {
-     "engine": true,
-     "power": true,
-     "gearbox": true,
-     "drive": true,
-     "names": [ "2.2 D VGT (D4EB)" ]
-    },
-    {
-     "engine": true,
      "power": false,
      "gearbox": false,
      "drive": false,
+     "engine": true,
+     "why": {
+      "gearbox": "в источнике несколько значений",
+      "drive": "в источнике несколько значений",
+      "power": "расходится с листом производителя"
+     },
+     "names": [ "2.2 D VGT (D4EB)" ]
+    },
+    {
+     "power": false,
+     "gearbox": false,
+     "drive": true,
+     "engine": true,
+     "why": {
+      "gearbox": "в источнике несколько значений",
+      "power": "расходится с листом производителя"
+     },
+     "names": [ "2.2 D VGT (D4EB)" ]
+    },
+    {
+     "power": true,
+     "gearbox": true,
+     "drive": false,
+     "engine": true,
+     "why": {
+      "drive": "нет в источнике"
+     },
      "names": [ "2.2 VGT (релиз)" ]
     }
    ],
@@ -2026,50 +2197,45 @@
     [ "Sonata NF", "pre", 2004, 2007, "Sonata", null ]
    ],
    "versions": [
-    [ 0, "hybrid_petrol", 1999, 152, 112, "a", "f", 0, "", "", 2023, null ],
+    [ 0, "hybrid_petrol", 1999, 0, 0, "a", "f", 0, "", "", 2023, null ],
     [ 0, "lpg", 1999, 146, 107, "a", "f", 0, "", "", 2023, null ],
     [ 0, "petrol", 1598, 180, 132, "a", "f", 0, "", "", 2023, null ],
     [ 0, "petrol", 1999, 160, 118, "a", "f", 0, "", "", 2023, null ],
     [ 0, "petrol", 2497, 290, 213, "a", "f", 0, "", "", 2023, null ],
-    [ 1, "hybrid_petrol", 1999, 152, 112, "a", "f", 0, "", "", 2019, 2023 ],
+    [ 1, "hybrid_petrol", 1999, 0, 0, "a", "f", 0, "", "", 2019, 2023 ],
     [ 1, "lpg", 1999, 146, 107, "a", "f", 0, "", "", 2019, 2023 ],
     [ 1, "petrol", 1598, 180, 132, "a", "f", 0, "", "", 2019, 2023 ],
     [ 1, "petrol", 1999, 160, 118, "a", "f", 0, "", "", 2019, 2023 ],
     [ 1, "petrol", 2497, 290, 213, "a", "f", 0, "", "", 2020, 2023 ],
-    [ 2, "diesel", 1685, 141, 104, "a", "f", 0, "", "", 2017, 2018 ],
-    [ 2, "hybrid_petrol", 1999, 156, 115, "a", "f", 0, "", "", 2017, 2019 ],
-    [ 2, "lpg", 1999, 153, 113, "a", "f", 0, "", "", 2017, 2024 ],
-    [ 2, "lpg", 1999, 153, 113, "m", "f", 0, "", "", 2017, 2024 ],
+    [ 2, "diesel", 1685, 0, 0, "", "f", 0, "", "", 2017, 2018 ],
+    [ 2, "hybrid_petrol", 1999, 0, 0, "", "f", 0, "", "", 2017, 2019 ],
+    [ 2, "lpg", 1999, 0, 0, "", "", 0, "", "", 2017, 2024 ],
     [ 2, "petrol", 1591, 180, 132, "a", "f", 0, "", "", 2017, 2019 ],
-    [ 2, "petrol", 1998, 245, 180, "a", "f", 0, "", "", 2017, 2019 ],
-    [ 2, "petrol", 1999, 168, 124, "a", "f", 0, "", "", 2017, 2019 ],
-    [ 2, "plugin", 1999, 156, 115, "a", "f", 0, "", "", 2017, 2019 ],
-    [ 3, "diesel", 1685, 141, 104, "a", "f", 0, "", "", 2015, 2017 ],
-    [ 3, "hybrid_petrol", 1999, 156, 115, "a", "f", 0, "", "", 2014, 2017 ],
-    [ 3, "lpg", 1999, 153, 113, "a", "f", 0, "", "", 2014, 2017 ],
-    [ 3, "lpg", 1999, 153, 113, "m", "f", 0, "", "", 2014, 2017 ],
+    [ 2, "petrol", 1998, 0, 0, "a", "f", 0, "", "", 2017, 2019 ],
+    [ 2, "petrol", 1999, 0, 0, "a", "f", 0, "", "", 2017, 2019 ],
+    [ 2, "plugin", 1999, 0, 0, "", "f", 0, "", "", 2017, 2019 ],
+    [ 3, "diesel", 1685, 0, 0, "", "f", 0, "", "", 2015, 2017 ],
+    [ 3, "hybrid_petrol", 1999, 0, 0, "", "f", 0, "", "", 2014, 2017 ],
+    [ 3, "lpg", 1999, 0, 0, "", "", 0, "", "", 2014, 2017 ],
     [ 3, "petrol", 1591, 180, 132, "a", "f", 0, "", "", 2015, 2017 ],
     [ 3, "petrol", 1998, 245, 180, "a", "f", 0, "", "", 2015, 2017 ],
     [ 3, "petrol", 1999, 168, 124, "a", "f", 0, "", "", 2014, 2017 ],
     [ 3, "petrol", 2359, 193, 142, "a", "f", 0, "", "", 2014, 2015 ],
-    [ 3, "plugin", 1999, 156, 115, "a", "f", 0, "", "", 2015, 2017 ],
-    [ 4, "hybrid_petrol", 1999, 150, 110, "a", "f", 0, "", "", 2011, 2014 ],
-    [ 4, "lpg", 0, 0, 0, "", "f", 0, "", "", 2009, 2016 ],
+    [ 3, "plugin", 1999, 0, 0, "", "f", 0, "", "", 2015, 2017 ],
+    [ 4, "hybrid_petrol", 1999, 0, 0, "", "", 0, "", "", 2011, 2014 ],
+    [ 4, "lpg", 0, 0, 0, "", "", 0, "", "", 2009, 2016 ],
+    [ 4, "petrol", 1998, 165, 121, "", "f", 0, "", "", 2009, 2012 ],
     [ 4, "petrol", 1998, 165, 121, "a", "f", 0, "", "", 2009, 2012 ],
-    [ 4, "petrol", 1998, 165, 121, "m", "f", 0, "", "", 2009, 2012 ],
     [ 4, "petrol", 1998, 271, 199, "a", "f", 0, "", "", 2011, 2014 ],
-    [ 4, "petrol", 1999, 172, 127, "a", "f", 0, "", "", 2012, 2014 ],
-    [ 4, "petrol", 1999, 172, 127, "m", "f", 0, "", "", 2012, 2014 ],
+    [ 4, "petrol", 1999, 0, 0, "", "f", 0, "", "", 2012, 2014 ],
+    [ 4, "petrol", 1999, 0, 0, "a", "f", 0, "", "", 2012, 2014 ],
     [ 4, "petrol", 2359, 201, 148, "a", "f", 0, "", "", 2010, 2011 ],
-    [ 5, "diesel", 1991, 151, 111, "a", "f", 0, "", "", 2007, 2009 ],
-    [ 5, "diesel", 1991, 151, 111, "m", "f", 0, "", "", 2007, 2009 ],
-    [ 5, "lpg", 0, 0, 0, "", "f", 0, "", "", 2007, 2014 ],
-    [ 5, "petrol", 1998, 163, 120, "a", "f", 0, "", "", 2007, 2009 ],
-    [ 5, "petrol", 1998, 163, 120, "m", "f", 0, "", "", 2007, 2009 ],
-    [ 5, "petrol", 2359, 179, 132, "a", "f", 0, "", "", 2007, 2009 ],
-    [ 6, "diesel", 1991, 151, 111, "a", "f", 0, "", "", 2006, 2007 ],
-    [ 6, "diesel", 1991, 151, 111, "m", "f", 0, "", "", 2006, 2007 ],
-    [ 6, "lpg", 0, 0, 0, "", "f", 0, "", "", 2004, 2007 ],
+    [ 5, "diesel", 1991, 0, 0, "", "f", 0, "", "", 2007, 2009 ],
+    [ 5, "lpg", 0, 0, 0, "", "", 0, "", "", 2007, 2014 ],
+    [ 5, "petrol", 1998, 0, 0, "", "f", 0, "", "", 2007, 2009 ],
+    [ 5, "petrol", 2359, 0, 0, "", "f", 0, "", "", 2007, 2009 ],
+    [ 6, "diesel", 1991, 0, 0, "", "f", 0, "", "", 2006, 2007 ],
+    [ 6, "lpg", 0, 0, 0, "", "", 0, "", "", 2004, 2007 ],
     [ 6, "petrol", 1998, 144, 106, "a", "f", 0, "", "", 2004, 2007 ],
     [ 6, "petrol", 1998, 144, 106, "m", "f", 0, "", "", 2004, 2007 ],
     [ 6, "petrol", 2359, 166, 122, "a", "f", 0, "", "", 2004, 2007 ]
@@ -2171,332 +2337,408 @@
    ],
    "proof": [
     {
-     "engine": true,
-     "power": true,
+     "power": false,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {
+      "power": "гибрид: лист производителя не называет мощность системы"
+     },
      "names": [ "Smartstream G2.0 GDi hybrid (G4NR)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Smartstream L2.0 LPI (L4NB)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Smartstream G1.6 T-GDI (G4FP)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Smartstream G2.0 MPI (G4NM)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Smartstream G2.5 T-GDi" ]
     },
     {
-     "engine": true,
-     "power": true,
+     "power": false,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {
+      "power": "гибрид: лист производителя не называет мощность системы"
+     },
      "names": [ "Smartstream G2.0 GDi hybrid (G4NR)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Smartstream L2.0 LPI (L4NB)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Smartstream G1.6 T-GDI (G4FP)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Smartstream G2.0 MPI (G4NM)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Smartstream G2.5 T-GDi" ]
     },
     {
-     "engine": true,
      "power": false,
      "gearbox": false,
      "drive": true,
+     "engine": true,
+     "why": {
+      "power": "один источник",
+      "gearbox": "один источник"
+     },
      "names": [ "1.7 U II VGT (D4FD)" ]
     },
     {
-     "engine": true,
      "power": false,
      "gearbox": false,
      "drive": true,
+     "engine": true,
+     "why": {
+      "power": "гибрид: лист производителя не называет мощность системы",
+      "gearbox": "один источник"
+     },
      "names": [ "2.0 Nu GDI hybrid (G4NG)" ]
     },
     {
-     "engine": true,
      "power": false,
-     "gearbox": true,
+     "gearbox": false,
      "drive": false,
+     "engine": true,
+     "why": {
+      "gearbox": "в источнике несколько значений",
+      "power": "один источник",
+      "drive": "один источник"
+     },
      "names": [ "2.0 Nu LPI (L4NA)" ]
     },
     {
-     "engine": true,
-     "power": false,
-     "gearbox": true,
-     "drive": false,
-     "names": [ "2.0 Nu LPI (L4NA)" ]
-    },
-    {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "1.6 Gamma GDI turbo (G4FJ)" ]
     },
     {
-     "engine": true,
-     "power": true,
+     "power": false,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {
+      "power": "расходится с листом производителя"
+     },
      "names": [ "2.0 Theta II GDI turbo (G4KH)" ]
     },
     {
-     "engine": true,
-     "power": true,
-     "gearbox": false,
+     "power": false,
+     "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {
+      "power": "расходится с листом производителя"
+     },
      "names": [ "2.0 Nu MPI CVVL (G4ND)" ]
     },
     {
-     "engine": true,
      "power": false,
      "gearbox": false,
      "drive": true,
+     "engine": true,
+     "why": {
+      "power": "гибрид: лист производителя не называет мощность системы",
+      "gearbox": "один источник"
+     },
      "names": [ "2.0 Nu GDI plug-in hybrid (G4NG)" ]
     },
     {
-     "engine": true,
      "power": false,
      "gearbox": false,
      "drive": true,
+     "engine": true,
+     "why": {
+      "power": "один источник",
+      "gearbox": "один источник"
+     },
      "names": [ "1.7 U II VGT (D4FD)" ]
     },
     {
-     "engine": true,
      "power": false,
      "gearbox": false,
      "drive": true,
+     "engine": true,
+     "why": {
+      "power": "гибрид: лист производителя не называет мощность системы",
+      "gearbox": "один источник"
+     },
      "names": [ "2.0 Nu GDI hybrid (G4NG)" ]
     },
     {
-     "engine": true,
      "power": false,
-     "gearbox": true,
+     "gearbox": false,
      "drive": false,
+     "engine": true,
+     "why": {
+      "gearbox": "в источнике несколько значений",
+      "power": "один источник",
+      "drive": "один источник"
+     },
      "names": [ "2.0 Nu LPI (L4NA)" ]
     },
     {
-     "engine": true,
-     "power": false,
-     "gearbox": true,
-     "drive": false,
-     "names": [ "2.0 Nu LPI (L4NA)" ]
-    },
-    {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "1.6 Gamma GDI turbo (G4FJ)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "2.0 Theta II GDI turbo (G4KH)" ]
     },
     {
-     "engine": true,
-     "power": true,
-     "gearbox": false,
-     "drive": true,
-     "names": [ "2.0 Nu MPI CVVL (G4ND)" ]
-    },
-    {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
+     "names": [ "2.0 Nu MPI CVVL (G4ND)" ]
+    },
+    {
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "2.4 Theta II GDI (G4KJ)" ]
     },
     {
-     "engine": true,
      "power": false,
      "gearbox": false,
      "drive": true,
+     "engine": true,
+     "why": {
+      "power": "гибрид: лист производителя не называет мощность системы",
+      "gearbox": "один источник"
+     },
      "names": [ "2.0 Nu GDI plug-in hybrid (G4NG)" ]
     },
     {
-     "engine": false,
      "power": false,
      "gearbox": false,
      "drive": false,
+     "engine": false,
+     "why": {
+      "power": "гибрид: лист производителя не называет мощность системы",
+      "gearbox": "один источник",
+      "drive": "один источник"
+     },
      "names": [ "2.0 Nu MPI hybrid (G4NE)" ]
     },
     {
-     "engine": false,
      "power": false,
      "gearbox": false,
      "drive": false,
+     "engine": false,
+     "why": {
+      "power": "нет в источнике",
+      "gearbox": "нет в источнике",
+      "drive": "один источник"
+     },
      "names": [ "2.0 LPI" ]
     },
     {
-     "engine": true,
      "power": true,
-     "gearbox": true,
+     "gearbox": false,
      "drive": true,
+     "engine": true,
+     "why": {
+      "gearbox": "в источнике несколько значений"
+     },
      "names": [ "2.0 Theta II MPI (G4KD)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "2.0 Theta II MPI (G4KD)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "2.0 Theta II GDI turbo (G4KH)" ]
     },
     {
-     "engine": true,
      "power": false,
-     "gearbox": true,
+     "gearbox": false,
      "drive": true,
+     "engine": true,
+     "why": {
+      "gearbox": "в источнике несколько значений",
+      "power": "расходится с листом производителя"
+     },
      "names": [ "2.0 Nu MPI CVVL (G4ND)" ]
     },
     {
-     "engine": true,
      "power": false,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {
+      "power": "расходится с листом производителя"
+     },
      "names": [ "2.0 Nu MPI CVVL (G4ND)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "2.4 Theta II GDI (G4KJ)" ]
     },
     {
-     "engine": true,
      "power": false,
-     "gearbox": true,
+     "gearbox": false,
      "drive": true,
+     "engine": true,
+     "why": {
+      "gearbox": "в источнике несколько значений",
+      "power": "один источник"
+     },
      "names": [ "2.0 D VGT (D4EA)" ]
     },
     {
-     "engine": true,
-     "power": false,
-     "gearbox": true,
-     "drive": true,
-     "names": [ "2.0 D VGT (D4EA)" ]
-    },
-    {
-     "engine": false,
      "power": false,
      "gearbox": false,
      "drive": false,
+     "engine": false,
+     "why": {
+      "power": "нет в источнике",
+      "gearbox": "нет в источнике",
+      "drive": "один источник"
+     },
      "names": [ "2.0 Theta LPI" ]
     },
     {
-     "engine": true,
-     "power": false,
-     "gearbox": true,
-     "drive": true,
-     "names": [ "2.0 Theta II MPI (G4KD)" ]
-    },
-    {
-     "engine": true,
-     "power": false,
-     "gearbox": true,
-     "drive": true,
-     "names": [ "2.0 Theta II MPI (G4KD)" ]
-    },
-    {
-     "engine": true,
      "power": false,
      "gearbox": false,
      "drive": true,
+     "engine": true,
+     "why": {
+      "gearbox": "в источнике несколько значений",
+      "power": "один источник"
+     },
+     "names": [ "2.0 Theta II MPI (G4KD)" ]
+    },
+    {
+     "power": false,
+     "gearbox": false,
+     "drive": true,
+     "engine": true,
+     "why": {
+      "power": "один источник",
+      "gearbox": "один источник"
+     },
      "names": [ "2.4 Theta II MPI (G4KE)" ]
     },
     {
-     "engine": true,
      "power": false,
-     "gearbox": true,
+     "gearbox": false,
      "drive": true,
+     "engine": true,
+     "why": {
+      "gearbox": "в источнике несколько значений",
+      "power": "один источник"
+     },
      "names": [ "2.0 D VGT (D4EA)" ]
     },
     {
-     "engine": true,
-     "power": false,
-     "gearbox": true,
-     "drive": true,
-     "names": [ "2.0 D VGT (D4EA)" ]
-    },
-    {
-     "engine": false,
      "power": false,
      "gearbox": false,
      "drive": false,
+     "engine": false,
+     "why": {
+      "power": "нет в источнике",
+      "gearbox": "нет в источнике",
+      "drive": "один источник"
+     },
      "names": [ "2.0 Theta LPI" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Theta 2.0 (релиз)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Theta 2.0 (релиз)" ]
     },
     {
-     "engine": true,
-     "power": false,
+     "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Theta 2.4 (релиз)" ]
     }
    ],
@@ -2521,14 +2763,13 @@
    "versions": [
     [ 0, "hybrid_petrol", 1598, 245, 180, "", "", 0, "", "", 2026, null ],
     [ 0, "petrol", 1598, 193, 142, "a", "", 0, "", "", 2026, null ],
-    [ 1, "diesel", 1998, 186, 137, "a", "4", 0, "", "", 2023, 2025 ],
-    [ 1, "diesel", 1998, 186, 137, "a", "f", 0, "", "", 2023, 2025 ],
+    [ 1, "diesel", 1998, 184, 135, "a", "", 0, "", "", 2023, 2025 ],
     [ 1, "hybrid_petrol", 1598, 235, 173, "a", "4", 0, "", "", 2023, 2026 ],
     [ 1, "hybrid_petrol", 1598, 235, 173, "a", "f", 0, "", "", 2023, 2026 ],
     [ 1, "petrol", 1598, 180, 132, "a", "4", 0, "", "", 2023, 2026 ],
     [ 1, "petrol", 1598, 180, 132, "a", "f", 0, "", "", 2023, 2026 ],
-    [ 2, "diesel", 1998, 186, 137, "a", "4", 0, "", "", 2020, 2023 ],
-    [ 2, "diesel", 1998, 186, 137, "a", "f", 0, "", "", 2020, 2023 ],
+    [ 2, "diesel", 1998, 0, 0, "a", "4", 0, "", "", 2020, 2023 ],
+    [ 2, "diesel", 1998, 0, 0, "a", "f", 0, "", "", 2020, 2023 ],
     [ 2, "hybrid_petrol", 1598, 230, 169, "a", "4", 0, "", "", 2020, 2023 ],
     [ 2, "hybrid_petrol", 1598, 230, 169, "a", "f", 0, "", "", 2020, 2023 ],
     [ 2, "petrol", 1598, 180, 132, "a", "4", 0, "", "", 2020, 2023 ],
@@ -2540,21 +2781,17 @@
     [ 3, "petrol", 1591, 177, 130, "a", "4", 0, "", "", 2018, 2020 ],
     [ 3, "petrol", 1591, 177, 130, "a", "f", 0, "", "", 2018, 2020 ],
     [ 4, "diesel", 1685, 141, 104, "a", "f", 0, "", "", 2015, 2018 ],
-    [ 4, "diesel", 1995, 186, 137, "a", "4", 0, "", "", 2015, 2018 ],
-    [ 4, "diesel", 1995, 186, 137, "a", "f", 0, "", "", 2015, 2018 ],
-    [ 4, "diesel", 1995, 186, 137, "m", "", 0, "", "", 2015, 2018 ],
-    [ 4, "diesel", 1995, 186, 137, "m", "f", 0, "", "", 2015, 2018 ],
-    [ 4, "petrol", 1591, 177, 130, "a", "4", 0, "", "", 2016, 2018 ],
-    [ 4, "petrol", 1591, 177, 130, "a", "f", 0, "", "", 2016, 2018 ],
+    [ 4, "diesel", 1995, 186, 137, "", "", 0, "", "", 2015, 2018 ],
+    [ 4, "petrol", 1591, 177, 130, "a", "", 0, "", "", 2016, 2018 ],
+    [ 5, "diesel", 1995, 184, 135, "", "", 0, "", "", 2013, 2015 ],
+    [ 5, "diesel", 1995, 184, 135, "", "f", 0, "", "", 2013, 2015 ],
     [ 5, "diesel", 1995, 184, 135, "a", "4", 0, "", "", 2013, 2015 ],
     [ 5, "diesel", 1995, 184, 135, "a", "f", 0, "", "", 2013, 2015 ],
-    [ 5, "diesel", 1995, 184, 135, "m", "", 0, "", "", 2013, 2015 ],
-    [ 5, "diesel", 1995, 184, 135, "m", "f", 0, "", "", 2013, 2015 ],
     [ 5, "petrol", 1999, 166, 122, "a", "f", 0, "", "", 2013, 2015 ],
+    [ 6, "diesel", 1995, 184, 135, "", "", 0, "", "", 2009, 2013 ],
+    [ 6, "diesel", 1995, 184, 135, "", "f", 0, "", "", 2009, 2013 ],
     [ 6, "diesel", 1995, 184, 135, "a", "4", 0, "", "", 2009, 2013 ],
     [ 6, "diesel", 1995, 184, 135, "a", "f", 0, "", "", 2009, 2013 ],
-    [ 6, "diesel", 1995, 184, 135, "m", "", 0, "", "", 2009, 2013 ],
-    [ 6, "diesel", 1995, 184, 135, "m", "f", 0, "", "", 2009, 2013 ],
     [ 6, "petrol", 1998, 166, 122, "a", "f", 0, "", "", 2009, 2013 ]
    ],
    "trims": [
@@ -2627,262 +2864,285 @@
    ],
    "proof": [
     {
-     "engine": true,
      "power": true,
      "gearbox": false,
      "drive": false,
+     "engine": true,
+     "why": {
+      "gearbox": "нет в источнике",
+      "drive": "нет в источнике"
+     },
      "names": [ "1.6 T-GDi hybrid (system output)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": false,
+     "engine": true,
+     "why": {
+      "drive": "нет в источнике"
+     },
      "names": [ "Gamma 1.6 T-GDi" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
-     "drive": true,
+     "drive": false,
+     "engine": true,
+     "why": {
+      "drive": "в источнике несколько значений"
+     },
      "names": [ "Smartstream D2.0 CRDi" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
+     "names": [ "Smartstream G1.6 T-GDi Hybrid" ]
+    },
+    {
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "engine": true,
+     "why": {},
+     "names": [ "Smartstream G1.6 T-GDi Hybrid" ]
+    },
+    {
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "engine": true,
+     "why": {},
+     "names": [ "Smartstream G1.6 T-GDi" ]
+    },
+    {
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "engine": true,
+     "why": {},
+     "names": [ "Smartstream G1.6 T-GDi" ]
+    },
+    {
+     "power": false,
+     "gearbox": true,
+     "drive": true,
+     "engine": true,
+     "why": {
+      "power": "расходится с листом производителя"
+     },
      "names": [ "Smartstream D2.0 CRDi" ]
     },
     {
-     "engine": true,
-     "power": true,
+     "power": false,
      "gearbox": true,
      "drive": true,
-     "names": [ "Smartstream G1.6 T-GDi Hybrid" ]
-    },
-    {
      "engine": true,
-     "power": true,
-     "gearbox": true,
-     "drive": true,
-     "names": [ "Smartstream G1.6 T-GDi Hybrid" ]
-    },
-    {
-     "engine": true,
-     "power": true,
-     "gearbox": true,
-     "drive": true,
-     "names": [ "Smartstream G1.6 T-GDi" ]
-    },
-    {
-     "engine": true,
-     "power": true,
-     "gearbox": true,
-     "drive": true,
-     "names": [ "Smartstream G1.6 T-GDi" ]
-    },
-    {
-     "engine": true,
-     "power": true,
-     "gearbox": true,
-     "drive": true,
+     "why": {
+      "power": "расходится с листом производителя"
+     },
      "names": [ "Smartstream D2.0 CRDi" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
-     "names": [ "Smartstream D2.0 CRDi" ]
-    },
-    {
      "engine": true,
-     "power": true,
-     "gearbox": true,
-     "drive": true,
+     "why": {},
      "names": [ "Smartstream G1.6 T-GDi Hybrid" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Smartstream G1.6 T-GDi Hybrid" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Smartstream G1.6 T-GDi" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Smartstream G1.6 T-GDi" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Smartstream D1.6 / U III 1.6 e-VGT (D4FE)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Smartstream D1.6 / U III 1.6 e-VGT (D4FE)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "R 2.0 e-VGT (D4HA)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "R 2.0 e-VGT (D4HA)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Gamma 1.6 T-GDi (G4FJ)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Gamma 1.6 T-GDi (G4FJ)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "U II 1.7 e-VGT (D4FD)" ]
     },
     {
-     "engine": true,
      "power": true,
-     "gearbox": true,
-     "drive": true,
+     "gearbox": false,
+     "drive": false,
+     "engine": true,
+     "why": {
+      "gearbox": "в источнике несколько значений",
+      "drive": "в источнике несколько значений"
+     },
      "names": [ "R 2.0 e-VGT (D4HA)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
-     "drive": true,
-     "names": [ "R 2.0 e-VGT (D4HA)" ]
-    },
-    {
+     "drive": false,
      "engine": true,
-     "power": true,
-     "gearbox": true,
-     "drive": true,
-     "names": [ "R 2.0 e-VGT (D4HA)" ]
-    },
-    {
-     "engine": true,
-     "power": true,
-     "gearbox": true,
-     "drive": true,
-     "names": [ "R 2.0 e-VGT (D4HA)" ]
-    },
-    {
-     "engine": true,
-     "power": true,
-     "gearbox": true,
-     "drive": true,
+     "why": {
+      "drive": "в источнике несколько значений"
+     },
      "names": [ "Gamma 1.6 T-GDi (G4FJ)" ]
     },
     {
-     "engine": true,
      "power": true,
-     "gearbox": true,
-     "drive": true,
-     "names": [ "Gamma 1.6 T-GDi (G4FJ)" ]
-    },
-    {
+     "gearbox": false,
+     "drive": false,
      "engine": true,
-     "power": true,
-     "gearbox": true,
-     "drive": true,
+     "why": {
+      "gearbox": "в источнике несколько значений",
+      "drive": "в источнике несколько значений"
+     },
      "names": [ "R 2.0 e-VGT (D4HA)" ]
     },
     {
-     "engine": true,
      "power": true,
-     "gearbox": true,
+     "gearbox": false,
      "drive": true,
+     "engine": true,
+     "why": {
+      "gearbox": "в источнике несколько значений"
+     },
      "names": [ "R 2.0 e-VGT (D4HA)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "R 2.0 e-VGT (D4HA)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "R 2.0 e-VGT (D4HA)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Nu 2.0 GDi (G4NC)" ]
     },
     {
-     "engine": true,
      "power": true,
-     "gearbox": true,
-     "drive": true,
+     "gearbox": false,
+     "drive": false,
+     "engine": true,
+     "why": {
+      "gearbox": "в источнике несколько значений",
+      "drive": "в источнике несколько значений"
+     },
      "names": [ "R 2.0 e-VGT (D4HA)" ]
     },
     {
-     "engine": true,
      "power": true,
-     "gearbox": true,
+     "gearbox": false,
      "drive": true,
+     "engine": true,
+     "why": {
+      "gearbox": "в источнике несколько значений"
+     },
      "names": [ "R 2.0 e-VGT (D4HA)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "R 2.0 e-VGT (D4HA)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "R 2.0 e-VGT (D4HA)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Theta II 2.0 MPi (G4KD)" ]
     }
    ],

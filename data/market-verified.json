@@ -1,0 +1,329 @@
+[
+ {
+  "market": "korea",
+  "model": "Sportage",
+  "section": "versions",
+  "match": {
+   "key": "Kia > Sportage > QL",
+   "phase": "pre",
+   "names": "Nu 2.0 gasoline",
+   "fuel": "бензин",
+   "box": null,
+   "drive": "f"
+  },
+  "why": "newswire 845437: бензин 2.0 с 02.2017",
+  "set": {
+   "from": 2017
+  }
+ },
+ {
+  "market": "korea",
+  "model": "Sportage",
+  "section": "versions",
+  "match": {
+   "key": "Kia > Sportage > SL",
+   "phase": "pre",
+   "names": "Theta II 2.0 MPI",
+   "fuel": "бензин",
+   "box": "a",
+   "drive": "f"
+  },
+  "why": "newswire 529580: с 03.2011 атмосферного 2.0 нет",
+  "set": {
+   "to": 2011
+  }
+ },
+ {
+  "market": "korea",
+  "model": "Sportage",
+  "section": "versions",
+  "match": {
+   "key": "Kia > Sportage > KM",
+   "phase": "pre",
+   "names": "Beta 2.0 MPI",
+   "fuel": "бензин",
+   "box": "a",
+   "drive": "f"
+  },
+  "why": "heydealer, ko.wikipedia: бензин 2.0 с 2005",
+  "set": {
+   "from": 2005
+  }
+ },
+ {
+  "market": "korea",
+  "model": "Tucson",
+  "section": "versions",
+  "match": {
+   "key": "Hyundai > Tucson > NX4",
+   "phase": "fl",
+   "names": "Smartstream D2.0 CRDi",
+   "fuel": "дизель",
+   "box": "a",
+   "drive": null
+  },
+  "why": "прайс-лист Hyundai 2022: 184 л. с.",
+  "set": {
+   "ps": 184,
+   "kw": 135
+  }
+ },
+ {
+  "market": "korea",
+  "model": "Santa Fe",
+  "section": "versions",
+  "match": {
+   "key": "Hyundai > Santa Fe > CM",
+   "phase": "fl",
+   "names": "Mu 2.7 LPI V6 (L6EA)",
+   "fuel": "LPG",
+   "box": null,
+   "drive": null
+  },
+  "why": "год окончания не подтверждён",
+  "set": {
+   "to": null
+  }
+ },
+ {
+  "market": "korea",
+  "model": "Santa Fe",
+  "section": "versions",
+  "match": {
+   "key": "Hyundai > Santa Fe > CM",
+   "phase": "fl",
+   "names": "Theta II 2.4 (G4KE)",
+   "fuel": "бензин",
+   "box": "a",
+   "drive": "f"
+  },
+  "why": "год окончания не подтверждён",
+  "set": {
+   "to": null
+  }
+ },
+ {
+  "market": "korea",
+  "model": "Seltos",
+  "section": "trims",
+  "match": {
+   "from": 2025,
+   "to": null
+  },
+  "why": "прайс-лист Kia 2026-11: поколение SP3 с 2026",
+  "set": {
+   "from": 2026
+  }
+ },
+ {
+  "market": "china",
+  "model": "Preface",
+  "section": "versions",
+  "match": {
+   "key": "Geely > Preface > FS11 (first generation)",
+   "phase": "all",
+   "names": "2.0T BHE20-PFZ (TCR), 286 hp peak / 275 hp net",
+   "fuel": "бензин",
+   "box": "a",
+   "drive": "f"
+  },
+  "why": "2.0T TCR в продаже не найден",
+  "drop": true
+ },
+ {
+  "market": "china",
+  "model": "H6",
+  "section": "versions",
+  "match": {
+   "key": "Haval > H6 > Third generation (2020)",
+   "phase": "all",
+   "names": "1.5T GW4G15F I4 turbo (infobox only, no figures)",
+   "fuel": "бензин",
+   "box": null,
+   "drive": null
+  },
+  "why": "продажа GW4G15F в третьем поколении не подтверждена",
+  "drop": true
+ },
+ {
+  "market": "china",
+  "model": "H6",
+  "section": "versions",
+  "match": {
+   "key": "Haval > H6 > Second generation (2017)",
+   "phase": "all",
+   "names": "GW4D20 2.0 L I4 diesel; output not stated",
+   "fuel": "дизель",
+   "box": null,
+   "drive": null
+  },
+  "why": "дизель во втором поколении не подтверждён",
+  "drop": true
+ },
+ {
+  "market": "china",
+  "model": "H6",
+  "section": "versions",
+  "match": {
+   "key": "Haval > H6 > Third generation (2020)",
+   "phase": "all",
+   "names": "2.0T GW4C20B I4 turbo MHEV (H6S / H6 GT), 155 kW",
+   "fuel": "бензин",
+   "box": null,
+   "drive": null
+  },
+  "why": "таблицы Haval: GW4N20 без 48 В",
+  "set": {
+   "mild": 0
+  }
+ },
+ {
+  "market": "china",
+  "model": "Xingyue L",
+  "section": "versions",
+  "match": {
+   "key": "Geely > Xingyue L > KX11 (first generation)",
+   "phase": "all",
+   "names": "2.0T JLH-4G20TDB (2.0TD-T4 Evo) 218 hp, 325 Nm",
+   "fuel": "бензин",
+   "box": "a",
+   "drive": "f"
+  },
+  "why": "en.wikipedia: JLH-4G20TDB 1969",
+  "set": {
+   "cc": 1969
+  }
+ },
+ {
+  "market": "china",
+  "model": "Xingyue L",
+  "section": "versions",
+  "match": {
+   "key": "Geely > Xingyue L > KX11 (first generation)",
+   "phase": "all",
+   "names": "2.0T JLH-4G20TDB (2.0TD-T5) 238 hp, 350 Nm",
+   "fuel": "бензин",
+   "box": "a",
+   "drive": "4"
+  },
+  "why": "en.wikipedia: JLH-4G20TDB 1969",
+  "set": {
+   "cc": 1969
+  }
+ },
+ {
+  "market": "china",
+  "model": "Coolray",
+  "section": "versions",
+  "match": {
+   "key": "Geely > Coolray > SX11 (first generation)",
+   "phase": "all",
+   "names": "1.0T I3, 136 hp",
+   "fuel": "бензин",
+   "box": null,
+   "drive": null
+  },
+  "why": "точный объём 1.0T не подтверждён",
+  "set": {
+   "cc": 0
+  }
+ },
+ {
+  "market": "china",
+  "model": "Coolray",
+  "section": "versions",
+  "match": {
+   "key": "Geely > Coolray > SX11 (first generation)",
+   "phase": "all",
+   "names": "1.4T JLB-4G14T I4 (listed in infobox/zh, no figures)",
+   "fuel": "бензин",
+   "box": null,
+   "drive": null
+  },
+  "why": "конфигуратор Geely",
+  "set": {
+   "cc": 1398
+  }
+ },
+ {
+  "market": "china",
+  "model": "Coolray",
+  "section": "versions",
+  "match": {
+   "key": "Geely > Coolray > SX11 (first generation)",
+   "phase": "all",
+   "names": "1.5T JLH-3G15TD I3, 177 hp",
+   "fuel": "бензин",
+   "box": "a",
+   "drive": null
+  },
+  "why": "JLH-3G15TD трёхцилиндровый, 1477",
+  "set": {
+   "cc": 1477
+  }
+ },
+ {
+  "market": "china",
+  "model": "Coolray",
+  "section": "versions",
+  "match": {
+   "key": "Geely > Coolray > SX11 (first generation)",
+   "phase": "all",
+   "names": "1.5T B3154T5 I3 + 80 hp motor, system 258 PS, 415 Nm, 11.3 kWh, ~62 km EV",
+   "fuel": "plug-in",
+   "box": null,
+   "drive": null
+  },
+  "why": "B3154T5, 1477",
+  "set": {
+   "cc": 1477
+  }
+ },
+ {
+  "market": "china",
+  "model": "Coolray",
+  "section": "gens",
+  "match": {
+   "key": "Geely > Coolray > SX11 (first generation)",
+   "phase": "all"
+  },
+  "why": "год рестайлинга 2021 не подтверждён",
+  "set": {
+   "facelift": null
+  }
+ },
+ {
+  "market": "china",
+  "model": "CS75 Plus",
+  "section": "versions",
+  "match": {
+   "key": "Changan > CS75 Plus > third generation (CS75 Plus Gen.4, codename C928, 2024)",
+   "phase": "all",
+   "names": "BlueCore iDE-H: 1.5T engine 148 hp + P1 motor + P3 motor 241 hp (180 kW), 1.7 kWh NMC battery (2026)",
+   "fuel": "гибрид",
+   "box": null,
+   "drive": "f"
+  },
+  "why": "таблица Changan",
+  "set": {
+   "cc": 1497
+  }
+ },
+ {
+  "market": "china",
+  "model": "Coolray",
+  "section": "versions",
+  "why": "таблица Geely binyue-l-2026: 1499",
+  "set": {
+   "cc": 1499
+  },
+  "match": {
+   "key": "Geely > Coolray > SX11 (first generation)",
+   "phase": "all",
+   "names": "1.5T BHE15-EFZ I4 (Binyue Cool / 2023 update), 181 hp, 290 Nm",
+   "fuel": "бензин",
+   "box": "a",
+   "drive": null
+  }
+ }
+]

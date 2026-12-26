@@ -13,63 +13,92 @@
    ],
    "versions": [
     [ 0, "hybrid_petrol", 0, 0, 0, "a", "", 0, "", "", null, null ],
-    [ 0, "petrol", 0, 190, 140, "a", "", 0, "", "", null, null ],
+    [ 0, "petrol", 0, 0, 0, "a", "", 0, "", "", null, null ],
     [ 0, "plugin", 0, 0, 0, "a", "", 0, "", "", null, null ],
     [ 1, "hybrid_petrol", 0, 0, 0, "a", "", 0, "", "", null, null ],
     [ 1, "petrol", 0, 193, 142, "a", "", 0, "", "", null, null ],
-    [ 1, "plugin", 0, 0, 0, "a", "", 0, "", "", null, null ],
+    [ 1, "plugin", 0, 0, 0, "", "", 0, "", "", null, null ],
     [ 2, "petrol", 0, 0, 0, "", "", 0, "", "", null, null ]
    ],
    "trims": [],
    "bodies": [],
    "proof": [
     {
-     "engine": true,
-     "power": true,
+     "power": false,
      "gearbox": true,
      "drive": false,
+     "engine": true,
+     "why": {
+      "power": "гибрид: лист производителя не называет мощность системы",
+      "drive": "нет в источнике"
+     },
      "names": [ "2.0L LFC1 (e:HEV Europe/China)" ]
     },
     {
-     "engine": true,
      "power": false,
      "gearbox": true,
      "drive": false,
+     "engine": true,
+     "why": {
+      "power": "один источник",
+      "drive": "нет в источнике"
+     },
      "names": [ "1.5L L15BE turbo (RS3/4)" ]
     },
     {
-     "engine": true,
      "power": false,
      "gearbox": true,
      "drive": false,
+     "engine": true,
+     "why": {
+      "power": "нет в источнике",
+      "drive": "нет в источнике"
+     },
      "names": [ "2.0L LFB51 (e:PHEV, 82 km EV range, 17.7 kWh)" ]
     },
     {
-     "engine": true,
-     "power": true,
+     "power": false,
      "gearbox": true,
      "drive": false,
+     "engine": true,
+     "why": {
+      "power": "гибрид: лист производителя не называет мощность системы",
+      "drive": "нет в источнике"
+     },
      "names": [ "2.0L LFA1 (Sport Hybrid i-MMD)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": false,
+     "engine": true,
+     "why": {
+      "drive": "нет в источнике"
+     },
      "names": [ "1.5L L15BE turbo" ]
     },
     {
-     "engine": false,
      "power": false,
      "gearbox": false,
      "drive": false,
+     "engine": false,
+     "why": {
+      "power": "гибрид: лист производителя не называет мощность системы",
+      "gearbox": "один источник",
+      "drive": "нет в источнике"
+     },
      "names": [ "2.0L LFB-13 (CR-V e:PHEV)" ]
     },
     {
-     "engine": true,
      "power": false,
      "gearbox": false,
      "drive": false,
+     "engine": true,
+     "why": {
+      "power": "нет в источнике",
+      "gearbox": "нет в источнике",
+      "drive": "нет в источнике"
+     },
      "names": [ "2.0L R20A", "2.4L K24Z / K24W" ]
     }
    ],

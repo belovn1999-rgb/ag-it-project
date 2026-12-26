@@ -27,24 +27,33 @@
    "bodies": [],
    "proof": [
     {
-     "engine": true,
      "power": true,
      "gearbox": false,
      "drive": true,
+     "engine": true,
+     "why": {
+      "gearbox": "нет в источнике"
+     },
      "names": [ "Motor 15–30 kW, 9.2/13.8/16.2/25.1/26 kWh LFP, range 120–280 km" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": false,
      "drive": true,
+     "engine": true,
+     "why": {
+      "gearbox": "нет в источнике"
+     },
      "names": [ "Motor peak 20 kW, 85 Nm, 9.2/9.3 kWh (NEDC 120 km) or 13.8 kWh (170 km); battery options up to 26.5 kWh (CLTC ~280 km)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": false,
      "drive": true,
+     "engine": true,
+     "why": {
+      "gearbox": "нет в источнике"
+     },
      "names": [ "Motor 30 kW (40 hp), 110 Nm optional (Macaron; 26.5 kWh)" ]
     }
    ],

@@ -12,20 +12,16 @@
     [ "H6 I", "all", 2011, 2020, "H6", null ]
    ],
    "versions": [
-    [ 0, "hybrid_petrol", 1500, 0, 0, "a", "", 0, "", "", null, null ],
-    [ 0, "petrol", 1500, 0, 0, "", "", 0, "", "", null, null ],
+    [ 0, "hybrid_petrol", 1500, 0, 0, "", "", 0, "", "", null, null ],
     [ 0, "petrol", 1500, 169, 124, "", "", 0, "", "", null, null ],
-    [ 0, "petrol", 2000, 211, 155, "", "", 2020, "", "", null, null ],
+    [ 0, "petrol", 2000, 211, 155, "", "", 0, "", "", null, null ],
     [ 0, "petrol", 2000, 238, 175, "a", "4", 0, "", "", null, null ],
     [ 0, "petrol", 2000, 238, 175, "a", "f", 0, "", "", null, null ],
-    [ 0, "plugin", 1500, 0, 0, "a", "", 0, "", "", null, null ],
-    [ 0, "plugin", 1500, 0, 0, "a", "4", 0, "", "", null, null ],
-    [ 1, "diesel", 0, 0, 0, "", "", 0, "", "", null, null ],
+    [ 0, "plugin", 1500, 0, 0, "", "", 0, "", "", null, null ],
     [ 1, "petrol", 0, 0, 0, "", "", 0, "", "", null, null ],
     [ 1, "petrol", 0, 197, 145, "", "", 0, "", "", null, null ],
     [ 2, "diesel", 0, 0, 0, "", "", 0, "", "", null, null ],
     [ 2, "petrol", 0, 0, 0, "", "", 0, "", "", null, null ],
-    [ 2, "petrol", 0, 138, 101, "", "", 0, "", "", null, null ],
     [ 2, "petrol", 0, 150, 110, "", "", 0, "", "", null, null ]
    ],
    "trims": [
@@ -40,108 +36,124 @@
    "bodies": [],
    "proof": [
     {
-     "engine": false,
      "power": false,
      "gearbox": false,
      "drive": false,
+     "engine": false,
+     "why": {
+      "power": "гибрид: лист производителя не называет мощность системы",
+      "gearbox": "один источник",
+      "drive": "нет в источнике"
+     },
      "names": [ "1.5T GW4B15 HEV (also listed GWM4B15D / GW4B15 GDIT EVO), engine 123 kW 285 Nm + 130 kW DHT130 motor, system 243 PS 530 Nm, 1.6 kWh Li-ion; infobox system 179 kW" ]
     },
     {
-     "engine": true,
-     "power": false,
-     "gearbox": false,
-     "drive": false,
-     "names": [ "1.5T GW4G15F I4 turbo (infobox only, no figures)" ]
-    },
-    {
-     "engine": true,
      "power": true,
      "gearbox": false,
      "drive": false,
+     "engine": true,
+     "why": {
+      "gearbox": "нет в источнике",
+      "drive": "нет в источнике"
+     },
      "names": [ "1.5T GW4B15 I4 turbo, 169 hp, 285 Nm" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": false,
      "drive": false,
+     "engine": true,
+     "why": {
+      "gearbox": "нет в источнике",
+      "drive": "нет в источнике",
+      "mild": "проверяющий не подтвердил: таблицы Haval: GW4N20 без 48 В"
+     },
      "names": [ "2.0T GW4C20B I4 turbo MHEV (H6S / H6 GT), 155 kW" ]
     },
     {
+     "power": true,
+     "gearbox": true,
+     "drive": true,
      "engine": false,
-     "power": false,
-     "gearbox": false,
-     "drive": false,
+     "why": {},
      "names": [ "2.0T 175 kW AWD (GW4N20A)" ]
     },
     {
+     "power": true,
+     "gearbox": true,
+     "drive": true,
      "engine": false,
-     "power": false,
-     "gearbox": false,
-     "drive": false,
+     "why": {},
      "names": [ "2.0T 175 kW FWD (GW4N20A)" ]
     },
     {
+     "power": false,
+     "gearbox": false,
+     "drive": false,
      "engine": false,
+     "why": {
+      "power": "гибрид: лист производителя не называет мощность системы",
+      "gearbox": "один источник",
+      "drive": "нет в источнике"
+     },
+     "names": [ "1.5T GW4B15 GDIT EVO PHEV, 35.4 kWh NMC CATL (China), system 240 kW", "1.5T GW4B15 GDIT EVO PHEV AWD, 45 kWh NMC CATL (China)" ]
+    },
+    {
      "power": false,
      "gearbox": false,
      "drive": false,
-     "names": [ "1.5T GW4B15 GDIT EVO PHEV, 35.4 kWh NMC CATL (China), system 240 kW" ]
-    },
-    {
-     "engine": false,
-     "power": false,
-     "gearbox": false,
-     "drive": false,
-     "names": [ "1.5T GW4B15 GDIT EVO PHEV AWD, 45 kWh NMC CATL (China)" ]
-    },
-    {
      "engine": true,
-     "power": false,
-     "gearbox": false,
-     "drive": false,
-     "names": [ "GW4D20 2.0 L I4 diesel; output not stated" ]
-    },
-    {
-     "engine": true,
-     "power": false,
-     "gearbox": false,
-     "drive": false,
+     "why": {
+      "power": "нет в источнике",
+      "gearbox": "нет в источнике",
+      "drive": "нет в источнике"
+     },
      "names": [ "GW4B13 1.3 L turbo I4; output not stated", "GW4B15 1.5 L turbo I4; output not stated", "GW4G15B 1.5 L I4 petrol (infobox does not say turbo); output not stated" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": false,
      "drive": false,
+     "engine": true,
+     "why": {
+      "gearbox": "нет в источнике",
+      "drive": "нет в источнике"
+     },
      "names": [ "GW4C20 2.0 L I4 petrol; text: 2.0-litre turbo, same engine as the WEY 02, 197 hp engine output" ]
     },
     {
-     "engine": true,
      "power": false,
      "gearbox": false,
      "drive": false,
+     "engine": true,
+     "why": {
+      "power": "нет в источнике",
+      "gearbox": "нет в источнике",
+      "drive": "нет в источнике"
+     },
      "names": [ "GW4D20 2.0 L I4 common rail diesel; output not stated" ]
     },
     {
-     "engine": false,
      "power": false,
      "gearbox": false,
      "drive": false,
-     "names": [ "4G63 2.0 L I4 petrol (Mitsubishi); output not stated", "4G69 2.4 L I4 petrol (Mitsubishi); output not stated" ]
-    },
-    {
      "engine": false,
-     "power": false,
-     "gearbox": false,
-     "drive": false,
-     "names": [ "1.3 L turbo petrol; 138 hp engine output (text only, not in the infobox)" ]
+     "why": {
+      "power": "расходится с листом производителя",
+      "gearbox": "нет в источнике",
+      "drive": "нет в источнике"
+     },
+     "names": [ "1.3 L turbo petrol; 138 hp engine output (text only, not in the infobox)", "4G63 2.0 L I4 petrol (Mitsubishi); output not stated", "4G69 2.4 L I4 petrol (Mitsubishi); output not stated" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": false,
      "drive": false,
+     "engine": true,
+     "why": {
+      "gearbox": "нет в источнике",
+      "drive": "нет в источнике"
+     },
      "names": [ "GW4G15B 1.5 L turbo I4 petrol; 150 hp engine output" ]
     }
    ],

@@ -20,17 +20,14 @@
     [ 0, "petrol", 2497, 304, 224, "a", "r", 0, "", "", 2023, null ],
     [ 0, "petrol", 3470, 380, 279, "a", "4", 0, "", "", 2023, null ],
     [ 0, "petrol", 3470, 380, 279, "a", "r", 0, "", "", 2023, null ],
-    [ 1, "diesel", 2151, 210, 154, "a", "4", 0, "", "", 2020, 2021 ],
-    [ 1, "diesel", 2151, 210, 154, "a", "r", 0, "", "", 2020, 2021 ],
+    [ 1, "diesel", 2151, 210, 154, "a", "", 0, "", "", 2020, 2021 ],
     [ 1, "electric", 0, 370, 272, "", "4", 0, "", "", 2021, 2023 ],
-    [ 1, "petrol", 2497, 304, 224, "a", "4", 0, "", "", 2020, 2023 ],
-    [ 1, "petrol", 2497, 304, 224, "a", "r", 0, "", "", 2020, 2023 ],
-    [ 1, "petrol", 3470, 380, 279, "a", "4", 0, "", "", 2020, 2023 ],
-    [ 1, "petrol", 3470, 380, 279, "a", "r", 0, "", "", 2020, 2023 ],
-    [ 2, "diesel", 2199, 202, 149, "a", "4", 0, "", "", 2017, 2020 ],
-    [ 2, "diesel", 2199, 202, 149, "a", "r", 0, "", "", 2017, 2020 ],
-    [ 2, "petrol", 3342, 282, 207, "a", "4", 0, "", "", 2016, 2020 ],
-    [ 2, "petrol", 3342, 282, 207, "a", "r", 0, "", "", 2016, 2020 ],
+    [ 1, "petrol", 2497, 304, 224, "a", "", 0, "", "", 2020, 2023 ],
+    [ 1, "petrol", 3470, 380, 279, "a", "", 0, "", "", 2020, 2023 ],
+    [ 2, "diesel", 2199, 0, 0, "", "4", 0, "", "", 2017, 2020 ],
+    [ 2, "diesel", 2199, 0, 0, "", "r", 0, "", "", 2017, 2020 ],
+    [ 2, "petrol", 3342, 0, 0, "", "4", 0, "", "", 2016, 2020 ],
+    [ 2, "petrol", 3342, 0, 0, "", "r", 0, "", "", 2016, 2020 ],
     [ 2, "petrol", 3342, 370, 272, "a", "4", 0, "", "", 2016, 2020 ],
     [ 2, "petrol", 3342, 370, 272, "a", "r", 0, "", "", 2016, 2020 ],
     [ 2, "petrol", 3778, 315, 232, "a", "4", 0, "", "", 2016, 2020 ],
@@ -58,164 +55,187 @@
    ],
    "proof": [
     {
-     "engine": true,
      "power": true,
-     "gearbox": true,
+     "gearbox": false,
      "drive": true,
+     "engine": true,
+     "why": {
+      "gearbox": "нет в источнике"
+     },
      "names": [ "Electrified G80 dual motor, 87.2 kWh (2021–2024)" ]
     },
     {
-     "engine": true,
      "power": true,
-     "gearbox": true,
+     "gearbox": false,
      "drive": true,
+     "engine": true,
+     "why": {
+      "gearbox": "нет в источнике"
+     },
      "names": [ "Electrified G80 dual motor, 94.5 kWh (2024–)" ]
     },
     {
+     "power": true,
+     "gearbox": true,
+     "drive": true,
      "engine": false,
-     "power": false,
-     "gearbox": false,
-     "drive": false,
+     "why": {},
      "names": [ "2.5 T-GDi Hybrid (прайс-лист)" ]
     },
     {
+     "power": true,
+     "gearbox": true,
+     "drive": true,
      "engine": false,
-     "power": false,
-     "gearbox": false,
-     "drive": false,
+     "why": {},
      "names": [ "2.5 T-GDi Hybrid (прайс-лист)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Smartstream G2.5 T-GDi" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Smartstream G2.5 T-GDi" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Smartstream G3.5 T-GDi" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Smartstream G3.5 T-GDi" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": false,
+     "engine": true,
+     "why": {
+      "drive": "в источнике несколько значений"
+     },
      "names": [ "Smartstream D2.2 e-VGT (2020–2021)" ]
     },
     {
-     "engine": true,
      "power": true,
-     "gearbox": true,
-     "drive": false,
-     "names": [ "Smartstream D2.2 e-VGT (2020–2021)" ]
-    },
-    {
-     "engine": true,
-     "power": true,
-     "gearbox": true,
+     "gearbox": false,
      "drive": true,
+     "engine": true,
+     "why": {
+      "gearbox": "нет в источнике"
+     },
      "names": [ "Electrified G80 dual motor, 87.2 kWh (2021–2024)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
-     "drive": true,
+     "drive": false,
+     "engine": true,
+     "why": {
+      "drive": "в источнике несколько значений"
+     },
      "names": [ "Smartstream G2.5 T-GDi" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
-     "drive": true,
-     "names": [ "Smartstream G2.5 T-GDi" ]
-    },
-    {
+     "drive": false,
      "engine": true,
-     "power": true,
-     "gearbox": true,
-     "drive": true,
+     "why": {
+      "drive": "в источнике несколько значений"
+     },
      "names": [ "Smartstream G3.5 T-GDi" ]
     },
     {
-     "engine": true,
-     "power": true,
-     "gearbox": true,
-     "drive": true,
-     "names": [ "Smartstream G3.5 T-GDi" ]
-    },
-    {
-     "engine": true,
      "power": false,
      "gearbox": false,
      "drive": true,
+     "engine": true,
+     "why": {
+      "power": "один источник",
+      "gearbox": "один источник"
+     },
      "names": [ "R 2.2 e-VGT (D4HC)" ]
     },
     {
-     "engine": true,
      "power": false,
      "gearbox": false,
      "drive": true,
+     "engine": true,
+     "why": {
+      "power": "один источник",
+      "gearbox": "один источник"
+     },
      "names": [ "R 2.2 e-VGT (D4HC)" ]
     },
     {
-     "engine": true,
      "power": false,
      "gearbox": false,
      "drive": true,
+     "engine": true,
+     "why": {
+      "power": "один источник",
+      "gearbox": "один источник"
+     },
      "names": [ "Lambda II 3.3 GDi (G6DH)" ]
     },
     {
-     "engine": true,
      "power": false,
      "gearbox": false,
      "drive": true,
+     "engine": true,
+     "why": {
+      "power": "один источник",
+      "gearbox": "один источник"
+     },
      "names": [ "Lambda II 3.3 GDi (G6DH)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Lambda II 3.3 T-GDi (G6DP), G80 Sport" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Lambda II 3.3 T-GDi (G6DP), G80 Sport" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Lambda II 3.8 GDi (G6DJ)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Lambda II 3.8 GDi (G6DJ)" ]
     }
    ],
@@ -244,14 +264,10 @@
     [ 0, "petrol", 3470, 380, 279, "a", "r", 0, "", "", 2023, null ],
     [ 0, "petrol", 3470, 415, 305, "a", "4", 0, "", "", 2023, null ],
     [ 0, "petrol", 3470, 415, 305, "a", "r", 0, "", "", 2023, null ],
-    [ 1, "petrol", 3470, 380, 279, "a", "4", 0, "", "", 2022, 2023 ],
-    [ 1, "petrol", 3470, 380, 279, "a", "r", 0, "", "", 2022, 2023 ],
-    [ 1, "petrol", 3470, 415, 305, "a", "4", 0, "", "", 2022, 2023 ],
-    [ 1, "petrol", 3470, 415, 305, "a", "r", 0, "", "", 2022, 2023 ],
-    [ 2, "petrol", 3342, 370, 272, "a", "4", 0, "", "", 2018, 2022 ],
-    [ 2, "petrol", 3342, 370, 272, "a", "r", 0, "", "", 2018, 2022 ],
-    [ 2, "petrol", 3778, 315, 232, "a", "4", 0, "", "", 2018, 2022 ],
-    [ 2, "petrol", 3778, 315, 232, "a", "r", 0, "", "", 2018, 2022 ],
+    [ 1, "petrol", 3470, 380, 279, "a", "", 0, "", "", 2022, 2023 ],
+    [ 1, "petrol", 3470, 415, 305, "a", "", 0, "", "", 2022, 2023 ],
+    [ 2, "petrol", 3342, 370, 272, "a", "", 0, "", "", 2018, 2022 ],
+    [ 2, "petrol", 3778, 315, 232, "a", "", 0, "", "", 2018, 2022 ],
     [ 2, "petrol", 5038, 425, 313, "a", "4", 0, "", "", 2018, 2022 ],
     [ 3, "petrol", 3342, 370, 272, "a", "4", 0, "", "", 2015, 2018 ],
     [ 3, "petrol", 3342, 370, 272, "a", "r", 0, "", "", 2015, 2018 ],
@@ -308,129 +324,123 @@
    ],
    "proof": [
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Smartstream G3.5 T-GDi" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Smartstream G3.5 T-GDi" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Smartstream G3.5 T-GDi 48V e-S/C (mild hybrid)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Smartstream G3.5 T-GDi 48V e-S/C (mild hybrid)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
-     "drive": true,
+     "drive": false,
+     "engine": true,
+     "why": {
+      "drive": "в источнике несколько значений"
+     },
      "names": [ "Smartstream G3.5 T-GDi" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
-     "drive": true,
-     "names": [ "Smartstream G3.5 T-GDi" ]
-    },
-    {
+     "drive": false,
      "engine": true,
-     "power": true,
-     "gearbox": true,
-     "drive": true,
+     "why": {
+      "drive": "в источнике несколько значений"
+     },
      "names": [ "Smartstream G3.5 T-GDi 48V e-S/C (mild hybrid)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
-     "drive": true,
-     "names": [ "Smartstream G3.5 T-GDi 48V e-S/C (mild hybrid)" ]
-    },
-    {
+     "drive": false,
      "engine": true,
-     "power": true,
-     "gearbox": true,
-     "drive": true,
+     "why": {
+      "drive": "в источнике несколько значений"
+     },
      "names": [ "Lambda II 3.3 T-GDi (G6DP)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
-     "drive": true,
-     "names": [ "Lambda II 3.3 T-GDi (G6DP)" ]
-    },
-    {
+     "drive": false,
      "engine": true,
-     "power": true,
-     "gearbox": true,
-     "drive": true,
+     "why": {
+      "drive": "в источнике несколько значений"
+     },
      "names": [ "Lambda II 3.8 GDi (G6DN)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
-     "names": [ "Lambda II 3.8 GDi (G6DN)" ]
-    },
-    {
      "engine": true,
-     "power": true,
-     "gearbox": true,
-     "drive": true,
+     "why": {},
      "names": [ "Tau 5.0 GDi (G8BE), incl. EQ900L/G90L limousine" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Lambda II 3.3 T-GDi (G6DP)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Lambda II 3.3 T-GDi (G6DP)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Lambda II 3.8 GDi (G6DN)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Lambda II 3.8 GDi (G6DN)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Tau 5.0 GDi (G8BE), incl. EQ900L/G90L limousine" ]
     }
    ],
@@ -448,88 +458,90 @@
     [ "GV70 JK1", "pre", 2020, 2024, "GV70", null ]
    ],
    "versions": [
-    [ 0, "electric", 0, 435, 320, "", "4", 0, "", "", 2025, null ],
+    [ 0, "electric", 0, 0, 0, "", "4", 0, "", "", 2025, null ],
     [ 0, "petrol", 2497, 304, 224, "a", "4", 0, "", "", 2024, null ],
     [ 0, "petrol", 2497, 304, 224, "a", "r", 0, "", "", 2024, null ],
     [ 0, "petrol", 3470, 380, 279, "a", "4", 0, "", "", 2024, null ],
-    [ 1, "diesel", 2151, 210, 154, "a", "4", 0, "", "", 2020, 2024 ],
-    [ 1, "diesel", 2151, 210, 154, "a", "r", 0, "", "", 2020, 2024 ],
-    [ 1, "electric", 0, 435, 320, "", "4", 0, "", "", 2022, 2024 ],
-    [ 1, "petrol", 2497, 304, 224, "a", "4", 0, "", "", 2020, 2024 ],
-    [ 1, "petrol", 2497, 304, 224, "a", "r", 0, "", "", 2020, 2024 ],
+    [ 1, "diesel", 2151, 210, 154, "a", "", 0, "", "", 2020, 2024 ],
+    [ 1, "electric", 0, 0, 0, "", "4", 0, "", "", 2022, 2024 ],
+    [ 1, "petrol", 2497, 304, 224, "a", "", 0, "", "", 2020, 2024 ],
     [ 1, "petrol", 3470, 380, 279, "a", "4", 0, "", "", 2020, 2024 ]
    ],
    "trims": [],
    "bodies": [],
    "proof": [
     {
-     "engine": true,
      "power": false,
-     "gearbox": true,
+     "gearbox": false,
      "drive": true,
+     "engine": true,
+     "why": {
+      "power": "один источник",
+      "gearbox": "нет в источнике"
+     },
      "names": [ "Electrified GV70 facelift, 84 kWh (2025–)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Theta/Smartstream 2.5 T-GDi" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Theta/Smartstream 2.5 T-GDi" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "Lambda/Smartstream 3.5 T-GDi twin-turbo" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
-     "drive": true,
+     "drive": false,
+     "engine": true,
+     "why": {
+      "drive": "в источнике несколько значений"
+     },
      "names": [ "2.2 diesel (Smartstream D2.2 CRDi)" ]
     },
     {
-     "engine": true,
-     "power": true,
-     "gearbox": true,
-     "drive": true,
-     "names": [ "2.2 diesel (Smartstream D2.2 CRDi)" ]
-    },
-    {
-     "engine": false,
      "power": false,
-     "gearbox": true,
+     "gearbox": false,
      "drive": true,
+     "engine": false,
+     "why": {
+      "power": "один источник",
+      "gearbox": "нет в источнике"
+     },
      "names": [ "Electrified GV70, front 160 kW + rear 160 kW, 77.4 kWh (2022–2024)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
-     "drive": true,
+     "drive": false,
+     "engine": true,
+     "why": {
+      "drive": "в источнике несколько значений"
+     },
      "names": [ "Theta/Smartstream 2.5 T-GDi" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
-     "names": [ "Theta/Smartstream 2.5 T-GDi" ]
-    },
-    {
      "engine": true,
-     "power": true,
-     "gearbox": true,
-     "drive": true,
+     "why": {},
      "names": [ "Lambda/Smartstream 3.5 T-GDi twin-turbo" ]
     }
    ],
@@ -555,15 +567,12 @@
     [ 0, "hybrid_petrol", 2497, 352, 259, "a", "", 0, "", "", 2026, null ],
     [ 0, "petrol", 2497, 304, 224, "a", "4", 0, "", "", 2023, null ],
     [ 0, "petrol", 2497, 304, 224, "a", "r", 0, "", "", 2023, null ],
+    [ 0, "petrol", 3470, 380, 279, "a", "", 0, "", "", 2023, null ],
     [ 0, "petrol", 3470, 380, 279, "a", "4", 0, "", "", 2023, null ],
-    [ 0, "petrol", 3470, 380, 279, "a", "r", 0, "", "", 2023, null ],
     [ 0, "petrol", 3470, 415, 305, "a", "4", 0, "", "", 2023, null ],
-    [ 1, "diesel", 2996, 278, 204, "a", "4", 0, "", "", 2020, 2023 ],
-    [ 1, "diesel", 2996, 278, 204, "a", "r", 0, "", "", 2020, 2023 ],
-    [ 1, "petrol", 2497, 304, 224, "a", "4", 0, "", "", 2020, 2023 ],
-    [ 1, "petrol", 2497, 304, 224, "a", "r", 0, "", "", 2020, 2023 ],
-    [ 1, "petrol", 3470, 380, 279, "a", "4", 0, "", "", 2020, 2023 ],
-    [ 1, "petrol", 3470, 380, 279, "a", "r", 0, "", "", 2020, 2023 ]
+    [ 1, "diesel", 2996, 278, 204, "a", "", 0, "", "", 2020, 2023 ],
+    [ 1, "petrol", 2497, 304, 224, "a", "", 0, "", "", 2020, 2023 ],
+    [ 1, "petrol", 3470, 380, 279, "a", "", 0, "", "", 2020, 2023 ]
    ],
    "trims": [],
    "bodies": [
@@ -588,87 +597,85 @@
    ],
    "proof": [
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": false,
+     "engine": true,
+     "why": {
+      "drive": "нет в источнике"
+     },
      "names": [ "2.5 T-GDi Hybrid (P1+P2 parallel, system 352 PS) (Oct 2026–)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "2.5 T-GDi single turbo" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "2.5 T-GDi single turbo" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
-     "drive": true,
+     "drive": false,
+     "engine": true,
+     "why": {
+      "drive": "в источнике несколько значений"
+     },
      "names": [ "V6 3.5 T-GDi twin turbo" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "V6 3.5 T-GDi twin turbo" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "V6 3.5 T-GDi + 48V electric supercharger mild hybrid (Coupe)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
-     "drive": true,
+     "drive": false,
+     "engine": true,
+     "why": {
+      "drive": "в источнике несколько значений"
+     },
      "names": [ "I6 3.0 diesel (Smartstream D3.0, 2020–2023)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
-     "drive": true,
-     "names": [ "I6 3.0 diesel (Smartstream D3.0, 2020–2023)" ]
-    },
-    {
+     "drive": false,
      "engine": true,
-     "power": true,
-     "gearbox": true,
-     "drive": true,
+     "why": {
+      "drive": "в источнике несколько значений"
+     },
      "names": [ "2.5 T-GDi single turbo" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
-     "drive": true,
-     "names": [ "2.5 T-GDi single turbo" ]
-    },
-    {
+     "drive": false,
      "engine": true,
-     "power": true,
-     "gearbox": true,
-     "drive": true,
-     "names": [ "V6 3.5 T-GDi twin turbo" ]
-    },
-    {
-     "engine": true,
-     "power": true,
-     "gearbox": true,
-     "drive": true,
+     "why": {
+      "drive": "в источнике несколько значений"
+     },
      "names": [ "V6 3.5 T-GDi twin turbo" ]
     }
    ],

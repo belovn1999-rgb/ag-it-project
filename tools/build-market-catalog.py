@@ -207,12 +207,80 @@ def import_rows(rows):
     } for r in rows]
 
 
-def model_spec(model, rows, aliases=()):
+# One source is enough only when it is the maker's own list; «одна база: каталог 133 л.с.» is a disagreement.
+MAKER_ONLY = {"одна база: прайс-лист", "одна база: каталог", "одна база: таблица производителя (配置表)"}
+FAMILY = {"petrol": "ice_p", "diesel": "diesel", "lpg": "lpg", "hybrid_petrol": "hev", "hybrid_diesel": "hev",
+          "plugin": "phev", "electric": "ev"}
+HYBRID = ("hybrid_petrol", "hybrid_diesel", "plugin")
+
+
+def confirmed(status):
+    return (status or "").startswith("подтверждено") or status in MAKER_ONLY
+
+
+def letters(drives_, model):
+    """Official drive words -> the catalog's letters; «2WD» is the model's own two-wheel axle."""
+    out = set()
+    for d in drives_:
+        if d in ("AWD", "4WD"):
+            out.add("4")
+        elif d == "FWD":
+            out.add("f")
+        elif d == "RWD":
+            out.add("r")
+        elif d == "2WD":
+            out.add("f" if model in FRONT_BASED else "r" if model in REAR_BASED else "2")
+    return out
+
+
+def keep_proven(row, proof, gen, model, lists):
+    """The owner's rule for the platform's files (26.12): power, gearbox and drive stand only with two sources or the
+    maker's list; a hybrid's power only where a maker's list names it as the system's. Anything else is blank."""
+    row, proof = list(row), dict(proof)
+    _, fuel, cc, hp = row[:4]
+    first, last = row[10] or gen[2] or 0, row[11] or gen[3] or 2100
+    family = FAMILY[fuel]
+    mine = [e for year, _, engines in lists if year is None or first <= year <= last for e in engines
+            if e[0] == family and (family == "ev" or not cc or not e[1] or abs(e[1] - cc) <= 30)]
+    near = [e for e in mine if hp and any(abs(hp - p) <= 1 for p in e[2])]
+    if fuel in HYBRID:
+        proof["power"] = bool(hp) and any(len(e) > 5 and e[5] and abs(hp - e[5]) <= 1 for e in mine)
+    else:
+        contradicted = any(e[2] for e in mine) and not near
+        proof["power"] = bool(hp) and (bool(near) or proof["power"] and not contradicted)
+    same = near or mine
+    why = proof["why"] = dict(proof.get("why") or {})
+    if not proof["power"]:
+        why.setdefault("power", "нет в источнике" if not hp else "гибрид: лист производителя не называет мощность системы"
+                       if fuel in HYBRID else "расходится с листом производителя" if any(e[2] for e in mine) and not near
+                       else "один источник")
+    else:
+        why.pop("power", None)
+    for name, at, spoken in (("gearbox", 5, lambda e: e[3]), ("drive", 6, lambda e: letters(e[4], model))):
+        value = row[at]
+        listed = bool(value) and any(value in spoken(e) for e in same)
+        contradicted = any(spoken(e) for e in same) and not listed
+        proof[name] = bool(value) and (listed or proof[name] and not contradicted)
+        if proof[name]:
+            why.pop(name, None)
+        else:
+            why.setdefault(name, "нет в источнике" if not value else "расходится с листом производителя" if contradicted
+                           else "один источник")
+    if not proof["power"]:
+        row[3] = row[4] = 0
+    for name, at in (("gearbox", 5), ("drive", 6)):
+        if not proof[name]:
+            row[at] = ""
+    return tuple(row), proof
+
+
+def model_spec(model, rows, aliases=(), lists=None):
     by_gen = collections.OrderedDict()
     for r in rows:
         by_gen.setdefault(r["Поколение"], []).append(r)
 
     gens, keys, names = [], {}, []
+    keys_of = {}
     ordered = sorted(by_gen, key=lambda g: -(years(by_gen[g][0]["Годы"])[0] or 0))
     for generation in ordered:
         first = by_gen[generation][0]
@@ -223,6 +291,7 @@ def model_spec(model, rows, aliases=()):
         # What the portals' name tables join on (agreed with «Азия: порталы», 26.12): the three columns of the base,
         # word for word; both phases of a generation carry the same key, the phase and year are in `gens`.
         key = " > ".join([first["Марка"], first["Модель"], generation])
+        keys_of[generation] = (first["Марка"], first["Модель"], generation)
         names += [key] * (len(listed) if len(listed) > 1 else 1)
         if len(listed) > 1:
             for phase, a, b in reversed(listed):
@@ -252,20 +321,32 @@ def model_spec(model, rows, aliases=()):
             if not placed:  # the engine's years lie outside every phase: keep it on the phase the list names
                 placed = [(targets[0][0], (motor_from, motor_to))]
             mild = (motor_from or gens[placed[0][0]][2] or 0) if r.get("Электрификация") == "MHEV" else 0
-            proof = {name: r.get(f"Подтверждение: {ru}", "").startswith("подтверждено")
-                     for name, ru in (("engine", "мотор"), ("power", "мощность"), ("gearbox", "коробка"), ("drive", "привод"))}
+            proof = {name: confirmed(r.get(f"Подтверждение: {ru}", ""))
+                     for name, ru in (("power", "мощность"), ("gearbox", "коробка"), ("drive", "привод"))}
+            proof["engine"] = r.get("Подтверждение: мотор", "").startswith("подтверждено")
+            # «6MT/6AT», «FWD/AWD»: the second source matched one of them and does not say which.
+            proof["why"] = {}
+            if len(set(boxes(r["Коробка"]))) > 1:
+                proof["gearbox"] = False
+                proof["why"]["gearbox"] = "в источнике несколько значений"
+            if len(drives(r["Привод"], model)) > 1:
+                proof["drive"] = False
+                proof["why"]["drive"] = "в источнике несколько значений"
             for index, span in placed:
                 phase, start = gens[index][1], gens[index][2]
                 for box, drive, own_span in combos(r["Коробка"], r["Привод"], model, phase,
                                                    (span[0] or (start if "(4WD с" in r["Привод"] else None), span[1])):
-                    row = (index, fuel, number(r["Объём, см³"]), number(r["Мощность, л.с."]),
-                           number(r["Мощность, кВт"]), box, drive, mild, "", "", own_span[0], own_span[1])
+                    row, known = keep_proven(
+                        (index, fuel, number(r["Объём, см³"]), number(r["Мощность, л.с."]),
+                         number(r["Мощность, кВт"]), box, drive, mild, "", "", own_span[0], own_span[1]),
+                        proof, gens[index], model, lists.get(keys_of[generation], []) if lists is not None else [])
                     old = versions.get(row)
                     if old is None:
-                        versions[row] = dict(proof, names=[r["Версия"]])
+                        versions[row] = dict(known, names=[r["Версия"]])
                     else:  # two source rows make one line: a field is proven only if both are
-                        for name in proof:
-                            old[name] = old[name] and proof[name]
+                        for name in ("engine", "power", "gearbox", "drive"):
+                            old[name] = old[name] and known[name]
+                        old["why"] = dict(known["why"], **old["why"])
                         if r["Версия"] not in old["names"]:
                             old["names"].append(r["Версия"])
     order = sorted(versions, key=lambda v: (v[0], v[1], v[2], v[3], v[4], v[5], v[6], v[10] or 0, v[11] or 9999))
@@ -292,14 +373,6 @@ def model_spec(model, rows, aliases=()):
             "trims": trims, "bodies": bodies, "proof": [versions[v] for v in order], "notes": notes}
 
 
-def hybrid_power(row):
-    """China: Wikipedia writes now the engine, now the motor, now the system for a hybrid. A hybrid's power is shown
-    only when a Chinese source confirms it — then it is the combustion engine's."""
-    if not re.search(r"гибрид|EREV", row["Топливо"]) or re.search(r"таблица|Китая", row.get("Подтверждение: мощность") or ""):
-        return row
-    return dict(row, **{"Мощность, л.с.": "", "Мощность, кВт": ""})
-
-
 def exported(row):
     """The same rule as in tools/build-cn-catalog.py: an export version is not sold on the home market."""
     return cn.abroad({"market": row.get("Рынок") or "", "name": row.get("Версия") or ""})
@@ -317,7 +390,64 @@ def chosen(market, tables):
                             if (make, model) not in have]
 
 
+def maker_lists(market, path=os.path.join(DATA, "asia-maker-engines.json")):
+    """{(brand, model, generation) as the base writes them: [(year, None, [engine])]} of one market."""
+    with open(path, encoding="utf8") as f:
+        lists = json.load(f)[market]
+
+    class Lists(dict):
+        def get(self, key, default=None):
+            brand, model, gen = key
+            if market == "korea":
+                model, gen = model.lower(), gen.upper()
+            found = lists.get(f"{brand}|{model}|{gen}")
+            return [(year, None, engines) for year, engines in found] if found else default
+
+    return Lists()
+
+
+VERSION_FIELDS = {"fuel": 1, "cc": 2, "ps": 3, "kw": 4, "mild": 7, "from": 10, "to": 11}
+GEN_FIELDS = {"from": 2, "to": 3, "facelift": 5}
+FUEL_RU = {"petrol": "бензин", "diesel": "дизель", "lpg": "LPG", "hybrid_petrol": "гибрид", "plugin": "plug-in",
+           "electric": "электро"}
+
+
+def verified(market, model, spec, path=os.path.join(DATA, "market-verified.json")):
+    """What an independent checker did not confirm (data/market-verified.json): a value is replaced or blanked, a
+    version or a trim line dropped. A correction that finds nothing stops the build."""
+    with open(path, encoding="utf8") as f:
+        fixes = [x for x in json.load(f) if x["market"] == market and x["model"] == model]
+    for fix in fixes:
+        match = fix["match"]
+        if fix["section"] == "versions":
+            def hit(i):
+                v, g = spec["versions"][i], spec["gens"][spec["versions"][i][0]]
+                return (spec["keys"][v[0]] == match["key"] and g[1] == match["phase"] and match["names"] in spec["proof"][i]["names"]
+                        and FUEL_RU[v[1]] == match["fuel"] and (v[5] or None) == match["box"] and (v[6] or None) == match["drive"])
+            found = [i for i in range(len(spec["versions"])) if hit(i)]
+        elif fix["section"] == "gens":
+            found = [i for i, g in enumerate(spec["gens"]) if spec["keys"][i] == match["key"] and g[1] == match["phase"]]
+        else:
+            found = [i for i, t in enumerate(spec[fix["section"]]) if (t[0], t[1]) == (match["from"], match["to"])]
+        if not found:
+            raise SystemExit(f"market-verified.json: не найдено {model} {fix['section']} {match}")
+        for i in reversed(found):
+            if fix.get("drop"):
+                del spec[fix["section"]][i]
+                if fix["section"] == "versions":
+                    del spec["proof"][i]
+                continue
+            fields = {"versions": VERSION_FIELDS, "gens": GEN_FIELDS, "trims": {"from": 0, "to": 1}}[fix["section"]]
+            target = spec[fix["section"]][i]
+            for name, value in fix["set"].items():
+                target[fields[name]] = value
+                if fix["section"] == "versions" and value in (0, None):
+                    spec["proof"][i].setdefault("why", {})[name] = "проверяющий не подтвердил: " + fix["why"]
+    return spec
+
+
 def build(market, models, tables):
+    makers = maker_lists(market)
     main = tables["korea" if market == "korea" else "china"]
     imports = tables.get("korea_import", []) if market == "korea" else []
     makes = collections.OrderedDict()
@@ -325,7 +455,7 @@ def build(market, models, tables):
         rows = [r for r in main if r["Марка"] == make and r["Модель"] == model]
         rows = rows or [r for r in imports if r["Марка"] == make and r["Модель"] == model]
         if market == "china":
-            rows = [hybrid_power(r) for r in rows if not exported(r)]
+            rows = [r for r in rows if not exported(r)]
         if not rows:
             sys.exit(f"нет строк: {make} {model}")
         parts = [(model, rows, aliases)]
@@ -337,7 +467,7 @@ def build(market, models, tables):
             if old:
                 parts.append((other, [dict(r, **{"Название (родное)": other_native}) for r in old], []))
         for name, its_rows, its_aliases in parts:
-            makes.setdefault(make, collections.OrderedDict())[name] = model_spec(name, its_rows, its_aliases)
+            makes.setdefault(make, collections.OrderedDict())[name] = verified(market, name, model_spec(name, its_rows, its_aliases, makers))
 
     files = {}
     index = {"generatedAt": DATE, "source": "data/model-engines-*.csv, tools/build-market-catalog.py", "makes": {}}

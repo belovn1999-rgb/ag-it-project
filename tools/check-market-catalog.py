@@ -27,73 +27,21 @@ def _module(name, path):
 
 
 market = _module("market_catalog", "build-market-catalog.py")
-cn = _module("cn_catalog", "build-cn-catalog.py")
-kr = cn.kr
 
 FAMILY = {"petrol": "ice_p", "diesel": "diesel", "lpg": "lpg", "hybrid_petrol": "hev", "hybrid_diesel": "hev",
           "plugin": "phev", "electric": "ev"}
 
 
-def korean_lists():
-    """{(brand, model, generation): [(year, file, [engine])]}; engine = (family, cc, powers ps, boxes a/m, drives)."""
-    out = collections.defaultdict(list)
-    folder = os.path.expanduser("~/.cache/autogood/vin-korea/korea")
-    for (brand, model, gen), items in kr.load_lists(folder).items():
-        for item in items:
-            year = re.search(r"(?:19|20)\d\d", str(item.get("valid") or "") + " " + str(item.get("model_year") or ""))
-            engines = []
-            for e in item.get("engines") or []:
-                family = kr.fuel_family(e.get("fuel"))
-                family = {"diesel": "diesel", "lpg": "lpg", "hev": "hev", "phev": "phev", "ev": "ev", "fcev": "fcev"}.get(family, "ice_p")
-                boxes = {"m" if b.endswith("MT") else "a" for b in kr.gearboxes(e.get("transmission_native"))}
-                engines.append((family, e.get("cc") or 0,
-                                [p for p in (e.get("power_ps"), e.get("system_power_ps")) if p], boxes,
-                                kr.drives(" ".join(e.get("drives") or []))))
-            out[(brand, model, gen)].append((int(year.group()) if year else None, item.get("source") or "", engines))
-    return out
+def lists_of(market_name):
+    """The lists of data/asia-maker-engines.json (tools/maker_lists.py) by the catalog's key parts."""
+    return market.maker_lists(market_name)
 
 
 def korean_key(key):
-    brand, model, gen = key.split(" > ", 2)
-    return brand, model.lower(), gen.upper()
-
-
-def chinese_lists():
-    out = collections.defaultdict(list)
-    for (brand, model, gen), tables in cn.load_tables().items():
-        for tab in tables:
-            year = re.search(r"(?:19|20)\d\d", str(tab.get("model_year") or "") + " " + str(tab.get("captured") or ""))
-            engines = []
-            for e in tab.get("engines") or []:
-                family = {"PHEV": "phev", "EREV": "phev", "EV": "ev", "HEV": "hev"}.get(e.get("electrification") or "")
-                if not family:
-                    family = "diesel" if e.get("fuel") == "diesel" else "ice_p"
-                kw = e.get("motor_kw") if family == "ev" else e.get("power_kw")
-                kw = kw or e.get("power_kw") or e.get("motor_kw")
-                box = cn.table_box(e.get("transmission_native"))
-                engines.append((family, e.get("cc") or 0, [round(kw * 1.35962)] if kw else [],
-                                {"m" if box == "m" else "a"} if box else set(), {e.get("drive")} - {None, ""}))
-            out[(brand, model, gen)].append((int(year.group()) if year else None, tab.get("source") or "", engines))
-    return out
-
-
-def chinese_key(key):
     return tuple(key.split(" > ", 2))
 
 
-def letters(drives, model):
-    """Official drive words -> the catalog's letters; «2WD» is the model's own two-wheel axle."""
-    out = set()
-    for d in drives:
-        if d in ("AWD", "4WD"):
-            out.add("4")
-        elif d == "FWD":
-            out.add("f")
-        elif d == "RWD":
-            out.add("r")
-        elif d == "2WD":
-            out.add("f" if model in market.FRONT_BASED else "r" if model in market.REAR_BASED else "2")
-    return out
+chinese_key = korean_key
 
 
 def check_row(row, gen, model, lists):
@@ -125,7 +73,7 @@ def check_row(row, gen, model, lists):
             return "коробки нет", "в листах " + "/".join(sorted({b for e in same for b in e[3]}))
         same = boxed
     if drive:
-        driven = [e for e in same if not e[4] or drive in letters(e[4], model)]
+        driven = [e for e in same if not e[4] or drive in market.letters(e[4], model)]
         if not driven:
             return "привода нет", "в листах " + "/".join(sorted({d for e in same for d in e[4]}))
     return "совпадает", ""
@@ -133,7 +81,7 @@ def check_row(row, gen, model, lists):
 
 def check():
     out = []
-    for name, lists, key_of in (("korea", korean_lists(), korean_key), ("china", chinese_lists(), chinese_key)):
+    for name, lists, key_of in (("korea", lists_of("korea"), korean_key), ("china", lists_of("china"), chinese_key)):
         for path in sorted(glob.glob(os.path.join(market.OUT, name, "*.json"))):
             if path.endswith("index.json"):
                 continue
@@ -141,7 +89,7 @@ def check():
             for model, spec in data["models"].items():
                 for i, (row, proof) in enumerate(zip(spec["versions"], spec["proof"])):
                     gen, key = spec["gens"][row[0]], spec["keys"][row[0]]
-                    verdict, detail = check_row(row, gen, model, lists.get(key_of(key), []))
+                    verdict, detail = check_row(row, gen, model, (lists.get(key_of(key)) or []))
                     out.append({"market": name, "make": data["make"], "model": model, "key": key, "phase": gen[1],
                                 "years": gen[2:4], "index": i, "row": row, "verdict": verdict, "detail": detail,
                                 "names": proof["names"]})
@@ -154,13 +102,13 @@ def missing(rows):
     for r in rows:
         have[(r["market"], r["key"])].append(r["row"])
     out = []
-    for name, lists, key_of in (("korea", korean_lists(), korean_key), ("china", chinese_lists(), chinese_key)):
+    for name, lists, key_of in (("korea", lists_of("korea"), korean_key), ("china", lists_of("china"), chinese_key)):
         for (market_name, key), versions in sorted(have.items()):
             if market_name != name:
                 continue
             seen = []
-            for _, _, engines in lists.get(key_of(key), []):
-                for family, cc, powers, _, _ in engines:
+            for _, _, engines in (lists.get(key_of(key)) or []):
+                for family, cc, powers, *_ in engines:
                     if not powers or any(f == family and abs(c - cc) <= 30 and any(abs(p - q) <= 0.03 * q for p in powers for q in ps)
                                          for f, c, ps in seen):
                         continue

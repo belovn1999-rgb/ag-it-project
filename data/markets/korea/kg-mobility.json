@@ -11,8 +11,8 @@
     [ "Rexton Y400", "pre", 2017, 2020, "Rexton", null ]
    ],
    "versions": [
-    [ 0, "diesel", 2157, 202, 149, "a", "4", 0, "", "", 2020, 2023 ],
-    [ 0, "diesel", 2157, 202, 149, "a", "r", 0, "", "", 2020, 2023 ],
+    [ 0, "diesel", 2157, 0, 0, "a", "4", 0, "", "", 2020, 2023 ],
+    [ 0, "diesel", 2157, 0, 0, "a", "r", 0, "", "", 2020, 2023 ],
     [ 1, "diesel", 2157, 187, 138, "a", "4", 0, "", "", 2017, 2020 ],
     [ 1, "diesel", 2157, 187, 138, "a", "r", 0, "", "", 2017, 2020 ]
    ],
@@ -47,31 +47,39 @@
    ],
    "proof": [
     {
-     "engine": true,
      "power": false,
-     "gearbox": false,
+     "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {
+      "power": "расходится с листом производителя"
+     },
      "names": [ "2.2 e-XDi220 LET (672960), Y450/Y461 2020–" ]
     },
     {
-     "engine": true,
      "power": false,
-     "gearbox": false,
+     "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {
+      "power": "расходится с листом производителя"
+     },
      "names": [ "2.2 e-XDi220 LET (672960), Y450/Y461 2020–" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "2.2 e-XDi220 LET (672960), G4 Rexton 2017–2020" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "2.2 e-XDi220 LET (672960), G4 Rexton 2017–2020" ]
     }
    ],
@@ -112,73 +120,87 @@
    "bodies": [],
    "proof": [
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "2.2 e-XDi (672960), facelift 2021–" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "2.2 e-XDi (672960), facelift 2021–" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
-     "drive": true,
+     "drive": false,
+     "engine": true,
+     "why": {
+      "drive": "в источнике несколько значений"
+     },
      "names": [ "2.2 e-XDi (672960), facelift 2021–" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "2.2 e-XDi (672960), facelift 2021–" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "2.2 e-XDi (672960), 2018–2021" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "2.2 e-XDi (672960), 2018–2021" ]
     },
     {
+     "power": true,
+     "gearbox": true,
+     "drive": false,
      "engine": true,
+     "why": {
+      "drive": "в источнике несколько значений"
+     },
+     "names": [ "2.2 e-XDi (672960), 2018–2021" ]
+    },
+    {
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "2.2 e-XDi (672960), 2018–2021" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
-     "names": [ "2.2 e-XDi (672960), 2018–2021" ]
-    },
-    {
      "engine": true,
-     "power": false,
-     "gearbox": true,
-     "drive": true,
+     "why": {},
      "names": [ "2.2 e-XDi, 187 (прайс-лист)" ]
     },
     {
-     "engine": true,
-     "power": false,
+     "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "2.2 e-XDi, 187 (прайс-лист)" ]
     }
    ],
@@ -196,19 +218,12 @@
     [ "Tivoli X100", "pre", 2015, 2019, "Tivoli", null ]
    ],
    "versions": [
-    [ 0, "diesel", 0, 136, 100, "a", "4", 0, "", "", 2019, 2023 ],
-    [ 0, "diesel", 0, 136, 100, "a", "f", 0, "", "", 2019, 2023 ],
-    [ 0, "petrol", 1497, 163, 120, "a", "4", 0, "", "", 2019, 2023 ],
-    [ 0, "petrol", 1497, 163, 120, "a", "f", 0, "", "", 2019, 2023 ],
-    [ 0, "petrol", 1497, 163, 120, "m", "", 0, "", "", 2019, 2023 ],
-    [ 0, "petrol", 1497, 163, 120, "m", "f", 0, "", "", 2019, 2023 ],
-    [ 0, "petrol", 1597, 126, 93, "a", "f", 0, "", "", 2019, 2023 ],
-    [ 0, "petrol", 1597, 126, 93, "m", "f", 0, "", "", 2019, 2023 ],
-    [ 1, "diesel", 1597, 115, 85, "a", "4", 0, "", "", 2015, 2019 ],
-    [ 1, "diesel", 1597, 115, 85, "a", "f", 0, "", "", 2015, 2019 ],
-    [ 1, "petrol", 1597, 126, 93, "a", "4", 0, "", "", 2015, 2019 ],
-    [ 1, "petrol", 1597, 126, 93, "a", "f", 0, "", "", 2015, 2019 ],
-    [ 1, "petrol", 1597, 126, 93, "m", "f", 0, "", "", 2015, 2019 ]
+    [ 0, "diesel", 0, 136, 100, "a", "", 0, "", "", 2019, 2023 ],
+    [ 0, "petrol", 1497, 163, 120, "", "", 0, "", "", 2019, 2023 ],
+    [ 0, "petrol", 1597, 126, 93, "", "f", 0, "", "", 2019, 2023 ],
+    [ 1, "diesel", 1597, 115, 85, "a", "", 0, "", "", 2015, 2019 ],
+    [ 1, "petrol", 1597, 126, 93, "", "f", 0, "", "", 2015, 2019 ],
+    [ 1, "petrol", 1597, 126, 93, "a", "", 0, "", "", 2015, 2019 ]
    ],
    "trims": [],
    "bodies": [
@@ -233,94 +248,64 @@
    ],
    "proof": [
     {
-     "engine": true,
-     "power": true,
-     "gearbox": true,
-     "drive": true,
-     "names": [ "1.6 e-XDi LET (2019–)" ]
-    },
-    {
-     "engine": true,
-     "power": true,
-     "gearbox": true,
-     "drive": true,
-     "names": [ "1.6 e-XDi LET (2019–)" ]
-    },
-    {
-     "engine": true,
-     "power": true,
-     "gearbox": true,
-     "drive": true,
-     "names": [ "1.5 e-XGDi 150T turbo (2019–)" ]
-    },
-    {
-     "engine": true,
-     "power": true,
-     "gearbox": true,
-     "drive": true,
-     "names": [ "1.5 e-XGDi 150T turbo (2019–)" ]
-    },
-    {
-     "engine": true,
-     "power": true,
-     "gearbox": true,
-     "drive": true,
-     "names": [ "1.5 e-XGDi 150T turbo (2019–)" ]
-    },
-    {
-     "engine": true,
-     "power": true,
-     "gearbox": true,
-     "drive": true,
-     "names": [ "1.5 e-XGDi 150T turbo (2019–)" ]
-    },
-    {
-     "engine": true,
-     "power": true,
-     "gearbox": true,
-     "drive": true,
-     "names": [ "1.6 e-XGi 160 (2015–2019)" ]
-    },
-    {
-     "engine": true,
-     "power": true,
-     "gearbox": true,
-     "drive": true,
-     "names": [ "1.6 e-XGi 160 (2015–2019)" ]
-    },
-    {
-     "engine": true,
-     "power": true,
-     "gearbox": true,
-     "drive": true,
-     "names": [ "1.6 e-XDi LET (2015–2019)" ]
-    },
-    {
-     "engine": true,
-     "power": true,
-     "gearbox": true,
-     "drive": true,
-     "names": [ "1.6 e-XDi LET (2015–2019)" ]
-    },
-    {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": false,
+     "engine": true,
+     "why": {
+      "drive": "в источнике несколько значений"
+     },
+     "names": [ "1.6 e-XDi LET (2019–)" ]
+    },
+    {
+     "power": true,
+     "gearbox": false,
+     "drive": false,
+     "engine": true,
+     "why": {
+      "gearbox": "в источнике несколько значений",
+      "drive": "в источнике несколько значений"
+     },
+     "names": [ "1.5 e-XGDi 150T turbo (2019–)" ]
+    },
+    {
+     "power": true,
+     "gearbox": false,
+     "drive": true,
+     "engine": true,
+     "why": {
+      "gearbox": "в источнике несколько значений"
+     },
      "names": [ "1.6 e-XGi 160 (2015–2019)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
+     "drive": false,
+     "engine": true,
+     "why": {
+      "drive": "в источнике несколько значений"
+     },
+     "names": [ "1.6 e-XDi LET (2015–2019)" ]
+    },
+    {
+     "power": true,
+     "gearbox": false,
      "drive": true,
+     "engine": true,
+     "why": {
+      "gearbox": "в источнике несколько значений"
+     },
      "names": [ "1.6 e-XGi 160 (2015–2019)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
-     "drive": true,
+     "drive": false,
+     "engine": true,
+     "why": {
+      "drive": "один источник"
+     },
      "names": [ "1.6 e-XGi 160 (2015–2019)" ]
     }
    ],
@@ -339,15 +324,13 @@
    ],
    "versions": [
     [ 0, "electric", 0, 207, 152, "", "f", 0, "", "", 2026, null ],
-    [ 0, "hybrid_petrol", 1498, 204, 150, "a", "f", 0, "", "", 2026, null ],
-    [ 0, "lpg", 0, 165, 121, "", "4", 0, "", "", 2026, null ],
-    [ 0, "lpg", 0, 165, 121, "", "f", 0, "", "", 2026, null ],
+    [ 0, "hybrid_petrol", 1498, 0, 0, "", "f", 0, "", "", 2026, null ],
+    [ 0, "lpg", 0, 165, 121, "", "", 0, "", "", 2026, null ],
     [ 0, "petrol", 1497, 170, 125, "a", "4", 0, "", "", 2026, null ],
     [ 0, "petrol", 1497, 170, 125, "a", "f", 0, "", "", 2026, null ],
     [ 1, "electric", 0, 207, 152, "", "f", 0, "", "", 2023, 2026 ],
-    [ 1, "hybrid_petrol", 1498, 204, 150, "a", "f", 0, "", "", 2025, 2026 ],
-    [ 1, "lpg", 0, 165, 121, "", "4", 0, "", "", 2023, 2026 ],
-    [ 1, "lpg", 0, 165, 121, "", "f", 0, "", "", 2023, 2026 ],
+    [ 1, "hybrid_petrol", 1498, 0, 0, "", "f", 0, "", "", 2025, 2026 ],
+    [ 1, "lpg", 0, 165, 121, "", "", 0, "", "", 2023, 2026 ],
     [ 1, "petrol", 1497, 170, 125, "a", "4", 0, "", "", 2022, 2026 ],
     [ 1, "petrol", 1497, 170, 125, "a", "f", 0, "", "", 2022, 2026 ]
    ],
@@ -374,87 +357,99 @@
    ],
    "proof": [
     {
-     "engine": true,
      "power": true,
      "gearbox": false,
      "drive": true,
+     "engine": true,
+     "why": {
+      "gearbox": "нет в источнике"
+     },
      "names": [ "Torres EVX (U100), 73.4 kWh BYD LFP (Sep 2023–)" ]
     },
     {
-     "engine": true,
      "power": false,
      "gearbox": false,
      "drive": true,
+     "engine": true,
+     "why": {
+      "power": "гибрид: лист производителя не называет мощность системы",
+      "gearbox": "один источник"
+     },
      "names": [ "1.5 T-GDI hybrid (2025–)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": false,
      "drive": false,
+     "engine": true,
+     "why": {
+      "drive": "в источнике несколько значений",
+      "gearbox": "нет в источнике"
+     },
      "names": [ "1.5 turbo bi-fuel LPG/gasoline (Jan 2023–)" ]
     },
     {
-     "engine": true,
-     "power": true,
-     "gearbox": false,
-     "drive": false,
-     "names": [ "1.5 turbo bi-fuel LPG/gasoline (Jan 2023–)" ]
-    },
-    {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "1.5 e-XGi150T turbo" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "1.5 e-XGi150T turbo" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": false,
      "drive": true,
+     "engine": true,
+     "why": {
+      "gearbox": "нет в источнике"
+     },
      "names": [ "Torres EVX (U100), 73.4 kWh BYD LFP (Sep 2023–)" ]
     },
     {
-     "engine": true,
      "power": false,
      "gearbox": false,
      "drive": true,
+     "engine": true,
+     "why": {
+      "power": "гибрид: лист производителя не называет мощность системы",
+      "gearbox": "один источник"
+     },
      "names": [ "1.5 T-GDI hybrid (2025–)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": false,
      "drive": false,
+     "engine": true,
+     "why": {
+      "drive": "в источнике несколько значений",
+      "gearbox": "нет в источнике"
+     },
      "names": [ "1.5 turbo bi-fuel LPG/gasoline (Jan 2023–)" ]
     },
     {
-     "engine": true,
-     "power": true,
-     "gearbox": false,
-     "drive": false,
-     "names": [ "1.5 turbo bi-fuel LPG/gasoline (Jan 2023–)" ]
-    },
-    {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "1.5 e-XGi150T turbo" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "1.5 e-XGi150T turbo" ]
     }
    ],

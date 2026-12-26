@@ -10,7 +10,7 @@
     [ "Destroyer 05 I", "all", 2022, null, "Destroyer 05", 2026 ]
    ],
    "versions": [
-    [ 0, "plugin", 1498, 110, 81, "a", "f", 0, "", "", null, null ]
+    [ 0, "plugin", 1498, 0, 0, "a", "", 0, "", "", null, null ]
    ],
    "trims": [
     [
@@ -24,10 +24,14 @@
    "bodies": [],
    "proof": [
     {
-     "engine": true,
-     "power": true,
+     "power": false,
      "gearbox": true,
      "drive": false,
+     "engine": true,
+     "why": {
+      "power": "гибрид: лист производителя не называет мощность системы",
+      "drive": "один источник"
+     },
      "names": [ "1.5L BYD472QA I4 (DM-i) + 132 kW motor, 8.3 kWh LFP Blade (55 km NEDC), 7.9 s 0-100", "1.5L BYD472QA I4 (DM-i) + 145 kW motor, 18.3 kWh LFP Blade (120 km NEDC), 7.3 s 0-100" ]
     }
    ],
@@ -50,9 +54,9 @@
     [ "Han I", "all", 2020, null, "Han", 2022 ]
    ],
    "versions": [
-    [ 0, "electric", 0, 408, 300, "", "r", 0, "", "", null, null ],
-    [ 0, "electric", 0, 707, 520, "", "4", 0, "", "", null, null ],
-    [ 0, "plugin", 0, 0, 0, "", "r", 0, "", "", null, null ],
+    [ 0, "electric", 0, 0, 0, "", "", 0, "", "", null, null ],
+    [ 0, "plugin", 0, 0, 0, "", "", 0, "", "", null, null ],
+    [ 1, "electric", 0, 0, 0, "", "4", 0, "", "", null, null ],
     [ 1, "electric", 0, 204, 150, "", "f", 0, "", "", null, null ],
     [ 1, "electric", 0, 222, 163, "", "f", 0, "", "", null, null ],
     [ 1, "electric", 0, 228, 168, "", "f", 0, "", "", null, null ],
@@ -60,11 +64,10 @@
     [ 1, "electric", 0, 245, 180, "", "f", 0, "", "", null, null ],
     [ 1, "electric", 0, 326, 240, "", "f", 0, "", "", null, null ],
     [ 1, "electric", 0, 494, 363, "", "4", 0, "", "", null, null ],
-    [ 1, "electric", 0, 517, 380, "", "4", 0, "", "", null, null ],
-    [ 1, "plugin", 1497, 139, 102, "a", "4", 0, "", "", null, null ],
-    [ 1, "plugin", 1497, 139, 102, "a", "f", 0, "", "", null, null ],
-    [ 1, "plugin", 1500, 156, 115, "", "f", 0, "", "", null, null ],
-    [ 1, "plugin", 1999, 192, 141, "a", "4", 0, "", "", null, null ]
+    [ 1, "plugin", 1497, 0, 0, "a", "4", 0, "", "", null, null ],
+    [ 1, "plugin", 1497, 0, 0, "a", "f", 0, "", "", null, null ],
+    [ 1, "plugin", 1500, 0, 0, "", "f", 0, "", "", null, null ],
+    [ 1, "plugin", 1999, 0, 0, "a", "4", 0, "", "", null, null ]
    ],
    "trims": [
     [
@@ -78,108 +81,149 @@
    "bodies": [],
    "proof": [
     {
-     "engine": false,
      "power": false,
      "gearbox": false,
      "drive": false,
-     "names": [ "single rear motor 300 kW (BYD7000CEBEV3), RWD" ]
+     "engine": false,
+     "why": {
+      "power": "один источник",
+      "gearbox": "нет в источнике",
+      "drive": "один источник"
+     },
+     "names": [ "single rear motor 300 kW (BYD7000CEBEV3), RWD", "dual motor 200 kW + 320 kW (BYD7000CEBEV1), AWD" ]
     },
     {
-     "engine": false,
      "power": false,
      "gearbox": false,
      "drive": false,
-     "names": [ "dual motor 200 kW + 320 kW (BYD7000CEBEV1), AWD" ]
-    },
-    {
      "engine": false,
-     "power": false,
-     "gearbox": false,
-     "drive": false,
+     "why": {
+      "power": "гибрид: лист производителя не называет мощность системы",
+      "gearbox": "нет в источнике",
+      "drive": "один источник"
+     },
      "names": [ "1.5L BYD472ZQB turbo I4 110 kW + rear motor 200 kW (BYD7150CE6HEV1), RWD" ]
     },
     {
-     "engine": false,
      "power": false,
      "gearbox": false,
-     "drive": false,
-     "names": [ "EV 150 kW FWD" ]
-    },
-    {
-     "engine": true,
-     "power": true,
-     "gearbox": false,
      "drive": true,
-     "names": [ "Han EV 2020-22: 163 kW front PMSM, 64.8 kWh (506 km CLTC) or 76.9 kWh (605 km), Blade LFP" ]
-    },
-    {
-     "engine": false,
-     "power": false,
-     "gearbox": false,
-     "drive": false,
-     "names": [ "EV 168 kW FWD" ]
-    },
-    {
-     "engine": false,
-     "power": false,
-     "gearbox": false,
-     "drive": false,
-     "names": [ "EV 170 kW FWD" ]
-    },
-    {
      "engine": true,
-     "power": true,
-     "gearbox": false,
-     "drive": true,
-     "names": [ "Han EV 2022-/2023- facelift: front PMSM 150 kW (60.48 kWh, 506 km) / 168 kW (72 kWh, 605 km) / 180 kW (85.44 kWh, 715 km), Blade LFP" ]
-    },
-    {
-     "engine": false,
-     "power": false,
-     "gearbox": false,
-     "drive": false,
-     "names": [ "EV 240 kW FWD" ]
-    },
-    {
-     "engine": true,
-     "power": true,
-     "gearbox": false,
-     "drive": true,
-     "names": [ "Han EV 2020-22 Flagship AWD: 163 kW front + 200 kW rear PMSM (363 kW), 550 km, Blade LFP (en table 85.44 kWh, en text says 76.9 kWh)" ]
-    },
-    {
-     "engine": true,
-     "power": true,
-     "gearbox": false,
-     "drive": true,
+     "why": {
+      "power": "расходится с листом производителя",
+      "gearbox": "нет в источнике"
+     },
      "names": [ "Han EV 2022- facelift 610 km AWD: front 180 kW + rear 200 kW, combined 380 kW/700 Nm, 85.44 kWh Blade LFP" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": false,
      "drive": true,
+     "engine": false,
+     "why": {
+      "gearbox": "нет в источнике"
+     },
+     "names": [ "EV 150 kW FWD" ]
+    },
+    {
+     "power": true,
+     "gearbox": false,
+     "drive": true,
+     "engine": true,
+     "why": {
+      "gearbox": "нет в источнике"
+     },
+     "names": [ "Han EV 2020-22: 163 kW front PMSM, 64.8 kWh (506 km CLTC) or 76.9 kWh (605 km), Blade LFP" ]
+    },
+    {
+     "power": true,
+     "gearbox": false,
+     "drive": true,
+     "engine": false,
+     "why": {
+      "gearbox": "нет в источнике"
+     },
+     "names": [ "EV 168 kW FWD" ]
+    },
+    {
+     "power": true,
+     "gearbox": false,
+     "drive": true,
+     "engine": false,
+     "why": {
+      "gearbox": "нет в источнике"
+     },
+     "names": [ "EV 170 kW FWD" ]
+    },
+    {
+     "power": true,
+     "gearbox": false,
+     "drive": true,
+     "engine": true,
+     "why": {
+      "gearbox": "нет в источнике"
+     },
+     "names": [ "Han EV 2022-/2023- facelift: front PMSM 150 kW (60.48 kWh, 506 km) / 168 kW (72 kWh, 605 km) / 180 kW (85.44 kWh, 715 km), Blade LFP" ]
+    },
+    {
+     "power": true,
+     "gearbox": false,
+     "drive": true,
+     "engine": false,
+     "why": {
+      "gearbox": "нет в источнике"
+     },
+     "names": [ "EV 240 kW FWD" ]
+    },
+    {
+     "power": true,
+     "gearbox": false,
+     "drive": true,
+     "engine": true,
+     "why": {
+      "gearbox": "нет в источнике"
+     },
+     "names": [ "Han EV 2020-22 Flagship AWD: 163 kW front + 200 kW rear PMSM (363 kW), 550 km, Blade LFP (en table 85.44 kWh, en text says 76.9 kWh)" ]
+    },
+    {
+     "power": false,
+     "gearbox": true,
+     "drive": true,
+     "engine": true,
+     "why": {
+      "power": "гибрид: лист производителя не называет мощность системы"
+     },
      "names": [ "Han DM-p 970 4WD: 1.5L BYD476ZQC turbo I4 102 kW + front PMSM 160 kW + rear PMSM 200 kW, 36.01 kWh, 0-100 in 3.7 s" ]
     },
     {
-     "engine": true,
-     "power": true,
+     "power": false,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {
+      "power": "гибрид: лист производителя не называет мощность системы"
+     },
      "names": [ "Han DM-i 965/1040: 1.5L BYD476ZQC turbo I4 102 kW/231 Nm + front PMSM 145 kW (18.32 kWh) or 160 kW (30.77 kWh), 2022-" ]
     },
     {
-     "engine": false,
      "power": false,
      "gearbox": false,
-     "drive": false,
+     "drive": true,
+     "engine": false,
+     "why": {
+      "power": "гибрид: лист производителя не называет мощность системы",
+      "gearbox": "нет в источнике"
+     },
      "names": [ "1.5T PHEV 115 kW + 200 kW (插混专用1.5T高效发动机)" ]
     },
     {
-     "engine": true,
-     "power": true,
-     "gearbox": false,
+     "power": false,
+     "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {
+      "power": "гибрид: лист производителя не называет мощность системы"
+     },
      "names": [ "Han DM: 2.0L BYD487ZQB turbo I4 141 kW + rear PMSM 145 kW (table; text says 180 kW), 15.2 kWh Li-ion, system 321 kW/650 Nm" ]
     }
    ],
@@ -206,9 +250,8 @@
     [ "Qin L DM-i", "all", 2024, null, "Qin L", 2026 ]
    ],
    "versions": [
-    [ 0, "electric", 0, 150, 110, "", "r", 0, "", "", null, null ],
-    [ 0, "electric", 0, 218, 160, "", "r", 0, "", "", null, null ],
-    [ 1, "plugin", 1498, 101, 74, "a", "f", 0, "", "", null, null ]
+    [ 0, "electric", 0, 0, 0, "", "", 0, "", "", null, null ],
+    [ 1, "plugin", 1498, 0, 0, "a", "f", 0, "", "", null, null ]
    ],
    "trims": [
     [
@@ -229,24 +272,25 @@
    "bodies": [],
    "proof": [
     {
-     "engine": false,
      "power": false,
      "gearbox": false,
      "drive": false,
-     "names": [ "110 kW motor, 46.08 kWh Blade LFP (470 km CLTC)" ]
-    },
-    {
      "engine": false,
-     "power": false,
-     "gearbox": false,
-     "drive": false,
-     "names": [ "160 kW motor, 56.64 kWh Blade LFP (545 km CLTC)" ]
+     "why": {
+      "power": "один источник",
+      "gearbox": "нет в источнике",
+      "drive": "один источник"
+     },
+     "names": [ "110 kW motor, 46.08 kWh Blade LFP (470 km CLTC)", "160 kW motor, 56.64 kWh Blade LFP (545 km CLTC)" ]
     },
     {
-     "engine": true,
-     "power": true,
+     "power": false,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {
+      "power": "гибрид: лист производителя не называет мощность системы"
+     },
      "names": [ "1.5L BYD476QC (DM-i 5.0) I4 Atkinson + TZ210XYB 120 kW motor, 10.08 kWh Blade LFP (80 km CLTC)", "1.5L BYD476QC (DM-i 5.0) I4 Atkinson + TZ210XYC 160 kW motor, 15.87 kWh Blade LFP (120 km CLTC)", "1.5L (MY2026 top version) engine 101 hp + 175 kW motor, 25.28 kWh Blade LFP (200-210 km CLTC)" ]
     }
    ],
@@ -275,10 +319,9 @@
    "versions": [
     [ 0, "electric", 0, 136, 100, "", "", 0, "", "", null, null ],
     [ 0, "plugin", 0, 0, 0, "", "", 0, "", "", null, null ],
-    [ 0, "plugin", 0, 101, 74, "", "", 0, "", "", null, null ],
-    [ 1, "electric", 0, 0, 0, "", "f", 0, "", "", null, null ],
-    [ 1, "plugin", 1498, 110, 81, "a", "f", 0, "", "", null, null ],
-    [ 1, "plugin", 1500, 101, 74, "", "f", 0, "", "", null, null ]
+    [ 1, "electric", 0, 0, 0, "", "", 0, "", "", null, null ],
+    [ 1, "plugin", 1498, 0, 0, "a", "", 0, "", "", null, null ],
+    [ 1, "plugin", 1500, 0, 0, "", "f", 0, "", "", null, null ]
    ],
    "trims": [
     [
@@ -292,45 +335,60 @@
    "bodies": [],
    "proof": [
     {
-     "engine": true,
      "power": true,
      "gearbox": false,
      "drive": false,
+     "engine": true,
+     "why": {
+      "gearbox": "нет в источнике",
+      "drive": "нет в источнике"
+     },
      "names": [ "EV variant (filed), single motor 100 kW, top speed 170 km/h" ]
     },
     {
+     "power": false,
+     "gearbox": false,
+     "drive": false,
      "engine": false,
+     "why": {
+      "power": "гибрид: лист производителя не называет мощность системы",
+      "gearbox": "нет в источнике",
+      "drive": "нет в источнике"
+     },
+     "names": [ "1.5L NA DM-i 5.0 + electric motor, 16.2 kWh 2nd-gen Blade (140 km), listed output 74 kW", "1.5L NA DM-i 5.0 + electric motor, 24.3 kWh 2nd-gen Blade (220 km), listed output 120 kW" ]
+    },
+    {
      "power": false,
      "gearbox": false,
      "drive": false,
-     "names": [ "1.5L NA DM-i 5.0 + electric motor, 24.3 kWh 2nd-gen Blade (220 km), listed output 120 kW" ]
-    },
-    {
      "engine": true,
-     "power": true,
-     "gearbox": false,
-     "drive": false,
-     "names": [ "1.5L NA DM-i 5.0 + electric motor, 16.2 kWh 2nd-gen Blade (140 km), listed output 74 kW" ]
-    },
-    {
-     "engine": true,
-     "power": false,
-     "gearbox": false,
-     "drive": false,
+     "why": {
+      "power": "нет в источнике",
+      "gearbox": "нет в источнике",
+      "drive": "один источник"
+     },
      "names": [ "EV, 47.5 kWh battery (~400 km), motor power not stated", "EV, 57 kWh battery, motor power not stated", "EV, 71.7 kWh battery (600 km), motor power not stated" ]
     },
     {
-     "engine": true,
-     "power": true,
+     "power": false,
      "gearbox": true,
      "drive": false,
+     "engine": true,
+     "why": {
+      "power": "гибрид: лист производителя не называет мощность системы",
+      "drive": "один источник"
+     },
      "names": [ "1.5L BYD472QA (DM-i) Atkinson I4 + 132 kW motor, 8.32 kWh LFP Blade (55 km NEDC)", "1.5L BYD472QA (DM-i) Atkinson I4 + 145 kW motor, 18.32 kWh LFP Blade (120 km NEDC)" ]
     },
     {
-     "engine": false,
      "power": false,
      "gearbox": false,
-     "drive": false,
+     "drive": true,
+     "engine": false,
+     "why": {
+      "power": "гибрид: лист производителя не называет мощность системы",
+      "gearbox": "нет в источнике"
+     },
      "names": [ "1.5 PHEV 74 kW + 120 kW · 15.87 kWh (插混专用1.5L高效发动机)" ]
     }
    ],
@@ -357,9 +415,9 @@
     [ "Seagull I", "all", 2023, 2026, "Seagull", 2024 ]
    ],
    "versions": [
-    [ 0, "electric", 0, 116, 85, "", "r", 0, "", "", null, null ],
-    [ 0, "electric", 0, 129, 95, "", "r", 0, "", "", null, null ],
-    [ 1, "electric", 0, 75, 55, "", "f", 0, "", "", null, null ]
+    [ 0, "electric", 0, 116, 85, "", "", 0, "", "", null, null ],
+    [ 0, "electric", 0, 129, 95, "", "", 0, "", "", null, null ],
+    [ 1, "electric", 0, 75, 55, "", "", 0, "", "", null, null ]
    ],
    "trims": [
     [
@@ -373,24 +431,36 @@
    "bodies": [],
    "proof": [
     {
-     "engine": true,
      "power": true,
      "gearbox": false,
      "drive": false,
+     "engine": true,
+     "why": {
+      "gearbox": "нет в источнике",
+      "drive": "один источник"
+     },
      "names": [ "85 kW motor, 30.1 kWh Blade LFP (320 km CLTC)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": false,
      "drive": false,
+     "engine": true,
+     "why": {
+      "gearbox": "нет в источнике",
+      "drive": "один источник"
+     },
      "names": [ "95 kW TZ164XYB PMSM, 39.2 kWh Blade 2.0 LFP (420 km CLTC)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": false,
      "drive": false,
+     "engine": true,
+     "why": {
+      "gearbox": "нет в источнике",
+      "drive": "один источник"
+     },
      "names": [ "55 kW TZ180XSH PMSM, 30.08 kWh LFP Blade (305 km CLTC) - Vitality/Freedom", "55 kW TZ180XSH PMSM, 38.88 kWh LFP Blade (405 km CLTC) - Flying" ]
     }
    ],
@@ -417,12 +487,11 @@
     [ "Seal 06 I", "all", 2024, null, "Seal 06", 2027 ]
    ],
    "versions": [
-    [ 0, "electric", 0, 150, 110, "", "r", 0, "", "", null, null ],
+    [ 0, "electric", 0, 0, 0, "", "r", 0, "", "", null, null ],
     [ 0, "electric", 0, 163, 120, "", "r", 0, "", "", null, null ],
-    [ 0, "electric", 0, 218, 160, "", "r", 0, "", "", null, null ],
     [ 0, "electric", 0, 326, 240, "", "r", 0, "", "", null, null ],
     [ 1, "plugin", 1498, 0, 0, "a", "f", 0, "", "", null, null ],
-    [ 1, "plugin", 1500, 101, 74, "", "f", 0, "", "", null, null ]
+    [ 1, "plugin", 1500, 0, 0, "", "f", 0, "", "", null, null ]
    ],
    "trims": [
     [
@@ -436,45 +505,55 @@
    "bodies": [],
    "proof": [
     {
-     "engine": false,
      "power": false,
      "gearbox": false,
-     "drive": false,
-     "names": [ "rear PMSM, 46.08 kWh Blade LFP (470 km CLTC), output within 110-160 kW range" ]
-    },
-    {
+     "drive": true,
      "engine": false,
-     "power": false,
-     "gearbox": false,
-     "drive": false,
-     "names": [ "EV 120 kW RWD · 52.868 kWh" ]
+     "why": {
+      "power": "расходится с листом производителя",
+      "gearbox": "нет в источнике"
+     },
+     "names": [ "rear PMSM, 46.08 kWh Blade LFP (470 km CLTC), output within 110-160 kW range", "rear PMSM, 56.64 kWh Blade LFP (545 km CLTC), output within 110-160 kW range" ]
     },
     {
-     "engine": false,
-     "power": false,
-     "gearbox": false,
-     "drive": false,
-     "names": [ "rear PMSM, 56.64 kWh Blade LFP (545 km CLTC), output within 110-160 kW range" ]
-    },
-    {
-     "engine": true,
      "power": true,
      "gearbox": false,
      "drive": true,
+     "engine": false,
+     "why": {
+      "gearbox": "нет в источнике"
+     },
+     "names": [ "EV 120 kW RWD · 52.868 kWh" ]
+    },
+    {
+     "power": true,
+     "gearbox": false,
+     "drive": true,
+     "engine": true,
+     "why": {
+      "gearbox": "нет в источнике"
+     },
      "names": [ "MY2027: 240 kW rear motor, 52.87 kWh (530 km CLTC) or 64.31 kWh (630 km CLTC) Blade LFP" ]
     },
     {
-     "engine": true,
      "power": false,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {
+      "power": "гибрид: лист производителя не называет мощность системы"
+     },
      "names": [ "1.5L BYD476QC I4 Atkinson (DM-i 5.0) + TZ210XYB 120 kW motor, 10.08 kWh Blade LFP (80 km CLTC)", "1.5L BYD476QC I4 Atkinson (DM-i 5.0) + TZ210XYC 160 kW motor, 15.87 kWh Blade LFP (120 km CLTC)" ]
     },
     {
-     "engine": false,
      "power": false,
      "gearbox": false,
-     "drive": false,
+     "drive": true,
+     "engine": false,
+     "why": {
+      "power": "гибрид: лист производителя не называет мощность системы",
+      "gearbox": "нет в источнике"
+     },
      "names": [ "1.5 PHEV 74 kW + 175 kW · 25.287 kWh (插混专用1.5L高效发动机)" ]
     }
    ],
@@ -500,13 +579,12 @@
     [ "Song Plus I", "all", 2020, 2026, "Song Plus", 2023 ]
    ],
    "versions": [
-    [ 0, "electric", 0, 184, 135, "", "f", 0, "", "", null, null ],
+    [ 0, "electric", 0, 0, 0, "", "", 0, "", "", null, null ],
     [ 0, "electric", 0, 204, 150, "", "", 0, "", "", null, null ],
     [ 0, "electric", 0, 218, 160, "", "f", 0, "", "", null, null ],
-    [ 0, "petrol", 1497, 185, 136, "a", "f", 0, "", "", null, null ],
-    [ 0, "plugin", 1497, 139, 102, "a", "4", 0, "", "", null, null ],
-    [ 0, "plugin", 1498, 0, 0, "a", "f", 0, "", "", null, null ],
-    [ 0, "plugin", 1498, 110, 81, "a", "f", 0, "", "", null, null ]
+    [ 0, "petrol", 1497, 0, 0, "", "", 0, "", "", null, null ],
+    [ 0, "plugin", 1497, 0, 0, "a", "4", 0, "", "", null, null ],
+    [ 0, "plugin", 1498, 0, 0, "a", "f", 0, "", "", null, null ]
    ],
    "trims": [
     [
@@ -520,53 +598,69 @@
    "bodies": [],
    "proof": [
     {
-     "engine": false,
      "power": false,
      "gearbox": false,
      "drive": false,
+     "engine": false,
+     "why": {
+      "power": "расходится с листом производителя",
+      "gearbox": "нет в источнике",
+      "drive": "один источник"
+     },
      "names": [ "EV 2021-2023: front PMSM 135 kW/280 Nm, 71.7 kWh Blade LFP (520 km CLTC)" ]
     },
     {
-     "engine": false,
-     "power": false,
+     "power": true,
      "gearbox": false,
      "drive": false,
+     "engine": false,
+     "why": {
+      "gearbox": "нет в источнике",
+      "drive": "нет в источнике"
+     },
      "names": [ "EV 150 kW · 71.8 kWh (交流永磁同步电机)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": false,
      "drive": true,
+     "engine": true,
+     "why": {
+      "gearbox": "нет в источнике"
+     },
      "names": [ "EV 520 (2023-): 150 kW/310 Nm, 71.8 kWh Blade LFP; EV 605 (2023-): 160 kW/330 Nm, 87.04 kWh Blade LFP, 605 km CLTC" ]
     },
     {
-     "engine": false,
      "power": false,
      "gearbox": false,
      "drive": false,
+     "engine": false,
+     "why": {
+      "power": "один источник",
+      "gearbox": "один источник",
+      "drive": "один источник"
+     },
      "names": [ "1.5T BYD472ZQA/BYD476ZQD turbo I4 (2020-2021)" ]
     },
     {
-     "engine": true,
-     "power": true,
-     "gearbox": true,
-     "drive": true,
-     "names": [ "DM-i 100 4WD: 1.5L BYD476ZQC turbo I4 102 kW/231 Nm + front PMSM 145 kW + rear PMSM 120 kW, system 265 kW, 18.3 kWh (2021-2023)" ]
-    },
-    {
-     "engine": true,
      "power": false,
      "gearbox": true,
      "drive": true,
-     "names": [ "DM-i 75/112/160 (2024-2026): 1.5L BYD476QC I4 74 kW/126 Nm + front PMSM 160 kW, 12.9/18.3/26.6 kWh" ]
+     "engine": true,
+     "why": {
+      "power": "гибрид: лист производителя не называет мощность системы"
+     },
+     "names": [ "DM-i 100 4WD: 1.5L BYD476ZQC turbo I4 102 kW/231 Nm + front PMSM 145 kW + rear PMSM 120 kW, system 265 kW, 18.3 kWh (2021-2023)" ]
     },
     {
-     "engine": true,
-     "power": true,
+     "power": false,
      "gearbox": true,
      "drive": true,
-     "names": [ "DM-i 51: 1.5L BYD476QA I4 81 kW/135 Nm + front PMSM 132 kW (system), 8.3 kWh Blade, 51 km NEDC (2021-2023)", "DM-i 110: 1.5L BYD476QA I4 81 kW + 145 kW motor, 18.3 kWh, 110 km NEDC (2021-2024); DM-i 150: 26.6 kWh, 150 km (2023-2024)" ]
+     "engine": true,
+     "why": {
+      "power": "гибрид: лист производителя не называет мощность системы"
+     },
+     "names": [ "DM-i 51: 1.5L BYD476QA I4 81 kW/135 Nm + front PMSM 132 kW (system), 8.3 kWh Blade, 51 km NEDC (2021-2023)", "DM-i 110: 1.5L BYD476QA I4 81 kW + 145 kW motor, 18.3 kWh, 110 km NEDC (2021-2024); DM-i 150: 26.6 kWh, 150 km (2023-2024)", "DM-i 75/112/160 (2024-2026): 1.5L BYD476QC I4 74 kW/126 Nm + front PMSM 160 kW, 12.9/18.3/26.6 kWh" ]
     }
    ],
    "notes": {
@@ -590,10 +684,10 @@
     [ 0, "electric", 0, 163, 120, "", "f", 0, "", "", null, null ],
     [ 0, "electric", 0, 184, 135, "", "f", 0, "", "", null, null ],
     [ 0, "petrol", 1500, 160, 118, "a", "", 0, "", "", null, null ],
-    [ 0, "plugin", 1497, 160, 118, "a", "4", 0, "", "", null, null ],
-    [ 0, "plugin", 1498, 101, 74, "a", "f", 0, "", "", null, null ],
-    [ 0, "plugin", 1498, 110, 81, "a", "f", 0, "", "", null, null ],
-    [ 0, "plugin", 1500, 110, 81, "", "", 0, "", "", null, null ]
+    [ 0, "plugin", 1497, 0, 0, "a", "4", 0, "", "", null, null ],
+    [ 0, "plugin", 1498, 0, 0, "a", "", 0, "", "", null, null ],
+    [ 0, "plugin", 1498, 0, 0, "a", "f", 0, "", "", null, null ],
+    [ 0, "plugin", 1500, 0, 0, "", "", 0, "", "", null, null ]
    ],
    "trims": [
     [
@@ -607,52 +701,76 @@
    "bodies": [],
    "proof": [
     {
-     "engine": false,
-     "power": false,
+     "power": true,
      "gearbox": false,
-     "drive": false,
+     "drive": true,
+     "engine": false,
+     "why": {
+      "gearbox": "нет в источнике"
+     },
      "names": [ "EV 120 kW FWD · 59.1 kWh" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": false,
      "drive": true,
+     "engine": true,
+     "why": {
+      "gearbox": "нет в источнике"
+     },
      "names": [ "Song Pro EV 2019-2021: 71 kWh ternary Li-ion, 135 kW, 502 km NEDC" ]
     },
     {
-     "engine": false,
-     "power": false,
-     "gearbox": false,
+     "power": true,
+     "gearbox": true,
      "drive": false,
+     "engine": false,
+     "why": {
+      "drive": "нет в источнике"
+     },
      "names": [ "1.5T 118 kW (BYD476ZQB)" ]
     },
     {
-     "engine": true,
-     "power": true,
-     "gearbox": false,
+     "power": false,
+     "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {
+      "power": "гибрид: лист производителя не называет мощность системы"
+     },
      "names": [ "Song Pro DM 4WD 2019-2022: 1.5T BYD476ZQB turbo I4 118 kW/245 Nm + rear PMSM 120 kW, system 238 kW/525 Nm, 15.7 kWh" ]
     },
     {
-     "engine": true,
-     "power": true,
-     "gearbox": true,
-     "drive": true,
-     "names": [ "DM-i 75/115 (2024-, DM-i 5.0): 1.5L BYD472QC I4 74 kW/126 Nm + TZ210XYB motor 120 kW/210 Nm, 12.9 / 18.3 kWh" ]
-    },
-    {
-     "engine": true,
-     "power": true,
+     "power": false,
      "gearbox": true,
      "drive": false,
+     "engine": true,
+     "why": {
+      "power": "гибрид: лист производителя не называет мощность системы",
+      "drive": "один источник"
+     },
      "names": [ "DM-i 51/71/110 (2022-2024): 1.5L BYD472QA I4 81 kW/135 Nm + front motor 132 kW (8.3 kWh) / 145 kW TZ220XYE (12.9 kWh, 18.3 kWh)" ]
     },
     {
-     "engine": false,
+     "power": false,
+     "gearbox": true,
+     "drive": true,
+     "engine": true,
+     "why": {
+      "power": "гибрид: лист производителя не называет мощность системы"
+     },
+     "names": [ "DM-i 75/115 (2024-, DM-i 5.0): 1.5L BYD472QC I4 74 kW/126 Nm + TZ210XYB motor 120 kW/210 Nm, 12.9 / 18.3 kWh" ]
+    },
+    {
      "power": false,
      "gearbox": false,
      "drive": false,
+     "engine": false,
+     "why": {
+      "power": "гибрид: лист производителя не называет мощность системы",
+      "gearbox": "нет в источнике",
+      "drive": "нет в источнике"
+     },
      "names": [ "1.5 PHEV 81 kW + 145 kW · 18.3 kWh (骁云-插混专用1.5L高效发动机)", "1.5 PHEV 81 kW + 145 kW · 12.9 kWh (骁云-插混专用1.5L高效发动机)" ]
     }
    ],
@@ -698,24 +816,33 @@
    "bodies": [],
    "proof": [
     {
-     "engine": true,
      "power": true,
      "gearbox": false,
      "drive": true,
+     "engine": true,
+     "why": {
+      "gearbox": "нет в источнике"
+     },
      "names": [ "TZ200XSBR rear PMSM 200 kW (battery pairing not stated; packs 57.545 kWh/540 km and 68.547 kWh/630 km CLTC, Blade 2.0 LFP)" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": false,
      "drive": true,
+     "engine": true,
+     "why": {
+      "gearbox": "нет в источнике"
+     },
      "names": [ "rear PMSM 240 kW (battery pairing not stated), 800 V architecture" ]
     },
     {
-     "engine": true,
      "power": true,
      "gearbox": false,
      "drive": true,
+     "engine": true,
+     "why": {
+      "gearbox": "нет в источнике"
+     },
      "names": [ "150 kW/310 Nm front PMSM, 49.92 kWh Blade LFP (430 km CLTC)", "150 kW/310 Nm front PMSM, 60.48 kWh Blade LFP (510 km CLTC)" ]
     }
    ],
@@ -741,8 +868,8 @@
     [ "Yuan Up I", "all", 2024, null, "Yuan Up", null ]
    ],
    "versions": [
-    [ 0, "electric", 0, 95, 70, "", "f", 0, "", "", null, null ],
-    [ 0, "electric", 0, 177, 130, "", "f", 0, "", "", null, null ]
+    [ 0, "electric", 0, 0, 0, "", "f", 0, "", "", null, null ],
+    [ 0, "electric", 0, 95, 70, "", "", 0, "", "", null, null ]
    ],
    "trims": [
     [
@@ -756,18 +883,26 @@
    "bodies": [],
    "proof": [
     {
+     "power": false,
+     "gearbox": false,
+     "drive": true,
      "engine": true,
+     "why": {
+      "power": "расходится с листом производителя",
+      "gearbox": "нет в источнике"
+     },
+     "names": [ "TZ200XSW PMSM 130 kW/290 Nm, 45.12 kWh Blade LFP (401 km CLTC, 380 km NEDC, 312 km WLTP), 0-100 in 7.9 s" ]
+    },
+    {
      "power": true,
      "gearbox": false,
      "drive": false,
-     "names": [ "TZ180XSF PMSM 70 kW/180 Nm, 32 kWh Blade LFP (301 km CLTC), 0-100 in 12 s", "TZ200XSW PMSM 70 kW/180 Nm, 45.12 kWh Blade LFP (401 km CLTC)" ]
-    },
-    {
      "engine": true,
-     "power": true,
-     "gearbox": false,
-     "drive": true,
-     "names": [ "TZ200XSW PMSM 130 kW/290 Nm, 45.12 kWh Blade LFP (401 km CLTC, 380 km NEDC, 312 km WLTP), 0-100 in 7.9 s" ]
+     "why": {
+      "gearbox": "нет в источнике",
+      "drive": "один источник"
+     },
+     "names": [ "TZ180XSF PMSM 70 kW/180 Nm, 32 kWh Blade LFP (301 km CLTC), 0-100 in 12 s", "TZ200XSW PMSM 70 kW/180 Nm, 45.12 kWh Blade LFP (401 km CLTC)" ]
     }
    ],
    "notes": {

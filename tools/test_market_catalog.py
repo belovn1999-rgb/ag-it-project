@@ -65,10 +65,6 @@ class Parsing(unittest.TestCase):
         for name, market_name, sold in (("1.5T PHEV (Thailand)", "global", False), ("2.0L e:HEV Europe/China", "global", True),
                                         ("Hi4 AWD (Pakistan launch)", "global", False), ("2.4L K24", "global", True)):
             self.assertEqual(not market.exported({"Версия": name, "Рынок": market_name}), sold, name)
-        row = {"Топливо": "plug-in гибрид", "Мощность, л.с.": "163", "Мощность, кВт": "120", "Подтверждение: мощность": "одна база: Википедия"}
-        self.assertEqual(market.hybrid_power(row)["Мощность, л.с."], "")
-        row["Подтверждение: мощность"] = "подтверждено: Википедия + таблица производителя (配置表)"
-        self.assertEqual(market.hybrid_power(row)["Мощность, л.с."], "163")
         self.assertEqual(market.body_types("SUV, coupe SUV (H6S / H6 GT)"), ["suv"])
         self.assertEqual(market.seat_span("suv 5 дв., 5/7 мест; suv 5 дв., 6 мест"), (5, 7))
         self.assertIsNone(market.seat_span("suv 5 дв., ? мест"))
@@ -80,7 +76,7 @@ class Spec(unittest.TestCase):
         self.assertEqual([g[:4] for g in built["gens"]],
                          [["Sportage NQ5", "fl", 2024, None], ["Sportage NQ5", "pre", 2021, 2024]])
         self.assertEqual({v[0] for v in built["versions"]}, {1})
-        self.assertEqual(sorted(v[6] for v in built["versions"]), ["4", "f"])
+        self.assertEqual(sorted(v[6] for v in built["versions"]), [""])  # no source for «2WD/AWD»
 
     def test_field_is_proven_only_when_every_source_row_is(self):
         proven = row(**{"Подтверждение: мотор": "подтверждено: Википедия + прайс-лист"})
@@ -88,6 +84,27 @@ class Spec(unittest.TestCase):
         built = market.model_spec("Sportage", [proven, single])
         self.assertEqual({p["engine"] for p in built["proof"]}, {False})
         self.assertEqual(built["proof"][0]["names"], ["1.6 T", "1.6 T other"])
+
+    def test_one_source_leaves_power_gearbox_and_drive_blank(self):
+        one = {f"Подтверждение: {f}": "одна база: Википедия" for f in ("мотор", "мощность", "коробка", "привод")}
+        built = market.model_spec("Sportage", [row(**dict(one, **{"Привод": "AWD"}))])
+        self.assertEqual(built["versions"][0][2:7], [1598, 0, 0, "", ""])
+        self.assertEqual(built["proof"][0]["engine"], False)
+
+    def test_two_sources_or_the_makers_list_keep_the_value(self):
+        known = {"Подтверждение: мощность": "подтверждено: Википедия + прайс-лист",
+                 "Подтверждение: коробка": "одна база: прайс-лист", "Подтверждение: привод": "подтверждено: Википедия + EEA",
+                 "Привод": "AWD"}
+        self.assertEqual(market.model_spec("Sportage", [row(**known)])["versions"][0][3:7], [180, 132, "a", "4"])
+        # «2WD/AWD»: the second source does not say which of them it matched.
+        known["Привод"] = "2WD/AWD"
+        self.assertEqual({v[6] for v in market.model_spec("Sportage", [row(**known)])["versions"]}, {""})
+
+    def test_a_hybrid_has_power_only_as_a_makers_system_figure(self):
+        hybrid = row(**{"Топливо": "гибрид", "Мощность, л.с.": "235", "Подтверждение: мощность": "подтверждено: Википедия + прайс-лист"})
+        self.assertEqual(market.model_spec("Sportage", [hybrid])["versions"][0][3], 0)
+        lists = {("Kia", "Sportage", "NQ5"): [(2022, None, [["hev", 1598, [180, 235], ["a"], ["2WD"], 235]])]}
+        self.assertEqual(market.model_spec("Sportage", [hybrid], lists=lists)["versions"][0][3], 235)
 
     def test_unknown_seats_give_no_body_entry(self):
         built = market.model_spec("Sportage", [row(**{"Кузов": "SUV", "Кузов, двери, места": "suv 5 дв., ? мест"})])
@@ -154,7 +171,9 @@ class Files(unittest.TestCase):
                 for gen in spec_["gens"]:
                     self.assertIn(gen[1], {"all", "pre", "fl", "fl2"}, where)
                     self.assertTrue(gen[2] and (gen[3] is None or gen[2] <= gen[3]), f"{where} {gen}")
-                for v in spec_["versions"]:
+                for v, proof in zip(spec_["versions"], spec_["proof"]):
+                    for value, field in ((v[3], "power"), (v[4], "power"), (v[5], "gearbox"), (v[6], "drive")):
+                        self.assertTrue(not value or proof[field], f"{where} {v}: {field} без второго источника")
                     self.assertEqual(len(v), 12, where)
                     self.assertLess(v[0], len(spec_["gens"]), where)
                     self.assertIn(v[1], FUELS, where)

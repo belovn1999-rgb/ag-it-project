@@ -375,23 +375,6 @@
   ]
  },
  {
-  "market": "china",
-  "brand": "Geely",
-  "model": "Coolray",
-  "generation": "SX11 (first generation)",
-  "engine": "1.5T JLH-3G15TD I3, 177 hp",
-  "replace": [
-   {
-    "ps": 181,
-    "kw": 133
-   }
-  ],
-  "why": "Таблица производителя называет 133 кВт.",
-  "sources": [
-   "https://en.wikipedia.org/wiki/Geely_Coolray"
-  ]
- },
- {
   "market": "korea",
   "brand": "Genesis",
   "model": "G80",

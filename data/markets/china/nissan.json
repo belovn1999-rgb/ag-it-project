@@ -14,16 +14,14 @@
    ],
    "versions": [
     [ 0, "petrol", 0, 135, 99, "a", "f", 0, "", "", null, null ],
-    [ 1, "hybrid_petrol", 0, 0, 0, "", "f", 0, "", "", null, null ],
+    [ 1, "hybrid_petrol", 0, 0, 0, "", "", 0, "", "", null, null ],
+    [ 1, "petrol", 0, 0, 0, "", "f", 0, "", "", null, null ],
     [ 1, "petrol", 0, 0, 0, "a", "f", 0, "", "", null, null ],
-    [ 1, "petrol", 0, 0, 0, "m", "f", 0, "", "", null, null ],
-    [ 2, "electric", 0, 109, 80, "", "f", 0, "", "", null, null ],
-    [ 2, "petrol", 0, 126, 93, "a", "f", 0, "", "", null, null ],
-    [ 2, "petrol", 0, 126, 93, "m", "f", 0, "", "", null, null ],
-    [ 2, "petrol", 0, 139, 102, "a", "f", 0, "", "", null, null ],
-    [ 2, "petrol", 0, 139, 102, "m", "f", 0, "", "", null, null ],
-    [ 3, "petrol", 0, 0, 0, "a", "f", 0, "", "", null, null ],
-    [ 3, "petrol", 0, 0, 0, "m", "f", 0, "", "", null, null ]
+    [ 2, "electric", 0, 0, 0, "", "", 0, "", "", null, null ],
+    [ 2, "petrol", 0, 0, 0, "", "", 0, "", "", null, null ],
+    [ 2, "petrol", 0, 0, 0, "", "f", 0, "", "", null, null ],
+    [ 3, "petrol", 0, 0, 0, "", "", 0, "", "", null, null ],
+    [ 3, "petrol", 0, 0, 0, "", "f", 0, "", "", null, null ]
    ],
    "trims": [
     [
@@ -37,81 +35,103 @@
    "bodies": [],
    "proof": [
     {
-     "engine": true,
      "power": true,
      "gearbox": true,
      "drive": true,
+     "engine": true,
+     "why": {},
      "names": [ "1.6L HR16DE" ]
     },
     {
-     "engine": false,
      "power": false,
      "gearbox": false,
      "drive": false,
+     "engine": false,
+     "why": {
+      "power": "нет в источнике",
+      "gearbox": "нет в источнике",
+      "drive": "один источник"
+     },
      "names": [ "1.2L HR12DE e-Power (series hybrid, 2 kWh battery)" ]
     },
     {
-     "engine": true,
      "power": false,
      "gearbox": false,
      "drive": true,
-     "names": [ "1.6L HR16DE" ]
-    },
-    {
      "engine": true,
-     "power": false,
-     "gearbox": false,
-     "drive": true,
+     "why": {
+      "gearbox": "в источнике несколько значений",
+      "power": "нет в источнике"
+     },
      "names": [ "1.6L HR16DE" ]
     },
     {
-     "engine": false,
+     "power": false,
+     "gearbox": true,
+     "drive": true,
+     "engine": true,
+     "why": {
+      "power": "нет в источнике"
+     },
+     "names": [ "1.6L HR16DE" ]
+    },
+    {
      "power": false,
      "gearbox": false,
      "drive": false,
+     "engine": false,
+     "why": {
+      "power": "один источник",
+      "gearbox": "нет в источнике",
+      "drive": "один источник"
+     },
      "names": [ "Sylphy Z.E. / Dongfeng Ruiying Xuan EV electric motor" ]
     },
     {
-     "engine": false,
      "power": false,
      "gearbox": false,
      "drive": false,
+     "engine": false,
+     "why": {
+      "gearbox": "в источнике несколько значений",
+      "power": "один источник",
+      "drive": "один источник"
+     },
      "names": [ "1.6L HR16DE" ]
     },
     {
-     "engine": false,
+     "power": false,
+     "gearbox": false,
+     "drive": true,
+     "engine": true,
+     "why": {
+      "gearbox": "в источнике несколько значений",
+      "power": "один источник"
+     },
+     "names": [ "1.8L MRA8DE" ]
+    },
+    {
      "power": false,
      "gearbox": false,
      "drive": false,
+     "engine": false,
+     "why": {
+      "gearbox": "в источнике несколько значений",
+      "power": "нет в источнике",
+      "drive": "один источник"
+     },
      "names": [ "1.6L HR16DE" ]
     },
     {
-     "engine": true,
      "power": false,
      "gearbox": false,
      "drive": true,
-     "names": [ "1.8L MRA8DE" ]
-    },
-    {
      "engine": true,
-     "power": false,
-     "gearbox": false,
-     "drive": true,
-     "names": [ "1.8L MRA8DE" ]
-    },
-    {
-     "engine": false,
-     "power": false,
-     "gearbox": false,
-     "drive": false,
-     "names": [ "1.6L HR16DE", "2.0L MR20DE" ]
-    },
-    {
-     "engine": false,
-     "power": false,
-     "gearbox": false,
-     "drive": false,
-     "names": [ "1.6L HR16DE", "2.0L MR20DE" ]
+     "why": {
+      "gearbox": "в источнике несколько значений",
+      "power": "нет в источнике"
+     },
+     "names": [ "2.0L MR20DE" ]
     }
    ],
    "notes": {

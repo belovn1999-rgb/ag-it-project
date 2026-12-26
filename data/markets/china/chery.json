@@ -12,17 +12,17 @@
     [ "Tiggo 8 I", "all", 2018, null, "Tiggo 8", 2020 ]
    ],
    "versions": [
-    [ 0, "petrol", 1600, 0, 0, "a", "f", 0, "", "", null, null ],
-    [ 0, "petrol", 2000, 0, 0, "a", "f", 0, "", "", null, null ],
-    [ 0, "plugin", 1500, 0, 0, "a", "f", 0, "", "", null, null ],
-    [ 1, "petrol", 1600, 0, 0, "a", "f", 0, "", "", null, null ],
-    [ 1, "petrol", 2000, 0, 0, "a", "", 0, "", "", null, null ],
-    [ 1, "plugin", 1500, 0, 0, "a", "f", 0, "", "", null, null ],
-    [ 2, "petrol", 1500, 147, 108, "a", "f", 0, "", "", null, null ],
-    [ 2, "petrol", 1500, 156, 115, "a", "f", 2018, "", "", null, null ],
-    [ 2, "petrol", 1600, 197, 145, "a", "f", 0, "", "", null, null ],
-    [ 2, "petrol", 2000, 254, 187, "a", "", 0, "", "", null, null ],
-    [ 2, "plugin", 1500, 0, 0, "a", "f", 0, "", "", null, null ]
+    [ 0, "petrol", 1600, 0, 0, "", "f", 0, "", "", null, null ],
+    [ 0, "petrol", 2000, 0, 0, "", "", 0, "", "", null, null ],
+    [ 0, "plugin", 1500, 0, 0, "", "", 0, "", "", null, null ],
+    [ 1, "petrol", 1600, 0, 0, "", "f", 0, "", "", null, null ],
+    [ 1, "petrol", 2000, 0, 0, "", "", 0, "", "", null, null ],
+    [ 1, "plugin", 1500, 0, 0, "", "", 0, "", "", null, null ],
+    [ 2, "petrol", 1500, 0, 0, "", "", 0, "", "", null, null ],
+    [ 2, "petrol", 1500, 0, 0, "", "", 2018, "", "", null, null ],
+    [ 2, "petrol", 1600, 0, 0, "", "", 0, "", "", null, null ],
+    [ 2, "petrol", 2000, 0, 0, "", "", 0, "", "", null, null ],
+    [ 2, "plugin", 1500, 0, 0, "", "", 0, "", "", null, null ]
    ],
    "trims": [
     [
@@ -36,80 +36,133 @@
    "bodies": [],
    "proof": [
     {
-     "engine": true,
      "power": false,
      "gearbox": false,
      "drive": true,
+     "engine": true,
+     "why": {
+      "power": "нет в источнике",
+      "gearbox": "один источник"
+     },
      "names": [ "1.6T SQRF4J16 (power not stated)" ]
     },
     {
-     "engine": false,
      "power": false,
      "gearbox": false,
      "drive": false,
+     "engine": false,
+     "why": {
+      "power": "нет в источнике",
+      "gearbox": "один источник",
+      "drive": "один источник"
+     },
      "names": [ "2.0T SQRF4J20 (power not stated)" ]
     },
     {
-     "engine": false,
      "power": false,
      "gearbox": false,
      "drive": false,
+     "engine": false,
+     "why": {
+      "power": "нет в источнике",
+      "gearbox": "один источник",
+      "drive": "один источник"
+     },
      "names": [ "1.5T SQRH4J15 plug-in hybrid (Fulwin T8 in China), power not stated" ]
     },
     {
-     "engine": true,
      "power": false,
      "gearbox": false,
      "drive": true,
+     "engine": true,
+     "why": {
+      "power": "нет в источнике",
+      "gearbox": "один источник"
+     },
      "names": [ "1.6T SQRF4J16C / SQRF4J16 (power not stated)" ]
     },
     {
-     "engine": false,
      "power": false,
      "gearbox": false,
      "drive": false,
+     "engine": false,
+     "why": {
+      "power": "нет в источнике",
+      "gearbox": "один источник",
+      "drive": "нет в источнике"
+     },
      "names": [ "2.0T SQRF4J20 (power not stated)" ]
     },
     {
-     "engine": false,
      "power": false,
      "gearbox": false,
      "drive": false,
+     "engine": false,
+     "why": {
+      "power": "гибрид: лист производителя не называет мощность системы",
+      "gearbox": "один источник",
+      "drive": "один источник"
+     },
      "names": [ "Fulwin T8 C-DM: 1.5T SQRH4J15 154 hp (115 kW), 18.46/18.66 kWh LFP, e-range 90 km, 1.30 L/100 km" ]
     },
     {
-     "engine": false,
      "power": false,
      "gearbox": false,
      "drive": false,
+     "engine": false,
+     "why": {
+      "power": "один источник",
+      "gearbox": "один источник",
+      "drive": "один источник"
+     },
      "names": [ "1.5T SQRE4T15C (launch: 108 kW, 210 Nm; late 2022 five-seater: 115 kW, 230 Nm)" ]
     },
     {
-     "engine": false,
      "power": false,
      "gearbox": false,
      "drive": false,
+     "engine": false,
+     "why": {
+      "power": "один источник",
+      "gearbox": "один источник",
+      "drive": "один источник"
+     },
      "names": [ "Tiggo 8 Plus 48 V mild hybrid 1.5T, combined 156 hp, 230 Nm" ]
     },
     {
-     "engine": false,
      "power": false,
      "gearbox": false,
      "drive": false,
+     "engine": false,
+     "why": {
+      "power": "один источник",
+      "gearbox": "один источник",
+      "drive": "один источник"
+     },
      "names": [ "1.6T F4J16 '290T' (from 2019 MY, 145 kW, 290 Nm)" ]
     },
     {
-     "engine": false,
      "power": false,
      "gearbox": false,
      "drive": false,
+     "engine": false,
+     "why": {
+      "power": "один источник",
+      "gearbox": "один источник",
+      "drive": "нет в источнике"
+     },
      "names": [ "2.0T F4J20/SQRD4T20 Kunpeng '390T' (2021 MY, 187 kW, 390 Nm)" ]
     },
     {
-     "engine": false,
      "power": false,
      "gearbox": false,
      "drive": false,
+     "engine": false,
+     "why": {
+      "power": "гибрид: лист производителя не называет мощность системы",
+      "gearbox": "один источник",
+      "drive": "один источник"
+     },
      "names": [ "Kunpeng DHT PHEV, 1.5T E4T15C + motor, system 255 kW (FWD) / 368 kW (AWD, infobox), 18.3 kWh LFP, WLTP e-range 90 km" ]
     }
    ],
