@@ -1,0 +1,838 @@
+{
+ "make": "Hyundai",
+ "native": "현대",
+ "models": {
+  "Santa Fe": {
+   "native": "싼타페",
+   "aliases": [],
+   "keys": [ "Hyundai > Santa Fe > MX5", "Hyundai > Santa Fe > TM", "Hyundai > Santa Fe > TM", "Hyundai > Santa Fe > DM", "Hyundai > Santa Fe > DM", "Hyundai > Santa Fe > CM", "Hyundai > Santa Fe > CM" ],
+   "gens": [
+    [ "Santa Fe MX5", "all", 2023, null, "Santa Fe", null ],
+    [ "Santa Fe TM", "fl", 2020, 2023, "Santa Fe", null ],
+    [ "Santa Fe TM", "pre", 2018, 2020, "Santa Fe", null ],
+    [ "Santa Fe DM", "fl", 2015, 2018, "Santa Fe", null ],
+    [ "Santa Fe DM", "pre", 2012, 2015, "Santa Fe", null ],
+    [ "Santa Fe CM", "fl", 2009, 2012, "Santa Fe", null ],
+    [ "Santa Fe CM", "pre", 2005, 2009, "Santa Fe", null ]
+   ],
+   "versions": [
+    [ 0, "hybrid_petrol", 1598, 235, 173, "a", "4", 0, "", "", 2023, null ],
+    [ 0, "hybrid_petrol", 1598, 235, 173, "a", "f", 0, "", "", 2023, null ],
+    [ 0, "petrol", 2497, 281, 207, "a", "4", 0, "", "", 2023, null ],
+    [ 0, "petrol", 2497, 281, 207, "a", "f", 0, "", "", 2023, null ],
+    [ 1, "diesel", 2151, 202, 149, "a", "4", 0, "", "", 2020, 2023 ],
+    [ 1, "diesel", 2151, 202, 149, "a", "f", 0, "", "", 2020, 2023 ],
+    [ 1, "hybrid_petrol", 1598, 230, 169, "a", "4", 0, "", "", 2021, 2023 ],
+    [ 1, "hybrid_petrol", 1598, 230, 169, "a", "f", 0, "", "", 2021, 2023 ],
+    [ 1, "petrol", 2497, 281, 207, "a", "4", 0, "", "", 2020, 2023 ],
+    [ 1, "petrol", 2497, 281, 207, "a", "f", 0, "", "", 2020, 2023 ],
+    [ 2, "diesel", 1995, 186, 137, "a", "4", 0, "", "", 2018, 2020 ],
+    [ 2, "diesel", 1995, 186, 137, "a", "f", 0, "", "", 2018, 2020 ],
+    [ 2, "diesel", 2199, 202, 149, "a", "4", 0, "", "", 2018, 2020 ],
+    [ 2, "diesel", 2199, 202, 149, "a", "f", 0, "", "", 2018, 2020 ],
+    [ 2, "petrol", 1998, 235, 173, "a", "4", 0, "", "", 2018, 2020 ],
+    [ 2, "petrol", 1998, 235, 173, "a", "f", 0, "", "", 2018, 2020 ],
+    [ 3, "diesel", 1995, 186, 137, "a", "4", 0, "", "", 2015, 2018 ],
+    [ 3, "diesel", 1995, 186, 137, "a", "f", 0, "", "", 2015, 2018 ],
+    [ 3, "diesel", 2199, 202, 149, "a", "4", 0, "", "", 2015, 2018 ],
+    [ 3, "diesel", 2199, 202, 149, "a", "f", 0, "", "", 2015, 2018 ],
+    [ 3, "petrol", 1998, 240, 177, "a", "4", 0, "", "", 2017, 2018 ],
+    [ 3, "petrol", 1998, 240, 177, "a", "f", 0, "", "", 2017, 2018 ],
+    [ 4, "diesel", 1995, 184, 135, "a", "4", 0, "", "", 2012, 2015 ],
+    [ 4, "diesel", 1995, 184, 135, "a", "f", 0, "", "", 2012, 2015 ],
+    [ 4, "diesel", 2199, 200, 147, "a", "4", 0, "", "", 2012, 2015 ],
+    [ 4, "diesel", 2199, 200, 147, "a", "f", 0, "", "", 2012, 2015 ],
+    [ 4, "diesel", 2199, 200, 147, "m", "4", 0, "", "", 2012, 2015 ],
+    [ 4, "diesel", 2199, 200, 147, "m", "f", 0, "", "", 2012, 2015 ],
+    [ 5, "diesel", 1995, 184, 135, "a", "f", 0, "", "", 2009, 2012 ],
+    [ 5, "diesel", 2199, 200, 147, "a", "4", 0, "", "", 2009, 2012 ],
+    [ 5, "diesel", 2199, 200, 147, "a", "f", 0, "", "", 2009, 2012 ],
+    [ 5, "diesel", 2199, 200, 147, "m", "4", 0, "", "", 2009, 2012 ],
+    [ 5, "diesel", 2199, 200, 147, "m", "f", 0, "", "", 2009, 2012 ],
+    [ 5, "lpg", 2656, 162, 119, "a", "f", 0, "", "", 2009, 2010 ],
+    [ 5, "petrol", 2359, 175, 129, "a", "f", 0, "", "", 2009, 2012 ],
+    [ 6, "diesel", 1991, 151, 111, "a", "f", 0, "", "", 2005, 2009 ],
+    [ 6, "diesel", 2188, 153, 113, "a", "4", 0, "", "", 2005, 2009 ],
+    [ 6, "diesel", 2188, 153, 113, "a", "f", 0, "", "", 2005, 2009 ],
+    [ 6, "diesel", 2188, 153, 113, "m", "4", 0, "", "", 2005, 2009 ],
+    [ 6, "diesel", 2188, 153, 113, "m", "f", 0, "", "", 2005, 2009 ]
+   ],
+   "trims": [
+    [
+     2023,
+     null,
+     [ "Exclusive", "Prestige", "Prestige Plus", "H-Pick", "Calligraphy" ],
+     [],
+     [ "Black Exterior", "Black Ink Plus" ]
+    ],
+    [
+     2018,
+     2023,
+     [ "Modern", "Premium", "Premium Choice", "Exclusive", "Exclusive Special", "Prestige", "Inspiration", "Calligraphy" ],
+     [],
+     []
+    ],
+    [
+     2012,
+     2018,
+     [ "Smart", "Modern", "Premium", "Exclusive", "Exclusive Special", "Value Plus", "1 Million Style", "1 Million", "1 Million Ultimate" ],
+     [],
+     []
+    ],
+    [
+     2005,
+     2012,
+     [ "CLX", "MLX", "SLX" ],
+     [],
+     []
+    ]
+   ],
+   "bodies": [
+    [
+     0,
+     [ "suv" ],
+     5,
+     5,
+     5,
+     7,
+     0
+    ],
+    [
+     1,
+     [ "suv" ],
+     5,
+     5,
+     5,
+     7,
+     0
+    ],
+    [
+     2,
+     [ "suv" ],
+     5,
+     5,
+     5,
+     7,
+     0
+    ],
+    [
+     3,
+     [ "suv" ],
+     5,
+     5,
+     5,
+     7,
+     0
+    ],
+    [
+     4,
+     [ "suv" ],
+     5,
+     5,
+     5,
+     7,
+     0
+    ],
+    [
+     5,
+     [ "suv" ],
+     5,
+     5,
+     7,
+     7,
+     0
+    ],
+    [
+     6,
+     [ "suv" ],
+     5,
+     5,
+     7,
+     7,
+     0
+    ]
+   ],
+   "proof": [
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Gamma 1.6 T-GDi hybrid" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Gamma 1.6 T-GDi hybrid" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Theta II 2.5 T-GDi" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Theta II 2.5 T-GDi" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": false,
+     "drive": true,
+     "names": [ "Smartstream D2.2 / R-2 2.2 CRDi (D4HE)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": false,
+     "drive": true,
+     "names": [ "Smartstream D2.2 / R-2 2.2 CRDi (D4HE)" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Gamma 1.6 T-GDi hybrid" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Gamma 1.6 T-GDi hybrid" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": false,
+     "drive": true,
+     "names": [ "Theta II 2.5 T-GDi" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": false,
+     "drive": true,
+     "names": [ "Theta II 2.5 T-GDi" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "R 2.0 e-VGT (D4HA)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "R 2.0 e-VGT (D4HA)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "R 2.2 e-VGT (D4HB)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "R 2.2 e-VGT (D4HB)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Theta II 2.0 T-GDi (G4KH)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Theta II 2.0 T-GDi (G4KH)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "R 2.0 e-VGT (D4HA), Euro 6" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "R 2.0 e-VGT (D4HA), Euro 6" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "R 2.2 e-VGT (D4HB), Euro 6" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "R 2.2 e-VGT (D4HB), Euro 6" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Theta II 2.0 T-GDi (G4KH)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Theta II 2.0 T-GDi (G4KH)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "R 2.0 e-VGT (D4HA)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "R 2.0 e-VGT (D4HA)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "R 2.2 e-VGT (D4HB)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "R 2.2 e-VGT (D4HB)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "R 2.2 e-VGT (D4HB)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "R 2.2 e-VGT (D4HB)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "R 2.0 VGT (D4HA)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": false,
+     "names": [ "R 2.2 VGT (D4HB)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": false,
+     "names": [ "R 2.2 VGT (D4HB)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": false,
+     "names": [ "R 2.2 VGT (D4HB)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": false,
+     "names": [ "R 2.2 VGT (D4HB)" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": false,
+     "drive": false,
+     "names": [ "Mu 2.7 LPI V6 (L6EA)" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Theta II 2.4 (G4KE)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "2.0 D VGT (D4EA)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "2.2 D VGT (D4EB)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "2.2 D VGT (D4EB)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "2.2 D VGT (D4EB)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "2.2 D VGT (D4EB)" ]
+    }
+   ],
+   "notes": {
+    "skipped": [],
+    "bodies_without_seats": []
+   }
+  },
+  "Tucson": {
+   "native": "투싼",
+   "aliases": [],
+   "keys": [ "Hyundai > Tucson > NX5", "Hyundai > Tucson > NX4", "Hyundai > Tucson > NX4", "Hyundai > Tucson > TL", "Hyundai > Tucson > TL", "Hyundai > Tucson > LM (Tucson ix)", "Hyundai > Tucson > LM (Tucson ix)" ],
+   "gens": [
+    [ "Tucson NX5", "all", 2026, null, "Tucson", null ],
+    [ "Tucson NX4", "fl", 2023, 2026, "Tucson", null ],
+    [ "Tucson NX4", "pre", 2020, 2023, "Tucson", null ],
+    [ "Tucson TL", "fl", 2018, 2020, "Tucson", null ],
+    [ "Tucson TL", "pre", 2015, 2018, "Tucson", null ],
+    [ "Tucson LM", "fl", 2013, 2015, "Tucson", null ],
+    [ "Tucson LM", "pre", 2009, 2013, "Tucson", null ]
+   ],
+   "versions": [
+    [ 0, "hybrid_petrol", 1598, 245, 180, "", "", 0, "", "", 2026, null ],
+    [ 0, "petrol", 1598, 193, 142, "a", "", 0, "", "", 2026, null ],
+    [ 1, "diesel", 1998, 186, 137, "a", "4", 0, "", "", 2023, 2025 ],
+    [ 1, "diesel", 1998, 186, 137, "a", "f", 0, "", "", 2023, 2025 ],
+    [ 1, "hybrid_petrol", 1598, 235, 173, "a", "4", 0, "", "", 2023, 2026 ],
+    [ 1, "hybrid_petrol", 1598, 235, 173, "a", "f", 0, "", "", 2023, 2026 ],
+    [ 1, "petrol", 1598, 180, 132, "a", "4", 0, "", "", 2023, 2026 ],
+    [ 1, "petrol", 1598, 180, 132, "a", "f", 0, "", "", 2023, 2026 ],
+    [ 2, "diesel", 1998, 186, 137, "a", "4", 0, "", "", 2020, 2023 ],
+    [ 2, "diesel", 1998, 186, 137, "a", "f", 0, "", "", 2020, 2023 ],
+    [ 2, "hybrid_petrol", 1598, 230, 169, "a", "4", 0, "", "", 2020, 2023 ],
+    [ 2, "hybrid_petrol", 1598, 230, 169, "a", "f", 0, "", "", 2020, 2023 ],
+    [ 2, "petrol", 1598, 180, 132, "a", "4", 0, "", "", 2020, 2023 ],
+    [ 2, "petrol", 1598, 180, 132, "a", "f", 0, "", "", 2020, 2023 ],
+    [ 3, "diesel", 1598, 136, 100, "a", "4", 0, "", "", 2018, 2020 ],
+    [ 3, "diesel", 1598, 136, 100, "a", "f", 0, "", "", 2018, 2020 ],
+    [ 3, "diesel", 1995, 186, 137, "a", "4", 0, "", "", 2018, 2020 ],
+    [ 3, "diesel", 1995, 186, 137, "a", "f", 0, "", "", 2018, 2020 ],
+    [ 3, "petrol", 1591, 177, 130, "a", "4", 0, "", "", 2018, 2020 ],
+    [ 3, "petrol", 1591, 177, 130, "a", "f", 0, "", "", 2018, 2020 ],
+    [ 4, "diesel", 1685, 141, 104, "a", "f", 0, "", "", 2015, 2018 ],
+    [ 4, "diesel", 1995, 186, 137, "a", "4", 0, "", "", 2015, 2018 ],
+    [ 4, "diesel", 1995, 186, 137, "a", "f", 0, "", "", 2015, 2018 ],
+    [ 4, "diesel", 1995, 186, 137, "m", "4", 0, "", "", 2015, 2018 ],
+    [ 4, "diesel", 1995, 186, 137, "m", "f", 0, "", "", 2015, 2018 ],
+    [ 4, "petrol", 1591, 177, 130, "a", "4", 0, "", "", 2016, 2018 ],
+    [ 4, "petrol", 1591, 177, 130, "a", "f", 0, "", "", 2016, 2018 ],
+    [ 5, "diesel", 1995, 184, 135, "a", "4", 0, "", "", 2013, 2015 ],
+    [ 5, "diesel", 1995, 184, 135, "a", "f", 0, "", "", 2013, 2015 ],
+    [ 5, "diesel", 1995, 184, 135, "m", "4", 0, "", "", 2013, 2015 ],
+    [ 5, "diesel", 1995, 184, 135, "m", "f", 0, "", "", 2013, 2015 ],
+    [ 5, "petrol", 1999, 166, 122, "a", "f", 0, "", "", 2013, 2015 ],
+    [ 6, "diesel", 1995, 184, 135, "a", "4", 0, "", "", 2009, 2013 ],
+    [ 6, "diesel", 1995, 184, 135, "a", "f", 0, "", "", 2009, 2013 ],
+    [ 6, "diesel", 1995, 184, 135, "m", "4", 0, "", "", 2009, 2013 ],
+    [ 6, "diesel", 1995, 184, 135, "m", "f", 0, "", "", 2009, 2013 ],
+    [ 6, "petrol", 1998, 166, 122, "a", "f", 0, "", "", 2009, 2013 ]
+   ],
+   "trims": [
+    [
+     2026,
+     null,
+     [ "XRT", "Inspiration" ],
+     [],
+     []
+    ],
+    [
+     2020,
+     2026,
+     [ "Modern", "Premium", "H-Pick", "Inspiration" ],
+     [ "N Line" ],
+     [ "Black Exterior" ]
+    ],
+    [
+     2015,
+     2020,
+     [ "Style", "Style Fever", "Style Special", "Smart", "Modern", "Modern Fever", "Modern Special", "Premium" ],
+     [],
+     [ "Extreme Edition", "Ultimate Edition" ]
+    ],
+    [
+     2009,
+     2015,
+     [ "Smart", "Smart Special", "Modern", "Premium", "Style", "Style Special" ],
+     [],
+     [ "World Cup Edition" ]
+    ]
+   ],
+   "bodies": [
+    [
+     3,
+     [ "suv" ],
+     5,
+     5,
+     5,
+     5,
+     0
+    ],
+    [
+     4,
+     [ "suv" ],
+     5,
+     5,
+     5,
+     5,
+     0
+    ],
+    [
+     5,
+     [ "suv" ],
+     5,
+     5,
+     5,
+     5,
+     0
+    ],
+    [
+     6,
+     [ "suv" ],
+     5,
+     5,
+     5,
+     5,
+     0
+    ]
+   ],
+   "proof": [
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": false,
+     "drive": false,
+     "names": [ "1.6 T-GDi hybrid (system output)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": false,
+     "names": [ "Gamma 1.6 T-GDi" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Smartstream D2.0 CRDi" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Smartstream D2.0 CRDi" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Smartstream G1.6 T-GDi Hybrid" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Smartstream G1.6 T-GDi Hybrid" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Smartstream G1.6 T-GDi" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Smartstream G1.6 T-GDi" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Smartstream D2.0 CRDi" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Smartstream D2.0 CRDi" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Smartstream G1.6 T-GDi Hybrid" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Smartstream G1.6 T-GDi Hybrid" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Smartstream G1.6 T-GDi" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Smartstream G1.6 T-GDi" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Smartstream D1.6 / U III 1.6 e-VGT (D4FE)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Smartstream D1.6 / U III 1.6 e-VGT (D4FE)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "R 2.0 e-VGT (D4HA)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "R 2.0 e-VGT (D4HA)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Gamma 1.6 T-GDi (G4FJ)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Gamma 1.6 T-GDi (G4FJ)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "U II 1.7 e-VGT (D4FD)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "R 2.0 e-VGT (D4HA)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "R 2.0 e-VGT (D4HA)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "R 2.0 e-VGT (D4HA)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "R 2.0 e-VGT (D4HA)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Gamma 1.6 T-GDi (G4FJ)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Gamma 1.6 T-GDi (G4FJ)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "R 2.0 e-VGT (D4HA)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "R 2.0 e-VGT (D4HA)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "R 2.0 e-VGT (D4HA)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "R 2.0 e-VGT (D4HA)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Nu 2.0 GDi (G4NC)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "R 2.0 e-VGT (D4HA)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "R 2.0 e-VGT (D4HA)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "R 2.0 e-VGT (D4HA)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "R 2.0 e-VGT (D4HA)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Theta II 2.0 MPi (G4KD)" ]
+    }
+   ],
+   "notes": {
+    "skipped": [ "투싼 ix Fuel Cell (FCEV) (водород: у формы нет такого топлива)" ],
+    "bodies_without_seats": [
+     {
+      "gen": "Tucson NX5",
+      "types": [ "suv" ]
+     },
+     {
+      "gen": "Tucson NX4",
+      "types": [ "suv" ]
+     }
+    ]
+   }
+  }
+ }
+}

@@ -364,7 +364,7 @@ def drive_fits(t, engine):
 
 
 def main():
-    wiki = json.load(open(WIKI, encoding="utf8"))["rows"]
+    wiki = kr.asia_fixes.apply(json.load(open(WIKI, encoding="utf8"))["rows"], "china")
     miit = load_miit(wiki)
     eu = kr.load_eu()
     b61 = kr.load_b61()
@@ -463,6 +463,7 @@ def main():
             for name, field in (("коробка", "gearbox"), ("привод", "drive")):
                 if MULTI.search(re.sub(r"\([^)]*\)", "", engine.get(field) or "")) and status[name].startswith("подтверждено"):
                     status[name] = "одна база: Википедия (несколько значений)"
+            kr.asia_fixes.demote(status, engine)
             for name, value in status.items():
                 if value:
                     counts[(name, value.split(":")[0])] += 1

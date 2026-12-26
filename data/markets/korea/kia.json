@@ -1,0 +1,992 @@
+{
+ "make": "Kia",
+ "native": "기아",
+ "models": {
+  "Seltos": {
+   "native": "셀토스",
+   "aliases": [],
+   "keys": [ "Kia > Seltos > SP3", "Kia > Seltos > SP2", "Kia > Seltos > SP2" ],
+   "gens": [
+    [ "Seltos SP3", "all", 2026, null, "Seltos", null ],
+    [ "Seltos SP2", "fl", 2022, 2025, "Seltos", null ],
+    [ "Seltos SP2", "pre", 2019, 2022, "Seltos", null ]
+   ],
+   "versions": [
+    [ 0, "hybrid_petrol", 1580, 0, 0, "a", "f", 0, "", "", 2026, null ],
+    [ 0, "petrol", 1598, 193, 142, "a", "4", 0, "", "", 2026, null ],
+    [ 0, "petrol", 1598, 193, 142, "a", "f", 0, "", "", 2026, null ],
+    [ 1, "petrol", 1598, 198, 146, "a", "4", 0, "", "", 2022, 2025 ],
+    [ 1, "petrol", 1598, 198, 146, "a", "f", 0, "", "", 2022, 2025 ],
+    [ 1, "petrol", 1999, 149, 110, "a", "f", 0, "", "", 2022, 2025 ],
+    [ 2, "diesel", 0, 136, 100, "a", "4", 0, "", "", 2019, 2021 ],
+    [ 2, "diesel", 0, 136, 100, "a", "f", 0, "", "", 2019, 2021 ],
+    [ 2, "petrol", 0, 177, 130, "a", "4", 0, "", "", 2019, 2022 ],
+    [ 2, "petrol", 0, 177, 130, "a", "f", 0, "", "", 2019, 2022 ]
+   ],
+   "trims": [
+    [
+     2025,
+     null,
+     [ "Trendy", "Prestige", "Signature" ],
+     [ "X-Line" ],
+     []
+    ],
+    [
+     2019,
+     2025,
+     [ "Gravity", "Trendy", "Prestige", "Signature" ],
+     [],
+     []
+    ]
+   ],
+   "bodies": [],
+   "proof": [
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "1.6 hybrid" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Smartstream G1.6 T-GDi (G4FP)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Smartstream G1.6 T-GDi (G4FP)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Gamma 1.6 T-GDi CVVD (facelift)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Gamma 1.6 T-GDi CVVD (facelift)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Nu 2.0 MPI Atkinson (facelift)" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": false,
+     "drive": true,
+     "names": [ "U3 1.6 e-VGT" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": false,
+     "drive": true,
+     "names": [ "U3 1.6 e-VGT" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Gamma 1.6 T-GDi" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Gamma 1.6 T-GDi" ]
+    }
+   ],
+   "notes": {
+    "skipped": [],
+    "bodies_without_seats": [
+     {
+      "gen": "Seltos SP3",
+      "types": [ "suv" ]
+     },
+     {
+      "gen": "Seltos SP2",
+      "types": [ "suv" ]
+     }
+    ]
+   }
+  },
+  "Sorento": {
+   "native": "쏘렌토",
+   "aliases": [],
+   "keys": [ "Kia > Sorento > MQ4", "Kia > Sorento > MQ4", "Kia > Sorento > UM", "Kia > Sorento > UM", "Kia > Sorento > XM", "Kia > Sorento > XM" ],
+   "gens": [
+    [ "Sorento MQ4", "fl", 2023, null, "Sorento", null ],
+    [ "Sorento MQ4", "pre", 2020, 2023, "Sorento", null ],
+    [ "Sorento UM", "fl", 2017, 2020, "Sorento", null ],
+    [ "Sorento UM", "pre", 2014, 2017, "Sorento", null ],
+    [ "Sorento XM", "fl", 2012, 2014, "Sorento", null ],
+    [ "Sorento XM", "pre", 2009, 2012, "Sorento", null ]
+   ],
+   "versions": [
+    [ 0, "diesel", 0, 0, 0, "a", "4", 0, "", "", 2023, 2026 ],
+    [ 0, "diesel", 0, 0, 0, "a", "f", 0, "", "", 2023, 2026 ],
+    [ 0, "hybrid_petrol", 1598, 230, 169, "a", "4", 0, "", "", 2023, null ],
+    [ 0, "hybrid_petrol", 1598, 230, 169, "a", "f", 0, "", "", 2023, null ],
+    [ 0, "petrol", 2497, 281, 207, "a", "4", 0, "", "", 2023, null ],
+    [ 0, "petrol", 2497, 281, 207, "a", "f", 0, "", "", 2023, null ],
+    [ 1, "diesel", 0, 0, 0, "a", "4", 0, "", "", 2020, 2023 ],
+    [ 1, "diesel", 0, 0, 0, "a", "f", 0, "", "", 2020, 2023 ],
+    [ 1, "hybrid_petrol", 1598, 230, 169, "a", "4", 0, "", "", 2020, 2023 ],
+    [ 1, "hybrid_petrol", 1598, 230, 169, "a", "f", 0, "", "", 2020, 2023 ],
+    [ 1, "petrol", 2497, 281, 207, "a", "4", 0, "", "", 2020, 2023 ],
+    [ 1, "petrol", 2497, 281, 207, "a", "f", 0, "", "", 2020, 2023 ],
+    [ 2, "diesel", 1995, 186, 137, "a", "4", 0, "", "", 2017, 2020 ],
+    [ 2, "diesel", 1995, 186, 137, "a", "f", 0, "", "", 2017, 2020 ],
+    [ 2, "diesel", 2199, 202, 149, "a", "4", 0, "", "", 2017, 2020 ],
+    [ 2, "diesel", 2199, 202, 149, "a", "f", 0, "", "", 2017, 2020 ],
+    [ 2, "petrol", 1998, 240, 177, "a", "4", 0, "", "", 2017, 2020 ],
+    [ 2, "petrol", 1998, 240, 177, "a", "f", 0, "", "", 2017, 2020 ],
+    [ 3, "diesel", 1995, 186, 137, "a", "4", 0, "", "", 2014, 2017 ],
+    [ 3, "diesel", 1995, 186, 137, "a", "f", 0, "", "", 2014, 2017 ],
+    [ 3, "diesel", 2199, 202, 149, "a", "4", 0, "", "", 2014, 2017 ],
+    [ 3, "diesel", 2199, 202, 149, "a", "f", 0, "", "", 2014, 2017 ],
+    [ 3, "petrol", 1998, 240, 177, "a", "4", 0, "", "", 2017, 2017 ],
+    [ 3, "petrol", 1998, 240, 177, "a", "f", 0, "", "", 2017, 2017 ],
+    [ 4, "diesel", 1995, 184, 135, "a", "4", 0, "", "", 2012, 2014 ],
+    [ 4, "diesel", 1995, 184, 135, "a", "f", 0, "", "", 2012, 2014 ],
+    [ 4, "diesel", 2199, 200, 147, "a", "4", 0, "", "", 2012, 2014 ],
+    [ 4, "diesel", 2199, 200, 147, "a", "f", 0, "", "", 2012, 2014 ],
+    [ 5, "diesel", 1995, 184, 135, "a", "f", 0, "", "", 2009, 2012 ],
+    [ 5, "diesel", 2199, 200, 147, "a", "4", 0, "", "", 2009, 2012 ],
+    [ 5, "diesel", 2199, 200, 147, "a", "f", 0, "", "", 2009, 2012 ],
+    [ 5, "lpg", 2656, 162, 119, "a", "f", 0, "", "", 2009, 2012 ],
+    [ 5, "petrol", 2359, 175, 129, "a", "f", 0, "", "", 2009, 2012 ]
+   ],
+   "trims": [
+    [
+     2020,
+     null,
+     [ "Trendy", "Prestige", "Noblesse", "Signature", "Gravity" ],
+     [ "X-Line" ],
+     [ "Black Edition" ]
+    ],
+    [
+     2014,
+     2020,
+     [ "Deluxe", "Luxury", "Prestige", "Noblesse", "Noblesse Special", "Master" ],
+     [],
+     [ "Number One Edition" ]
+    ],
+    [
+     2009,
+     2014,
+     [ "LX 고급형", "TLX 고급형", "TLX 최고급형", "TLX 프리미엄", "리미티드 고급형", "리미티드 프리미엄", "LX", "TLX", "TLX 스페셜", "리미티드", "리미티드 스페셜", "트렌디", "프레스티지", "노블레스" ],
+     [],
+     []
+    ]
+   ],
+   "bodies": [
+    [
+     0,
+     [ "suv" ],
+     5,
+     5,
+     5,
+     7,
+     0
+    ],
+    [
+     1,
+     [ "suv" ],
+     5,
+     5,
+     5,
+     7,
+     0
+    ],
+    [
+     2,
+     [ "suv" ],
+     5,
+     5,
+     5,
+     7,
+     0
+    ],
+    [
+     3,
+     [ "suv" ],
+     5,
+     5,
+     5,
+     7,
+     0
+    ],
+    [
+     4,
+     [ "suv" ],
+     5,
+     5,
+     5,
+     7,
+     0
+    ],
+    [
+     5,
+     [ "suv" ],
+     5,
+     5,
+     5,
+     7,
+     0
+    ]
+   ],
+   "proof": [
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Smartstream D2.2 (NEW-R) CRDi" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Smartstream D2.2 (NEW-R) CRDi" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Gamma (Smartstream G1.6) 1.6 T-GDi Hybrid" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Gamma (Smartstream G1.6) 1.6 T-GDi Hybrid" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Theta III (Smartstream G2.5) 2.5 T-GDi" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Theta III (Smartstream G2.5) 2.5 T-GDi" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Smartstream D2.2 (NEW-R) CRDi" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Smartstream D2.2 (NEW-R) CRDi" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Gamma (Smartstream G1.6) 1.6 T-GDi Hybrid" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Gamma (Smartstream G1.6) 1.6 T-GDi Hybrid" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Theta III (Smartstream G2.5) 2.5 T-GDi" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Theta III (Smartstream G2.5) 2.5 T-GDi" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "R 2.0 VGT (D4HA)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "R 2.0 VGT (D4HA)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "R 2.2 VGT (D4HB)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "R 2.2 VGT (D4HB)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Theta II 2.0 T-GDi (G4KH)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Theta II 2.0 T-GDi (G4KH)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "R 2.0 VGT (D4HA)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "R 2.0 VGT (D4HA)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "R 2.2 VGT (D4HB)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "R 2.2 VGT (D4HB)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Theta II 2.0 T-GDi (G4KH)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Theta II 2.0 T-GDi (G4KH)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": false,
+     "drive": true,
+     "names": [ "R 2.0 VGT (D4HA)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": false,
+     "drive": true,
+     "names": [ "R 2.0 VGT (D4HA)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "R 2.2 VGT (D4HB)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "R 2.2 VGT (D4HB)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": false,
+     "drive": true,
+     "names": [ "R 2.0 VGT (D4HA)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "R 2.2 VGT (D4HB)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "R 2.2 VGT (D4HB)" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": false,
+     "drive": true,
+     "names": [ "Mu 2.7 LPI (L6EA)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Theta II 2.4 MPI (G4KE)" ]
+    }
+   ],
+   "notes": {
+    "skipped": [],
+    "bodies_without_seats": []
+   }
+  },
+  "Sportage": {
+   "native": "스포티지",
+   "aliases": [],
+   "keys": [ "Kia > Sportage > NQ5", "Kia > Sportage > NQ5", "Kia > Sportage > QL", "Kia > Sportage > QL", "Kia > Sportage > SL", "Kia > Sportage > SL", "Kia > Sportage > KM", "Kia > Sportage > KM" ],
+   "gens": [
+    [ "Sportage NQ5", "fl", 2024, null, "Sportage", null ],
+    [ "Sportage NQ5", "pre", 2021, 2024, "Sportage", null ],
+    [ "Sportage QL", "fl", 2018, 2021, "Sportage", null ],
+    [ "Sportage QL", "pre", 2015, 2018, "Sportage", null ],
+    [ "Sportage SL", "fl", 2013, 2015, "Sportage", null ],
+    [ "Sportage SL", "pre", 2010, 2013, "Sportage", null ],
+    [ "Sportage KM", "fl", 2007, 2010, "Sportage", null ],
+    [ "Sportage KM", "pre", 2004, 2007, "Sportage", null ]
+   ],
+   "versions": [
+    [ 0, "hybrid_petrol", 1598, 230, 169, "a", "4", 0, "", "", 2024, null ],
+    [ 0, "hybrid_petrol", 1598, 230, 169, "a", "f", 0, "", "", 2024, null ],
+    [ 0, "lpg", 1999, 146, 107, "a", "f", 0, "", "", 2024, null ],
+    [ 0, "petrol", 1598, 0, 0, "a", "4", 0, "", "", 2024, null ],
+    [ 0, "petrol", 1598, 0, 0, "a", "f", 0, "", "", 2024, null ],
+    [ 1, "diesel", 1998, 186, 137, "a", "", 0, "", "", 2021, 2024 ],
+    [ 1, "hybrid_petrol", 1598, 230, 169, "a", "4", 0, "", "", 2021, 2024 ],
+    [ 1, "hybrid_petrol", 1598, 230, 169, "a", "f", 0, "", "", 2021, 2024 ],
+    [ 1, "lpg", 1999, 146, 107, "a", "f", 0, "", "", 2022, 2024 ],
+    [ 1, "petrol", 1598, 180, 132, "a", "4", 0, "", "", 2021, 2024 ],
+    [ 1, "petrol", 1598, 180, 132, "a", "f", 0, "", "", 2021, 2024 ],
+    [ 2, "diesel", 1598, 136, 100, "a", "4", 0, "", "", 2018, 2021 ],
+    [ 2, "diesel", 1598, 136, 100, "a", "f", 0, "", "", 2018, 2021 ],
+    [ 2, "diesel", 1995, 186, 137, "a", "4", 0, "", "", 2018, 2021 ],
+    [ 2, "diesel", 1995, 186, 137, "a", "f", 0, "", "", 2018, 2021 ],
+    [ 2, "diesel", 1995, 186, 137, "m", "f", 0, "", "", 2018, 2021 ],
+    [ 2, "petrol", 1999, 152, 112, "a", "f", 0, "", "", 2018, 2021 ],
+    [ 3, "diesel", 1685, 141, 104, "a", "f", 0, "", "", 2015, 2018 ],
+    [ 3, "diesel", 1995, 186, 137, "a", "4", 0, "", "", 2015, 2018 ],
+    [ 3, "diesel", 1995, 186, 137, "a", "f", 0, "", "", 2015, 2018 ],
+    [ 3, "diesel", 1995, 186, 137, "m", "f", 0, "", "", 2015, 2018 ],
+    [ 3, "petrol", 1999, 152, 112, "a", "f", 0, "", "", 2015, 2018 ],
+    [ 4, "diesel", 1995, 184, 135, "a", "4", 0, "", "", 2013, 2015 ],
+    [ 4, "diesel", 1995, 184, 135, "a", "f", 0, "", "", 2013, 2015 ],
+    [ 4, "diesel", 1995, 184, 135, "m", "f", 0, "", "", 2013, 2015 ],
+    [ 4, "petrol", 1998, 261, 192, "a", "f", 0, "", "", 2013, 2015 ],
+    [ 5, "diesel", 1995, 184, 135, "a", "4", 0, "", "", 2010, 2013 ],
+    [ 5, "diesel", 1995, 184, 135, "a", "f", 0, "", "", 2010, 2013 ],
+    [ 5, "diesel", 1995, 184, 135, "m", "f", 0, "", "", 2010, 2013 ],
+    [ 5, "petrol", 1998, 166, 122, "a", "f", 0, "", "", 2010, 2013 ],
+    [ 5, "petrol", 1998, 261, 192, "a", "4", 0, "", "", 2011, 2013 ],
+    [ 5, "petrol", 1998, 261, 192, "a", "f", 0, "", "", 2011, 2013 ],
+    [ 6, "diesel", 1991, 115, 85, "a", "4", 0, "", "", 2007, 2010 ],
+    [ 6, "diesel", 1991, 115, 85, "a", "f", 0, "", "", 2007, 2010 ],
+    [ 6, "diesel", 1991, 115, 85, "m", "4", 0, "", "", 2007, 2010 ],
+    [ 6, "diesel", 1991, 115, 85, "m", "f", 0, "", "", 2007, 2010 ],
+    [ 6, "diesel", 1991, 143, 105, "a", "f", 0, "", "", 2007, 2010 ],
+    [ 6, "diesel", 1991, 143, 105, "m", "4", 0, "", "", 2007, 2010 ],
+    [ 6, "diesel", 1991, 143, 105, "m", "f", 0, "", "", 2007, 2010 ],
+    [ 6, "petrol", 1975, 142, 104, "a", "f", 0, "", "", 2007, 2010 ],
+    [ 7, "diesel", 1991, 115, 85, "a", "4", 0, "", "", 2004, 2007 ],
+    [ 7, "diesel", 1991, 115, 85, "a", "f", 0, "", "", 2004, 2007 ],
+    [ 7, "diesel", 1991, 115, 85, "m", "4", 0, "", "", 2004, 2007 ],
+    [ 7, "diesel", 1991, 115, 85, "m", "f", 0, "", "", 2004, 2007 ],
+    [ 7, "diesel", 1991, 143, 105, "a", "f", 0, "", "", 2004, 2007 ],
+    [ 7, "diesel", 1991, 143, 105, "m", "4", 0, "", "", 2004, 2007 ],
+    [ 7, "diesel", 1991, 143, 105, "m", "f", 0, "", "", 2004, 2007 ],
+    [ 7, "petrol", 1975, 142, 104, "a", "f", 0, "", "", 2004, 2007 ]
+   ],
+   "trims": [
+    [
+     2021,
+     null,
+     [ "Trendy", "Prestige", "Noblesse", "Signature", "Gravity" ],
+     [ "X-Line" ],
+     [ "Black Edition", "30th Edition" ]
+    ],
+    [
+     2015,
+     2021,
+     [ "Trendy", "Prestige", "Noblesse", "Noblesse Plus", "Noblesse Special", "Luxury", "Intelligent" ],
+     [],
+     [ "Style Edition" ]
+    ],
+    [
+     2010,
+     2015,
+     [ "Luxury", "Trendy", "Ace", "W Special", "Prestige", "Noblesse" ],
+     [],
+     []
+    ],
+    [
+     2004,
+     2010,
+     [ "프렌드 고급형", "프렌드 최고급형", "프렌드 스페셜", "레저형", "TLX 기본형", "TLX 고급형", "TLX 최고급형", "TLX 세이프티", "TLX VIP팩", "LX 고급형", "LX 최고급형", "LX 레져팩", "LX 스페셜", "LX 블루프리미엄", "LX 브라운프리미엄", "TLX 모노고급형", "TLX 모노최고급형", "TLX 스페셜", "TLX 블루프리미엄", "TLX 브라운프리미엄", "리미티드 고급형", "리미티드 최고급형", "리미티드 블루프리미엄", "리미티드 브라운프리미엄", "리미티드 VIP팩", "비지니스" ],
+     [],
+     []
+    ]
+   ],
+   "bodies": [
+    [
+     2,
+     [ "suv" ],
+     5,
+     5,
+     5,
+     5,
+     0
+    ],
+    [
+     3,
+     [ "suv" ],
+     5,
+     5,
+     5,
+     5,
+     0
+    ],
+    [
+     4,
+     [ "suv" ],
+     5,
+     5,
+     5,
+     5,
+     0
+    ],
+    [
+     5,
+     [ "suv" ],
+     5,
+     5,
+     5,
+     5,
+     0
+    ],
+    [
+     6,
+     [ "suv" ],
+     5,
+     5,
+     5,
+     5,
+     0
+    ],
+    [
+     7,
+     [ "suv" ],
+     5,
+     5,
+     5,
+     5,
+     0
+    ]
+   ],
+   "proof": [
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Smartstream G1.6 T-GDi Hybrid" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Smartstream G1.6 T-GDi Hybrid" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Smartstream L2.0 LPi" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Smartstream G1.6 T-GDi (facelift)" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Smartstream G1.6 T-GDi (facelift)" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": true,
+     "drive": false,
+     "names": [ "Smartstream D2.0 CRDi" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Smartstream G1.6 T-GDi Hybrid" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Smartstream G1.6 T-GDi Hybrid" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Smartstream L2.0 LPi" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Smartstream G1.6 T-GDi" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Smartstream G1.6 T-GDi" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "U III 1.6 diesel (Smartstream D1.6)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "U III 1.6 diesel (Smartstream D1.6)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": false,
+     "drive": true,
+     "names": [ "R 2.0 diesel", "R 2.0 diesel (facelift)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "R 2.0 diesel" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "R 2.0 diesel" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": false,
+     "drive": true,
+     "names": [ "Nu 2.0 gasoline" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "U II 1.7 VGT" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "R 2.0 diesel" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "R 2.0 diesel" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "R 2.0 diesel" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": false,
+     "drive": true,
+     "names": [ "Nu 2.0 gasoline" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "R 2.0 diesel" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "R 2.0 diesel" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "R 2.0 diesel" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Theta II 2.0 T-GDi" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "R 2.0 diesel" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "R 2.0 diesel" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "R 2.0 diesel" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": false,
+     "names": [ "Theta II 2.0 MPI" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Theta II 2.0 T-GDi 4WD" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Theta II 2.0 T-GDi" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "D 2.0 CRDi WGT" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "D 2.0 CRDi WGT" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "D 2.0 CRDi WGT" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "D 2.0 CRDi WGT" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "D 2.0 CRDi VGT" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "D 2.0 CRDi VGT" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "D 2.0 CRDi VGT" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Beta 2.0 MPI" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "D 2.0 CRDi WGT" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "D 2.0 CRDi WGT" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "D 2.0 CRDi WGT" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "D 2.0 CRDi WGT" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "D 2.0 CRDi VGT" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "D 2.0 CRDi VGT" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "D 2.0 CRDi VGT" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Beta 2.0 MPI" ]
+    }
+   ],
+   "notes": {
+    "skipped": [],
+    "bodies_without_seats": [
+     {
+      "gen": "Sportage NQ5",
+      "types": [ "suv" ]
+     }
+    ]
+   }
+  }
+ }
+}

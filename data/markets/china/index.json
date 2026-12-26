@@ -1,0 +1,21 @@
+{
+ "generatedAt": "2026-12-26",
+ "source": "data/model-engines-*.csv, tools/build-market-catalog.py",
+ "makes": {
+  "Changan": {
+   "file": "changan",
+   "native": "长安",
+   "models": [ "CS75", "CS75 Plus" ]
+  },
+  "Geely": {
+   "file": "geely",
+   "native": "吉利",
+   "models": [ "Coolray", "Preface", "Xingyue L" ]
+  },
+  "Haval": {
+   "file": "haval",
+   "native": "哈弗",
+   "models": [ "H6" ]
+  }
+ }
+}
