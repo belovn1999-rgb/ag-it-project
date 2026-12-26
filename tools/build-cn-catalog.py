@@ -292,6 +292,8 @@ def load_tables(path=TABLES):
     for folder in (path, OWN_TABLES):
         for f in sorted(glob.glob(os.path.join(folder, "*", "*.json"))):
             d = json.load(open(f, encoding="utf8"))
+            # 26.12: some cached Ford links came with «?модель=» instead of «?model=» and do not open.
+            d["source"] = (d.get("source") or "").replace("?модель=", "?model=")
             if d.get("key") and d.get("engines"):
                 out[tuple(d["key"].split("|", 2))].append({**d, "file": os.path.relpath(f, folder)})
     return out
