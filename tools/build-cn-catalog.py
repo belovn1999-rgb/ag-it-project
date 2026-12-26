@@ -233,7 +233,7 @@ def sales(wiki):
             seen.add(hit)
             if row["period"] in ("2024", "2025"):
                 units[hit] += row["units"]
-    ranked = sorted(seen, key=lambda k: -units[k])
+    ranked = sorted(seen, key=lambda k: (-units[k], k))  # ties by name: same place on every run
     return {k: (i + 1, units[k] or "") for i, k in enumerate(ranked)}
 
 
