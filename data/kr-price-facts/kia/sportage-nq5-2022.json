@@ -1,0 +1,21 @@
+{
+  "brand": "Kia",
+  "model": "Sportage",
+  "generation": "NQ5",
+  "key": "Kia|Sportage|NQ5",
+  "market": "KR",
+  "source": "https://www.kia.com/content/dam/kwcms/kr/ko/files/all_price/price_rv-combine.pdf",
+  "valid": "2022-09 (лист «RV 2022년 9월», Sportage, стр. 13-19)",
+  "note": "Выписаны факты из прайс-листа Kia (PDF не публикуется): коробка 1.6 T-GDi до рестайлинга и комплектации Gravity; 30th Edition по странице Kia о модели (worldwide.kia.com/ko/vehicle/vehicle-stories/shaping-the-sportage).",
+  "add_trims": [
+    "Gravity (그래비티: Noblesse / Signature)",
+    "30th Edition (30주년 에디션, 2024)"
+  ],
+  "confirm": [
+    {
+      "version": "Smartstream G1.6 T-GDi",
+      "field": "коробка",
+      "value": "7DCT"
+    }
+  ]
+}

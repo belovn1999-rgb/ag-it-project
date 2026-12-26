@@ -211,6 +211,8 @@ def confirm(rows, ac):
     epa = register_check.epa_options(rows)
     ademe = register_check.ademe_options(rows)
     vca = register_check.vca_options(rows)
+    # 2026-12-26: the Netherlands' register, which axles drive the cars (tools/rdw_drive_import.py).
+    rdw_drive = register_check.rdw_drives(rows)
     rear_generations = {(r["Марка"], r["Модель"], r["Поколение"]) for r in rows if r["Привод"] == "задний"}
     awd_models = {(r["Марка"], r["Модель"]) for r in rows if r["Привод"] == "полный"}
     listed = _listing_gearboxes(rows)
@@ -414,6 +416,9 @@ def confirm(rows, ac):
                             "4" not in (adac.get("page_drive") or set()) and \
                             not any(option[1] == "4" for option in their | us_options.get(id(row), set())):
                         stated.add(register_name)
+                # 2026-12-26: five or more Dutch cars of the engine, nearly all with this drive (driven axles).
+                if index == 1 and codes.get(value) and rdw_drive.get(id(row)) == codes[value]:
+                    stated.add("RDW")
                 # Stage 37: five or more listings the platform read with this engine and this gearbox.
                 if index == 0 and codes.get(value) and listed.get(id(row), {}).get(codes[value], 0) >= LISTINGS_ENOUGH:
                     stated.add("объявления")
@@ -611,6 +616,25 @@ def _registers_section(rows, share):
             lines += [f"Коробка: у нас один источник, а все версии {name} — другая (проверить): "
                       f"**{sum(doubt.values())}** версий; больше всего — " +
                       "; ".join(f"{b} {m} {g} ({ours}, {n})" for (b, m, g, ours), n in doubt.most_common(12)) + ".", ""]
+    rdw = register_check.rdw_drives(rows)
+    rdw_drive = sum("RDW" in row["Подтверждение: привод"] for row in rows)
+    rdw_words = {v: k for k, v in autocentrum.OUR_DRIVE.items()}
+    rdw_doubt = collections.Counter()
+    for row in rows:
+        said = rdw.get(id(row))
+        if said and autocentrum.OUR_DRIVE.get(row["Привод"]) not in (None, said) and \
+                not row["Подтверждение: привод"].startswith("подтверждено"):
+            rdw_doubt[(row["Марка"], row["Модель"], row["Поколение"], row["Привод"], rdw_words[said])] += 1
+    lines += ["**RDW** — реестр Нидерландов (opendata.rdw.nl, CC0; `data/rdw-drive.json`, `tools/rdw_drive_import.py`): "
+              "какие оси ведущие, по выборке до 300 машин модели и объёма, только там, где привод был в одной базе. "
+              f"Привод подтверждается, когда не меньше {register_check.RDW_ENOUGH} машин мотора (топливо, кВт ± 2, "
+              "см³ ± 30, первая регистрация в годы версии) почти все (95 %) с нашим приводом. "
+              f"Привод: **{share(rdw_drive, total)}** версий.", ""]
+    if rdw_doubt:
+        lines += ["Привод: у нас один источник, а машины RDW почти все с другим (проверить): "
+                  f"**{sum(rdw_doubt.values())}** версий; больше всего — " +
+                  "; ".join(f"{b} {m} {g} (у нас {ours}, RDW {says}, {n})" for (b, m, g, ours, says), n in
+                            rdw_doubt.most_common(15)) + ".", ""]
     epa = register_check.epa_options(rows)
     gearbox_codes, drive_codes = autocentrum.OUR_GEARBOX, autocentrum.OUR_DRIVE
     doubt = collections.defaultdict(list)

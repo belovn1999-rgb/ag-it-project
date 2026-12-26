@@ -77,11 +77,11 @@ DCT,робот с двумя сцеплениями (DCT),коробка,"пра
 AWD,постоянный полный привод (AWD),привод,"прайс-лист Chevrolet Korea Equinox (chevrolet/equinox-d2xx-2018-06.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/equinox.pdf",проверено,
 FWD,передний привод (FWD),привод,"прайс-лист Chevrolet Korea Trailblazer (chevrolet/trailblazer.json), https://www.chevrolet.co.kr/content/dam/chevrolet/as/kr/ko/index/e-catalogue-price-list/2026/jul/all-line-up-pricelist-202607-the-new-trailblazer-e-catalog.pdf",проверено,
 HTRAC,полный привод Hyundai (HTRAC),привод,"прайс-лист Hyundai Grandeur (hyundai/grandeur-gn7.json), https://www.hyundai.com/contents/repn-car/catalog/the-new-grandeur-price.pdf",проверено,
-밴,фургон (грузовая версия),кузов,"прайс-лист Kia Morning (kia/morning-ja.json), https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_morning.pdf",проверено,
+밴,фургон (грузовая версия),кузов,"прайс-лист Kia Morning (kia/morning-ja.json), https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_morning.pdf",проверено,у Renault Korea так называется и комплектация VAN
 인승,количество мест (7인승 = семиместный),кузов,"прайс-лист Genesis G90 (genesis/g90.json), https://www.genesis.com/kr/ko/support/download-center/genesis-models.html#genesis-g90-pricelist-kor-202612.pdf",проверено,
 9인승,девятиместный,кузов,"прайс-лист Hyundai Palisade (hyundai/palisade-hybrid-lx3.json), https://www.hyundai.com/contents/repn-car/catalog/palisade-hev-2027-price.pdf",проверено,
 7인승,семиместный,кузов,"прайс-лист Hyundai Palisade (hyundai/palisade-hybrid-lx3.json), https://www.hyundai.com/contents/repn-car/catalog/palisade-hev-2027-price.pdf",проверено,
-하이루프,высокая крыша,кузов,"прайс-лист Hyundai Palisade (hyundai/palisade-hybrid-lx3.json), https://www.hyundai.com/contents/repn-car/catalog/palisade-hev-2027-price.pdf",проверено,
+하이루프,высокая крыша,кузов,"прайс-лист Hyundai Palisade (hyundai/palisade-hybrid-lx3.json), https://www.hyundai.com/contents/repn-car/catalog/palisade-hev-2027-price.pdf",проверено,у Hyundai так называется и комплектация Hi-Roof
 쿠페,купе,кузов,"прайс-лист Genesis GV80 (genesis/gv80-coupe.json), https://www.genesis.com/kr/ko/support/download-center/genesis-models.html#genesis-gv80-coupe-pricelist-kor-202612.pdf",проверено,
 파노라마 선루프,панорамная крыша с люком,опции,"прайс-лист Chevrolet Korea Equinox (chevrolet/equinox-d2xx-2018-06.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/equinox.pdf",проверено,
 선루프,люк в крыше,опции,"прайс-лист Chevrolet Korea Equinox (chevrolet/equinox-d2xx-2018-06.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/equinox.pdf",проверено,
@@ -130,7 +130,7 @@ HTRAC,полный привод Hyundai (HTRAC),привод,"прайс-лис�
 루프랙,рейлинги на крыше,опции,"прайс-лист Chevrolet Korea Equinox (chevrolet/equinox-d2xx-2018-06.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/equinox.pdf",проверено,
 사이드 스텝,боковые подножки,опции,"прайс-лист Chevrolet Korea Equinox (chevrolet/equinox-d2xx-2020-01.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/equinox.pdf",проверено,
 알로이 휠,литые диски,опции,"прайс-лист Chevrolet Korea Equinox (chevrolet/equinox-d2xx-2018-06.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/equinox.pdf",проверено,
-타이어,шины,опции,"прайс-лист Chevrolet Korea Equinox (chevrolet/equinox-d2xx-2018-06.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/equinox.pdf",проверено,
+타이어,шины,опции,"прайс-лист Chevrolet Korea Equinox (chevrolet/equinox-d2xx-2018-06.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/equinox.pdf",проверено,в форме проверки: раздел состояния шин
 LED 헤드램프,светодиодные фары,опции,"прайс-лист Chevrolet Korea Equinox (chevrolet/equinox-d2xx-2018-06.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/equinox.pdf",проверено,
 프로젝션 헤드램프,линзованные фары,опции,"прайс-лист Chevrolet Korea Equinox (chevrolet/equinox-d2xx-2018-06.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/equinox.pdf",проверено,
 LED 주간 주행등,светодиодные дневные ходовые огни,опции,"прайс-лист Chevrolet Korea Equinox (chevrolet/equinox-d2xx-2018-06.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/equinox.pdf",проверено,
@@ -169,8 +169,8 @@ LED 주간 주행등,светодиодные дневные ходовые ог
 베이지,бежевый,цвета,"прайс-лист Chevrolet Korea Malibu (chevrolet/malibu-v400-2019-07.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/malibu.pdf",проверено,
 그린,зелёный,цвета,"прайс-лист Hyundai Avante (hyundai/avante-n-cn7.json), https://www.hyundai.com/contents/repn-car/catalog/avante-n-2027-price.pdf",проверено,
 네이비,тёмно-синий,цвета,"прайс-лист Hyundai Sonata (hyundai/sonata-dn8-pre-facelift.json), https://www.hyundai.com/contents/repn-car/catalog/sonata-price.pdf",проверено,
-내장,салон (интерьер),прочее,"прайс-лист Chevrolet Korea Equinox (chevrolet/equinox-d2xx-2018-06.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/equinox.pdf",проверено,
-외장,кузов снаружи (экстерьер),прочее,"прайс-лист Chevrolet Korea Trailblazer (chevrolet/trailblazer.json), https://www.chevrolet.co.kr/content/dam/chevrolet/as/kr/ko/index/e-catalogue-price-list/2026/jul/all-line-up-pricelist-202607-the-new-trailblazer-e-catalog.pdf",проверено,
+내장,"салон (интерьер), отделка салона",прочее,"прайс-лист Chevrolet Korea Equinox (chevrolet/equinox-d2xx-2018-06.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/equinox.pdf",проверено,
+외장,"экстерьер, кузов снаружи",прочее,"прайс-лист Chevrolet Korea Trailblazer (chevrolet/trailblazer.json), https://www.chevrolet.co.kr/content/dam/chevrolet/as/kr/ko/index/e-catalogue-price-list/2026/jul/all-line-up-pricelist-202607-the-new-trailblazer-e-catalog.pdf",проверено,
 시트,сиденье,прочее,"прайс-лист Chevrolet Korea Equinox (chevrolet/equinox-d2xx-2018-06.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/equinox.pdf",проверено,
 마력,лошадиные силы,прочее,"прайс-лист Hyundai Avante (hyundai/avante-n-cn7.json), https://www.hyundai.com/contents/repn-car/catalog/avante-n-2027-price.pdf",проверено,
 렌터카,машина прокатного парка (версия для проката),аренда и лизинг,"прайс-лист Hyundai Grandeur (hyundai/grandeur-ig.json), https://www.hyundai.com/contents/repn-car/catalog/grandeur-price.pdf",проверено,
@@ -184,7 +184,7 @@ G70 슈팅 브레이크,G70 (Genesis),модель,"прайс-лист Genesis 
 GV80 쿠페,GV80 (Genesis),модель,"прайс-лист Genesis GV80 (genesis/gv80-coupe.json), https://www.genesis.com/kr/ko/support/download-center/genesis-models.html#genesis-gv80-coupe-pricelist-kor-202612.pdf",проверено,
 디 올 뉴 아반떼,Avante (Hyundai),модель,"прайс-лист Hyundai Avante (hyundai/avante-cn8.json), https://www.hyundai.com/contents/repn-car/catalog/the-all-new-avante_price.pdf",проверено,
 디 올 뉴 아반떼 하이브리드,Avante (Hyundai),модель,"прайс-лист Hyundai Avante (hyundai/avante-hybrid-cn8.json), https://www.hyundai.com/contents/repn-car/catalog/the-all-new-avante-hybrid_price.pdf",проверено,
-아반떼 N,Avante (Hyundai),модель,"прайс-лист Hyundai Avante (hyundai/avante-n-cn7.json), https://www.hyundai.com/contents/repn-car/catalog/avante-n-2027-price.pdf",проверено,
+아반떼 N,Avante N (спортивная версия Hyundai Avante),модель,"прайс-лист Hyundai Avante (hyundai/avante-n-cn7.json), https://www.hyundai.com/contents/repn-car/catalog/avante-n-2027-price.pdf",проверено,
 그랜저 (더 뉴 그랜저),Grandeur (Hyundai),модель,"прайс-лист Hyundai Grandeur (hyundai/grandeur-gn7.json), https://www.hyundai.com/contents/repn-car/catalog/the-new-grandeur-price.pdf",проверено,
 더 뉴 그랜저 하이브리드,Grandeur (Hyundai),модель,"прайс-лист Hyundai Grandeur (hyundai/grandeur-hybrid-gn7.json), https://www.hyundai.com/contents/repn-car/catalog/the-new-grandeur-hybrid-price.pdf",проверено,
 그랜저 하이브리드,Grandeur (Hyundai),модель,"прайс-лист Hyundai Grandeur (hyundai/grandeur-hybrid-ig.json), https://www.hyundai.com/contents/repn-car/catalog/grandeur-hybrid-price.pdf",проверено,
@@ -274,7 +274,6 @@ XRT,комплектация XRT (Hyundai),комплектация,"прайс-
 블랙 잉크,комплектация Black Ink (Hyundai),комплектация,"прайс-лист Hyundai Grandeur (hyundai/grandeur-hybrid-gn7.json), https://www.hyundai.com/contents/repn-car/catalog/the-new-grandeur-hybrid-price.pdf",проверено,"место по цене в листе (1 = самая дешёвая): Grandeur 4 из 4, Palisade 5 из 6, Santa Fe 6 из 6"
 스마트,комплектация Smart (Hyundai),комплектация,"прайс-лист Hyundai Sonata (hyundai/sonata-dn8-pre-facelift.json), https://www.hyundai.com/contents/repn-car/catalog/sonata-price.pdf",проверено,"место по цене в листе (1 = самая дешёвая): Sonata 2 из 5, Venue 2 из 4"
 스타일,комплектация Style (Hyundai),комплектация,"прайс-лист Hyundai Sonata (hyundai/sonata-dn8-pre-facelift.json), https://www.hyundai.com/contents/repn-car/catalog/sonata-price.pdf",проверено,место по цене в листе (1 = самая дешёвая): Sonata 1 из 5
-아반떼 N,комплектация Avante N (Hyundai),комплектация,"прайс-лист Hyundai Avante (hyundai/avante-n-cn7.json), https://www.hyundai.com/contents/repn-car/catalog/avante-n-2027-price.pdf",проверено,место по цене в листе (1 = самая дешёвая): Avante 1 из 3
 에스,комплектация S (Hyundai),комплектация,"прайс-лист Hyundai Sonata (hyundai/sonata-hybrid-dn8.json), https://www.hyundai.com/contents/repn-car/catalog/sonata-the-edge-hybrid2027-price.pdf",проверено,место по цене в листе (1 = самая дешёвая): Sonata 2 из 5
 익스클루시브,комплектация Exclusive (Hyundai),комплектация,"прайс-лист Hyundai Grandeur (hyundai/grandeur-ig.json), https://www.hyundai.com/contents/repn-car/catalog/grandeur-price.pdf",проверено,"место по цене в листе (1 = самая дешёвая): Grandeur 3 из 5, Palisade 1 из 6, Santa Fe 1 из 6, Sonata 3 из 5, Tucson 2 из 4"
 인스퍼레이션,комплектация Inspiration (Hyundai),комплектация,"прайс-лист Hyundai Avante (hyundai/avante-hybrid-cn8.json), https://www.hyundai.com/contents/repn-car/catalog/the-all-new-avante-hybrid_price.pdf",проверено,"место по цене в листе (1 = самая дешёвая): Avante 5 из 6, Kona 4 из 6, Sonata 4 из 5, Tucson 4 из 4"
@@ -284,7 +283,6 @@ XRT,комплектация XRT (Hyundai),комплектация,"прайс-
 프리미엄 추천 차량,комплектация Premium Recommended (Hyundai),комплектация,"прайс-лист Hyundai Avante (hyundai/avante-hybrid-cn8.json), https://www.hyundai.com/contents/repn-car/catalog/the-all-new-avante-hybrid_price.pdf",проверено,место по цене в листе (1 = самая дешёвая): Avante 4 из 6
 프리미엄 플러스,комплектация Premium Plus (Hyundai),комплектация,"прайс-лист Hyundai Sonata (hyundai/sonata-hybrid-dn8-pre-facelift.json), https://www.hyundai.com/contents/repn-car/catalog/sonata-hybrid-price.pdf",проверено,место по цене в листе (1 = самая дешёвая): Sonata 2 из 3
 플럭스,комплектация FLUX (Hyundai),комплектация,"прайс-лист Hyundai Venue (hyundai/venue-qx1.json), https://www.hyundai.com/contents/repn-car/catalog/venue-2027-price.pdf",проверено,место по цене в листе (1 = самая дешёвая): Venue 4 из 4
-하이루프,комплектация Hi-Roof (Hyundai),комплектация,"прайс-лист Hyundai Palisade (hyundai/palisade-lx3.json), https://www.hyundai.com/contents/repn-car/catalog/palisade-2027-price.pdf",проверено,место по цене в листе (1 = самая дешёвая): Palisade 6 из 6
 M5,комплектация M5 (KG Mobility),комплектация,"прайс-лист KG Mobility Musso (kgm/musso.json), https://www.kg-mobility.com/attached/contents/display/file/200000200010009/20261130235313775_FvCIqd.pdf",проверено,место по цене в листе (1 = самая дешёвая): Musso 1 из 3
 M7,комплектация M7 (KG Mobility),комплектация,"прайс-лист KG Mobility Musso (kgm/musso.json), https://www.kg-mobility.com/attached/contents/display/file/200000200010009/20261130235313775_FvCIqd.pdf",проверено,место по цене в листе (1 = самая дешёвая): Musso 2 из 3
 M9,комплектация M9 (KG Mobility),комплектация,"прайс-лист KG Mobility Musso (kgm/musso.json), https://www.kg-mobility.com/attached/contents/display/file/200000200010009/20261130235313775_FvCIqd.pdf",проверено,место по цене в листе (1 = самая дешёвая): Musso 3 из 3
@@ -317,7 +315,6 @@ INSPIRE,комплектация INSPIRE (Renault Korea),комплектаци�
 LE,комплектация LE (Renault Korea),комплектация,"прайс-лист Renault Korea QM6 (renault/qm6-hzg-2025-07.json), https://www.renault.co.kr/upload/asset/price/price_qm6_202507.pdf",проверено,место по цене в листе (1 = самая дешёвая): QM6 2 из 3
 RE,комплектация RE (Renault Korea),комплектация,"прайс-лист Renault Korea QM6 (renault/qm6-hzg-2025-07.json), https://www.renault.co.kr/upload/asset/price/price_qm6_202507.pdf",проверено,"место по цене в листе (1 = самая дешёвая): QM6 3 из 3, SM6 2 из 3"
 누아르 에디션,комплектация Noir Edition (Renault Korea),комплектация,"прайс-лист Renault Korea Filante (renault/filante.json), https://kor.renault.co.kr/upload/asset/price/filante/202612/20261128153556/2612_Filante_Pricelist.pdf",проверено,место по цене в листе (1 = самая дешёвая): Filante 4 из 4
-밴,комплектация VAN (Renault Korea),комплектация,"прайс-лист Renault Korea QM6 (renault/qm6-hzg-2025-07.json), https://www.renault.co.kr/upload/asset/price/price_qm6_202507.pdf",проверено,место по цене в листе (1 = самая дешёвая): QM6 1 из 3
 아이코닉,комплектация iconic (Renault Korea),комплектация,"прайс-лист Renault Korea XM3 / Arkana (renault/arkana.json), https://kor.renault.co.kr/upload/asset/price/arkana/202612/20261128153625/2612_Arkana_pricelist.pdf",проверено,"место по цене в листе (1 = самая дешёвая): Filante 2 из 4, Grand Koleos 2 из 5, XM3 / Arkana 1 из 1"
 아이코닉 4WD,комплектация iconic 4WD (Renault Korea),комплектация,"прайс-лист Renault Korea Grand Koleos (renault/grand-koleos.json), https://kor.renault.co.kr/upload/asset/price/grand_koleos/202612/20261128153515/2612_Grand_Koleos_pricelist.pdf",проверено,место по цене в листе (1 = самая дешёвая): Grand Koleos 3 из 5
 에뚜알,комплектация étoile (Renault Korea),комплектация,"прайс-лист Renault Korea Grand Koleos (renault/grand-koleos.json), https://kor.renault.co.kr/upload/asset/price/grand_koleos/202612/20261128153515/2612_Grand_Koleos_pricelist.pdf",проверено,место по цене в листе (1 = самая дешёвая): Grand Koleos 5 из 5
@@ -331,7 +328,7 @@ RE,комплектация RE (Renault Korea),комплектация,"пра�
 주요장치,основные узлы и агрегаты,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
 상태표시 부호,условные обозначения повреждений на схеме кузова,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
 교환,деталь заменена,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,на схеме кузова буква X; прочитано по изображению официальной формы
-판금,рихтовка металла,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,на схеме W (вместе со сваркой); прочитано по изображению официальной формы
+판금,рихтовка металла,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,на схеме кузова W (вместе со сваркой); отметка о ремонте после повреждения
 용접,сварка,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,на схеме W; прочитано по изображению официальной формы
 부식,"коррозия, металл разрушается",состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,на схеме C; простой налёт ржавчины не считается; прочитано по изображению официальной формы
 흠집,царапины,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,на схеме A; прочитано по изображению официальной формы
@@ -407,12 +404,9 @@ RE,комплектация RE (Renault Korea),комплектация,"пра�
 고전원전기배선 상태,состояние высоковольтной проводки,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
 연료누출(LP가스포함),"утечка топлива, включая газ",состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
 수리필요,требуется ремонт,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
-외장,экстерьер,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
-내장,салон (отделка),состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
 광택,нужна полировка,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
 룸 크리닝,химчистка салона,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
 휠,колёсные диски,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
-타이어,шины,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
 유리,стёкла,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
 운전석,сторона водителя,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
 동반석,сторона пассажира,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
@@ -483,10 +477,9 @@ C랭크,ранг C силового каркаса,состояние,"https://w
 내 차 보험,выплата по своей страховке,ДТП и страховые случаи,https://www.carhistory.or.kr/guide/sample.page,проверено,
 도장,покраска,ДТП и страховые случаи,https://www.carhistory.or.kr/guide/sample.page,проверено,
 탈착,снятие и установка детали,ДТП и страховые случаи,https://www.carhistory.or.kr/guide/sample.page,проверено,
-판금,рихтовка,ДТП и страховые случаи,https://www.carhistory.or.kr/guide/sample.page,проверено,также в форме проверки
 공임,стоимость работ,ДТП и страховые случаи,https://www.carhistory.or.kr/guide/sample.page,проверено,
 부품,запчасти,ДТП и страховые случаи,https://www.carhistory.or.kr/guide/sample.page,проверено,
-무사고 차량,автомобиль без аварий,ДТП и страховые случаи,https://www.korea.kr/news/policyNewsView.do?newsId=148937096,проверено,«사고이력 없음» это не то же самое: косметические ремонты там не учитываются
+무사고 차량,без серьёзных ДТП (силовой каркас цел),ДТП и страховые случаи,https://www.korea.kr/news/policyNewsView.do?newsId=148937096,проверено,"замена передних крыльев, дверей и капота ДТП не считается; это не «совсем без повреждений»"
 전손사고차량,авто после тотальной гибели,ДТП и страховые случаи,https://www.carhistory.or.kr/customer/faq/list.car,проверено,
 수리검사,проверка после восстановления тотального авто,ДТП и страховые случаи,https://www.carhistory.or.kr/customer/faq/list.car,проверено,
 전손(全損) 처리 자동차,"авто, списанное страховой как тотал",ДТП и страховые случаи,https://www.law.go.kr/법령/자동차관리법,проверено,
@@ -683,3 +676,7 @@ SUV,"внедорожник, кроссовер",кузов,https://ko.wikipedia
 인수,выкуп авто или принятие договора,аренда и лизинг,,спорно,"без источника: слово из обихода, на открытой официальной странице в таком виде не найдено"
 타차가해,"ущерб чужому авто, причинённый этим",ДТП и страховые случаи,,спорно,"без источника: слово из обихода, на открытой официальной странице в таком виде не найдено"
 택시,такси (история использования),аренда и лизинг,https://www.carhistory.or.kr (영업용(택시 등)),проверено,
+세대,поколение модели (пишут «N세대»: 5세대 = пятое поколение),прочее,"https://ko.wikipedia.org/wiki/현대_쏘나타 (заголовки «5세대(NF)», «8세대(DN8)»)",проверено,источник второго уровня (Википедия)
+만원,10 000 вон (цены в объявлениях пишут в 만원),прочее,"https://ko.wiktionary.org/wiki/만 (만 = 10 000); объявления Encar, главный чат 26.12.2026",проверено,"не путать с китайским 万: тоже 10 000, но юаней"
+계약중,по машине уже идёт сделка,состояние,"витрина Encar, по сообщению главного чата 26.12.2026",спорно,словарного источника не найдено
+급매,срочная продажа,прочее,https://ko.wiktionary.org/wiki/급매,проверено,

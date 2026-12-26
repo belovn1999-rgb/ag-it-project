@@ -108,6 +108,37 @@ def vca_options(rows):
     return _register_options("vca-vehicles.json", rows)
 
 
+RDW_ENOUGH = 5
+
+
+def rdw_drives(rows):
+    """{id(row): drive code} — the Dutch register (data/rdw-drive.json, tools/rdw_drive_import.py, 2026-12-26): cars of
+    our model with our fuel, kW (± 2) and cm³ (± 30) first admitted in the row's years (to a year after), whose driven
+    axles are known. A voice only when at least RDW_ENOUGH such cars agree and the other drives are under 5 % of them
+    (a slip of the register, not a version): 159 / Brera 3.2 JTS — Q4 and front-drive both — says nothing."""
+    by_model = collections.defaultdict(list)
+    for make, model, year, kw, cm3, fuel, drive, cars in _load("rdw-drive.json").get("rows", []):
+        by_model[(make, model)].append((year, kw, cm3, fuel, drive, cars))
+    out = {}
+    for row in rows:
+        lines = by_model.get((row["Марка"], row["Модель"]))
+        fuels = EEA_FUEL.get(row["Топливо"])
+        kw, cm3 = _int(row["Мощность, кВт"]), _int(row["Объём, см³"])
+        start, end = _span(row)
+        if not lines or not fuels or not kw or not cm3 or not start:
+            continue
+        seen = collections.Counter()
+        for year, their_kw, their_cm3, fuel, drive, cars in lines:
+            if fuel in fuels and start <= year <= end + 1 and abs(their_kw - kw) <= 2 and abs(their_cm3 - cm3) <= 30:
+                seen[drive] += cars
+        if not seen:
+            continue
+        drive, cars = seen.most_common(1)[0]
+        if cars >= RDW_ENOUGH and sum(seen.values()) - cars < 0.05 * sum(seen.values()):
+            out[id(row)] = drive
+    return out
+
+
 def _register_options(name, rows):
     """{id(row): (gearbox codes, drive codes)} of the French register (data/ademe-vehicles.json, tools/ademe_import.py):
     the versions of our model with our fuel and kW (± 2), litres of the description or cm³ like ours, on sale in the
