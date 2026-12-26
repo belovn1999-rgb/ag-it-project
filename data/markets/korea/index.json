@@ -1,0 +1,16 @@
+{
+ "generatedAt": "2026-12-26",
+ "source": "data/model-engines-*.csv, tools/build-market-catalog.py",
+ "makes": {
+  "Hyundai": {
+   "file": "hyundai",
+   "native": "현대",
+   "models": [ "Santa Fe", "Tucson" ]
+  },
+  "Kia": {
+   "file": "kia",
+   "native": "기아",
+   "models": [ "Seltos", "Sorento", "Sportage" ]
+  }
+ }
+}

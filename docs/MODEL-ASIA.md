@@ -430,9 +430,11 @@
 - Сборщик `tools/build-market-catalog.py` → `data/markets/korea/` и `data/markets/china/` (файл на марку + `index.json`),
   вид — `model-specs` платформы (`Catalog::spec()`): `gens`, `versions` (12 полей), `trims`, `bodies`. Тест —
   `python3 -m unittest tools.test_market_catalog`.
-- Ключ модели для таблиц имён порталов (предложен чату «Азия: порталы» 26.12): `рынок|Марка|Модель|Поколение|фаза`,
-  фаза `pre` / `fl` / `fl2` / `all`, например `korea|Kia|Sportage|NQ5|fl`, `china|Geely|Preface|FS11|all`. Список
-  `keys` лежит рядом с `gens`.
+- **Ключ модели для таблиц имён порталов — согласован с чатом «Азия: порталы» 26.12:** `Марка > Модель > Поколение`,
+  слово в слово из колонок базы («Kia > Sportage > NQ5», «Geely > Coolray > SX11 (first generation)»). Список `keys`
+  лежит рядом с `gens`; у обеих фаз поколения ключ один, фаза и год — в `gens`. Рынок — имя папки `korea` / `china`.
+  Три имени не менять без сообщения чату порталов (это стережёт тест). У Changan CS75 без Plus модель в каталоге
+  называется CS75, а ключ остаётся из базы: `Changan > CS75 Plus > first generation (2013 debut, CS75)`.
 - Сверх вида платформы (она их не читает): `native` (родное имя), `aliases` (Xing Rui = Preface, Binyue = Coolray),
   `proof` (по строке `versions`: что подтверждено двумя источниками и из каких строк базы), `notes`.
 - Первая волна: Корея — Sportage, Sorento, Seltos, Tucson, Santa Fe; Китай — Preface, Xingyue L, Coolray, CS75 Plus

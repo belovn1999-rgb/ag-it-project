@@ -1,0 +1,209 @@
+{
+ "make": "Changan",
+ "native": "长安",
+ "models": {
+  "CS75": {
+   "native": "CS75",
+   "aliases": [],
+   "keys": [ "Changan > CS75 Plus > first generation (2013 debut, CS75)" ],
+   "gens": [
+    [ "CS75 I", "all", 2014, 2024, "CS75", 2018 ]
+   ],
+   "versions": [
+    [ 0, "petrol", 1500, 170, 125, "a", "f", 0, "", "", null, null ],
+    [ 0, "petrol", 1500, 170, 125, "m", "f", 0, "", "", null, null ],
+    [ 0, "petrol", 1500, 178, 131, "a", "f", 0, "", "", null, null ],
+    [ 0, "petrol", 1500, 178, 131, "m", "f", 0, "", "", null, null ],
+    [ 0, "petrol", 1500, 180, 132, "a", "f", 0, "", "", null, null ],
+    [ 0, "petrol", 1500, 180, 132, "m", "f", 0, "", "", null, null ],
+    [ 0, "petrol", 1800, 177, 130, "a", "4", 0, "", "", null, null ],
+    [ 0, "petrol", 1800, 177, 130, "a", "f", 0, "", "", null, null ],
+    [ 0, "petrol", 2000, 158, 116, "a", "f", 0, "", "", null, null ],
+    [ 0, "petrol", 2000, 158, 116, "m", "f", 0, "", "", null, null ],
+    [ 0, "plugin", 0, 154, 113, "", "4", 0, "", "", null, null ],
+    [ 0, "plugin", 0, 156, 115, "a", "4", 0, "", "", null, null ]
+   ],
+   "trims": [],
+   "bodies": [],
+   "proof": [
+    {
+     "engine": false,
+     "power": false,
+     "gearbox": false,
+     "drive": false,
+     "names": [ "1.5T 125 kW FWD", "1.5T 6AT (B端客户专供) (BlueCore 1.5T GDI发动机)" ]
+    },
+    {
+     "engine": false,
+     "power": false,
+     "gearbox": false,
+     "drive": false,
+     "names": [ "1.5T 125 kW FWD" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": false,
+     "drive": true,
+     "names": [ "1.5T JL476ZQCA (2018 facelift, 'Millionth Edition')" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": false,
+     "drive": true,
+     "names": [ "1.5T JL476ZQCA (2018 facelift, 'Millionth Edition')" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": false,
+     "drive": true,
+     "names": [ "1.5T Blue Whale NE (Blue Whale Edition, Oct 2022)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": false,
+     "drive": true,
+     "names": [ "1.5T Blue Whale NE (Blue Whale Edition, Oct 2022)" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": false,
+     "drive": false,
+     "names": [ "1.8T JL486ZQ2" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": false,
+     "drive": false,
+     "names": [ "1.8T JL486ZQ2" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": false,
+     "drive": false,
+     "names": [ "2.0 JL486Q5" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": false,
+     "drive": false,
+     "names": [ "2.0 JL486Q5" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": false,
+     "drive": true,
+     "names": [ "CS75 PHEV (from Sep 2018): combustion engine only, cc not stated; front motor 70 kW + rear motor 80 kW; 13 kWh battery" ]
+    },
+    {
+     "engine": false,
+     "power": false,
+     "gearbox": false,
+     "drive": false,
+     "names": [ "PHEV 115 kW + 220 kW · 12.96 kWh" ]
+    }
+   ],
+   "notes": {
+    "skipped": [],
+    "bodies_without_seats": [
+     {
+      "gen": "CS75 I",
+      "types": [ "suv" ]
+     }
+    ]
+   }
+  },
+  "CS75 Plus": {
+   "native": "CS75 PLUS",
+   "aliases": [],
+   "keys": [ "Changan > CS75 Plus > third generation (CS75 Plus Gen.4, codename C928, 2024)", "Changan > CS75 Plus > second generation (CS75 Plus Gen.1-Gen.3, 2019)" ],
+   "gens": [
+    [ "CS75 Plus III", "all", 2024, null, "CS75 Plus", 2026 ],
+    [ "CS75 Plus II", "all", 2019, null, "CS75 Plus", 2022 ]
+   ],
+   "versions": [
+    [ 0, "hybrid_petrol", 1500, 148, 109, "", "f", 0, "", "", null, null ],
+    [ 0, "petrol", 1500, 192, 141, "a", "f", 0, "", "", null, null ],
+    [ 0, "petrol", 2000, 0, 0, "a", "f", 0, "", "", null, null ],
+    [ 1, "petrol", 1500, 178, 131, "a", "f", 0, "", "", null, null ],
+    [ 1, "petrol", 1500, 188, 138, "a", "f", 0, "", "", null, null ],
+    [ 1, "petrol", 1500, 192, 141, "a", "f", 0, "", "", null, null ],
+    [ 1, "petrol", 2000, 233, 171, "a", "f", 0, "", "", null, null ]
+   ],
+   "trims": [],
+   "bodies": [],
+   "proof": [
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": false,
+     "drive": true,
+     "names": [ "BlueCore iDE-H: 1.5T engine 148 hp + P1 motor + P3 motor 241 hp (180 kW), 1.7 kWh NMC battery (2026)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "1.5T JL473ZQ7/JL473ZQD (141 kW, 310 Nm)" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "2.0T turbo (available from Dec 2024; code/power not stated)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "1.5T JL476ZQCA, '280T' (2019)" ]
+    },
+    {
+     "engine": false,
+     "power": false,
+     "gearbox": false,
+     "drive": false,
+     "names": [ "1.5T JL473ZQ7 (2022 facelift, 300 Nm)" ]
+    },
+    {
+     "engine": false,
+     "power": false,
+     "gearbox": false,
+     "drive": false,
+     "names": [ "1.5T 141 kW FWD (500Bar超高压直喷新蓝鲸发动机)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "2.0T JL486ZQ4, '360T' (2019)", "2.0T JL486ZQ5 (2022 facelift, 390 Nm)" ]
+    }
+   ],
+   "notes": {
+    "skipped": [],
+    "bodies_without_seats": [
+     {
+      "gen": "CS75 Plus III",
+      "types": [ "suv" ]
+     },
+     {
+      "gen": "CS75 Plus II",
+      "types": [ "suv" ]
+     }
+    ]
+   }
+  }
+ }
+}
