@@ -1,0 +1,58 @@
+{
+ "brand": "Changan",
+ "model": "CS75 Plus",
+ "generation": "first generation (2013 debut, CS75)",
+ "key": "Changan|CS75 Plus|first generation (2013 debut, CS75)",
+ "source": "https://web.archive.org/web/20191210192528/https://www.changan.com.cn/car/cs75-2018/",
+ "captured": "2019-12-10",
+ "engines": [
+  {
+   "name": "280T 6MT",
+   "fuel": "gasoline",
+   "electrification": "",
+   "cc": null,
+   "power_kw": 131,
+   "motor_kw": null,
+   "drive": "FWD",
+   "drive_native": "前置前驱",
+   "transmission_native": "六速手动变速器",
+   "engine_native": "新一代蓝鲸280T全铝发动机（涡轮增压/缸内直喷/双可变气门正时）"
+  },
+  {
+   "name": "280T 7DCT (百万版)",
+   "fuel": "gasoline",
+   "electrification": "",
+   "cc": null,
+   "power_kw": 131,
+   "motor_kw": null,
+   "drive": "FWD",
+   "drive_native": "前置前驱",
+   "transmission_native": "7速双离合变速器",
+   "engine_native": "新一代蓝鲸280T全铝发动机（涡轮增压/缸内直喷/双可变气门正时）"
+  },
+  {
+   "name": "280T 6AT",
+   "fuel": "gasoline",
+   "electrification": "",
+   "cc": null,
+   "power_kw": 131,
+   "motor_kw": null,
+   "drive": "FWD",
+   "drive_native": "前置前驱",
+   "transmission_native": "爱信第三代六速手自一体变速器",
+   "engine_native": "新一代蓝鲸280T全铝发动机（涡轮增压/缸内直喷/双可变气门正时）"
+  },
+  {
+   "name": "1.5T 6AT (B端客户专供)",
+   "fuel": "gasoline",
+   "electrification": "",
+   "cc": 1500,
+   "power_kw": 125,
+   "motor_kw": null,
+   "drive": "FWD",
+   "drive_native": "2WD（前置前驱）",
+   "transmission_native": "爱信第二代六速自动变速器",
+   "engine_native": "BlueCore 1.5T GDI发动机"
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "brand": "Geely",
+ "model": "Xingyue L",
+ "generation": "KX11 (first generation)",
+ "key": "Geely|Xingyue L|KX11 (first generation)",
+ "source": "https://web.archive.org/web/20250710054823/https://xingyue.geely.com/xingyuel",
+ "captured": "2025-07-10",
+ "engines": [
+  {
+   "name": "2.0TD 7DCT",
+   "fuel": "gasoline",
+   "electrification": "",
+   "cc": 2000,
+   "power_kw": 160,
+   "motor_kw": null,
+   "drive": "FWD",
+   "drive_native": "前置前驱",
+   "transmission_native": "7DCT（7速湿式双离合变速箱）",
+   "engine_native": "2.0TD缸内直喷涡轮增压发动机"
+  },
+  {
+   "name": "2.0TD 高功 8AT",
+   "fuel": "gasoline",
+   "electrification": "",
+   "cc": 2000,
+   "power_kw": 175,
+   "motor_kw": null,
+   "drive": "FWD",
+   "drive_native": "前置前驱",
+   "transmission_native": "8AT（爱信8挡手自一体变速箱）",
+   "engine_native": "2.0TD（高功）缸内直喷涡轮增压发动机"
+  },
+  {
+   "name": "2.0TD 高功 8AT 四驱",
+   "fuel": "gasoline",
+   "electrification": "",
+   "cc": 2000,
+   "power_kw": 175,
+   "motor_kw": null,
+   "drive": "AWD",
+   "drive_native": "适时四驱(博格华纳第六代四驱系统)",
+   "transmission_native": "8AT（爱信8挡手自一体变速箱）",
+   "engine_native": "2.0TD（高功）缸内直喷涡轮增压发动机"
+  }
+ ]
+}

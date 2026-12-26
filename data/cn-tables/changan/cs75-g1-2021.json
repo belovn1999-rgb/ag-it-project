@@ -1,0 +1,34 @@
+{
+ "brand": "Changan",
+ "model": "CS75 Plus",
+ "generation": "first generation (2013 debut, CS75)",
+ "key": "Changan|CS75 Plus|first generation (2013 debut, CS75)",
+ "source": "https://web.archive.org/web/20211105164556/https://www.changan.com.cn/car/cs75-2018/",
+ "captured": "2021-11-05",
+ "engines": [
+  {
+   "name": "1.5T 6MT",
+   "fuel": "gasoline",
+   "electrification": "",
+   "cc": 1500,
+   "power_kw": 132,
+   "motor_kw": null,
+   "drive": "FWD",
+   "drive_native": "前置前驱",
+   "transmission_native": "6MT",
+   "engine_native": "蓝鲸新一代NE1.5T高压直喷发动机"
+  },
+  {
+   "name": "1.5T 7DCT",
+   "fuel": "gasoline",
+   "electrification": "",
+   "cc": 1500,
+   "power_kw": 132,
+   "motor_kw": null,
+   "drive": "FWD",
+   "drive_native": "前置前驱",
+   "transmission_native": "7DCT",
+   "engine_native": "蓝鲸新一代NE1.5T高压直喷发动机"
+  }
+ ]
+}

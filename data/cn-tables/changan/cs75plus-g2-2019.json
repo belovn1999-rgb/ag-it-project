@@ -1,0 +1,46 @@
+{
+ "brand": "Changan",
+ "model": "CS75 Plus",
+ "generation": "second generation (CS75 Plus Gen.1-Gen.3, 2019)",
+ "key": "Changan|CS75 Plus|second generation (CS75 Plus Gen.1-Gen.3, 2019)",
+ "source": "https://web.archive.org/web/20191206052510/http://changan.com.cn/car/cs75plus/",
+ "captured": "2019-12-06",
+ "engines": [
+  {
+   "name": "1.5T 6MT",
+   "fuel": "gasoline",
+   "electrification": "",
+   "cc": 1500,
+   "power_kw": 131,
+   "motor_kw": null,
+   "drive": "FWD",
+   "drive_native": "前置前驱",
+   "transmission_native": "六速手动变速器",
+   "engine_native": "1.5TGDI直喷增压发动机"
+  },
+  {
+   "name": "1.5T 6AT",
+   "fuel": "gasoline",
+   "electrification": "",
+   "cc": 1500,
+   "power_kw": 131,
+   "motor_kw": null,
+   "drive": "FWD",
+   "drive_native": "前置前驱",
+   "transmission_native": "爱信六速手自一体变速器",
+   "engine_native": "1.5TGDI直喷增压发动机"
+  },
+  {
+   "name": "2.0T 8AT",
+   "fuel": "gasoline",
+   "electrification": "",
+   "cc": 2000,
+   "power_kw": 171,
+   "motor_kw": null,
+   "drive": "FWD",
+   "drive_native": "前置前驱",
+   "transmission_native": "爱信八速手自一体变速器",
+   "engine_native": "蓝鲸2.0TGDI直喷增压发动机"
+  }
+ ]
+}

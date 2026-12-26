@@ -1,0 +1,46 @@
+{
+ "brand": "Changan",
+ "model": "CS75 Plus",
+ "generation": "first generation (2013 debut, CS75)",
+ "key": "Changan|CS75 Plus|first generation (2013 debut, CS75)",
+ "source": "https://web.archive.org/web/20190118080312/http://www.changan.com.cn:80/car/cs75-2018/",
+ "captured": "2019-01-18",
+ "engines": [
+  {
+   "name": "280T 6MT",
+   "fuel": "gasoline",
+   "electrification": "",
+   "cc": null,
+   "power_kw": 131,
+   "motor_kw": null,
+   "drive": null,
+   "drive_native": null,
+   "transmission_native": "6速手动变速箱",
+   "engine_native": "新一代蓝鲸280T全铝发动机（涡轮增压/缸内直喷/双可变气门正时）"
+  },
+  {
+   "name": "280T 6AT",
+   "fuel": "gasoline",
+   "electrification": "",
+   "cc": null,
+   "power_kw": 131,
+   "motor_kw": null,
+   "drive": null,
+   "drive_native": null,
+   "transmission_native": "爱信第三代六速手自一体变速箱",
+   "engine_native": "新一代蓝鲸280T全铝发动机（涡轮增压/缸内直喷/双可变气门正时）"
+  },
+  {
+   "name": "1.8T 6AT 四驱",
+   "fuel": "gasoline",
+   "electrification": "",
+   "cc": 1800,
+   "power_kw": 130,
+   "motor_kw": null,
+   "drive": "AWD",
+   "drive_native": "四驱（车型名称）",
+   "transmission_native": "爱信第二代六速手自一体变速箱",
+   "engine_native": "BlueCore 1.8T发动机（涡轮增压）"
+  }
+ ]
+}

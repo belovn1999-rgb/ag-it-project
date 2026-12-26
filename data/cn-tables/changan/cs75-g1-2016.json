@@ -1,0 +1,46 @@
+{
+ "brand": "Changan",
+ "model": "CS75 Plus",
+ "generation": "first generation (2013 debut, CS75)",
+ "key": "Changan|CS75 Plus|first generation (2013 debut, CS75)",
+ "source": "https://web.archive.org/web/20161011103911/http://www.changan.com.cn:80/car/cs75",
+ "captured": "2016-10-11",
+ "engines": [
+  {
+   "name": "2.0L 6MT",
+   "fuel": "gasoline",
+   "electrification": "",
+   "cc": 2000,
+   "power_kw": 116,
+   "motor_kw": null,
+   "drive": null,
+   "drive_native": null,
+   "transmission_native": "高效六速手动变速器",
+   "engine_native": "BlueCore 2.0L VVT发动机"
+  },
+  {
+   "name": "1.8T 6AT",
+   "fuel": "gasoline",
+   "electrification": "",
+   "cc": 1800,
+   "power_kw": 130,
+   "motor_kw": null,
+   "drive": null,
+   "drive_native": null,
+   "transmission_native": "爱信第二代高效六速手自一体变速器",
+   "engine_native": "BlueCore 1.8T 涡轮增压发动机"
+  },
+  {
+   "name": "1.8T 6AT 4WD",
+   "fuel": "gasoline",
+   "electrification": "",
+   "cc": 1800,
+   "power_kw": 130,
+   "motor_kw": null,
+   "drive": "AWD",
+   "drive_native": "4WD（智能四驱）",
+   "transmission_native": "爱信6AT",
+   "engine_native": "BlueCore 1.8T 涡轮增压发动机"
+  }
+ ]
+}

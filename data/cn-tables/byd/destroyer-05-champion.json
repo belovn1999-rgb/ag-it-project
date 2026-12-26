@@ -1,0 +1,51 @@
+{
+ "brand": "BYD",
+ "model": "Destroyer 05",
+ "generation": "first generation (DM-i 4.0, 2022)",
+ "key": "BYD|Destroyer 05|first generation (DM-i 4.0, 2022)",
+ "title_native": "驱逐舰05冠军版 参数配置表",
+ "source": "https://web.archive.org/web/20230923134837/https://mall.bydauto.com.cn/api/Goods/getGoodsParameter",
+ "captured": "2023-09-23",
+ "engines": [
+  {
+   "name": "1.5 PHEV 81 kW + 132 kW · 8.3 kWh",
+   "fuel": "plug-in hybrid",
+   "electrification": "PHEV",
+   "cc": 1500,
+   "power_kw": 81,
+   "motor_kw": 132,
+   "battery_kwh": 8.3,
+   "drive": null,
+   "drive_native": null,
+   "transmission_native": "EHS电混系统",
+   "engine_native": "骁云-插混专用1.5L高效发动机",
+   "motor_rear_kw": null,
+   "displacement_native": "1.5",
+   "trims_native": [
+    "55KM豪华型",
+    "55KM尊贵型"
+   ]
+  },
+  {
+   "name": "1.5 PHEV 81 kW + 145 kW · 18.3 kWh",
+   "fuel": "plug-in hybrid",
+   "electrification": "PHEV",
+   "cc": 1500,
+   "power_kw": 81,
+   "motor_kw": 145,
+   "battery_kwh": 18.3,
+   "drive": null,
+   "drive_native": null,
+   "transmission_native": "EHS电混系统",
+   "engine_native": "骁云-插混专用1.5L高效发动机",
+   "motor_rear_kw": null,
+   "displacement_native": "1.5",
+   "trims_native": [
+    "120KM豪华型",
+    "120KM尊贵型",
+    "120KM尊荣型",
+    "120KM旗舰型"
+   ]
+  }
+ ]
+}

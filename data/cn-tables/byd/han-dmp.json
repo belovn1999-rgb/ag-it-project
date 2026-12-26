@@ -1,0 +1,29 @@
+{
+ "brand": "BYD",
+ "model": "Han",
+ "generation": "first generation (HC, 2020)",
+ "key": "BYD|Han|first generation (HC, 2020)",
+ "title_native": "汉DM-p 参数配置表",
+ "source": "https://web.archive.org/web/20230923124747/https://mall.bydauto.com.cn/api/Goods/getGoodsParameter",
+ "captured": "2023-09-23",
+ "engines": [
+  {
+   "name": "1.5 PHEV 102 kW + 160 kW + 200 kW · 37.5 kWh AWD",
+   "fuel": "plug-in hybrid",
+   "electrification": "PHEV",
+   "cc": 1500,
+   "power_kw": 102,
+   "motor_kw": 160,
+   "battery_kwh": 37.5,
+   "drive": "AWD",
+   "drive_native": "超级智能电四驱",
+   "transmission_native": null,
+   "engine_native": "骁云-插混专用涡轮增压1.5Ti高效发动机",
+   "motor_rear_kw": 200,
+   "displacement_native": "1.5Ti",
+   "trims_native": [
+    "202KM四驱旗舰型"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "brand": "BYD",
+ "model": "Song Plus",
+ "generation": "first generation (SA3, 2020)",
+ "key": "BYD|Song Plus|first generation (SA3, 2020)",
+ "title_native": "宋PLUS EV 冠军版 参数配置表",
+ "source": "https://web.archive.org/web/20230923133750/https://mall.bydauto.com.cn/api/Goods/getGoodsParameter",
+ "captured": "2023-09-23",
+ "engines": [
+  {
+   "name": "EV 150 kW · 71.8 kWh",
+   "fuel": "electric",
+   "electrification": "EV",
+   "cc": null,
+   "power_kw": null,
+   "motor_kw": 150,
+   "battery_kwh": 71.8,
+   "drive": null,
+   "drive_native": null,
+   "transmission_native": null,
+   "engine_native": "交流永磁同步电机",
+   "motor_rear_kw": null,
+   "displacement_native": null,
+   "trims_native": [
+    "520KM豪华型",
+    "520KM尊贵型",
+    "520KM旗舰型"
+   ]
+  },
+  {
+   "name": "EV 160 kW · 87.04 kWh",
+   "fuel": "electric",
+   "electrification": "EV",
+   "cc": null,
+   "power_kw": null,
+   "motor_kw": 160,
+   "battery_kwh": 87.04,
+   "drive": null,
+   "drive_native": null,
+   "transmission_native": null,
+   "engine_native": "交流永磁同步电机",
+   "motor_rear_kw": null,
+   "displacement_native": null,
+   "trims_native": [
+    "605KM旗舰PLUS"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "brand": "BYD",
+ "model": "Song Plus",
+ "generation": "first generation (SA3, 2020)",
+ "key": "BYD|Song Plus|first generation (SA3, 2020)",
+ "title_native": "宋PLUS DM-i 参数配置表",
+ "source": "https://web.archive.org/web/20230526142601/https://mall.bydauto.com.cn/api/Goods/getGoodsParameter",
+ "captured": "2023-05-26",
+ "engines": [
+  {
+   "name": "1.5 PHEV 81 kW + 132 kW · 8.3 kWh FWD",
+   "fuel": "plug-in hybrid",
+   "electrification": "PHEV",
+   "cc": 1500,
+   "power_kw": 81,
+   "motor_kw": 132,
+   "battery_kwh": 8.3,
+   "drive": "FWD",
+   "drive_native": "前驱",
+   "transmission_native": "EHS电混系统",
+   "engine_native": "骁云-插混专用1.5L高效发动机",
+   "motor_rear_kw": null,
+   "displacement_native": "1.5L",
+   "trims_native": [
+    "尊贵型",
+    "尊荣型"
+   ]
+  },
+  {
+   "name": "1.5 PHEV 81 kW + 145 kW · 18.3 kWh FWD",
+   "fuel": "plug-in hybrid",
+   "electrification": "PHEV",
+   "cc": 1500,
+   "power_kw": 81,
+   "motor_kw": 145,
+   "battery_kwh": 18.3,
+   "drive": "FWD",
+   "drive_native": "前驱",
+   "transmission_native": "EHS电混系统",
+   "engine_native": "骁云-插混专用1.5L高效发动机",
+   "motor_rear_kw": null,
+   "displacement_native": "1.5L",
+   "trims_native": [
+    "旗舰型",
+    "旗舰PLUS",
+    "旗舰PLUS 5G版"
+   ]
+  },
+  {
+   "name": "1.5 PHEV 102 kW + 145 kW + 120 kW · 18.3 kWh AWD",
+   "fuel": "plug-in hybrid",
+   "electrification": "PHEV",
+   "cc": 1500,
+   "power_kw": 102,
+   "motor_kw": 145,
+   "battery_kwh": 18.3,
+   "drive": "AWD",
+   "drive_native": "四驱",
+   "transmission_native": "EHS电混系统",
+   "engine_native": "骁云-插混专用涡轮增压1.5Ti高效发动机",
+   "motor_rear_kw": 120,
+   "displacement_native": "1.5Ti",
+   "trims_native": [
+    "四驱旗舰PLUS",
+    "四驱旗舰PLUS 5G版"
+   ]
+  }
+ ]
+}

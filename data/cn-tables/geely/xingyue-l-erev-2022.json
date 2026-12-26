@@ -1,0 +1,22 @@
+{
+ "brand": "Geely",
+ "model": "Xingyue L",
+ "generation": "KX11 (first generation)",
+ "key": "Geely|Xingyue L|KX11 (first generation)",
+ "source": "https://web.archive.org/web/20221109173527/https://xingyue.geely.com/xingyuelp",
+ "captured": "2022-11-09",
+ "engines": [
+  {
+   "name": "星越L 增程电动版 (DHE15 1.5TD)",
+   "fuel": "range extender",
+   "electrification": "EREV",
+   "cc": 1500,
+   "power_kw": 110,
+   "motor_kw": 107,
+   "drive": "FWD",
+   "drive_native": "前置前驱",
+   "transmission_native": "3挡变频电驱DHT Pro",
+   "engine_native": "DHE15 1.5TD"
+  }
+ ]
+}

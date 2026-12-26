@@ -1,0 +1,22 @@
+{
+ "brand": "Changan",
+ "model": "CS75 Plus",
+ "generation": "first generation (2013 debut, CS75)",
+ "key": "Changan|CS75 Plus|first generation (2013 debut, CS75)",
+ "source": "https://web.archive.org/web/20181002171743/http://www.changan.com.cn/car/cs75-phev/",
+ "captured": "2018-10-02",
+ "engines": [
+  {
+   "name": "CS75 PHEV (JL476ZQCG)",
+   "fuel": "plug-in hybrid",
+   "electrification": "PHEV",
+   "cc": null,
+   "power_kw": 115,
+   "motor_kw": null,
+   "drive": "AWD",
+   "drive_native": "智能四驱（IWD）及全时四驱（AWD）",
+   "transmission_native": "多模变速箱",
+   "engine_native": "JL476ZQCG"
+  }
+ ]
+}

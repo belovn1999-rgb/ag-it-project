@@ -1,0 +1,34 @@
+{
+ "brand": "Geely",
+ "model": "Boyue L",
+ "generation": "Fourth generation",
+ "key": "Geely|Boyue L|Fourth generation",
+ "source": "https://web.archive.org/web/20250422125924/https://boyue.geely.com/disidaiboyuel",
+ "captured": "2025-04-22",
+ "engines": [
+  {
+   "name": "1.5TD 7DCT",
+   "fuel": "gasoline",
+   "electrification": "",
+   "cc": 1499,
+   "power_kw": 133,
+   "motor_kw": null,
+   "drive": "FWD",
+   "drive_native": "前置前驱",
+   "transmission_native": "7DCT（七速湿式双离合变速箱）",
+   "engine_native": "1.5TD缸内直喷涡轮增压发动机"
+  },
+  {
+   "name": "2.0TD 7DCT",
+   "fuel": "gasoline",
+   "electrification": "",
+   "cc": 1969,
+   "power_kw": 160,
+   "motor_kw": null,
+   "drive": "FWD",
+   "drive_native": "前置前驱",
+   "transmission_native": "7DCT（七速湿式双离合变速箱）",
+   "engine_native": "2.0TD缸内直喷涡轮增压发动机"
+  }
+ ]
+}

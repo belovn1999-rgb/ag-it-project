@@ -1,0 +1,22 @@
+{
+ "brand": "Geely",
+ "model": "Xingyue L",
+ "generation": "KX11 (first generation)",
+ "key": "Geely|Xingyue L|KX11 (first generation)",
+ "source": "https://web.archive.org/web/20231114034454/https://xingyue.geely.com/xylzq",
+ "captured": "2023-11-14",
+ "engines": [
+  {
+   "name": "星越L 智擎 1.5TD+3DHT",
+   "fuel": "hybrid",
+   "electrification": "HEV",
+   "cc": 1500,
+   "power_kw": 120,
+   "motor_kw": 100,
+   "drive": "FWD",
+   "drive_native": "前置前驱",
+   "transmission_native": "3DHT混动专用变速器",
+   "engine_native": "1.5TD混动专用高效发动机"
+  }
+ ]
+}

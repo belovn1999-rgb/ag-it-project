@@ -280,15 +280,20 @@ def specs_ev(pages, brand, model, years, kw, siblings=()):
 TABLES = os.path.expanduser("~/.cache/autogood/vin-china/china-cn")
 
 
+# Makers' tables read by the «Азия: база» chat (26.12), same format as VIN Check's.
+OWN_TABLES = os.path.join(ROOT, "data", "cn-tables")
+
+
 def load_tables(path=TABLES):
     """Makers' spec tables (配置表) collected by the VIN Check chat (mantexlab-tools, branch vin-option-lists,
     platform/resources/data/vin-options/china-cn; copy in ~/.cache/autogood/vin-china): {(brand, model, generation): [table]}.
     Key «Марка|Модель|Поколение» is the same as in model-cn-wiki.json."""
     out = collections.defaultdict(list)
-    for f in sorted(glob.glob(os.path.join(path, "*", "*.json"))):
-        d = json.load(open(f, encoding="utf8"))
-        if d.get("key") and d.get("engines"):
-            out[tuple(d["key"].split("|", 2))].append({**d, "file": os.path.relpath(f, path)})
+    for folder in (path, OWN_TABLES):
+        for f in sorted(glob.glob(os.path.join(folder, "*", "*.json"))):
+            d = json.load(open(f, encoding="utf8"))
+            if d.get("key") and d.get("engines"):
+                out[tuple(d["key"].split("|", 2))].append({**d, "file": os.path.relpath(f, folder)})
     return out
 
 
@@ -341,6 +346,21 @@ def table_same(t, engine, kw):
         if motors and t.get("motor_kw") and t["motor_kw"] not in motors:
             return False
     return True
+
+
+def abroad(engine):
+    """26.12: the makers' tables are the Chinese home range, so they say nothing about an export version. Wikipedia's
+    «global» alone is not enough (it covers versions sold in China too): the name must say export."""
+    market, name = engine.get("market") or "", (engine.get("name") or "").lower()
+    if market == "CN":
+        return False
+    return market not in ("", "global") or "export" in name or "not sold in china" in name or "europe-only" in name
+
+
+def drive_fits(t, engine):
+    """26.12: a FWD table (DM-i) says nothing about the gearbox of the AWD version (DM-p) with the same engine."""
+    ours = kr.drives(engine.get("drive"))
+    return not ours or not t.get("drive") or t["drive"] in ours
 
 
 def main():
@@ -422,8 +442,9 @@ def main():
                 if ps and any(abs(v["ps"] - ps) <= 0.03 * ps for v in spec):
                     status["мощность"] = kr.add_voice(status["мощность"] or "одна база: Википедия", "ultimatespecs")
             src_t = "таблица производителя (配置表)"
-            theirs_t = [t for tab in tables.get((gen["brand"], gen["model"], gen.get("generation", "")), [])
-                        for t in tab["engines"] if table_same(t, engine, kw)]
+            theirs_t = [] if abroad(engine) else [
+                t for tab in tables.get((gen["brand"], gen["model"], gen.get("generation", "")), [])
+                for t in tab["engines"] if table_same(t, engine, kw)]
             used_t.update(id(t) for t in theirs_t)
             if theirs_t:
                 status["мотор"] = kr.add_voice(status["мотор"], src_t)
@@ -433,7 +454,7 @@ def main():
                 ours = table_box(engine.get("gearbox"))
                 if "E-CVT" in (engine.get("gearbox") or "").upper():
                     ours = "dht"
-                if ours and ours in {table_box(t.get("transmission_native")) for t in theirs_t}:
+                if ours and ours in {table_box(t.get("transmission_native")) for t in theirs_t if drive_fits(t, engine)}:
                     status["коробка"] = kr.add_voice(status["коробка"] or "одна база: Википедия", src_t)
                 if kr.drives(engine.get("drive")) & {t.get("drive") for t in theirs_t}:
                     status["привод"] = kr.add_voice(status["привод"] or "одна база: Википедия", src_t)

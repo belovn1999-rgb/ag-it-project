@@ -1,0 +1,29 @@
+{
+ "brand": "BYD",
+ "model": "Han",
+ "generation": "first generation (HC, 2020)",
+ "key": "BYD|Han|first generation (HC, 2020)",
+ "title_native": "汉EV 千山翠限量版 参数配置表",
+ "source": "https://web.archive.org/web/20230923123802/https://mall.bydauto.com.cn/api/Goods/getGoodsParameter",
+ "captured": "2023-09-23",
+ "engines": [
+  {
+   "name": "EV 180 kW + 200 kW · 85.4 kWh AWD",
+   "fuel": "electric",
+   "electrification": "EV",
+   "cc": null,
+   "power_kw": null,
+   "motor_kw": 180,
+   "battery_kwh": 85.4,
+   "drive": "AWD",
+   "drive_native": "超级智能电四驱",
+   "transmission_native": null,
+   "engine_native": null,
+   "motor_rear_kw": 200,
+   "displacement_native": null,
+   "trims_native": [
+    "千山翠限量版"
+   ]
+  }
+ ]
+}
