@@ -1,0 +1,19 @@
+[
+ {"market": "korea", "brand": "Hyundai", "model": "Tucson", "generation": "NX4", "engine": "Smartstream G1.6 T-GDi Hybrid",
+  "replace": [
+   {"to": "2023-12", "phases": ["до рестайлинга"], "ps": 230, "drive": "FWD/AWD"},
+   {"from": "2023-12", "phases": ["рестайлинг"], "ps": 235, "drive": "FWD/AWD"}],
+  "why": "один гибрид на обе фазы: после рестайлинга 235 л.с., до него 230; оба прайс-листа дают 2WD и AWD",
+  "sources": ["https://www.hyundai.com/contents/repn-car/catalog/tucson-hybrid-price.pdf",
+              "https://www.hyundai.com/contents/repn-car/catalog/tucson-hybrid-2026-price.pdf"]},
+ {"market": "china", "brand": "Changan", "model": "CS75 Plus", "generation": "first generation (2013 debut, CS75)", "engine": "1.8T JL486ZQ2",
+  "replace": [{"ps": 177, "kw": 130, "gearbox": "6AT", "drive": "FWD/AWD"}],
+  "why": "таблицы завода 2015, 2016 и 2019 годов дают 1.8T только с 6AT и 130 кВт; механика в статье относится к 2.0 и 1.5T",
+  "sources": ["data/cn-tables/changan/cs75-g1-2015.json", "data/cn-tables/changan/cs75-g1-2016.json",
+              "data/cn-tables/changan/cs75-g1-2019-01.json"]},
+ {"market": "china", "brand": "Geely", "model": "Preface", "generation": "FS11 (first generation)",
+  "engine": "2.0T JLH-4G20TD, 187 hp, 300 Nm (2020 launch engine, shared with Lynk & Co 02)",
+  "replace": [{"ps": 190, "kw": 140, "cc": 1969}],
+  "why": "187 это английские hp; статьи пишут 190 PS (140 кВт), объём семейства 1969 см³",
+  "sources": ["https://en.wikipedia.org/wiki/Volvo_Engine_Architecture", "https://en.wikipedia.org/wiki/Geely_Xingrui"]}
+]

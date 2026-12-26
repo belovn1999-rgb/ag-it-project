@@ -23,8 +23,11 @@ import glob
 import json
 import os
 import re
+import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(ROOT, "tools"))
+import asia_fixes  # noqa: E402
 WIKI = os.path.join(ROOT, "data", "model-kr-wiki.json")
 OUT = os.path.join(ROOT, "data", "model-engines-kr.csv")
 
@@ -848,7 +851,7 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--vin", default=os.path.expanduser("~/.cache/autogood/vin-korea/korea"))
     args = parser.parse_args()
-    wiki = json.load(open(WIKI, encoding="utf8"))["rows"]
+    wiki = asia_fixes.apply(json.load(open(WIKI, encoding="utf8"))["rows"], "korea")
     lists = load_lists(args.vin)
     epa = load_epa()
     eu = load_eu()
@@ -1001,6 +1004,7 @@ def main():
                 if not ours_drive and their_drive and list_drive and their_drive & list_drive:
                     official_drive[id(engine)] = "/".join(sorted(list_drive & their_drive))
                     status["привод"] = "подтверждено: прайс-лист + реестр Кореи"
+            asia_fixes.demote(status, engine)
             for name, value in status.items():
                 if value:
                     counts[(name, value.split(":")[0])] += 1
