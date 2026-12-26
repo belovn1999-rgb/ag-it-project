@@ -1,0 +1,685 @@
+Корейский термин,Русский перевод,Поле,Источник,Статус,Примечание
+22년형,модельный год 2022,прочее,"объявления Encar (20 карточек Kia Sportage NQ5), термины передал главный чат 26.12.2026",проверено,формат NN년형
+연식,"год (год выпуска или регистрации, смотреть формат)",прочее,"объявления Encar (20 карточек Kia Sportage NQ5), термины передал главный чат 26.12.2026",проверено,"«21/11식(22년형)»: регистрация 11.2021, модельный год 2022"
+용도이력무,"не была в прокате, такси или на государственной службе",состояние,"объявления Encar (20 карточек Kia Sportage NQ5), термины передал главный чат 26.12.2026",проверено,
+1인신조,один владелец с нового,состояние,"объявления Encar (20 карточек Kia Sportage NQ5), термины передал главный чат 26.12.2026",спорно,
+제조사보증잔존,действует остаток заводской гарантии,состояние,"объявления Encar (20 карточек Kia Sportage NQ5), термины передал главный чат 26.12.2026",проверено,
+무사고진단,проверка подтвердила отсутствие серьёзных ДТП,состояние,"объявления Encar (20 карточек Kia Sportage NQ5), термины передал главный чат 26.12.2026",спорно,
+엔카진단,проверка портала Encar,состояние,"объявления Encar (20 карточек Kia Sportage NQ5), термины передал главный чат 26.12.2026",спорно,
+성능기록,протокол технического состояния (обязательный при продаже через дилера),состояние,"объявления Encar (20 карточек Kia Sportage NQ5), термины передал главный чат 26.12.2026",проверено,
+보험이력,история страховых случаев,ДТП и страховые случаи,"объявления Encar (20 карточек Kia Sportage NQ5), термины передал главный чат 26.12.2026",проверено,
+보험0원,страховых выплат 0 вон,ДТП и страховые случаи,"объявления Encar (20 карточек Kia Sportage NQ5), термины передал главный чат 26.12.2026",проверено,
+보험이력없음,нет страховых случаев,ДТП и страховые случаи,"объявления Encar (20 карточек Kia Sportage NQ5), термины передал главный чат 26.12.2026",проверено,
+완전무사고,совсем без ДТП (по словам продавца),ДТП и страховые случаи,"объявления Encar (20 карточек Kia Sportage NQ5), термины передал главный чат 26.12.2026",спорно,"заявление продавца, не проверка"
+무사고,"без серьёзных ДТП: силовой каркас не рихтовали, не варили и не меняли; заднее крыло, крышу и порог не резали и не варили",ДТП и страховые случаи,"объявления Encar (20 карточек Kia Sportage NQ5), термины передал главный чат 26.12.2026; определение: форма 성능·상태점검기록부, https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,"замена передних крыльев, дверей и капота ДТП не считается; это не «совсем без повреждений»"
+렌트,долгосрочная аренда (перевод договора),аренда и лизинг,"объявления Encar (20 карточек Kia Sportage NQ5), термины передал главный чат 26.12.2026",проверено,тип продажи
+운용리스,операционный лизинг,аренда и лизинг,"объявления Encar (20 карточек Kia Sportage NQ5), термины передал главный чат 26.12.2026",проверено,тип продажи
+리스,лизинг (перевод договора),аренда и лизинг,"объявления Encar (20 карточек Kia Sportage NQ5), термины передал главный чат 26.12.2026",проверено,тип продажи
+일반,обычная продажа (не лизинг и не аренда),аренда и лизинг,"объявления Encar (20 карточек Kia Sportage NQ5), термины передал главный чат 26.12.2026",проверено,тип продажи
+오토,автоматическая коробка,коробка,"объявления Encar (20 карточек Kia Sportage NQ5), термины передал главный чат 26.12.2026",проверено,"портал не различает автомат, робот и вариатор"
+LPG(일반인 구입),"газ LPG, такую машину может купить частное лицо",топливо,"объявления Encar (20 карточек Kia Sportage NQ5), термины передал главный чат 26.12.2026",проверено,
+가솔린+전기,гибрид (бензин и электро),топливо,"объявления Encar (20 карточек Kia Sportage NQ5), термины передал главный чат 26.12.2026",проверено,так портал пишет гибрид; отличить подключаемый по этому полю нельзя
+디젤,дизель,топливо,"объявления Encar (20 карточек Kia Sportage NQ5), термины передал главный чат 26.12.2026",проверено,
+가솔린,бензин,топливо,"объявления Encar (20 карточек Kia Sportage NQ5), термины передал главный чат 26.12.2026",проверено,
+충북,провинция Северный Чхунчхон,регион,"объявления Encar (20 карточек Kia Sportage NQ5), термины передал главный чат 26.12.2026",проверено,
+충남,провинция Южный Чхунчхон,регион,"объявления Encar (20 карточек Kia Sportage NQ5), термины передал главный чат 26.12.2026",проверено,
+전북,провинция Северная Чолла,регион,"объявления Encar (20 карточек Kia Sportage NQ5), термины передал главный чат 26.12.2026",проверено,
+전남광주,Южная Чолла и Кванджу,регион,"объявления Encar (20 карточек Kia Sportage NQ5), термины передал главный чат 26.12.2026",проверено,
+인천,город Инчхон,регион,"объявления Encar (20 карточек Kia Sportage NQ5), термины передал главный чат 26.12.2026",проверено,
+서울,город Сеул,регион,"объявления Encar (20 карточек Kia Sportage NQ5), термины передал главный чат 26.12.2026",проверено,
+부산,город Пусан,регион,"объявления Encar (20 карточек Kia Sportage NQ5), термины передал главный чат 26.12.2026",проверено,
+대전,город Тэджон,регион,"объявления Encar (20 карточек Kia Sportage NQ5), термины передал главный чат 26.12.2026",проверено,
+대구,город Тэгу,регион,"объявления Encar (20 карточек Kia Sportage NQ5), термины передал главный чат 26.12.2026",проверено,
+경북,провинция Северный Кёнсан,регион,"объявления Encar (20 карточек Kia Sportage NQ5), термины передал главный чат 26.12.2026",проверено,
+경남,провинция Южный Кёнсан,регион,"объявления Encar (20 карточек Kia Sportage NQ5), термины передал главный чат 26.12.2026",проверено,
+경기,провинция Кёнгидо (вокруг Сеула),регион,"объявления Encar (20 карточек Kia Sportage NQ5), термины передал главный чат 26.12.2026",проверено,
+흰색 계열,белые тона (салон),цвета,"объявления Encar (20 карточек Kia Sportage NQ5), термины передал главный чат 26.12.2026",проверено,салон
+회색 계열,серые тона (салон),цвета,"объявления Encar (20 карточек Kia Sportage NQ5), термины передал главный чат 26.12.2026",проверено,салон
+베이지색 계열,бежевые тона (салон),цвета,"объявления Encar (20 карточек Kia Sportage NQ5), термины передал главный чат 26.12.2026",проверено,салон
+녹색 계열,зелёные тона (салон),цвета,"объявления Encar (20 карточек Kia Sportage NQ5), термины передал главный чат 26.12.2026",проверено,салон
+검정색 계열,чёрные тона (салон),цвета,"объявления Encar (20 карточек Kia Sportage NQ5), термины передал главный чат 26.12.2026",проверено,салон
+갈색 계열,коричневые тона (салон),цвета,"объявления Encar (20 карточек Kia Sportage NQ5), термины передал главный чат 26.12.2026",проверено,салон
+흰색,белый,цвета,"объявления Encar (20 карточек Kia Sportage NQ5), термины передал главный чат 26.12.2026",проверено,цвет кузова
+청색,синий,цвета,"объявления Encar (20 карточек Kia Sportage NQ5), термины передал главный чат 26.12.2026",проверено,цвет кузова
+쥐색,тёмно-серый («мышиный»),цвета,"объявления Encar (20 карточек Kia Sportage NQ5), термины передал главный чат 26.12.2026",проверено,цвет кузова
+은회색,серебристо-серый,цвета,"объявления Encar (20 карточек Kia Sportage NQ5), термины передал главный чат 26.12.2026",проверено,цвет кузова
+은색,серебристый,цвета,"объявления Encar (20 карточек Kia Sportage NQ5), термины передал главный чат 26.12.2026",проверено,цвет кузова
+연두색,салатовый,цвета,"объявления Encar (20 карточек Kia Sportage NQ5), термины передал главный чат 26.12.2026",проверено,цвет кузова
+녹색,зелёный,цвета,"объявления Encar (20 карточек Kia Sportage NQ5), термины передал главный чат 26.12.2026",проверено,цвет кузова
+검정색,чёрный,цвета,"объявления Encar (20 карточек Kia Sportage NQ5), термины передал главный чат 26.12.2026",проверено,цвет кузова
+30주년 에디션,комплектация «30th Anniversary Edition» (к 30-летию модели),комплектация,"объявления Encar (20 карточек Kia Sportage NQ5), термины передал главный чат 26.12.2026",проверено,нет в собранных прайс-листах Sportage NQ5
+시그니처 그래비티,комплектация Signature Gravity (Kia),комплектация,"объявления Encar (20 карточек Kia Sportage NQ5), термины передал главный чат 26.12.2026",проверено,нет в собранных прайс-листах Sportage NQ5
+노블레스 그래비티,комплектация Noblesse Gravity (Kia),комплектация,"объявления Encar (20 карточек Kia Sportage NQ5), термины передал главный чат 26.12.2026",проверено,нет в собранных прайс-листах Sportage NQ5
+시그니처,комплектация Signature (Kia),комплектация,"объявления Encar (20 карточек Kia Sportage NQ5), термины передал главный чат 26.12.2026",проверено,
+노블레스,комплектация Noblesse (Kia),комплектация,"объявления Encar (20 карточек Kia Sportage NQ5), термины передал главный чат 26.12.2026",проверено,
+프레스티지,комплектация Prestige (Kia),комплектация,"объявления Encar (20 карточек Kia Sportage NQ5), термины передал главный чат 26.12.2026",проверено,
+트렌디,комплектация Trendy (Kia),комплектация,"объявления Encar (20 карточек Kia Sportage NQ5), термины передал главный чат 26.12.2026",проверено,
+하이브리드,гибрид,топливо,"прайс-лист Chevrolet Korea Malibu (chevrolet/malibu-v400-2017-07.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/malibu.pdf",проверено,
+LPG,"газ (сжиженный нефтяной, пропан-бутан)",топливо,"прайс-лист Hyundai Grandeur (hyundai/grandeur-gn7.json), https://www.hyundai.com/contents/repn-car/catalog/the-new-grandeur-price.pdf",проверено,
+LPi,газ с жидким впрыском (LPi),топливо,"прайс-лист Hyundai Grandeur (hyundai/grandeur-ig.json), https://www.hyundai.com/contents/repn-car/catalog/grandeur-price.pdf",проверено,
+전기,электро,топливо,"прайс-лист Chevrolet Korea Malibu (chevrolet/malibu-v400-2017-07.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/malibu.pdf",проверено,
+터보,турбонаддув,топливо,"прайс-лист Chevrolet Korea Equinox (chevrolet/equinox-d2xx-2022-09.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/equinox.pdf",проверено,
+터보 하이브리드,турбогибрид,топливо,"прайс-лист Genesis GV80 (genesis/gv80.json), https://www.genesis.com/kr/ko/support/download-center/genesis-models.html#genesis-gv80-pricelist-kor-261207.pdf",проверено,
+친환경,"экологичный (гибрид, электро; в салоне: эко-материалы)",топливо,"прайс-лист Renault Korea SM6 (renault/sm6-lfd-2023-08.json), https://www.renaultkoream.com/upload/asset/price/price_sm6_202308.pdf",проверено,
+T-GDI,турбо с прямым впрыском (T-GDI),топливо,"прайс-лист KG Mobility Actyon (kgm/actyon-hybrid.json), https://www.kg-mobility.com/attached/contents/display/file/200000200010014/20261130235337302_fPl5sA.pdf",проверено,
+자동변속기,автоматическая коробка,коробка,"прайс-лист Chevrolet Korea Equinox (chevrolet/equinox-d2xx-2018-06.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/equinox.pdf",проверено,
+8단 자동변속기,8-ступенчатый автомат,коробка,"прайс-лист Genesis G70 (genesis/g70-shooting-brake.json), https://www.genesis.com/kr/ko/support/download-center/genesis-models.html#genesis-g70-sb-pricelist-kor-202612.pdf",проверено,
+6단 자동변속기,6-ступенчатый автомат,коробка,"прайс-лист Chevrolet Korea Equinox (chevrolet/equinox-d2xx-2018-06.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/equinox.pdf",проверено,
+수동변속기,механическая коробка,коробка,"прайс-лист Hyundai Avante (hyundai/avante-n-cn7.json), https://www.hyundai.com/contents/repn-car/catalog/avante-n-2027-price.pdf",проверено,
+무단변속기,вариатор (бесступенчатая),коробка,"прайс-лист Chevrolet Korea Malibu (chevrolet/malibu-v400-2019-07.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/malibu.pdf",проверено,
+IVT,вариатор Hyundai/Kia (IVT),коробка,"прайс-лист Hyundai Avante (hyundai/avante-cn8.json), https://www.hyundai.com/contents/repn-car/catalog/the-all-new-avante_price.pdf",проверено,
+DCT,робот с двумя сцеплениями (DCT),коробка,"прайс-лист Hyundai Avante (hyundai/avante-hybrid-cn8.json), https://www.hyundai.com/contents/repn-car/catalog/the-all-new-avante-hybrid_price.pdf",проверено,
+패들 쉬프트,подрулевые переключатели передач,коробка,"прайс-лист Genesis G70 (genesis/g70-shooting-brake.json), https://www.genesis.com/kr/ko/support/download-center/genesis-models.html#genesis-g70-sb-pricelist-kor-202612.pdf",проверено,
+전륜,"передние колёса, передняя ось (передний привод пишут 전륜구동 или FWD)",прочее,"прайс-лист Chevrolet Korea Equinox (chevrolet/equinox-d2xx-2018-06.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/equinox.pdf",проверено,
+후륜,"задние колёса, задняя ось (задний привод пишут 후륜구동)",прочее,"прайс-лист Chevrolet Korea Equinox (chevrolet/equinox-d2xx-2018-06.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/equinox.pdf",проверено,
+2WD,привод на одну ось (2WD),привод,"прайс-лист Genesis G70 (genesis/g70-shooting-brake.json), https://www.genesis.com/kr/ko/support/download-center/genesis-models.html#genesis-g70-sb-pricelist-kor-202612.pdf",проверено,
+4WD,полный привод (4WD),привод,"прайс-лист KG Mobility Actyon (kgm/actyon.json), https://www.kg-mobility.com/attached/contents/display/file/200000200010003/20261130235555579_RKtts5.pdf",проверено,
+AWD,постоянный полный привод (AWD),привод,"прайс-лист Chevrolet Korea Equinox (chevrolet/equinox-d2xx-2018-06.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/equinox.pdf",проверено,
+FWD,передний привод (FWD),привод,"прайс-лист Chevrolet Korea Trailblazer (chevrolet/trailblazer.json), https://www.chevrolet.co.kr/content/dam/chevrolet/as/kr/ko/index/e-catalogue-price-list/2026/jul/all-line-up-pricelist-202607-the-new-trailblazer-e-catalog.pdf",проверено,
+HTRAC,полный привод Hyundai (HTRAC),привод,"прайс-лист Hyundai Grandeur (hyundai/grandeur-gn7.json), https://www.hyundai.com/contents/repn-car/catalog/the-new-grandeur-price.pdf",проверено,
+밴,фургон (грузовая версия),кузов,"прайс-лист Kia Morning (kia/morning-ja.json), https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_morning.pdf",проверено,
+인승,количество мест (7인승 = семиместный),кузов,"прайс-лист Genesis G90 (genesis/g90.json), https://www.genesis.com/kr/ko/support/download-center/genesis-models.html#genesis-g90-pricelist-kor-202612.pdf",проверено,
+9인승,девятиместный,кузов,"прайс-лист Hyundai Palisade (hyundai/palisade-hybrid-lx3.json), https://www.hyundai.com/contents/repn-car/catalog/palisade-hev-2027-price.pdf",проверено,
+7인승,семиместный,кузов,"прайс-лист Hyundai Palisade (hyundai/palisade-hybrid-lx3.json), https://www.hyundai.com/contents/repn-car/catalog/palisade-hev-2027-price.pdf",проверено,
+하이루프,высокая крыша,кузов,"прайс-лист Hyundai Palisade (hyundai/palisade-hybrid-lx3.json), https://www.hyundai.com/contents/repn-car/catalog/palisade-hev-2027-price.pdf",проверено,
+쿠페,купе,кузов,"прайс-лист Genesis GV80 (genesis/gv80-coupe.json), https://www.genesis.com/kr/ko/support/download-center/genesis-models.html#genesis-gv80-coupe-pricelist-kor-202612.pdf",проверено,
+파노라마 선루프,панорамная крыша с люком,опции,"прайс-лист Chevrolet Korea Equinox (chevrolet/equinox-d2xx-2018-06.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/equinox.pdf",проверено,
+선루프,люк в крыше,опции,"прайс-лист Chevrolet Korea Equinox (chevrolet/equinox-d2xx-2018-06.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/equinox.pdf",проверено,
+와이드 선루프,большой люк в крыше,опции,"прайс-лист Genesis G70 (genesis/g70-shooting-brake.json), https://www.genesis.com/kr/ko/support/download-center/genesis-models.html#genesis-g70-sb-pricelist-kor-202612.pdf",проверено,
+헤드업 디스플레이,проекция на лобовое стекло (HUD),опции,"прайс-лист Genesis G70 (genesis/g70-shooting-brake.json), https://www.genesis.com/kr/ko/support/download-center/genesis-models.html#genesis-g70-sb-pricelist-kor-202612.pdf",проверено,
+내비게이션,навигация,опции,"прайс-лист Chevrolet Korea Equinox (chevrolet/equinox-d2xx-2018-06.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/equinox.pdf",проверено,
+후방 모니터,камера заднего вида,опции,"прайс-лист Genesis G70 (genesis/g70-shooting-brake.json), https://www.genesis.com/kr/ko/support/download-center/genesis-models.html#genesis-g70-sb-pricelist-kor-202612.pdf",проверено,
+후방 카메라,камера заднего вида,опции,"прайс-лист Chevrolet Korea Equinox (chevrolet/equinox-d2xx-2018-06.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/equinox.pdf",проверено,
+서라운드 뷰 모니터,камеры кругового обзора,опции,"прайс-лист Genesis G70 (genesis/g70.json), https://www.genesis.com/kr/ko/support/download-center/genesis-models.html#genesis-g70-pricelist-kor-202612.pdf",проверено,
+후측방 모니터,камера бокового обзора в приборной панели,опции,"прайс-лист Genesis G70 (genesis/g70.json), https://www.genesis.com/kr/ko/support/download-center/genesis-models.html#genesis-g70-pricelist-kor-202612.pdf",проверено,
+크루즈 컨트롤,круиз-контроль,опции,"прайс-лист Chevrolet Korea Equinox (chevrolet/equinox-d2xx-2018-06.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/equinox.pdf",проверено,
+스마트 크루즈 컨트롤,адаптивный круиз-контроль,опции,"прайс-лист Genesis G70 (genesis/g70-shooting-brake.json), https://www.genesis.com/kr/ko/support/download-center/genesis-models.html#genesis-g70-sb-pricelist-kor-202612.pdf",проверено,
+고속도로 주행 보조,помощник движения по шоссе,опции,"прайс-лист Genesis G70 (genesis/g70-shooting-brake.json), https://www.genesis.com/kr/ko/support/download-center/genesis-models.html#genesis-g70-sb-pricelist-kor-202612.pdf",проверено,
+하이빔 보조,автоматический дальний свет,опции,"прайс-лист Genesis G70 (genesis/g70-shooting-brake.json), https://www.genesis.com/kr/ko/support/download-center/genesis-models.html#genesis-g70-sb-pricelist-kor-202612.pdf",проверено,
+차로 이탈방지 보조,система удержания в полосе (не даёт выехать),опции,"прайс-лист Genesis G70 (genesis/g70-shooting-brake.json), https://www.genesis.com/kr/ko/support/download-center/genesis-models.html#genesis-g70-sb-pricelist-kor-202612.pdf",проверено,
+차로 유지 보조,удержание по центру полосы,опции,"прайс-лист Genesis G70 (genesis/g70-shooting-brake.json), https://www.genesis.com/kr/ko/support/download-center/genesis-models.html#genesis-g70-sb-pricelist-kor-202612.pdf",проверено,
+후방 교차 충돌방지 보조,контроль поперечного движения сзади с торможением,опции,"прайс-лист Genesis G70 (genesis/g70-shooting-brake.json), https://www.genesis.com/kr/ko/support/download-center/genesis-models.html#genesis-g70-sb-pricelist-kor-202612.pdf",проверено,
+후측방 충돌방지 보조,контроль слепых зон с вмешательством,опции,"прайс-лист Genesis G70 (genesis/g70-shooting-brake.json), https://www.genesis.com/kr/ko/support/download-center/genesis-models.html#genesis-g70-sb-pricelist-kor-202612.pdf",проверено,
+후측방 충돌 경고,предупреждение о машине в слепой зоне,опции,"прайс-лист Hyundai Avante (hyundai/avante-cn8.json), https://www.hyundai.com/contents/repn-car/catalog/the-all-new-avante_price.pdf",проверено,
+전방 충돌방지 보조,автоторможение перед препятствием,опции,"прайс-лист Genesis G70 (genesis/g70-shooting-brake.json), https://www.genesis.com/kr/ko/support/download-center/genesis-models.html#genesis-g70-sb-pricelist-kor-202612.pdf",проверено,
+안전 하차 보조,предупреждение при выходе из машины,опции,"прайс-лист Genesis G80 (genesis/g80.json), https://www.genesis.com/kr/ko/support/download-center/genesis-models.html#genesis-g80-pricelist-kor-202612.pdf",проверено,
+운전자 주의 경고,контроль усталости водителя,опции,"прайс-лист Genesis G70 (genesis/g70-shooting-brake.json), https://www.genesis.com/kr/ko/support/download-center/genesis-models.html#genesis-g70-sb-pricelist-kor-202612.pdf",проверено,
+레인센서,датчик дождя,опции,"прайс-лист Genesis G70 (genesis/g70-shooting-brake.json), https://www.genesis.com/kr/ko/support/download-center/genesis-models.html#genesis-g70-sb-pricelist-kor-202612.pdf",проверено,
+오토라이트 컨트롤,автовключение фар,опции,"прайс-лист Chevrolet Korea Equinox (chevrolet/equinox-d2xx-2018-06.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/equinox.pdf",проверено,
+스티어링 휠,руль,опции,"прайс-лист Chevrolet Korea Equinox (chevrolet/equinox-d2xx-2018-06.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/equinox.pdf",проверено,
+열선 스티어링 휠,руль с подогревом,опции,"прайс-лист Chevrolet Korea Equinox (chevrolet/equinox-d2xx-2022-09.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/equinox.pdf",проверено,
+가죽 스티어링 휠,кожаный руль,опции,"прайс-лист Chevrolet Korea Equinox (chevrolet/equinox-d2xx-2018-06.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/equinox.pdf",проверено,
+열선시트,сиденья с подогревом,опции,"прайс-лист Chevrolet Korea Equinox (chevrolet/equinox-d2xx-2018-06.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/equinox.pdf",проверено,
+1열 열선시트,подогрев передних сидений,опции,"прайс-лист Chevrolet Korea Equinox (chevrolet/equinox-d2xx-2022-09.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/equinox.pdf",проверено,
+2열 열선시트,подогрев задних сидений,опции,"прайс-лист Chevrolet Korea Equinox (chevrolet/equinox-d2xx-2022-09.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/equinox.pdf",проверено,
+통풍시트,вентиляция сидений,опции,"прайс-лист Chevrolet Korea Equinox (chevrolet/equinox-d2xx-2018-06.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/equinox.pdf",проверено,
+1열 통풍시트,вентиляция передних сидений,опции,"прайс-лист Chevrolet Korea Equinox (chevrolet/equinox-d2xx-2022-09.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/equinox.pdf",проверено,
+메모리 시스템,память положения сиденья,опции,"прайс-лист Genesis G70 (genesis/g70-shooting-brake.json), https://www.genesis.com/kr/ko/support/download-center/genesis-models.html#genesis-g70-sb-pricelist-kor-202612.pdf",проверено,
+전동식 파킹 브레이크,электрический стояночный тормоз,опции,"прайс-лист Genesis G70 (genesis/g70-shooting-brake.json), https://www.genesis.com/kr/ko/support/download-center/genesis-models.html#genesis-g70-sb-pricelist-kor-202612.pdf",проверено,
+오토홀드,автоудержание на тормозе,опции,"прайс-лист Chevrolet Korea Trax Crossover (chevrolet/trax-crossover.json), https://www.chevrolet.co.kr/content/dam/chevrolet/as/kr/ko/index/e-catalogue-price-list/2026/jul/trax-crossover-v3/all-line-up-pricelist-202607-trax-crossover-e-catalog.pdf",проверено,
+하이패스,электронная оплата платных дорог (корейский транспондер),опции,"прайс-лист Genesis G70 (genesis/g70-shooting-brake.json), https://www.genesis.com/kr/ko/support/download-center/genesis-models.html#genesis-g70-sb-pricelist-kor-202612.pdf",проверено,
+블루투스,Bluetooth,опции,"прайс-лист Chevrolet Korea Equinox (chevrolet/equinox-d2xx-2018-06.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/equinox.pdf",проверено,
+핸즈프리,громкая связь,опции,"прайс-лист Chevrolet Korea Equinox (chevrolet/equinox-d2xx-2018-06.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/equinox.pdf",проверено,
+무선충전,беспроводная зарядка телефона,опции,"прайс-лист Chevrolet Korea Equinox (chevrolet/equinox-d2xx-2018-06.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/equinox.pdf",проверено,
+스마트 파워 테일게이트,электропривод багажника с бесконтактным открытием,опции,"прайс-лист Genesis G70 (genesis/g70-shooting-brake.json), https://www.genesis.com/kr/ko/support/download-center/genesis-models.html#genesis-g70-sb-pricelist-kor-202612.pdf",проверено,
+스마트 트렁크,бесконтактное открывание багажника,опции,"прайс-лист Genesis G70 (genesis/g70.json), https://www.genesis.com/kr/ko/support/download-center/genesis-models.html#genesis-g70-pricelist-kor-202612.pdf",проверено,
+스마트키,бесключевой доступ,опции,"прайс-лист Chevrolet Korea Equinox (chevrolet/equinox-d2xx-2018-06.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/equinox.pdf",проверено,
+버튼시동,запуск кнопкой,опции,"прайс-лист Chevrolet Korea Equinox (chevrolet/equinox-d2xx-2018-06.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/equinox.pdf",проверено,
+원격시동,дистанционный запуск двигателя,опции,"прайс-лист Hyundai Avante (hyundai/avante-cn8.json), https://www.hyundai.com/contents/repn-car/catalog/the-all-new-avante_price.pdf",проверено,
+원격 스마트 주차,дистанционная парковка с ключа,опции,"прайс-лист Genesis G80 (genesis/g80.json), https://www.genesis.com/kr/ko/support/download-center/genesis-models.html#genesis-g80-pricelist-kor-202612.pdf",проверено,
+루프랙,рейлинги на крыше,опции,"прайс-лист Chevrolet Korea Equinox (chevrolet/equinox-d2xx-2018-06.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/equinox.pdf",проверено,
+사이드 스텝,боковые подножки,опции,"прайс-лист Chevrolet Korea Equinox (chevrolet/equinox-d2xx-2020-01.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/equinox.pdf",проверено,
+알로이 휠,литые диски,опции,"прайс-лист Chevrolet Korea Equinox (chevrolet/equinox-d2xx-2018-06.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/equinox.pdf",проверено,
+타이어,шины,опции,"прайс-лист Chevrolet Korea Equinox (chevrolet/equinox-d2xx-2018-06.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/equinox.pdf",проверено,
+LED 헤드램프,светодиодные фары,опции,"прайс-лист Chevrolet Korea Equinox (chevrolet/equinox-d2xx-2018-06.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/equinox.pdf",проверено,
+프로젝션 헤드램프,линзованные фары,опции,"прайс-лист Chevrolet Korea Equinox (chevrolet/equinox-d2xx-2018-06.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/equinox.pdf",проверено,
+LED 주간 주행등,светодиодные дневные ходовые огни,опции,"прайс-лист Chevrolet Korea Equinox (chevrolet/equinox-d2xx-2018-06.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/equinox.pdf",проверено,
+디지털 키,цифровой ключ (телефон вместо ключа),опции,"прайс-лист Genesis G70 (genesis/g70.json), https://www.genesis.com/kr/ko/support/download-center/genesis-models.html#genesis-g70-pricelist-kor-202612.pdf",проверено,
+앰비언트 라이트,атмосферная подсветка салона,опции,"прайс-лист KG Mobility Actyon (kgm/actyon-hybrid.json), https://www.kg-mobility.com/attached/contents/display/file/200000200010014/20261130235337302_fPl5sA.pdf",проверено,
+액티브 노이즈 캔슬레이션,активное шумоподавление,опции,"прайс-лист Chevrolet Korea Equinox (chevrolet/equinox-d2xx-2018-06.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/equinox.pdf",проверено,
+매뉴얼 에어컨,ручной кондиционер,опции,"прайс-лист Chevrolet Korea Malibu (chevrolet/malibu-v400-2017-07.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/malibu.pdf",проверено,
+에어백,подушка безопасности,опции,"прайс-лист Chevrolet Korea Equinox (chevrolet/equinox-d2xx-2018-06.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/equinox.pdf",проверено,
+개별 타이어 공기압,датчики давления в каждой шине,опции,"прайс-лист Hyundai Avante (hyundai/avante-cn8.json), https://www.hyundai.com/contents/repn-car/catalog/the-all-new-avante_price.pdf",проверено,
+타이어 임시수리장치,ремкомплект вместо запаски,опции,"прайс-лист Kia Carnival (kia/carnival-ka4.json), https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_carnival.pdf",проверено,
+유아용 시트 고정장치,крепление детского кресла,опции,"прайс-лист Chevrolet Korea Equinox (chevrolet/equinox-d2xx-2018-06.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/equinox.pdf",проверено,
+후석 승객 알림,напоминание о пассажире сзади,опции,"прайс-лист Genesis G70 (genesis/g70-shooting-brake.json), https://www.genesis.com/kr/ko/support/download-center/genesis-models.html#genesis-g70-sb-pricelist-kor-202612.pdf",проверено,
+빌트인 캠,встроенный видеорегистратор,опции,"прайс-лист Genesis G70 (genesis/g70.json), https://www.genesis.com/kr/ko/support/download-center/genesis-models.html#genesis-g70-pricelist-kor-202612.pdf",проверено,
+프리뷰 전자제어 서스펜션,подвеска с электронным управлением по дороге,опции,"прайс-лист Genesis G80 (genesis/g80.json), https://www.genesis.com/kr/ko/support/download-center/genesis-models.html#genesis-g80-pricelist-kor-202612.pdf",проверено,
+서스펜션,подвеска,опции,"прайс-лист Chevrolet Korea Trailblazer (chevrolet/trailblazer.json), https://www.chevrolet.co.kr/content/dam/chevrolet/as/kr/ko/index/e-catalogue-price-list/2026/jul/all-line-up-pricelist-202607-the-new-trailblazer-e-catalog.pdf",проверено,
+커튼,шторка,опции,"прайс-лист Chevrolet Korea Equinox (chevrolet/equinox-d2xx-2018-06.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/equinox.pdf",проверено,
+인조가죽,искусственная кожа,опции,"прайс-лист Chevrolet Korea Equinox (chevrolet/equinox-d2xx-2018-06.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/equinox.pdf",проверено,
+천연가죽,натуральная кожа,опции,"прайс-лист Chevrolet Korea Equinox (chevrolet/equinox-d2xx-2020-01.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/equinox.pdf",проверено,
+나파 가죽,кожа Nappa,опции,"прайс-лист Genesis G70 (genesis/g70.json), https://www.genesis.com/kr/ko/support/download-center/genesis-models.html#genesis-g70-pricelist-kor-202612.pdf",проверено,
+직물,ткань,опции,"прайс-лист Chevrolet Korea Equinox (chevrolet/equinox-d2xx-2018-06.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/equinox.pdf",проверено,
+스웨이드,замша (искусственная),опции,"прайс-лист Genesis G70 (genesis/g70.json), https://www.genesis.com/kr/ko/support/download-center/genesis-models.html#genesis-g70-pricelist-kor-202612.pdf",проверено,
+선택품목,опция за доплату,опции,"прайс-лист Chevrolet Korea Trailblazer (chevrolet/trailblazer.json), https://www.chevrolet.co.kr/content/dam/chevrolet/as/kr/ko/index/e-catalogue-price-list/2026/jul/all-line-up-pricelist-202607-the-new-trailblazer-e-catalog.pdf",проверено,
+패키지,пакет опций,опции,"прайс-лист Chevrolet Korea Equinox (chevrolet/equinox-d2xx-2022-09.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/equinox.pdf",проверено,
+투톤,двухцветный (кузов или салон),цвета,"прайс-лист Chevrolet Korea Malibu (chevrolet/malibu-v400-2017-07.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/malibu.pdf",проверено,
+무광,матовый цвет,цвета,"прайс-лист Genesis G70 (genesis/g70-shooting-brake.json), https://www.genesis.com/kr/ko/support/download-center/genesis-models.html#genesis-g70-sb-pricelist-kor-202612.pdf",проверено,
+유광,глянцевый,цвета,"прайс-лист Hyundai Avante (hyundai/avante-cn8.json), https://www.hyundai.com/contents/repn-car/catalog/the-all-new-avante_price.pdf",проверено,
+메탈릭,металлик,цвета,"прайс-лист Chevrolet Korea Malibu (chevrolet/malibu-v400-2017-07.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/malibu.pdf",проверено,
+펄,перламутр,цвета,"прайс-лист Kia K5 (kia/k5-dl3.json), https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_k5.pdf",проверено,
+화이트,белый,цвета,"прайс-лист Kia K5 (kia/k5-dl3.json), https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_k5.pdf",проверено,
+블랙,чёрный,цвета,"прайс-лист Chevrolet Korea Equinox (chevrolet/equinox-d2xx-2018-06.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/equinox.pdf",проверено,
+실버,серебристый,цвета,"прайс-лист Chevrolet Korea Trailblazer (chevrolet/trailblazer.json), https://www.chevrolet.co.kr/content/dam/chevrolet/as/kr/ko/index/e-catalogue-price-list/2026/jul/all-line-up-pricelist-202607-the-new-trailblazer-e-catalog.pdf",проверено,
+그레이,серый,цвета,"прайс-лист Chevrolet Korea Malibu (chevrolet/malibu-v400-2017-07.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/malibu.pdf",проверено,
+블루,синий,цвета,"прайс-лист Chevrolet Korea Equinox (chevrolet/equinox-d2xx-2018-06.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/equinox.pdf",проверено,
+레드,красный,цвета,"прайс-лист Chevrolet Korea Equinox (chevrolet/equinox-d2xx-2022-09.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/equinox.pdf",проверено,
+브라운,коричневый,цвета,"прайс-лист Chevrolet Korea Malibu (chevrolet/malibu-v400-2017-07.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/malibu.pdf",проверено,
+베이지,бежевый,цвета,"прайс-лист Chevrolet Korea Malibu (chevrolet/malibu-v400-2019-07.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/malibu.pdf",проверено,
+그린,зелёный,цвета,"прайс-лист Hyundai Avante (hyundai/avante-n-cn7.json), https://www.hyundai.com/contents/repn-car/catalog/avante-n-2027-price.pdf",проверено,
+네이비,тёмно-синий,цвета,"прайс-лист Hyundai Sonata (hyundai/sonata-dn8-pre-facelift.json), https://www.hyundai.com/contents/repn-car/catalog/sonata-price.pdf",проверено,
+내장,салон (интерьер),прочее,"прайс-лист Chevrolet Korea Equinox (chevrolet/equinox-d2xx-2018-06.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/equinox.pdf",проверено,
+외장,кузов снаружи (экстерьер),прочее,"прайс-лист Chevrolet Korea Trailblazer (chevrolet/trailblazer.json), https://www.chevrolet.co.kr/content/dam/chevrolet/as/kr/ko/index/e-catalogue-price-list/2026/jul/all-line-up-pricelist-202607-the-new-trailblazer-e-catalog.pdf",проверено,
+시트,сиденье,прочее,"прайс-лист Chevrolet Korea Equinox (chevrolet/equinox-d2xx-2018-06.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/equinox.pdf",проверено,
+마력,лошадиные силы,прочее,"прайс-лист Hyundai Avante (hyundai/avante-n-cn7.json), https://www.hyundai.com/contents/repn-car/catalog/avante-n-2027-price.pdf",проверено,
+렌터카,машина прокатного парка (версия для проката),аренда и лизинг,"прайс-лист Hyundai Grandeur (hyundai/grandeur-ig.json), https://www.hyundai.com/contents/repn-car/catalog/grandeur-price.pdf",проверено,
+일반판매용,версия для обычной продажи (не для проката и такси),аренда и лизинг,"прайс-лист Hyundai Grandeur (hyundai/grandeur-ig.json), https://www.hyundai.com/contents/repn-car/catalog/grandeur-price.pdf",проверено,
+운전교습용,учебная машина автошколы,комплектация,"прайс-лист Hyundai Venue (hyundai/venue-qx1.json), https://www.hyundai.com/contents/repn-car/catalog/venue-2027-price.pdf",проверено,
+이쿼녹스,Equinox (Chevrolet Korea),модель,"прайс-лист Chevrolet Korea Equinox (chevrolet/equinox-d2xx-2018-06.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/equinox.pdf",проверено,
+말리부,Malibu (Chevrolet Korea),модель,"прайс-лист Chevrolet Korea Malibu (chevrolet/malibu-v400-2017-07.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/malibu.pdf",проверено,
+트레일블레이저,Trailblazer (Chevrolet Korea),модель,"прайс-лист Chevrolet Korea Trailblazer (chevrolet/trailblazer.json), https://www.chevrolet.co.kr/content/dam/chevrolet/as/kr/ko/index/e-catalogue-price-list/2026/jul/all-line-up-pricelist-202607-the-new-trailblazer-e-catalog.pdf",проверено,
+트랙스 크로스오버,Trax Crossover (Chevrolet Korea),модель,"прайс-лист Chevrolet Korea Trax Crossover (chevrolet/trax-crossover.json), https://www.chevrolet.co.kr/content/dam/chevrolet/as/kr/ko/index/e-catalogue-price-list/2026/jul/trax-crossover-v3/all-line-up-pricelist-202607-trax-crossover-e-catalog.pdf",проверено,
+G70 슈팅 브레이크,G70 (Genesis),модель,"прайс-лист Genesis G70 (genesis/g70-shooting-brake.json), https://www.genesis.com/kr/ko/support/download-center/genesis-models.html#genesis-g70-sb-pricelist-kor-202612.pdf",проверено,
+GV80 쿠페,GV80 (Genesis),модель,"прайс-лист Genesis GV80 (genesis/gv80-coupe.json), https://www.genesis.com/kr/ko/support/download-center/genesis-models.html#genesis-gv80-coupe-pricelist-kor-202612.pdf",проверено,
+디 올 뉴 아반떼,Avante (Hyundai),модель,"прайс-лист Hyundai Avante (hyundai/avante-cn8.json), https://www.hyundai.com/contents/repn-car/catalog/the-all-new-avante_price.pdf",проверено,
+디 올 뉴 아반떼 하이브리드,Avante (Hyundai),модель,"прайс-лист Hyundai Avante (hyundai/avante-hybrid-cn8.json), https://www.hyundai.com/contents/repn-car/catalog/the-all-new-avante-hybrid_price.pdf",проверено,
+아반떼 N,Avante (Hyundai),модель,"прайс-лист Hyundai Avante (hyundai/avante-n-cn7.json), https://www.hyundai.com/contents/repn-car/catalog/avante-n-2027-price.pdf",проверено,
+그랜저 (더 뉴 그랜저),Grandeur (Hyundai),модель,"прайс-лист Hyundai Grandeur (hyundai/grandeur-gn7.json), https://www.hyundai.com/contents/repn-car/catalog/the-new-grandeur-price.pdf",проверено,
+더 뉴 그랜저 하이브리드,Grandeur (Hyundai),модель,"прайс-лист Hyundai Grandeur (hyundai/grandeur-hybrid-gn7.json), https://www.hyundai.com/contents/repn-car/catalog/the-new-grandeur-hybrid-price.pdf",проверено,
+그랜저 하이브리드,Grandeur (Hyundai),модель,"прайс-лист Hyundai Grandeur (hyundai/grandeur-hybrid-ig.json), https://www.hyundai.com/contents/repn-car/catalog/grandeur-hybrid-price.pdf",проверено,
+그랜저,Grandeur (Hyundai),модель,"прайс-лист Hyundai Grandeur (hyundai/grandeur-ig.json), https://www.hyundai.com/contents/repn-car/catalog/grandeur-price.pdf",проверено,
+코나 하이브리드,Kona (Hyundai),модель,"прайс-лист Hyundai Kona (hyundai/kona-hybrid-sx2.json), https://www.hyundai.com/contents/repn-car/catalog/kona-hybrid-2027-price.pdf",проверено,
+코나,Kona (Hyundai),модель,"прайс-лист Hyundai Kona (hyundai/kona-sx2.json), https://www.hyundai.com/contents/repn-car/catalog/kona-2027-price.pdf",проверено,
+팰리세이드 하이브리드,Palisade (Hyundai),модель,"прайс-лист Hyundai Palisade (hyundai/palisade-hybrid-lx3.json), https://www.hyundai.com/contents/repn-car/catalog/palisade-hev-2027-price.pdf",проверено,
+팰리세이드,Palisade (Hyundai),модель,"прайс-лист Hyundai Palisade (hyundai/palisade-lx3.json), https://www.hyundai.com/contents/repn-car/catalog/palisade-2027-price.pdf",проверено,
+싼타페 하이브리드,Santa Fe (Hyundai),модель,"прайс-лист Hyundai Santa Fe (hyundai/santafe-hybrid-mx5.json), https://www.hyundai.com/contents/repn-car/catalog/santafe-hev-2026-price.pdf",проверено,
+싼타페,Santa Fe (Hyundai),модель,"прайс-лист Hyundai Santa Fe (hyundai/santafe-mx5.json), https://www.hyundai.com/contents/repn-car/catalog/santafe-2026-price.pdf",проверено,
+쏘나타 센슈어스,Sonata (Hyundai),модель,"прайс-лист Hyundai Sonata (hyundai/sonata-dn8-pre-facelift.json), https://www.hyundai.com/contents/repn-car/catalog/sonata-price.pdf",проверено,
+쏘나타 디 엣지,Sonata (Hyundai),модель,"прайс-лист Hyundai Sonata (hyundai/sonata-dn8.json), https://www.hyundai.com/contents/repn-car/catalog/sonata-2027-price.pdf",проверено,
+쏘나타 하이브리드,Sonata (Hyundai),модель,"прайс-лист Hyundai Sonata (hyundai/sonata-hybrid-dn8-pre-facelift.json), https://www.hyundai.com/contents/repn-car/catalog/sonata-hybrid-price.pdf",проверено,
+쏘나타 디 엣지 하이브리드,Sonata (Hyundai),модель,"прайс-лист Hyundai Sonata (hyundai/sonata-hybrid-dn8.json), https://www.hyundai.com/contents/repn-car/catalog/sonata-the-edge-hybrid2027-price.pdf",проверено,
+디 올 뉴 투싼 하이브리드,Tucson (Hyundai),модель,"прайс-лист Hyundai Tucson (hyundai/tucson-hybrid-nx5.json), https://www.hyundai.com/contents/repn-car/catalog/the-all-new-tucson-hybrid_price.pdf",проверено,
+디 올 뉴 투싼,Tucson (Hyundai),модель,"прайс-лист Hyundai Tucson (hyundai/tucson-nx5.json), https://www.hyundai.com/contents/repn-car/catalog/the-all-new-tucson_price.pdf",проверено,
+베뉴,Venue (Hyundai),модель,"прайс-лист Hyundai Venue (hyundai/venue-qx1.json), https://www.hyundai.com/contents/repn-car/catalog/venue-2027-price.pdf",проверено,
+액티언 하이브리드,Actyon (KG Mobility),модель,"прайс-лист KG Mobility Actyon (kgm/actyon-hybrid.json), https://www.kg-mobility.com/attached/contents/display/file/200000200010014/20261130235337302_fPl5sA.pdf",проверено,
+액티언,Actyon (KG Mobility),модель,"прайс-лист KG Mobility Actyon (kgm/actyon.json), https://www.kg-mobility.com/attached/contents/display/file/200000200010003/20261130235555579_RKtts5.pdf",проверено,
+무쏘,Musso (KG Mobility),модель,"прайс-лист KG Mobility Musso (kgm/musso.json), https://www.kg-mobility.com/attached/contents/display/file/200000200010009/20261130235313775_FvCIqd.pdf",проверено,
+티볼리,Tivoli (KG Mobility),модель,"прайс-лист KG Mobility Tivoli (kgm/tivoli.json), https://www.kg-mobility.com/attached/contents/display/file/200000200010006/20261130235630506_L30ERR.pdf",проверено,
+토레스 하이브리드,Torres (KG Mobility),модель,"прайс-лист KG Mobility Torres (kgm/torres-hybrid.json), https://www.kg-mobility.com/attached/contents/display/file/200000200010013/20261130235406489_YTFXuY.pdf",проверено,
+토레스,Torres (KG Mobility),модель,"прайс-лист KG Mobility Torres (kgm/torres.json), https://www.kg-mobility.com/attached/contents/display/file/200000200010008/20261130235449946_vLWAi6.pdf",проверено,
+카니발,Carnival (Kia),модель,"прайс-лист Kia Carnival (kia/carnival-ka4.json), https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_carnival.pdf",проверено,
+모닝,Morning (Kia),модель,"прайс-лист Kia Morning (kia/morning-ja.json), https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_morning.pdf",проверено,
+니로,Niro (Kia),модель,"прайс-лист Kia Niro (kia/niro-sg2.json), https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_niro.pdf",проверено,
+레이,Ray (Kia),модель,"прайс-лист Kia Ray (kia/ray-tam.json), https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_ray.pdf",проверено,
+셀토스,Seltos (Kia),модель,"прайс-лист Kia Seltos (kia/seltos-sp3.json), https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_seltos.pdf",проверено,
+쏘렌토,Sorento (Kia),модель,"прайс-лист Kia Sorento (kia/sorento-mq4.json), https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_sorento.pdf",проверено,
+스포티지,Sportage (Kia),модель,"прайс-лист Kia Sportage (kia/sportage-nq5.json), https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_sportage.pdf",проверено,
+타스만,Tasman (Kia),модель,"прайс-лист Kia Tasman (kia/tasman-tk1.json), https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_tasman.pdf",проверено,
+아르카나,XM3 / Arkana (Renault Korea),модель,"прайс-лист Renault Korea XM3 / Arkana (renault/arkana.json), https://kor.renault.co.kr/upload/asset/price/arkana/202612/20261128153625/2612_Arkana_pricelist.pdf",проверено,
+필랑트,Filante (Renault Korea),модель,"прайс-лист Renault Korea Filante (renault/filante.json), https://kor.renault.co.kr/upload/asset/price/filante/202612/20261128153556/2612_Filante_Pricelist.pdf",проверено,
+그랑 콜레오스,Grand Koleos (Renault Korea),модель,"прайс-лист Renault Korea Grand Koleos (renault/grand-koleos.json), https://kor.renault.co.kr/upload/asset/price/grand_koleos/202612/20261128153515/2612_Grand_Koleos_pricelist.pdf",проверено,
+현대,Hyundai,марка,"список марок прайс-листов (brands.json), https://www.hyundai.com/kr/ko/e",проверено,
+기아,Kia,марка,"список марок прайс-листов (brands.json), https://www.kia.com/kr",проверено,
+제네시스,Genesis,марка,"список марок прайс-листов (brands.json), https://www.genesis.com/kr/ko",проверено,
+KG 모빌리티,KG Mobility,марка,"список марок прайс-листов (brands.json), https://www.kg-mobility.com",проверено,
+르노코리아,Renault Korea,марка,"список марок прайс-листов (brands.json), https://www.renault.co.kr",проверено,
+쉐보레,Chevrolet,марка,"список марок прайс-листов (brands.json), https://www.chevrolet.co.kr",проверено,
+ACTIV,комплектация ACTIV (Chevrolet Korea),комплектация,"прайс-лист Chevrolet Korea Trax Crossover (chevrolet/trax-crossover.json), https://www.chevrolet.co.kr/content/dam/chevrolet/as/kr/ko/index/e-catalogue-price-list/2026/jul/trax-crossover-v3/all-line-up-pricelist-202607-trax-crossover-e-catalog.pdf",проверено,место по цене в листе (1 = самая дешёвая): Trax Crossover 3 из 4
+LS,комплектация LS (Chevrolet Korea),комплектация,"прайс-лист Chevrolet Korea Equinox (chevrolet/equinox-d2xx-2022-09.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/equinox.pdf",проверено,"место по цене в листе (1 = самая дешёвая): Equinox 1 из 4, Malibu 1 из 12"
+LS DELUXE,комплектация LS DELUXE (Chevrolet Korea),комплектация,"прайс-лист Chevrolet Korea Trax Crossover (chevrolet/trax-crossover.json), https://www.chevrolet.co.kr/content/dam/chevrolet/as/kr/ko/index/e-catalogue-price-list/2026/jul/trax-crossover-v3/all-line-up-pricelist-202607-trax-crossover-e-catalog.pdf",проверено,место по цене в листе (1 = самая дешёвая): Trax Crossover 1 из 4
+LS 디럭스,комплектация LS Deluxe (Chevrolet Korea),комплектация,"прайс-лист Chevrolet Korea Malibu (chevrolet/malibu-v400-2019-07.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/malibu.pdf",проверено,место по цене в листе (1 = самая дешёвая): Malibu 2 из 12
+LT,комплектация LT (Chevrolet Korea),комплектация,"прайс-лист Chevrolet Korea Equinox (chevrolet/equinox-d2xx-2022-09.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/equinox.pdf",проверено,"место по цене в листе (1 = самая дешёвая): Equinox 2 из 4, Malibu 3 из 12"
+LT Exclusive,комплектация LT Exclusive (Chevrolet Korea),комплектация,"прайс-лист Chevrolet Korea Equinox (chevrolet/equinox-d2xx-2020-01.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/equinox.pdf",проверено,место по цене в листе (1 = самая дешёвая): Equinox 3 из 6
+LT 디럭스,комплектация LT Deluxe (Chevrolet Korea),комплектация,"прайс-лист Chevrolet Korea Malibu (chevrolet/malibu-v400-2019-07.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/malibu.pdf",проверено,место по цене в листе (1 = самая дешёвая): Malibu 4 из 12
+LT 스페셜,комплектация LT Special (Chevrolet Korea),комплектация,"прайс-лист Chevrolet Korea Malibu (chevrolet/malibu-v400-2022-03.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/malibu.pdf",проверено,место по цене в листе (1 = самая дешёвая): Malibu 3 из 7
+LT 퍼펙트 블랙,комплектация LT Perfect Black (Chevrolet Korea),комплектация,"прайс-лист Chevrolet Korea Equinox (chevrolet/equinox-d2xx-2020-01.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/equinox.pdf",проверено,место по цене в листе (1 = самая дешёвая): Equinox 4 из 6
+LT 프리미엄,комплектация LT Premium (Chevrolet Korea),комплектация,"прайс-лист Chevrolet Korea Malibu (chevrolet/malibu-v400-2019-07.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/malibu.pdf",проверено,место по цене в листе (1 = самая дешёвая): Malibu 9 из 12
+LTZ,комплектация LTZ (Chevrolet Korea),комплектация,"прайс-лист Chevrolet Korea Malibu (chevrolet/malibu-v400-2017-07.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/malibu.pdf",проверено,место по цене в листе (1 = самая дешёвая): Malibu 5 из 11
+LTZ 퍼펙트 블랙,комплектация LTZ Perfect Black (Chevrolet Korea),комплектация,"прайс-лист Chevrolet Korea Malibu (chevrolet/malibu-v400-2017-07.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/malibu.pdf",проверено,место по цене в листе (1 = самая дешёвая): Malibu 7 из 11
+LTZ 프리미엄,комплектация LTZ Premium (Chevrolet Korea),комплектация,"прайс-лист Chevrolet Korea Malibu (chevrolet/malibu-v400-2017-07.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/malibu.pdf",проверено,место по цене в листе (1 = самая дешёвая): Malibu 9 из 11
+LTZ 프리미엄 세이프티,комплектация LTZ Premium Safety (Chevrolet Korea),комплектация,"прайс-лист Chevrolet Korea Malibu (chevrolet/malibu-v400-2017-07.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/malibu.pdf",проверено,место по цене в листе (1 = самая дешёвая): Malibu 8 из 11
+LTZ 프리미엄 세이프티 퍼펙트 블랙,комплектация LTZ Premium Safety Perfect Black (Chevrolet Korea),комплектация,"прайс-лист Chevrolet Korea Malibu (chevrolet/malibu-v400-2017-07.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/malibu.pdf",проверено,место по цене в листе (1 = самая дешёвая): Malibu 11 из 11
+LTZ 프리미엄 퍼펙트 블랙,комплектация LTZ Premium Perfect Black (Chevrolet Korea),комплектация,"прайс-лист Chevrolet Korea Malibu (chevrolet/malibu-v400-2017-07.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/malibu.pdf",проверено,место по цене в листе (1 = самая дешёвая): Malibu 10 из 11
+Premier,комплектация Premier (Chevrolet Korea),комплектация,"прайс-лист Chevrolet Korea Equinox (chevrolet/equinox-d2xx-2022-09.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/equinox.pdf",проверено,"место по цене в листе (1 = самая дешёвая): Equinox 4 из 4, Malibu 1 из 7, Trailblazer 1 из 3"
+Premier Exclusive,комплектация Premier Exclusive (Chevrolet Korea),комплектация,"прайс-лист Chevrolet Korea Equinox (chevrolet/equinox-d2xx-2020-01.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/equinox.pdf",проверено,место по цене в листе (1 = самая дешёвая): Equinox 6 из 6
+Premier 레드라인,комплектация Premier Redline (Chevrolet Korea),комплектация,"прайс-лист Chevrolet Korea Malibu (chevrolet/malibu-v400-2022-03.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/malibu.pdf",проверено,место по цене в листе (1 = самая дешёвая): Malibu 2 из 7
+Premier 스페셜,комплектация Premier Special (Chevrolet Korea),комплектация,"прайс-лист Chevrolet Korea Malibu (chevrolet/malibu-v400-2022-03.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/malibu.pdf",проверено,место по цене в листе (1 = самая дешёвая): Malibu 6 из 7
+Premier 스페셜 레드라인,комплектация Premier Special Redline (Chevrolet Korea),комплектация,"прайс-лист Chevrolet Korea Malibu (chevrolet/malibu-v400-2022-03.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/malibu.pdf",проверено,место по цене в листе (1 = самая дешёвая): Malibu 7 из 7
+Premier 스페셜 퍼펙트 블랙,комплектация Premier Special Perfect Black (Chevrolet Korea),комплектация,"прайс-лист Chevrolet Korea Malibu (chevrolet/malibu-v400-2019-07.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/malibu.pdf",проверено,место по цене в листе (1 = самая дешёвая): Malibu 12 из 12
+Premier 퍼펙트 블랙,комплектация Premier Perfect Black (Chevrolet Korea),комплектация,"прайс-лист Chevrolet Korea Malibu (chevrolet/malibu-v400-2019-07.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/malibu.pdf",проверено,место по цене в листе (1 = самая дешёвая): Malibu 6 из 12
+Premier 프라임 세이프티,комплектация Premier Prime Safety (Chevrolet Korea),комплектация,"прайс-лист Chevrolet Korea Malibu (chevrolet/malibu-v400-2022-03.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/malibu.pdf",проверено,место по цене в листе (1 = самая дешёвая): Malibu 4 из 7
+Premier 프라임 세이프티 레드라인,комплектация Premier Prime Safety Redline (Chevrolet Korea),комплектация,"прайс-лист Chevrolet Korea Malibu (chevrolet/malibu-v400-2022-03.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/malibu.pdf",проверено,место по цене в листе (1 = самая дешёвая): Malibu 5 из 7
+Premier 프라임 세이프티 퍼펙트 블랙,комплектация Premier Prime Safety Perfect Black (Chevrolet Korea),комплектация,"прайс-лист Chevrolet Korea Malibu (chevrolet/malibu-v400-2019-07.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/malibu.pdf",проверено,место по цене в листе (1 = самая дешёвая): Malibu 10 из 12
+RS,комплектация RS (Chevrolet Korea),комплектация,"прайс-лист Chevrolet Korea Equinox (chevrolet/equinox-d2xx-2022-09.json), https://www.chevrolet.co.kr/httpobject/file/pricelist/equinox.pdf",проверено,"место по цене в листе (1 = самая дешёвая): Equinox 3 из 4, Trailblazer 2 из 3, Trax Crossover 4 из 4"
+RS AWD,комплектация RS AWD (Chevrolet Korea),комплектация,"прайс-лист Chevrolet Korea Trailblazer (chevrolet/trailblazer.json), https://www.chevrolet.co.kr/content/dam/chevrolet/as/kr/ko/index/e-catalogue-price-list/2026/jul/all-line-up-pricelist-202607-the-new-trailblazer-e-catalog.pdf",проверено,место по цене в листе (1 = самая дешёвая): Trailblazer 3 из 3
+Redline,комплектация Redline (Chevrolet Korea),комплектация,"прайс-лист Chevrolet Korea Trax Crossover (chevrolet/trax-crossover.json), https://www.chevrolet.co.kr/content/dam/chevrolet/as/kr/ko/index/e-catalogue-price-list/2026/jul/trax-crossover-v3/all-line-up-pricelist-202607-trax-crossover-e-catalog.pdf",проверено,место по цене в листе (1 = самая дешёвая): Trax Crossover 2 из 4
+Black,комплектация Black (Genesis),комплектация,"прайс-лист Genesis G80 (genesis/g80.json), https://www.genesis.com/kr/ko/support/download-center/genesis-models.html#genesis-g80-pricelist-kor-202612.pdf",проверено,"место по цене в листе (1 = самая дешёвая): G80 2 из 2, G90 2 из 4, GV80 2 из 2"
+Graphite Edition,комплектация Graphite Edition (Genesis),комплектация,"прайс-лист Genesis G70 (genesis/g70.json), https://www.genesis.com/kr/ko/support/download-center/genesis-models.html#genesis-g70-pricelist-kor-202612.pdf",проверено,место по цене в листе (1 = самая дешёвая): G70 2 из 2
+Long Wheel Base,комплектация Long Wheel Base (Genesis),комплектация,"прайс-лист Genesis G90 (genesis/g90.json), https://www.genesis.com/kr/ko/support/download-center/genesis-models.html#genesis-g90-pricelist-kor-202612.pdf",проверено,место по цене в листе (1 = самая дешёвая): G90 3 из 4
+Long Wheel Base Black,комплектация Long Wheel Base Black (Genesis),комплектация,"прайс-лист Genesis G90 (genesis/g90.json), https://www.genesis.com/kr/ko/support/download-center/genesis-models.html#genesis-g90-pricelist-kor-202612.pdf",проверено,место по цене в листе (1 = самая дешёвая): G90 4 из 4
+기본 모델,комплектация Base (Genesis),комплектация,"прайс-лист Genesis G70 (genesis/g70.json), https://www.genesis.com/kr/ko/support/download-center/genesis-models.html#genesis-g70-pricelist-kor-202612.pdf",проверено,"место по цене в листе (1 = самая дешёвая): G70 1 из 2, G80 1 из 2, G90 1 из 4, GV70 1 из 1, GV80 1 из 2"
+Business 1,комплектация Business 1 (Hyundai),комплектация,"прайс-лист Hyundai Sonata (hyundai/sonata-dn8.json), https://www.hyundai.com/contents/repn-car/catalog/sonata-2027-price.pdf",проверено,место по цене в листе (1 = самая дешёвая): Sonata 1 из 8
+Business 2,комплектация Business 2 (Hyundai),комплектация,"прайс-лист Hyundai Sonata (hyundai/sonata-dn8.json), https://www.hyundai.com/contents/repn-car/catalog/sonata-2027-price.pdf",проверено,место по цене в листе (1 = самая дешёвая): Sonata 3 из 8
+H-Pick,комплектация H-Pick (Hyundai),комплектация,"прайс-лист Hyundai Kona (hyundai/kona-sx2.json), https://www.hyundai.com/contents/repn-car/catalog/kona-2027-price.pdf",проверено,"место по цене в листе (1 = самая дешёвая): Kona 2 из 6, Palisade 2 из 6, Santa Fe 3 из 6, Tucson 1 из 4"
+N Line,комплектация N Line (Hyundai),комплектация,"прайс-лист Hyundai Kona (hyundai/kona-sx2.json), https://www.hyundai.com/contents/repn-car/catalog/kona-2027-price.pdf",проверено,"место по цене в листе (1 = самая дешёвая): Kona 6 из 6, Sonata 8 из 8"
+XRT,комплектация XRT (Hyundai),комплектация,"прайс-лист Hyundai Palisade (hyundai/palisade-lx3.json), https://www.hyundai.com/contents/repn-car/catalog/palisade-2027-price.pdf",проверено,"место по цене в листе (1 = самая дешёвая): Palisade 3 из 6, Tucson 3 из 4"
+르블랑,комплектация Le Blanc (Hyundai),комплектация,"прайс-лист Hyundai Grandeur (hyundai/grandeur-ig.json), https://www.hyundai.com/contents/repn-car/catalog/grandeur-price.pdf",проверено,место по цене в листе (1 = самая дешёвая): Grandeur 4 из 5
+모노크롬 블랙,комплектация Monochrome Black (Hyundai),комплектация,"прайс-лист Hyundai Avante (hyundai/avante-n-cn7.json), https://www.hyundai.com/contents/repn-car/catalog/avante-n-2027-price.pdf",проверено,место по цене в листе (1 = самая дешёвая): Avante 2 из 3
+모노크롬 퍼포먼스 블루,комплектация Monochrome Performance Blue (Hyundai),комплектация,"прайс-лист Hyundai Avante (hyundai/avante-n-cn7.json), https://www.hyundai.com/contents/repn-car/catalog/avante-n-2027-price.pdf",проверено,место по цене в листе (1 = самая дешёвая): Avante 3 из 3
+모던,комплектация Modern (Hyundai),комплектация,"прайс-лист Hyundai Avante (hyundai/avante-hybrid-cn8.json), https://www.hyundai.com/contents/repn-car/catalog/the-all-new-avante-hybrid_price.pdf",проверено,"место по цене в листе (1 = самая дешёвая): Avante 1 из 6, Grandeur 1 из 5, Kona 1 из 6, Sonata 1 из 3"
+모던 추천 차량,комплектация Modern Recommended (Hyundai),комплектация,"прайс-лист Hyundai Avante (hyundai/avante-hybrid-cn8.json), https://www.hyundai.com/contents/repn-car/catalog/the-all-new-avante-hybrid_price.pdf",проверено,место по цене в листе (1 = самая дешёвая): Avante 2 из 6
+블랙   익스테리어,комплектация Black Exterior (Hyundai),комплектация,"прайс-лист Hyundai Kona (hyundai/kona-sx2.json), https://www.hyundai.com/contents/repn-car/catalog/kona-2027-price.pdf",проверено,"место по цене в листе (1 = самая дешёвая): Kona 5 из 6, Santa Fe 4 из 6"
+블랙 N Line,комплектация Black N Line (Hyundai),комплектация,"прайс-лист Hyundai Sonata (hyundai/sonata-hybrid-dn8.json), https://www.hyundai.com/contents/repn-car/catalog/sonata-the-edge-hybrid2027-price.pdf",проверено,место по цене в листе (1 = самая дешёвая): Sonata 5 из 5
+블랙 잉크,комплектация Black Ink (Hyundai),комплектация,"прайс-лист Hyundai Grandeur (hyundai/grandeur-hybrid-gn7.json), https://www.hyundai.com/contents/repn-car/catalog/the-new-grandeur-hybrid-price.pdf",проверено,"место по цене в листе (1 = самая дешёвая): Grandeur 4 из 4, Palisade 5 из 6, Santa Fe 6 из 6"
+스마트,комплектация Smart (Hyundai),комплектация,"прайс-лист Hyundai Sonata (hyundai/sonata-dn8-pre-facelift.json), https://www.hyundai.com/contents/repn-car/catalog/sonata-price.pdf",проверено,"место по цене в листе (1 = самая дешёвая): Sonata 2 из 5, Venue 2 из 4"
+스타일,комплектация Style (Hyundai),комплектация,"прайс-лист Hyundai Sonata (hyundai/sonata-dn8-pre-facelift.json), https://www.hyundai.com/contents/repn-car/catalog/sonata-price.pdf",проверено,место по цене в листе (1 = самая дешёвая): Sonata 1 из 5
+아반떼 N,комплектация Avante N (Hyundai),комплектация,"прайс-лист Hyundai Avante (hyundai/avante-n-cn7.json), https://www.hyundai.com/contents/repn-car/catalog/avante-n-2027-price.pdf",проверено,место по цене в листе (1 = самая дешёвая): Avante 1 из 3
+에스,комплектация S (Hyundai),комплектация,"прайс-лист Hyundai Sonata (hyundai/sonata-hybrid-dn8.json), https://www.hyundai.com/contents/repn-car/catalog/sonata-the-edge-hybrid2027-price.pdf",проверено,место по цене в листе (1 = самая дешёвая): Sonata 2 из 5
+익스클루시브,комплектация Exclusive (Hyundai),комплектация,"прайс-лист Hyundai Grandeur (hyundai/grandeur-ig.json), https://www.hyundai.com/contents/repn-car/catalog/grandeur-price.pdf",проверено,"место по цене в листе (1 = самая дешёвая): Grandeur 3 из 5, Palisade 1 из 6, Santa Fe 1 из 6, Sonata 3 из 5, Tucson 2 из 4"
+인스퍼레이션,комплектация Inspiration (Hyundai),комплектация,"прайс-лист Hyundai Avante (hyundai/avante-hybrid-cn8.json), https://www.hyundai.com/contents/repn-car/catalog/the-all-new-avante-hybrid_price.pdf",проверено,"место по цене в листе (1 = самая дешёвая): Avante 5 из 6, Kona 4 из 6, Sonata 4 из 5, Tucson 4 из 4"
+인스퍼레이션 추천 차량,комплектация Inspiration Recommended (Hyundai),комплектация,"прайс-лист Hyundai Avante (hyundai/avante-hybrid-cn8.json), https://www.hyundai.com/contents/repn-car/catalog/the-all-new-avante-hybrid_price.pdf",проверено,место по цене в листе (1 = самая дешёвая): Avante 6 из 6
+캘리그래피,комплектация Calligraphy (Hyundai),комплектация,"прайс-лист Hyundai Grandeur (hyundai/grandeur-ig.json), https://www.hyundai.com/contents/repn-car/catalog/grandeur-price.pdf",проверено,"место по цене в листе (1 = самая дешёвая): Grandeur 5 из 5, Palisade 4 из 6, Santa Fe 5 из 6"
+프리미엄,комплектация Premium (Hyundai),комплектация,"прайс-лист Hyundai Avante (hyundai/avante-hybrid-cn8.json), https://www.hyundai.com/contents/repn-car/catalog/the-all-new-avante-hybrid_price.pdf",проверено,"место по цене в листе (1 = самая дешёвая): Avante 3 из 6, Grandeur 2 из 5, Kona 3 из 6, Sonata 1 из 5, Venue 3 из 4"
+프리미엄 추천 차량,комплектация Premium Recommended (Hyundai),комплектация,"прайс-лист Hyundai Avante (hyundai/avante-hybrid-cn8.json), https://www.hyundai.com/contents/repn-car/catalog/the-all-new-avante-hybrid_price.pdf",проверено,место по цене в листе (1 = самая дешёвая): Avante 4 из 6
+프리미엄 플러스,комплектация Premium Plus (Hyundai),комплектация,"прайс-лист Hyundai Sonata (hyundai/sonata-hybrid-dn8-pre-facelift.json), https://www.hyundai.com/contents/repn-car/catalog/sonata-hybrid-price.pdf",проверено,место по цене в листе (1 = самая дешёвая): Sonata 2 из 3
+플럭스,комплектация FLUX (Hyundai),комплектация,"прайс-лист Hyundai Venue (hyundai/venue-qx1.json), https://www.hyundai.com/contents/repn-car/catalog/venue-2027-price.pdf",проверено,место по цене в листе (1 = самая дешёвая): Venue 4 из 4
+하이루프,комплектация Hi-Roof (Hyundai),комплектация,"прайс-лист Hyundai Palisade (hyundai/palisade-lx3.json), https://www.hyundai.com/contents/repn-car/catalog/palisade-2027-price.pdf",проверено,место по цене в листе (1 = самая дешёвая): Palisade 6 из 6
+M5,комплектация M5 (KG Mobility),комплектация,"прайс-лист KG Mobility Musso (kgm/musso.json), https://www.kg-mobility.com/attached/contents/display/file/200000200010009/20261130235313775_FvCIqd.pdf",проверено,место по цене в листе (1 = самая дешёвая): Musso 1 из 3
+M7,комплектация M7 (KG Mobility),комплектация,"прайс-лист KG Mobility Musso (kgm/musso.json), https://www.kg-mobility.com/attached/contents/display/file/200000200010009/20261130235313775_FvCIqd.pdf",проверено,место по цене в листе (1 = самая дешёвая): Musso 2 из 3
+M9,комплектация M9 (KG Mobility),комплектация,"прайс-лист KG Mobility Musso (kgm/musso.json), https://www.kg-mobility.com/attached/contents/display/file/200000200010009/20261130235313775_FvCIqd.pdf",проверено,место по цене в листе (1 = самая дешёвая): Musso 3 из 3
+S8,комплектация S8 (KG Mobility),комплектация,"прайс-лист KG Mobility Actyon (kgm/actyon.json), https://www.kg-mobility.com/attached/contents/display/file/200000200010003/20261130235555579_RKtts5.pdf",проверено,место по цене в листе (1 = самая дешёвая): Actyon 1 из 1
+T5,комплектация T5 (KG Mobility),комплектация,"прайс-лист KG Mobility Torres (kgm/torres.json), https://www.kg-mobility.com/attached/contents/display/file/200000200010008/20261130235449946_vLWAi6.pdf",проверено,место по цене в листе (1 = самая дешёвая): Torres 1 из 2
+T7,комплектация T7 (KG Mobility),комплектация,"прайс-лист KG Mobility Torres (kgm/torres.json), https://www.kg-mobility.com/attached/contents/display/file/200000200010008/20261130235449946_vLWAi6.pdf",проверено,место по цене в листе (1 = самая дешёвая): Torres 2 из 2
+V1,комплектация V1 (KG Mobility),комплектация,"прайс-лист KG Mobility Tivoli (kgm/tivoli.json), https://www.kg-mobility.com/attached/contents/display/file/200000200010006/20261130235630506_L30ERR.pdf",проверено,место по цене в листе (1 = самая дешёвая): Tivoli 1 из 4
+V3,комплектация V3 (KG Mobility),комплектация,"прайс-лист KG Mobility Tivoli (kgm/tivoli.json), https://www.kg-mobility.com/attached/contents/display/file/200000200010006/20261130235630506_L30ERR.pdf",проверено,место по цене в листе (1 = самая дешёвая): Tivoli 3 из 4
+V5,комплектация V5 (KG Mobility),комплектация,"прайс-лист KG Mobility Tivoli (kgm/tivoli.json), https://www.kg-mobility.com/attached/contents/display/file/200000200010006/20261130235630506_L30ERR.pdf",проверено,место по цене в листе (1 = самая дешёвая): Tivoli 2 из 4
+V7,комплектация V7 (KG Mobility),комплектация,"прайс-лист KG Mobility Tivoli (kgm/tivoli.json), https://www.kg-mobility.com/attached/contents/display/file/200000200010006/20261130235630506_L30ERR.pdf",проверено,место по цене в листе (1 = самая дешёвая): Tivoli 4 из 4
+GT-Line,комплектация GT-Line (Kia),комплектация,"прайс-лист Kia Morning (kia/morning-ja.json), https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_morning.pdf",проверено,место по цене в листе (1 = самая дешёвая): Morning 4 из 4
+X-Line,комплектация X-Line (Kia),комплектация,"прайс-лист Kia Carnival (kia/carnival-ka4.json), https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_carnival.pdf",проверено,"место по цене в листе (1 = самая дешёвая): Carnival 5 из 7, Ray 5 из 5, Seltos 4 из 4, Sorento 4 из 5, Sportage 5 из 5"
+X-Pro,комплектация X-Pro (Kia),комплектация,"прайс-лист Kia Tasman (kia/tasman-tk1.json), https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_tasman.pdf",проверено,место по цене в листе (1 = самая дешёвая): Tasman 5 из 5
+노블레스 라이트,комплектация Noblesse Light (Kia),комплектация,"прайс-лист Kia K8 (kia/k8-gl3.json), https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_k8.pdf",проверено,место по цене в листе (1 = самая дешёвая): K8 2 из 6
+다이내믹,комплектация Dynamic (Kia),комплектация,"прайс-лист Kia Tasman (kia/tasman-tk1.json), https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_tasman.pdf",проверено,место по цене в листе (1 = самая дешёвая): Tasman 1 из 5
+마스터즈,комплектация Masters (Kia),комплектация,"прайс-лист Kia K9 (kia/k9-rj.json), https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_k9.pdf",проверено,место по цене в листе (1 = самая дешёвая): K9 3 из 4
+베스트 셀렉션,комплектация Best Selection (Kia),комплектация,"прайс-лист Kia K5 (kia/k5-dl3.json), https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_k5.pdf",проверено,"место по цене в листе (1 = самая дешёвая): K5 4 из 6, K8 3 из 6, Tasman 3 из 5"
+베스트 셀렉션 Ⅰ,комплектация Best Selection I (Kia),комплектация,"прайс-лист Kia K9 (kia/k9-rj.json), https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_k9.pdf",проверено,место по цене в листе (1 = самая дешёвая): K9 2 из 4
+베스트 셀렉션 Ⅱ,комплектация Best Selection II (Kia),комплектация,"прайс-лист Kia K9 (kia/k9-rj.json), https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_k9.pdf",проверено,место по цене в листе (1 = самая дешёвая): K9 4 из 4
+블랙 에디션,комплектация Black Edition (Kia),комплектация,"прайс-лист Kia Carnival (kia/carnival-ka4.json), https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_carnival.pdf",проверено,"место по цене в листе (1 = самая дешёвая): Carnival 6 из 7, Sorento 5 из 5, Sportage 4 из 5"
+스마트 셀렉션,комплектация Smart Selection (Kia),комплектация,"прайс-лист Kia K5 (kia/k5-dl3.json), https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_k5.pdf",проверено,место по цене в листе (1 = самая дешёвая): K5 2 из 6
+스페셜,комплектация Special (Kia),комплектация,"прайс-лист Kia Ray (kia/ray-tam.json), https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_ray.pdf",проверено,место по цене в листе (1 = самая дешёвая): Ray 3 из 5
+시그니처 블랙,комплектация Signature Black (Kia),комплектация,"прайс-лист Kia K8 (kia/k8-gl3.json), https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_k8.pdf",проверено,место по цене в листе (1 = самая дешёвая): K8 6 из 6
+아웃도어,комплектация Outdoor (Kia),комплектация,"прайс-лист Kia Carnival (kia/carnival-ka4.json), https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_carnival.pdf",проверено,место по цене в листе (1 = самая дешёвая): Carnival 3 из 7
+어드벤처,комплектация Adventure (Kia),комплектация,"прайс-лист Kia Tasman (kia/tasman-tk1.json), https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_tasman.pdf",проверено,место по цене в листе (1 = самая дешёвая): Tasman 2 из 5
+익스트림,комплектация Extreme (Kia),комплектация,"прайс-лист Kia Tasman (kia/tasman-tk1.json), https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_tasman.pdf",проверено,место по цене в листе (1 = самая дешёвая): Tasman 4 из 5
+플래티넘,комплектация Platinum (Kia),комплектация,"прайс-лист Kia K9 (kia/k9-rj.json), https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_k9.pdf",проверено,место по цене в листе (1 = самая дешёвая): K9 1 из 4
+하이루프 블랙 에디션,комплектация Hi-Roof Black Edition (Kia),комплектация,"прайс-лист Kia Carnival (kia/carnival-ka4.json), https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_carnival.pdf",проверено,место по цене в листе (1 = самая дешёвая): Carnival 7 из 7
+INSPIRE,комплектация INSPIRE (Renault Korea),комплектация,"прайс-лист Renault Korea SM6 (renault/sm6-lfd-2023-08.json), https://www.renaultkoream.com/upload/asset/price/price_sm6_202308.pdf",проверено,место по цене в листе (1 = самая дешёвая): SM6 3 из 3
+LE,комплектация LE (Renault Korea),комплектация,"прайс-лист Renault Korea QM6 (renault/qm6-hzg-2025-07.json), https://www.renault.co.kr/upload/asset/price/price_qm6_202507.pdf",проверено,место по цене в листе (1 = самая дешёвая): QM6 2 из 3
+RE,комплектация RE (Renault Korea),комплектация,"прайс-лист Renault Korea QM6 (renault/qm6-hzg-2025-07.json), https://www.renault.co.kr/upload/asset/price/price_qm6_202507.pdf",проверено,"место по цене в листе (1 = самая дешёвая): QM6 3 из 3, SM6 2 из 3"
+누아르 에디션,комплектация Noir Edition (Renault Korea),комплектация,"прайс-лист Renault Korea Filante (renault/filante.json), https://kor.renault.co.kr/upload/asset/price/filante/202612/20261128153556/2612_Filante_Pricelist.pdf",проверено,место по цене в листе (1 = самая дешёвая): Filante 4 из 4
+밴,комплектация VAN (Renault Korea),комплектация,"прайс-лист Renault Korea QM6 (renault/qm6-hzg-2025-07.json), https://www.renault.co.kr/upload/asset/price/price_qm6_202507.pdf",проверено,место по цене в листе (1 = самая дешёвая): QM6 1 из 3
+아이코닉,комплектация iconic (Renault Korea),комплектация,"прайс-лист Renault Korea XM3 / Arkana (renault/arkana.json), https://kor.renault.co.kr/upload/asset/price/arkana/202612/20261128153625/2612_Arkana_pricelist.pdf",проверено,"место по цене в листе (1 = самая дешёвая): Filante 2 из 4, Grand Koleos 2 из 5, XM3 / Arkana 1 из 1"
+아이코닉 4WD,комплектация iconic 4WD (Renault Korea),комплектация,"прайс-лист Renault Korea Grand Koleos (renault/grand-koleos.json), https://kor.renault.co.kr/upload/asset/price/grand_koleos/202612/20261128153515/2612_Grand_Koleos_pricelist.pdf",проверено,место по цене в листе (1 = самая дешёвая): Grand Koleos 3 из 5
+에뚜알,комплектация étoile (Renault Korea),комплектация,"прайс-лист Renault Korea Grand Koleos (renault/grand-koleos.json), https://kor.renault.co.kr/upload/asset/price/grand_koleos/202612/20261128153515/2612_Grand_Koleos_pricelist.pdf",проверено,место по цене в листе (1 = самая дешёвая): Grand Koleos 5 из 5
+에스프리 알핀,комплектация esprit Alpine (Renault Korea),комплектация,"прайс-лист Renault Korea Filante (renault/filante.json), https://kor.renault.co.kr/upload/asset/price/filante/202612/20261128153556/2612_Filante_Pricelist.pdf",проверено,"место по цене в листе (1 = самая дешёвая): Filante 3 из 4, Grand Koleos 4 из 5"
+테크노,комплектация techno (Renault Korea),комплектация,"прайс-лист Renault Korea Filante (renault/filante.json), https://kor.renault.co.kr/upload/asset/price/filante/202612/20261128153556/2612_Filante_Pricelist.pdf",проверено,"место по цене в листе (1 = самая дешёвая): Filante 1 из 4, Grand Koleos 1 из 5"
+필 [必; Feel],комплектация Feel (Renault Korea),комплектация,"прайс-лист Renault Korea SM6 (renault/sm6-lfd-2023-08.json), https://www.renaultkoream.com/upload/asset/price/price_sm6_202308.pdf",проверено,место по цене в листе (1 = самая дешёвая): SM6 1 из 3
+자동차성능ㆍ상태점검기록부,лист проверки технического состояния подержанного авто (официальная форма),состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+자동차 종합상태,раздел формы: общее состояние авто,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+자동차 세부상태,раздел формы: детальное состояние узлов,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+자동차 기타정보,раздел формы: прочая информация (что требует ремонта),состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+주요장치,основные узлы и агрегаты,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+상태표시 부호,условные обозначения повреждений на схеме кузова,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+교환,деталь заменена,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,на схеме кузова буква X; прочитано по изображению официальной формы
+판금,рихтовка металла,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,на схеме W (вместе со сваркой); прочитано по изображению официальной формы
+용접,сварка,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,на схеме W; прочитано по изображению официальной формы
+부식,"коррозия, металл разрушается",состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,на схеме C; простой налёт ржавчины не считается; прочитано по изображению официальной формы
+흠집,царапины,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,на схеме A; прочитано по изображению официальной формы
+요철,вмятины и неровности,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,на схеме U; прочитано по изображению официальной формы
+손상,повреждение,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,на схеме T; прочитано по изображению официальной формы
+양호,"в порядке, норма",состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+불량,"неисправно, не в норме",состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+없음,нет (не обнаружено),состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+있음,есть (обнаружено),состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+적정,уровень в норме,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+부족,уровень ниже нормы,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+과다,уровень выше нормы,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+누유,течь масла,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,по форме: масло собирается каплями и капает; прочитано по изображению официальной формы
+미세누유,"запотевание, лёгкое подтекание масла",состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,по форме: следы из-за старения деталей; прочитано по изображению официальной формы
+누수,течь охлаждающей жидкости,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+미세누수,лёгкое подтекание охлаждающей жидкости,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+침수,"затопление, следы пребывания в воде",состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,"по форме: мотор, коробка и другие узлы были в воде; прочитано по изображению официальной формы"
+주행거리 및 계기상태,пробег и состояние приборной панели,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+현재 주행거리,текущий пробег по одометру,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+많음,пробег большой,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+보통,пробег обычный,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+적음,пробег малый,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+차대번호 표기,состояние маркировки VIN на кузове,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+훼손(오손),маркировка VIN повреждена или загрязнена,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+상이,VIN не совпадает с документами,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+변조(변타),"VIN перебит, подделан",состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+도말,маркировка VIN закрашена или замазана,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+배출가스,выхлопные газы (проверка состава),состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+일산화탄소,угарный газ CO,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+탄화수소,углеводороды HC,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+매연,дымность (для дизеля),состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+특별이력,"особая история (затопление, пожар)",состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+자기진단,компьютерная диагностика,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+원동기,двигатель,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+작동상태(공회전),работа на холостом ходу,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+오일누유,течь масла,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+실린더 커버(로커암 커버),клапанная крышка,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+실린더 헤드 / 개스킷,головка блока и прокладка,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+실린더 블록 / 오일팬,блок цилиндров и масляный поддон,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+오일 유량,уровень масла,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+냉각수 누수,течь антифриза,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+워터펌프,водяной насос (помпа),состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+라디에이터,радиатор охлаждения,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+냉각수 수량,уровень антифриза,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+커먼레일,топливная система Common Rail,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+변속기,коробка передач,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+기어변속장치,механизм переключения передач,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+동력전달,трансмиссия (передача мощности на колёса),состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+클러치 어셈블리,сцепление в сборе,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+등속조인트,ШРУС,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+추진축 및 베어링,карданный вал и подшипники,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+디퍼렌셜 기어,дифференциал,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+조향,рулевое управление,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+동력조향 작동 오일 누유,течь жидкости гидроусилителя,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+스티어링 펌프,насос гидроусилителя,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+스티어링 기어(MDPS포함),"рулевой механизм, включая электроусилитель",состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+스티어링조인트,шарниры рулевого вала,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+파워고압호스,шланг высокого давления гидроусилителя,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+타이로드엔드 및 볼 조인트,рулевые наконечники и шаровые опоры,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+제동,тормозная система,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+브레이크 마스터 실린더오일 누유,течь главного тормозного цилиндра,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+브레이크 오일 누유,течь тормозной жидкости,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+배력장치 상태,состояние вакуумного усилителя тормозов,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+발전기 출력,отдача генератора,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+시동 모터,стартер,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+와이퍼 모터 기능,мотор стеклоочистителей,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+실내송풍 모터,мотор вентилятора салона,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+라디에이터 팬 모터,мотор вентилятора радиатора,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+윈도우 모터,мотор стеклоподъёмников,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+고전원 전기장치,"высоковольтная часть (гибрид, электромобиль)",состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+충전구 절연 상태,изоляция зарядного порта,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+구동축전지 격리 상태,состояние защитной перегородки тяговой батареи (отделение от салона),состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+고전원전기배선 상태,состояние высоковольтной проводки,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+연료누출(LP가스포함),"утечка топлива, включая газ",состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+수리필요,требуется ремонт,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+외장,экстерьер,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+내장,салон (отделка),состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+광택,нужна полировка,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+룸 크리닝,химчистка салона,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+휠,колёсные диски,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+타이어,шины,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+유리,стёкла,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+운전석,сторона водителя,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+동반석,сторона пассажира,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+응급,аварийный комплект колеса или запаска (по контексту),состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",спорно,значение в форме не поясняется; прочитано по изображению официальной формы
+기본품목,"стандартное оснащение; в форме проверки: комплект в машине (инструкция, знак, домкрат, ключ)",состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+사용설명서,руководство по эксплуатации,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+안전삼각대,знак аварийной остановки,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+잭,домкрат,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+스패너,гаечный ключ,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+특기사항,особые отметки,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+점검자의 의견,замечания проверяющего,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+성능ㆍ상태점검일,дата проверки состояния,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+점검 장면 촬영 사진,фото процесса проверки (спереди и сзади),состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+가격조사ㆍ산정,оценка стоимости (платная услуга по желанию покупателя),прочее,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+기준가격,базовая оценочная цена,прочее,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+후드,капот,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,"внешняя панель, 1-й ранг; прочитано по изображению официальной формы"
+프론트펜더,переднее крыло,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,1-й ранг; прочитано по изображению официальной формы
+도어,дверь,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,1-й ранг; прочитано по изображению официальной формы
+트렁크 리드,крышка багажника,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,1-й ранг; прочитано по изображению официальной формы
+라디에이터서포트(볼트체결부품),рамка радиатора на болтах,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,1-й ранг; прочитано по изображению официальной формы
+쿼터패널(리어펜더),заднее крыло,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,2-й ранг; прочитано по изображению официальной формы
+루프패널,крыша,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,2-й ранг; прочитано по изображению официальной формы
+사이드실패널,порог,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,2-й ранг; прочитано по изображению официальной формы
+프론트패널,передняя панель кузова,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,ранг A; прочитано по изображению официальной формы
+크로스멤버,поперечина,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,ранг A; прочитано по изображению официальной формы
+인사이드패널,внутренняя панель крыла,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,ранг A; прочитано по изображению официальной формы
+트렁크플로어,пол багажника,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,ранг A; прочитано по изображению официальной формы
+리어패널,задняя панель,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,ранг A; прочитано по изображению официальной формы
+사이드멤버,лонжерон,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,ранг B; прочитано по изображению официальной формы
+휠하우스,колёсная арка,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,ранг B; прочитано по изображению официальной формы
+필러패널,"стойка кузова (A, B, C)",состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,ранг B; прочитано по изображению официальной формы
+패키지트레이,задняя полка салона (силовая),состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,ранг B; прочитано по изображению официальной формы
+대쉬패널,щит моторного отсека,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,ранг C; прочитано по изображению официальной формы
+플로어패널,пол кузова,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,ранг C; прочитано по изображению официальной формы
+외판부위,внешние кузовные панели,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+주요골격,силовой каркас кузова,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+1랭크,1-й ранг внешних панелей (ремонт не считается аварией),состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+2랭크,"2-й ранг внешних панелей (крыло, крыша, порог)",состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+A랭크,ранг A силового каркаса,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+B랭크,ранг B силового каркаса,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+C랭크,ранг C силового каркаса,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+사고ㆍ교환ㆍ수리 등 이력,"раздел формы: история аварий, замен и ремонтов",ДТП и страховые случаи,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+사고이력,история серьёзного ДТП (по форме проверки),ДТП и страховые случаи,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,"ремонт или замена силового каркаса, резка или сварка заднего крыла, крыши, порога; в отчётах Carhistory то же слово значит любые страховые случаи"
+단순수리,простой ремонт без ДТП: ремонт или замена навесных наружных деталей и бамперов,ДТП и страховые случаи,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,"по форме: капот, передние крылья, двери, крышка багажника, бамперы; заднее крыло, крыша и порог при резке или сварке уже считаются ДТП; прочитано по изображению официальной формы"
+화재,пожар,ДТП и страховые случаи,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+사고특수이력,"особые страховые случаи (тотал, угон, затопление)",ДТП и страховые случаи,https://www.carhistory.or.kr/guide/dictionary.page,проверено,
+전손보험사고,тотальная гибель по страховке,ДТП и страховые случаи,https://www.carhistory.or.kr/guide/dictionary.page,проверено,
+추정전손,тотал конструктивный: ремонт дороже стоимости авто,ДТП и страховые случаи,https://www.carhistory.or.kr/guide/dictionary.page,проверено,
+절대전손,тотал полный: восстановить нельзя,ДТП и страховые случаи,https://www.carhistory.or.kr/guide/dictionary.page,проверено,
+도난보험사고,угон с выплатой страховки,ДТП и страховые случаи,https://www.carhistory.or.kr/guide/dictionary.page,проверено,
+침수보험사고,затопление с выплатой страховки,ДТП и страховые случаи,https://www.carhistory.or.kr/guide/dictionary.page,проверено,
+미확정 사고,"случай ещё не закрыт, сумма выплаты не определена",ДТП и страховые случаи,https://www.carhistory.or.kr/guide/dictionary.page,проверено,
+타인재물가해,"ущерб чужому имуществу, оплаченный страховкой владельца",ДТП и страховые случаи,https://www.carhistory.or.kr/guide/dictionary.page,проверено,
+자기자동차보험 사고이력,выплаты по своей страховке (свой ущерб),ДТП и страховые случаи,https://www.carhistory.or.kr/guide/dictionary.page,проверено,
+타인자동차보험 사고이력,выплаты по страховке другой стороны,ДТП и страховые случаи,https://www.carhistory.or.kr/guide/dictionary.page,проверено,
+대물배상담보,страхование ущерба чужому имуществу,ДТП и страховые случаи,https://www.carhistory.or.kr/guide/dictionary.page,проверено,
+자기차량손해담보,"страхование своего авто (аналог AC, КАСКО)",ДТП и страховые случаи,https://www.carhistory.or.kr/guide/dictionary.page,проверено,
+보험금,страховая выплата,ДТП и страховые случаи,https://www.carhistory.or.kr/guide/dictionary.page,проверено,
+수리비,"стоимость ремонта (запчасти, работа, покраска)",ДТП и страховые случаи,https://www.carhistory.or.kr/guide/dictionary.page,проверено,
+최초 수리비,первоначальная сумма ремонта,ДТП и страховые случаи,https://www.carhistory.or.kr/guide/dictionary.page,проверено,
+미가입기간,период без страхования своего авто (ремонты за это время не видны),ДТП и страховые случаи,https://www.carhistory.or.kr/guide/dictionary.page,проверено,
+사고사진,фото повреждений,ДТП и страховые случаи,https://www.carhistory.or.kr/guide/dictionary.page,проверено,
+사고이력정보,сведения о страховых случаях (отчёт Carhistory),ДТП и страховые случаи,https://www.carhistory.or.kr/guide/sample.page,проверено,
+내 차 피해,ущерб этому авто (по страховке),ДТП и страховые случаи,https://www.carhistory.or.kr/guide/sample.page,проверено,слитное 내차피해 на официальных страницах не видел
+상대차 피해,"ущерб чужому авто, оплаченный страховкой этого",ДТП и страховые случаи,https://www.carhistory.or.kr/guide/sample.page,проверено,
+침수 보험사고(분손),затопление частичное,ДТП и страховые случаи,https://www.carhistory.or.kr/guide/sample.page,проверено,
+상대 보험,выплата по страховке другой стороны,ДТП и страховые случаи,https://www.carhistory.or.kr/guide/sample.page,проверено,
+내 차 보험,выплата по своей страховке,ДТП и страховые случаи,https://www.carhistory.or.kr/guide/sample.page,проверено,
+도장,покраска,ДТП и страховые случаи,https://www.carhistory.or.kr/guide/sample.page,проверено,
+탈착,снятие и установка детали,ДТП и страховые случаи,https://www.carhistory.or.kr/guide/sample.page,проверено,
+판금,рихтовка,ДТП и страховые случаи,https://www.carhistory.or.kr/guide/sample.page,проверено,также в форме проверки
+공임,стоимость работ,ДТП и страховые случаи,https://www.carhistory.or.kr/guide/sample.page,проверено,
+부품,запчасти,ДТП и страховые случаи,https://www.carhistory.or.kr/guide/sample.page,проверено,
+무사고 차량,автомобиль без аварий,ДТП и страховые случаи,https://www.korea.kr/news/policyNewsView.do?newsId=148937096,проверено,«사고이력 없음» это не то же самое: косметические ремонты там не учитываются
+전손사고차량,авто после тотальной гибели,ДТП и страховые случаи,https://www.carhistory.or.kr/customer/faq/list.car,проверено,
+수리검사,проверка после восстановления тотального авто,ДТП и страховые случаи,https://www.carhistory.or.kr/customer/faq/list.car,проверено,
+전손(全損) 처리 자동차,"авто, списанное страховой как тотал",ДТП и страховые случаи,https://www.law.go.kr/법령/자동차관리법,проверено,
+소유자 변경,смена владельца,прочее,https://www.carhistory.or.kr/guide/sample.page,проверено,включая перерегистрации на автосалоны
+차량번호 변경,смена госномера,прочее,https://www.carhistory.or.kr/guide/sample.page,проверено,
+최초 등록,первая регистрация,прочее,https://www.carhistory.or.kr/guide/sample.page,проверено,
+특수 용도 이력,история особого использования,прочее,https://www.carhistory.or.kr/guide/sample.page,проверено,
+배기량,"объём двигателя, см³",прочее,https://www.carhistory.or.kr/guide/sample.page,проверено,
+사용연료,тип топлива,прочее,https://www.carhistory.or.kr/guide/sample.page,проверено,
+차체형상,тип кузова,прочее,https://www.carhistory.or.kr/guide/sample.page,проверено,
+주행거리,пробег,прочее,https://www.carhistory.or.kr/guide/sample.page,проверено,
+차량가액,"страховая стоимость авто, не рыночная цена",прочее,https://www.carhistory.or.kr/guide/sample.page,проверено,
+대여용,использовался как прокатный (рент),аренда и лизинг,https://www.carhistory.or.kr/guide/sample.page,проверено,
+영업용,использовался в коммерческих перевозках (такси и т. п.),аренда и лизинг,https://www.carhistory.or.kr/guide/sample.page,проверено,
+관용,служебный государственный транспорт,прочее,https://www.carhistory.or.kr/guide/sample.page,проверено,
+자가용,"личный, не коммерческий",аренда и лизинг,https://www.carhistory.or.kr/guide/sample.page,проверено,
+대여사업용,коммерческий прокатный транспорт,аренда и лизинг,https://www.carhistory.or.kr/guide/dictionary.page,проверено,
+비사업용,некоммерческое использование,аренда и лизинг,https://www.carhistory.or.kr/guide/dictionary.page,проверено,
+사업용,коммерческое использование,аренда и лизинг,https://www.carhistory.or.kr/guide/dictionary.page,проверено,
+대차료,расходы на подменный автомобиль,аренда и лизинг,https://www.carhistory.or.kr/guide/dictionary.page,проверено,
+휴차료,компенсация за простой (коммерческого авто),аренда и лизинг,https://www.carhistory.or.kr/guide/dictionary.page,проверено,
+용도변경,смена назначения (был прокатным или коммерческим),аренда и лизинг,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+자동차대여사업,бизнес по прокату авто,аренда и лизинг,https://www.korea.kr/briefing/policyBriefingView.do?newsId=156072855,проверено,
+장기 렌탈,долгосрочная аренда,аренда и лизинг,https://www.korea.kr/briefing/policyBriefingView.do?newsId=156072855,проверено,слитное 장기렌트 на официальных страницах не видел
+중도해지수수료,плата за досрочное расторжение,аренда и лизинг,https://www.korea.kr/briefing/policyBriefingView.do?newsId=156072855,проверено,
+위약금,неустойка,аренда и лизинг,https://www.korea.kr/briefing/policyBriefingView.do?newsId=156072855,проверено,
+잔존가치,остаточная стоимость авто в конце договора,аренда и лизинг,https://www.korea.kr/briefing/policyBriefingView.do?newsId=156072855,проверено,
+임대료,арендная плата,аренда и лизинг,https://www.korea.kr/briefing/policyBriefingView.do?newsId=156072855,проверено,
+금융리스,финансовый лизинг (риск и обычно выкуп на клиенте),аренда и лизинг,https://fsc.go.kr/no010101/77178,проверено,
+승계수수료,плата за переоформление договора на другого человека,аренда и лизинг,https://fsc.go.kr/no010101/77178,проверено,
+반납수수료,плата за возврат авто лизингодателю,аренда и лизинг,https://fsc.go.kr/no010101/77178,проверено,
+초과운행부담금,доплата за перепробег,аренда и лизинг,https://fsc.go.kr/no010101/77178,проверено,
+중도상환수수료,плата за досрочное погашение,аренда и лизинг,https://fsc.go.kr/no010101/77178,проверено,
+할부,рассрочка,аренда и лизинг,https://fsc.go.kr/no010101/77178,проверено,
+리스이용자,лизингополучатель,аренда и лизинг,https://m.korea.kr/news/policyNewsView.do?newsId=156050499,проверено,
+리스료,лизинговый платёж,аренда и лизинг,https://m.korea.kr/news/policyNewsView.do?newsId=156050499,проверено,
+리스보증금,залог по лизингу,аренда и лизинг,https://m.korea.kr/news/policyNewsView.do?newsId=156050499,проверено,
+리스차량,автомобиль в лизинге,аренда и лизинг,https://m.korea.kr/news/policyNewsView.do?newsId=156050499,проверено,
+리스회사,лизинговая компания,аренда и лизинг,https://m.korea.kr/news/policyNewsView.do?newsId=156050499,проверено,
+단순운용리스,простой операционный лизинг,аренда и лизинг,https://www.kca.go.kr/odr/bj/br/osBjDecisionExamDetW.do?dataStts=Y&brdId=00000007&seq=1001411717,проверено,
+리스기간,срок лизинга,аренда и лизинг,https://www.kca.go.kr/odr/bj/br/osBjDecisionExamDetW.do?dataStts=Y&brdId=00000007&seq=1001411717,проверено,
+반납,возврат авто лизингодателю,аренда и лизинг,https://www.kca.go.kr/odr/bj/br/osBjDecisionExamDetW.do?dataStts=Y&brdId=00000007&seq=1001411717,проверено,
+재리스,повторный лизинг того же авто после окончания срока,аренда и лизинг,https://www.ftc.go.kr/www/selectExmplView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=330&searchDscsnExmplQnaLclasCd=10&searchDscsnExmplQnaSclasCd=121&dscsnExmplSn=191,проверено,
+매입,выкуп авто в конце лизинга,аренда и лизинг,https://www.ftc.go.kr/www/selectExmplView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=330&searchDscsnExmplQnaLclasCd=10&searchDscsnExmplQnaSclasCd=121&dscsnExmplSn=191,проверено,
+자동차인수증,расписка о получении авто,аренда и лизинг,https://m.korea.kr/news/policyNewsView.do?newsId=156050499,спорно,здесь это приёмка авто; значение 인수 как выкупа или принятия договора по официальной странице не подтверждено
+시설대여업,лизинговая деятельность (юридическое название лизинга),аренда и лизинг,https://www.law.go.kr/법령/여신전문금융업법,проверено,
+할부금융,кредит в рассрочку от финансовой компании,аренда и лизинг,https://www.law.go.kr/법령/여신전문금융업법,проверено,
+자동차매매업,бизнес по купле-продаже и посредничеству с подержанными авто,тип продавца,https://www.law.go.kr/법령/자동차관리법,проверено,
+자동차매매업자,лицензированный продавец авто (автосалон),тип продавца,https://www.law.go.kr/법령/자동차관리법,проверено,
+매매 알선,посредничество в продаже,тип продавца,https://www.law.go.kr/법령/자동차관리법,проверено,
+자동차성능ㆍ상태점검자,"лицо или организация, проверяющая состояние авто",состояние,https://www.law.go.kr/법령/자동차관리법,проверено,
+자동차경매,автоаукцион,тип продавца,https://www.law.go.kr/법령/자동차관리법,проверено,
+매매용 자동차,"авто, выставленное на продажу продавцом",тип продавца,https://www.law.go.kr/법령/자동차관리법,проверено,
+자동차매매사원증,удостоверение продавца автосалона,тип продавца,https://www.law.go.kr/법령/자동차관리법시행규칙,проверено,
+매매종사원,сотрудник по продажам в автосалоне,тип продавца,https://www.law.go.kr/법령/자동차관리법시행규칙,проверено,
+직접매도,продажа продавцом собственного авто,тип продавца,https://www.law.go.kr/법령/자동차관리법시행규칙,проверено,
+자동차매매사업조합연합회,объединение союзов автодилеров,тип продавца,https://www.law.go.kr/법령/자동차관리법시행규칙,проверено,
+중고차매매상사,"автосалон, торгующий подержанными авто",тип продавца,https://www.carhistory.or.kr/guide/information.page,проверено,
+매매상사,автосалон (фирма-продавец),тип продавца,https://www.carhistory.or.kr/guide/information.page,проверено,
+중고차딜러,дилер подержанных авто (менеджер салона),тип продавца,https://www.carhistory.or.kr/guide/information.page,проверено,
+무자격 딜러,нелегальный дилер без удостоверения,тип продавца,https://www.carhistory.or.kr/guide/information.page,проверено,
+종사원증,удостоверение сотрудника салона,тип продавца,https://www.carhistory.or.kr/guide/information.page,проверено,
+당사자거래,сделка напрямую между частными лицами,тип продавца,https://www.carhistory.or.kr/guide/information.page,проверено,по смыслу «прямая продажа»
+사업자거래,сделка через предпринимателя или салон,тип продавца,https://www.carhistory.or.kr/guide/information.page,проверено,
+관인 계약서,официальный бланк договора с печатью,прочее,https://www.carhistory.or.kr/guide/information.page,проверено,
+매매사원,"продавец (сотрудник салона), то же что дилер",тип продавца,https://www.korea.kr/news/issueQAView.do?newsId=148710207,проверено,
+중고자동차 제시신고 번호,номер регистрации авто как товара на продажу у салона,тип продавца,https://www.korea.kr/news/issueQAView.do?newsId=148710207,проверено,
+자동차매매업소,автосалон (подпись в форме),тип продавца,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+성능ㆍ상태점검자,проверяющий состояние авто,состояние,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+매수인,покупатель,тип продавца,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+자동차 기본정보,раздел формы: основные данные авто,прочее,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+차명,название модели,прочее,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+세부모델,"комплектация, подмодель",прочее,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+자동차등록번호,госномер,прочее,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+검사유효기간,срок действия техосмотра,прочее,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+최초등록일,дата первой регистрации,прочее,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+차대번호,VIN,прочее,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+원동기형식,тип (индекс) двигателя,прочее,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+보증유형,вид гарантии,прочее,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+자가보증,гарантия самого продавца,прочее,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+보험사보증,гарантия через страховую,прочее,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+변속기 종류,тип коробки передач,прочее,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+사용이력,история использования,прочее,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+튜닝,"доработки, тюнинг",прочее,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+적법,тюнинг законный (оформлен),прочее,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+불법,тюнинг незаконный,прочее,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+구조,изменения конструкции,прочее,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+장치,изменения оборудования,прочее,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+주요옵션,основные опции,прочее,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+썬루프,люк,прочее,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+리콜대상,подпадает под отзыв,прочее,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+리콜이행,отзывная работа,прочее,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+이행,отзыв выполнен,прочее,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+미이행,отзыв не выполнен,прочее,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+해당없음,не относится,прочее,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+보증기간,срок гарантии,прочее,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,"по форме не меньше 30 дней или 2000 км, что наступит раньше; прочитано по изображению официальной формы"
+보증거리,гарантийный пробег,прочее,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,по форме не меньше 2000 км; прочитано по изображению официальной формы
+압류,арест на автомобиль,прочее,https://www.law.go.kr/법령/자동차관리법,проверено,
+저당권,залог на автомобиль,прочее,https://www.law.go.kr/법령/자동차관리법,проверено,
+말소등록,снятие с регистрации,прочее,https://www.law.go.kr/법령/자동차관리법,проверено,
+이전등록,перерегистрация на нового владельца,прочее,https://www.law.go.kr/법령/자동차관리법,проверено,
+신규등록,первичная регистрация,прочее,https://www.law.go.kr/법령/자동차관리법,проверено,
+변경등록,изменение регистрационных данных,прочее,https://www.law.go.kr/법령/자동차관리법,проверено,
+압류등록,регистрация ареста,прочее,https://www.law.go.kr/법령/자동차등록령,проверено,
+저당권등록,регистрация залога,прочее,https://www.law.go.kr/법령/자동차등록령,проверено,
+사용본거지,место постоянного нахождения авто по регистрации,прочее,https://www.law.go.kr/법령/자동차등록령,проверено,
+자동차등록증,свидетельство о регистрации,прочее,https://www.carhistory.or.kr/guide/information.page,проверено,
+자동차등록원부,"выписка из реестра (владелец, аресты, залоги)",прочее,https://www.carhistory.or.kr/guide/information.page,проверено,
+가압류,предварительный арест (обеспечительный),прочее,https://www.carhistory.or.kr/guide/information.page,проверено,
+시운전,тест-драйв,прочее,https://www.carhistory.or.kr/guide/information.page,проверено,
+감가,снижение стоимости (уценка),прочее,https://www.carhistory.or.kr/guide/information.page,проверено,
+주행거리 조작,скрутка пробега,прочее,https://www.carhistory.or.kr/guide/information.page,проверено,
+침수차량,автомобиль-утопленник,прочее,https://www.carhistory.or.kr/guide/information.page,проверено,как термин состояния
+허위매물,фальшивое объявление,прочее,https://www.car365.go.kr/,проверено,
+침수정보 조회,проверка данных о затоплении,прочее,https://www.car365.go.kr/,проверено,
+통합이력조회,проверка полной истории авто,прочее,https://www.car365.go.kr/,проверено,
+실매물,реально существующее авто в продаже,прочее,https://korea.kr/news/pressReleaseView.do?newsId=156352885,проверено,
+미끼매물,объявление-приманка,прочее,https://korea.kr/news/pressReleaseView.do?newsId=156352885,проверено,
+차종,"категория ТС (легковое, автобус, грузовое, спец)",прочее,https://www.carhistory.or.kr/guide/dictionary.page,проверено,
+차량번호,регистрационный номер,прочее,https://www.carhistory.or.kr/guide/dictionary.page,проверено,
+수소전기,водородный электромобиль,топливо,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+휘발유,бензин (официальное слово),топливо,https://www.carhistory.or.kr/guide/sample.page,проверено,
+경유,дизельное топливо,топливо,https://ko.wikipedia.org/wiki/현대_그랜저,проверено,источник второго уровня (Википедия)
+액화석유가스,сжиженный нефтяной газ (LPG),топливо,https://ko.wikipedia.org/wiki/현대_그랜저,проверено,источник второго уровня (Википедия)
+플러그인 하이브리드,подзаряжаемый гибрид,топливо,https://ko.wikipedia.org/wiki/현대_쏘나타,проверено,источник второго уровня (Википедия)
+마일드 하이브리드,мягкий гибрид,топливо,https://ko.wikipedia.org/wiki/현대_아반떼,проверено,источник второго уровня (Википедия)
+자동,автомат,коробка,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+수동,механика,коробка,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+세미오토,полуавтомат (роботизированная),коробка,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+듀얼 클러치 변속기,робот с двумя сцеплениями (DCT),коробка,https://ko.wikipedia.org/wiki/듀얼_클러치_변속기,проверено,источник второго уровня (Википедия)
+CVT,вариатор,коробка,https://ko.wikipedia.org/wiki/변속기,проверено,источник второго уровня (Википедия)
+전륜구동,передний привод,привод,https://ko.wikipedia.org/wiki/전륜구동,проверено,источник второго уровня (Википедия)
+후륜구동,задний привод,привод,https://ko.wikipedia.org/wiki/후륜구동,проверено,источник второго уровня (Википедия)
+4륜구동,полный привод,привод,https://ko.wikipedia.org/wiki/4륜구동,проверено,источник второго уровня (Википедия)
+사륜구동,полный привод (написание словами),привод,https://ko.wikipedia.org/wiki/4륜구동,проверено,источник второго уровня (Википедия)
+상시 4륜구동,постоянный полный привод,привод,https://ko.wikipedia.org/wiki/4륜구동,проверено,источник второго уровня (Википедия)
+일시 4륜구동,подключаемый полный привод,привод,https://ko.wikipedia.org/wiki/4륜구동,проверено,источник второго уровня (Википедия)
+승용자동차,легковой автомобиль (юридическая категория),кузов,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,별표1)",проверено,прочитано по изображению официальной таблицы
+승합자동차,пассажирский микроавтобус или автобус,кузов,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,별표1)",проверено,прочитано по изображению официальной таблицы
+화물자동차,грузовой автомобиль,кузов,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,별표1)",проверено,прочитано по изображению официальной таблицы
+특수자동차,специальный автомобиль,кузов,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,별표1)",проверено,прочитано по изображению официальной таблицы
+이륜자동차,мотоцикл,кузов,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,별표1)",проверено,прочитано по изображению официальной таблицы
+초소형,сверхмалый класс,кузов,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,별표1)",проверено,прочитано по изображению официальной таблицы
+경형,класс кей-кар (до 1000 см³),кузов,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,별표1)",проверено,прочитано по изображению официальной таблицы
+소형,"малый класс (легковые: меньше 1600 куб. см и не больше 4,7 x 1,7 x 2,0 м)",кузов,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,별표1)",проверено,прочитано по изображению официальной таблицы
+중형,средний класс (1600-2000 см³),кузов,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,별표1)",проверено,прочитано по изображению официальной таблицы
+대형,большой класс (легковые: от 2000 куб. см или все габариты больше малого класса),кузов,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,별표1)",проверено,прочитано по изображению официальной таблицы
+일반형,"обычный кузов (легковое: седан, хэтчбек)",кузов,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,별표1)",проверено,это не название кузова из объявления; прочитано по изображению официальной таблицы
+승용겸화물형,легковой с грузовым отсеком (универсал),кузов,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,별표1)",проверено,прочитано по изображению официальной таблицы
+다목적형,"многоцелевой (внедорожник, SUV)",кузов,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,별표1)",проверено,прочитано по изображению официальной таблицы
+기타형,прочий тип,кузов,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,별표1)",проверено,прочитано по изображению официальной таблицы
+밴형,фургон,кузов,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,별표1)",проверено,прочитано по изображению официальной таблицы
+덤프형,самосвал,кузов,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,별표1)",проверено,прочитано по изображению официальной таблицы
+특수용도형,спецназначение,кузов,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,별표1)",проверено,прочитано по изображению официальной таблицы
+승차정원,число мест по документам,кузов,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,별표1)",проверено,прочитано по изображению официальной таблицы
+최대적재량,грузоподъёмность,кузов,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,별표1)",проверено,прочитано по изображению официальной таблицы
+세단,седан,кузов,https://ko.wikipedia.org/wiki/세단,проверено,источник второго уровня (Википедия)
+해치백,хэтчбек,кузов,https://ko.wikipedia.org/wiki/해치백,проверено,источник второго уровня (Википедия)
+스테이션 왜건,универсал,кузов,https://ko.wikipedia.org/wiki/스테이션_왜건,проверено,источник второго уровня (Википедия)
+왜건,универсал,кузов,https://ko.wikipedia.org/wiki/스테이션_왜건,проверено,источник второго уровня (Википедия)
+SUV,"внедорожник, кроссовер",кузов,https://ko.wikipedia.org/wiki/스포츠_유틸리티_자동차,проверено,источник второго уровня (Википедия)
+스포츠 유틸리티 자동차,SUV (полное название),кузов,https://ko.wikipedia.org/wiki/스포츠_유틸리티_자동차,проверено,источник второго уровня (Википедия)
+컨버터블,кабриолет,кузов,https://ko.wikipedia.org/wiki/컨버터블,проверено,источник второго уровня (Википедия)
+카브리올레,кабриолет,кузов,https://ko.wikipedia.org/wiki/컨버터블,проверено,источник второго уровня (Википедия)
+로드스터,"родстер, двухместный открытый",кузов,https://ko.wikipedia.org/wiki/컨버터블,проверено,источник второго уровня (Википедия)
+픽업 트럭,пикап,кузов,https://ko.wikipedia.org/wiki/픽업트럭,проверено,источник второго уровня (Википедия)
+4도어,четырёхдверный,кузов,https://ko.wikipedia.org/wiki/현대_그랜저,проверено,источник второго уровня (Википедия)
+준대형,класс чуть ниже большого (бизнес-класс),кузов,https://ko.wikipedia.org/wiki/현대_그랜저,проверено,источник второго уровня (Википедия)
+승합차,"микроавтобус, минивэн (разговорно)",кузов,https://ko.wikipedia.org/wiki/현대_아반떼,спорно,в статье слово общее; источник второго уровня (Википедия)
+색상,цвет,цвета,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+무채색,"ахроматический цвет (белый, чёрный, серый, серебристый)",цвета,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+유채색,цветной (не ахроматический),цвета,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+전체도색,полная перекраска,цвета,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+색상변경,цвет изменён,цвета,"https://www.law.go.kr/법령별표서식/(자동차관리법시행규칙,서식82)",проверено,прочитано по изображению официальной формы
+검은색,чёрный,цвета,https://ko.wikipedia.org/wiki/자동차_색상,проверено,источник второго уровня (Википедия)
+회색,серый,цвета,https://ko.wikipedia.org/wiki/자동차_색상,проверено,источник второго уровня (Википедия)
+남색,тёмно-синий,цвета,https://ko.wikipedia.org/wiki/자동차_색상,проверено,источник второго уровня (Википедия)
+자주색,бордово-фиолетовый,цвета,https://ko.wikipedia.org/wiki/자동차_색상,проверено,источник второго уровня (Википедия)
+적색,красный,цвета,https://ko.wikipedia.org/wiki/자동차_색상,проверено,источник второго уровня (Википедия)
+청회색,серо-голубой,цвета,https://ko.wikipedia.org/wiki/자동차_색상,проверено,источник второго уровня (Википедия)
+하늘색,голубой,цвета,https://ko.wikipedia.org/wiki/자동차_색상,проверено,источник второго уровня (Википедия)
+노란색,жёлтый,цвета,https://ko.wikipedia.org/wiki/자동차_색상,проверено,источник второго уровня (Википедия)
+아이보리,слоновая кость,цвета,https://ko.wikipedia.org/wiki/자동차_색상,проверено,источник второго уровня (Википедия)
+갈색,коричневый,цвета,https://ko.wikipedia.org/wiki/자동차_색상,проверено,источник второго уровня (Википедия)
+주황색,оранжевый,цвета,https://ko.wikipedia.org/wiki/자동차_색상,проверено,источник второго уровня (Википедия)
+오렌지색,оранжевый,цвета,https://ko.wikipedia.org/wiki/자동차_색상,проверено,источник второго уровня (Википедия)
+포도주색,"винный, бордовый",цвета,https://ko.wikipedia.org/wiki/자동차_색상,проверено,источник второго уровня (Википедия)
+진주색,белый перламутр,цвета,https://ko.wikipedia.org/wiki/현대_그랜저,проверено,по статье: вариант белой окраски; источник второго уровня (Википедия)
+진회색,тёмно-серый,цвета,https://ko.wikipedia.org/wiki/현대_그랜저,проверено,источник второго уровня (Википедия)
+크리스탈 실버색,серебристый «кристалл» (фирменный оттенок),цвета,https://ko.wikipedia.org/wiki/현대_그랜저,проверено,источник второго уровня (Википедия)
+승계,переход договора аренды или лизинга к другому человеку,аренда и лизинг,https://fsc.go.kr/no010101/77178,проверено,на странице видно внутри слова 승계수수료
+직거래,прямая сделка между частными лицами,тип продавца,,спорно,"без источника: слово из обихода, на открытой официальной странице в таком виде не найдено"
+장기렌트,долгосрочная аренда,аренда и лизинг,,спорно,"без источника: слово из обихода, на открытой официальной странице в таком виде не найдено"
+인수,выкуп авто или принятие договора,аренда и лизинг,,спорно,"без источника: слово из обихода, на открытой официальной странице в таком виде не найдено"
+타차가해,"ущерб чужому авто, причинённый этим",ДТП и страховые случаи,,спорно,"без источника: слово из обихода, на открытой официальной странице в таком виде не найдено"
+택시,такси (история использования),аренда и лизинг,https://www.carhistory.or.kr (영업용(택시 등)),проверено,
