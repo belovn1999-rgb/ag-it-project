@@ -36,7 +36,11 @@ for (make, model, fuel, kw), by_year in sorted(groups.items()):
             continue
         # Ставка меняется на 3 500 см³: объём берётся у мотора, который записан в большем числе стран.
         cc = max(rows, key=lambda r: (r[2], r[0]))[0]
-        row = [fuel, kw, cc, year, year, max([r[2] for r in rows if r[1]] or [0]), max([r[2] for r in rows if not r[1]] or [0])]
+        # Последнее число — 1, если объём «2.5» можно считать этим мотором: гибрид уже выпускался (RAV4 131 кВт 2018 года — нет, это
+        # обычный 2.5 для США) и рядом, в пределах 60 см³, нет обычного мотора той же мощности (S 450 2 996 и 2 999 см³).
+        first = min([y for y, all_rows in by_year.items() if any(r[1] and abs(r[0] - cc) <= 2 for r in all_rows)] or [9999])
+        rival = any(not r[1] and 2 < abs(r[0] - cc) <= 60 and r[2] >= MIN_COUNTRIES for y in (-1, 0, 1) for r in by_year.get(year + y, []))
+        row = [fuel, kw, cc, year, year, max([r[2] for r in rows if r[1]] or [0]), max([r[2] for r in rows if not r[1]] or [0]), int(year >= first and not rival)]
         if segment and segment[2] == cc and segment[5:] == row[5:] and year - segment[4] <= 1:
             segment[4] = year
         else:
