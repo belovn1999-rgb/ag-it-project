@@ -61,6 +61,7 @@ class Parsing(unittest.TestCase):
     def test_names_and_bodies(self):
         self.assertEqual(market.gen_code("H6", "Third generation (2020)"), "H6 III")
         self.assertEqual(market.gen_code("Preface", "FS21 (Preface L Plus; 2026)"), "Preface FS21")
+        self.assertEqual(market.gen_code("K3", "K3 YD"), "K3 YD")
         self.assertEqual(market.body_types("SUV, coupe SUV (H6S / H6 GT)"), ["suv"])
         self.assertEqual(market.seat_span("suv 5 дв., 5/7 мест; suv 5 дв., 6 мест"), (5, 7))
         self.assertIsNone(market.seat_span("suv 5 дв., ? мест"))
@@ -102,7 +103,7 @@ class Files(unittest.TestCase):
     """The committed catalog is what the builder makes today, and the platform can read it."""
 
     def files(self, folder):
-        for market_name in market.MARKETS:
+        for market_name in market.FIRST:
             for name in sorted(os.listdir(os.path.join(folder, market_name))):
                 with open(os.path.join(folder, market_name, name), encoding="utf-8") as f:
                     yield market_name, name, f.read()

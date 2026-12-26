@@ -2,6 +2,98 @@
  "make": "Geely",
  "native": "吉利",
  "models": {
+  "Boyue L": {
+   "native": "博越L",
+   "aliases": [],
+   "keys": [ "Geely > Boyue L > Fourth generation", "Geely > Boyue L > FX11 (third generation)" ],
+   "gens": [
+    [ "Boyue L IV", "all", 2025, null, "Boyue L", null ],
+    [ "Boyue L FX11", "all", 2022, 2025, "Boyue L", null ]
+   ],
+   "versions": [
+    [ 0, "hybrid_petrol", 1499, 163, 120, "a", "f", 0, "", "", null, null ],
+    [ 0, "petrol", 1499, 201, 148, "a", "f", 0, "", "", null, null ],
+    [ 0, "petrol", 1500, 181, 133, "a", "f", 0, "", "", null, null ],
+    [ 0, "petrol", 2000, 218, 160, "a", "f", 0, "", "", null, null ],
+    [ 1, "hybrid_petrol", 1500, 0, 0, "a", "", 0, "", "", null, null ],
+    [ 1, "petrol", 1500, 181, 133, "a", "f", 0, "", "", null, null ],
+    [ 1, "petrol", 2000, 218, 160, "a", "f", 0, "", "", null, null ],
+    [ 1, "plugin", 1500, 0, 0, "a", "", 0, "", "", null, null ]
+   ],
+   "trims": [],
+   "bodies": [],
+   "proof": [
+    {
+     "engine": false,
+     "power": false,
+     "gearbox": false,
+     "drive": false,
+     "names": [ "1.5T HEV 120 kW + 175 kW (1.5TD混动专用发动机)" ]
+    },
+    {
+     "engine": false,
+     "power": false,
+     "gearbox": false,
+     "drive": false,
+     "names": [ "1.5T 148 kW FWD (全新一代1.5TD Pro高功发动机)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "1.5T BHE15-BFZ I4, 133 kW, 290 Nm" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "2.0T JLH-4G20TDJ I4, 160 kW, 325 Nm" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": true,
+     "drive": false,
+     "names": [ "1.5T DHE15-ESZ I3 + 3DHT hybrid" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "1.5T BHE15-EFZ I4, 181 hp, 290 Nm" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "2.0T JLH-4G20TDJ I4, 218 hp, 325 Nm" ]
+    },
+    {
+     "engine": false,
+     "power": false,
+     "gearbox": false,
+     "drive": false,
+     "names": [ "1.5T BHE15-BFZ I4 + 3DHT PHEV" ]
+    }
+   ],
+   "notes": {
+    "skipped": [],
+    "bodies_without_seats": [
+     {
+      "gen": "Boyue L IV",
+      "types": [ "suv" ]
+     },
+     {
+      "gen": "Boyue L FX11",
+      "types": [ "suv" ]
+     }
+    ]
+   }
+  },
   "Coolray": {
    "native": "缤越",
    "aliases": [ "Binyue" ],
@@ -93,13 +185,12 @@
     [ 0, "hybrid_petrol", 1500, 163, 120, "a", "f", 0, "", "", null, null ],
     [ 0, "petrol", 2000, 272, 200, "a", "f", 0, "", "", null, null ],
     [ 1, "hybrid_petrol", 0, 0, 0, "a", "f", 0, "", "", null, null ],
-    [ 1, "hybrid_petrol", 1499, 110, 81, "a", "f", 0, "", "", null, null ],
-    [ 1, "hybrid_petrol", 1499, 161, 118, "a", "f", 0, "", "", null, null ],
-    [ 1, "petrol", 1499, 179, 132, "a", "f", 0, "", "", null, null ],
+    [ 1, "hybrid_petrol", 1499, 111, 82, "a", "f", 0, "", "", null, null ],
+    [ 1, "hybrid_petrol", 1499, 163, 120, "a", "f", 0, "", "", null, null ],
+    [ 1, "petrol", 1499, 181, 133, "a", "f", 0, "", "", null, null ],
     [ 1, "petrol", 1969, 190, 140, "a", "f", 0, "", "", null, null ],
-    [ 1, "petrol", 1969, 268, 197, "a", "f", 0, "", "", null, null ],
-    [ 1, "petrol", 1999, 286, 210, "a", "f", 0, "", "", null, null ],
-    [ 1, "petrol", 2000, 272, 200, "a", "f", 0, "", "", null, null ]
+    [ 1, "petrol", 1969, 272, 200, "a", "f", 0, "", "", null, null ],
+    [ 1, "petrol", 1999, 290, 213, "a", "f", 0, "", "", null, null ]
    ],
    "trims": [
     [
@@ -162,10 +253,10 @@
      "names": [ "2.0T JLH-4G20TD, 187 hp, 300 Nm (2020 launch engine, shared with Lynk & Co 02)" ]
     },
     {
-     "engine": false,
+     "engine": true,
      "power": false,
-     "gearbox": false,
-     "drive": false,
+     "gearbox": true,
+     "drive": true,
      "names": [ "2.0T JLH-4G20TDH, 268 hp peak / 262 hp net, 400 Nm" ]
     },
     {
@@ -174,13 +265,6 @@
      "gearbox": false,
      "drive": false,
      "names": [ "2.0T BHE20-PFZ (TCR), 286 hp peak / 275 hp net" ]
-    },
-    {
-     "engine": false,
-     "power": false,
-     "gearbox": false,
-     "drive": false,
-     "names": [ "2.0T 200 kW FWD (2.0TD（高功大涡轮）缸内直喷涡轮增压发动机)" ]
     }
    ],
    "notes": {

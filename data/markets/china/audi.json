@@ -1,0 +1,149 @@
+{
+ "make": "Audi",
+ "native": "奥迪",
+ "models": {
+  "A6L": {
+   "native": "A6L",
+   "aliases": [],
+   "keys": [ "Audi > A6L > C9 long-wheelbase (2026)", "Audi > A6L > C8 long-wheelbase (2019)", "Audi > A6L > C7 long-wheelbase (2012)" ],
+   "gens": [
+    [ "A6L C9 long-wheelbase", "all", 2026, null, "A6L", null ],
+    [ "A6L C8 long-wheelbase", "all", 2019, 2026, "A6L", null ],
+    [ "A6L C7 long-wheelbase", "all", 2012, 2018, "A6L", 2015 ]
+   ],
+   "versions": [
+    [ 0, "petrol", 1984, 204, 150, "a", "f", 0, "", "", null, null ],
+    [ 0, "petrol", 1984, 272, 200, "a", "4", 0, "", "", null, null ],
+    [ 0, "petrol", 1984, 272, 200, "a", "f", 0, "", "", null, null ],
+    [ 0, "petrol", 2995, 367, 270, "a", "4", 0, "", "", null, null ],
+    [ 1, "petrol", 1984, 0, 0, "a", "", 0, "", "", null, null ],
+    [ 1, "petrol", 2995, 0, 0, "a", "", 0, "", "", null, null ],
+    [ 2, "petrol", 1798, 190, 140, "a", "f", 0, "", "", null, null ],
+    [ 2, "petrol", 2773, 220, 162, "", "4", 0, "", "", null, null ],
+    [ 2, "petrol", 2773, 220, 162, "", "f", 0, "", "", null, null ],
+    [ 2, "petrol", 2995, 300, 221, "", "4", 0, "", "", null, null ],
+    [ 2, "plugin", 1984, 245, 180, "", "", 0, "", "", null, null ]
+   ],
+   "trims": [
+    [
+     2026,
+     null,
+     [ "A6L 臻选型" ],
+     [],
+     []
+    ],
+    [
+     2019,
+     2026,
+     [ "40 TFSI", "50 TFSI", "55 TFSI" ],
+     [],
+     []
+    ],
+    [
+     2012,
+     2018,
+     [ "A6 L TFSI", "30 FSI", "35 FSI", "35 FSI quattro", "50 TFSI quattro" ],
+     [],
+     []
+    ]
+   ],
+   "bodies": [],
+   "proof": [
+    {
+     "engine": false,
+     "power": false,
+     "gearbox": false,
+     "drive": false,
+     "names": [ "2.0T 150 kW FWD (2.0 L / 直列四缸)" ]
+    },
+    {
+     "engine": false,
+     "power": false,
+     "gearbox": false,
+     "drive": false,
+     "names": [ "2.0T 200 kW AWD (2.0 L / 直列四缸)" ]
+    },
+    {
+     "engine": false,
+     "power": false,
+     "gearbox": false,
+     "drive": false,
+     "names": [ "2.0T 200 kW FWD (2.0 L / 直列四缸)" ]
+    },
+    {
+     "engine": false,
+     "power": false,
+     "gearbox": false,
+     "drive": false,
+     "names": [ "3.0T 270 kW AWD (3.0 L / V 型六缸)" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": true,
+     "drive": false,
+     "names": [ "2.0 TFSI (40 TFSI)" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": true,
+     "drive": false,
+     "names": [ "3.0 TFSI V6 (50 / 55 TFSI)" ]
+    },
+    {
+     "engine": false,
+     "power": false,
+     "gearbox": false,
+     "drive": false,
+     "names": [ "1.8T 140 kW FWD (直列四缸/燃油直喷/涡轮增压发动机)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": false,
+     "drive": false,
+     "names": [ "A6 L 2.8 35 FSI quattro" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": false,
+     "drive": false,
+     "names": [ "A6 L 2.8 35 FSI" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": false,
+     "drive": true,
+     "names": [ "A6 L 3.0 50 TFSI quattro (supercharged V6)" ]
+    },
+    {
+     "engine": false,
+     "power": false,
+     "gearbox": false,
+     "drive": false,
+     "names": [ "A6L e-tron 2.0 TFSI + electric motor (production planned 2016)" ]
+    }
+   ],
+   "notes": {
+    "skipped": [],
+    "bodies_without_seats": [
+     {
+      "gen": "A6L C9 long-wheelbase",
+      "types": [ "limousine" ]
+     },
+     {
+      "gen": "A6L C8 long-wheelbase",
+      "types": [ "limousine" ]
+     },
+     {
+      "gen": "A6L C7 long-wheelbase",
+      "types": [ "limousine" ]
+     }
+    ]
+   }
+  }
+ }
+}

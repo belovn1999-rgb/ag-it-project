@@ -1,0 +1,156 @@
+{
+ "make": "Nissan",
+ "native": "日产",
+ "models": {
+  "Sylphy": {
+   "native": "轩逸",
+   "aliases": [],
+   "keys": [ "Nissan > Sylphy > B19", "Nissan > Sylphy > B18", "Nissan > Sylphy > B17", "Nissan > Sylphy > G11 (sold in China as Sylphy Classic)" ],
+   "gens": [
+    [ "Sylphy B19", "all", 2026, null, "Sylphy", null ],
+    [ "Sylphy B18", "all", 2019, null, "Sylphy", 2023 ],
+    [ "Sylphy B17", "all", 2012, null, "Sylphy", null ],
+    [ "Sylphy G11", "all", 2006, 2018, "Sylphy", 2009 ]
+   ],
+   "versions": [
+    [ 0, "petrol", 0, 135, 99, "a", "f", 0, "", "", null, null ],
+    [ 1, "hybrid_petrol", 0, 0, 0, "", "f", 0, "", "", null, null ],
+    [ 1, "petrol", 0, 0, 0, "a", "f", 0, "", "", null, null ],
+    [ 1, "petrol", 0, 0, 0, "m", "f", 0, "", "", null, null ],
+    [ 2, "electric", 0, 109, 80, "", "f", 0, "", "", null, null ],
+    [ 2, "petrol", 0, 126, 93, "a", "f", 0, "", "", null, null ],
+    [ 2, "petrol", 0, 126, 93, "m", "f", 0, "", "", null, null ],
+    [ 2, "petrol", 0, 139, 102, "a", "f", 0, "", "", null, null ],
+    [ 2, "petrol", 0, 139, 102, "m", "f", 0, "", "", null, null ],
+    [ 3, "petrol", 0, 0, 0, "a", "f", 0, "", "", null, null ],
+    [ 3, "petrol", 0, 0, 0, "m", "f", 0, "", "", null, null ],
+    [ 3, "petrol", 0, 126, 93, "a", "f", 0, "", "", null, null ],
+    [ 3, "petrol", 0, 126, 93, "m", "f", 0, "", "", null, null ]
+   ],
+   "trims": [
+    [
+     2006,
+     2018,
+     [ "1.6XE", "2.0XE", "2.0XL", "2.0XV", "2.0XV Navi" ],
+     [],
+     []
+    ]
+   ],
+   "bodies": [],
+   "proof": [
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "1.6L HR16DE" ]
+    },
+    {
+     "engine": false,
+     "power": false,
+     "gearbox": false,
+     "drive": false,
+     "names": [ "1.2L HR12DE e-Power (series hybrid, 2 kWh battery)" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": false,
+     "drive": true,
+     "names": [ "1.6L HR16DE" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": false,
+     "drive": true,
+     "names": [ "1.6L HR16DE" ]
+    },
+    {
+     "engine": false,
+     "power": false,
+     "gearbox": false,
+     "drive": false,
+     "names": [ "Sylphy Z.E. / Dongfeng Ruiying Xuan EV electric motor" ]
+    },
+    {
+     "engine": false,
+     "power": false,
+     "gearbox": false,
+     "drive": false,
+     "names": [ "1.6L HR16DE" ]
+    },
+    {
+     "engine": false,
+     "power": false,
+     "gearbox": false,
+     "drive": false,
+     "names": [ "1.6L HR16DE" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": false,
+     "drive": true,
+     "names": [ "1.8L MRA8DE" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": false,
+     "drive": true,
+     "names": [ "1.8L MRA8DE" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": false,
+     "drive": true,
+     "names": [ "2.0L MR20DE" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": false,
+     "drive": true,
+     "names": [ "2.0L MR20DE" ]
+    },
+    {
+     "engine": false,
+     "power": false,
+     "gearbox": false,
+     "drive": false,
+     "names": [ "1.6L HR16DE" ]
+    },
+    {
+     "engine": false,
+     "power": false,
+     "gearbox": false,
+     "drive": false,
+     "names": [ "1.6L HR16DE" ]
+    }
+   ],
+   "notes": {
+    "skipped": [],
+    "bodies_without_seats": [
+     {
+      "gen": "Sylphy B19",
+      "types": [ "limousine" ]
+     },
+     {
+      "gen": "Sylphy B18",
+      "types": [ "limousine" ]
+     },
+     {
+      "gen": "Sylphy B17",
+      "types": [ "limousine" ]
+     },
+     {
+      "gen": "Sylphy G11",
+      "types": [ "limousine" ]
+     }
+    ]
+   }
+  }
+ }
+}

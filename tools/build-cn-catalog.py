@@ -363,6 +363,21 @@ def drive_fits(t, engine):
     return not ours or not t.get("drive") or t["drive"] in ours
 
 
+def maker_power(engine, ps, kw, theirs_t):
+    """26.12: en.wikipedia writes some Chinese engines in English hp (0.7457 kW), which read as л.с. is 1.4 % low
+    («179 hp» = 133 kW = 181 л.с.). Where the maker's table confirms the engine, its kW wins. A hybrid's «кВт» is the
+    engine's, not the motor's or the system's."""
+    fam = fam_of(engine)
+    theirs = {t.get("motor_kw" if fam == "ev" else "power_kw") for t in theirs_t} - {None, 0}
+    if len(theirs) == 1:
+        maker = theirs.pop()
+        if kw and ps and maker != kw and abs(maker - kw) <= 3:
+            return round(maker * 1.35962), maker
+    if fam in ("phev", "hev") and ps and kw and abs(ps * 0.7355 - kw) > 0.05 * ps * 0.7355:
+        return ps, round(ps * 0.7355)
+    return ps, kw
+
+
 def main():
     wiki = kr.asia_fixes.apply(json.load(open(WIKI, encoding="utf8"))["rows"], "china")
     miit = load_miit(wiki)
@@ -446,6 +461,7 @@ def main():
                 t for tab in tables.get((gen["brand"], gen["model"], gen.get("generation", "")), [])
                 for t in tab["engines"] if table_same(t, engine, kw)]
             used_t.update(id(t) for t in theirs_t)
+            ps, kw = maker_power(engine, ps, kw, theirs_t)
             if theirs_t:
                 status["мотор"] = kr.add_voice(status["мотор"], src_t)
                 if fam_of(engine) in ("ice", "ev", "phev", "hev") and (kw or engine.get("ps")):

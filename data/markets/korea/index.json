@@ -2,15 +2,25 @@
  "generatedAt": "2026-12-26",
  "source": "data/model-engines-*.csv, tools/build-market-catalog.py",
  "makes": {
+  "Genesis": {
+   "file": "genesis",
+   "native": "제네시스",
+   "models": [ "G80", "G90", "GV70", "GV80" ]
+  },
   "Hyundai": {
    "file": "hyundai",
    "native": "현대",
-   "models": [ "Santa Fe", "Tucson" ]
+   "models": [ "Avante", "Casper", "Grandeur", "Ioniq 5", "Kona", "Palisade", "Santa Fe", "Sonata", "Tucson" ]
+  },
+  "KG Mobility": {
+   "file": "kg-mobility",
+   "native": "KG 모빌리티",
+   "models": [ "Rexton", "Rexton Sports / Rexton Sports Khan", "Tivoli", "Torres" ]
   },
   "Kia": {
    "file": "kia",
    "native": "기아",
-   "models": [ "Seltos", "Sorento", "Sportage" ]
+   "models": [ "Bongo III", "Carnival", "K3", "K5", "K7", "K8", "Mohave", "Morning", "Niro", "Ray", "Seltos", "Sorento", "Sportage" ]
   }
  }
 }

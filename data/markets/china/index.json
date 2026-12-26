@@ -2,20 +2,65 @@
  "generatedAt": "2026-12-26",
  "source": "data/model-engines-*.csv, tools/build-market-catalog.py",
  "makes": {
+  "Aito": {
+   "file": "aito",
+   "native": "问界",
+   "models": [ "M7", "M9" ]
+  },
+  "Audi": {
+   "file": "audi",
+   "native": "奥迪",
+   "models": [ "A6L" ]
+  },
+  "BYD": {
+   "file": "byd",
+   "native": "比亚迪",
+   "models": [ "Destroyer 05", "Han", "Qin L", "Qin Plus", "Seagull", "Seal 06", "Song Plus", "Song Pro", "Yuan Plus", "Yuan Up" ]
+  },
   "Changan": {
    "file": "changan",
    "native": "长安",
    "models": [ "CS75", "CS75 Plus" ]
   },
+  "Chery": {
+   "file": "chery",
+   "native": "奇瑞",
+   "models": [ "Tiggo 8" ]
+  },
   "Geely": {
    "file": "geely",
    "native": "吉利",
-   "models": [ "Coolray", "Preface", "Xingyue L" ]
+   "models": [ "Boyue L", "Coolray", "Preface", "Xingyue L" ]
   },
   "Haval": {
    "file": "haval",
    "native": "哈弗",
    "models": [ "H6" ]
+  },
+  "Honda": {
+   "file": "honda",
+   "native": "本田",
+   "models": [ "CR-V" ]
+  },
+  "Nissan": {
+   "file": "nissan",
+   "native": "日产",
+   "models": [ "Sylphy" ]
+  },
+  "Toyota": {
+   "file": "toyota",
+   "native": "丰田",
+   "models": [ "Corolla Cross", "Frontlander", "RAV4" ]
+  },
+  "Volkswagen": {
+   "file": "volkswagen",
+   "native": "大众",
+   "models": [ "Lavida", "Magotan", "Passat", "Sagitar", "Tayron", "Tiguan L" ]
+  },
+  "Wuling": {
+   "file": "wuling",
+   "native": "五菱",
+   "models": [ "Hongguang Mini EV" ]
   }
  }
 }

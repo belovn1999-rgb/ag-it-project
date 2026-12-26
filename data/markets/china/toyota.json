@@ -1,0 +1,181 @@
+{
+ "make": "Toyota",
+ "native": "丰田",
+ "models": {
+  "Corolla Cross": {
+   "native": "卡罗拉锐放",
+   "aliases": [],
+   "keys": [ "Toyota > Corolla Cross > XG10 (FAW Toyota version)" ],
+   "gens": [
+    [ "Corolla Cross XG10", "all", 2021, null, "Corolla Cross", null ]
+   ],
+   "versions": [
+    [ 0, "hybrid_petrol", 1987, 0, 0, "a", "", 0, "", "", null, null ],
+    [ 0, "petrol", 1986, 171, 126, "a", "", 0, "", "", null, null ]
+   ],
+   "trims": [],
+   "bodies": [],
+   "proof": [
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": true,
+     "drive": false,
+     "names": [ "2.0L M20G-FXS" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": true,
+     "drive": false,
+     "names": [ "2.0L M20E-FKS" ]
+    }
+   ],
+   "notes": {
+    "skipped": [],
+    "bodies_without_seats": [
+     {
+      "gen": "Corolla Cross XG10",
+      "types": [ "suv" ]
+     }
+    ]
+   }
+  },
+  "Frontlander": {
+   "native": "锋兰达",
+   "aliases": [],
+   "keys": [ "Toyota > Frontlander > XG10 (GAC Toyota twin)" ],
+   "gens": [
+    [ "Frontlander XG10", "all", 2021, null, "Frontlander", 2025 ]
+   ],
+   "versions": [
+    [ 0, "hybrid_petrol", 1987, 0, 0, "a", "", 0, "", "", null, null ],
+    [ 0, "petrol", 1986, 171, 126, "a", "", 0, "", "", null, null ]
+   ],
+   "trims": [],
+   "bodies": [],
+   "proof": [
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": true,
+     "drive": false,
+     "names": [ "2.0L M20F-FXS" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": false,
+     "names": [ "2.0L M20C-FKS" ]
+    }
+   ],
+   "notes": {
+    "skipped": [],
+    "bodies_without_seats": [
+     {
+      "gen": "Frontlander XG10",
+      "types": [ "suv" ]
+     }
+    ]
+   }
+  },
+  "RAV4": {
+   "native": "荣放",
+   "aliases": [],
+   "keys": [ "Toyota > RAV4 > XA60 (China, FAW Toyota)", "Toyota > RAV4 > XA50 (China, FAW Toyota)", "Toyota > RAV4 > XA40 (China, FAW Toyota)" ],
+   "gens": [
+    [ "RAV4 XA60", "all", 2025, null, "RAV4", null ],
+    [ "RAV4 XA50", "all", 2019, 2025, "RAV4", null ],
+    [ "RAV4 XA40", "all", 2013, 2019, "RAV4", null ]
+   ],
+   "versions": [
+    [ 0, "hybrid_petrol", 0, 150, 112, "a", "", 0, "", "", null, null ],
+    [ 0, "hybrid_petrol", 0, 182, 136, "a", "", 0, "", "", null, null ],
+    [ 0, "petrol", 0, 171, 126, "", "", 0, "", "", null, null ],
+    [ 1, "hybrid_petrol", 0, 222, 163, "a", "", 0, "", "", null, null ],
+    [ 1, "petrol", 0, 0, 0, "", "", 0, "", "", null, null ],
+    [ 1, "plugin", 0, 0, 0, "a", "", 0, "", "", null, null ],
+    [ 2, "petrol", 0, 0, 0, "a", "", 0, "", "", null, null ],
+    [ 2, "petrol", 0, 0, 0, "m", "", 0, "", "", null, null ]
+   ],
+   "trims": [],
+   "bodies": [],
+   "proof": [
+    {
+     "engine": false,
+     "power": false,
+     "gearbox": false,
+     "drive": false,
+     "names": [ "2.0L M20G-FXS" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": true,
+     "drive": false,
+     "names": [ "2.5L A25A-FXS (detuned for China)" ]
+    },
+    {
+     "engine": false,
+     "power": false,
+     "gearbox": false,
+     "drive": false,
+     "names": [ "2.0L M20D-FKS" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": true,
+     "drive": false,
+     "names": [ "2.5L A25B-FXS (en powertrain table; infobox says A25F-FXS)" ]
+    },
+    {
+     "engine": false,
+     "power": false,
+     "gearbox": false,
+     "drive": false,
+     "names": [ "2.0L M20D-FKS", "2.5L A25G-FKS" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": true,
+     "drive": false,
+     "names": [ "2.5L A25F-FXS" ]
+    },
+    {
+     "engine": false,
+     "power": false,
+     "gearbox": false,
+     "drive": false,
+     "names": [ "2.0L 6ZR-FE", "2.5L 5AR-FE" ]
+    },
+    {
+     "engine": false,
+     "power": false,
+     "gearbox": false,
+     "drive": false,
+     "names": [ "2.0L 6ZR-FE", "2.5L 5AR-FE" ]
+    }
+   ],
+   "notes": {
+    "skipped": [],
+    "bodies_without_seats": [
+     {
+      "gen": "RAV4 XA60",
+      "types": [ "suv" ]
+     },
+     {
+      "gen": "RAV4 XA50",
+      "types": [ "suv" ]
+     },
+     {
+      "gen": "RAV4 XA40",
+      "types": [ "suv" ]
+     }
+    ]
+   }
+  }
+ }
+}

@@ -1,19 +1,155 @@
 [
- {"market": "korea", "brand": "Hyundai", "model": "Tucson", "generation": "NX4", "engine": "Smartstream G1.6 T-GDi Hybrid",
+ {
+  "market": "korea",
+  "brand": "Hyundai",
+  "model": "Tucson",
+  "generation": "NX4",
+  "engine": "Smartstream G1.6 T-GDi Hybrid",
   "replace": [
-   {"to": "2023-12", "phases": ["до рестайлинга"], "ps": 230, "drive": "FWD/AWD"},
-   {"from": "2023-12", "phases": ["рестайлинг"], "ps": 235, "drive": "FWD/AWD"}],
+   {
+    "to": "2023-12",
+    "phases": [
+     "до рестайлинга"
+    ],
+    "ps": 230,
+    "drive": "FWD/AWD"
+   },
+   {
+    "from": "2023-12",
+    "phases": [
+     "рестайлинг"
+    ],
+    "ps": 235,
+    "drive": "FWD/AWD"
+   }
+  ],
   "why": "один гибрид на обе фазы: после рестайлинга 235 л.с., до него 230; оба прайс-листа дают 2WD и AWD",
-  "sources": ["https://www.hyundai.com/contents/repn-car/catalog/tucson-hybrid-price.pdf",
-              "https://www.hyundai.com/contents/repn-car/catalog/tucson-hybrid-2026-price.pdf"]},
- {"market": "china", "brand": "Changan", "model": "CS75 Plus", "generation": "first generation (2013 debut, CS75)", "engine": "1.8T JL486ZQ2",
-  "replace": [{"ps": 177, "kw": 130, "gearbox": "6AT", "drive": "FWD/AWD"}],
+  "sources": [
+   "https://www.hyundai.com/contents/repn-car/catalog/tucson-hybrid-price.pdf",
+   "https://www.hyundai.com/contents/repn-car/catalog/tucson-hybrid-2026-price.pdf"
+  ]
+ },
+ {
+  "market": "china",
+  "brand": "Changan",
+  "model": "CS75 Plus",
+  "generation": "first generation (2013 debut, CS75)",
+  "engine": "1.8T JL486ZQ2",
+  "replace": [
+   {
+    "ps": 177,
+    "kw": 130,
+    "gearbox": "6AT",
+    "drive": "FWD/AWD"
+   }
+  ],
   "why": "таблицы завода 2015, 2016 и 2019 годов дают 1.8T только с 6AT и 130 кВт; механика в статье относится к 2.0 и 1.5T",
-  "sources": ["data/cn-tables/changan/cs75-g1-2015.json", "data/cn-tables/changan/cs75-g1-2016.json",
-              "data/cn-tables/changan/cs75-g1-2019-01.json"]},
- {"market": "china", "brand": "Geely", "model": "Preface", "generation": "FS11 (first generation)",
+  "sources": [
+   "data/cn-tables/changan/cs75-g1-2015.json",
+   "data/cn-tables/changan/cs75-g1-2016.json",
+   "data/cn-tables/changan/cs75-g1-2019-01.json"
+  ]
+ },
+ {
+  "market": "china",
+  "brand": "Geely",
+  "model": "Preface",
+  "generation": "FS11 (first generation)",
   "engine": "2.0T JLH-4G20TD, 187 hp, 300 Nm (2020 launch engine, shared with Lynk & Co 02)",
-  "replace": [{"ps": 190, "kw": 140, "cc": 1969}],
+  "replace": [
+   {
+    "ps": 190,
+    "kw": 140,
+    "cc": 1969
+   }
+  ],
   "why": "187 это английские hp; статьи пишут 190 PS (140 кВт), объём семейства 1969 см³",
-  "sources": ["https://en.wikipedia.org/wiki/Volvo_Engine_Architecture", "https://en.wikipedia.org/wiki/Geely_Xingrui"]}
+  "sources": [
+   "https://en.wikipedia.org/wiki/Volvo_Engine_Architecture",
+   "https://en.wikipedia.org/wiki/Geely_Xingrui"
+  ]
+ },
+ {
+  "market": "korea",
+  "brand": "Genesis",
+  "model": "G80",
+  "generation": "DH",
+  "engine": "Theta II 2.0 T-GDi (G4KL, 2017–2020)",
+  "replace": [],
+  "why": "Не продавался в Корее: в корейских прайс-листах G80 DH только 3.3, 3.8, дизель 2.2 и 3.3T; этот мотор — экспортный.",
+  "sources": [
+   "https://www.newswire.co.kr/newsRead.php?no=874448"
+  ]
+ },
+ {
+  "market": "korea",
+  "brand": "Genesis",
+  "model": "G80",
+  "generation": "DH",
+  "engine": "Tau 5.0 GDi (G8BE)",
+  "replace": [],
+  "why": "Не продавался в Корее: в корейских прайс-листах G80 DH только 3.3, 3.8, дизель 2.2 и 3.3T; этот мотор — экспортный.",
+  "sources": [
+   "https://www.newswire.co.kr/newsRead.php?no=874448"
+  ]
+ },
+ {
+  "market": "korea",
+  "brand": "KG Mobility",
+  "model": "Tivoli",
+  "generation": "X100 (X150 facelift)",
+  "engine": "1.2 e-XGi120T T-GDI I3",
+  "replace": [],
+  "why": "Не продавался в Корее: это мотор европейских машин (1197 куб. см); в корейских регистрациях Tivoli бензиновый только 1.5 и 1.6.",
+  "sources": [
+   "data/kr-jeju-registrations.json",
+   "data/model-engines.csv (autocentrum, Европа)"
+  ]
+ },
+ {
+  "market": "korea",
+  "brand": "KG Mobility",
+  "model": "Rexton",
+  "generation": "Y400 (Y450, Y461 facelifts)",
+  "engine": "2.0 e-XGDI 200T turbo (export only per ko)",
+  "replace": [],
+  "why": "Только на экспорт (так в ko.wikipedia).",
+  "sources": [
+   "https://ko.wikipedia.org/wiki/KG모빌리티의_차종_목록"
+  ]
+ },
+ {
+  "market": "china",
+  "brand": "Geely",
+  "model": "Preface",
+  "generation": "FS11 (first generation)",
+  "engine": "2.0T JLH-4G20TDH, 268 hp peak / 262 hp net, 400 Nm",
+  "replace": [
+   {
+    "ps": 272,
+    "kw": 200
+   }
+  ],
+  "why": "В статье en мощность в английских hp; в лошадиных силах это 272 (1 hp = 0,7457 кВт).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Geely_Preface"
+  ]
+ },
+ {
+  "market": "china",
+  "brand": "Geely",
+  "model": "Preface",
+  "generation": "FS11 (first generation)",
+  "engine": "2.0T BHE20-PFZ (TCR), 286 hp peak / 275 hp net",
+  "replace": [
+   {
+    "ps": 290,
+    "kw": 213
+   }
+  ],
+  "why": "В статье en мощность в английских hp; в лошадиных силах это 290 (1 hp = 0,7457 кВт).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Geely_Preface"
+  ]
+ }
 ]

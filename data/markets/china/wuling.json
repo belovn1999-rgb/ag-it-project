@@ -1,0 +1,66 @@
+{
+ "make": "Wuling",
+ "native": "五菱",
+ "models": {
+  "Hongguang Mini EV": {
+   "native": "宏光MINIEV",
+   "aliases": [],
+   "keys": [ "Wuling > Hongguang Mini EV > Second generation (E110C, marketed as fourth)", "Wuling > Hongguang Mini EV > First generation (E50)" ],
+   "gens": [
+    [ "Hongguang Mini EV II", "all", 2025, null, "Hongguang Mini EV", 2026 ],
+    [ "Hongguang Mini EV I", "all", 2020, null, "Hongguang Mini EV", 2021 ]
+   ],
+   "versions": [
+    [ 0, "electric", 0, 41, 30, "", "r", 0, "", "", null, null ],
+    [ 1, "electric", 0, 27, 20, "", "r", 0, "", "", null, null ],
+    [ 1, "electric", 0, 41, 30, "", "r", 0, "", "", null, null ]
+   ],
+   "trims": [
+    [
+     2020,
+     null,
+     [ "Macaron", "Cabrio" ],
+     [],
+     [ "GameBoy Edition" ]
+    ]
+   ],
+   "bodies": [],
+   "proof": [
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": false,
+     "drive": true,
+     "names": [ "Motor 15–30 kW, 9.2/13.8/16.2/25.1/26 kWh LFP, range 120–280 km" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": false,
+     "drive": true,
+     "names": [ "Motor peak 20 kW, 85 Nm, 9.2/9.3 kWh (NEDC 120 km) or 13.8 kWh (170 km); battery options up to 26.5 kWh (CLTC ~280 km)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": false,
+     "drive": true,
+     "names": [ "Motor 30 kW (40 hp), 110 Nm optional (Macaron; 26.5 kWh)" ]
+    }
+   ],
+   "notes": {
+    "skipped": [],
+    "bodies_without_seats": [
+     {
+      "gen": "Hongguang Mini EV II",
+      "types": [ "hatchback" ]
+     },
+     {
+      "gen": "Hongguang Mini EV I",
+      "types": [ "hatchback", "cabrio" ]
+     }
+    ]
+   }
+  }
+ }
+}

@@ -2,6 +2,1849 @@
  "make": "Kia",
  "native": "기아",
  "models": {
+  "Bongo III": {
+   "native": "봉고 Ⅲ",
+   "aliases": [],
+   "keys": [ "Kia > Bongo III > PU (4th gen)", "Kia > Bongo III > PU (4th gen)" ],
+   "gens": [
+    [ "Bongo III PU", "fl", 2012, 2019, "Bongo III", null ],
+    [ "Bongo III PU", "pre", 2004, 2012, "Bongo III", null ]
+   ],
+   "versions": [
+    [ 0, "diesel", 0, 133, 98, "a", "4", 0, "", "", 2012, 2019 ],
+    [ 0, "diesel", 0, 133, 98, "a", "r", 0, "", "", 2012, 2019 ],
+    [ 0, "diesel", 0, 133, 98, "m", "4", 0, "", "", 2012, 2019 ],
+    [ 0, "diesel", 0, 133, 98, "m", "r", 0, "", "", 2012, 2019 ],
+    [ 0, "lpg", 0, 159, 117, "", "r", 0, "", "", 2012, 2019 ],
+    [ 0, "lpg", 2469, 0, 0, "m", "r", 0, "", "", 2023, null ],
+    [ 1, "diesel", 2902, 123, 90, "", "4", 0, "", "", 2004, 2012 ],
+    [ 1, "diesel", 2902, 123, 90, "", "r", 0, "", "", 2004, 2012 ],
+    [ 1, "lpg", 0, 159, 117, "", "r", 0, "", "", 2009, 2012 ]
+   ],
+   "trims": [
+    [
+     2004,
+     null,
+     [ "GL", "GLS", "GL Light" ],
+     [],
+     []
+    ]
+   ],
+   "bodies": [],
+   "proof": [
+    {
+     "engine": false,
+     "power": false,
+     "gearbox": false,
+     "drive": false,
+     "names": [ "A2 2.5 CRDi (Euro 5 from 2012, Euro 6 from MY2017)" ]
+    },
+    {
+     "engine": false,
+     "power": false,
+     "gearbox": false,
+     "drive": false,
+     "names": [ "A2 2.5 CRDi (Euro 5 from 2012, Euro 6 from MY2017)" ]
+    },
+    {
+     "engine": false,
+     "power": false,
+     "gearbox": false,
+     "drive": false,
+     "names": [ "A2 2.5 CRDi (Euro 5 from 2012, Euro 6 from MY2017)" ]
+    },
+    {
+     "engine": false,
+     "power": false,
+     "gearbox": false,
+     "drive": false,
+     "names": [ "A2 2.5 CRDi (Euro 5 from 2012, Euro 6 from MY2017)" ]
+    },
+    {
+     "engine": false,
+     "power": false,
+     "gearbox": false,
+     "drive": false,
+     "names": [ "Theta 2.4 LPI" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Theta 2.5 turbo LPG" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": false,
+     "drive": false,
+     "names": [ "J 2.9 CRDi (J3)" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": false,
+     "drive": false,
+     "names": [ "J 2.9 CRDi (J3)" ]
+    },
+    {
+     "engine": false,
+     "power": false,
+     "gearbox": false,
+     "drive": false,
+     "names": [ "Theta 2.4 LPI" ]
+    }
+   ],
+   "notes": {
+    "skipped": [],
+    "bodies_without_seats": [
+     {
+      "gen": "Bongo III PU",
+      "types": [ "other" ]
+     }
+    ]
+   }
+  },
+  "Carnival": {
+   "native": "카니발",
+   "aliases": [],
+   "keys": [ "Kia > Carnival > KA4", "Kia > Carnival > KA4", "Kia > Carnival > YP", "Kia > Carnival > YP", "Kia > Carnival > VQ" ],
+   "gens": [
+    [ "Carnival KA4", "fl", 2023, null, "Carnival", null ],
+    [ "Carnival KA4", "pre", 2020, 2023, "Carnival", null ],
+    [ "Carnival YP", "fl", 2018, 2020, "Carnival", null ],
+    [ "Carnival YP", "pre", 2014, 2018, "Carnival", null ],
+    [ "Carnival VQ", "all", 2005, 2010, "Carnival", null ]
+   ],
+   "versions": [
+    [ 0, "diesel", 2151, 202, 149, "a", "f", 0, "", "", 2023, 2025 ],
+    [ 0, "hybrid_petrol", 1598, 245, 180, "a", "f", 0, "", "", 2023, null ],
+    [ 0, "petrol", 3470, 294, 216, "a", "f", 0, "", "", 2023, null ],
+    [ 1, "diesel", 2151, 202, 149, "a", "f", 0, "", "", 2020, 2023 ],
+    [ 1, "petrol", 3470, 294, 216, "a", "f", 0, "", "", 2020, 2023 ],
+    [ 2, "diesel", 2199, 202, 149, "a", "f", 0, "", "", 2018, 2020 ],
+    [ 2, "petrol", 3342, 280, 206, "a", "f", 0, "", "", 2018, 2020 ],
+    [ 3, "diesel", 2199, 202, 149, "a", "f", 0, "", "", 2014, 2018 ],
+    [ 3, "petrol", 3342, 280, 206, "a", "f", 0, "", "", 2015, 2018 ],
+    [ 4, "diesel", 2199, 197, 145, "a", "f", 0, "", "", 2010, 2010 ],
+    [ 4, "diesel", 2199, 197, 145, "m", "f", 0, "", "", 2010, 2010 ],
+    [ 4, "diesel", 2902, 170, 125, "a", "f", 0, "", "", 2005, 2010 ],
+    [ 4, "diesel", 2902, 170, 125, "m", "f", 0, "", "", 2005, 2010 ],
+    [ 4, "lpg", 2656, 161, 118, "a", "f", 0, "", "", 2007, 2010 ],
+    [ 4, "petrol", 3470, 275, 202, "a", "f", 0, "", "", 2010, 2010 ]
+   ],
+   "trims": [
+    [
+     2020,
+     null,
+     [ "Prestige", "Noblesse", "Signature", "Gravity", "Hi-Limousine", "High Roof" ],
+     [ "X-Line" ],
+     [ "Black Edition" ]
+    ],
+    [
+     2014,
+     2020,
+     [ "Deluxe", "Luxury", "Prestige", "Noblesse", "Noblesse Special", "Magic Space", "VIP", "President", "Outdoor", "Hi-Limousine" ],
+     [],
+     []
+    ],
+    [
+     2005,
+     2014,
+     [ "GX", "GX 그랜드 팩", "GLX", "리미티드", "프레지던트", "하이 리무진 GX", "하이 리무진 GLX", "이지 무브 GLX 8인승 크레인 장착형", "이지 무브 GLX 11인승", "리무진 GLX", "리무진 프레지던트", "하이 리무진 기본형", "하이 리무진 고급형", "스페셜" ],
+     [],
+     []
+    ]
+   ],
+   "bodies": [
+    [
+     0,
+     [ "van_minibus" ],
+     5,
+     5,
+     4,
+     11,
+     0
+    ],
+    [
+     1,
+     [ "van_minibus" ],
+     5,
+     5,
+     4,
+     11,
+     0
+    ],
+    [
+     2,
+     [ "van_minibus" ],
+     5,
+     5,
+     7,
+     11,
+     0
+    ],
+    [
+     3,
+     [ "van_minibus" ],
+     5,
+     5,
+     7,
+     11,
+     0
+    ],
+    [
+     4,
+     [ "van_minibus" ],
+     5,
+     5,
+     7,
+     11,
+     0
+    ]
+   ],
+   "proof": [
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": false,
+     "drive": false,
+     "names": [ "Smartstream D2.2 CRDi" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Smartstream G1.6 T-GDi Hybrid" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Smartstream G3.5 GDi V6" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": false,
+     "drive": false,
+     "names": [ "Smartstream D2.2 CRDi" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Smartstream G3.5 GDi V6" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "R 2.2 VGT (D4HB)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Lambda II 3.3 GDi (G6DH)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "R 2.2 VGT (D4HB)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Lambda II 3.3 GDi (G6DH)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "R 2.2 VGT (D4HB)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "R 2.2 VGT (D4HB)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "J 2.9 VGT CRDi (J3)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "J 2.9 VGT CRDi (J3)" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": false,
+     "drive": false,
+     "names": [ "Mu 2.7 V6 LPI (L6EA)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Lambda 3.5 V6 (G6DC)" ]
+    }
+   ],
+   "notes": {
+    "skipped": [],
+    "bodies_without_seats": []
+   }
+  },
+  "K3": {
+   "native": "K3",
+   "aliases": [],
+   "keys": [ "Kia > K3 > BD", "Kia > K3 > BD", "Kia > K3 > YD", "Kia > K3 > YD" ],
+   "gens": [
+    [ "K3 BD", "fl", 2021, 2024, "K3", null ],
+    [ "K3 BD", "pre", 2018, 2021, "K3", null ],
+    [ "K3 YD", "fl", 2015, 2018, "K3", null ],
+    [ "K3 YD", "pre", 2012, 2015, "K3", null ]
+   ],
+   "versions": [
+    [ 0, "petrol", 1591, 204, 150, "a", "f", 0, "", "", 2021, 2024 ],
+    [ 0, "petrol", 1591, 204, 150, "m", "f", 0, "", "", 2021, 2024 ],
+    [ 0, "petrol", 1598, 123, 90, "a", "f", 0, "", "", 2021, 2024 ],
+    [ 1, "diesel", 1598, 136, 100, "a", "f", 0, "", "", 2018, 2021 ],
+    [ 1, "petrol", 1591, 204, 150, "a", "f", 0, "", "", 2018, 2021 ],
+    [ 1, "petrol", 1591, 204, 150, "m", "f", 0, "", "", 2018, 2021 ],
+    [ 1, "petrol", 1598, 123, 90, "a", "f", 0, "", "", 2018, 2021 ],
+    [ 2, "diesel", 1582, 136, 100, "a", "f", 0, "", "", 2015, 2018 ],
+    [ 2, "petrol", 1591, 132, 97, "a", "f", 0, "", "", 2015, 2018 ],
+    [ 2, "petrol", 1591, 132, 97, "m", "f", 0, "", "", 2015, 2018 ],
+    [ 2, "petrol", 1591, 204, 150, "a", "f", 0, "", "", 2016, 2017 ],
+    [ 2, "petrol", 1591, 204, 150, "m", "f", 0, "", "", 2016, 2017 ]
+   ],
+   "trims": [
+    [
+     2018,
+     2024,
+     [ "트렌디", "스탠다드", "럭셔리", "프레스티지", "노블레스", "시그니처", "GT 베이직", "GT 플러스" ],
+     [],
+     []
+    ],
+    [
+     2012,
+     2018,
+     [ "디럭스", "트렌디", "트렌디 스타일", "럭셔리", "프레스티지", "프레스티지 스페셜", "노블레스" ],
+     [],
+     []
+    ]
+   ],
+   "bodies": [
+    [
+     0,
+     [ "limousine", "hatchback" ],
+     4,
+     4,
+     5,
+     5,
+     0
+    ],
+    [
+     1,
+     [ "limousine", "hatchback" ],
+     4,
+     4,
+     5,
+     5,
+     0
+    ],
+    [
+     2,
+     [ "limousine", "hatchback", "coupe" ],
+     4,
+     4,
+     5,
+     5,
+     0
+    ],
+    [
+     3,
+     [ "limousine", "hatchback", "coupe" ],
+     4,
+     4,
+     5,
+     5,
+     0
+    ]
+   ],
+   "proof": [
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Gamma 1.6 T-GDi (G4FJ)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Gamma 1.6 T-GDi (G4FJ)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Smartstream G1.6 MPI (G4FM)" ]
+    },
+    {
+     "engine": false,
+     "power": false,
+     "gearbox": false,
+     "drive": false,
+     "names": [ "Smartstream D1.6 U III (D4FE)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Gamma 1.6 T-GDi (G4FJ)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Gamma 1.6 T-GDi (G4FJ)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Smartstream G1.6 MPI (G4FM)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": false,
+     "drive": true,
+     "names": [ "U II 1.6 VGT (D4FB)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Gamma 1.6 GDi (G4FD)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Gamma 1.6 GDi (G4FD)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Gamma 1.6 T-GDi (G4FJ)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Gamma 1.6 T-GDi (G4FJ)" ]
+    }
+   ],
+   "notes": {
+    "skipped": [],
+    "bodies_without_seats": []
+   }
+  },
+  "K5": {
+   "native": "K5",
+   "aliases": [],
+   "keys": [ "Kia > K5 > DL3", "Kia > K5 > DL3", "Kia > K5 > JF", "Kia > K5 > JF", "Kia > K5 > TF", "Kia > K5 > TF" ],
+   "gens": [
+    [ "K5 DL3", "fl", 2023, null, "K5", null ],
+    [ "K5 DL3", "pre", 2019, 2023, "K5", null ],
+    [ "K5 JF", "fl", 2018, 2021, "K5", null ],
+    [ "K5 JF", "pre", 2015, 2018, "K5", null ],
+    [ "K5 TF", "fl", 2013, 2015, "K5", null ],
+    [ "K5 TF", "pre", 2010, 2013, "K5", null ]
+   ],
+   "versions": [
+    [ 0, "hybrid_petrol", 1999, 152, 112, "a", "f", 0, "", "", 2023, null ],
+    [ 0, "lpg", 1999, 146, 107, "a", "f", 0, "", "", 2023, null ],
+    [ 0, "petrol", 1598, 180, 132, "a", "f", 0, "", "", 2023, null ],
+    [ 0, "petrol", 1999, 160, 118, "a", "f", 0, "", "", 2023, null ],
+    [ 1, "hybrid_petrol", 1999, 152, 112, "a", "f", 0, "", "", 2020, 2023 ],
+    [ 1, "lpg", 1999, 146, 107, "a", "f", 0, "", "", 2019, 2023 ],
+    [ 1, "petrol", 1598, 180, 132, "a", "f", 0, "", "", 2019, 2023 ],
+    [ 1, "petrol", 1999, 160, 118, "a", "f", 0, "", "", 2019, 2023 ],
+    [ 2, "diesel", 1685, 141, 104, "a", "f", 0, "", "", 2018, 2019 ],
+    [ 2, "hybrid_petrol", 1999, 156, 115, "a", "f", 0, "", "", 2018, 2020 ],
+    [ 2, "lpg", 1999, 153, 113, "a", "f", 0, "", "", 2018, 2021 ],
+    [ 2, "lpg", 1999, 153, 113, "m", "f", 0, "", "", 2018, 2021 ],
+    [ 2, "petrol", 1591, 180, 132, "a", "f", 0, "", "", 2018, 2019 ],
+    [ 3, "diesel", 1685, 141, 104, "a", "f", 0, "", "", 2015, 2018 ],
+    [ 3, "hybrid_petrol", 1999, 156, 115, "a", "f", 0, "", "", 2015, 2018 ],
+    [ 3, "lpg", 1999, 153, 113, "a", "f", 0, "", "", 2015, 2018 ],
+    [ 3, "lpg", 1999, 153, 113, "m", "f", 0, "", "", 2015, 2018 ],
+    [ 3, "petrol", 1591, 180, 132, "a", "f", 0, "", "", 2015, 2018 ],
+    [ 3, "petrol", 1998, 245, 180, "a", "f", 0, "", "", 2015, 2018 ],
+    [ 3, "petrol", 1999, 168, 124, "a", "f", 0, "", "", 2015, 2018 ],
+    [ 3, "plugin", 1999, 156, 115, "a", "f", 0, "", "", 2016, 2018 ],
+    [ 4, "hybrid_petrol", 1999, 150, 110, "a", "f", 0, "", "", 2013, 2015 ],
+    [ 4, "lpg", 1999, 157, 115, "a", "f", 0, "", "", 2013, 2015 ],
+    [ 4, "lpg", 1999, 157, 115, "m", "f", 0, "", "", 2013, 2015 ],
+    [ 4, "petrol", 1998, 271, 199, "a", "f", 0, "", "", 2013, 2015 ],
+    [ 4, "petrol", 1999, 172, 127, "a", "f", 0, "", "", 2013, 2015 ],
+    [ 4, "petrol", 1999, 172, 127, "m", "f", 0, "", "", 2013, 2015 ],
+    [ 5, "hybrid_petrol", 1999, 150, 110, "a", "f", 0, "", "", 2011, 2013 ],
+    [ 5, "lpg", 1998, 144, 106, "a", "f", 0, "", "", 2010, 2011 ],
+    [ 5, "lpg", 1998, 144, 106, "m", "f", 0, "", "", 2010, 2011 ],
+    [ 5, "lpg", 1999, 157, 115, "a", "f", 0, "", "", 2011, 2013 ],
+    [ 5, "lpg", 1999, 157, 115, "m", "f", 0, "", "", 2011, 2013 ],
+    [ 5, "petrol", 1998, 165, 121, "a", "f", 0, "", "", 2010, 2012 ],
+    [ 5, "petrol", 1998, 165, 121, "m", "f", 0, "", "", 2010, 2012 ],
+    [ 5, "petrol", 1998, 271, 199, "a", "f", 0, "", "", 2011, 2013 ],
+    [ 5, "petrol", 1999, 172, 127, "a", "f", 0, "", "", 2012, 2013 ],
+    [ 5, "petrol", 1999, 172, 127, "m", "f", 0, "", "", 2012, 2013 ],
+    [ 5, "petrol", 2359, 201, 148, "a", "f", 0, "", "", 2010, 2011 ]
+   ],
+   "trims": [
+    [
+     2019,
+     null,
+     [ "스탠다드", "트렌디", "스마트 셀렉션", "프레스티지", "베스트 셀렉션", "노블레스", "시그니처" ],
+     [],
+     []
+    ],
+    [
+     2015,
+     2021,
+     [ "디럭스", "럭셔리", "프레스티지", "스페셜 에디션", "노블레스", "노블레스 스페셜", "시그니처", "인텔리전트" ],
+     [ "GT-Line" ],
+     []
+    ],
+    [
+     2010,
+     2015,
+     [ "디럭스", "럭셔리", "트렌디", "스페셜", "프레스티지", "노블레스" ],
+     [],
+     []
+    ]
+   ],
+   "bodies": [
+    [
+     0,
+     [ "limousine" ],
+     4,
+     4,
+     5,
+     5,
+     0
+    ],
+    [
+     1,
+     [ "limousine" ],
+     4,
+     4,
+     5,
+     5,
+     0
+    ],
+    [
+     2,
+     [ "limousine" ],
+     4,
+     4,
+     5,
+     5,
+     0
+    ],
+    [
+     3,
+     [ "limousine" ],
+     4,
+     4,
+     5,
+     5,
+     0
+    ],
+    [
+     4,
+     [ "limousine" ],
+     4,
+     4,
+     5,
+     5,
+     0
+    ],
+    [
+     5,
+     [ "limousine" ],
+     4,
+     4,
+     5,
+     5,
+     0
+    ]
+   ],
+   "proof": [
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Smartstream G2.0 GDi (G4NR) + 38.6 kW motor" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Smartstream L2.0 LPi (L4NB)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Smartstream G1.6 T-GDi" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Smartstream G2.0 MPI CVVL (G4NM)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Smartstream G2.0 GDi (G4NR) + 38.6 kW motor" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Smartstream L2.0 LPi (L4NB)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Smartstream G1.6 T-GDi" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Smartstream G2.0 MPI CVVL (G4NM)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "U II 1.7 VGT (D4FD)" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Nu 2.0 GDi (G4NG) + 38 kW motor" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Nu 2.0 LPI (L4NA)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Nu 2.0 LPI (L4NA)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Gamma 1.6 T-GDi (G4FJ)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "U II 1.7 VGT (D4FD)" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Nu 2.0 GDi (G4NG) + 38 kW motor" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Nu 2.0 LPI (L4NA)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Nu 2.0 LPI (L4NA)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Gamma 1.6 T-GDi (G4FJ)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Theta II 2.0 T-GDi (G4KH)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": false,
+     "drive": true,
+     "names": [ "Nu 2.0 MPI CVVL (G4ND)" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Nu 2.0 GDi (G4NG) + 50 kW motor, 9.8 kWh" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Nu 2.0 MPI (G4NE) + 35 kW motor (K5 하이브리드 500h)" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": false,
+     "drive": true,
+     "names": [ "Nu 2.0 LPI (L4NA)" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": false,
+     "drive": true,
+     "names": [ "Nu 2.0 LPI (L4NA)" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Theta II 2.0 T-GDi (G4KH)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Nu 2.0 MPI CVVL (G4ND)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Nu 2.0 MPI CVVL (G4ND)" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Nu 2.0 MPI (G4NE) + 35 kW motor (K5 하이브리드 500h)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": false,
+     "drive": true,
+     "names": [ "Theta 2.0 LPI (L4KA)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": false,
+     "drive": true,
+     "names": [ "Theta 2.0 LPI (L4KA)" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": false,
+     "drive": true,
+     "names": [ "Nu 2.0 LPI (L4NA)" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": false,
+     "drive": true,
+     "names": [ "Nu 2.0 LPI (L4NA)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Theta II 2.0 MPI (G4KD)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Theta II 2.0 MPI (G4KD)" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Theta II 2.0 T-GDi (G4KH)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Nu 2.0 MPI CVVL (G4ND)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Nu 2.0 MPI CVVL (G4ND)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Theta II 2.4 GDi (G4KJ)" ]
+    }
+   ],
+   "notes": {
+    "skipped": [],
+    "bodies_without_seats": []
+   }
+  },
+  "K7": {
+   "native": "K7",
+   "aliases": [],
+   "keys": [ "Kia > K7 > YG", "Kia > K7 > YG", "Kia > K7 > VG", "Kia > K7 > VG" ],
+   "gens": [
+    [ "K7 YG", "fl", 2019, 2021, "K7", null ],
+    [ "K7 YG", "pre", 2016, 2019, "K7", null ],
+    [ "K7 VG", "fl", 2012, 2016, "K7", null ],
+    [ "K7 VG", "pre", 2009, 2011, "K7", null ]
+   ],
+   "versions": [
+    [ 0, "diesel", 2199, 202, 149, "a", "f", 0, "", "", 2019, 2020 ],
+    [ 0, "hybrid_petrol", 2359, 159, 117, "a", "f", 0, "", "", 2019, 2021 ],
+    [ 0, "petrol", 2497, 198, 146, "a", "f", 0, "", "", 2019, 2021 ],
+    [ 1, "diesel", 2199, 202, 149, "a", "f", 0, "", "", 2016, 2019 ],
+    [ 1, "hybrid_petrol", 2359, 159, 117, "a", "f", 0, "", "", 2016, 2019 ],
+    [ 1, "lpg", 2999, 235, 173, "a", "f", 0, "", "", 2016, 2019 ],
+    [ 1, "petrol", 2359, 190, 140, "a", "f", 0, "", "", 2016, 2019 ],
+    [ 1, "petrol", 2999, 266, 196, "a", "f", 0, "", "", 2016, 2019 ],
+    [ 1, "petrol", 3342, 290, 213, "a", "f", 0, "", "", 2016, 2019 ],
+    [ 2, "hybrid_petrol", 2359, 159, 117, "a", "f", 0, "", "", 2013, 2016 ],
+    [ 2, "lpg", 2999, 235, 173, "a", "f", 0, "", "", 2012, 2016 ],
+    [ 2, "petrol", 2359, 201, 148, "a", "f", 0, "", "", 2012, 2016 ],
+    [ 2, "petrol", 2999, 270, 199, "a", "f", 0, "", "", 2012, 2016 ],
+    [ 2, "petrol", 3342, 290, 213, "a", "f", 0, "", "", 2012, 2016 ],
+    [ 3, "lpg", 2656, 165, 121, "a", "f", 0, "", "", 2009, 2011 ],
+    [ 3, "petrol", 2359, 180, 132, "a", "f", 0, "", "", 2009, 2011 ],
+    [ 3, "petrol", 2656, 200, 147, "a", "f", 0, "", "", 2009, 2011 ],
+    [ 3, "petrol", 3470, 290, 213, "a", "f", 0, "", "", 2009, 2011 ]
+   ],
+   "trims": [
+    [
+     2016,
+     2021,
+     [ "디럭스", "럭셔리", "프레스티지", "노블레스", "노블레스 스페셜", "리미티드", "리미티드 에디션", "리미티드 플러스" ],
+     [],
+     []
+    ],
+    [
+     2009,
+     2016,
+     [ "기본형", "디럭스", "럭셔리", "프레스티지", "프레스티지 스페셜", "노블레스" ],
+     [],
+     []
+    ]
+   ],
+   "bodies": [
+    [
+     0,
+     [ "limousine" ],
+     4,
+     4,
+     5,
+     5,
+     0
+    ],
+    [
+     1,
+     [ "limousine" ],
+     4,
+     4,
+     5,
+     5,
+     0
+    ],
+    [
+     2,
+     [ "limousine" ],
+     4,
+     4,
+     5,
+     5,
+     0
+    ],
+    [
+     3,
+     [ "limousine" ],
+     4,
+     4,
+     5,
+     5,
+     0
+    ]
+   ],
+   "proof": [
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "R 2.2 VGT (D4HB)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Theta II 2.4 MPI (G4KK) + 38 kW motor" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Smartstream G2.5 GDi/MPI (K7 프리미어)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "R 2.2 VGT (D4HB)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Theta II 2.4 MPI (G4KK) + 38 kW motor" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Lambda II 3.0 LPI (L6DB)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Theta II 2.4 GDi (G4KJ)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Lambda II 3.0 GDi (G6DG)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Lambda II 3.3 GDi (G6DM)" ]
+    },
+    {
+     "engine": false,
+     "power": false,
+     "gearbox": false,
+     "drive": false,
+     "names": [ "Theta II 2.4 MPI (G4KK) + 35 kW motor (K7 하이브리드 700h)" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": false,
+     "drive": false,
+     "names": [ "Lambda 3.0 LPI (L6DB)" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": false,
+     "drive": false,
+     "names": [ "Theta II 2.4 GDi (G4KJ)" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": false,
+     "drive": true,
+     "names": [ "Lambda II 3.0 GDi (G6DG)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Lambda 3.3 GDi (G6DH)" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": false,
+     "drive": false,
+     "names": [ "Mu 2.7 LPI (L6EA)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": false,
+     "drive": true,
+     "names": [ "Theta II 2.4 MPI (G4KE)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": false,
+     "drive": true,
+     "names": [ "Mu 2.7 MPI (G6EA)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": false,
+     "drive": true,
+     "names": [ "Lambda II 3.5 MPI (G6DC)" ]
+    }
+   ],
+   "notes": {
+    "skipped": [],
+    "bodies_without_seats": []
+   }
+  },
+  "K8": {
+   "native": "K8",
+   "aliases": [],
+   "keys": [ "Kia > K8 > GL3", "Kia > K8 > GL3" ],
+   "gens": [
+    [ "K8 GL3", "fl", 2024, null, "K8", null ],
+    [ "K8 GL3", "pre", 2021, 2024, "K8", null ]
+   ],
+   "versions": [
+    [ 0, "hybrid_petrol", 1598, 180, 132, "a", "f", 0, "", "", 2024, null ],
+    [ 0, "lpg", 3470, 240, 177, "a", "f", 0, "", "", 2024, null ],
+    [ 0, "petrol", 2497, 198, 146, "a", "f", 0, "", "", 2024, null ],
+    [ 0, "petrol", 3470, 300, 221, "a", "4", 0, "", "", 2024, null ],
+    [ 0, "petrol", 3470, 300, 221, "a", "f", 0, "", "", 2024, null ],
+    [ 1, "hybrid_petrol", 1598, 180, 132, "a", "f", 0, "", "", 2021, 2024 ],
+    [ 1, "lpg", 3470, 240, 177, "a", "f", 0, "", "", 2021, 2024 ],
+    [ 1, "petrol", 2497, 198, 146, "a", "f", 0, "", "", 2021, 2024 ],
+    [ 1, "petrol", 3470, 300, 221, "a", "4", 0, "", "", 2021, 2024 ],
+    [ 1, "petrol", 3470, 300, 221, "a", "f", 0, "", "", 2021, 2024 ]
+   ],
+   "trims": [
+    [
+     2021,
+     null,
+     [ "노블레스 라이트", "베스트 셀렉션", "프레스티지", "노블레스", "시그니처", "시그니처 블랙", "플래티넘" ],
+     [],
+     []
+    ]
+   ],
+   "bodies": [
+    [
+     0,
+     [ "limousine" ],
+     4,
+     4,
+     5,
+     5,
+     0
+    ],
+    [
+     1,
+     [ "limousine" ],
+     4,
+     4,
+     5,
+     5,
+     0
+    ]
+   ],
+   "proof": [
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Smartstream G1.6 T-GDi HEV (44.2 kW motor)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Smartstream L3.5 V6 LPi" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Smartstream G2.5 GDi" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Smartstream G3.5 V6 GDi" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Smartstream G3.5 V6 GDi" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Smartstream G1.6 T-GDi HEV (44.2 kW motor)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Smartstream L3.5 V6 LPi" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Smartstream G2.5 GDi" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Smartstream G3.5 V6 GDi" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Smartstream G3.5 V6 GDi" ]
+    }
+   ],
+   "notes": {
+    "skipped": [],
+    "bodies_without_seats": []
+   }
+  },
+  "Mohave": {
+   "native": "모하비",
+   "aliases": [],
+   "keys": [ "Kia > Mohave > HM", "Kia > Mohave > HM" ],
+   "gens": [
+    [ "Mohave HM", "fl", 2016, 2019, "Mohave", null ],
+    [ "Mohave HM", "pre", 2008, 2015, "Mohave", null ]
+   ],
+   "versions": [
+    [ 0, "diesel", 2959, 260, 191, "a", "4", 0, "", "", 2016, 2019 ],
+    [ 0, "diesel", 2959, 260, 191, "a", "r", 0, "", "", 2016, 2019 ],
+    [ 1, "diesel", 2959, 250, 184, "a", "4", 0, "", "", 2008, 2011 ],
+    [ 1, "diesel", 2959, 250, 184, "a", "r", 0, "", "", 2008, 2011 ],
+    [ 1, "diesel", 2959, 260, 191, "a", "4", 0, "", "", 2011, 2015 ],
+    [ 1, "diesel", 2959, 260, 191, "a", "r", 0, "", "", 2011, 2015 ],
+    [ 1, "petrol", 3778, 274, 202, "a", "r", 0, "", "", 2008, 2015 ],
+    [ 1, "petrol", 4627, 340, 250, "a", "4", 0, "", "", 2008, 2015 ]
+   ],
+   "trims": [
+    [
+     2008,
+     2024,
+     [ "Noblesse", "VIP", "President", "Gravity" ],
+     [],
+     []
+    ]
+   ],
+   "bodies": [
+    [
+     0,
+     [ "suv" ],
+     5,
+     5,
+     5,
+     7,
+     0
+    ],
+    [
+     1,
+     [ "suv" ],
+     5,
+     5,
+     5,
+     7,
+     0
+    ]
+   ],
+   "proof": [
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "S II 3.0 V6 E-VGT (D6EB)" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "S II 3.0 V6 E-VGT (D6EB)" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": false,
+     "drive": true,
+     "names": [ "S 3.0 V6 E-VGT (D6EA)" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": false,
+     "drive": true,
+     "names": [ "S 3.0 V6 E-VGT (D6EA)" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "S II 3.0 V6 E-VGT (D6EB)" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "S II 3.0 V6 E-VGT (D6EB)" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Lambda 3.8 V6 MPI (G6DA)" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Tau 4.6 V8 MPI (G8BA)" ]
+    }
+   ],
+   "notes": {
+    "skipped": [],
+    "bodies_without_seats": []
+   }
+  },
+  "Morning": {
+   "native": "모닝",
+   "aliases": [],
+   "keys": [ "Kia > Morning > JA", "Kia > Morning > JA", "Kia > Morning > TA", "Kia > Morning > TA", "Kia > Morning > SA", "Kia > Morning > SA" ],
+   "gens": [
+    [ "Morning JA", "fl", 2020, 2023, "Morning", null ],
+    [ "Morning JA", "pre", 2017, 2020, "Morning", null ],
+    [ "Morning TA", "fl", 2015, 2017, "Morning", null ],
+    [ "Morning TA", "pre", 2011, 2015, "Morning", null ],
+    [ "Morning SA", "fl", 2008, 2009, "Morning", null ],
+    [ "Morning SA", "pre", 2004, 2008, "Morning", null ]
+   ],
+   "versions": [
+    [ 0, "petrol", 998, 76, 56, "a", "f", 0, "", "", 2020, 2023 ],
+    [ 1, "lpg", 998, 74, 54, "a", "f", 0, "", "", 2017, 2020 ],
+    [ 1, "lpg", 998, 74, 54, "m", "f", 0, "", "", 2017, 2020 ],
+    [ 1, "petrol", 998, 76, 56, "a", "f", 0, "", "", 2017, 2020 ],
+    [ 1, "petrol", 998, 76, 56, "m", "f", 0, "", "", 2017, 2020 ],
+    [ 1, "petrol", 998, 100, 74, "a", "f", 0, "", "", 2017, 2019 ],
+    [ 2, "lpg", 998, 78, 57, "a", "f", 0, "", "", 2015, 2017 ],
+    [ 2, "lpg", 998, 78, 57, "m", "f", 0, "", "", 2015, 2017 ],
+    [ 2, "petrol", 998, 78, 57, "a", "f", 0, "", "", 2015, 2017 ],
+    [ 2, "petrol", 998, 78, 57, "m", "f", 0, "", "", 2015, 2017 ],
+    [ 2, "petrol", 998, 106, 78, "a", "f", 0, "", "", 2015, 2017 ],
+    [ 3, "lpg", 998, 82, 60, "a", "f", 0, "", "", 2011, 2015 ],
+    [ 3, "lpg", 998, 82, 60, "m", "f", 0, "", "", 2011, 2015 ],
+    [ 3, "petrol", 998, 80, 59, "a", "f", 0, "", "", 2012, 2015 ],
+    [ 3, "petrol", 998, 82, 60, "a", "f", 0, "", "", 2011, 2015 ],
+    [ 3, "petrol", 998, 82, 60, "m", "f", 0, "", "", 2011, 2015 ],
+    [ 4, "lpg", 999, 67, 49, "a", "f", 0, "", "", 2009, 2009 ],
+    [ 4, "lpg", 999, 67, 49, "m", "f", 0, "", "", 2009, 2009 ],
+    [ 4, "petrol", 999, 64, 47, "a", "f", 0, "", "", 2008, 2009 ],
+    [ 4, "petrol", 999, 64, 47, "m", "f", 0, "", "", 2008, 2009 ],
+    [ 5, "petrol", 998, 62, 46, "a", "f", 0, "", "", 2004, 2008 ],
+    [ 5, "petrol", 998, 62, 46, "m", "f", 0, "", "", 2004, 2008 ]
+   ],
+   "trims": [
+    [
+     2017,
+     null,
+     [ "밴", "밴 고급형", "베이직 플러스", "디럭스", "트렌디", "럭셔리", "프레스티지", "레이디", "시그니처", "GT 라인" ],
+     [],
+     []
+    ],
+    [
+     2011,
+     2017,
+     [ "밴 기본형", "밴 고급형", "스마트", "디럭스", "럭셔리" ],
+     [],
+     []
+    ],
+    [
+     2004,
+     2011,
+     [ "밴", "L", "LX 고급형", "LX 최고급형", "LX 스페셜", "SLX 최고급형", "SLX 스페셜", "밴 고급형", "LX 기본형", "LX 기본형 블랙프리미엄", "LX 고급형 블랙프리미엄", "SLX", "SLX 고급형", "SLX 고급형 블랙프리미엄", "SLX 뷰티", "SLX 뷰티 블랙프리미엄" ],
+     [],
+     []
+    ]
+   ],
+   "bodies": [
+    [
+     0,
+     [ "hatchback", "van_minibus" ],
+     5,
+     5,
+     2,
+     5,
+     0
+    ],
+    [
+     1,
+     [ "hatchback", "van_minibus" ],
+     5,
+     5,
+     2,
+     5,
+     0
+    ],
+    [
+     2,
+     [ "hatchback", "van_minibus" ],
+     5,
+     5,
+     2,
+     5,
+     0
+    ],
+    [
+     3,
+     [ "hatchback", "van_minibus" ],
+     5,
+     5,
+     2,
+     5,
+     0
+    ],
+    [
+     4,
+     [ "hatchback", "van_minibus" ],
+     5,
+     5,
+     2,
+     5,
+     0
+    ],
+    [
+     5,
+     [ "hatchback", "van_minibus" ],
+     5,
+     5,
+     2,
+     5,
+     0
+    ]
+   ],
+   "proof": [
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Smartstream G1.0 MPI (G3LD)" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": false,
+     "drive": false,
+     "names": [ "Kappa 1.0 LPI (L3LA)" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": false,
+     "drive": false,
+     "names": [ "Kappa 1.0 LPI (L3LA)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Kappa 1.0 Eco-Prime MPI (G3LA)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Kappa 1.0 Eco-Prime MPI (G3LA)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": false,
+     "drive": true,
+     "names": [ "Kappa 1.0 T-GDi (G3LC)" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": false,
+     "drive": true,
+     "names": [ "Kappa 1.0 Bi-Fuel (B3LA)" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": false,
+     "drive": true,
+     "names": [ "Kappa 1.0 Bi-Fuel (B3LA)" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Kappa 1.0 MPI (G3LA)" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Kappa 1.0 MPI (G3LA)" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": false,
+     "drive": true,
+     "names": [ "Kappa 1.0 T-MPI turbo (G3LB)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Kappa 1.0 Bi-Fuel (B3LA) 82 ps" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Kappa 1.0 Bi-Fuel (B3LA) 82 ps" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": false,
+     "drive": true,
+     "names": [ "Kappa 1.0 MPI ISG Eco Plus / Eco Dynamics (G3LA)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Kappa 1.0 MPI (G3LA) 82 ps" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Kappa 1.0 MPI (G3LA) 82 ps" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": false,
+     "drive": true,
+     "names": [ "Epsilon 1.0 LPI (L4HE)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": false,
+     "drive": true,
+     "names": [ "Epsilon 1.0 LPI (L4HE)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Epsilon 1.0 MPI (G4HE)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Epsilon 1.0 MPI (G4HE)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Epsilon 1.0 SOHC (G4HE)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Epsilon 1.0 SOHC (G4HE)" ]
+    }
+   ],
+   "notes": {
+    "skipped": [],
+    "bodies_without_seats": []
+   }
+  },
+  "Niro": {
+   "native": "니로",
+   "aliases": [],
+   "keys": [ "Kia > Niro > SG2", "Kia > Niro > SG2", "Kia > Niro > DE", "Kia > Niro > DE" ],
+   "gens": [
+    [ "Niro SG2", "fl", 2026, null, "Niro", null ],
+    [ "Niro SG2", "pre", 2022, 2026, "Niro", null ],
+    [ "Niro DE", "fl", 2019, 2021, "Niro", null ],
+    [ "Niro DE", "pre", 2016, 2019, "Niro", null ]
+   ],
+   "versions": [
+    [ 0, "hybrid_petrol", 1580, 105, 77, "a", "f", 0, "", "", 2026, null ],
+    [ 1, "electric", 0, 204, 150, "", "", 0, "", "", 2022, 2026 ],
+    [ 1, "hybrid_petrol", 1580, 105, 77, "a", "f", 0, "", "", 2022, 2026 ],
+    [ 2, "hybrid_petrol", 1580, 105, 77, "a", "f", 0, "", "", 2019, 2021 ],
+    [ 2, "plugin", 1580, 105, 77, "a", "f", 0, "", "", 2019, 2021 ],
+    [ 3, "hybrid_petrol", 1580, 105, 77, "a", "f", 0, "", "", 2016, 2019 ],
+    [ 3, "plugin", 1580, 105, 77, "a", "f", 0, "", "", 2017, 2019 ]
+   ],
+   "trims": [
+    [
+     2022,
+     null,
+     [ "Trendy", "Prestige", "Best Selection", "Signature", "Air", "Earth" ],
+     [],
+     []
+    ]
+   ],
+   "bodies": [
+    [
+     2,
+     [ "suv" ],
+     5,
+     5,
+     5,
+     5,
+     0
+    ],
+    [
+     3,
+     [ "suv" ],
+     5,
+     5,
+     5,
+     5,
+     0
+    ]
+   ],
+   "proof": [
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Smartstream G1.6 Hybrid (G4LL) + 32 kW motor" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": false,
+     "names": [ "64.8 kWh battery" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Smartstream G1.6 Hybrid (G4LL) + 32 kW motor" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Kappa 1.6 GDi (G4LE) + 32 kW motor" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Kappa 1.6 GDi (G4LE) + 44 kW motor" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Kappa 1.6 GDi (G4LE) + 32 kW motor" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Kappa 1.6 GDi (G4LE) + 44 kW motor" ]
+    }
+   ],
+   "notes": {
+    "skipped": [],
+    "bodies_without_seats": [
+     {
+      "gen": "Niro SG2",
+      "types": [ "suv" ]
+     }
+    ]
+   }
+  },
+  "Ray": {
+   "native": "레이",
+   "aliases": [],
+   "keys": [ "Kia > Ray > TAM", "Kia > Ray > TAM" ],
+   "gens": [
+    [ "Ray TAM", "fl", 2017, 2022, "Ray", null ],
+    [ "Ray TAM", "pre", 2011, 2017, "Ray", null ]
+   ],
+   "versions": [
+    [ 0, "electric", 0, 87, 64, "", "f", 0, "", "", 2023, null ],
+    [ 0, "lpg", 998, 74, 54, "a", "f", 0, "", "", 2017, 2019 ],
+    [ 0, "petrol", 998, 76, 56, "a", "f", 0, "", "", 2019, 2022 ],
+    [ 0, "petrol", 998, 78, 57, "a", "f", 0, "", "", 2017, 2019 ],
+    [ 1, "electric", 0, 68, 50, "", "f", 0, "", "", 2012, 2017 ],
+    [ 1, "lpg", 998, 78, 57, "a", "f", 0, "", "", 2012, 2017 ],
+    [ 1, "petrol", 998, 78, 57, "a", "f", 0, "", "", 2011, 2017 ],
+    [ 1, "petrol", 998, 78, 57, "a", "f", 0, "", "", 2012, 2015 ],
+    [ 1, "petrol", 998, 106, 78, "a", "f", 0, "", "", 2012, 2017 ]
+   ],
+   "trims": [
+    [
+     2011,
+     null,
+     [ "밴", "밴 고급형", "디럭스", "디럭스 스페셜", "트렌디", "럭셔리", "프레스티지", "프레스티지 스페셜", "시그니처", "그래비티", "스탠다드", "라이트", "에어" ],
+     [],
+     []
+    ]
+   ],
+   "bodies": [
+    [
+     0,
+     [ "van_minibus" ],
+     5,
+     5,
+     1,
+     5,
+     0
+    ],
+    [
+     1,
+     [ "van_minibus" ],
+     5,
+     5,
+     1,
+     5,
+     0
+    ]
+   ],
+   "proof": [
+    {
+     "engine": false,
+     "power": false,
+     "gearbox": false,
+     "drive": false,
+     "names": [ "Ray EV (35.2 kWh LFP)" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": false,
+     "drive": false,
+     "names": [ "Kappa 1.0 LPI (L3LA)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Kappa 1.0 Eco-Prime MPI (G3LA)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Kappa 1.0 MPI (G3LA)" ]
+    },
+    {
+     "engine": false,
+     "power": false,
+     "gearbox": false,
+     "drive": false,
+     "names": [ "Ray EV (16.4 kWh)" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": false,
+     "drive": false,
+     "names": [ "Kappa 1.0 Bi-Fuel (B3LA)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "Kappa 1.0 MPI (G3LA)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": false,
+     "drive": true,
+     "names": [ "Kappa 1.0 MPI Eco Plus ISG (G3LA)" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": false,
+     "drive": false,
+     "names": [ "Kappa 1.0 T-MPI turbo (G3LB)" ]
+    }
+   ],
+   "notes": {
+    "skipped": [],
+    "bodies_without_seats": []
+   }
+  },
   "Seltos": {
    "native": "셀토스",
    "aliases": [],

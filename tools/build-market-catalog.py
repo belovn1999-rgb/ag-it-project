@@ -3,6 +3,8 @@
 
     python3 tools/build-market-catalog.py            # writes data/markets/{korea,china}/*.json
 
+Models: the first wave (FIRST) and the top-30 of each market by the sales rank column of the base.
+
 Shape of one model (the platform's `Catalog::spec()`):
   gens     [code, phase (pre / fl / fl2 / all), year from, year to (null = still made), model name, facelift year]
   versions [gen index, fuel, cc, hp, kW, gearbox a / m / '', drive f / r / 4 / '', mild hybrid since (0 = no),
@@ -26,16 +28,25 @@ DATA = os.path.join(ROOT, "data")
 OUT = os.path.join(DATA, "markets")
 DATE = "2026-12-26"
 
-# Models of the first wave: (make, our model name in the source, extra names for search).
-MARKETS = {
+# Models of the first wave: (make, our model name in the source, extra names for search). Preface and Coolray are
+# outside the top-30 and stay because the owner named them.
+FIRST = {
     "korea": [("Kia", "Sportage", []), ("Kia", "Sorento", []), ("Kia", "Seltos", []), ("Hyundai", "Tucson", []),
               ("Hyundai", "Santa Fe", [])],
     "china": [("Geely", "Preface", ["Xing Rui", "Xingrui"]), ("Geely", "Xingyue L", []), ("Geely", "Coolray", ["Binyue"]),
               ("Changan", "CS75 Plus", []), ("Haval", "H6", [])],
 }
-MAKE_NATIVE = {"Kia": "기아", "Hyundai": "현대", "Geely": "吉利", "Changan": "长安", "Haval": "哈弗"}
-# «2WD» means front drive only for transverse cars; for any other model it stays unknown.
-FRONT_BASED = {"Sportage", "Sorento", "Seltos", "Tucson", "Santa Fe"}
+RANK = {"korea": "Место по продажам в Корее", "china": "Место по продажам в Китае (оценка)"}
+TOP = 30
+MAKE_NATIVE = {"Kia": "기아", "Hyundai": "현대", "Genesis": "제네시스", "KG Mobility": "KG 모빌리티", "Geely": "吉利",
+               "Changan": "长安", "Haval": "哈弗", "BYD": "比亚迪", "Chery": "奇瑞", "Toyota": "丰田", "Volkswagen": "大众",
+               "Honda": "本田", "Nissan": "日产", "Aito": "问界", "Wuling": "五菱", "Audi": "奥迪", "Li Auto": "理想"}
+# «2WD» is the front wheels of a transverse car and the rear wheels of the others; for a model in neither set it
+# stays unknown.
+FRONT_BASED = {"Sportage", "Sorento", "Seltos", "Tucson", "Santa Fe", "Grandeur", "Carnival", "Avante", "Sonata", "K5",
+               "Morning", "Ray", "Palisade", "Tivoli", "K3", "Kona", "K7", "Niro", "K8", "Casper", "Torres", "Venue"}
+REAR_BASED = {"Bongo III", "G80", "G90", "GV70", "GV80", "Mohave", "Ioniq 5", "Rexton", "Korando Sports",
+              "Rexton Sports / Rexton Sports Khan"}
 # A source model that holds two series: rows whose native name says so become a model of their own.
 SPLIT = {("Changan", "CS75 Plus"): ("pre-Plus", "CS75", "CS75")}
 FUEL = {"бензин": "petrol", "petrol": "petrol", "дизель": "diesel", "diesel": "diesel", "гибрид": "hybrid_petrol",
@@ -44,7 +55,8 @@ FUEL = {"бензин": "petrol", "petrol": "petrol", "дизель": "diesel", 
 PHASE = {"до рестайлинга": "pre", "рестайлинг": "fl", "второй рестайлинг": "fl2"}
 ROMAN = {"first": "I", "second": "II", "third": "III", "fourth": "IV", "fifth": "V"}
 BODY = [("suv", "suv"), ("crossover", "suv"), ("sedan", "limousine"), ("hatchback", "hatchback"), ("wagon", "estate"),
-        ("estate", "estate"), ("mpv", "van_minibus"), ("pickup", "pickup"), ("coupe", "coupe")]
+        ("estate", "estate"), ("mpv", "van_minibus"), ("van", "van_minibus"), ("pickup", "pickup"), ("coupe", "coupe"),
+        ("convertible", "cabrio"), ("truck", "other")]
 DOORS = {"suv": 5, "limousine": 4, "hatchback": 5, "estate": 5, "van_minibus": 5}
 
 
@@ -74,7 +86,7 @@ def drives(text, model):
     found = []
     if re.search(r"FWD|前驱|전륜", t) or ("2WD" in t and model in FRONT_BASED):
         found.append("f")
-    if re.search(r"RWD|后驱", t):
+    if re.search(r"RWD|后驱", t) or ("2WD" in t and model in REAR_BASED):
         found.append("r")
     if re.search(r"AWD|4WD|四驱|사륜", t):
         found.append("4")
@@ -132,6 +144,8 @@ def gen_code(model, generation):
     word = head.lower().split(" ")[0] if head else ""
     if word in ROMAN:
         return f"{model} {ROMAN[word]}"
+    if head == model or head.startswith(model + " "):  # «K3 YD» is already named after the model
+        return head
     return f"{model} {head}".strip()
 
 
@@ -279,6 +293,18 @@ def exported(row):
     return market not in ("", "global") or "export" in name or "not sold in china" in name or "europe-only" in name
 
 
+def chosen(market, tables):
+    """The first wave and every model of the market's top-30, best-selling first."""
+    top = {}
+    for r in tables[market]:
+        rank = number(r.get(RANK[market]))
+        if rank and rank <= TOP:
+            top[(r["Марка"], r["Модель"])] = rank
+    have = {(make, model) for make, model, _ in FIRST[market]}
+    return FIRST[market] + [(make, model, []) for (make, model), _ in sorted(top.items(), key=lambda kv: (kv[1], kv[0]))
+                            if (make, model) not in have]
+
+
 def build(market, models, tables):
     main = tables["korea" if market == "korea" else "china"]
     imports = tables.get("korea_import", []) if market == "korea" else []
@@ -324,13 +350,14 @@ def load_tables():
 
 def main(out=OUT):
     tables = load_tables()
-    for market, models in MARKETS.items():
+    for market in FIRST:
+        models = chosen(market, tables)
         folder = os.path.join(out, market)
         os.makedirs(folder, exist_ok=True)
         for name, value in build(market, models, tables).items():
             with open(os.path.join(folder, name), "w", encoding="utf-8") as f:
                 f.write(dump(value))
-        print(market, ", ".join(f"{make} {model}" for make, model, _ in models))
+        print(market, len(models), "моделей")
 
 
 if __name__ == "__main__":

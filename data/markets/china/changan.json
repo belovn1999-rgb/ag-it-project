@@ -20,7 +20,7 @@
     [ 0, "petrol", 1800, 177, 130, "a", "f", 0, "", "", null, null ],
     [ 0, "petrol", 2000, 158, 116, "a", "f", 0, "", "", null, null ],
     [ 0, "petrol", 2000, 158, 116, "m", "f", 0, "", "", null, null ],
-    [ 0, "plugin", 0, 154, 113, "", "4", 0, "", "", null, null ],
+    [ 0, "plugin", 0, 156, 115, "", "4", 0, "", "", null, null ],
     [ 0, "plugin", 0, 156, 115, "a", "4", 0, "", "", null, null ]
    ],
    "trims": [],
@@ -130,7 +130,7 @@
     [ "CS75 Plus II", "all", 2019, null, "CS75 Plus", 2022 ]
    ],
    "versions": [
-    [ 0, "hybrid_petrol", 1500, 148, 109, "", "f", 0, "", "", null, null ],
+    [ 0, "hybrid_petrol", 1500, 150, 110, "", "f", 0, "", "", null, null ],
     [ 0, "petrol", 1500, 192, 141, "a", "f", 0, "", "", null, null ],
     [ 0, "petrol", 2000, 0, 0, "a", "f", 0, "", "", null, null ],
     [ 1, "petrol", 1500, 178, 131, "a", "f", 0, "", "", null, null ],

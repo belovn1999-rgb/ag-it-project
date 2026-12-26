@@ -1,5 +1,6 @@
 """Corrections of the Wikipedia voice (data/asia-fixes.json), applied by both Asian builders before the matching, so
-that a new Wikipedia export does not bring the error back. Each correction names its sources."""
+that a new Wikipedia export does not bring the error back. Each correction names its sources. An empty `replace` drops
+a version that was not sold on this market."""
 
 import json
 import os

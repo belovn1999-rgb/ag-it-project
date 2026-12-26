@@ -1,0 +1,467 @@
+{
+ "make": "KG Mobility",
+ "native": "KG 모빌리티",
+ "models": {
+  "Rexton": {
+   "native": "렉스턴",
+   "aliases": [],
+   "keys": [ "KG Mobility > Rexton > Y400 (Y450, Y461 facelifts)", "KG Mobility > Rexton > Y400 (Y450, Y461 facelifts)" ],
+   "gens": [
+    [ "Rexton Y400", "fl", 2020, 2023, "Rexton", null ],
+    [ "Rexton Y400", "pre", 2017, 2020, "Rexton", null ]
+   ],
+   "versions": [
+    [ 0, "diesel", 2157, 202, 149, "a", "4", 0, "", "", 2020, 2023 ],
+    [ 0, "diesel", 2157, 202, 149, "a", "r", 0, "", "", 2020, 2023 ],
+    [ 1, "diesel", 2157, 187, 138, "a", "4", 0, "", "", 2017, 2020 ],
+    [ 1, "diesel", 2157, 187, 138, "a", "r", 0, "", "", 2017, 2020 ]
+   ],
+   "trims": [
+    [
+     2017,
+     2026,
+     [ "Luxury", "Majesty", "Heritage", "Prestige", "Signature", "Premium", "Noblesse" ],
+     [],
+     [ "Eurasia Edition", "The Black" ]
+    ]
+   ],
+   "bodies": [
+    [
+     0,
+     [ "suv" ],
+     5,
+     5,
+     5,
+     7,
+     0
+    ],
+    [
+     1,
+     [ "suv" ],
+     5,
+     5,
+     5,
+     7,
+     0
+    ]
+   ],
+   "proof": [
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": false,
+     "drive": true,
+     "names": [ "2.2 e-XDi220 LET (672960), Y450/Y461 2020–" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": false,
+     "drive": true,
+     "names": [ "2.2 e-XDi220 LET (672960), Y450/Y461 2020–" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "2.2 e-XDi220 LET (672960), G4 Rexton 2017–2020" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "2.2 e-XDi220 LET (672960), G4 Rexton 2017–2020" ]
+    }
+   ],
+   "notes": {
+    "skipped": [],
+    "bodies_without_seats": []
+   }
+  },
+  "Rexton Sports / Rexton Sports Khan": {
+   "native": "렉스턴 스포츠 / 렉스턴 스포츠 칸",
+   "aliases": [],
+   "keys": [ "KG Mobility > Rexton Sports / Rexton Sports Khan > Q200 (Q250 facelift)", "KG Mobility > Rexton Sports / Rexton Sports Khan > Q200 (Q250 facelift)" ],
+   "gens": [
+    [ "Rexton Sports / Rexton Sports Khan Q200", "fl", 2021, 2026, "Rexton Sports / Rexton Sports Khan", null ],
+    [ "Rexton Sports / Rexton Sports Khan Q200", "pre", 2018, 2021, "Rexton Sports / Rexton Sports Khan", null ]
+   ],
+   "versions": [
+    [ 0, "diesel", 2157, 196, 144, "a", "4", 0, "", "", 2021, 2026 ],
+    [ 0, "diesel", 2157, 196, 144, "a", "r", 0, "", "", 2021, 2026 ],
+    [ 0, "diesel", 2157, 196, 144, "m", "4", 0, "", "", 2021, 2026 ],
+    [ 0, "diesel", 2157, 196, 144, "m", "r", 0, "", "", 2021, 2026 ],
+    [ 1, "diesel", 2157, 181, 133, "a", "4", 0, "", "", 2018, 2021 ],
+    [ 1, "diesel", 2157, 181, 133, "a", "r", 0, "", "", 2018, 2021 ],
+    [ 1, "diesel", 2157, 181, 133, "m", "4", 0, "", "", 2018, 2021 ],
+    [ 1, "diesel", 2157, 181, 133, "m", "r", 0, "", "", 2018, 2021 ]
+   ],
+   "trims": [
+    [
+     2018,
+     2026,
+     [ "Wild" ],
+     [],
+     []
+    ]
+   ],
+   "bodies": [],
+   "proof": [
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "2.2 e-XDi (672960), facelift 2021–" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "2.2 e-XDi (672960), facelift 2021–" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "2.2 e-XDi (672960), facelift 2021–" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "2.2 e-XDi (672960), facelift 2021–" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "2.2 e-XDi (672960), 2018–2021" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "2.2 e-XDi (672960), 2018–2021" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "2.2 e-XDi (672960), 2018–2021" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "2.2 e-XDi (672960), 2018–2021" ]
+    }
+   ],
+   "notes": {
+    "skipped": [],
+    "bodies_without_seats": []
+   }
+  },
+  "Tivoli": {
+   "native": "티볼리",
+   "aliases": [],
+   "keys": [ "KG Mobility > Tivoli > X100 (X150 facelift)", "KG Mobility > Tivoli > X100 (X150 facelift)" ],
+   "gens": [
+    [ "Tivoli X100", "fl", 2019, 2023, "Tivoli", null ],
+    [ "Tivoli X100", "pre", 2015, 2019, "Tivoli", null ]
+   ],
+   "versions": [
+    [ 0, "diesel", 0, 136, 100, "a", "4", 0, "", "", 2019, 2023 ],
+    [ 0, "diesel", 0, 136, 100, "a", "f", 0, "", "", 2019, 2023 ],
+    [ 0, "diesel", 0, 136, 100, "m", "4", 0, "", "", 2019, 2023 ],
+    [ 0, "diesel", 0, 136, 100, "m", "f", 0, "", "", 2019, 2023 ],
+    [ 0, "petrol", 1497, 163, 120, "a", "4", 0, "", "", 2019, 2023 ],
+    [ 0, "petrol", 1497, 163, 120, "a", "f", 0, "", "", 2019, 2023 ],
+    [ 0, "petrol", 1497, 163, 120, "m", "4", 0, "", "", 2019, 2023 ],
+    [ 0, "petrol", 1497, 163, 120, "m", "f", 0, "", "", 2019, 2023 ],
+    [ 0, "petrol", 1597, 126, 93, "a", "f", 0, "", "", 2019, 2023 ],
+    [ 0, "petrol", 1597, 126, 93, "m", "f", 0, "", "", 2019, 2023 ],
+    [ 1, "diesel", 1597, 115, 85, "a", "4", 0, "", "", 2015, 2019 ],
+    [ 1, "diesel", 1597, 115, 85, "a", "f", 0, "", "", 2015, 2019 ],
+    [ 1, "petrol", 1597, 126, 93, "a", "4", 0, "", "", 2015, 2019 ],
+    [ 1, "petrol", 1597, 126, 93, "a", "f", 0, "", "", 2015, 2019 ],
+    [ 1, "petrol", 1597, 126, 93, "m", "f", 0, "", "", 2015, 2019 ]
+   ],
+   "trims": [],
+   "bodies": [
+    [
+     0,
+     [ "suv" ],
+     5,
+     5,
+     5,
+     5,
+     0
+    ],
+    [
+     1,
+     [ "suv" ],
+     5,
+     5,
+     5,
+     5,
+     0
+    ]
+   ],
+   "proof": [
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "1.6 e-XDi LET (2019–)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "1.6 e-XDi LET (2019–)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "1.6 e-XDi LET (2019–)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "1.6 e-XDi LET (2019–)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "1.5 e-XGDi 150T turbo (2019–)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "1.5 e-XGDi 150T turbo (2019–)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "1.5 e-XGDi 150T turbo (2019–)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "1.5 e-XGDi 150T turbo (2019–)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "1.6 e-XGi 160 (2015–2019)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "1.6 e-XGi 160 (2015–2019)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "1.6 e-XDi LET (2015–2019)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "1.6 e-XDi LET (2015–2019)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": false,
+     "names": [ "1.6 e-XGi 160 (2015–2019)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "1.6 e-XGi 160 (2015–2019)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "1.6 e-XGi 160 (2015–2019)" ]
+    }
+   ],
+   "notes": {
+    "skipped": [],
+    "bodies_without_seats": []
+   }
+  },
+  "Torres": {
+   "native": "토레스",
+   "aliases": [],
+   "keys": [ "KG Mobility > Torres > J100 (J116 facelift; J140 hybrid)", "KG Mobility > Torres > J100 (J116 facelift; J140 hybrid)" ],
+   "gens": [
+    [ "Torres J100", "fl", 2026, null, "Torres", null ],
+    [ "Torres J100", "pre", 2022, 2026, "Torres", null ]
+   ],
+   "versions": [
+    [ 0, "electric", 0, 204, 150, "", "f", 0, "", "", 2026, null ],
+    [ 0, "hybrid_petrol", 1498, 204, 150, "a", "f", 0, "", "", 2026, null ],
+    [ 0, "lpg", 0, 165, 121, "", "4", 0, "", "", 2026, null ],
+    [ 0, "lpg", 0, 165, 121, "", "f", 0, "", "", 2026, null ],
+    [ 0, "petrol", 1497, 170, 125, "a", "4", 0, "", "", 2026, null ],
+    [ 0, "petrol", 1497, 170, 125, "a", "f", 0, "", "", 2026, null ],
+    [ 1, "electric", 0, 204, 150, "", "f", 0, "", "", 2023, 2026 ],
+    [ 1, "hybrid_petrol", 1498, 204, 150, "a", "f", 0, "", "", 2025, 2026 ],
+    [ 1, "lpg", 0, 165, 121, "", "4", 0, "", "", 2023, 2026 ],
+    [ 1, "lpg", 0, 165, 121, "", "f", 0, "", "", 2023, 2026 ],
+    [ 1, "petrol", 1497, 170, 125, "a", "4", 0, "", "", 2022, 2026 ],
+    [ 1, "petrol", 1497, 170, 125, "a", "f", 0, "", "", 2022, 2026 ]
+   ],
+   "trims": [],
+   "bodies": [
+    [
+     0,
+     [ "suv", "van_minibus" ],
+     5,
+     5,
+     2,
+     5,
+     0
+    ],
+    [
+     1,
+     [ "suv", "van_minibus" ],
+     5,
+     5,
+     2,
+     5,
+     0
+    ]
+   ],
+   "proof": [
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": false,
+     "drive": true,
+     "names": [ "Torres EVX (U100), 73.4 kWh BYD LFP (Sep 2023–)" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": false,
+     "drive": true,
+     "names": [ "1.5 T-GDI hybrid (2025–)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": false,
+     "drive": false,
+     "names": [ "1.5 turbo bi-fuel LPG/gasoline (Jan 2023–)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": false,
+     "drive": false,
+     "names": [ "1.5 turbo bi-fuel LPG/gasoline (Jan 2023–)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "1.5 e-XGi150T turbo" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "1.5 e-XGi150T turbo" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": false,
+     "drive": true,
+     "names": [ "Torres EVX (U100), 73.4 kWh BYD LFP (Sep 2023–)" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": false,
+     "drive": true,
+     "names": [ "1.5 T-GDI hybrid (2025–)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": false,
+     "drive": false,
+     "names": [ "1.5 turbo bi-fuel LPG/gasoline (Jan 2023–)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": false,
+     "drive": false,
+     "names": [ "1.5 turbo bi-fuel LPG/gasoline (Jan 2023–)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "1.5 e-XGi150T turbo" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": true,
+     "drive": true,
+     "names": [ "1.5 e-XGi150T turbo" ]
+    }
+   ],
+   "notes": {
+    "skipped": [],
+    "bodies_without_seats": []
+   }
+  }
+ }
+}
