@@ -12,17 +12,14 @@
     [ "H6 I", "all", 2011, 2020, "H6", null ]
    ],
    "versions": [
-    [ 0, "hybrid_petrol", 1500, 243, 179, "a", "", 0, "", "", null, null ],
+    [ 0, "hybrid_petrol", 1500, 0, 0, "a", "", 0, "", "", null, null ],
     [ 0, "petrol", 1500, 0, 0, "", "", 0, "", "", null, null ],
     [ 0, "petrol", 1500, 169, 124, "", "", 0, "", "", null, null ],
     [ 0, "petrol", 2000, 211, 155, "", "", 2020, "", "", null, null ],
-    [ 0, "petrol", 2000, 224, 165, "a", "", 0, "", "", null, null ],
     [ 0, "petrol", 2000, 238, 175, "a", "4", 0, "", "", null, null ],
     [ 0, "petrol", 2000, 238, 175, "a", "f", 0, "", "", null, null ],
     [ 0, "plugin", 1500, 0, 0, "a", "", 0, "", "", null, null ],
     [ 0, "plugin", 1500, 0, 0, "a", "4", 0, "", "", null, null ],
-    [ 0, "plugin", 1500, 326, 240, "a", "", 0, "", "", null, null ],
-    [ 0, "plugin", 1500, 365, 268, "a", "4", 0, "", "", null, null ],
     [ 1, "diesel", 0, 0, 0, "", "", 0, "", "", null, null ],
     [ 1, "petrol", 0, 0, 0, "", "", 0, "", "", null, null ],
     [ 1, "petrol", 0, 197, 145, "", "", 0, "", "", null, null ],
@@ -75,13 +72,6 @@
      "power": false,
      "gearbox": false,
      "drive": false,
-     "names": [ "2.0T GW4C20NT I4 turbo, 224 hp, 385 Nm" ]
-    },
-    {
-     "engine": false,
-     "power": false,
-     "gearbox": false,
-     "drive": false,
      "names": [ "2.0T 175 kW AWD (GW4N20A)" ]
     },
     {
@@ -96,20 +86,6 @@
      "power": false,
      "gearbox": false,
      "drive": false,
-     "names": [ "1.5T GW4B15 GDIT EVO PHEV, 27.54 kWh LFP SVOLT or 34 kWh NMC CATL (Thailand)" ]
-    },
-    {
-     "engine": false,
-     "power": false,
-     "gearbox": false,
-     "drive": false,
-     "names": [ "1.5T GW4B15 GDIT EVO PHEV AWD, 45 kWh NMC CATL (China)" ]
-    },
-    {
-     "engine": false,
-     "power": false,
-     "gearbox": false,
-     "drive": false,
      "names": [ "1.5T GW4B15 GDIT EVO PHEV, 35.4 kWh NMC CATL (China), system 240 kW" ]
     },
     {
@@ -117,7 +93,7 @@
      "power": false,
      "gearbox": false,
      "drive": false,
-     "names": [ "1.5T PHEV Hi4 AWD (2025 facelift, Pakistan launch), rear motor added, system 268.7 kW 760 Nm, 19.09 kWh LFP" ]
+     "names": [ "1.5T GW4B15 GDIT EVO PHEV AWD, 45 kWh NMC CATL (China)" ]
     },
     {
      "engine": true,

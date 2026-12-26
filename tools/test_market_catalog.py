@@ -62,6 +62,13 @@ class Parsing(unittest.TestCase):
         self.assertEqual(market.gen_code("H6", "Third generation (2020)"), "H6 III")
         self.assertEqual(market.gen_code("Preface", "FS21 (Preface L Plus; 2026)"), "Preface FS21")
         self.assertEqual(market.gen_code("K3", "K3 YD"), "K3 YD")
+        for name, market_name, sold in (("1.5T PHEV (Thailand)", "global", False), ("2.0L e:HEV Europe/China", "global", True),
+                                        ("Hi4 AWD (Pakistan launch)", "global", False), ("2.4L K24", "global", True)):
+            self.assertEqual(not market.exported({"Версия": name, "Рынок": market_name}), sold, name)
+        row = {"Топливо": "plug-in гибрид", "Мощность, л.с.": "163", "Мощность, кВт": "120", "Подтверждение: мощность": "одна база: Википедия"}
+        self.assertEqual(market.hybrid_power(row)["Мощность, л.с."], "")
+        row["Подтверждение: мощность"] = "подтверждено: Википедия + таблица производителя (配置表)"
+        self.assertEqual(market.hybrid_power(row)["Мощность, л.с."], "163")
         self.assertEqual(market.body_types("SUV, coupe SUV (H6S / H6 GT)"), ["suv"])
         self.assertEqual(market.seat_span("suv 5 дв., 5/7 мест; suv 5 дв., 6 мест"), (5, 7))
         self.assertIsNone(market.seat_span("suv 5 дв., ? мест"))

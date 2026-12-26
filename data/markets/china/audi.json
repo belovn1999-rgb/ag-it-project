@@ -12,26 +12,18 @@
     [ "A6L C7 long-wheelbase", "all", 2012, 2018, "A6L", 2015 ]
    ],
    "versions": [
-    [ 0, "petrol", 1984, 204, 150, "a", "f", 0, "", "", null, null ],
-    [ 0, "petrol", 1984, 272, 200, "a", "4", 0, "", "", null, null ],
-    [ 0, "petrol", 1984, 272, 200, "a", "f", 0, "", "", null, null ],
-    [ 0, "petrol", 2995, 367, 270, "a", "4", 0, "", "", null, null ],
+    [ 0, "hybrid_petrol", 1984, 0, 0, "a", "4", 0, "", "", null, null ],
+    [ 0, "hybrid_petrol", 2995, 0, 0, "", "", 0, "", "", null, null ],
+    [ 0, "petrol", 1984, 204, 150, "a", "f", 2026, "", "", null, null ],
+    [ 0, "petrol", 1984, 272, 200, "", "", 2026, "", "", null, null ],
     [ 1, "petrol", 1984, 0, 0, "a", "", 0, "", "", null, null ],
     [ 1, "petrol", 2995, 0, 0, "a", "", 0, "", "", null, null ],
-    [ 2, "petrol", 1798, 190, 140, "a", "f", 0, "", "", null, null ],
     [ 2, "petrol", 2773, 220, 162, "", "4", 0, "", "", null, null ],
     [ 2, "petrol", 2773, 220, 162, "", "f", 0, "", "", null, null ],
     [ 2, "petrol", 2995, 300, 221, "", "4", 0, "", "", null, null ],
-    [ 2, "plugin", 1984, 245, 180, "", "", 0, "", "", null, null ]
+    [ 2, "plugin", 1984, 0, 0, "", "", 0, "", "", null, null ]
    ],
    "trims": [
-    [
-     2026,
-     null,
-     [ "A6L 臻选型" ],
-     [],
-     []
-    ],
     [
      2019,
      2026,
@@ -54,28 +46,28 @@
      "power": false,
      "gearbox": false,
      "drive": false,
-     "names": [ "2.0T 150 kW FWD (2.0 L / 直列四缸)" ]
+     "names": [ "2.0T 200 kW + 18 kW, hybrid (CarNewsChina)" ]
     },
     {
      "engine": false,
      "power": false,
      "gearbox": false,
      "drive": false,
-     "names": [ "2.0T 200 kW AWD (2.0 L / 直列四缸)" ]
+     "names": [ "3.0T V6 270 kW + 18 kW, hybrid (CarNewsChina)" ]
     },
     {
      "engine": false,
      "power": false,
      "gearbox": false,
      "drive": false,
-     "names": [ "2.0T 200 kW FWD (2.0 L / 直列四缸)" ]
+     "names": [ "2.0T 150 kW, 48V (CarNewsChina)" ]
     },
     {
-     "engine": false,
-     "power": false,
+     "engine": true,
+     "power": true,
      "gearbox": false,
      "drive": false,
-     "names": [ "3.0T 270 kW AWD (3.0 L / V 型六缸)" ]
+     "names": [ "2.0T 200 kW, 48V (CarNewsChina)" ]
     },
     {
      "engine": true,
@@ -90,13 +82,6 @@
      "gearbox": true,
      "drive": false,
      "names": [ "3.0 TFSI V6 (50 / 55 TFSI)" ]
-    },
-    {
-     "engine": false,
-     "power": false,
-     "gearbox": false,
-     "drive": false,
-     "names": [ "1.8T 140 kW FWD (直列四缸/燃油直喷/涡轮增压发动机)" ]
     },
     {
      "engine": true,

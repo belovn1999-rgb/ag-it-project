@@ -53,7 +53,7 @@
     [ 0, "electric", 0, 333, 245, "", "r", 0, "", "", null, null ],
     [ 0, "electric", 0, 408, 300, "", "r", 0, "", "", null, null ],
     [ 0, "electric", 0, 707, 520, "", "4", 0, "", "", null, null ],
-    [ 0, "plugin", 0, 150, 110, "", "r", 0, "", "", null, null ],
+    [ 0, "plugin", 0, 0, 0, "", "r", 0, "", "", null, null ],
     [ 1, "electric", 0, 204, 150, "", "f", 0, "", "", null, null ],
     [ 1, "electric", 0, 222, 163, "", "f", 0, "", "", null, null ],
     [ 1, "electric", 0, 228, 168, "", "f", 0, "", "", null, null ],
@@ -282,8 +282,8 @@
    ],
    "versions": [
     [ 0, "electric", 0, 136, 100, "", "", 0, "", "", null, null ],
+    [ 0, "plugin", 0, 0, 0, "", "", 0, "", "", null, null ],
     [ 0, "plugin", 0, 101, 74, "", "", 0, "", "", null, null ],
-    [ 0, "plugin", 0, 163, 120, "", "", 0, "", "", null, null ],
     [ 1, "electric", 0, 0, 0, "", "f", 0, "", "", null, null ],
     [ 1, "plugin", 1498, 110, 81, "a", "f", 0, "", "", null, null ],
     [ 1, "plugin", 1500, 101, 74, "", "f", 0, "", "", null, null ]
@@ -307,18 +307,18 @@
      "names": [ "EV variant (filed), single motor 100 kW, top speed 170 km/h" ]
     },
     {
-     "engine": true,
-     "power": true,
-     "gearbox": false,
-     "drive": false,
-     "names": [ "1.5L NA DM-i 5.0 + electric motor, 16.2 kWh 2nd-gen Blade (140 km), listed output 74 kW" ]
-    },
-    {
      "engine": false,
      "power": false,
      "gearbox": false,
      "drive": false,
      "names": [ "1.5L NA DM-i 5.0 + electric motor, 24.3 kWh 2nd-gen Blade (220 km), listed output 120 kW" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": false,
+     "drive": false,
+     "names": [ "1.5L NA DM-i 5.0 + electric motor, 16.2 kWh 2nd-gen Blade (140 km), listed output 74 kW" ]
     },
     {
      "engine": true,
@@ -429,7 +429,7 @@
     [ 0, "electric", 0, 163, 120, "", "r", 0, "", "", null, null ],
     [ 0, "electric", 0, 218, 160, "", "r", 0, "", "", null, null ],
     [ 0, "electric", 0, 326, 240, "", "r", 0, "", "", null, null ],
-    [ 1, "plugin", 1498, 101, 74, "a", "f", 0, "", "", null, null ],
+    [ 1, "plugin", 1498, 0, 0, "a", "f", 0, "", "", null, null ],
     [ 1, "plugin", 1500, 101, 74, "", "f", 0, "", "", null, null ]
    ],
    "trims": [
@@ -513,7 +513,7 @@
     [ 0, "electric", 0, 218, 160, "", "f", 0, "", "", null, null ],
     [ 0, "petrol", 1497, 185, 136, "a", "f", 0, "", "", null, null ],
     [ 0, "plugin", 1497, 139, 102, "a", "4", 0, "", "", null, null ],
-    [ 0, "plugin", 1498, 101, 74, "a", "f", 0, "", "", null, null ],
+    [ 0, "plugin", 1498, 0, 0, "a", "f", 0, "", "", null, null ],
     [ 0, "plugin", 1498, 110, 81, "a", "f", 0, "", "", null, null ]
    ],
    "trims": [
@@ -597,8 +597,6 @@
    "versions": [
     [ 0, "electric", 0, 163, 120, "", "f", 0, "", "", null, null ],
     [ 0, "electric", 0, 184, 135, "", "f", 0, "", "", null, null ],
-    [ 0, "petrol", 1497, 154, 113, "a", "f", 0, "", "", null, null ],
-    [ 0, "petrol", 1497, 154, 113, "m", "f", 0, "", "", null, null ],
     [ 0, "petrol", 1500, 160, 118, "a", "", 0, "", "", null, null ],
     [ 0, "plugin", 1497, 160, 118, "a", "4", 0, "", "", null, null ],
     [ 0, "plugin", 1498, 101, 74, "a", "f", 0, "", "", null, null ],
@@ -629,20 +627,6 @@
      "gearbox": false,
      "drive": true,
      "names": [ "Song Pro EV 2019-2021: 71 kWh ternary Li-ion, 135 kW, 502 km NEDC" ]
-    },
-    {
-     "engine": false,
-     "power": false,
-     "gearbox": false,
-     "drive": false,
-     "names": [ "1.5T turbo I4 (petrol Song Pro, until early 2022), 113 kW; engine code BYD476ZQA per infobox" ]
-    },
-    {
-     "engine": false,
-     "power": false,
-     "gearbox": false,
-     "drive": false,
-     "names": [ "1.5T turbo I4 (petrol Song Pro, until early 2022), 113 kW; engine code BYD476ZQA per infobox" ]
     },
     {
      "engine": false,

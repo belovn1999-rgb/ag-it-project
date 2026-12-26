@@ -14,6 +14,8 @@
    "versions": [
     [ 0, "electric", 0, 370, 272, "", "4", 0, "", "", 2023, 2024 ],
     [ 0, "electric", 0, 370, 272, "", "4", 0, "", "", 2024, null ],
+    [ 0, "hybrid_petrol", 2497, 352, 259, "a", "4", 0, "", "", 2026, null ],
+    [ 0, "hybrid_petrol", 2497, 352, 259, "a", "r", 0, "", "", 2026, null ],
     [ 0, "petrol", 2497, 304, 224, "a", "4", 0, "", "", 2023, null ],
     [ 0, "petrol", 2497, 304, 224, "a", "r", 0, "", "", 2023, null ],
     [ 0, "petrol", 3470, 380, 279, "a", "4", 0, "", "", 2023, null ],
@@ -68,6 +70,20 @@
      "gearbox": true,
      "drive": true,
      "names": [ "Electrified G80 dual motor, 94.5 kWh (2024–)" ]
+    },
+    {
+     "engine": false,
+     "power": false,
+     "gearbox": false,
+     "drive": false,
+     "names": [ "2.5 T-GDi Hybrid (прайс-лист)" ]
+    },
+    {
+     "engine": false,
+     "power": false,
+     "gearbox": false,
+     "drive": false,
+     "names": [ "2.5 T-GDi Hybrid (прайс-лист)" ]
     },
     {
      "engine": true,

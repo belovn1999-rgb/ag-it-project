@@ -151,5 +151,539 @@
   "sources": [
    "https://en.wikipedia.org/wiki/Geely_Preface"
   ]
+ },
+ {
+  "market": "korea",
+  "brand": "Kia",
+  "model": "Sportage",
+  "generation": "NQ5",
+  "engine": "Smartstream G1.6 T-GDi Hybrid",
+  "replace": [
+   {
+    "phases": [
+     "до рестайлинга"
+    ]
+   },
+   {
+    "phases": [
+     "рестайлинг"
+    ],
+    "ps": 235,
+    "kw": null,
+    "from": "2024-11"
+   }
+  ],
+  "why": "После рестайлинга прайс-лист называет мощность системы 235 л. с.",
+  "sources": [
+   "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_sportage.pdf"
+  ]
+ },
+ {
+  "market": "korea",
+  "brand": "Kia",
+  "model": "Sorento",
+  "generation": "MQ4",
+  "engine": "Gamma (Smartstream G1.6) 1.6 T-GDi Hybrid",
+  "replace": [
+   {
+    "phases": [
+     "до рестайлинга"
+    ]
+   },
+   {
+    "phases": [
+     "рестайлинг"
+    ],
+    "ps": 235,
+    "kw": null
+   }
+  ],
+  "why": "После рестайлинга прайс-лист называет мощность системы 235 л. с.",
+  "sources": [
+   "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_sorento.pdf"
+  ]
+ },
+ {
+  "market": "korea",
+  "brand": "Hyundai",
+  "model": "Grandeur",
+  "generation": "GN7",
+  "engine": "Smartstream G1.6 T-GDI hybrid",
+  "replace": [
+   {
+    "phases": [
+     "до рестайлинга"
+    ]
+   },
+   {
+    "phases": [
+     "рестайлинг"
+    ],
+    "ps": 239,
+    "kw": null,
+    "from": "2026-05"
+   }
+  ],
+  "why": "После рестайлинга прайс-лист называет мощность системы 239 л. с.",
+  "sources": [
+   "https://www.hyundai.com/contents/repn-car/catalog/the-new-grandeur-hybrid-price.pdf"
+  ]
+ },
+ {
+  "market": "korea",
+  "brand": "Kia",
+  "model": "Sportage",
+  "generation": "NQ5",
+  "engine": "Smartstream G1.6 T-GDi (facelift)",
+  "replace": [
+   {
+    "ps": 180
+   }
+  ],
+  "why": "Мощность после рестайлинга из прайс-листа.",
+  "sources": [
+   "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_sportage.pdf"
+  ]
+ },
+ {
+  "market": "korea",
+  "brand": "Hyundai",
+  "model": "Grandeur",
+  "generation": "TG",
+  "engine": "2.7 V6 Mu (G6EA)",
+  "replace": [
+   {
+    "to": "2008-12"
+   },
+   {
+    "ps": 192,
+    "from": "2009-01"
+   }
+  ],
+  "why": "С обновления 2009 года производитель называет 192 л. с.",
+  "sources": [
+   "https://www.newswire.co.kr/newsRead.php?no=380401"
+  ]
+ },
+ {
+  "market": "korea",
+  "brand": "Kia",
+  "model": "K7",
+  "generation": "VG",
+  "engine": "Lambda 3.3 GDi (G6DH)",
+  "replace": [
+   {
+    "ps": 294
+   }
+  ],
+  "why": "Производитель называет 294 л. с.",
+  "sources": [
+   "https://www.newswire.co.kr/newsRead.php?no=758522"
+  ]
+ },
+ {
+  "market": "korea",
+  "brand": "Kia",
+  "model": "Morning",
+  "generation": "TA",
+  "engine": "Kappa 1.0 MPI ISG Eco Plus / Eco Dynamics (G3LA)",
+  "replace": [
+   {
+    "ps": 82
+   }
+  ],
+  "why": "Производитель называет 82 л. с.",
+  "sources": [
+   "https://www.newswire.co.kr/newsRead.php?no=709909"
+  ]
+ },
+ {
+  "market": "korea",
+  "brand": "KG Mobility",
+  "model": "Torres",
+  "generation": "J100 (J116 facelift; J140 hybrid)",
+  "engine": "Torres EVX (U100), 73.4 kWh BYD LFP (Sep 2023–)",
+  "replace": [
+   {
+    "ps": 207,
+    "kw": null
+   }
+  ],
+  "why": "Прайс-лист производителя называет 207 л. с.",
+  "sources": [
+   "https://www.kg-mobility.com/attached/contents/display/file/100007900020012/20261130155215139_zD9KcM.pdf"
+  ]
+ },
+ {
+  "market": "korea",
+  "brand": "KG Mobility",
+  "model": "Rexton Sports / Rexton Sports Khan",
+  "generation": "Q200 (Q250 facelift)",
+  "engine": "2.2 e-XDi (672960), facelift 2021–",
+  "replace": [
+   {
+    "ps": 202,
+    "kw": null,
+    "from": "2023-03"
+   }
+  ],
+  "why": "Прайс-листы с марта 2023 называют 202 л. с.; 196 нет ни в одном корейском листе.",
+  "sources": [
+   "https://www.smotor.com/kr/showroom/REXTON_SPORTS/car_files/__icsFiles/afieldfile/2023/02/27/RextonSports_price_2303.pdf"
+  ]
+ },
+ {
+  "market": "china",
+  "brand": "Haval",
+  "model": "H6",
+  "generation": "Third generation (2020)",
+  "engine": "2.0T GW4C20NT I4 turbo, 224 hp, 385 Nm",
+  "replace": [],
+  "why": "В таблицах haval.com.cn 2.0T только 155 и 175 кВт; строка 224 это «hp» из en.wikipedia.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Haval_H6",
+   "https://www.haval.com.cn/configure/newh6/"
+  ]
+ },
+ {
+  "market": "china",
+  "brand": "BYD",
+  "model": "Song Pro",
+  "generation": "first generation (SA2, 2019)",
+  "engine": "1.5T turbo I4 (petrol Song Pro, until early 2022), 113 kW; engine code BYD476ZQA per infobox",
+  "replace": [],
+  "why": "Таблица производителя называет у этого мотора 118 кВт, такая строка в базе есть; 113 кВт только в en.wikipedia.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/BYD_Song_Pro"
+  ]
+ },
+ {
+  "market": "china",
+  "brand": "Aito",
+  "model": "M7",
+  "generation": "second generation (2025)",
+  "engine": "BEV: 100 kWh NMC, rear 227 kW; AWD adds 160 kW front, total 519 hp, 277 Nm; CLTC 710 km RWD / 635-660 km AWD",
+  "replace": [
+   {
+    "ps": 526,
+    "kw": 387
+   }
+  ],
+  "why": "227 + 160 кВт это 526 л. с.; в статье en мощность в английских hp.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Aito_M7"
+  ]
+ },
+ {
+  "market": "china",
+  "brand": "Geely",
+  "model": "Coolray",
+  "generation": "SX11 (first generation)",
+  "engine": "1.5T JLH-3G15TD I3, 177 hp",
+  "replace": [
+   {
+    "ps": 181,
+    "kw": 133
+   }
+  ],
+  "why": "Таблица производителя называет 133 кВт.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Geely_Coolray"
+  ]
+ },
+ {
+  "market": "china",
+  "brand": "Changan",
+  "model": "CS75 Plus",
+  "generation": "second generation (CS75 Plus Gen.1-Gen.3, 2019)",
+  "engine": "1.5T JL473ZQ7 (2022 facelift, 300 Nm)",
+  "replace": [
+   {
+    "ps": 192,
+    "kw": 141
+   }
+  ],
+  "why": "Таблица производителя называет 141 кВт.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Changan_CS75_Plus"
+  ]
+ },
+ {
+  "market": "korea",
+  "brand": "Genesis",
+  "model": "G80",
+  "generation": "RG3",
+  "add": [
+   {
+    "fuel": "hybrid",
+    "cc": 2497,
+    "name": "2.5 T-GDi Hybrid (прайс-лист)",
+    "ps": 352,
+    "gearbox": "AT",
+    "drive": "RWD/AWD",
+    "market": "KR",
+    "from": "2026-12",
+    "phases": [
+     "рестайлинг"
+    ]
+   }
+  ],
+  "why": "Мотор есть в прайс-листе или релизе производителя, в Википедии его нет. Мощность системы.",
+  "sources": [
+   "https://www.genesis.com/kr/ko/support/download-center/genesis-models.html#genesis-g80-pricelist-kor-202612.pdf"
+  ]
+ },
+ {
+  "market": "korea",
+  "brand": "Hyundai",
+  "model": "Kona",
+  "generation": "OS",
+  "add": [
+   {
+    "fuel": "electric",
+    "cc": null,
+    "name": "Electric 39.2 kWh (прайс-лист)",
+    "ps": 136,
+    "gearbox": "1-speed",
+    "drive": "FWD",
+    "market": "KR",
+    "phases": [
+     "до рестайлинга"
+    ]
+   }
+  ],
+  "why": "Мотор есть в прайс-листе или релизе производителя, в Википедии его нет.",
+  "sources": [
+   "https://www.hyundai.com/kr/ko/vehicles/kona-electric/20my/price"
+  ]
+ },
+ {
+  "market": "korea",
+  "brand": "Hyundai",
+  "model": "Santa Fe",
+  "generation": "CM",
+  "add": [
+   {
+    "fuel": "diesel",
+    "cc": 2188,
+    "name": "2.2 VGT (релиз)",
+    "ps": 175,
+    "gearbox": "AT",
+    "drive": "",
+    "market": "KR",
+    "phases": [
+     "до рестайлинга"
+    ],
+    "from": "2008-06"
+   }
+  ],
+  "why": "Мотор есть в прайс-листе или релизе производителя, в Википедии его нет.",
+  "sources": [
+   "https://www.newswire.co.kr/newsRead.php?no=338667"
+  ]
+ },
+ {
+  "market": "korea",
+  "brand": "Hyundai",
+  "model": "Sonata",
+  "generation": "NF",
+  "add": [
+   {
+    "fuel": "gasoline",
+    "cc": 1998,
+    "name": "Theta 2.0 (релиз)",
+    "ps": 144,
+    "gearbox": "5MT/4AT",
+    "drive": "FWD",
+    "market": "KR",
+    "phases": [
+     "до рестайлинга"
+    ]
+   },
+   {
+    "fuel": "gasoline",
+    "cc": 2359,
+    "name": "Theta 2.4 (релиз)",
+    "ps": 166,
+    "gearbox": "4AT",
+    "drive": "FWD",
+    "market": "KR",
+    "phases": [
+     "до рестайлинга"
+    ]
+   }
+  ],
+  "why": "Мотор есть в прайс-листе или релизе производителя, в Википедии его нет.",
+  "sources": [
+   "https://www.newswire.co.kr/newsRead.php?no=7949"
+  ]
+ },
+ {
+  "market": "korea",
+  "brand": "KG Mobility",
+  "model": "Rexton Sports / Rexton Sports Khan",
+  "generation": "Q200 (Q250 facelift)",
+  "add": [
+   {
+    "fuel": "diesel",
+    "cc": 2157,
+    "name": "2.2 e-XDi, 187 (прайс-лист)",
+    "ps": 187,
+    "gearbox": "6AT",
+    "drive": "RWD/AWD",
+    "market": "KR",
+    "from": "2020-11",
+    "to": "2021-03",
+    "phases": [
+     "до рестайлинга"
+    ]
+   }
+  ],
+  "why": "Мотор есть в прайс-листе или релизе производителя, в Википедии его нет.",
+  "sources": [
+   "https://www.smotor.com/kr/purchase/service/pricelist/__icsFiles/afieldfile/2020/11/01/Khan_price_2011_1.pdf"
+  ]
+ },
+ {
+  "market": "korea",
+  "brand": "Kia",
+  "model": "K3",
+  "generation": "YD",
+  "add": [
+   {
+    "fuel": "gasoline",
+    "cc": 1591,
+    "name": "Gamma 1.6 GDi (релиз)",
+    "ps": 140,
+    "gearbox": "6AT",
+    "drive": "FWD",
+    "market": "KR",
+    "phases": [
+     "до рестайлинга"
+    ],
+    "from": "2012-09",
+    "to": "2015-10"
+   },
+   {
+    "fuel": "diesel",
+    "cc": 1582,
+    "name": "1.6 diesel (релиз)",
+    "ps": 128,
+    "gearbox": "AT",
+    "drive": "FWD",
+    "market": "KR",
+    "phases": [
+     "до рестайлинга"
+    ],
+    "from": "2013-12",
+    "to": "2015-10"
+   }
+  ],
+  "why": "Мотор есть в прайс-листе или релизе производителя, в Википедии его нет.",
+  "sources": [
+   "https://www.newswire.co.kr/newsRead.php?no=714649",
+   "https://www.newswire.co.kr/newsRead.php?no=726568"
+  ]
+ },
+ {
+  "market": "korea",
+  "brand": "Kia",
+  "model": "Morning",
+  "generation": "SA",
+  "add": [
+   {
+    "fuel": "gasoline",
+    "cc": 999,
+    "name": "1.0, 72 (релиз)",
+    "ps": 72,
+    "gearbox": "",
+    "drive": "FWD",
+    "market": "KR",
+    "from": "2009-06",
+    "to": "2011-01"
+   }
+  ],
+  "why": "Мотор есть в прайс-листе или релизе производителя, в Википедии его нет.",
+  "sources": [
+   "https://www.newswire.co.kr/newsRead.php?no=410938"
+  ]
+ },
+ {
+  "market": "korea",
+  "brand": "Kia",
+  "model": "Sportage",
+  "generation": "KM",
+  "add": [
+   {
+    "fuel": "diesel",
+    "cc": 1991,
+    "name": "2.0 VGT, 151 (релиз)",
+    "ps": 151,
+    "gearbox": "",
+    "drive": "FWD/AWD",
+    "market": "KR",
+    "phases": [
+     "рестайлинг"
+    ],
+    "from": "2007-10"
+   }
+  ],
+  "why": "Мотор есть в прайс-листе или релизе производителя, в Википедии его нет.",
+  "sources": [
+   "https://www.newswire.co.kr/newsRead.php?no=287437"
+  ]
+ },
+ {
+  "market": "china",
+  "brand": "Audi",
+  "model": "A6L",
+  "generation": "C9 long-wheelbase (2026)",
+  "add": [
+   {
+    "fuel": "gasoline",
+    "cc": 1984,
+    "name": "2.0T 150 kW, 48V (CarNewsChina)",
+    "ps": 204,
+    "kw": 150,
+    "gearbox": "7DCT",
+    "drive": "FWD",
+    "market": "CN"
+   },
+   {
+    "fuel": "gasoline",
+    "cc": 1984,
+    "name": "2.0T 200 kW, 48V (CarNewsChina)",
+    "ps": 272,
+    "kw": 200,
+    "gearbox": "",
+    "drive": "",
+    "market": "CN"
+   },
+   {
+    "fuel": "hybrid",
+    "cc": 1984,
+    "name": "2.0T 200 kW + 18 kW, hybrid (CarNewsChina)",
+    "ps": 272,
+    "kw": 200,
+    "gearbox": "7DCT",
+    "drive": "AWD",
+    "market": "CN"
+   },
+   {
+    "fuel": "hybrid",
+    "cc": 2995,
+    "name": "3.0T V6 270 kW + 18 kW, hybrid (CarNewsChina)",
+    "ps": 367,
+    "kw": 270,
+    "gearbox": "",
+    "drive": "",
+    "market": "CN"
+   }
+  ],
+  "why": "Вместо строк с сайта Audi, запрещающего копирование (решение владельца 26.12): статья о начале продаж в Китае. Чего в статье нет, того нет и в строке.",
+  "source_name": "CarNewsChina",
+  "sources": [
+   "https://carnewschina.com/2026/03/26/new-audi-a6l-started-sales-in-china-with-v6-powered-hev-system-for-386-hp/"
+  ]
  }
 ]

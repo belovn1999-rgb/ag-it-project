@@ -106,9 +106,8 @@
     [ 0, "petrol", 1400, 0, 0, "", "f", 0, "", "", null, null ],
     [ 0, "petrol", 1499, 126, 93, "a", "", 0, "", "", null, null ],
     [ 0, "petrol", 1499, 126, 93, "m", "", 0, "", "", null, null ],
-    [ 0, "petrol", 1500, 177, 130, "a", "f", 0, "", "", null, null ],
     [ 0, "petrol", 1500, 181, 133, "a", "f", 0, "", "", null, null ],
-    [ 0, "plugin", 1500, 258, 190, "", "f", 0, "", "", null, null ]
+    [ 0, "plugin", 1500, 0, 0, "", "f", 0, "", "", null, null ]
    ],
    "trims": [],
    "bodies": [],
@@ -142,18 +141,11 @@
      "names": [ "1.5 93 kW 5MT (全新1.5D中置缸内直喷发动机)" ]
     },
     {
-     "engine": false,
+     "engine": true,
      "power": false,
      "gearbox": false,
      "drive": false,
-     "names": [ "1.5T JLH-3G15TD I3, 177 hp" ]
-    },
-    {
-     "engine": true,
-     "power": true,
-     "gearbox": true,
-     "drive": false,
-     "names": [ "1.5T BHE15-EFZ I4 (Binyue Cool / 2023 update), 181 hp, 290 Nm" ]
+     "names": [ "1.5T JLH-3G15TD I3, 177 hp", "1.5T BHE15-EFZ I4 (Binyue Cool / 2023 update), 181 hp, 290 Nm" ]
     },
     {
      "engine": false,
@@ -292,12 +284,11 @@
    "versions": [
     [ 0, "hybrid_petrol", 2000, 218, 160, "a", "f", 0, "", "", null, null ],
     [ 1, "hybrid_petrol", 0, 0, 0, "a", "", 0, "", "", null, null ],
-    [ 1, "hybrid_petrol", 0, 245, 180, "a", "", 0, "", "", null, null ],
     [ 1, "petrol", 2000, 218, 160, "a", "f", 0, "", "", null, null ],
     [ 1, "petrol", 2000, 238, 175, "a", "4", 0, "", "", null, null ],
     [ 1, "petrol", 2000, 272, 200, "a", "4", 0, "", "", null, null ],
     [ 1, "petrol", 2000, 272, 200, "a", "f", 0, "", "", null, null ],
-    [ 1, "plugin", 0, 204, 150, "a", "", 0, "", "", null, null ],
+    [ 1, "plugin", 0, 0, 0, "a", "", 0, "", "", null, null ],
     [ 1, "plugin", 1500, 150, 110, "a", "f", 0, "", "", null, null ]
    ],
    "trims": [
@@ -319,18 +310,11 @@
      "names": [ "2.0T HEV 160 kW + 230 kW" ]
     },
     {
-     "engine": true,
-     "power": false,
-     "gearbox": true,
-     "drive": false,
-     "names": [ "1.5 BHE I4 Zhiqing (DHT PRO), power not stated" ]
-    },
-    {
      "engine": false,
      "power": false,
      "gearbox": false,
      "drive": false,
-     "names": [ "1.5T DHE15-ESZ I3 Hi-X/Hi-F (i-HEV), combined 245 PS, 540 Nm; 1.6-1.8 kWh NMC battery" ]
+     "names": [ "1.5T DHE15-ESZ I3 Hi-X/Hi-F (i-HEV), combined 245 PS, 540 Nm; 1.6-1.8 kWh NMC battery", "1.5 BHE I4 Zhiqing (DHT PRO), power not stated" ]
     },
     {
      "engine": true,

@@ -75,14 +75,14 @@
      "names": [ "Theta 2.5 turbo LPG" ]
     },
     {
-     "engine": true,
+     "engine": false,
      "power": false,
      "gearbox": false,
      "drive": false,
      "names": [ "J 2.9 CRDi (J3)" ]
     },
     {
-     "engine": true,
+     "engine": false,
      "power": false,
      "gearbox": false,
      "drive": false,
@@ -338,7 +338,9 @@
     [ 2, "petrol", 1591, 132, 97, "a", "f", 0, "", "", 2015, 2018 ],
     [ 2, "petrol", 1591, 132, 97, "m", "f", 0, "", "", 2015, 2018 ],
     [ 2, "petrol", 1591, 204, 150, "a", "f", 0, "", "", 2016, 2017 ],
-    [ 2, "petrol", 1591, 204, 150, "m", "f", 0, "", "", 2016, 2017 ]
+    [ 2, "petrol", 1591, 204, 150, "m", "f", 0, "", "", 2016, 2017 ],
+    [ 3, "diesel", 1582, 128, 94, "a", "f", 0, "", "", 2013, 2015 ],
+    [ 3, "petrol", 1591, 140, 103, "a", "f", 0, "", "", 2012, 2015 ]
    ],
    "trims": [
     [
@@ -478,6 +480,20 @@
      "gearbox": true,
      "drive": true,
      "names": [ "Gamma 1.6 T-GDi (G4FJ)" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": false,
+     "drive": false,
+     "names": [ "1.6 diesel (релиз)" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": false,
+     "drive": false,
+     "names": [ "Gamma 1.6 GDi (релиз)" ]
     }
    ],
    "notes": {
@@ -815,16 +831,16 @@
     },
     {
      "engine": true,
-     "power": true,
+     "power": false,
      "gearbox": false,
-     "drive": true,
+     "drive": false,
      "names": [ "Theta 2.0 LPI (L4KA)" ]
     },
     {
      "engine": true,
-     "power": true,
+     "power": false,
      "gearbox": false,
-     "drive": true,
+     "drive": false,
      "names": [ "Theta 2.0 LPI (L4KA)" ]
     },
     {
@@ -844,14 +860,14 @@
     {
      "engine": true,
      "power": true,
-     "gearbox": true,
+     "gearbox": false,
      "drive": true,
      "names": [ "Theta II 2.0 MPI (G4KD)" ]
     },
     {
      "engine": true,
      "power": true,
-     "gearbox": true,
+     "gearbox": false,
      "drive": true,
      "names": [ "Theta II 2.0 MPI (G4KD)" ]
     },
@@ -878,8 +894,8 @@
     },
     {
      "engine": true,
-     "power": true,
-     "gearbox": true,
+     "power": false,
+     "gearbox": false,
      "drive": true,
      "names": [ "Theta II 2.4 GDi (G4KJ)" ]
     }
@@ -913,7 +929,7 @@
     [ 2, "lpg", 2999, 235, 173, "a", "f", 0, "", "", 2012, 2016 ],
     [ 2, "petrol", 2359, 201, 148, "a", "f", 0, "", "", 2012, 2016 ],
     [ 2, "petrol", 2999, 270, 199, "a", "f", 0, "", "", 2012, 2016 ],
-    [ 2, "petrol", 3342, 290, 213, "a", "f", 0, "", "", 2012, 2016 ],
+    [ 2, "petrol", 3342, 294, 216, "a", "f", 0, "", "", 2012, 2016 ],
     [ 3, "lpg", 2656, 165, 121, "a", "f", 0, "", "", 2009, 2011 ],
     [ 3, "petrol", 2359, 180, 132, "a", "f", 0, "", "", 2009, 2011 ],
     [ 3, "petrol", 2656, 200, 147, "a", "f", 0, "", "", 2009, 2011 ],
@@ -1067,13 +1083,13 @@
     },
     {
      "engine": true,
-     "power": true,
+     "power": false,
      "gearbox": true,
      "drive": true,
      "names": [ "Lambda 3.3 GDi (G6DH)" ]
     },
     {
-     "engine": true,
+     "engine": false,
      "power": false,
      "gearbox": false,
      "drive": false,
@@ -1081,23 +1097,23 @@
     },
     {
      "engine": true,
-     "power": true,
+     "power": false,
      "gearbox": false,
-     "drive": true,
+     "drive": false,
      "names": [ "Theta II 2.4 MPI (G4KE)" ]
     },
     {
      "engine": true,
-     "power": true,
+     "power": false,
      "gearbox": false,
-     "drive": true,
+     "drive": false,
      "names": [ "Mu 2.7 MPI (G6EA)" ]
     },
     {
      "engine": true,
-     "power": true,
+     "power": false,
      "gearbox": false,
-     "drive": true,
+     "drive": false,
      "names": [ "Lambda II 3.5 MPI (G6DC)" ]
     }
    ],
@@ -1368,13 +1384,14 @@
     [ 2, "petrol", 998, 106, 78, "a", "f", 0, "", "", 2015, 2017 ],
     [ 3, "lpg", 998, 82, 60, "a", "f", 0, "", "", 2011, 2015 ],
     [ 3, "lpg", 998, 82, 60, "m", "f", 0, "", "", 2011, 2015 ],
-    [ 3, "petrol", 998, 80, 59, "a", "f", 0, "", "", 2012, 2015 ],
     [ 3, "petrol", 998, 82, 60, "a", "f", 0, "", "", 2011, 2015 ],
+    [ 3, "petrol", 998, 82, 60, "a", "f", 0, "", "", 2012, 2015 ],
     [ 3, "petrol", 998, 82, 60, "m", "f", 0, "", "", 2011, 2015 ],
     [ 4, "lpg", 999, 67, 49, "a", "f", 0, "", "", 2009, 2009 ],
     [ 4, "lpg", 999, 67, 49, "m", "f", 0, "", "", 2009, 2009 ],
     [ 4, "petrol", 999, 64, 47, "a", "f", 0, "", "", 2008, 2009 ],
     [ 4, "petrol", 999, 64, 47, "m", "f", 0, "", "", 2008, 2009 ],
+    [ 4, "petrol", 999, 72, 53, "", "f", 0, "", "", 2009, 2009 ],
     [ 5, "petrol", 998, 62, 46, "a", "f", 0, "", "", 2004, 2008 ],
     [ 5, "petrol", 998, 62, 46, "m", "f", 0, "", "", 2004, 2008 ]
    ],
@@ -1538,35 +1555,35 @@
     {
      "engine": true,
      "power": true,
-     "gearbox": true,
+     "gearbox": false,
      "drive": true,
      "names": [ "Kappa 1.0 Bi-Fuel (B3LA) 82 ps" ]
     },
     {
      "engine": true,
      "power": true,
-     "gearbox": true,
+     "gearbox": false,
      "drive": true,
      "names": [ "Kappa 1.0 Bi-Fuel (B3LA) 82 ps" ]
     },
     {
      "engine": true,
-     "power": true,
+     "power": false,
+     "gearbox": false,
+     "drive": true,
+     "names": [ "Kappa 1.0 MPI (G3LA) 82 ps" ]
+    },
+    {
+     "engine": true,
+     "power": false,
      "gearbox": false,
      "drive": true,
      "names": [ "Kappa 1.0 MPI ISG Eco Plus / Eco Dynamics (G3LA)" ]
     },
     {
      "engine": true,
-     "power": true,
-     "gearbox": true,
-     "drive": true,
-     "names": [ "Kappa 1.0 MPI (G3LA) 82 ps" ]
-    },
-    {
-     "engine": true,
-     "power": true,
-     "gearbox": true,
+     "power": false,
+     "gearbox": false,
      "drive": true,
      "names": [ "Kappa 1.0 MPI (G3LA) 82 ps" ]
     },
@@ -1597,6 +1614,13 @@
      "gearbox": true,
      "drive": true,
      "names": [ "Epsilon 1.0 MPI (G4HE)" ]
+    },
+    {
+     "engine": true,
+     "power": false,
+     "gearbox": false,
+     "drive": true,
+     "names": [ "1.0, 72 (релиз)" ]
     },
     {
      "engine": true,
@@ -1984,8 +2008,8 @@
    "versions": [
     [ 0, "diesel", 0, 0, 0, "a", "4", 0, "", "", 2023, 2026 ],
     [ 0, "diesel", 0, 0, 0, "a", "f", 0, "", "", 2023, 2026 ],
-    [ 0, "hybrid_petrol", 1598, 230, 169, "a", "4", 0, "", "", 2023, null ],
-    [ 0, "hybrid_petrol", 1598, 230, 169, "a", "f", 0, "", "", 2023, null ],
+    [ 0, "hybrid_petrol", 1598, 235, 173, "a", "4", 0, "", "", 2023, null ],
+    [ 0, "hybrid_petrol", 1598, 235, 173, "a", "f", 0, "", "", 2023, null ],
     [ 0, "petrol", 2497, 281, 207, "a", "4", 0, "", "", 2023, null ],
     [ 0, "petrol", 2497, 281, 207, "a", "f", 0, "", "", 2023, null ],
     [ 1, "diesel", 0, 0, 0, "a", "4", 0, "", "", 2020, 2023 ],
@@ -2348,11 +2372,11 @@
     [ "Sportage KM", "pre", 2004, 2007, "Sportage", null ]
    ],
    "versions": [
-    [ 0, "hybrid_petrol", 1598, 230, 169, "a", "4", 0, "", "", 2024, null ],
-    [ 0, "hybrid_petrol", 1598, 230, 169, "a", "f", 0, "", "", 2024, null ],
+    [ 0, "hybrid_petrol", 1598, 235, 173, "a", "4", 0, "", "", 2024, null ],
+    [ 0, "hybrid_petrol", 1598, 235, 173, "a", "f", 0, "", "", 2024, null ],
     [ 0, "lpg", 1999, 146, 107, "a", "f", 0, "", "", 2024, null ],
-    [ 0, "petrol", 1598, 0, 0, "a", "4", 0, "", "", 2024, null ],
-    [ 0, "petrol", 1598, 0, 0, "a", "f", 0, "", "", 2024, null ],
+    [ 0, "petrol", 1598, 180, 132, "a", "4", 0, "", "", 2024, null ],
+    [ 0, "petrol", 1598, 180, 132, "a", "f", 0, "", "", 2024, null ],
     [ 1, "diesel", 1998, 186, 137, "a", "", 0, "", "", 2021, 2024 ],
     [ 1, "hybrid_petrol", 1598, 230, 169, "a", "4", 0, "", "", 2021, 2024 ],
     [ 1, "hybrid_petrol", 1598, 230, 169, "a", "f", 0, "", "", 2021, 2024 ],
@@ -2387,6 +2411,8 @@
     [ 6, "diesel", 1991, 143, 105, "a", "f", 0, "", "", 2007, 2010 ],
     [ 6, "diesel", 1991, 143, 105, "m", "4", 0, "", "", 2007, 2010 ],
     [ 6, "diesel", 1991, 143, 105, "m", "f", 0, "", "", 2007, 2010 ],
+    [ 6, "diesel", 1991, 151, 111, "", "4", 0, "", "", 2007, 2010 ],
+    [ 6, "diesel", 1991, 151, 111, "", "f", 0, "", "", 2007, 2010 ],
     [ 6, "petrol", 1975, 142, 104, "a", "f", 0, "", "", 2007, 2010 ],
     [ 7, "diesel", 1991, 115, 85, "a", "4", 0, "", "", 2004, 2007 ],
     [ 7, "diesel", 1991, 115, 85, "a", "f", 0, "", "", 2004, 2007 ],
@@ -2507,14 +2533,14 @@
     },
     {
      "engine": true,
-     "power": false,
+     "power": true,
      "gearbox": true,
      "drive": true,
      "names": [ "Smartstream G1.6 T-GDi (facelift)" ]
     },
     {
      "engine": true,
-     "power": false,
+     "power": true,
      "gearbox": true,
      "drive": true,
      "names": [ "Smartstream G1.6 T-GDi (facelift)" ]
@@ -2696,7 +2722,7 @@
     },
     {
      "engine": true,
-     "power": true,
+     "power": false,
      "gearbox": true,
      "drive": true,
      "names": [ "Theta II 2.0 T-GDi 4WD" ]
@@ -2756,6 +2782,20 @@
      "gearbox": true,
      "drive": true,
      "names": [ "D 2.0 CRDi VGT" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": false,
+     "drive": true,
+     "names": [ "2.0 VGT, 151 (релиз)" ]
+    },
+    {
+     "engine": true,
+     "power": true,
+     "gearbox": false,
+     "drive": true,
+     "names": [ "2.0 VGT, 151 (релиз)" ]
     },
     {
      "engine": true,
