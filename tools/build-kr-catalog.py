@@ -577,9 +577,13 @@ def add_voice(status, voice):
     return status
 
 
+# Facts typed by hand from a maker's list that the folder of VIN Check does not hold (26.12: Sportage NQ5 2022).
+FACTS = os.path.join(ROOT, "data", "kr-price-facts")
+
+
 def load_lists(folder):
     lists = collections.defaultdict(list)
-    for path in glob.glob(os.path.join(folder, "*", "*.json")):
+    for path in glob.glob(os.path.join(folder, "*", "*.json")) + sorted(glob.glob(os.path.join(FACTS, "*", "*.json"))):
         item = json.load(open(path, encoding="utf8"))
         if item.get("key"):
             brand, model, gen = (item["key"].split("|") + ["", ""])[:3]
@@ -1056,6 +1060,10 @@ def main():
                 "Подтверждение: места": seats_status,
                 "Подтверждение: комплектации": trims_status(gen, listed_files),
             }
+            for fact in (c for f in listed_files for c in f.get("confirm") or []):
+                if (fact["field"] == "коробка" and fact["version"] == engine.get("name")
+                        and gearboxes(fact["value"]) & gearboxes(engine.get("gearbox"))):
+                    status["коробка"] = "подтверждено: Википедия + прайс-лист"
             rows.append({**structure,
                 "Марка": gen["brand"], "Модель": gen["model"], "Название (родное)": gen.get("native_name", ""),
                 "Поколение": gen.get("generation", ""), "Годы": gen.get("years", ""),
@@ -1064,7 +1072,8 @@ def main():
                 "Электрификация": ELECTRIC.get((engine.get("fuel") or "").lower(), ""),
                 "Объём, см³": engine.get("cc") or (other or {}).get("cc") or "", "Мощность, л.с.": ps or "", "Мощность, кВт": kw or "",
                 "Коробка": official[id(engine)][0] if id(engine) in official else engine.get("gearbox") or "", "Привод": official_drive.get(id(engine)) or engine.get("drive") or "", "Рынок": engine.get("market", ""),
-                "Линии (комплектации)": "; ".join(gen.get("trims") or []),
+                "Линии (комплектации)": "; ".join(list(gen.get("trims") or [])
+                                                   + [x for f in listed_files for x in f.get("add_trims") or []]),
                 "Место по продажам в Корее": ranks.get((gen["brand"], gen["model"]), ("", ""))[0],
                 "Продажи в Корее 2015–2025": ranks.get((gen["brand"], gen["model"]), ("", ""))[1],
                 "Подтверждение: мотор": status["мотор"], "Подтверждение: мощность": status["мощность"] or "одна база: Википедия" if ps else "",
