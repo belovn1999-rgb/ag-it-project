@@ -2,7 +2,7 @@
   "source": "Walutomat - kurs sprzedaży",
   "sourceUrl": "https://www.walutomat.pl/kursy-walut/",
   "providerApiUrl": "https://api.walutomat.pl/api/v2.0.0/market_fx/best_offers",
-  "updatedAt": "2026-12-31T12:21:45.029Z",
+  "updatedAt": "2026-12-31T13:44:01.581Z",
   "effectiveDate": "2026-12-31",
   "rates": {
     "EUR_PLN": {
@@ -17,7 +17,7 @@
     },
     "USD_PLN": {
       "label": "USD - PLN",
-      "value": 4.1968,
+      "value": 4.2,
       "unit": "PLN"
     }
   },
