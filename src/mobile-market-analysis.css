@@ -1,0 +1,4721 @@
+.mobileManualSearchButtons {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--space-sm);
+  flex-wrap: wrap;
+}
+
+.mobileMarketAnalysisButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-sm);
+  min-height: 46px;
+  border: var(--rule-thin) solid var(--color-brand);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  color: var(--color-brand-pressed);
+  padding: 0 var(--space-lg);
+  font: inherit;
+  font-weight: 800;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color var(--dur-short) var(--ease-out), transform var(--dur-micro) var(--ease-out);
+}
+
+.mobileMarketAnalysisButton i {
+  font-size: var(--text-lg);
+  font-style: normal;
+  line-height: 1;
+}
+
+.mobileMarketAnalysisButton:focus-visible,
+.mobileMarketHistoryItem button:focus-visible,
+.mobileMarketHistoryItem a:focus-visible,
+.mobileMarketPoint:focus-visible,
+.mobileMarketSearchLink:focus-visible {
+  outline: 1px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+.mobileMarketAnalysisView {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.mobileMarketHistory {
+  margin-top: var(--space-xl);
+  border: var(--rule-thin) solid var(--color-rule);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+  padding: var(--space-xl);
+}
+
+.mobileMarketHistoryHead {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: var(--space-lg);
+  padding-bottom: var(--space-lg);
+  border-bottom: var(--rule-thin) solid var(--color-rule);
+}
+
+.mobileMarketHistoryHead h2 {
+  margin: 0;
+  color: var(--color-ink);
+  font-family: var(--font-display);
+  font-size: var(--text-lg);
+  line-height: 1.25;
+}
+
+.mobileMarketHistoryHead p {
+  margin: var(--space-xs) 0 0;
+  color: var(--color-muted);
+  font-size: var(--text-sm);
+  line-height: 1.5;
+}
+
+.mobileMarketHistoryHead > span {
+  flex: 0 0 auto;
+  border: var(--rule-thin) solid var(--color-primary-rule);
+  border-radius: var(--radius-md);
+  background: var(--color-surface-tint);
+  color: var(--color-brand-pressed);
+  padding: var(--space-xs) var(--space-sm);
+  font-size: var(--text-xs);
+  font-weight: 800;
+}
+
+.mobileMarketHistoryList {
+  display: grid;
+  max-block-size: min(42vh, 420px);
+  overflow: auto;
+}
+
+.mobileMarketHistoryItem {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: var(--space-lg);
+  align-items: center;
+  padding: var(--space-lg) 0;
+}
+
+.mobileMarketHistoryItem.isSelected {
+  border-radius: var(--radius-card);
+  outline: 2px solid var(--color-brand);
+  outline-offset: -2px;
+  background: color-mix(in srgb, var(--color-brand) 7%, var(--color-surface));
+  padding-left: var(--space-md);
+  padding-right: var(--space-md);
+}
+
+.mobileMarketHistoryItem + .mobileMarketHistoryItem {
+  border-top: var(--rule-thin) solid var(--color-rule-soft);
+}
+
+.mobileMarketHistoryMain {
+  display: grid;
+  gap: var(--space-xs);
+  min-width: 0;
+}
+
+.mobileMarketHistorySelect {
+  display: grid;
+  grid-template-columns: 18px minmax(0, 1fr);
+  gap: var(--space-md);
+  align-items: center;
+  min-width: 0;
+  cursor: pointer;
+}
+
+.mobileMarketHistorySelect input {
+  width: 18px;
+  height: 18px;
+  margin: 0;
+  accent-color: var(--color-brand);
+}
+
+.mobileMarketHistoryTitleRow {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-md);
+}
+
+.mobileMarketHistoryTitleRow strong {
+  min-width: 0;
+  overflow: hidden;
+  color: var(--color-ink);
+  font-size: var(--text-base);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.mobileMarketHistoryTitleRow time {
+  flex: 0 0 auto;
+  color: var(--color-soft);
+  font-size: var(--text-xs);
+}
+
+.mobileMarketHistoryMeta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-xs) var(--space-md);
+  color: var(--color-muted);
+  font-size: var(--text-xs);
+}
+
+.mobileMarketHistoryStatus {
+  color: var(--color-muted);
+  font-size: var(--text-xs);
+  font-weight: 700;
+}
+
+.mobileMarketHistoryItem.isReady .mobileMarketHistoryStatus {
+  color: var(--color-success);
+}
+
+.mobileMarketHistoryActions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--space-sm);
+}
+
+.mobileMarketHistoryItem button,
+.mobileMarketHistoryItem a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-xs);
+  min-height: 46px;
+  border: 2px solid var(--color-brand);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  color: var(--color-brand-pressed);
+  padding: 0 var(--space-lg);
+  font: inherit;
+  font-size: var(--text-sm);
+  font-weight: 800;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.mobileMarketHistoryItem button.isDelete {
+  margin-left: var(--space-sm);
+  border-color: color-mix(in oklch, var(--color-error) 45%, var(--color-rule));
+  color: var(--color-error);
+}
+
+.mobileMarketHistoryItem button.mobileMarketHistoryIconButton {
+  width: 46px;
+  padding: 0;
+  font-size: var(--text-xl);
+  line-height: 1;
+}
+
+.mobileMarketHistoryFavoriteButton {
+  border-color: color-mix(in srgb, #b88900 55%, var(--color-rule));
+  color: #b88900;
+  font-size: 24px !important;
+  opacity: 0.45;
+}
+
+.mobileMarketHistoryFavoriteButton.isPinned {
+  border-color: color-mix(in srgb, #b88900 70%, var(--color-rule));
+  background: color-mix(in srgb, #f6c343 18%, var(--color-surface));
+  opacity: 1;
+}
+
+.mobileMarketHistoryItem button.mobileMarketHistoryConfirmButton {
+  border-color: var(--color-success);
+  background: color-mix(in srgb, var(--color-success) 12%, var(--color-surface));
+  color: var(--color-success);
+  font-weight: 800;
+}
+
+.mobileMarketHistoryItem button[hidden] {
+  display: none;
+}
+
+.mobileMarketHistoryItem button i {
+  font-style: normal;
+}
+
+.mobileMarketHistoryEmpty {
+  margin: 0;
+  padding: var(--space-xl) 0 0;
+  color: var(--color-muted);
+  font-size: var(--text-sm);
+  text-align: center;
+}
+
+.mobileMarketAnalysisPanel {
+  border: var(--rule-thin) solid var(--color-rule);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+  padding: var(--space-xl);
+}
+
+.mobileMarketAnalysisHead {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: var(--space-lg);
+  align-items: start;
+  padding-bottom: var(--space-lg);
+  border-bottom: var(--rule-thin) solid var(--color-rule);
+}
+
+.mobileMarketAnalysisHead h1 {
+  margin: 0;
+  color: var(--color-ink);
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  line-height: 1.25;
+}
+
+.mobileMarketAnalysisHead p {
+  margin: var(--space-xs) 0 0;
+  color: var(--color-muted);
+  font-size: var(--text-sm);
+  line-height: 1.5;
+}
+
+.mobileMarketTestLabel {
+  display: inline-flex;
+  align-items: center;
+  min-height: 30px;
+  border: var(--rule-thin) solid var(--color-primary-rule);
+  border-radius: var(--radius-md);
+  background: var(--color-surface-tint);
+  color: var(--color-brand-pressed);
+  padding: 0 var(--space-sm);
+  font-size: var(--text-xs);
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.mobileMarketTestLabel.isImported {
+  border-color: var(--color-brand);
+  background: var(--color-brand);
+  color: var(--color-surface);
+}
+
+.mobileMarketImport {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: var(--space-lg);
+  align-items: center;
+  margin-top: var(--space-lg);
+  border: var(--rule-thin) solid var(--color-rule);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface-tint);
+  padding: var(--space-md);
+}
+
+.mobileMarketImportCopy {
+  display: grid;
+  gap: var(--space-2xs);
+  min-width: 0;
+}
+
+.mobileMarketImportCopy strong {
+  color: var(--color-ink);
+  font-size: var(--text-sm);
+}
+
+.mobileMarketImportCopy span,
+.mobileMarketImportCopy small {
+  color: var(--color-muted);
+  font-size: var(--text-xs);
+  line-height: 1.45;
+}
+
+.mobileMarketImportCopy small {
+  color: var(--color-brand-pressed);
+  font-weight: 700;
+}
+
+.mobileMarketImportActions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: var(--space-xs);
+}
+
+.mobileMarketImportButton,
+.mobileMarketImportClear {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  border: var(--rule-thin) solid var(--color-brand);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  color: var(--color-brand-pressed);
+  padding: 0 var(--space-md);
+  font: inherit;
+  font-size: var(--text-sm);
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.mobileMarketImportButton input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.mobileMarketImportButton:focus-within,
+.mobileMarketImportClear:focus-visible {
+  outline: 1px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+.mobileMarketImportClear {
+  border-color: var(--color-field);
+}
+
+.mobileMarketFilterSummary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-xs) var(--space-md);
+  margin: var(--space-md) 0 0;
+  color: var(--color-muted);
+  font-size: var(--text-sm);
+  line-height: 1.4;
+}
+
+.mobileMarketSampleMeta,
+.mobileMarketCaution {
+  margin: var(--space-md) 0 0;
+  color: var(--color-muted);
+  font-size: var(--text-sm);
+  line-height: 1.45;
+}
+
+.mobileMarketCaution {
+  color: var(--color-ink);
+}
+
+.mobileMarketStats {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  margin-top: var(--space-xl);
+  border-block: var(--rule-thin) solid var(--color-rule);
+}
+
+.mobileMarketStat {
+  min-width: 0;
+  padding: var(--space-md) var(--space-sm);
+}
+
+.mobileMarketStat + .mobileMarketStat {
+  border-left: var(--rule-thin) solid var(--color-rule-soft);
+}
+
+.mobileMarketStat dt {
+  margin: 0 0 var(--space-2xs);
+  color: var(--color-soft);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  line-height: 1.25;
+  text-transform: uppercase;
+}
+
+.mobileMarketStat dd {
+  margin: 0;
+  overflow: hidden;
+  color: var(--color-ink);
+  font-size: var(--text-base);
+  font-weight: 800;
+  line-height: 1.25;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.mobileMarketStat.isRange dd {
+  overflow: visible;
+  font-size: var(--text-sm);
+  text-overflow: clip;
+  white-space: normal;
+}
+
+.mobileMarketChartHead {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: var(--space-lg);
+  margin-top: var(--space-xl);
+}
+
+.mobileMarketChartHead h2 {
+  margin: 0;
+  color: var(--color-ink);
+  font-size: var(--text-base);
+  line-height: 1.3;
+}
+
+.mobileMarketLegend {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: var(--space-sm) var(--space-md);
+  color: var(--color-muted);
+  font-size: var(--text-xs);
+}
+
+.mobileMarketLegend span {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-xs);
+}
+
+.mobileMarketLegend i {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--color-success);
+}
+
+.mobileMarketLegend .isMiddle i {
+  background: var(--color-brand);
+}
+
+.mobileMarketLegend .isHigh i {
+  background: var(--color-error);
+}
+
+.mobileMarketScale {
+  position: relative;
+  height: 480px;
+  margin-top: var(--space-md);
+  border: var(--rule-thin) solid var(--color-rule);
+  border-radius: var(--radius-lg);
+  overflow: visible;
+  background:
+    linear-gradient(180deg,
+      color-mix(in oklch, var(--color-error) 10%, transparent) 0 var(--market-high-end),
+      color-mix(in oklch, var(--color-brand) 10%, transparent) var(--market-high-end) var(--market-middle-end),
+      color-mix(in oklch, var(--color-success) 10%, transparent) var(--market-middle-end) 100%);
+}
+
+.mobileMarketScale::after {
+  position: absolute;
+  top: var(--space-sm);
+  right: var(--space-md);
+  content: "EUR";
+  color: var(--color-soft);
+  font-size: var(--text-xs);
+  font-weight: 700;
+}
+
+.mobileMarketAxis {
+  position: absolute;
+  top: 18px;
+  bottom: 18px;
+  left: 86px;
+  width: var(--rule-thin);
+  background: var(--color-primary-rule);
+}
+
+.mobileMarketBoundary,
+.mobileMarketMedian,
+.mobileMarketGridLine {
+  position: absolute;
+  right: 18px;
+  left: 86px;
+  height: var(--rule-thin);
+  background: var(--color-rule);
+  pointer-events: none;
+}
+
+.mobileMarketMedian {
+  height: 0;
+  border-top: 2px dashed var(--color-brand);
+  background: transparent;
+}
+
+.mobileMarketGridLine {
+  height: 0;
+  border-top: var(--rule-thin) dashed color-mix(in oklch, var(--color-rule) 75%, transparent);
+}
+
+.mobileMarketTick {
+  position: absolute;
+  left: 10px;
+  width: 66px;
+  color: var(--color-muted);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: right;
+  transform: translateY(-50%);
+  white-space: nowrap;
+}
+
+.mobileMarketTick.isGrid {
+  color: var(--color-soft);
+  font-weight: 600;
+}
+
+.mobileMarketTick.isLimit {
+  color: var(--color-ink);
+  font-weight: 800;
+}
+
+.mobileMarketKeyTick {
+  position: absolute;
+  z-index: 3;
+  right: 20px;
+  padding: 2px 4px;
+  background: var(--color-surface);
+  color: var(--color-ink);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  line-height: 1.2;
+  transform: translateY(-50%);
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.mobileMarketKeyTick.isMedian {
+  color: var(--color-brand);
+  font-weight: 800;
+}
+
+.mobileMarketPoint {
+  position: absolute;
+  z-index: 2;
+  display: block;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.mobileMarketPoint::before {
+  position: absolute;
+  inset: 9px;
+  border: 2px solid var(--color-surface);
+  border-radius: 50%;
+  background: var(--color-success);
+  box-shadow: 0 0 0 1px var(--color-success);
+  content: "";
+  transition: inset var(--dur-micro) var(--ease-out), background-color var(--dur-short) var(--ease-out);
+}
+
+.mobileMarketPoint.isMiddle::before {
+  background: var(--color-brand);
+  box-shadow: 0 0 0 1px var(--color-brand);
+}
+
+.mobileMarketPoint.isHigh::before {
+  background: var(--color-error);
+  box-shadow: 0 0 0 1px var(--color-error);
+}
+
+.mobileMarketPointTooltip {
+  position: absolute;
+  z-index: 4;
+  left: 50%;
+  bottom: calc(100% + 4px);
+  display: none;
+  width: max-content;
+  max-width: 230px;
+  border: var(--rule-thin) solid var(--color-rule);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  color: var(--color-ink);
+  padding: var(--space-xs) var(--space-sm);
+  box-shadow: 0 8px 24px rgba(12, 37, 54, 0.14);
+  font-size: var(--text-xs);
+  line-height: 1.4;
+  pointer-events: none;
+  transform: translateX(-50%);
+}
+
+.mobileMarketPoint.isTooltipLeft .mobileMarketPointTooltip {
+  right: 50%;
+  left: auto;
+  transform: translateX(18px);
+}
+
+.mobileMarketPointTooltip strong,
+.mobileMarketPointTooltip span {
+  display: block;
+}
+
+.mobileMarketPointTooltip span {
+  color: var(--color-muted);
+}
+
+.mobileMarketPoint:hover,
+.mobileMarketPoint:focus-visible {
+  z-index: 5;
+}
+
+.mobileMarketPoint:hover::before,
+.mobileMarketPoint:focus-visible::before {
+  inset: 6px;
+}
+
+.mobileMarketPoint:hover .mobileMarketPointTooltip,
+.mobileMarketPoint:focus-visible .mobileMarketPointTooltip {
+  display: block;
+}
+
+.mobileMarketEmpty {
+  display: grid;
+  gap: var(--space-xs);
+  margin-top: var(--space-xl);
+  border: var(--rule-thin) dashed var(--color-rule);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface-tint);
+  padding: var(--space-xl);
+  text-align: center;
+}
+
+.mobileMarketEmpty strong {
+  color: var(--color-ink);
+  font-size: var(--text-base);
+}
+
+.mobileMarketEmpty p {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: var(--text-sm);
+  line-height: 1.5;
+}
+
+.mobileMarketEmpty .mobileMarketSourceButton {
+  justify-self: center;
+  margin-top: var(--space-sm);
+}
+
+.mobileMarketAnalysisStatus {
+  margin: var(--space-lg) 0 0;
+  border-radius: var(--radius-md);
+  background: var(--color-surface-tint);
+  padding: var(--space-sm) var(--space-md);
+  color: var(--color-success);
+  font-size: var(--text-sm);
+  line-height: 1.4;
+}
+
+.mobileMarketAnalysisStatus.isError {
+  color: var(--color-error);
+}
+
+.mobileMarketAnalysisStatus[hidden] {
+  display: none;
+}
+
+/* 10.10 (audit): the chosen portals that did not answer — said plainly, the
+   statistics are without them (not "0 offers"). */
+.mobileMarketSilent {
+  margin: var(--space-lg) 0 0;
+  border-radius: var(--radius-md);
+  background: #fff4cc;
+  padding: var(--space-sm) var(--space-md);
+  color: #7a5400;
+  font-size: var(--text-sm);
+  line-height: 1.4;
+}
+
+.mobileMarketSilent p {
+  margin: 0;
+}
+
+.mobileMarketSilent p + p {
+  margin-top: var(--space-xs, 4px);
+}
+
+.mobileMarketNotice {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: var(--space-lg);
+  align-items: center;
+  margin-top: var(--space-lg);
+  border-top: var(--rule-thin) solid var(--color-rule);
+  padding-top: var(--space-lg);
+}
+
+.mobileMarketNotice p {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: var(--text-sm);
+  line-height: 1.5;
+}
+
+.mobileMarketSearchLink {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  border: var(--rule-thin) solid var(--color-field);
+  border-radius: var(--radius-md);
+  padding: 0 var(--space-md);
+  color: var(--color-brand-pressed);
+  font-size: var(--text-sm);
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .mobileMarketAnalysisButton:hover,
+.mobileMarketHistoryItem button:hover,
+.mobileMarketHistoryItem a:hover,
+.mobileMarketSearchLink:hover {
+    background: var(--color-surface-tint);
+    transform: translateY(-1px);
+  }
+}
+
+.mobileMarketAnalysisButton:active,
+.mobileMarketHistoryItem button:active,
+.mobileMarketHistoryItem a:active,
+.mobileMarketSearchLink:active {
+  transform: translateY(1px);
+}
+
+@media (max-width: 60rem) {
+  .mobileMarketStats {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .mobileMarketStat:nth-child(4) {
+    border-left: 0;
+  }
+
+  .mobileMarketStat:nth-child(n + 4) {
+    border-top: var(--rule-thin) solid var(--color-rule-soft);
+  }
+}
+
+@media (max-width: 40rem) {
+  .mobileManualSearchButtons,
+.mobileMarketAnalysisButton,
+.mobileMarketSearchButton,
+.mobileMarketSearchLink {
+    width: 100%;
+  }
+
+  .mobileMarketAnalysisPanel {
+    padding: var(--space-md);
+  }
+
+  .mobileMarketHistory {
+    padding: var(--space-md);
+  }
+
+  .mobileMarketHistoryHead,
+.mobileMarketHistoryTitleRow {
+    display: grid;
+  }
+
+  .mobileMarketHistoryHead > span {
+    justify-self: start;
+  }
+
+  .mobileMarketHistoryItem {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .mobileMarketHistoryActions {
+    display: flex;
+  }
+
+  .mobileMarketHistoryItem button,
+.mobileMarketHistoryItem a {
+    width: auto;
+  }
+
+  .mobileMarketHistoryItem button.isDelete {
+    width: 46px;
+    margin-left: 0;
+  }
+
+  .mobileMarketAnalysisHead,
+.mobileMarketImport,
+.mobileMarketNotice {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .mobileMarketImportActions,
+.mobileMarketImportButton,
+.mobileMarketImportClear {
+    width: 100%;
+  }
+
+  .mobileMarketTestLabel {
+    justify-self: start;
+  }
+
+  .mobileMarketStats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .mobileMarketStat:nth-child(odd) {
+    border-left: 0;
+  }
+
+  .mobileMarketStat:nth-child(n + 3) {
+    border-top: var(--rule-thin) solid var(--color-rule-soft);
+  }
+
+  .mobileMarketChartHead {
+    display: grid;
+    align-items: start;
+  }
+
+  .mobileMarketLegend {
+    justify-content: flex-start;
+  }
+
+  .mobileMarketScale {
+    height: 440px;
+  }
+
+  .mobileMarketAxis {
+    left: 68px;
+  }
+
+  .mobileMarketBoundary,
+.mobileMarketMedian,
+.mobileMarketGridLine {
+    left: 68px;
+  }
+
+  .mobileMarketKeyTick {
+    right: 4px;
+    font-size: 0.6875rem;
+  }
+
+  .mobileMarketTick {
+    left: 2px;
+    width: 58px;
+    font-size: 0.6875rem;
+  }
+
+  .mobileMarketPointTooltip {
+    max-width: 180px;
+  }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mobileMarketAnalysisButton,
+.mobileMarketHistoryItem button,
+.mobileMarketSearchLink,
+.mobileMarketPoint::before {
+    transition: none;
+  }
+}
+
+/* Pinned searches (a client's car) stay on top and read a shade stronger. */
+.mobileMarketHistoryItem.isPinned {
+  border-radius: var(--radius-card);
+  background: var(--color-surface-tint);
+  box-shadow: inset 3px 0 0 var(--color-brand);
+  padding-left: var(--space-md);
+  padding-right: var(--space-md);
+}
+
+.mobileMarketHistoryItem.isPinned + .mobileMarketHistoryItem.isPinned {
+  border-top: 0;
+  margin-top: var(--space-xs);
+}
+
+.mobileMarketHistoryPinMark {
+  margin-right: 6px;
+  color: var(--color-brand);
+  font-style: normal;
+}
+
+.mobileMarketHistoryActions button.isPinned {
+  border-color: var(--color-brand);
+  color: var(--color-brand-pressed);
+}
+
+/* Horizontal axis of the price chart (mileage, or the year as a fallback). */
+.mobileMarketScale::after {
+  content: attr(data-currency);
+}
+
+.mobileMarketAxisFooter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  justify-content: space-between;
+  margin-top: var(--space-2xs);
+  padding: 0 var(--space-md) 0 86px;
+  color: var(--color-soft);
+  font-size: var(--text-xs);
+  font-weight: 700;
+}
+
+.mobileMarketAxisTicks {
+  display: flex;
+  flex: 1 1 260px;
+  justify-content: space-between;
+  gap: var(--space-sm);
+}
+
+.mobileMarketAxisTicks em {
+  font-style: normal;
+  font-variant-numeric: tabular-nums;
+}
+
+.mobileMarketPointTooltip em {
+  display: block;
+  color: var(--color-muted);
+  font-size: var(--text-xs);
+  font-style: normal;
+  font-weight: 700;
+}
+
+/* One car per row, but a taller list so more of them fit without scrolling. */
+.mobileMarketHistoryList {
+  max-block-size: min(78vh, 900px);
+}
+
+/* The market analysis is the second strongest action after the Mobile.de search. */
+.mobileMarketAnalysisButton {
+  border-width: 2px;
+  background: color-mix(in srgb, var(--color-brand) 9%, var(--color-surface));
+}
+
+@media (hover: hover) {
+  .mobileMarketAnalysisButton:hover {
+    background: var(--color-brand);
+    color: var(--color-accent-ink);
+  }
+}
+
+/* What the numbers mean, and the offers the chart is built from. */
+.mobileMarketVerdict {
+  margin-top: var(--space-lg);
+  border: var(--rule-thin) solid var(--color-rule);
+  border-radius: var(--radius-card);
+  background: var(--color-surface-tint);
+  padding: var(--space-md) var(--space-lg);
+}
+
+.mobileMarketVerdict strong {
+  display: block;
+  margin-bottom: var(--space-2xs);
+  color: var(--color-muted);
+  font-size: var(--text-xs);
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.mobileMarketVerdict ul {
+  display: grid;
+  gap: var(--space-2xs);
+  margin: 0;
+  padding-left: 1.1em;
+  color: var(--color-ink);
+  font-size: var(--text-sm);
+  line-height: 1.45;
+}
+
+.mobileMarketTableBlock {
+  margin-top: var(--space-lg);
+}
+
+.mobileMarketTableHead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-xs);
+}
+
+.mobileMarketTableHead h2 {
+  margin: 0;
+  color: var(--color-ink);
+  font-size: var(--text-base);
+  font-weight: 800;
+}
+
+.mobileMarketTableHead span {
+  color: var(--color-soft);
+  font-size: var(--text-xs);
+  font-weight: 700;
+}
+
+.mobileMarketTableScroll {
+  max-block-size: min(48vh, 460px);
+  overflow: auto;
+  border: var(--rule-thin) solid var(--color-rule);
+  border-radius: var(--radius-card);
+}
+
+.mobileMarketTable {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--text-sm);
+  font-variant-numeric: tabular-nums;
+}
+
+.mobileMarketTable th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: var(--color-surface);
+  text-align: left;
+}
+
+.mobileMarketTable th button {
+  border: 0;
+  background: transparent;
+  color: var(--color-muted);
+  font: inherit;
+  font-weight: 800;
+  padding: var(--space-xs) var(--space-sm);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.mobileMarketTable td {
+  border-top: var(--rule-thin) solid var(--color-rule-soft);
+  padding: var(--space-xs) var(--space-sm);
+  color: var(--color-ink);
+  font-weight: 700;
+}
+
+.mobileMarketTable tr.isLow td:first-child {
+  color: var(--color-success);
+}
+
+.mobileMarketTable tr.isHigh td:first-child {
+  color: var(--color-error);
+}
+
+.mobileMarketTable a {
+  color: var(--color-brand-pressed);
+  font-weight: 800;
+}
+
+/* Chart by marketplace: Otomoto blue, Mobile.de orange, Blocket red. Market
+   segments stay as the tinted bands behind the dots. */
+.mobileMarketAnalysisPanel {
+  --market-otomoto: #1d5fd0;
+  --market-mobile: #f56a00;
+  --market-blocket: #d0101a;
+  --market-avby: #13804a;
+  --plot-left: 96px;
+  --plot-right: 28px;
+}
+
+.mobileMarketChartHead {
+  flex-wrap: wrap;
+  gap: var(--space-sm) var(--space-lg);
+}
+
+.mobileMarketControls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+}
+
+.mobileMarketToggle {
+  display: inline-flex;
+  gap: 2px;
+  border: var(--rule-thin) solid var(--color-field);
+  border-radius: var(--radius-md);
+  background: var(--color-surface-tint);
+  padding: 2px;
+}
+
+.mobileMarketToggle button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 32px;
+  border: 0;
+  border-radius: calc(var(--radius-md) - 2px);
+  background: transparent;
+  color: var(--color-muted);
+  font: inherit;
+  font-size: var(--text-sm);
+  font-weight: 800;
+  padding: 0 var(--space-sm);
+  cursor: pointer;
+}
+
+.mobileMarketToggle button[aria-pressed="true"] {
+  background: var(--color-surface);
+  color: var(--color-ink);
+  box-shadow: 0 1px 3px rgba(22, 43, 72, 0.14);
+}
+
+.mobileMarketToggle button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.mobileMarketSourceButton i,
+.mobileMarketSourceTag i,
+.mobileMarketLegend .isOtomoto i,
+.mobileMarketLegend .isMobile i,
+.mobileMarketLegend .isBlocket i {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.mobileMarketLegend .isAvby i {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.mobileMarketSourceButton.isOtomoto i,
+.mobileMarketSourceTag.isOtomoto i,
+.mobileMarketLegend .isOtomoto i {
+  background: var(--market-otomoto);
+}
+
+.mobileMarketSourceButton.isBlocket i,
+.mobileMarketSourceTag.isBlocket i,
+.mobileMarketLegend .isBlocket i {
+  background: var(--market-blocket);
+}
+
+.mobileMarketSourceButton.isAvby i,
+.mobileMarketSourceTag.isAvby i,
+.mobileMarketLegend .isAvby i {
+  background: var(--market-avby);
+}
+
+.mobileMarketSourceButton.isMobile i,
+.mobileMarketSourceTag.isMobile i,
+.mobileMarketLegend .isMobile i {
+  background: var(--market-mobile);
+}
+
+.mobileMarketSourceButton[aria-pressed="false"] i {
+  opacity: 0.35;
+}
+
+.mobileMarketLegend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2xs) var(--space-md);
+  margin-top: var(--space-sm);
+}
+
+.mobileMarketLegend .isTrend i {
+  width: 18px;
+  height: 0;
+  border-top: 2px solid var(--color-ink);
+  border-radius: 0;
+  background: none;
+}
+
+.mobileMarketLegend .isBandLow i,
+.mobileMarketLegend .isBandMiddle i,
+.mobileMarketLegend .isBandHigh i {
+  width: 12px;
+  height: 12px;
+  border-radius: 3px;
+}
+
+.mobileMarketLegend .isBandLow i {
+  background: color-mix(in srgb, var(--color-success) 22%, var(--color-surface));
+}
+
+.mobileMarketLegend .isBandMiddle i {
+  background: color-mix(in srgb, var(--color-brand) 22%, var(--color-surface));
+}
+
+.mobileMarketLegend .isBandHigh i {
+  background: color-mix(in srgb, var(--color-error) 22%, var(--color-surface));
+}
+
+/* Dots live in the plot area between the price labels and the right edge. */
+.mobileMarketPoint {
+  left: calc(var(--plot-left) + (100% - var(--plot-left) - var(--plot-right)) * var(--x, 0.5));
+}
+
+.mobileMarketPoint.isOtomoto::before {
+  background: var(--market-otomoto);
+  box-shadow: 0 0 0 1px var(--market-otomoto);
+}
+
+.mobileMarketPoint.isBlocket::before {
+  background: var(--market-blocket);
+  box-shadow: 0 0 0 1px var(--market-blocket);
+}
+
+.mobileMarketPoint.isAvby::before {
+  background: var(--market-avby);
+  box-shadow: 0 0 0 1px var(--market-avby);
+}
+
+.mobileMarketPoint.isMobile::before {
+  background: var(--market-mobile);
+  box-shadow: 0 0 0 1px var(--market-mobile);
+}
+
+.mobileMarketPoint.isHighlighted {
+  z-index: 6;
+}
+
+.mobileMarketPoint.isHighlighted::before {
+  inset: 4px;
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--color-ink) 35%, transparent);
+}
+
+.mobileMarketPoint.isHighlighted .mobileMarketPointTooltip {
+  display: block;
+}
+
+.mobileMarketPointTooltip small {
+  color: var(--color-muted);
+  font-weight: 700;
+}
+
+.mobileMarketPointTooltip b {
+  display: block;
+  font-size: var(--text-xs);
+  font-weight: 800;
+}
+
+.mobileMarketPointTooltip b.isOtomoto {
+  color: var(--market-otomoto);
+}
+
+.mobileMarketPointTooltip b.isBlocket {
+  color: var(--market-blocket);
+}
+
+.mobileMarketPointTooltip b.isAvby {
+  color: var(--market-avby);
+}
+
+.mobileMarketPointTooltip b.isMobile {
+  color: var(--market-mobile);
+}
+
+.mobileMarketPlot {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: var(--plot-left);
+  right: var(--plot-right);
+  pointer-events: none;
+}
+
+.mobileMarketTrend {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.mobileMarketTrend polyline {
+  fill: none;
+  stroke: var(--color-ink);
+  stroke-width: 2;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+  stroke-dasharray: 6 4;
+  vector-effect: non-scaling-stroke;
+  opacity: 0.7;
+}
+
+.mobileMarketGridColumn {
+  position: absolute;
+  top: 18px;
+  bottom: 18px;
+  left: calc(var(--plot-left) + (100% - var(--plot-left) - var(--plot-right)) * var(--x, 0));
+  border-left: var(--rule-thin) dashed color-mix(in srgb, var(--color-rule) 70%, transparent);
+  pointer-events: none;
+}
+
+.mobileMarketXAxis {
+  margin-top: var(--space-2xs);
+}
+
+.mobileMarketXTicks {
+  position: relative;
+  height: 18px;
+  margin-left: var(--plot-left);
+  margin-right: var(--plot-right);
+}
+
+.mobileMarketXTicks em {
+  position: absolute;
+  left: calc(var(--x, 0) * 100%);
+  color: var(--color-muted);
+  font-size: var(--text-xs);
+  font-style: normal;
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+  transform: translateX(-50%);
+  white-space: nowrap;
+}
+
+.mobileMarketXTicks em:first-child {
+  transform: none;
+}
+
+.mobileMarketXTicks em:last-child:not(:first-child) {
+  transform: translateX(-100%);
+}
+
+.mobileMarketXCaption {
+  display: block;
+  margin-left: var(--plot-left);
+  color: var(--color-soft);
+  font-size: var(--text-xs);
+  font-weight: 700;
+}
+
+.mobileMarketSourceTag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--color-muted);
+  font-weight: 700;
+}
+
+.mobileMarketTable tbody tr:hover td {
+  background: var(--color-surface-tint);
+}
+
+@media (max-width: 720px) {
+  .mobileMarketAnalysisPanel {
+    --plot-left: 78px;
+    --plot-right: 14px;
+  }
+
+  /* Narrow screen: every other axis label, so they never run into each other. */
+  .mobileMarketXTicks em:nth-child(even) {
+    display: none;
+  }
+}
+
+.mobileMarketTrend.isCurve polyline {
+  stroke: var(--market-otomoto);
+  stroke-dasharray: none;
+  stroke-width: 1.5;
+  opacity: 0.45;
+}
+
+/* In the price-order view the dots follow each other closely: keep them small. */
+.mobileMarketScale.isRankAxis .mobileMarketPoint::before {
+  inset: 11px;
+}
+
+.mobileMarketTrend.isCurve polyline.isMobile {
+  stroke: var(--market-mobile);
+}
+
+.mobileMarketTrend.isCurve polyline.isBlocket {
+  stroke: var(--market-blocket);
+}
+
+.mobileMarketTrend.isCurve polyline.isAvby {
+  stroke: var(--market-avby);
+}
+
+.mobileMarketImportCopy .mobileBookmarkletRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px var(--space-sm);
+  margin-top: var(--space-2xs);
+}
+
+.mobileMarketSourceButton.isFetch {
+  color: #b34d00;
+}
+
+/* The car recognised from the link, among the offers (п.10). */
+.mobileMarketCar {
+  position: absolute;
+  z-index: 7;
+  left: calc(var(--plot-left) + (100% - var(--plot-left) - var(--plot-right)) * var(--x, 0.5));
+  width: 0;
+  height: 0;
+  pointer-events: none;
+}
+
+.mobileMarketCar i {
+  position: absolute;
+  left: -9px;
+  top: -9px;
+  width: 18px;
+  height: 18px;
+  border: 3px solid var(--color-surface);
+  background: var(--color-ink);
+  box-shadow: 0 0 0 2px var(--color-ink);
+  transform: rotate(45deg);
+}
+
+.mobileMarketCar b {
+  position: absolute;
+  left: 14px;
+  top: -30px;
+  border-radius: var(--radius-md);
+  background: var(--color-ink);
+  color: var(--color-surface);
+  font-size: var(--text-xs);
+  font-weight: 800;
+  padding: 2px 8px;
+  white-space: nowrap;
+}
+
+.mobileMarketLegend .isCar i {
+  width: 10px;
+  height: 10px;
+  border-radius: 1px;
+  background: var(--color-ink);
+  transform: rotate(45deg);
+}
+
+.mobileMarketVerdict li.isCar {
+  font-weight: 800;
+}
+
+/* Favourite cars: pinned history entries, one click to their market. */
+.mobileMarketFavorites {
+  display: grid;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-lg);
+  border: var(--rule-thin) solid color-mix(in srgb, #b88900 35%, var(--color-rule));
+  border-radius: var(--radius-lg);
+  background: color-mix(in srgb, #f6c343 7%, var(--color-surface));
+  padding: var(--space-md);
+}
+
+.mobileMarketFavoritesTitle {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--color-ink);
+  font-size: var(--text-sm);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.mobileMarketFavoritesTitle i {
+  color: #b88900;
+  font-style: normal;
+}
+
+.mobileMarketFavorites p {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: var(--text-sm);
+}
+
+.mobileMarketFavoritesList {
+  display: flex;
+  gap: var(--space-sm);
+  overflow-x: auto;
+  padding-bottom: 2px;
+}
+
+.mobileMarketFavorite {
+  display: grid;
+  flex: 0 0 auto;
+  gap: 2px;
+  min-width: 200px;
+  max-width: 300px;
+  border: var(--rule-thin) solid var(--color-rule);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  padding: var(--space-sm) var(--space-md);
+  color: var(--color-ink);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.mobileMarketFavorite:hover {
+  border-color: #b88900;
+}
+
+.mobileMarketFavorite.isActive {
+  border-color: #b88900;
+  box-shadow: inset 0 0 0 1px #b88900;
+}
+
+.mobileMarketFavorite b {
+  font-size: var(--text-sm);
+}
+
+.mobileMarketFavorite small,
+.mobileMarketFavorite span {
+  overflow: hidden;
+  color: var(--color-muted);
+  font-size: var(--text-xs);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.mobileMarketFavorite span {
+  color: var(--color-ink);
+  font-weight: 700;
+  white-space: normal;
+}
+
+.mobileMarketSampleMeta strong {
+  color: var(--color-ink);
+}
+
+.mobileMarketCompare {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-xs) var(--space-sm);
+  margin-top: var(--space-lg);
+  color: var(--color-ink);
+  font-size: var(--text-sm);
+  font-weight: 700;
+}
+
+.mobileMarketCompare input {
+  width: 130px;
+  min-height: 36px;
+  border: var(--rule-thin) solid var(--color-field);
+  border-radius: var(--radius-md);
+  padding: 0 var(--space-sm);
+  font: inherit;
+}
+
+.mobileMarketCompare small {
+  color: var(--color-muted);
+  font-size: var(--text-xs);
+  font-weight: 600;
+}
+
+.mobileMarketPriceHistory {
+  margin-top: var(--space-lg);
+}
+
+.mobileMarketPriceHistory h2 {
+  margin: 0 0 var(--space-xs);
+  font-size: var(--text-base);
+}
+
+.mobileMarketPriceHistory p {
+  margin: 0 0 var(--space-xs);
+  color: var(--color-muted);
+  font-size: var(--text-sm);
+}
+
+.mobileMarketPriceHistory td small {
+  display: block;
+  color: var(--color-muted);
+  font-size: var(--text-xs);
+}
+
+.mobileMarketPriceHistory em {
+  font-size: var(--text-xs);
+  font-style: normal;
+  font-weight: 800;
+}
+
+.mobileMarketPriceHistory em.isGood {
+  color: var(--color-success);
+}
+
+.mobileMarketPriceHistory em.isBad {
+  color: var(--color-error);
+}
+
+.mobileMarketPriceHistory em.isFlat {
+  color: var(--color-muted);
+}
+
+/* The analysis as separate cards, like the filter page: head, data source,
+   statistics with the chart, price history. */
+.mobileMarketAnalysisPanel,
+.mobileMarketAnalysisPanel.mobileMarketAnalysisPanel {
+  border: 0;
+  background: transparent;
+  padding: 0;
+}
+
+.mobileMarketAnalysisPanel > .mobileMarketAnalysisHead,
+.mobileMarketCard {
+  min-width: 0;
+  margin-top: var(--space-lg);
+  border: var(--rule-thin) solid var(--color-rule);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+  box-shadow:
+    0 1px 2px rgba(22, 43, 72, 0.05),
+    0 8px 20px -6px rgba(22, 43, 72, 0.1);
+  padding: var(--space-lg) var(--space-xl) var(--space-xl);
+}
+
+.mobileMarketAnalysisPanel > .mobileMarketFavorites {
+  margin-bottom: 0;
+}
+
+.mobileMarketAnalysisPanel > .mobileMarketAnalysisHead {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-lg);
+}
+
+.mobileMarketAnalysisPanel > :first-child {
+  margin-top: 0;
+}
+
+.mobileMarketHeadTop {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-sm) var(--space-lg);
+}
+
+.mobileMarketHeadLinks {
+  display: flex;
+  flex: 1 1 auto;
+  flex-wrap: wrap;
+  gap: var(--space-xs) var(--space-md);
+}
+
+.mobileMarketHeadLinks .mobileMarketSearchLink {
+  font-size: var(--text-sm);
+}
+
+/* Filters in three columns: car and seller, parameters, equipment. */
+.mobileMarketFilterColumns {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-md);
+}
+
+.mobileMarketFilterColumns section {
+  min-width: 0;
+  border-radius: var(--radius-lg);
+  background: var(--color-surface-tint);
+  padding: var(--space-sm) var(--space-md) var(--space-md);
+}
+
+.mobileMarketFilterColumns h2 {
+  margin: 0 0 var(--space-xs);
+  color: var(--color-muted);
+  font-size: var(--text-xs);
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.mobileMarketFilterColumns ul {
+  display: grid;
+  gap: 4px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.mobileMarketFilterColumns li,
+.mobileMarketFilterColumns p {
+  margin: 0;
+  color: var(--color-ink);
+  font-size: var(--text-sm);
+  line-height: 1.35;
+}
+
+.mobileMarketFilterColumns li:first-child {
+  font-weight: 700;
+}
+
+.mobileMarketFilterColumns section:not(:first-child) li:first-child {
+  font-weight: 400;
+}
+
+/* Data date on the left, the three data buttons on the right. */
+.mobileMarketDataBar {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: var(--space-lg);
+  align-items: center;
+  padding-block: var(--space-md);
+}
+
+.mobileMarketDataBarCopy {
+  display: grid;
+  gap: var(--space-2xs);
+  min-width: 0;
+}
+
+.mobileMarketDataBarCopy strong {
+  color: var(--color-ink);
+  font-size: var(--text-sm);
+}
+
+.mobileMarketDataBarCopy small {
+  color: var(--color-brand-pressed);
+  font-size: var(--text-xs);
+  font-weight: 700;
+}
+
+.mobileMarketDataBar .mobileBookmarkletRow {
+  margin: 0;
+}
+
+.mobileMarketStatsCard > .mobileMarketCaution:first-child,
+.mobileMarketStatsCard > .mobileMarketStats:first-child {
+  margin-top: 0;
+}
+
+.mobileMarketCompareRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-sm) var(--space-xl);
+  margin-top: var(--space-lg);
+}
+
+.mobileMarketCompareRow .mobileMarketCompare {
+  margin-top: 0;
+}
+
+.mobileMarketCarVerdict {
+  display: grid;
+  gap: 2px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  color: var(--color-ink);
+  font-size: var(--text-sm);
+  font-weight: 700;
+}
+
+.mobileMarketAxisNote {
+  margin: var(--space-xs) 0 0;
+  color: var(--color-muted);
+  font-size: var(--text-xs);
+}
+
+/* Full offer name in the dot's tooltip. */
+.mobileMarketPointTooltip .mobileMarketPointTitle {
+  display: block;
+  margin-bottom: 2px;
+  color: var(--color-ink);
+  font-style: normal;
+  font-weight: 700;
+}
+
+.mobileMarketPointTooltip {
+  max-width: 280px;
+}
+
+/* Price history: cheaper and more offers green, dearer and fewer red
+   (isGood / isBad above); one block per check date. */
+.mobileMarketCard.mobileMarketPriceHistory {
+  margin-top: var(--space-lg);
+}
+
+.mobileMarketPriceHistory td {
+  white-space: nowrap;
+}
+
+.mobileMarketPriceHistory td .mobileMarketTurnkeyNote {
+  white-space: normal;
+}
+
+/* One table per compared market, stacked; the market in its title. */
+.mobileMarketPriceHistoryMarket {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.mobileMarketPriceHistoryMarket small {
+  color: var(--color-muted);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  text-transform: none;
+}
+
+.mobileMarketCompared {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-top: 6px;
+  color: var(--color-ink);
+  font-size: var(--text-sm);
+}
+
+.mobileMarketCompared small {
+  font-size: var(--text-xs);
+}
+
+.mobileMarketHistoryTable th[scope="row"] {
+  vertical-align: top;
+  text-align: left;
+  color: var(--color-ink);
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.mobileMarketHistoryFilters td {
+  background: rgba(22, 43, 72, 0.05);
+  color: var(--color-muted);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  white-space: normal;
+}
+
+.mobileMarketAutoRefresh {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-xs) var(--space-sm);
+  margin-bottom: var(--space-lg);
+  padding: var(--space-sm) var(--space-md);
+  border: 1px solid var(--color-rule);
+  border-radius: 10px;
+}
+
+.mobileMarketAutoRefresh label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+.mobileMarketAutoRefresh small {
+  flex-basis: 100%;
+  color: var(--color-muted);
+  font-size: var(--text-xs);
+}
+
+@media (max-width: 60rem) {
+  .mobileMarketFilterColumns,
+  .mobileMarketDataBar {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .mobileMarketDataBar .mobileMarketImportActions {
+    justify-content: flex-start;
+  }
+
+  .mobileMarketAnalysisPanel > .mobileMarketAnalysisHead,
+  .mobileMarketCard {
+    padding: var(--space-md);
+  }
+}
+
+.mobileMarketPointTooltip .mobileMarketPointSubtitle {
+  display: block;
+  margin-bottom: 2px;
+  color: var(--color-muted);
+  font-style: normal;
+}
+
+/* One heading style for every analysis card. */
+.mobileMarketCardTitle,
+.mobileMarketAnalysisHead h1.mobileMarketCardTitle,
+.mobileMarketPriceHistory h2.mobileMarketCardTitle {
+  margin: 0;
+  color: var(--color-ink);
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+.mobileMarketCardTitle small {
+  margin-left: var(--space-xs);
+  color: var(--color-muted);
+  font-family: var(--font-body, inherit);
+  font-size: var(--text-sm);
+  font-weight: 600;
+}
+
+.mobileMarketPriceHistory h2.mobileMarketCardTitle {
+  margin-bottom: var(--space-md);
+}
+
+.mobileMarketAnalysisCard .mobileMarketDataBar {
+  padding: 0;
+}
+
+.mobileMarketStatsBody {
+  margin-top: var(--space-md);
+}
+
+.mobileMarketStatsBody > .mobileMarketStats:first-child,
+.mobileMarketStatsBody > .mobileMarketCaution:first-child {
+  margin-top: var(--space-md);
+}
+
+/* "Otwórz wyszukiwania" and one arrow per marketplace, in its chart colour. */
+.mobileMarketHeadLinks {
+  align-items: center;
+  color: var(--color-muted);
+  font-size: var(--text-sm);
+  font-weight: 700;
+}
+
+.mobileMarketSearchArrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border: var(--rule-thin) solid currentColor;
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  font-size: var(--text-base);
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.mobileMarketSearchArrow.isMobile {
+  color: #f56a00;
+}
+
+.mobileMarketSearchArrow.isOtomoto {
+  color: #1d5fd0;
+}
+
+.mobileMarketSearchArrow.isBlocket {
+  color: #d0101a;
+}
+
+.mobileMarketSearchArrow.isAvby {
+  color: #13804a;
+}
+
+.mobileMarketSearchArrow:hover {
+  background: color-mix(in srgb, currentColor 10%, var(--color-surface));
+}
+
+.mobileMarketChartHead .mobileMarketCompare {
+  margin-top: 0;
+}
+
+.mobileMarketCarVerdict {
+  margin-top: var(--space-sm);
+}
+
+.mobileMarketPriceHistory td a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: var(--color-rule);
+}
+
+/* Block 1: the searched market (tools, spec sheet, statistics). */
+.mobileMarketToolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-xs) var(--space-md);
+  margin: calc(var(--space-xs) * -1) 0 var(--space-md);
+  border-bottom: var(--rule-thin) dashed var(--color-rule);
+  padding-bottom: var(--space-sm);
+}
+
+.mobileMarketToolbar .mobileBookmarkletRow {
+  margin: 0;
+}
+
+.mobileMarketToolbar .mobileMarketImportButton,
+.mobileMarketToolbar .mobileMarketImportClear {
+  min-height: 32px;
+  padding: 0 var(--space-sm);
+  font-size: var(--text-xs);
+}
+
+.mobileMarketToolbar .mobileMarketImportClear.isPrimary {
+  border-color: var(--color-brand);
+}
+
+.mobileMarketSearchCard .mobileMarketAnalysisStatus {
+  margin: 0 0 var(--space-md);
+}
+
+.mobileMarketImportedNote {
+  margin: 0 0 var(--space-sm);
+  color: var(--color-brand-pressed);
+  font-size: var(--text-xs);
+  font-weight: 700;
+}
+
+.mobileMarketSearchCard .mobileMarketStatsBody {
+  margin-top: var(--space-md);
+}
+
+.mobileMarketSearchCard .mobileMarketStats {
+  margin-top: var(--space-sm);
+}
+
+/* Block 2: the chart and the offers. */
+.mobileMarketChartCard > .mobileMarketChartHead:first-child {
+  margin-top: 0;
+}
+
+.mobileMarketChartCard > .mobileMarketEmpty {
+  margin-top: 0;
+}
+
+.mobileMarketSourceButton .agBrandMark {
+  margin-right: 2px;
+}
+
+.agPriceLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: inherit;
+}
+
+.agPriceLink .agBrandMark {
+  width: 13px;
+  height: 13px;
+}
+
+/* ---- Report blocks (search + prices, distribution) ---------------------- */
+.mobileMarketToolbar {
+  margin: 0 0 var(--space-md);
+  border-bottom: 0;
+  padding: 0;
+}
+
+.mobileMarketToolbarActions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--space-xs);
+}
+
+.mobileMarketToolbarActions .mobileMarketImportButton,
+.mobileMarketToolbarActions .mobileMarketImportClear {
+  min-height: 34px;
+  padding: 0 var(--space-sm);
+  font-size: var(--text-xs);
+}
+
+.mobileMarketToolbarActions .mobileMarketImportClear.isPrimary {
+  border-color: var(--color-brand);
+  background: var(--color-brand);
+  color: var(--color-accent-ink);
+}
+
+.mobileMarketAnalysisPanel > .mobileMarketAnalysisStatus {
+  margin: 0 0 var(--space-md);
+}
+
+.mobileMarketReport {
+  display: grid;
+  gap: var(--space-lg);
+}
+
+.mobileMarketReport > .mobileMarketCard {
+  margin-top: 0;
+}
+
+.mobileMarketSearchCard {
+  padding: var(--space-xl) var(--space-xl) var(--space-lg);
+}
+
+/* Roomier spec sheet in the analysis. */
+.mobileMarketSearchCard .agSpec {
+  gap: var(--space-lg);
+}
+
+.mobileMarketSearchCard .mobileMarketAnalysisStar {
+  position: static;
+}
+
+.mobileMarketSearchCard .agSpecAside {
+  justify-content: flex-end;
+}
+
+.mobileMarketSearchCard .agSpecTitle strong {
+  font-size: 1.625rem;
+}
+
+.mobileMarketSearchCard .agSpecColumns {
+  padding-top: var(--space-md);
+}
+
+.mobileMarketSearchCard .agSpecColumn {
+  padding: 0 var(--space-lg);
+}
+
+.mobileMarketSearchCard .agSpecColumn:first-child {
+  padding-left: 0;
+}
+
+.mobileMarketSearchCard .agSpecColumn h4 {
+  margin-bottom: var(--space-sm);
+  font-size: var(--text-xs);
+}
+
+.mobileMarketSearchCard .agSpecColumn dl {
+  gap: 7px;
+}
+
+.mobileMarketSearchCard .agSpecColumn dt {
+  font-size: var(--text-sm);
+}
+
+.mobileMarketSearchCard .agSpecColumn dd {
+  font-size: var(--text-base);
+}
+
+.mobileMarketSearchCard .agSpecText {
+  font-size: var(--text-sm);
+}
+
+.mobileMarketStatsSection {
+  display: grid;
+  gap: var(--space-sm);
+  margin-top: var(--space-xl);
+  border-top: var(--rule-thick) solid var(--color-rule);
+  padding-top: var(--space-lg);
+}
+
+.mobileMarketStatsSection .mobileMarketStatsBody,
+.mobileMarketStatsSection .mobileMarketStats {
+  margin-top: 0;
+}
+
+.mobileMarketChartKicker {
+  display: block;
+  margin-bottom: var(--space-sm);
+}
+
+.agSpecKicker {
+  font-size: var(--text-sm);
+}
+
+.agSpecTitleLine {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 2px var(--space-md);
+}
+
+/* Favourite cards with their own remove button. */
+.mobileMarketFavoriteItem {
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.mobileMarketFavoriteItem .mobileMarketFavorite {
+  padding-right: 34px;
+}
+
+.mobileMarketFavoriteRemove {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border: var(--rule-thin) solid transparent;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--color-muted);
+  font-size: 16px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.mobileMarketFavoriteRemove:hover {
+  border-color: var(--color-error);
+  color: var(--color-error);
+}
+
+/* Offer table: the offer's name first. */
+.mobileMarketTableTitle {
+  min-width: 220px;
+  max-width: 360px;
+}
+
+.mobileMarketTableTitle b,
+.mobileMarketTableTitle small {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.mobileMarketTableTitle small {
+  color: var(--color-muted);
+  font-size: var(--text-xs);
+}
+
+/* What the client gets: AUTOGOOD above the report. */
+.mobileMarketReportBrand {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-xs) var(--space-xs) 0;
+  color: var(--color-muted);
+  font-size: var(--text-sm);
+  font-weight: 700;
+}
+
+.mobileMarketReportBrand img {
+  height: 26px;
+}
+
+.mobileMarketReport.isCapture {
+  padding: var(--space-md);
+  background: #fff;
+}
+
+.mobileMarketToolbarActions {
+  margin-left: auto;
+}
+
+/* ---- Report v2: three blocks, black headings, marketplace picker -------- */
+.mobileMarketAnalysisPanel > .mobileMarketCard + .mobileMarketCard,
+.mobileMarketAnalysisPanel > .mobileMarketCard + div > .mobileMarketCard {
+  margin-top: var(--space-lg);
+}
+
+.mobileMarketAnalysisPanel .mobileMarketCard {
+  margin-top: var(--space-lg);
+}
+
+.agBlockTitle,
+.mobileMarketAnalysisPanel .agSpecKicker {
+  display: block;
+  margin: 0 0 var(--space-md);
+  color: var(--color-ink);
+  font-family: var(--font-display);
+  font-size: var(--text-lg);
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+.mobileMarketAnalysisPanel .agSpecKicker {
+  margin: 0;
+}
+
+.mobileMarketAnalysisPanel .agSpecColumn h4 {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--color-ink);
+  font-size: var(--text-sm);
+  letter-spacing: 0.04em;
+}
+
+.mobileMarketChartCard > .mobileMarketChartHead {
+  margin-top: 0;
+}
+
+/* Field icons in the spec sheet: thin lines, muted. */
+.agSpecIcon {
+  width: 15px;
+  height: 15px;
+  flex: 0 0 auto;
+  color: var(--color-muted);
+}
+
+.agSpecColumn dt {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.agSpecColumn h4 .agSpecIcon {
+  color: var(--color-brand-pressed);
+}
+
+/* Marketplace picker at the top right of the search block. */
+.mobileMarketSources {
+  display: grid;
+  justify-items: end;
+  gap: 6px;
+}
+
+.mobileMarketSources > span {
+  color: var(--color-muted);
+  font-size: var(--text-xs);
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.mobileMarketSourcesList {
+  display: flex;
+  gap: var(--space-xs);
+}
+
+.agSourceToggle {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  min-width: 110px;
+  border: 2px solid var(--color-rule);
+  border-radius: var(--radius-md);
+  background: #fff;
+  padding: 0 var(--space-sm);
+  cursor: pointer;
+  opacity: 0.45;
+  filter: grayscale(1);
+  transition: opacity var(--dur-short) var(--ease-out), border-color var(--dur-short) var(--ease-out);
+}
+
+.agSourceToggle img {
+  height: 17px;
+  width: auto;
+}
+
+.agSourceToggle.isOn {
+  border-color: var(--color-brand);
+  opacity: 1;
+  filter: none;
+}
+
+.agSourceToggle.isOn::after {
+  content: "✓";
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  display: grid;
+  place-items: center;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--color-brand);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.agSourceToggle.isFetch {
+  border-style: dashed;
+  opacity: 0.7;
+  filter: none;
+}
+
+.agSourceToggle.isFetch i {
+  margin-left: 6px;
+  color: var(--color-brand-pressed);
+  font-size: var(--text-lg);
+  font-style: normal;
+  font-weight: 800;
+}
+
+.agSourceToggle:hover {
+  opacity: 1;
+}
+
+.agSourceToggle:disabled {
+  cursor: default;
+}
+
+/* Statistics: one row per marketplace; with several, higher green, lower red. */
+.mobileMarketStatsTable {
+  display: grid;
+  border-block: var(--rule-thin) solid var(--color-rule);
+}
+
+.mobileMarketStatsRow {
+  display: grid;
+  grid-template-columns: minmax(85px, 0.7fr) repeat(3, minmax(155px, 1.45fr)) minmax(165px, 1.4fr) minmax(95px, 0.75fr);
+  align-items: center;
+}
+
+.mobileMarketStatsTable.isCompared .mobileMarketStatsRow {
+  grid-template-columns: minmax(100px, 0.8fr) minmax(85px, 0.7fr) repeat(3, minmax(155px, 1.45fr)) minmax(165px, 1.4fr) minmax(95px, 0.75fr);
+}
+
+.mobileMarketStatsRow > * {
+  min-width: 0;
+  padding: var(--space-sm) var(--space-md);
+}
+
+.mobileMarketStatsRow > * + * {
+  border-left: var(--rule-thin) solid var(--color-rule);
+}
+
+.mobileMarketStatsRow + .mobileMarketStatsRow {
+  border-top: var(--rule-thin) solid var(--color-rule);
+}
+
+.mobileMarketStatsRow.isHead > span {
+  color: var(--color-muted);
+  font-size: var(--text-xs);
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.mobileMarketStatsRow b {
+  color: var(--color-ink);
+  font-size: var(--text-lg);
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+.mobileMarketStatsRow b.isWide {
+  font-size: var(--text-base);
+}
+
+.mobileMarketStatsRow b.isHigher {
+  color: var(--color-error);
+}
+
+.mobileMarketStatsRow b.isLower {
+  color: var(--color-success);
+}
+
+.mobileMarketStatsSource {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--color-ink);
+  font-size: var(--text-sm);
+  font-weight: 800;
+}
+
+.mobileMarketStatsSource .agBrandMark {
+  width: 18px;
+  height: 18px;
+}
+
+.mobileMarketStatsCard .mobileMarketStatsBody {
+  margin-top: 0;
+}
+
+/* Drawing the report: tools out, AUTOGOOD in. */
+.mobileMarketReportBrand {
+  display: none;
+}
+
+.isReportCapture .mobileMarketReportBrand {
+  display: flex;
+  margin-bottom: var(--space-md);
+}
+
+.isReportCapture [data-report-hide],
+.isReportCopy [data-report-hide-copy] {
+  display: none !important;
+}
+
+.isReportCapture .mobileMarketAnalysisPanel {
+  background: #fff;
+  padding: var(--space-md);
+}
+
+@media (max-width: 60rem) {
+  .mobileMarketStatsTable {
+    overflow-x: auto;
+  }
+
+  .mobileMarketStatsRow {
+    min-width: 760px;
+  }
+}
+
+/* The PDF lists every offer: no scroll box around the table. */
+.isReportPdf .mobileMarketTableScroll {
+  max-height: none !important;
+  max-block-size: none !important;
+  overflow: visible !important;
+}
+
+.isReportPdf .mobileMarketTable thead th {
+  position: static !important;
+}
+
+/* Offers left out of the statistics: hollow grey dots. */
+.mobileMarketPoint.isSuspect::before {
+  background: var(--color-surface);
+  box-shadow: 0 0 0 1.5px var(--color-soft);
+  opacity: 0.8;
+}
+
+/* ---- Report v3 tweaks ----------------------------------------------------- */
+/* Gap between the block name and the car's name. */
+.mobileMarketSearchCard .agSpecTitle {
+  gap: var(--space-sm);
+}
+
+/* Semi-bold headings, one step smaller. */
+.agBlockTitle,
+.mobileMarketAnalysisPanel .agSpecKicker {
+  font-size: var(--text-base);
+  font-weight: 600;
+}
+
+.mobileMarketAnalysisPanel .agSpecColumn h4 {
+  font-size: var(--text-xs);
+  font-weight: 600;
+}
+
+/* Four equal columns. */
+.mobileMarketSearchCard .agSpecColumns {
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+}
+
+/* Marketplace picker: smaller logos; only switches, never links. */
+.agSourceToggle {
+  min-height: 27px;
+  min-width: 74px;
+  padding: 0 var(--space-xs);
+  border-width: 1.5px;
+}
+
+.agSourceToggle img {
+  height: 11px;
+}
+
+.agSourceToggle.isOn::after {
+  top: -6px;
+  right: -6px;
+  width: 14px;
+  height: 14px;
+  font-size: 9px;
+}
+
+.agSourceToggle:disabled {
+  opacity: 0.3;
+}
+
+.agSourceToggle:not(:disabled):hover {
+  border-color: var(--color-primary-rule);
+  box-shadow: inset 0 0 0 1px rgba(8, 80, 125, 0.12);
+  background: var(--color-surface-tint);
+}
+
+/* Links to the searches: one size, with the arrow. */
+.agBrandSearch {
+  gap: 6px;
+  width: 132px;
+  min-height: 36px;
+}
+
+.agBrandSearch img {
+  height: 15px;
+}
+
+.agBrandSearch.isMobile img {
+  height: 18px;
+}
+
+.agBrandSearch i {
+  color: var(--color-brand-pressed);
+  font-size: var(--text-base);
+  font-style: normal;
+  font-weight: 800;
+}
+
+/* Every control reacts to the pointer, as on the main page. */
+.mobileMarketImportClear,
+.mobileMarketAxisButton,
+.mobileMarketFavorite,
+.agBrandLink,
+.agBrandMarkLink,
+.mobileMarketTable th button {
+  transition: background-color var(--dur-short) var(--ease-out), border-color var(--dur-short) var(--ease-out), box-shadow var(--dur-short) var(--ease-out), color var(--dur-short) var(--ease-out);
+}
+
+.mobileMarketImportClear:hover,
+.mobileMarketAxisButton:hover,
+.agBrandMarkLink:hover,
+.mobileMarketFavorite:hover {
+  border-color: var(--color-primary-rule);
+  background: var(--color-surface-tint);
+  box-shadow: inset 0 0 0 1px rgba(8, 80, 125, 0.12);
+}
+
+.mobileMarketToolbarActions .mobileMarketImportClear.isPrimary:hover {
+  background: var(--color-brand-pressed);
+  border-color: var(--color-brand-pressed);
+  color: var(--color-accent-ink);
+}
+
+.agBrandSearch:hover {
+  background: var(--color-surface-tint);
+}
+
+.mobileMarketTable th button:hover {
+  color: var(--color-brand-pressed);
+}
+
+.mobileMarketToolbar {
+  justify-content: flex-end;
+}
+
+/* Card headings carry the filter page's icons. */
+.mobileMarketBlockTitle {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+}
+
+.mobileMarketBlockTitle .mobileFieldIcon {
+  width: 18px;
+  height: 18px;
+}
+
+.mobileMarketOffersCard .mobileMarketTableBlock {
+  margin-top: 0;
+}
+
+.mobileMarketOffersCard .mobileMarketTableHead .agBlockTitle {
+  margin-bottom: 0;
+}
+
+/* Loading: the cards drawn empty while the offers arrive. */
+.mobileMarketLoadingHeading {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: var(--text-sm);
+}
+
+.mobileMarketSkeleton {
+  display: block;
+  width: var(--w, 80%);
+  height: 14px;
+  margin-top: var(--space-sm);
+  border-radius: 6px;
+  background: linear-gradient(90deg, var(--color-surface-tint) 0%, var(--color-rule) 50%, var(--color-surface-tint) 100%);
+  background-size: 200% 100%;
+  animation: mobileMarketShimmer 1.4s ease-in-out infinite;
+}
+
+.mobileMarketCard.isLoading .mobileMarketSkeleton:first-of-type {
+  margin-top: 0;
+}
+
+@keyframes mobileMarketShimmer {
+  from { background-position: 100% 0; }
+  to { background-position: -100% 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mobileMarketSkeleton {
+    animation: none;
+  }
+}
+
+/* ---- Audit fixes 2026-09-27 ------------------------------------------------ */
+
+/* The favourites card no longer touches the toolbar under it. */
+.mobileMarketAnalysisPanel > .mobileMarketFavorites {
+  margin-bottom: var(--space-md);
+}
+
+/* "Aktualne oferty · N" is a card heading like the others; the small grey
+   style belongs to the sort hint next to it only. */
+.mobileMarketTableHead .agBlockTitle span {
+  color: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+/* Plain header cells (price history, "Źródło") get the padding and look of
+   the sortable ones, so every heading sits over its column. */
+.mobileMarketTable th {
+  padding: var(--space-xs) var(--space-sm);
+  color: var(--color-muted);
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.mobileMarketTable th:has(> button) {
+  padding: 0;
+}
+
+/* Numbers flush right, so digits line up. */
+.mobileMarketTable th.isNum,
+.mobileMarketTable td.isNum {
+  text-align: right;
+  white-space: nowrap;
+}
+
+.mobileMarketTable th.isNum button {
+  width: 100%;
+  text-align: right;
+}
+
+/* Source and the link to the ad in one cell. */
+.mobileMarketSourceCell {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+/* Offers kept out of the statistics: listed, but greyed. */
+.mobileMarketTable tr.isSuspect td,
+.mobileMarketTable tr.isSuspect td b {
+  color: var(--color-soft);
+}
+
+.mobileMarketSuspectTag {
+  display: inline-block;
+  margin-top: 2px;
+  border: var(--rule-thin) solid var(--color-rule);
+  border-radius: 4px;
+  padding: 0 4px;
+  color: var(--color-muted);
+  font-size: var(--text-xs);
+  font-weight: 700;
+}
+
+.mobileMarketStatsNote {
+  display: block;
+  margin-top: 2px;
+  color: var(--color-muted);
+  font-size: var(--text-xs);
+  font-weight: 600;
+}
+
+/* The labels cover the end of their line, so no stub pokes out past them. */
+.mobileMarketKeyTick {
+  right: 14px;
+}
+
+/* Many offers: smaller dots, so the curve does not merge into one band. */
+.mobileMarketScale.isDense .mobileMarketPoint::before {
+  inset: 11px;
+  border-width: 1.5px;
+}
+
+/* History of searches on the main page: titled like the filter cards. */
+.mobileMarketHistoryHead .mobileMarketHistoryTitle {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-family: inherit;
+  font-size: calc(var(--text-base) + 1px);
+}
+
+/* Price order always ends top right with the dearest offer: the currency
+   goes to the empty top-left corner instead of under that dot. */
+.mobileMarketScale.isRankAxis::after {
+  right: auto;
+  left: calc(var(--plot-left, 96px) + var(--space-sm));
+}
+
+/* The axis caption sits under the middle of the axis, not at its start. */
+.mobileMarketXCaption {
+  margin-right: var(--plot-right, 18px);
+  text-align: center;
+}
+
+/* ---- Turnkey comparison (2026-09-28) --------------------------------------- */
+/* Every market's median uses its own colour and a dashed line. */
+.mobileMarketMedian.isOtomoto { border-top-color: var(--market-otomoto); }
+.mobileMarketMedian.isMobile { border-top-color: var(--market-mobile); }
+.mobileMarketMedian.isBlocket { border-top-color: var(--market-blocket); }
+
+.mobileMarketMedian.isAvby { border-top-color: var(--market-avby); }
+
+.mobileMarketKeyTick.isMedian.isOtomoto { color: var(--market-otomoto); }
+.mobileMarketKeyTick.isMedian.isMobile { color: var(--market-mobile); }
+.mobileMarketKeyTick.isMedian.isBlocket { color: var(--market-blocket); }
+
+.mobileMarketKeyTick.isMedian.isAvby { color: var(--market-avby); }
+
+.mobileMarketKeyTick.isMedian {
+  font-style: italic;
+}
+
+/* "~ 71 200 zł pod klucz*" under a foreign price. */
+.mobileMarketTurnkeyNote {
+  display: block;
+  margin-top: 2px;
+  color: var(--color-muted);
+  font-size: var(--text-xs);
+  font-style: normal;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.mobileMarketStatsRow b .mobileMarketTurnkeyNote {
+  font-size: calc(var(--text-xs) + 1px);
+  white-space: normal;
+}
+
+/* Footnote and conclusion under the chart. */
+.mobileMarketSummaryCard {
+  display: grid;
+  gap: var(--space-md);
+}
+
+.mobileMarketFootnote {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: var(--text-xs);
+  line-height: 1.55;
+}
+
+.mobileMarketConclusion {
+  display: grid;
+  gap: 4px;
+  border-left: 4px solid var(--color-brand);
+  border-radius: var(--radius-md);
+  background: var(--color-surface-tint);
+  padding: var(--space-sm) var(--space-md);
+}
+
+.mobileMarketConclusion strong {
+  color: var(--color-ink);
+  font-size: var(--text-sm);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.mobileMarketConclusion p {
+  margin: 0;
+  color: var(--color-ink);
+  font-size: var(--text-base);
+  font-weight: 600;
+  line-height: 1.45;
+}
+
+/* List report buttons beside the table title. */
+.mobileMarketTableTools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--space-xs) var(--space-sm);
+}
+
+.mobileMarketTableTools > span {
+  color: var(--color-muted);
+  font-size: var(--text-xs);
+}
+
+.mobileMarketTableTools .mobileMarketImportClear {
+  min-height: 32px;
+  padding: 0 var(--space-sm);
+  font-size: var(--text-xs);
+}
+
+.isReportList [data-report-list-hide] {
+  display: none !important;
+}
+
+/* ---- "Na gotowo" on the chart, page 3 price history (2026-09-28) ---------- */
+.mobileMarketTurnkeyPrice {
+  display: block;
+  color: var(--color-ink);
+  white-space: nowrap;
+}
+
+.mobileMarketTable .mobileMarketTurnkeyNote {
+  color: var(--color-brand-pressed);
+}
+
+.mobileMarketStatsRow b.isHigher .mobileMarketTurnkeyNote {
+  color: var(--color-error);
+}
+
+.mobileMarketStatsRow b.isLower .mobileMarketTurnkeyNote {
+  color: var(--color-success);
+}
+
+.mobileMarketAxisNote.isTurnkey {
+  color: var(--color-ink);
+  font-weight: 600;
+}
+
+.mobileMarketPriceHistoryIntro p {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: var(--text-sm);
+  line-height: 1.5;
+}
+
+.mobileMarketPriceHistoryHead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-sm) var(--space-lg);
+  margin-bottom: var(--space-lg);
+}
+
+.mobileMarketPriceHistoryHead > div:first-child {
+  display: grid;
+  gap: 4px;
+}
+
+.mobileMarketPriceHistoryHead strong {
+  color: var(--color-ink);
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  font-weight: 800;
+}
+
+.mobileMarketPriceHistoryHead small {
+  color: var(--color-muted);
+  font-size: var(--text-sm);
+}
+
+.mobileMarketTrendChart {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 280px;
+}
+
+.mobileMarketTrendChart line.isGrid {
+  stroke: var(--color-rule);
+  stroke-dasharray: 3 4;
+}
+
+.mobileMarketTrendChart text {
+  fill: var(--color-muted);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.mobileMarketTrendEmpty {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: var(--text-sm);
+}
+
+[data-mobile-price-history-page] > .mobileMarketCard:first-child {
+  margin-top: 0;
+}
+
+/* Market badge: country flag + name (src/market-badges.js). */
+.agMarketBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  white-space: nowrap;
+}
+
+.agFlag {
+  flex: 0 0 auto;
+  width: 16px;
+  height: 11px;
+  border-radius: 2px;
+  box-shadow: 0 0 0 1px rgba(22, 43, 72, 0.18);
+}
+
+.agVisuallyHidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* "Aktualne oferty": more rows visible, numbered. */
+.mobileMarketOffersCard .mobileMarketTableScroll {
+  max-block-size: min(72vh, 760px);
+}
+
+.mobileMarketOffersTable,
+.mobileMarketHistoryTable {
+  table-layout: fixed;
+  min-width: 980px;
+}
+
+.mobileMarketOffersTable th:nth-child(1) { width: 4%; }
+.mobileMarketOffersTable th:nth-child(2) { width: 31%; }
+.mobileMarketOffersTable th:nth-child(3) { width: 9%; }
+.mobileMarketOffersTable th:nth-child(4) { width: 15%; }
+.mobileMarketOffersTable th:nth-child(5) { width: 19%; }
+.mobileMarketOffersTable th:nth-child(6) { width: 14%; }
+.mobileMarketOffersTable th:nth-child(7) { width: 8%; }
+
+.mobileMarketHistoryTable th:nth-child(1) { width: 14%; }
+.mobileMarketHistoryTable th:nth-child(2) { width: 9%; }
+.mobileMarketHistoryTable th:nth-child(3),
+.mobileMarketHistoryTable th:nth-child(4),
+.mobileMarketHistoryTable th:nth-child(5) { width: 16%; }
+.mobileMarketHistoryTable th:nth-child(6) { width: 20%; }
+.mobileMarketHistoryTable th:nth-child(7) { width: 9%; }
+
+.mobileMarketOffersTable .mobileMarketTableLink {
+  text-align: center;
+}
+
+.mobileMarketSourcesList .agSourceToggle:not(button) {
+  cursor: default;
+}
+
+.mobileMarketTrendChart polyline {
+  stroke-dasharray: 7 5;
+}
+
+.mobileMarketTable .mobileMarketRowNumber {
+  width: 1%;
+  color: var(--color-muted);
+  font-weight: 600;
+}
+
+/* Statistics: one size smaller so the prices and their "na gotowo" line fit
+   the cells (the average-prices column is already smaller). */
+.mobileMarketStatsRow b {
+  font-size: var(--text-base);
+}
+
+.mobileMarketStatsRow b .mobileMarketTurnkeyNote {
+  font-size: calc(var(--text-xs) + 1px);
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.mobileMarketGrossNote {
+  color: var(--color-muted);
+  font-size: 0.6875rem;
+  font-weight: 700;
+}
+
+/* One look for both parameter blocks (chosen filters on page 1, parameters
+   in the analysis): same layout, type sizes and gaps. */
+.mobileSearchSummary,
+.mobileMarketSearchCard {
+  padding: var(--space-md) var(--space-lg);
+}
+
+.mobileSearchSummary .agSpec,
+.mobileMarketSearchCard .agSpec {
+  gap: var(--space-sm);
+}
+
+.mobileSearchSummary .agSpecHead,
+.mobileMarketSearchCard .agSpecHead {
+  margin-bottom: 0;
+}
+
+.mobileSearchSummary .agSpecKicker,
+.mobileMarketSearchCard .agSpecKicker {
+  font-size: var(--text-xs);
+}
+
+.mobileSearchSummary .agSpecTitle strong,
+.mobileMarketSearchCard .agSpecTitle strong {
+  font-size: var(--text-lg);
+}
+
+.mobileSearchSummary .agSpecColumns,
+.mobileMarketSearchCard .agSpecColumns {
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  padding-top: var(--space-sm);
+}
+
+.mobileSearchSummary .agSpecColumn,
+.mobileMarketSearchCard .agSpecColumn {
+  padding: 0 var(--space-md);
+}
+
+.mobileSearchSummary .agSpecColumn:first-child,
+.mobileMarketSearchCard .agSpecColumn:first-child {
+  padding-left: 0;
+}
+
+.mobileSearchSummary .agSpecColumn h4,
+.mobileMarketSearchCard .agSpecColumn h4 {
+  margin-bottom: 6px;
+  font-size: var(--text-xs);
+}
+
+.mobileSearchSummary .agSpecColumn dl,
+.mobileMarketSearchCard .agSpecColumn dl {
+  gap: 4px;
+}
+
+.mobileSearchSummary .agSpecColumn dt,
+.mobileMarketSearchCard .agSpecColumn dt,
+.mobileSearchSummary .agSpecText,
+.mobileMarketSearchCard .agSpecText {
+  font-size: 0.8125rem;
+  line-height: 1.35;
+}
+
+.mobileSearchSummary .agSpecColumn dd,
+.mobileMarketSearchCard .agSpecColumn dd {
+  font-size: 0.875rem;
+  line-height: 1.35;
+}
+
+.mobileSearchSummary .agSpecColumn dt svg,
+.mobileMarketSearchCard .agSpecColumn dt svg {
+  width: 13px;
+  height: 13px;
+}
+
+.mobileMarketSearchCard .mobileSearchSummaryFoot {
+  margin-top: var(--space-sm);
+}
+
+/* Page 1: the chosen filters in exactly the recognised ad's look (sizes,
+   type, gaps, element places), both with equal columns — whatever their
+   number. The analysis parameters follow the same measures. */
+.mobileListingBrief .agSpecColumns,
+.mobileSearchSummary .agSpecColumns,
+.mobileMarketSearchCard .agSpecColumns {
+  grid-template-columns: none !important;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+}
+
+.mobileSearchSummary,
+.mobileMarketSearchCard {
+  padding: var(--space-md);
+}
+
+.mobileSearchSummary .agSpecTitle strong,
+.mobileMarketSearchCard .agSpecTitle strong {
+  font-size: var(--text-xl);
+}
+
+.mobileSearchSummary .agSpecKicker,
+.mobileMarketSearchCard .agSpecKicker,
+.mobileSearchSummary .agSpecColumn h4,
+.mobileMarketSearchCard .agSpecColumn h4 {
+  font-size: 0.6875rem;
+}
+
+.mobileSearchSummary .agSpecColumn dt,
+.mobileMarketSearchCard .agSpecColumn dt,
+.mobileSearchSummary .agSpecText,
+.mobileMarketSearchCard .agSpecText {
+  font-size: 0.71875rem;
+  line-height: 1.3;
+}
+
+.mobileSearchSummary .agSpecColumn dd,
+.mobileMarketSearchCard .agSpecColumn dd {
+  font-size: 0.78125rem;
+  line-height: 1.3;
+}
+
+.mobileSearchSummary .agSpecColumn dl,
+.mobileMarketSearchCard .agSpecColumn dl {
+  gap: 3px;
+}
+
+.mobileSearchSummary .agSpecColumn,
+.mobileMarketSearchCard .agSpecColumn {
+  padding: 0 var(--space-md) 0 0;
+}
+
+/* The bottom row inside the recognised ad's card. */
+.mobileListingBrief .mobileSearchSummaryFoot {
+  margin-top: var(--space-sm);
+}
+
+/* In the recognised ad's card the favourite star sits above the price. */
+.mobileListingBrief .agSpecAside {
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+}
+
+.mobileListingBrief .agSpecAside .mobileSearchSummaryStar {
+  position: static;
+}
+
+/* ---- Several markets: comparison strip + one chart per market (09-29) ---- */
+.mobileMarketCompareStrip {
+  display: grid;
+  gap: 10px;
+  margin-bottom: var(--space-lg);
+  border: var(--rule-thin) solid var(--color-rule);
+  border-radius: var(--radius-lg);
+  padding: var(--space-md) var(--space-lg) var(--space-sm);
+}
+
+.mobileMarketCompareHead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4px var(--space-md);
+}
+
+.mobileMarketCompareHead strong {
+  color: var(--color-ink);
+  font-size: var(--text-base);
+  font-weight: 700;
+}
+
+.mobileMarketCompareHead small,
+.mobileMarketCompareLegend {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: var(--text-xs);
+}
+
+.mobileMarketCompareAxis,
+.mobileMarketCompareTrack {
+  position: relative;
+  margin-left: 170px;
+  margin-right: 30px;
+}
+
+.mobileMarketCompareAxis {
+  height: 16px;
+}
+
+.mobileMarketCompareAxis em {
+  position: absolute;
+  top: 0;
+  color: var(--color-muted);
+  font-size: 11px;
+  font-style: normal;
+  font-weight: 600;
+  white-space: nowrap;
+  transform: translateX(-50%);
+}
+
+.mobileMarketCompareRow {
+  display: grid;
+  grid-template-columns: 170px minmax(0, 1fr);
+  align-items: center;
+  min-height: 48px;
+  margin-right: 30px;
+  --row: var(--market-otomoto);
+}
+
+.mobileMarketCompareRow.isMobile { --row: var(--market-mobile); }
+.mobileMarketCompareRow.isBlocket { --row: var(--market-blocket); }
+
+.mobileMarketCompareRow.isAvby { --row: var(--market-avby); }
+
+.mobileMarketCompareRow .mobileMarketCompareTrack {
+  height: 40px;
+  margin: 0;
+}
+
+.mobileMarketCompareName {
+  display: grid;
+  gap: 2px;
+  color: var(--color-ink);
+  font-size: var(--text-sm);
+  font-weight: 700;
+}
+
+.mobileMarketCompareName small {
+  color: var(--color-muted);
+  font-size: var(--text-xs);
+  font-weight: 600;
+}
+
+.mobileMarketCompareTrack i {
+  position: absolute;
+  display: block;
+}
+
+.mobileMarketCompareTrack i.isGrid {
+  top: 0;
+  bottom: 0;
+  border-left: 1px dashed var(--color-rule);
+}
+
+.mobileMarketCompareTrack i.isWhisker {
+  top: 13px;
+  height: 0;
+  border-top: 2px solid var(--row);
+}
+
+.mobileMarketCompareTrack i.isBox {
+  top: 4px;
+  height: 18px;
+  border: 1.5px solid var(--row);
+  border-radius: 4px;
+  background: color-mix(in srgb, var(--row) 22%, #fff);
+}
+
+.mobileMarketCompareTrack i.isMedianBar {
+  top: 1px;
+  height: 24px;
+  width: 0;
+  border-left: 3px solid color-mix(in srgb, var(--row) 70%, #000);
+  transform: translateX(-1.5px);
+}
+
+.mobileMarketCompareTrack b {
+  position: absolute;
+  top: 26px;
+  color: var(--row);
+  font-size: 11px;
+  font-weight: 800;
+  white-space: nowrap;
+  transform: translateX(-50%);
+}
+
+/* The charts side by side. */
+.mobileMarketPanels {
+  display: grid;
+  grid-template-columns: repeat(var(--panels, 2), minmax(0, 1fr));
+  gap: var(--space-md);
+}
+
+.mobileMarketPanel {
+  min-width: 0;
+}
+
+.mobileMarketPanelHead {
+  display: grid;
+  gap: 2px;
+  margin-top: var(--space-sm);
+}
+
+.mobileMarketPanelHead b {
+  color: var(--market-otomoto);
+  font-size: var(--text-sm);
+  font-weight: 800;
+}
+
+.mobileMarketPanel.isMobile .mobileMarketPanelHead b { color: var(--market-mobile); }
+.mobileMarketPanel.isBlocket .mobileMarketPanelHead b { color: var(--market-blocket); }
+
+.mobileMarketPanel.isAvby .mobileMarketPanelHead b { color: var(--market-avby); }
+
+.mobileMarketPanelHead small {
+  color: var(--color-muted);
+  font-size: var(--text-xs);
+  font-weight: 600;
+}
+
+.mobileMarketPanel .mobileMarketScale {
+  height: 400px;
+  margin-top: var(--space-xs);
+}
+
+.mobileMarketPanel .mobileMarketKeyTick {
+  font-size: 10px;
+}
+
+/* Another market's median: a thin dashed guide in its colour. */
+.mobileMarketMedian.isGuide {
+  border-top-width: 1px;
+  border-top-style: dashed;
+  opacity: 0.8;
+}
+
+.mobileMarketKeyTick.isGuide {
+  font-weight: 600;
+  opacity: 0.85;
+}
+
+.mobileMarketKeyTick.isGuide.isOtomoto { color: var(--market-otomoto); }
+.mobileMarketKeyTick.isGuide.isMobile { color: var(--market-mobile); }
+.mobileMarketKeyTick.isGuide.isBlocket { color: var(--market-blocket); }
+
+.mobileMarketKeyTick.isGuide.isAvby { color: var(--market-avby); }
+
+.mobileMarketLegend .isGuide i {
+  display: inline-block;
+  width: 18px;
+  height: 0;
+  border-top: 1px dashed var(--color-muted);
+  vertical-align: middle;
+}
+
+@media (max-width: 60rem) {
+  .mobileMarketPanels {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* Page 3: the market of a picked date, compared with another. */
+.mobileMarketOfferIntro {
+  margin: 0 0 var(--space-md);
+  color: var(--color-muted);
+  font-size: var(--text-sm);
+  line-height: 1.5;
+}
+
+.mobileMarketDateChips,
+.mobileMarketOfferFilters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-xs);
+  margin-bottom: var(--space-sm);
+}
+
+.mobileMarketDateChip.isCompare {
+  border-style: dashed;
+  border-color: #8a94a3;
+}
+
+.mobileMarketDateChip:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.mobileMarketOfferCompare {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: var(--space-sm);
+  color: var(--color-ink);
+  font-size: var(--text-sm);
+  font-weight: 700;
+}
+
+.mobileMarketOfferLegend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-md);
+  margin-bottom: var(--space-sm);
+  color: var(--color-muted);
+  font-size: var(--text-sm);
+}
+
+.mobileMarketOfferLegend i {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  margin-right: 6px;
+  border-radius: 50%;
+  vertical-align: -1px;
+}
+
+.mobileMarketOfferLegend i.isCurrent {
+  background: var(--color-ink);
+}
+
+.mobileMarketOfferLegend i.isCompare {
+  border: 2px solid #8a94a3;
+}
+
+.mobileMarketOfferWarning {
+  margin: 0 0 var(--space-sm);
+  color: var(--color-error);
+  font-size: var(--text-sm);
+  font-weight: 600;
+}
+
+.mobileMarketOfferMarket {
+  margin-top: var(--space-lg);
+}
+
+.mobileMarketOfferMarket h3,
+.mobileMarketOfferChangesTitle {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 4px;
+  color: var(--color-ink);
+  font-size: var(--text-base);
+}
+
+.mobileMarketOfferMarket h3 small {
+  color: var(--color-muted);
+  font-size: var(--text-xs);
+  font-weight: 600;
+}
+
+.mobileMarketOfferSummary {
+  margin: 0 0 var(--space-xs);
+  color: var(--color-ink);
+  font-size: var(--text-sm);
+}
+
+.mobileMarketOfferChart {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 320px;
+}
+
+.mobileMarketOfferChart line.isGrid {
+  stroke: var(--color-rule);
+  stroke-dasharray: 3 4;
+}
+
+.mobileMarketOfferChart text {
+  fill: var(--color-muted);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.mobileMarketOfferChart circle.isCompare {
+  fill: none;
+  stroke: #8a94a3;
+  stroke-width: 1.5;
+}
+
+.mobileMarketOfferChart line.isMedian {
+  stroke-width: 2;
+  stroke-dasharray: 7 5;
+}
+
+.mobileMarketOfferChart line.isMedian.isCompare {
+  stroke: #8a94a3;
+}
+
+.mobileMarketOfferChart line.isGood {
+  stroke: var(--color-success);
+  stroke-width: 1.2;
+  opacity: 0.55;
+}
+
+.mobileMarketOfferChart line.isBad {
+  stroke: var(--color-error);
+  stroke-width: 1.2;
+  opacity: 0.55;
+}
+
+.mobileMarketOfferChart a circle {
+  cursor: pointer;
+}
+
+.mobileMarketOfferChangesTitle {
+  margin-top: var(--space-lg);
+  margin-bottom: var(--space-sm);
+}
+
+.mobileMarketOfferChanges {
+  max-block-size: min(70vh, 720px);
+}
+
+.mobileMarketOfferChanges em {
+  font-style: normal;
+  font-weight: 800;
+  font-size: var(--text-xs);
+}
+
+.mobileMarketOfferChanges em.isGood { color: var(--color-success); }
+.mobileMarketOfferChanges em.isBad { color: var(--color-error); }
+
+.mobileMarketOfferChanges tr.isGone td {
+  color: var(--color-muted);
+}
+
+.mobileMarketOfferTitle {
+  max-width: 360px;
+  white-space: normal;
+}
+
+.mobileMarketOfferStatus {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: rgba(22, 43, 72, 0.07);
+  color: var(--color-ink);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.mobileMarketOfferStatus.isNew { background: rgba(29, 95, 208, 0.12); color: #1d5fd0; }
+.mobileMarketOfferStatus.isCheaper { background: rgba(22, 150, 80, 0.12); color: var(--color-success); }
+.mobileMarketOfferStatus.isDearer,
+.mobileMarketOfferStatus.isGone { background: rgba(200, 30, 30, 0.1); color: var(--color-error); }
+
+.mobileMarketDateLink {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  text-decoration: underline dotted;
+  cursor: pointer;
+}
+
+/* "Kopiuj raport" / "Raport PDF" sit above the chart's axis switch. */
+.mobileMarketChartHead .mobileMarketControls {
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.mobileMarketReportActions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: var(--space-sm);
+}
+
+/* Several markets side by side: the report buttons on the right of the
+   "Rozkład cen" title. */
+.mobileMarketChartTitleRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm) var(--space-md);
+}
+
+.mobileMarketChartTitleRow .mobileMarketBlockTitle {
+  margin-bottom: 0;
+}
+
+.mobileMarketChartTitleRow + * {
+  margin-top: var(--space-md);
+}
+
+/* Narrow screens: the four equal spec columns become two, then one. */
+@media (max-width: 760px) {
+  .mobileListingBrief .agSpecColumns,
+  .mobileSearchSummary .agSpecColumns,
+  .mobileMarketSearchCard .agSpecColumns {
+    grid-auto-flow: row;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .mobileListingBrief .agSpecColumns,
+  .mobileSearchSummary .agSpecColumns,
+  .mobileMarketSearchCard .agSpecColumns {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+}
+
+/* "Analiza rynków" on the right of "Statystyki": flag + country code; a
+   dropped market grey, with "+" on hover (same squares as on page 1). */
+.mobileMarketStatsHead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm) var(--space-md);
+  margin-bottom: var(--space-md);
+}
+
+.mobileMarketStatsHead .mobileMarketBlockTitle {
+  margin-bottom: 0;
+}
+
+.mobileMarketStatsHead .mobileMarketSources {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.mobileMarketChip {
+  position: relative;
+  display: inline-flex;
+}
+
+.mobileMarketChipBody {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 32px;
+  border: 1.5px solid var(--color-rule);
+  border-radius: 8px;
+  background: var(--color-paper, #fff);
+  padding: 0 10px;
+  color: var(--color-ink);
+  font: inherit;
+  font-size: var(--text-sm);
+}
+
+.mobileMarketChipBody b {
+  font-weight: 800;
+  letter-spacing: 0.04em;
+}
+
+.mobileMarketChip.isOff .mobileMarketChipBody {
+  cursor: pointer;
+  color: var(--color-muted);
+}
+
+.mobileMarketChip.isOff .agFlag {
+  filter: grayscale(1);
+  opacity: 0.5;
+}
+
+.mobileMarketChip .agMarketToggle {
+  position: absolute;
+  top: 0;
+  right: 0;
+  grid-row: auto;
+  grid-column: auto;
+}
+
+.mobileMarketChip:hover .agMarketToggle {
+  opacity: 1;
+}
+
+/* The legend's price curve drawn dashed. */
+.mobileMarketLegend .isTrend i {
+  border-top-style: dashed;
+}
+
+/* The dearest offer's price above its dot (same type as the cheapest). */
+.mobileMarketTick.isPeak {
+  left: calc(var(--plot-left) + (100% - var(--plot-left) - var(--plot-right)) * var(--x, 1));
+  z-index: 3;
+  width: auto;
+  transform: translate(-50%, calc(-100% - 10px));
+}
+
+.mobileMarketTick.isPeak.isPeakRight {
+  transform: translate(calc(-100% + 8px), calc(-100% - 10px));
+}
+
+/* A little more room between the axis caption and the "na gotowo" note. */
+.mobileMarketAxisNote.isTurnkey {
+  margin-top: calc(var(--space-xs) + 0.5em);
+}
+
+/* Analysis: "Odśwież dane" beside the star, top right of the parameters. */
+.mobileMarketSearchCard .agSpecAside {
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.mobileMarketAsideRefresh {
+  order: -1;
+}
+
+/* A copy button while its picture is still being drawn. */
+.mobileMarketImportClear.isPreparing {
+  cursor: progress;
+  opacity: 0.55;
+}
+
+/* "Rozkład cen" and "Aktualne oferty · N": their copy / PDF buttons right
+   after the title, on the same line; the sort hint at the far right. */
+.mobileMarketChartTitleRow,
+.mobileMarketTableHead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-start;
+  gap: var(--space-sm) var(--space-md);
+}
+
+.mobileMarketTableHead .mobileMarketTableTools {
+  display: flex;
+  flex: 1 1 auto;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.mobileMarketTableHead .mobileMarketSortHint {
+  margin-left: auto;
+}
+
+/* ---- Page 3 "Monitoring" ---------------------------------------------- */
+.mobileMonitoringTitleRow,
+.mobileMonitoringBlockHead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm) var(--space-lg);
+}
+
+.mobileMonitoringTitleRow .agBlockTitle {
+  margin: 0;
+  font-size: var(--text-xl);
+}
+
+.mobileMonitoringBlockHead {
+  margin-top: var(--space-lg);
+}
+
+.mobileMonitoringBlockHead .agBlockTitle {
+  margin: 0;
+}
+
+.mobileMonitoringResults .mobileMonitoringBlockHead {
+  margin-top: 0;
+}
+
+.mobileMonitoringSwitch {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 14px;
+  border: 1px solid var(--color-rule);
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.mobileMonitoringSwitch input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.mobileMonitoringSwitch i {
+  position: relative;
+  width: 40px;
+  height: 22px;
+  border-radius: 999px;
+  background: #c3cad4;
+  transition: background 0.15s;
+}
+
+.mobileMonitoringSwitch i::after {
+  content: "";
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #fff;
+  transition: transform 0.15s;
+}
+
+.mobileMonitoringSwitch.isOn {
+  border-color: var(--color-success);
+}
+
+.mobileMonitoringSwitch.isOn i {
+  background: var(--color-success);
+}
+
+.mobileMonitoringSwitch.isOn i::after {
+  transform: translateX(18px);
+}
+
+.mobileMonitoringSwitch input:focus-visible + i {
+  outline: 2px solid var(--color-ink);
+  outline-offset: 2px;
+}
+
+.mobileMonitoringNote,
+.mobileMonitoringHint {
+  margin: var(--space-xs) 0 0;
+  color: var(--color-muted);
+  font-size: var(--text-sm);
+  line-height: 1.5;
+}
+
+.mobileMonitoringParams {
+  margin-top: var(--space-sm);
+}
+
+.mobileMonitoringParams [data-mobile-summary-target] {
+  cursor: pointer;
+}
+
+.mobileMonitoringColumns {
+  display: grid;
+  grid-template-columns: minmax(0, 1.618fr) minmax(0, 1fr);
+  gap: var(--space-lg);
+  margin-top: var(--space-lg);
+}
+
+.mobileMonitoringColumns .agBlockTitle {
+  margin: 0;
+}
+
+.mobileMonitoringPortals {
+  display: grid;
+  gap: 6px;
+  margin-top: var(--space-sm);
+}
+
+.mobileMonitoringPortal {
+  display: grid;
+  grid-template-columns: auto minmax(90px, 1fr) auto;
+  align-items: center;
+  gap: var(--space-sm);
+  padding: 6px 10px;
+  border: 1px solid var(--color-rule);
+  border-radius: 10px;
+}
+
+.mobileMonitoringPortal:not(.isOn) {
+  opacity: 0.55;
+}
+
+.mobileMonitoringPrice {
+  display: flex;
+  gap: var(--space-xs);
+}
+
+.mobileMonitoringPrice label {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--color-muted);
+  font-size: var(--text-xs);
+}
+
+.mobileMonitoringPrice input {
+  width: 92px;
+  padding: 5px 8px;
+  border: 1px solid var(--color-rule);
+  border-radius: 8px;
+  font: inherit;
+  font-size: var(--text-sm);
+  text-align: right;
+}
+
+.mobileMonitoringPrice b {
+  color: var(--color-ink);
+  font-size: var(--text-xs);
+}
+
+.mobileMonitoringConverter {
+  display: grid;
+  gap: 6px;
+  margin-top: var(--space-sm);
+}
+
+.mobileMonitoringConverterInput {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-xs);
+}
+
+.mobileMonitoringConverterInput input {
+  width: 120px;
+  padding: 6px 8px;
+  border: 1px solid var(--color-rule);
+  border-radius: 8px;
+  font: inherit;
+  text-align: right;
+}
+
+.mobileMonitoringConverterInput select {
+  padding: 6px 8px;
+  border: 1px solid var(--color-rule);
+  border-radius: 8px;
+  font: inherit;
+}
+
+.mobileMonitoringConverterOut {
+  display: grid;
+  gap: 2px;
+  color: var(--color-ink);
+}
+
+.mobileMonitoringConverter small {
+  color: var(--color-muted);
+  font-size: var(--text-xs);
+}
+
+.mobileMonitoringCheckInfo {
+  display: grid;
+  gap: 2px;
+  color: var(--color-ink);
+}
+
+.mobileMonitoringCheckInfo small {
+  color: var(--color-muted);
+}
+
+.mobileMonitoringStatus {
+  margin: var(--space-sm) 0 0;
+  color: var(--color-muted);
+  font-size: var(--text-sm);
+  font-weight: 600;
+}
+
+.mobileMonitoringStatus.isError {
+  color: var(--color-error);
+}
+
+.mobileMonitoringTiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: var(--space-sm);
+  margin: var(--space-md) 0;
+}
+
+.mobileMonitoringTile {
+  display: grid;
+  gap: 8px;
+  padding: 12px 14px;
+  border: 2px solid var(--tile, var(--color-rule));
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--tile, #888) 6%, #fff);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.mobileMonitoringTile.isOtomoto { --tile: #1d5fd0; }
+.mobileMonitoringTile.isMobile { --tile: #f56a00; }
+.mobileMonitoringTile.isBlocket { --tile: #d0101a; }
+.mobileMonitoringTile.isAvby { --tile: #13804a; }
+
+.mobileMonitoringTile.isActive {
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--tile) 30%, transparent);
+}
+
+.mobileMonitoringTileStats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.mobileMonitoringTileStats > span {
+  display: grid;
+  gap: 2px;
+}
+
+.mobileMonitoringTileStats small {
+  color: var(--color-muted);
+  font-size: var(--text-xs);
+}
+
+.mobileMonitoringTileStats b {
+  color: var(--color-ink);
+  font-size: var(--text-lg);
+}
+
+.mobileMonitoringTileStats b.isNew { color: #1d5fd0; }
+.mobileMonitoringTileStats b.isGone { color: var(--color-error); }
+
+.mobileMonitoringTileStats em {
+  font-size: var(--text-xs);
+  font-style: normal;
+  font-weight: 800;
+}
+
+.mobileMonitoringTileStats em.isGood { color: var(--color-success); }
+.mobileMonitoringTileStats em.isBad { color: var(--color-error); }
+
+.mobileMonitoringTileNote {
+  color: var(--color-muted);
+  font-size: var(--text-xs);
+}
+
+.mobileMonitoringViews {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-xs);
+  margin-bottom: var(--space-sm);
+}
+
+.mobileMonitoringList {
+  max-block-size: min(72vh, 760px);
+}
+
+.mobileMonitoringTable {
+  min-width: 860px;
+}
+
+.mobileMonitoringTable tr.isGone td {
+  color: var(--color-muted);
+}
+
+.mobileMonitoringTable .mobileMarketTableTitle a {
+  color: inherit;
+}
+
+.mobileMonitoringExtendedToggle {
+  display: block;
+  width: 100%;
+  margin-top: var(--space-lg);
+  padding: 12px 16px;
+  border: 1px dashed var(--color-rule);
+  border-radius: 12px;
+  background: none;
+  color: var(--color-ink);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+@media (max-width: 60rem) {
+  .mobileMonitoringColumns {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .mobileMonitoringPortal {
+    grid-template-columns: auto minmax(0, 1fr);
+  }
+
+  .mobileMonitoringPrice {
+    grid-column: 1 / -1;
+  }
+}
+
+.mobileMonitoringTileStats b.isUnsure {
+  color: var(--color-muted);
+}
+
+/* The copy of page 1's summary: no star of its own here. */
+.mobileMonitoringParams [data-mobile-summary-star-slot] {
+  display: none;
+}
+
+/* Monitoring, stage 2: separate cards, price with VAT, star, details. */
+.mobileMonitoringColumns {
+  align-items: stretch;
+  margin-top: var(--space-lg);
+}
+
+.mobileMonitoringColumns > .mobileMarketCard {
+  margin: 0;
+}
+
+.mobileMonitoringAdPrice {
+  font-size: var(--text-lg);
+  font-weight: 900;
+}
+
+.mobileMonitoringVat {
+  display: block;
+  color: var(--color-muted);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  white-space: normal;
+}
+
+.mobileMonitoringVat.isVat { color: var(--color-success); }
+.mobileMonitoringVat.isNet { color: #1d5fd0; }
+.mobileMonitoringVat.isMargin { color: #8a5a00; }
+
+.mobileMonitoringStarCell {
+  width: 1%;
+  text-align: center;
+}
+
+.mobileMonitoringStar {
+  padding: 2px 6px;
+  border: 0;
+  background: none;
+  color: #b88a00;
+  font-size: 1.15rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.mobileMonitoringStar:not(.isOn) {
+  color: #a7b0bc;
+}
+
+.mobileMonitoringDetailsToggle,
+.mobileMonitoringMore {
+  display: inline-block;
+  margin-top: 4px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: #1d5fd0;
+  font: inherit;
+  font-size: var(--text-xs);
+  font-weight: 700;
+  text-decoration: underline dotted;
+  cursor: pointer;
+}
+
+.mobileMonitoringDetailsRow td {
+  background: rgba(22, 43, 72, 0.03);
+  white-space: normal;
+}
+
+.mobileMonitoringChips {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.mobileMonitoringChip {
+  padding: 3px 9px;
+  border: 1px solid var(--color-rule);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--color-ink);
+  font-size: var(--text-xs);
+}
+
+.mobileMonitoringChip.isKey {
+  border-color: #1d5fd0;
+  color: #1d5fd0;
+  font-weight: 700;
+}
+
+.mobileMonitoringChip.isInfo {
+  background: rgba(22, 43, 72, 0.06);
+  font-weight: 700;
+}
+
+.mobileMonitoringMuted {
+  color: var(--color-muted);
+  font-size: var(--text-sm);
+}
+
+/* Monitoring list: its own columns (not "Aktualne oferty"'s widths). */
+.mobileMonitoringTable {
+  table-layout: auto;
+  width: 100%;
+  min-width: 920px;
+}
+
+.mobileMonitoringTable .mobileMarketTableTitle {
+  min-width: 260px;
+  white-space: normal;
+}
+
+.mobileMonitoringTable td.isNum,
+.mobileMonitoringTable th.isNum {
+  white-space: nowrap;
+}
+
+.mobileMonitoringTable td.isNum:has(.mobileMonitoringAdPrice) {
+  min-width: 170px;
+  white-space: normal;
+}
+
+.mobileMonitoringTable .mobileMarketTableTitle small {
+  display: block;
+}
+
+/* AutoScout24 (with mobile.de) and the monitoring countries. */
+.mobileMonitoringTile.isAutoscout { --tile: #8a7f00; }
+
+.mobileMonitoringPortal.isPartner {
+  margin-left: 18px;
+  border-style: dashed;
+}
+
+.mobileMonitoringPortalName small {
+  display: block;
+  margin-top: 2px;
+  color: var(--color-muted);
+  font-size: var(--text-xs);
+  line-height: 1.35;
+}
+
+.mobileMonitoringPortalName .agMarketBadge .agFlag + .agFlag {
+  margin-left: -2px;
+}
+
+.mobileMonitoringCountries {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-left: 18px;
+  padding: 6px 10px;
+  color: var(--color-ink);
+  font-size: var(--text-xs);
+}
+
+.mobileMonitoringCountries.isOff {
+  opacity: 0.5;
+}
+
+.mobileMonitoringCountries small {
+  flex-basis: 100%;
+  color: var(--color-muted);
+}
+
+.mobileMonitoringCountry {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 8px;
+  border: 1px solid var(--color-rule);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--color-muted);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.mobileMonitoringCountry.isOn {
+  border-color: var(--color-ink);
+  color: var(--color-ink);
+}
+
+.mobileMonitoringCountry:not(.isOn) .agFlag {
+  opacity: 0.4;
+}
+
+/* AutoScout24 as a market (analysis, page 1, page 3). */
+.mobileMarketAnalysisPanel,
+.mobileMarketAnalysisView,
+:root {
+  --market-autoscout: #a68a00;
+}
+
+.mobileMarketSourceButton.isAutoscout i,
+.mobileMarketSourceTag.isAutoscout i,
+.mobileMarketLegend .isAutoscout i {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--market-autoscout);
+}
+
+.mobileMarketPoint.isAutoscout::before {
+  background: var(--market-autoscout);
+  box-shadow: 0 0 0 1px var(--market-autoscout);
+}
+
+.mobileMarketPointTooltip b.isAutoscout { color: var(--market-autoscout); }
+.mobileMarketTrend.isCurve polyline.isAutoscout { stroke: var(--market-autoscout); }
+.mobileMarketSearchArrow.isAutoscout { color: #a68a00; }
+.mobileMarketMedian.isAutoscout { border-top-color: var(--market-autoscout); }
+.mobileMarketKeyTick.isMedian.isAutoscout { color: var(--market-autoscout); }
+.mobileMarketCompareRow.isAutoscout { --row: var(--market-autoscout); }
+.mobileMarketPanel.isAutoscout .mobileMarketPanelHead b { color: var(--market-autoscout); }
+.mobileMarketKeyTick.isGuide.isAutoscout { color: var(--market-autoscout); }
+
+/* Belarus: three prices with every German offer (car, in Minsk, turnkey). */
+.mobileMarketByPrices {
+  display: grid;
+  gap: 1px;
+  justify-items: end;
+  text-align: right;
+}
+
+.mobileMarketPointTooltip .mobileMarketByPrices {
+  justify-items: start;
+  text-align: left;
+  margin-top: 4px;
+}
+
+.mobileMarketByPrices small {
+  color: var(--color-muted, #5b6472);
+  font-size: 0.75rem;
+  line-height: 1.25;
+  white-space: normal;
+}
+
+.mobileMarketByPrices b,
+.mobileMarketTurnkeyNote.isStrong {
+  font-weight: 800;
+  color: var(--color-ink, #12233f);
+}
+
+/* The offers table gives the price column room for the three prices. */
+.mobileMarketOffersTable.isByPrices th:nth-child(2) { width: 25%; }
+.mobileMarketOffersTable.isByPrices th:nth-child(4) { width: 12%; }
+.mobileMarketOffersTable.isByPrices th:nth-child(5) { width: 28%; }
+.mobileMarketOffersTable.isByPrices th:nth-child(6) { width: 13%; }
+
+/* Statistics: mean mileage on every market (2026-10-03); otomoto alone also
+   CEPiK history and imported cars. */
+.mobileMarketStatsRow {
+  grid-template-columns: minmax(80px, 0.65fr) repeat(3, minmax(150px, 1.4fr)) minmax(165px, 1.4fr) minmax(90px, 0.7fr) minmax(110px, 0.9fr);
+}
+
+.mobileMarketStatsTable.isCompared .mobileMarketStatsRow {
+  grid-template-columns: minmax(100px, 0.8fr) minmax(80px, 0.65fr) repeat(3, minmax(150px, 1.4fr)) minmax(165px, 1.4fr) minmax(90px, 0.7fr) minmax(110px, 0.9fr);
+}
+
+.mobileMarketStatsTable.hasPolishShares .mobileMarketStatsRow {
+  grid-template-columns: minmax(70px, 0.55fr) repeat(3, minmax(105px, 1.05fr)) minmax(135px, 1.15fr) minmax(75px, 0.6fr) minmax(100px, 0.85fr) minmax(95px, 0.8fr) minmax(125px, 0.95fr) minmax(110px, 0.9fr);
+}
+
+@media (max-width: 60rem) {
+  .mobileMarketStatsRow {
+    min-width: 900px;
+  }
+}
+
+/* Conclusion as a short brief: a bold lead word, a small note under it. */
+.mobileMarketConclusion p b {
+  font-weight: 800;
+}
+
+.mobileMarketConclusionNote {
+  display: block;
+  margin-top: 2px;
+  color: var(--color-muted);
+  font-size: var(--text-xs);
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+
+.mobileMarketStatsRow b.isKm {
+  white-space: nowrap;
+}
+
+/* Germany as one market: mobile.de + AutoScout24 under the flag (B48). */
+.mobileMarketStatsSource:has(.mobileMarketStatsPortals) {
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  white-space: normal;
+}
+
+.mobileMarketStatsPortals {
+  display: block;
+  margin-top: 2px;
+  white-space: normal;
+  color: var(--color-muted);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+/* France (AutoScout24 FR) as a market: analysis, page 1, page 3 (B47). */
+.mobileMarketAnalysisPanel,
+.mobileMarketAnalysisView,
+:root {
+  --market-autoscoutfr: #6b3fb8;
+}
+
+.mobileMarketSourceButton.isAutoscoutFr i,
+.mobileMarketSourceTag.isAutoscoutFr i,
+.mobileMarketLegend .isAutoscoutFr i {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--market-autoscoutfr);
+}
+
+.mobileMarketPoint.isAutoscoutFr::before {
+  background: var(--market-autoscoutfr);
+  box-shadow: 0 0 0 1px var(--market-autoscoutfr);
+}
+
+.mobileMarketPointTooltip b.isAutoscoutFr { color: var(--market-autoscoutfr); }
+.mobileMarketTrend.isCurve polyline.isAutoscoutFr { stroke: var(--market-autoscoutfr); }
+.mobileMarketSearchArrow.isAutoscoutFr { color: #6b3fb8; }
+.mobileMarketMedian.isAutoscoutFr { border-top-color: var(--market-autoscoutfr); }
+.mobileMarketKeyTick.isMedian.isAutoscoutFr { color: var(--market-autoscoutfr); }
+.mobileMarketCompareRow.isAutoscoutFr { --row: var(--market-autoscoutfr); }
+.mobileMarketPanel.isAutoscoutFr .mobileMarketPanelHead b { color: var(--market-autoscoutfr); }
+.mobileMarketKeyTick.isGuide.isAutoscoutFr { color: var(--market-autoscoutfr); }
+.mobileMonitoringTile.isAutoscoutFr { --tile: #6b3fb8; }
+
+/* The Netherlands (Marktplaats) and Belgium (2dehands) as markets (B47). */
+.mobileMarketAnalysisPanel,
+.mobileMarketAnalysisView,
+:root {
+  --market-marktplaats: #0d8aa8;
+  --market-dehands: #c2185b;
+}
+
+.mobileMarketSourceButton.isMarktplaats i,
+.mobileMarketSourceTag.isMarktplaats i,
+.mobileMarketLegend .isMarktplaats i {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--market-marktplaats);
+}
+
+.mobileMarketPoint.isMarktplaats::before {
+  background: var(--market-marktplaats);
+  box-shadow: 0 0 0 1px var(--market-marktplaats);
+}
+
+.mobileMarketPointTooltip b.isMarktplaats { color: var(--market-marktplaats); }
+.mobileMarketTrend.isCurve polyline.isMarktplaats { stroke: var(--market-marktplaats); }
+.mobileMarketSearchArrow.isMarktplaats { color: var(--market-marktplaats); }
+.mobileMarketMedian.isMarktplaats { border-top-color: var(--market-marktplaats); }
+.mobileMarketKeyTick.isMedian.isMarktplaats { color: var(--market-marktplaats); }
+.mobileMarketCompareRow.isMarktplaats { --row: var(--market-marktplaats); }
+.mobileMarketPanel.isMarktplaats .mobileMarketPanelHead b { color: var(--market-marktplaats); }
+.mobileMarketKeyTick.isGuide.isMarktplaats { color: var(--market-marktplaats); }
+.mobileMonitoringTile.isMarktplaats { --tile: var(--market-marktplaats); }
+
+.mobileMarketSourceButton.isDehands i,
+.mobileMarketSourceTag.isDehands i,
+.mobileMarketLegend .isDehands i {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--market-dehands);
+}
+
+.mobileMarketPoint.isDehands::before {
+  background: var(--market-dehands);
+  box-shadow: 0 0 0 1px var(--market-dehands);
+}
+
+.mobileMarketPointTooltip b.isDehands { color: var(--market-dehands); }
+.mobileMarketTrend.isCurve polyline.isDehands { stroke: var(--market-dehands); }
+.mobileMarketSearchArrow.isDehands { color: var(--market-dehands); }
+.mobileMarketMedian.isDehands { border-top-color: var(--market-dehands); }
+.mobileMarketKeyTick.isMedian.isDehands { color: var(--market-dehands); }
+.mobileMarketCompareRow.isDehands { --row: var(--market-dehands); }
+.mobileMarketPanel.isDehands .mobileMarketPanelHead b { color: var(--market-dehands); }
+.mobileMarketKeyTick.isGuide.isDehands { color: var(--market-dehands); }
+.mobileMonitoringTile.isDehands { --tile: var(--market-dehands); }
+
+/* Kleinanzeigen as a German portal (B47): its own chart colour. */
+.mobileMarketAnalysisPanel,
+.mobileMarketAnalysisView,
+:root {
+  --market-kleinanzeigen: #4f7a00;
+}
+
+.mobileMarketSourceButton.isKleinanzeigen i,
+.mobileMarketSourceTag.isKleinanzeigen i,
+.mobileMarketLegend .isKleinanzeigen i {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--market-kleinanzeigen);
+}
+
+.mobileMarketPoint.isKleinanzeigen::before {
+  background: var(--market-kleinanzeigen);
+  box-shadow: 0 0 0 1px var(--market-kleinanzeigen);
+}
+
+.mobileMarketPointTooltip b.isKleinanzeigen { color: var(--market-kleinanzeigen); }
+.mobileMarketTrend.isCurve polyline.isKleinanzeigen { stroke: var(--market-kleinanzeigen); }
+.mobileMarketSearchArrow.isKleinanzeigen { color: var(--market-kleinanzeigen); }
+.mobileMarketMedian.isKleinanzeigen { border-top-color: var(--market-kleinanzeigen); }
+.mobileMarketKeyTick.isMedian.isKleinanzeigen { color: var(--market-kleinanzeigen); }
+.mobileMarketCompareRow.isKleinanzeigen { --row: var(--market-kleinanzeigen); }
+.mobileMarketPanel.isKleinanzeigen .mobileMarketPanelHead b { color: var(--market-kleinanzeigen); }
+.mobileMarketKeyTick.isGuide.isKleinanzeigen { color: var(--market-kleinanzeigen); }
+.mobileMonitoringTile.isKleinanzeigen { --tile: var(--market-kleinanzeigen); }
+
+/* ParuVendu as a French portal (B47): its own chart colour (burgundy; the
+   brand red #ee1c24 is too close to Blocket's). */
+.mobileMarketAnalysisPanel,
+.mobileMarketAnalysisView,
+:root {
+  --market-paruvendu: #9b1c31;
+}
+
+.mobileMarketSourceButton.isParuvendu i,
+.mobileMarketSourceTag.isParuvendu i,
+.mobileMarketLegend .isParuvendu i {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--market-paruvendu);
+}
+
+.mobileMarketPoint.isParuvendu::before {
+  background: var(--market-paruvendu);
+  box-shadow: 0 0 0 1px var(--market-paruvendu);
+}
+
+.mobileMarketPointTooltip b.isParuvendu { color: var(--market-paruvendu); }
+.mobileMarketTrend.isCurve polyline.isParuvendu { stroke: var(--market-paruvendu); }
+.mobileMarketSearchArrow.isParuvendu { color: var(--market-paruvendu); }
+.mobileMarketMedian.isParuvendu { border-top-color: var(--market-paruvendu); }
+.mobileMarketKeyTick.isMedian.isParuvendu { color: var(--market-paruvendu); }
+.mobileMarketCompareRow.isParuvendu { --row: var(--market-paruvendu); }
+.mobileMarketPanel.isParuvendu .mobileMarketPanelHead b { color: var(--market-paruvendu); }
+.mobileMarketKeyTick.isGuide.isParuvendu { color: var(--market-paruvendu); }
+.mobileMonitoringTile.isParuvendu { --tile: var(--market-paruvendu); }
+
+/* ---- 11.10, wave 2: "Okazja" in "Aktualne oferty" — at least 15 % under
+   the median of similar cars of the same market. ---- */
+.mobileMarketOkazja {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 0 7px;
+  border-radius: 999px;
+  background: rgba(22, 128, 60, 0.14);
+  color: #16803c;
+  font-size: 0.72rem;
+  font-weight: 700;
+  white-space: nowrap;
+  vertical-align: 1px;
+  cursor: help;
+}
+
+/* Owner 2026-10-14: a parameter on page 2 or 3 opens its field on page 1;
+   the bar at the bottom of page 1 brings the page back. */
+/* Page 3's parameters, as page 2's (mobile-page2.css). */
+.mobileMonitoringSpec [data-mobile-summary-target] {
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.mobileMonitoringSpec [data-mobile-summary-target]:hover,
+.mobileMonitoringSpec [data-mobile-summary-target]:focus-visible {
+  background: color-mix(in srgb, var(--color-brand) 8%, transparent);
+  outline: none;
+}
+
+/* A value breaks between words, not inside one ("Automatyczn-a"). */
+.mobileMarketSearchCard .agSpec dd,
+.mobileMonitoringSpec .agSpec dd {
+  overflow-wrap: normal;
+}
+
+.mobileEditReturnBar {
+  position: fixed;
+  left: 50%;
+  bottom: 16px;
+  z-index: 60;
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  max-width: calc(100vw - 32px);
+  padding: 10px 12px 10px 18px;
+  transform: translateX(-50%);
+  border: 1px solid var(--color-rule);
+  border-radius: var(--radius-xl);
+  background: var(--color-surface, #fff);
+  box-shadow: 0 8px 28px rgb(15 23 42 / 18%);
+  color: var(--color-ink);
+  font-size: var(--text-sm);
+}
+
+.mobileEditReturnBar[hidden] {
+  display: none;
+}
+
+.mobileEditReturnBar > span {
+  color: var(--color-muted);
+}
+
+.mobileEditReturnBar button {
+  width: auto;
+  min-height: 44px;
+  margin: 0;
+  white-space: nowrap;
+}
+
+@media (max-width: 640px) {
+  .mobileEditReturnBar {
+    left: 16px;
+    right: 16px;
+    transform: none;
+  }
+
+  .mobileEditReturnBar {
+    flex-wrap: nowrap;
+    gap: var(--space-sm);
+    padding: 8px;
+  }
+
+  .mobileEditReturnBar > span {
+    display: none;
+  }
+
+  .mobileEditReturnBar [data-edit-return-done] {
+    flex: 1;
+    min-width: 0;
+    white-space: normal;
+  }
+}

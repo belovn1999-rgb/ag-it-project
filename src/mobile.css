@@ -1,0 +1,3241 @@
+/* Hallmark · pre-emit critique: P5 H4 E4 S5 R5 V4
+ * Hallmark · genre: modern-minimal · macrostructure: Workbench · theme: AUTOGOOD Minimal · enrichment: none · nav: N9 · footer: Ft2
+ */
+@import url("../tokens.css");
+
+html,
+body {
+  overflow-x: clip;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body.mobileBody {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100dvh;
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  font-variant-numeric: tabular-nums;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.mobileShell {
+  width: min(1200px, calc(100% - 40px));
+  min-height: 100dvh;
+  margin: 0 auto;
+  padding: var(--space-2xl) 0 4rem;
+}
+
+.mobileTopbar,
+.mobileTopActions,
+.mobileBrand,
+.mobileLang,
+.mobileSearchControl,
+.mobileFooter {
+  display: flex;
+  align-items: center;
+}
+
+.mobileTopbar {
+  justify-content: space-between;
+  gap: var(--space-lg);
+  flex-wrap: wrap;
+  margin-bottom: var(--space-3xl);
+}
+
+.mobileBrand {
+  gap: 14px;
+  min-width: 0;
+}
+
+.mobileBrand img {
+  display: block;
+  width: 164px;
+  max-width: 58vw;
+  height: auto;
+}
+
+.mobileBrandDivider {
+  flex: 0 0 auto;
+  width: var(--rule-thin);
+  height: 26px;
+  background: var(--color-field);
+}
+
+.mobileBrand span:last-child {
+  color: var(--color-brand-pressed);
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 800;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.mobileTopActions {
+  justify-content: flex-end;
+  gap: var(--space-sm);
+  flex-wrap: wrap;
+}
+
+.mobileGhostLink,
+.mobileLang {
+  min-height: 36px;
+  border: var(--rule-thin) solid var(--color-field);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+}
+
+.mobileGhostLink {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 var(--space-md);
+  color: var(--color-muted);
+  font-size: var(--text-sm);
+  font-weight: 700;
+  white-space: nowrap;
+  transition: border-color var(--dur-short) var(--ease-out), color var(--dur-short) var(--ease-out), transform var(--dur-micro) var(--ease-out);
+}
+
+.mobileLang {
+  gap: 2px;
+  padding: 3px;
+}
+
+.mobileLang button {
+  min-width: 42px;
+  min-height: 30px;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--color-muted);
+  font-size: var(--text-sm);
+  font-weight: 700;
+  line-height: 1;
+  transition: background-color var(--dur-short) var(--ease-out), color var(--dur-short) var(--ease-out), transform var(--dur-micro) var(--ease-out);
+}
+
+.mobileLang button.isActive {
+  background: var(--color-brand);
+  color: var(--color-accent-ink);
+}
+
+.mobileIntro {
+  max-width: 62ch;
+  margin-bottom: var(--space-xl);
+}
+
+.mobileEyebrow,
+.mobilePanelHead p {
+  margin: 0 0 var(--space-xs);
+  color: var(--color-soft);
+  font-size: var(--text-sm);
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  line-height: 1.2;
+}
+
+.mobileIntroLead {
+  margin: 0;
+  max-width: 58ch;
+  color: var(--color-muted);
+  font-size: var(--text-base);
+  line-height: 1.55;
+}
+
+.mobileMethodChooser {
+  max-width: 920px;
+  margin: 0 auto;
+}
+
+.mobileMethodGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-lg);
+}
+
+.mobileMethodCard {
+  display: grid;
+  min-height: 188px;
+  align-content: space-between;
+  gap: var(--space-lg);
+  border: var(--rule-thin) solid var(--color-rule);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+  color: var(--color-ink);
+  padding: var(--space-xl);
+  text-align: left;
+  transition: border-color var(--dur-short) var(--ease-out), background-color var(--dur-short) var(--ease-out), transform var(--dur-micro) var(--ease-out);
+}
+
+.mobileMethodCard strong {
+  color: var(--color-brand-pressed);
+  font-size: var(--text-lg);
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+.mobileMethodCard span {
+  max-width: 34ch;
+  color: var(--color-muted);
+  font-size: var(--text-base);
+  line-height: 1.5;
+}
+
+.mobileMethodView {
+  width: 100%;
+}
+
+.mobileBackButton {
+  min-height: 36px;
+  margin-bottom: var(--space-xl);
+  border: 0;
+  background: transparent;
+  color: var(--color-muted);
+  font-size: var(--text-sm);
+  font-weight: 700;
+  padding: 0;
+}
+
+.mobileSearch {
+  border: var(--rule-thin) solid var(--color-rule);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+  padding: var(--space-xl);
+  margin-bottom: var(--space-lg);
+}
+
+.mobileSearch label {
+  display: block;
+  margin-bottom: var(--space-xs);
+  color: var(--color-muted);
+  font-size: var(--text-sm);
+  font-weight: 700;
+}
+
+.mobileSearchControl {
+  gap: var(--space-sm);
+}
+
+.mobileSearchControl input {
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  border: var(--rule-thin) solid var(--color-field);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  color: var(--color-ink);
+  outline: 2px solid transparent;
+  outline-offset: 1px;
+  padding: 0 var(--space-md);
+  font-size: var(--text-base);
+  transition: background-color var(--dur-short) var(--ease-out), border-color var(--dur-short) var(--ease-out);
+}
+
+.mobileSearchControl input::placeholder {
+  color: var(--color-soft);
+}
+
+.mobileSearchControl button,
+.mobileScenarioCard {
+  min-height: 44px;
+  border-radius: var(--radius-md);
+  font-weight: 800;
+  white-space: nowrap;
+  transition: background-color var(--dur-short) var(--ease-out), border-color var(--dur-short) var(--ease-out), color var(--dur-short) var(--ease-out), opacity var(--dur-short) var(--ease-out), transform var(--dur-micro) var(--ease-out);
+}
+
+.mobileSearchControl button {
+  flex: 0 0 auto;
+  border: 0;
+  background: var(--color-brand);
+  color: var(--color-accent-ink);
+  padding: 0 var(--space-lg);
+}
+
+.mobileSearchControl button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.mobileHelper {
+  min-height: 1lh;
+  margin: var(--space-xs) 0 0;
+  color: var(--color-soft);
+  font-size: var(--text-sm);
+  line-height: 1.35;
+}
+
+.mobileHelper:empty {
+  display: none;
+}
+
+.mobileHelper.isError {
+  color: var(--color-error);
+}
+
+.mobileHelper.isSuccess {
+  color: var(--color-success);
+}
+
+.mobileWorkbench {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-lg);
+  align-items: stretch;
+}
+
+.mobileListingWorkbench {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.mobilePanel,
+.mobileActions {
+  border: var(--rule-thin) solid var(--color-rule);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+  padding: var(--space-xl);
+}
+
+.mobilePanelHead {
+  min-height: 66px;
+  padding-bottom: var(--space-md);
+  border-bottom: var(--rule-thick) solid var(--color-rule-soft);
+}
+
+.mobilePanelHead strong {
+  display: block;
+  color: var(--color-brand-pressed);
+  font-size: var(--text-lg);
+  font-weight: 800;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+
+.mobileManualPanel .mobilePanelHead {
+  min-height: 0;
+  position: sticky;
+  /* Pinned flush under the navigation: a gap there let the scrolled cards
+     show between the bar and this heading. The padding keeps the breathing
+     room, the negative margin keeps the unpinned layout unchanged. */
+  top: var(--ag-nav-height, 59px);
+  margin-top: calc(-1 * var(--space-xs));
+  padding-top: var(--space-xs);
+  z-index: 3;
+  background: var(--color-surface);
+}
+
+.mobileManualPanel {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 196px;
+  column-gap: var(--space-lg);
+  align-items: start;
+}
+
+/* The head (title, reset, filter summary) keeps to the cards' column, so the
+   pinned offer panel never covers the reset button. */
+.mobileManualPanel > .mobilePanelHead {
+  grid-column: 1;
+}
+
+.mobileManualPanel > .mobileManualSearchActions {
+  grid-column: 1 / -1;
+}
+
+.mobileManualPanel > .mobileManualForm {
+  grid-column: 1;
+}
+
+/* This column bounds the sticky panel to the manual-search range. */
+.mobileSearchCountColumn {
+  grid-column: 2;
+  grid-row: 2;
+  height: 100%;
+  min-width: 0;
+}
+
+.mobileSearchCountPanel {
+  position: sticky;
+  /* Clears the global navigation bar, whose height is measured at runtime. */
+  top: calc(var(--ag-nav-height, 59px) + var(--space-sm));
+  /* Stay above the sticky manual-search heading, below global navigation. */
+  z-index: 4;
+  display: grid;
+  gap: var(--space-xs);
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 0;
+  padding: var(--space-md);
+  border: var(--rule-thin) solid var(--color-field);
+  border-radius: var(--radius-card);
+  background: var(--color-surface-tint);
+}
+
+.mobileSearchCountPanel p,
+.mobileSearchCountPanel span {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: var(--text-xs);
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+.mobileSearchCountPanel strong {
+  color: var(--color-brand-pressed);
+  font-size: 26px;
+  font-variant-numeric: tabular-nums;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.mobileSearchCountMarkets {
+  display: grid;
+  gap: var(--space-sm);
+}
+
+.mobileSearchCountMarket {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: var(--space-sm);
+  align-items: baseline;
+}
+
+.mobileSearchCountMarket strong {
+  font-size: 24px;
+}
+
+.mobileManualPanelHeadRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm);
+}
+
+.mobileManualPanelHeadRow p {
+  margin: 0;
+}
+
+.mobileManualPanelHeadRow .mobileManualPanelTitle {
+  min-width: 0;
+}
+
+.mobileSearchCountHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm);
+}
+
+.mobileSearchCountSaveButton {
+  display: inline-grid;
+  width: 28px;
+  height: 28px;
+  flex: 0 0 28px;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #b88900;
+  cursor: pointer;
+}
+
+.mobileSearchCountSaveButton svg {
+  width: 22px;
+  height: 22px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linejoin: round;
+}
+
+.mobileSearchCountSaveButton:hover svg,
+.mobileSearchCountSaveButton:focus-visible svg,
+.mobileSearchCountSaveButton.isPinned svg {
+  fill: currentColor;
+}
+
+.mobileSearchCountSaveButton:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+.mobileSearchCountSaveButton.isAcknowledged {
+  animation: mobileManualSavePop 360ms var(--ease-out);
+}
+
+.mobileManualIconButton {
+  display: inline-grid;
+  width: 34px;
+  height: 34px;
+  flex: 0 0 34px;
+  place-items: center;
+  border: var(--rule-thin) solid var(--color-field);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  color: var(--color-brand-pressed);
+  cursor: pointer;
+  transition: background-color var(--dur-short) var(--ease-out), border-color var(--dur-short) var(--ease-out), transform var(--dur-micro) var(--ease-out);
+}
+
+.mobileManualIconButton svg {
+  width: 17px;
+  height: 17px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.4;
+}
+
+.mobileManualIconButton:focus-visible {
+  outline: 1px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+.mobileManualIconButton.isAcknowledged {
+  border-color: var(--color-brand-pressed);
+  background: var(--color-surface-tint);
+  animation: mobileManualIconFeedback 360ms var(--ease-out);
+}
+
+.mobileManualIconButton[data-mobile-manual-reset].isAcknowledged svg {
+  animation: mobileManualResetSpin 360ms var(--ease-out);
+}
+
+.mobileManualIconButton[data-mobile-market-history-save].isAcknowledged svg {
+  animation: mobileManualSavePop 360ms var(--ease-out);
+}
+
+@keyframes mobileManualIconFeedback {
+  50% { transform: translateY(-1px) scale(1.06); }
+}
+
+@keyframes mobileManualResetSpin {
+  to { transform: rotate(-280deg); }
+}
+
+@keyframes mobileManualSavePop {
+  50% { transform: scale(1.18); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mobileManualIconButton.isAcknowledged,
+.mobileManualIconButton[data-mobile-manual-reset].isAcknowledged svg,
+.mobileManualIconButton[data-mobile-market-history-save].isAcknowledged svg {
+    animation: none;
+  }
+}
+
+.mobileSelectedFilters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  row-gap: 4px;
+  min-height: 34px;
+  margin-top: var(--space-sm);
+  border: var(--rule-thin) solid var(--color-field);
+  border-radius: var(--radius-md);
+  background: var(--color-surface-tint);
+  color: var(--color-muted);
+  padding: var(--space-xs) var(--space-sm);
+  font-size: var(--text-sm);
+  font-weight: 700;
+  line-height: 1.35;
+  white-space: nowrap;
+}
+
+.mobileSelectedFilterItem {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 5px;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  font: inherit;
+  padding: 0;
+}
+
+.mobileSelectedFilterItem svg {
+  width: 14px;
+  height: 14px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.4;
+}
+
+.mobileSelectedFilterItem.isVehicle {
+  color: var(--color-ink);
+  font-weight: 800;
+  font-size: calc(var(--text-sm) - 1px);
+}
+
+.mobileSelectedFilterSeparator {
+  flex: 0 0 auto;
+  margin: 0 0.33em;
+}
+
+.mobileSelectedFilterItem:hover,
+.mobileSelectedFilterItem:focus-visible {
+  color: var(--color-brand-pressed);
+  outline: 0;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.mobileDataGrid {
+  display: grid;
+  gap: 0;
+  margin: 0;
+}
+
+.mobileDataRow {
+  display: grid;
+  grid-template-columns: minmax(120px, 0.75fr) minmax(0, 1fr);
+  gap: var(--space-md);
+  align-items: baseline;
+  min-height: 46px;
+  padding: var(--space-sm) 0;
+  border-bottom: var(--rule-thick) solid var(--color-rule-soft);
+}
+
+.mobileDataRow:last-child {
+  border-bottom: 0;
+}
+
+.mobileDataRow dt {
+  color: var(--color-soft);
+  font-size: var(--text-sm);
+  font-weight: 700;
+}
+
+.mobileDataRow dd {
+  margin: 0;
+  color: var(--color-ink);
+  font-size: var(--text-base);
+  font-weight: 700;
+  line-height: 1.35;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+.mobileActions {
+  margin-top: var(--space-lg);
+}
+
+.mobileManualGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-lg);
+}
+
+.mobileManualGrid > .mobileField {
+  align-self: start;
+}
+
+.mobileManualForm {
+  width: min(100%, 940px);
+  margin: var(--space-lg) auto 0;
+}
+
+.mobileManualSection + .mobileManualSection {
+  margin-top: var(--space-xl);
+  padding-top: var(--space-xl);
+  border-top: var(--rule-thick) solid var(--color-rule-soft);
+}
+
+.mobileManualSection.mobileTradeSection {
+  padding: var(--space-lg);
+  border: var(--rule-thin) solid var(--color-field);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+}
+
+.mobileManualSection.mobileVehicleConditionSection {
+  padding: var(--space-lg);
+  border: var(--rule-thin) solid var(--color-field);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+}
+
+.mobileManualSectionTitle {
+  margin: 0 0 var(--space-md);
+  color: var(--color-muted);
+  font-size: calc(var(--text-sm) + 1px);
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+.mobileField {
+  display: grid;
+  gap: var(--space-xs);
+  min-width: 0;
+}
+
+.mobileField span,
+.mobileChoiceField legend {
+  color: var(--color-muted);
+  font-size: calc(var(--text-sm) + 1px);
+  font-weight: 700;
+}
+
+.mobileFieldLabel,
+.mobileFieldLegend,
+.mobileSectionTitleLabel {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.mobileFieldLabel,
+.mobileFieldLegend {
+  text-transform: uppercase;
+}
+
+.mobileFieldIcon {
+  width: 14px;
+  height: 14px;
+  flex: 0 0 auto;
+  color: var(--color-muted);
+  opacity: 0.7;
+  stroke: currentColor;
+  stroke-width: 1.4;
+}
+
+.mobileField input:not([type="checkbox"]):not([type="radio"]),
+.mobileField select {
+  width: 100%;
+  min-width: 0;
+  min-height: 42px;
+  border: var(--rule-thin) solid var(--color-field);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  color: var(--color-ink);
+  outline: 2px solid transparent;
+  outline-offset: 1px;
+  padding: 0 var(--space-sm);
+  font-size: calc(var(--text-base) + 1px);
+  font-variant-numeric: tabular-nums;
+  transition: background-color var(--dur-short) var(--ease-out), border-color var(--dur-short) var(--ease-out);
+}
+
+.mobileWideField {
+  grid-column: 1 / -1;
+}
+
+.mobileRangeField {
+  min-width: 0;
+}
+
+.mobileRangeField.mobileWideField {
+  width: min(100%, 720px);
+  max-width: 720px;
+  justify-self: center;
+}
+
+.mobileRangePair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-sm);
+}
+
+.mobileVehicleTripleRow {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-md);
+}
+
+.mobileVehicleTripleRow > .mobileField {
+  align-self: start;
+}
+
+.mobileVehiclePriceField {
+  grid-column: 3;
+}
+
+.mobileRangeDivider {
+  grid-column: 1 / -1;
+  margin: var(--space-xs) 0;
+  border-top: var(--rule-thick) solid var(--color-rule-soft);
+}
+
+.mobileVehicleDetailsDivider {
+  margin-top: 0;
+}
+
+.mobileYearDivider {
+  margin: var(--space-md) 0 var(--space-sm);
+  border-top-color: var(--color-field);
+}
+
+.mobileCategoryDivider {
+  margin: var(--space-sm) 0;
+}
+
+.mobileComboControl {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  min-width: 0;
+  min-height: 42px;
+  border: var(--rule-thin) solid var(--color-field);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  transition: background-color var(--dur-short) var(--ease-out), border-color var(--dur-short) var(--ease-out);
+}
+
+.mobileTextComboControl {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.mobileSelectCombo input[readonly] {
+  cursor: pointer;
+}
+
+.mobileField .mobileComboControl input {
+  min-width: 0;
+  height: 40px;
+  width: 100%;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--color-ink);
+  outline: 0;
+  padding: 0 var(--space-sm);
+  font-size: calc(var(--text-base) + 1px);
+  font-variant-numeric: tabular-nums;
+}
+
+.mobileComboControl input::placeholder {
+  color: var(--color-muted);
+  font-style: italic;
+}
+
+.mobileComboControl em {
+  display: grid;
+  place-items: center;
+  min-width: 40px;
+  color: var(--color-muted);
+  font-size: var(--text-sm);
+  font-style: normal;
+  font-weight: 700;
+  line-height: 1;
+  padding: 0 var(--space-xs);
+  text-align: center;
+  white-space: nowrap;
+}
+
+.mobileComboControl.isOpen {
+  border-color: var(--color-focus);
+}
+
+.mobileComboMenu {
+  position: absolute;
+  z-index: 20;
+  top: calc(100% + 4px);
+  left: 0;
+  right: 0;
+  display: none;
+  max-height: 220px;
+  overflow-y: auto;
+  border: var(--rule-thin) solid var(--color-field);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  box-shadow: 0 12px 28px rgba(12, 37, 54, 0.14);
+  padding: var(--space-2xs);
+}
+
+.mobileComboControl.isOpen .mobileComboMenu {
+  display: grid;
+}
+
+.mobileComboMenu button {
+  width: 100%;
+  height: auto;
+  min-height: 34px;
+  border: 0;
+  background: transparent;
+  color: var(--color-ink);
+  padding: 0 var(--space-sm);
+  text-align: left;
+}
+
+.mobileComboMenu button.isPopular {
+  font-weight: 800;
+}
+
+.mobileComboMenuDivider {
+  height: 1px;
+  margin: var(--space-2xs) var(--space-xs);
+  background: var(--color-rule-soft);
+}
+
+.mobileComboMenuGroup {
+  margin-top: var(--space-2xs);
+  padding: var(--space-sm) var(--space-sm) var(--space-2xs);
+  border-top: var(--rule-thin) solid var(--color-rule-soft);
+  color: var(--color-muted);
+  font-size: var(--text-sm);
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.mobileComboMenu button.isKeyboardActive,
+.mobileComboMenu button:hover,
+.mobileComboMenu button:focus-visible {
+  background: var(--color-surface-tint);
+  outline: 0;
+}
+
+.mobileComboMenu button.isKeyboardActive {
+  box-shadow: inset 3px 0 0 var(--color-brand);
+  color: var(--color-brand-pressed);
+  font-weight: 700;
+}
+
+.mobileChoiceField {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.mobileChoiceField legend {
+  display: block;
+  margin: 0 0 var(--space-xs);
+  padding: 0;
+}
+
+.mobileChoiceField legend.mobileFieldLegend {
+  display: inline-flex;
+}
+
+.mobileChoiceGroup {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-sm);
+}
+
+.mobileChoiceGroupTwo {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+/* One-click chip rows (Paliwo, Nadwozie): one line when it fits, wrapping otherwise. */
+/* Chips are as wide as their label: they fill one row when they fit and wrap
+   left-aligned when they do not — a lone chip never stretches across a row. */
+.mobileInlineChoiceGroup {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.mobileInlineChoiceGroup .mobileChoiceOption {
+  flex: 0 1 auto;
+  grid-template-columns: 16px minmax(0, auto);
+  gap: 6px;
+  padding: 0 8px;
+}
+
+.mobileInlineChoiceGroup .mobileChoiceOption span {
+  overflow: visible;
+}
+
+.mobileInteriorMaterialGroup {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.mobileFeatureBlock,
+.mobileFeatureBlock + .mobileColorField {
+  margin-top: var(--space-md);
+}
+
+.mobileFeatureOptionsSection .mobileManualSectionTitle {
+  margin-bottom: var(--space-md);
+}
+
+.mobileOpenFilterRows {
+  display: grid;
+  gap: var(--space-md);
+  margin-bottom: var(--space-md);
+}
+
+.mobileTrailerColumn {
+  display: grid;
+  align-content: start;
+  gap: var(--space-md);
+}
+
+.mobileOpenChoiceRow {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-sm);
+}
+
+.mobileFeatureChoiceGroup {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-sm);
+}
+
+.mobileFeatureOption {
+  min-height: 44px;
+}
+
+.mobileFeatureOption span {
+  overflow: visible;
+  text-overflow: clip;
+  white-space: normal;
+}
+
+.mobileFeatureSubfilters {
+  margin-top: var(--space-md);
+  margin-bottom: 0;
+}
+
+.mobileVehicleControls {
+  display: grid;
+  gap: var(--space-md);
+  margin-top: var(--space-xs);
+  padding-top: var(--space-lg);
+  border-top: var(--rule-thick) solid var(--color-rule-soft);
+}
+
+.mobileDrivetrainGearbox {
+  order: 1;
+}
+
+.mobileDrivetrainDrive {
+  order: 2;
+}
+
+.mobileTradeGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-md);
+  align-items: start;
+}
+
+.mobileCountryField {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.mobileCountryField legend {
+  margin-bottom: var(--space-xs);
+  padding: 0;
+}
+
+.mobileMultiSelect {
+  position: relative;
+}
+
+.mobileMultiSelect summary {
+  display: block;
+  min-height: 42px;
+  overflow: hidden;
+  border: var(--rule-thin) solid var(--color-field);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  color: var(--color-ink);
+  cursor: pointer;
+  padding: 11px 42px 10px var(--space-sm);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.mobileMultiSelect summary::-webkit-details-marker {
+  display: none;
+}
+
+.mobileMultiSelect summary::after {
+  content: "";
+  position: absolute;
+  top: 18px;
+  right: 14px;
+  width: 0;
+  height: 0;
+  border-right: 5px solid transparent;
+  border-left: 5px solid transparent;
+  border-top: 6px solid var(--color-ink);
+}
+
+.mobileMultiSelect[open] summary {
+  border-color: var(--color-focus);
+}
+
+.mobileMultiSelectMenu {
+  position: absolute;
+  z-index: 10;
+  top: calc(100% + 4px);
+  right: 0;
+  left: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-xs);
+  max-height: 250px;
+  overflow-y: auto;
+  border: var(--rule-thin) solid var(--color-field);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  box-shadow: 0 12px 28px rgba(12, 37, 54, 0.14);
+  padding: var(--space-sm);
+}
+
+.mobileFuelMultiSelect .mobileMultiSelectMenu {
+  grid-template-columns: 1fr;
+}
+
+.mobileMultiSelectMenu label,
+.mobileCheckOption,
+.mobileColorOption {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-xs);
+  min-width: 0;
+  color: var(--color-ink);
+  font-size: calc(var(--text-sm) + 1px);
+  line-height: 1.3;
+}
+
+.mobileMultiSelectMenu input,
+.mobileCheckOption input,
+.mobileColorOption input {
+  width: 18px;
+  height: 18px;
+  flex: 0 0 auto;
+  margin: 0;
+  accent-color: var(--color-brand);
+}
+
+.mobileSwatchGroup {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm) var(--space-lg);
+  min-height: 42px;
+  align-items: center;
+}
+
+.mobileColorGroup {
+  gap: var(--space-sm) var(--space-md);
+}
+
+.mobileColorOption input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.mobileColorOption i {
+  width: 20px;
+  height: 20px;
+  flex: 0 0 auto;
+  border: var(--rule-thin) solid rgba(12, 37, 54, 0.2);
+  border-radius: 6px;
+}
+
+.mobileColorOption:has(input:checked) i {
+  outline: 2px solid var(--color-brand);
+  outline-offset: 2px;
+}
+
+.mobileColorOption .isBeige { background: #ddbb83; }
+.mobileColorOption .isBlack { background: #353535; }
+.mobileColorOption .isBlue { background: #3b6ed7; }
+.mobileColorOption .isBrown { background: #8d6118; }
+.mobileColorOption .isYellow { background: #f9d500; }
+.mobileColorOption .isGold { background: linear-gradient(135deg, #b99018, #f7dd54); }
+.mobileColorOption .isGreen { background: #70b62c; }
+.mobileColorOption .isGrey { background: #b6b6b6; }
+.mobileColorOption .isOrange { background: #ff7b26; }
+.mobileColorOption .isRed { background: #ff4545; }
+.mobileColorOption .isSilver { background: linear-gradient(135deg, #f7f7f7, #aaa); }
+.mobileColorOption .isPurple { background: #8458ed; }
+.mobileColorOption .isWhite { background: #fff; }
+.mobileColorOption .isOther { background: linear-gradient(90deg, #ff4a4a, #ffd930, #41b95c, #4f77ec, #9d5be9); }
+
+.mobileVehicleChecks {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-self: end;
+  gap: var(--space-sm);
+}
+
+.mobileVehicleConditionGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  align-items: end;
+  gap: var(--space-lg);
+}
+
+.mobileNonSmokingField,
+.mobileRoadworthyField {
+  display: inline-flex;
+  align-items: center;
+  align-self: end;
+  width: 100%;
+  min-height: 42px;
+  border: var(--rule-thin) solid var(--color-field);
+  border-radius: var(--radius-md);
+  padding: 0 var(--space-sm);
+}
+
+.mobileDamagedField {
+  max-width: none;
+}
+
+.mobileManualSearchActions {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: var(--space-md);
+  align-items: center;
+  margin-top: var(--space-xl);
+  padding-top: var(--space-lg);
+  border-top: var(--rule-thick) solid var(--color-rule-soft);
+}
+
+.mobileMarketSearchStatus {
+  min-height: 1lh;
+  margin: 0;
+  color: var(--color-success);
+  font-size: var(--text-sm);
+  line-height: 1.35;
+}
+
+.mobileMarketSearchStatus.isError {
+  color: var(--color-error);
+}
+
+.mobileMarketSearchButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-sm);
+  min-height: 46px;
+  border-radius: var(--radius-md);
+  background: var(--color-brand);
+  color: var(--color-accent-ink);
+  padding: 0 var(--space-lg);
+  font-weight: 800;
+  white-space: nowrap;
+  transition: background-color var(--dur-short) var(--ease-out), transform var(--dur-micro) var(--ease-out);
+}
+
+.mobileMarketSearchButton i {
+  font-size: var(--text-lg);
+  font-style: normal;
+  line-height: 1;
+}
+
+.mobileMarketSearchButtonSecondary {
+  border: var(--rule-thin) solid var(--color-brand);
+  background: var(--color-surface);
+  color: var(--color-brand-pressed);
+}
+
+.mobileChoiceOption {
+  display: grid;
+  grid-template-columns: 18px minmax(0, 1fr);
+  align-items: center;
+  gap: var(--space-xs);
+  min-width: 0;
+  min-height: 42px;
+  border: var(--rule-thin) solid var(--color-field);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  padding: 0 var(--space-sm);
+  cursor: pointer;
+  transition: background-color var(--dur-short) var(--ease-out), border-color var(--dur-short) var(--ease-out);
+}
+
+.mobileChoiceOption input {
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  accent-color: var(--color-brand);
+}
+
+.mobileChoiceOption span {
+  min-width: 0;
+  overflow: hidden;
+  color: var(--color-ink);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.mobileChoiceOption:has(input:checked) {
+  border-color: var(--color-brand);
+  background: var(--color-surface-tint);
+}
+
+.mobileListingDetails {
+  padding-top: var(--space-md);
+}
+
+.mobileCalculatorDataBlock {
+  margin-top: var(--space-lg);
+  padding-top: var(--space-md);
+  border-top: var(--rule-thick) solid var(--color-rule-soft);
+}
+
+.mobileCalculatorDataBlock p {
+  margin: 0 0 var(--space-xs);
+  color: var(--color-soft);
+  font-size: var(--text-sm);
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+.mobileActionsHead {
+  padding-bottom: var(--space-md);
+  border-bottom: var(--rule-thin) solid var(--color-rule);
+}
+
+.mobileActionsHead h2,
+.mobileActionsHead p {
+  margin: 0;
+}
+
+.mobileActionsHead h2 {
+  color: var(--color-muted);
+  font-size: var(--text-base);
+  font-weight: 400;
+  line-height: 1.55;
+  max-width: 58ch;
+}
+
+.mobileActionsHead p {
+  color: var(--color-muted);
+  font-size: var(--text-sm);
+  line-height: 1.5;
+}
+
+.mobileScenarioGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-sm);
+  padding-top: var(--space-md);
+}
+
+.mobileScenarioCard {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: var(--space-sm);
+  align-items: center;
+  border: var(--rule-thin) solid var(--color-field);
+  background: var(--color-surface-tint);
+  color: var(--color-ink);
+  padding: var(--space-md);
+}
+
+.mobileScenarioCard[aria-disabled="true"] {
+  pointer-events: none;
+  opacity: 0.52;
+}
+
+.mobileScenarioCard b {
+  color: var(--color-faint);
+  font-size: var(--text-base);
+  font-weight: 800;
+}
+
+.mobileScenarioCard span {
+  display: grid;
+  gap: var(--space-2xs);
+  min-width: 0;
+}
+
+.mobileScenarioCard strong {
+  color: var(--color-ink);
+  font-size: var(--text-base);
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.mobileScenarioCard em {
+  color: var(--color-muted);
+  font-size: var(--text-sm);
+  font-style: normal;
+  font-weight: 500;
+  line-height: 1.35;
+}
+
+.mobileScenarioCard i {
+  color: var(--color-brand);
+  font-size: var(--text-lg);
+  font-style: normal;
+  font-weight: 800;
+}
+
+.mobileFooter {
+  justify-content: space-between;
+  gap: var(--space-sm);
+  flex-wrap: wrap;
+  margin-top: var(--space-2xl);
+  padding-top: var(--space-md);
+  border-top: var(--rule-thin) solid var(--color-rule);
+  color: var(--color-soft);
+  font-size: var(--text-sm);
+}
+
+.mobileFooter span:first-child {
+  color: var(--color-brand);
+  font-weight: 800;
+}
+
+.mobileGhostLink:focus-visible,
+.mobileMethodCard:focus-visible,
+.mobileBackButton:focus-visible,
+.mobileLang button:focus-visible,
+.mobileSearchControl input:focus-visible,
+.mobileField input:not([type="checkbox"]):not([type="radio"]):focus-visible,
+.mobileChoiceOption:focus-within,
+.mobileField select:focus-visible,
+.mobileSearchControl button:focus-visible,
+.mobileMarketSearchButton:focus-visible,
+.mobileScenarioCard:focus-visible {
+  outline: 1px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .mobileGhostLink:hover,
+.mobileMethodCard:hover,
+.mobileScenarioCard:hover {
+    border-color: var(--color-brand);
+    transform: translateY(-1px);
+  }
+
+  .mobileLang button:hover {
+    color: var(--color-brand);
+  }
+
+  .mobileSearchControl input:hover {
+    background: var(--color-surface-tint);
+  }
+
+  .mobileField input:not([type="checkbox"]):not([type="radio"]):hover,
+.mobileComboControl:hover,
+.mobileChoiceOption:hover,
+.mobileField select:hover {
+    background: var(--color-surface-tint);
+    border-color: var(--color-primary-rule);
+    box-shadow: inset 0 0 0 1px rgba(8, 80, 125, 0.12);
+  }
+
+  .mobileMultiSelect summary:hover {
+    border-color: var(--color-primary-rule);
+    box-shadow: inset 0 0 0 1px rgba(8, 80, 125, 0.12);
+  }
+
+  .mobileSearchControl button:hover {
+    background: var(--color-brand-pressed);
+    transform: translateY(-1px);
+  }
+
+  .mobileMarketSearchButton:hover {
+    background: var(--color-brand-pressed);
+    transform: translateY(-1px);
+  }
+
+  .mobileMarketSearchButtonSecondary:hover {
+    border-color: var(--color-brand-pressed);
+    background: var(--color-surface-tint);
+    color: var(--color-brand-pressed);
+  }
+
+  .mobileManualIconButton:hover {
+    border-color: var(--color-primary-rule);
+    background: var(--color-surface-tint);
+    transform: translateY(-1px);
+  }
+}
+
+.mobileGhostLink:active,
+.mobileMethodCard:active,
+.mobileBackButton:active,
+.mobileLang button:active,
+.mobileSearchControl button:active,
+.mobileMarketSearchButton:active,
+.mobileManualIconButton:active,
+.mobileScenarioCard:active {
+  transform: translateY(1px);
+}
+
+@media (max-width: 60rem) {
+  .mobileIntro,
+.mobileWorkbench,
+.mobileActionsHead {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .mobileScenarioGrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .mobileMethodGrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .mobileManualPanel {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  /* One column: a pinned panel would sit on top of the buttons and history. */
+  .mobileSearchCountColumn {
+    grid-row: auto;
+    height: auto;
+  }
+
+  .mobileSearchCountPanel {
+    position: static;
+    width: auto;
+  }
+
+  .mobileManualPanel > .mobileManualForm,
+.mobileSearchCountColumn {
+    grid-column: 1;
+  }
+
+  .mobileSearchCountPanel {
+    grid-row: auto;
+    position: static;
+    min-height: 0;
+    margin-top: var(--space-lg);
+  }
+
+}
+
+@media (max-width: 40rem) {
+  .mobileShell {
+    width: min(100% - 28px, 1200px);
+    padding-top: var(--space-lg);
+  }
+
+  .mobileTopbar {
+    margin-bottom: var(--space-xl);
+  }
+
+  .mobileSearch,
+.mobilePanel,
+.mobileActions {
+    padding: var(--space-md);
+  }
+
+  .mobileMethodCard {
+    min-height: 150px;
+    padding: var(--space-md);
+  }
+
+  .mobileSearchControl {
+    display: grid;
+  }
+
+  .mobileSearchControl button {
+    width: 100%;
+  }
+
+  .mobileDataRow {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-2xs);
+  }
+
+  .mobileScenarioCard {
+    min-height: 72px;
+  }
+
+  .mobileManualGrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .mobileOpenChoiceRow,
+.mobileFeatureChoiceGroup {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .mobileVehicleChecks {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .mobileVehicleConditionGrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .mobileVehicleTripleRow {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .mobileVehiclePriceField {
+    grid-column: auto;
+  }
+
+  .mobileChoiceGroup {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .mobileChoiceGroupTwo {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: none;
+  }
+
+  .mobileTradeGrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .mobileMultiSelectMenu {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .mobileDamagedField {
+    max-width: none;
+  }
+
+  .mobileManualSearchActions {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .mobileMarketSearchButton {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+*::before,
+*::after {
+    animation-duration: 150ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 150ms !important;
+  }
+}
+
+/* Names the page for the document outline and screen readers without
+   changing the visual design. Stays hidden in print too. */
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  border: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  clip-path: inset(50%);
+}
+
+/* Filter categories as soft cards (variant A): each group sits on its own
+   white card with a light two-layer shadow, a tinted icon badge and more air
+   between rows. Kept last so it wins over the older divider-based layout. */
+.mobileManualForm {
+  display: grid;
+  gap: var(--space-lg);
+}
+
+.mobileManualPanel,
+.mobileManualPanel .mobilePanelHead {
+  background: var(--color-paper);
+}
+
+.mobileManualPanel .mobileSelectedFilters {
+  background: var(--color-surface);
+}
+
+.mobileFilterCard {
+  min-width: 0;
+  border: var(--rule-thin) solid var(--color-rule);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+  box-shadow:
+    0 1px 2px rgba(22, 43, 72, 0.05),
+    0 8px 20px -6px rgba(22, 43, 72, 0.1);
+  padding: var(--space-lg) var(--space-xl) var(--space-xl);
+}
+
+.mobileFilterCardTitle {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 var(--space-lg);
+  padding-bottom: var(--space-sm);
+  border-bottom: var(--rule-thin) solid var(--color-rule-soft);
+  color: var(--color-ink);
+  font-size: calc(var(--text-base) + 1px);
+  font-weight: 800;
+  letter-spacing: 0.01em;
+  line-height: 1.2;
+}
+
+.mobileFilterCardTitle .mobileFieldIcon {
+  box-sizing: content-box;
+  width: 16px;
+  height: 16px;
+  padding: 6px;
+  border-radius: var(--radius-lg);
+  background: color-mix(in srgb, var(--color-brand) 10%, var(--color-surface));
+  color: var(--color-brand);
+  opacity: 1;
+}
+
+.mobileFilterCardBody {
+  display: grid;
+  gap: var(--space-xl);
+  min-width: 0;
+}
+
+.mobileFilterCardBody > .mobileRangeField.mobileWideField {
+  width: 100%;
+  max-width: none;
+  justify-self: stretch;
+}
+
+.mobileFilterCardBody > .mobileField,
+.mobileFilterCardBody > .mobileChoiceField {
+  margin: 0;
+}
+
+.mobileFilterCard .mobileTradeGrid,
+.mobileFilterCard .mobileVehicleConditionGrid {
+  gap: var(--space-lg);
+}
+
+@media (max-width: 720px) {
+  .mobileManualForm {
+    gap: var(--space-md);
+  }
+
+  .mobileFilterCard {
+    padding: var(--space-md);
+  }
+
+  .mobileFilterCardBody {
+    gap: var(--space-lg);
+  }
+}
+
+/* Listing search: recognition stays inside the permanent link card. */
+.mobileListingSearch {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 196px;
+  column-gap: var(--space-lg);
+  gap: var(--space-lg);
+  padding: 0;
+  margin-bottom: var(--space-xl);
+  min-width: 0;
+}
+
+.mobileListingLinkCard {
+  grid-column: 1 / -1;
+}
+
+.mobileListingBrief[hidden] {
+  display: none;
+}
+
+.mobileListingLinkCard .mobileSearch {
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  padding: 0;
+}
+
+.mobileListingBrief {
+  margin-top: var(--space-md);
+  padding: var(--space-md);
+  border: var(--rule-thin) solid var(--color-rule);
+  border-radius: var(--radius-sm);
+  background: var(--color-surface-tint);
+}
+
+.mobileListingBriefTitle {
+  display: flex;
+  gap: var(--space-xs);
+  align-items: center;
+  margin: 0;
+  color: var(--color-ink);
+  font-size: var(--text-base);
+  line-height: 1.35;
+}
+
+.mobileListingBriefTitle span {
+  overflow-wrap: anywhere;
+}
+
+.mobileListingBrief .mobileListingDetails {
+  padding-top: var(--space-sm);
+}
+
+.mobileListingBriefGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: var(--space-lg);
+  margin: 0;
+}
+
+.mobileListingBriefGrid .mobileDataRow {
+  min-height: 36px;
+  padding: var(--space-xs) 0;
+}
+
+.mobileListingBriefGrid .mobileDataRow:nth-last-child(2):nth-child(odd) {
+  border-bottom: 0;
+}
+
+@media (max-width: 720px) {
+  .mobileListingSearch {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 0;
+  }
+
+  .mobileListingBriefGrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* Compact search links inside the sticky offers panel. */
+.mobileSearchCountActions {
+  display: grid;
+  gap: var(--space-2xs);
+  margin-top: var(--space-xs);
+}
+
+.mobileSearchCountButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 34px;
+  border: var(--rule-thin) solid var(--color-brand);
+  border-radius: var(--radius-md);
+  background: var(--color-brand);
+  color: var(--color-accent-ink);
+  font-size: var(--text-sm);
+  font-weight: 800;
+  padding: 0 var(--space-sm);
+  transition: background-color var(--dur-short) var(--ease-out), color var(--dur-short) var(--ease-out);
+}
+
+.mobileSearchCountButton i {
+  font-style: normal;
+}
+
+.mobileSearchCountButtonSecondary {
+  background: var(--color-surface);
+  color: var(--color-brand-pressed);
+}
+
+@media (hover: hover) {
+  .mobileSearchCountButton:hover {
+    background: var(--color-brand-pressed);
+    border-color: var(--color-brand-pressed);
+    color: var(--color-accent-ink);
+  }
+}
+
+.mobileSearchCountButton:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+/* Page intro: what this page does and in which order. */
+.mobilePageIntro {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--space-sm) var(--space-lg);
+  margin-bottom: var(--space-lg);
+}
+
+.mobilePageTitle {
+  margin: 0;
+  color: var(--color-ink);
+  font-size: var(--text-lg);
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.mobilePageSteps {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-sm);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  color: var(--color-muted);
+  font-size: var(--text-sm);
+  font-weight: 700;
+}
+
+.mobilePageSteps li {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.mobilePageSteps li + li::before {
+  content: "→";
+  margin-right: var(--space-2xs);
+  color: var(--color-faint);
+}
+
+.mobilePageSteps b {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--color-brand) 12%, var(--color-surface));
+  color: var(--color-brand-pressed);
+  font-size: var(--text-xs);
+}
+
+/* Folded filter groups. */
+.mobileFilterCardToggle {
+  margin-left: auto;
+  border: var(--rule-thin) solid var(--color-field);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  color: var(--color-brand-pressed);
+  font-size: var(--text-sm);
+  font-weight: 800;
+  min-height: 32px;
+  padding: 0 var(--space-sm);
+}
+
+.mobileFilterCardCount {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 22px;
+  height: 22px;
+  border-radius: 11px;
+  background: var(--color-brand);
+  color: var(--color-accent-ink);
+  font-size: var(--text-xs);
+  font-style: normal;
+  font-weight: 800;
+  padding: 0 6px;
+}
+
+.mobileFilterCardCount[hidden] {
+  display: none;
+}
+
+.mobileFilterCardCollapsible:not(.isOpen) .mobileFilterCardTitle {
+  margin-bottom: 0;
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
+/* Ranges side by side, each field still labelled on its own. */
+.mobileFilterCardBody.isTwoColumn {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: var(--space-xl);
+}
+
+.mobileFilterCardBody.isTwoColumn > .mobileRangeField.mobileWideField {
+  grid-column: auto;
+  justify-self: stretch;
+}
+
+.mobileFilterCardBody.isTwoColumn > .mobileChoiceField {
+  grid-column: 1 / -1;
+}
+
+.mobileFieldHint {
+  color: var(--color-error);
+  font-size: var(--text-xs);
+  font-weight: 700;
+}
+
+.mobileComboControl.isUnknownModel input {
+  border-color: var(--color-error);
+}
+
+.mobileSearchCountButtonAnalysis {
+  border-width: 2px;
+  background: var(--color-surface);
+  color: var(--color-brand-pressed);
+}
+
+@media (max-width: 720px) {
+  .mobileFilterCardBody.isTwoColumn {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* A folded group must really collapse: the body is a grid, so [hidden] alone
+   would not hide it. */
+.mobileFilterCardBody[hidden] {
+  display: none;
+}
+
+.mobileVehicleCapacityRow {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-xl);
+  align-items: start;
+}
+
+@media (max-width: 720px) {
+  .mobileVehicleCapacityRow {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* The manual panel is titled like the link card above it. */
+.mobileManualPanelTitle {
+  margin-bottom: var(--space-sm);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+
+/* The AUTOGOOD bookmark: dragged once to the bookmarks bar, clicked on mobile.de. */
+.mobileBookmarkletRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px var(--space-sm);
+  margin: var(--space-sm) 0 0;
+  color: var(--color-muted);
+  font-size: var(--text-xs);
+  font-weight: 700;
+}
+
+.mobileBookmarkletRow em {
+  color: var(--color-soft);
+  font-style: normal;
+  font-weight: 600;
+}
+
+.mobileBookmarkletLink {
+  display: inline-flex;
+  align-items: center;
+  min-height: 28px;
+  border: 1px dashed #f56a00;
+  border-radius: 999px;
+  background: color-mix(in srgb, #f56a00 10%, var(--color-surface));
+  color: #b34d00;
+  font-weight: 800;
+  padding: 0 var(--space-sm);
+  cursor: grab;
+}
+
+/* The market analysis hides the link block: a grid ignores [hidden] alone. */
+.mobileListingSearch[hidden] {
+  display: none;
+}
+
+/* The steps under the page title are shortcuts. */
+.mobilePageSteps button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: 0;
+  border-radius: var(--radius-md);
+  background: none;
+  padding: 2px 4px;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.mobilePageSteps button:hover {
+  color: var(--color-brand-pressed);
+}
+
+.mobilePageSteps button:focus-visible {
+  outline: 1px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+/* Which portal the pasted link comes from. */
+.mobileListingLinkHead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm);
+}
+
+.mobileListingLinkHead .mobileFilterCardTitle {
+  margin-bottom: 0;
+}
+
+.mobileLinkSource {
+  display: inline-flex;
+  border: var(--rule-thin) solid var(--color-field);
+  border-radius: var(--radius-md);
+  background: var(--color-surface-tint);
+  padding: 2px;
+}
+
+.mobileLinkSource label {
+  position: relative;
+  cursor: pointer;
+}
+
+.mobileLinkSource input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.mobileLinkSource span {
+  display: inline-flex;
+  align-items: center;
+  min-height: 30px;
+  border-radius: calc(var(--radius-md) - 2px);
+  padding: 0 var(--space-md);
+  color: var(--color-muted);
+  font-size: var(--text-sm);
+  font-weight: 800;
+}
+
+.mobileLinkSource .isMobile input:checked + span {
+  background: #f56a00;
+  color: #fff;
+}
+
+.mobileLinkSource .isOtomoto input:checked + span {
+  background: #1d5fd0;
+  color: #fff;
+}
+
+.mobileLinkSource input:focus-visible + span {
+  outline: 1px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+.mobileBookmarkletRow[hidden] {
+  display: none;
+}
+
+/* Fields with a list (year, mileage, engine…): one frame only, the one of
+   the control; the input inside draws no border of its own. */
+.mobileField .mobileComboControl input:not([type="checkbox"]):not([type="radio"]),
+.mobileField .mobileComboControl input:not([type="checkbox"]):not([type="radio"]):hover,
+.mobileField .mobileComboControl input:not([type="checkbox"]):not([type="radio"]):focus-visible {
+  min-height: 40px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  outline: 0;
+}
+
+.mobileComboControl:focus-within {
+  border-color: var(--color-primary-rule);
+  box-shadow: 0 0 0 1px var(--color-primary-rule);
+}
+
+/* Fuel options fill the row, like the body options. */
+.mobileFuelChoiceGroup .mobileChoiceOption {
+  flex: 1 1 auto;
+}
+
+/* ---- Marketplace logos ---------------------------------------------------
+   Links to otomoto.pl and mobile.de carry the services' own logos. */
+.agBrandMark {
+  display: inline-block;
+  flex: 0 0 auto;
+  width: 16px;
+  height: 16px;
+  vertical-align: -3px;
+}
+
+.mobileMarketSearchButton .agBrandMark {
+  width: 22px;
+  height: 22px;
+  border-radius: 5px;
+  background: #fff;
+  padding: 2px;
+}
+
+.agBrandLink {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 34px;
+  border: var(--rule-thin) solid var(--color-rule);
+  border-radius: var(--radius-md);
+  background: #fff;
+  padding: 0 var(--space-sm);
+  transition: border-color var(--dur-short) var(--ease-out), box-shadow var(--dur-short) var(--ease-out);
+}
+
+.agBrandLink img {
+  display: block;
+  height: 15px;
+  width: auto;
+  max-width: 100%;
+}
+
+.agBrandLink.isMobile:hover {
+  border-color: #fa3c00;
+  box-shadow: 0 0 0 1px #fa3c00;
+}
+
+.agBrandLink.isOtomoto:hover {
+  border-color: #c82814;
+  box-shadow: 0 0 0 1px #c82814;
+}
+
+.agBrandLink.isBlocket:hover {
+  border-color: #f71414;
+  box-shadow: 0 0 0 1px #f71414;
+}
+
+.agBrandLink.isAvby:hover {
+  border-color: #0b4da2;
+  box-shadow: 0 0 0 1px #0b4da2;
+}
+
+.agBrandMarkLink {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border: var(--rule-thin) solid var(--color-rule);
+  border-radius: var(--radius-md);
+  background: #fff;
+}
+
+.agBrandMarkLink img {
+  width: 18px;
+  height: 18px;
+}
+
+.agBrandMarkLink:hover {
+  border-color: var(--color-primary-rule);
+}
+
+.mobileSearchCountLogos {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-2xs);
+}
+
+.mobileSearchCountLogos .agBrandLink {
+  padding: 0 6px;
+}
+
+.mobileSearchCountLogos .agBrandLink img {
+  height: 13px;
+}
+
+/* ---- Spec sheet -------------------------------------------------------------
+   A car from an ad or a searched market: title line, then four columns
+   (body and engine, mileage and drive, equipment, other information). */
+.agSpec {
+  display: grid;
+  gap: var(--space-md);
+  min-width: 0;
+}
+
+.agSpecHead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--space-xs) var(--space-lg);
+}
+
+.agSpecTitle {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+
+.agSpecKicker {
+  color: var(--color-muted);
+  font-size: var(--text-xs);
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.agSpecTitle strong {
+  color: var(--color-ink);
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.agSpecAside {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-xs) var(--space-md);
+}
+
+.agSpecPrice {
+  display: grid;
+  justify-items: end;
+  line-height: 1.15;
+}
+
+.agSpecPrice b {
+  color: var(--color-ink);
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  font-weight: 800;
+}
+
+.agSpecPrice small,
+.agSpecDate {
+  color: var(--color-muted);
+  font-size: var(--text-xs);
+  font-weight: 700;
+}
+
+.agBrandLinks {
+  display: inline-flex;
+  gap: var(--space-2xs);
+}
+
+.agSpecColumns {
+  display: grid;
+  grid-template-columns: repeat(var(--spec-columns, 4), minmax(0, 1fr));
+  border-top: var(--rule-thin) solid var(--color-rule);
+  padding-top: var(--space-sm);
+}
+
+.agSpecColumn {
+  min-width: 0;
+  padding: 0 var(--space-md);
+  border-left: var(--rule-thin) solid var(--color-rule);
+}
+
+.agSpecColumn:first-child {
+  padding-left: 0;
+  border-left: 0;
+}
+
+.agSpecColumn:last-child {
+  padding-right: 0;
+}
+
+.agSpecColumn h4 {
+  margin: 0 0 6px;
+  color: var(--color-brand-pressed);
+  font-size: 0.6875rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.agSpecColumn dl {
+  display: grid;
+  gap: 3px;
+  margin: 0;
+}
+
+.agSpecColumn dl > div {
+  display: grid;
+  grid-template-columns: minmax(0, auto) minmax(0, 1fr);
+  gap: var(--space-xs);
+  align-items: baseline;
+}
+
+.agSpecColumn dt {
+  color: var(--color-muted);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.agSpecColumn dd {
+  margin: 0;
+  color: var(--color-ink);
+  font-size: var(--text-sm);
+  font-weight: 700;
+  text-align: right;
+}
+
+.agSpecText {
+  margin: 0;
+  color: var(--color-ink);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.agSpecText.isMuted {
+  color: var(--color-muted);
+  font-style: italic;
+  font-weight: 500;
+}
+
+@media (max-width: 60rem) {
+  .agSpecColumns {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: var(--space-md);
+  }
+
+  .agSpecColumn:nth-child(odd) {
+    padding-left: 0;
+    border-left: 0;
+  }
+}
+
+@media (max-width: 36rem) {
+  .agSpecColumns {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .agSpecColumn {
+    padding: 0;
+    border-left: 0;
+  }
+}
+
+/* The recognised car: the spec sheet carries the title. */
+.mobileListingBrief .mobileListingBriefTitle {
+  display: none;
+}
+
+.agSpecText.isClamped:not(.isOpen) {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 4;
+}
+
+.agSpecMore {
+  margin-top: 2px;
+  border: 0;
+  background: none;
+  padding: 0;
+  color: var(--color-brand-pressed);
+  font: inherit;
+  font-size: var(--text-xs);
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.agSpecMore:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 60rem) {
+  .agSpecColumns.agSpecColumns {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
+
+@media (max-width: 36rem) {
+  .agSpecColumns.agSpecColumns {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+}
+
+/* Narrow places (the link card) get two columns per row, whatever the
+   window width. */
+.agSpec {
+  container-type: inline-size;
+}
+
+.agSpecColumn dt {
+  white-space: normal;
+}
+
+@container (max-width: 760px) {
+  .agSpecColumns.agSpecColumns {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    row-gap: var(--space-md);
+  }
+
+  .agSpecColumn:nth-child(odd) {
+    padding-left: 0;
+    border-left: 0;
+  }
+
+  .agSpecColumn:nth-child(even) {
+    padding-right: 0;
+  }
+}
+
+@container (max-width: 420px) {
+  .agSpecColumns.agSpecColumns {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  .agSpecColumn {
+    padding: 0;
+    border-left: 0;
+  }
+}
+
+.agBrandLink.isMobile img {
+  height: 19px;
+}
+
+.mobileSearchCountLogos .agBrandLink.isMobile img {
+  height: 16px;
+}
+
+/* ---- Audit fixes 2026-09-27 ------------------------------------------------ */
+
+/* The step the page is on. */
+.mobilePageSteps button[aria-current="step"] {
+  color: var(--color-brand-pressed);
+}
+
+.mobilePageSteps button[aria-current="step"] b {
+  background: var(--color-brand);
+  color: var(--color-accent-ink);
+}
+
+/* Narrow screens: the damaged-cars select takes the row, the two checks go
+   under it, so their labels no longer break in two. */
+@media (max-width: 1100px) {
+  .mobileFilterCard .mobileVehicleConditionGrid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-sm);
+  }
+}
+
+/* Recognised ad: the price in the figures' face, a step smaller than the
+   car's name and clearly apart from it. */
+.agSpecHead {
+  column-gap: var(--space-2xl, 40px);
+  row-gap: var(--space-sm);
+}
+
+.agSpecPrice b {
+  font-family: var(--font-tabular);
+  font-size: var(--text-lg);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.01em;
+}
+
+/* Long values wrap inside their column instead of pushing it wider. */
+.agSpecColumn dd {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+/* The option a summary chip leads to lights up for a moment. */
+.mobileChoiceOption.isSummaryFocus,
+label.isSummaryFocus {
+  outline: 2px solid var(--color-primary-rule);
+  outline-offset: 2px;
+  transition: outline-color 0.6s ease-out;
+}
+
+/* The ad's price in the AUTOGOOD brand colour. */
+.agSpecPrice b {
+  color: var(--color-brand);
+}
+
+/* ---- Pages: favourites pinned on top, four page buttons under them ---- */
+.mobileFavoritesBar:empty {
+  display: none;
+}
+
+.mobileFavoritesBar .mobileMarketFavorites {
+  margin: 0 0 var(--space-md);
+}
+
+.mobilePageTabs {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-sm);
+  margin-bottom: var(--space-xl);
+}
+
+.mobilePageTabs button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-sm);
+  min-height: 52px;
+  border: var(--rule-thin) solid var(--color-rule);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+  box-shadow: 0 1px 2px rgba(22, 43, 72, 0.05), 0 6px 16px -8px rgba(22, 43, 72, 0.12);
+  padding: var(--space-sm) var(--space-md);
+  color: var(--color-ink);
+  font: inherit;
+  font-size: var(--text-base);
+  font-weight: 800;
+  cursor: pointer;
+  transition: border-color var(--dur-short) var(--ease-out), background-color var(--dur-short) var(--ease-out);
+}
+
+.mobilePageTabs button b {
+  display: inline-grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--color-brand) 12%, var(--color-surface));
+  color: var(--color-brand-pressed);
+  font-size: var(--text-sm);
+}
+
+.mobilePageTabs button:hover {
+  border-color: var(--color-primary-rule);
+}
+
+.mobilePageTabs button[aria-current="page"] {
+  border-color: var(--color-brand);
+  background: var(--color-brand);
+  color: #fff;
+}
+
+.mobilePageTabs button[aria-current="page"] b {
+  background: #fff;
+  color: var(--color-brand);
+}
+
+.mobilePageTabs button:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+/* "1." / "2." before the search blocks' titles. */
+.mobileBlockNumber {
+  margin-right: 2px;
+  color: var(--color-brand);
+  font-weight: 800;
+}
+
+/* Markets compared, picked by their logos (same toggles as on the chart). */
+.mobileManualPanelHeadRow {
+  flex-wrap: wrap;
+}
+
+.mobileMarketPicker {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  margin-left: auto;
+  padding-top: 8px;
+}
+
+.mobileMarketPicker .agSourceToggle {
+  min-width: 96px;
+  min-height: 36px;
+}
+
+.mobileSearchCountMarket.isOff {
+  opacity: 0.35;
+}
+
+@media (max-width: 60rem) {
+  .mobilePageTabs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* ---- Search page without the offer square: full-width blocks ---- */
+.mobileListingSearch,
+.mobileManualPanel {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.mobileManualPanel > .mobilePanelHead,
+.mobileManualPanel > .mobileManualForm,
+.mobileManualPanel > .mobileManualSearchActions {
+  grid-column: 1;
+}
+
+/* The chosen filters: the analysis' parameter block, smaller and tighter,
+   with the favourite star top right and counts + market links bottom right. */
+.mobileSearchSummary {
+  position: relative;
+  margin-top: var(--space-sm);
+  border: var(--rule-thin) solid var(--color-rule);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  box-shadow: 0 1px 2px rgba(22, 43, 72, 0.05), 0 6px 16px -10px rgba(22, 43, 72, 0.15);
+  padding: var(--space-sm) var(--space-md);
+}
+
+.mobileSearchSummary .mobileSearchSummaryBody {
+  display: block;
+  min-height: 0;
+  margin: 0;
+  border: 0;
+  background: transparent;
+  padding: 0;
+  white-space: normal;
+}
+
+.mobileSearchSummaryStar {
+  position: absolute;
+  top: var(--space-xs);
+  right: var(--space-xs);
+  z-index: 1;
+}
+
+.mobileSearchSummary .mobileSearchSummaryStar {
+  position: static;
+}
+
+.mobileSearchSummary .agSpecHead {
+  padding-right: 0;
+  margin-bottom: 4px;
+}
+
+.mobileSearchSummary .agSpecAside {
+  justify-content: flex-end;
+}
+
+.mobileSearchSummary .agSpecKicker {
+  font-size: 0.6875rem;
+}
+
+.mobileSearchSummary .agSpecTitle strong {
+  font-size: var(--text-base);
+}
+
+.mobileSearchSummary .agSpecColumns {
+  padding-top: 6px;
+}
+
+.mobileSearchSummary .agSpecColumn h4 {
+  margin-bottom: 3px;
+  font-size: 0.6875rem;
+}
+
+.mobileSearchSummary .agSpecColumn dl {
+  gap: 1px;
+}
+
+.mobileSearchSummary .agSpecColumn dt,
+.mobileSearchSummary .agSpecColumn dd,
+.mobileSearchSummary .agSpecText {
+  font-size: 0.75rem;
+  line-height: 1.3;
+}
+
+.mobileSearchSummary .agSpecColumn dt svg {
+  width: 12px;
+  height: 12px;
+}
+
+/* Every value leads to its field. */
+.mobileSearchSummary [data-mobile-summary-target] {
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.mobileSearchSummary [data-mobile-summary-target]:hover {
+  background: color-mix(in srgb, var(--color-brand) 8%, transparent);
+}
+
+.mobileSearchSummary [data-mobile-summary-target]:focus-visible {
+  outline: 1px solid var(--color-focus);
+}
+
+.agSpecItems span[data-mobile-summary-target]:hover {
+  color: var(--color-brand-pressed);
+  text-decoration: underline;
+}
+
+.agSpecItems i {
+  font-style: normal;
+  color: var(--color-muted);
+}
+
+.mobileSearchSummaryFoot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: flex-end;
+  gap: var(--space-xs) var(--space-md);
+  margin-top: 6px;
+  border-top: var(--rule-thin) solid var(--color-rule-soft);
+  padding-top: 6px;
+}
+
+.mobileSearchSummaryFootLabel {
+  margin-right: auto;
+  align-self: center;
+  color: var(--color-muted);
+  font-size: 0.6875rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.mobileSearchSummaryFoot .mobileSearchCountMarket {
+  display: grid;
+  grid-template-columns: auto;
+  justify-items: center;
+  gap: 2px;
+  border: 0;
+  background: none;
+  padding: 0;
+}
+
+.mobileSearchSummaryFoot .mobileSearchCountMarket[hidden] {
+  display: none;
+}
+
+.mobileSearchSummaryFoot .mobileSearchCountMarket strong {
+  color: var(--color-ink);
+  font-family: var(--font-tabular);
+  font-size: var(--text-base);
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.1;
+}
+
+.mobileSearchSummaryFoot .agBrandLink {
+  min-height: 30px;
+}
+
+@media (max-width: 60rem) {
+  .mobileManualPanel .mobilePanelHead {
+    position: static;
+  }
+}
+
+/* Buttons left of the market links: save the edited entry, open the analysis. */
+.mobileSearchSummaryActions {
+  display: flex;
+  gap: var(--space-xs);
+  align-self: flex-end;
+}
+
+.mobileSearchSummaryDone,
+.mobileSearchSummaryAnalysis {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 34px;
+  border: var(--rule-thin) solid var(--color-brand);
+  border-radius: var(--radius-md);
+  padding: 0 var(--space-md);
+  font: inherit;
+  font-size: var(--text-sm);
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.mobileSearchSummaryAnalysis {
+  background: var(--color-brand);
+  color: #fff;
+}
+
+.mobileSearchSummaryDone {
+  border-color: var(--color-success);
+  background: color-mix(in srgb, var(--color-success) 12%, var(--color-surface));
+  color: var(--color-success);
+}
+
+.mobileSearchSummaryDone[hidden] {
+  display: none;
+}
+
+/* A favourite's star is full; clicking it takes the car off the favourites. */
+.mobileMarketFavoriteRemove.isStar {
+  color: #b88900;
+  font-size: 18px;
+  line-height: 1;
+}
+
+.mobileMarketFavoriteRemove.isStar:hover {
+  opacity: 0.6;
+}
+
+.mobileFieldNote {
+  color: var(--color-muted);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+/* The history under the search, as before. */
+.mobileMethodView[data-mobile-method-view="manual"] > .mobileMarketHistory {
+  margin-top: var(--space-xl);
+}
+
+/* Four equal columns, as in the analysis' "Parametry poszukiwania". */
+.mobileSearchSummary .agSpecColumns {
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+}
+
+@media (max-width: 60rem) {
+  .mobileSearchSummary .agSpecColumns {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
+
+@media (max-width: 36rem) {
+  .mobileSearchSummary .agSpecColumns {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+}
+
+.mobileLinkSource .isBlocket input:checked + span {
+  background: #d0101a;
+  color: #fff;
+}
+
+/* AutoScout24 yellow-olive; white on #a68a00 is 3:1, this darker one 5:1. */
+.mobileLinkSource .isAutoscout input:checked + span {
+  background: #7a6500;
+  color: #fff;
+}
+
+.mobileLinkSource .isAvby input:checked + span {
+  background: #0b4da2;
+  color: #fff;
+}
+
+/* No scroll anchoring on this page: the pinned head changes height. */
+.mobileShell {
+  overflow-anchor: none;
+}
+
+/* Compared portals are switched on their logos in "Aktualne oferty" (page 1
+   and the analysis): a grey logo is out of the search and analysis; hovering
+   shows a small square, "−" on a compared portal, "+" on a grey one. */
+.mobileSearchSummaryFoot .mobileSearchCountMarket {
+  position: relative;
+}
+
+.mobileSearchCountMarket.isOff {
+  opacity: 1;
+}
+
+.mobileSearchCountMarket.isOff strong {
+  visibility: hidden;
+}
+
+.mobileSearchCountMarket.isOff .agBrandLink {
+  filter: grayscale(1);
+  opacity: 0.45;
+  cursor: pointer;
+}
+
+.mobileSearchCountMarket.isOff:hover .agBrandLink {
+  opacity: 0.7;
+}
+
+.agMarketToggle {
+  /* In the logo's cell, on its top-right corner. */
+  grid-row: 2;
+  grid-column: 1;
+  justify-self: end;
+  align-self: start;
+  position: relative;
+  z-index: 1;
+  transform: translate(45%, -45%);
+  display: grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  border: 1px solid var(--color-rule);
+  border-radius: 5px;
+  background: var(--color-paper, #fff);
+  padding: 0;
+  color: var(--color-muted);
+  font: 700 15px/1 var(--font-sans, system-ui);
+  cursor: pointer;
+  opacity: 0;
+  transition: opacity 0.12s ease;
+}
+
+.mobileSearchCountMarket:hover .agMarketToggle,
+.agMarketToggle:focus-visible {
+  opacity: 1;
+}
+
+.agMarketToggle:hover {
+  border-color: var(--color-muted);
+  color: var(--color-ink);
+}
+
+@media (hover: none) {
+  .agMarketToggle {
+    opacity: 1;
+  }
+}
+
+.mobileSearchSummaryFoot .mobileSearchCountMarket > .agBrandLink {
+  grid-row: 2;
+  grid-column: 1;
+}
+
+/* Block 2: the reset button right after the title. Scrolling down, the
+   title row goes under the navigation and only the block's frame and the
+   chosen filters stay pinned (--manual-title-hide is measured in mobile.js). */
+.mobileManualPanel .mobileManualPanelHeadRow {
+  justify-content: flex-start;
+}
+
+.mobileManualPanel .mobilePanelHead {
+  top: calc(var(--ag-nav-height, 59px) - var(--manual-title-hide, 0px));
+}
+
+/* Block 2 title "Parametry poszukiwania": the reset button level with the
+   title text, the chosen filters right under it. */
+.mobileManualPanel .mobileManualPanelHeadRow .mobileManualPanelTitle {
+  margin: 0;
+}
+
+.mobileManualPanel .mobileManualPanelHeadRow {
+  align-items: center;
+  margin-bottom: var(--space-xs);
+}
+
+/* The title box has room for its underline below the text: the button is
+   set to the text line instead of the box's middle. */
+.mobileManualPanel .mobileManualPanelHeadRow [data-mobile-manual-reset] {
+  align-self: flex-start;
+  margin-top: -3px;
+}
+
+/* Block 2 ends with its last filter card (the duplicate search buttons under
+   it are gone); portal messages show under the chosen filters. */
+.mobilePanelHead .mobileMarketSearchStatus {
+  margin: var(--space-xs) 0 0;
+}
+
+.mobilePanelHead .mobileMarketSearchStatus:empty {
+  display: none;
+}
+
+/* The recognised ad's price in the parameters card: a link to the ad. */
+.agSpecAdPrice {
+  display: grid;
+  justify-items: end;
+  gap: 1px;
+  color: inherit;
+  text-decoration: none;
+}
+
+.agSpecAdPrice .agSpecAdLabel {
+  color: var(--color-muted);
+  font-size: var(--text-xs);
+  font-weight: 600;
+}
+
+a.agSpecAdPrice:hover .agSpecAdLabel {
+  color: var(--color-brand);
+  text-decoration: underline;
+}
+
+/* "Pojazd": seats (od / do) twice as wide as doors and sliding door, as on
+   mobile.de; "Stan pojazdu": new/used beside five ticks. */
+.mobileVehicleCapacityRow {
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) minmax(0, 1fr);
+  gap: var(--space-lg);
+}
+
+.mobileFilterCard .mobileVehicleConditionGrid {
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-md);
+}
+
+.mobileVehicleConditionGrid .mobileNewUsedField {
+  max-width: calc((100% - 2 * var(--space-sm)) / 3);
+}
+
+.mobileVehicleConditionGrid .mobileVehicleChecks {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-self: start;
+}
+
+/* Every tick in "Stan pojazdu" framed alike. */
+.mobileVehicleChecks .mobileCheckOption {
+  display: inline-flex;
+  align-items: center;
+  width: 100%;
+  min-height: 42px;
+  border: var(--rule-thin) solid var(--color-field);
+  border-radius: var(--radius-md);
+  padding: 0 var(--space-sm);
+}
+
+@media (max-width: 760px) {
+  .mobileVehicleCapacityRow {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .mobileVehicleCapacityRow .mobileSeatsField {
+    grid-column: 1 / -1;
+  }
+
+  .mobileVehicleConditionGrid .mobileVehicleChecks {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .mobileVehicleConditionGrid .mobileNewUsedField {
+    max-width: none;
+  }
+}
+
+/* "Pojazd" keeps only the seats in its last row. */
+.mobileVehicleCapacityRow {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.mobileVehicleCapacityRow .mobileSeatsField {
+  max-width: calc(50% - var(--space-lg) / 2);
+}
+
+@media (max-width: 760px) {
+  .mobileVehicleCapacityRow .mobileSeatsField {
+    max-width: none;
+  }
+}
+
+/* "Pojazd": seats (od / do), doors and sliding door in one row under the
+   body; the tow-hook choices (in "Wyposażenie" → Opcje) in one row of four. */
+.mobileVehicleCapacityRow {
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) minmax(0, 1fr);
+}
+
+.mobileVehicleCapacityRow .mobileSeatsField {
+  max-width: none;
+}
+
+.mobileEquipmentPart.isOptions .mobileOpenChoiceRow {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+@media (max-width: 760px) {
+  .mobileVehicleCapacityRow {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .mobileEquipmentPart.isOptions .mobileOpenChoiceRow {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.mobileEquipmentPart.isOptions .mobileOpenChoiceRow .mobileChoiceOption,
+.mobileEquipmentPart.isOptions .mobileOpenChoiceRow .mobileChoiceOption span {
+  min-width: 0;
+  overflow: visible;
+  text-overflow: clip;
+  white-space: normal;
+  line-height: 1.2;
+}
+
+/* "Moc": KM | kW switch beside the label. */
+.mobileUnitToggle {
+  display: inline-flex;
+  margin-left: var(--space-sm);
+  border: var(--rule-thin) solid var(--color-field);
+  border-radius: 6px;
+  overflow: hidden;
+  vertical-align: middle;
+}
+
+.mobileUnitToggle button {
+  min-width: 34px;
+  border: 0;
+  background: var(--color-paper, #fff);
+  padding: 2px 8px;
+  color: var(--color-muted);
+  font: inherit;
+  font-size: var(--text-xs);
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  text-transform: none;
+  cursor: pointer;
+}
+
+.mobileUnitToggle button + button {
+  border-left: var(--rule-thin) solid var(--color-field);
+}
+
+.mobileUnitToggle button[aria-pressed="true"] {
+  background: var(--color-brand);
+  color: #fff;
+}
+
+/* No matching option: no list at all. */
+.mobileComboControl.isOpen .mobileComboMenu[hidden] {
+  display: none;
+}
+
+/* "Aktualne oferty": the offer counts a little bigger and bolder. */
+.mobileSearchSummaryFoot .mobileSearchCountMarket strong {
+  font-size: calc(var(--text-base) * 1.2);
+  font-weight: 900;
+}
+
+.agBrandLink.isAutoscout:hover {
+  border-color: #333a40;
+  box-shadow: 0 0 0 1px #333a40;
+}
+
+/* AutoScout24 in France: the same dark logo with the French flag (B47). */
+.agBrandLink.isAutoscoutFr:hover {
+  border-color: #333a40;
+  box-shadow: 0 0 0 1px #333a40;
+}
+
+/* Marktplaats and 2dehands: light logos with the country's flag (B47). */
+.agBrandLink.isMarktplaats:hover,
+.agBrandLink.isDehands:hover {
+  border-color: #2d3c4d;
+  box-shadow: 0 0 0 1px #2d3c4d;
+}
+
+.mobileLinkSource .isMarktplaats input:checked + span {
+  background: #0b6e86;
+  color: #fff;
+}
+
+/* Kleinanzeigen: dark green logo with the German flag (B47). */
+.agBrandLink.isKleinanzeigen:hover {
+  border-color: #1d4b00;
+  box-shadow: 0 0 0 1px #1d4b00;
+}
+
+.mobileLinkSource .isKleinanzeigen input:checked + span {
+  background: #1d4b00;
+  color: #fff;
+}
+
+/* ParuVendu: red logo with the French flag (B47). */
+.agBrandLink.isParuvendu:hover {
+  border-color: #ee1c24;
+  box-shadow: 0 0 0 1px #ee1c24;
+}

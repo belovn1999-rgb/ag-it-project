@@ -1,0 +1,73 @@
+/* B61 stage 4 (src/mobile-model-specs.js): choices the chosen model and
+   years never had (the generation line under "Rok" removed 10-04). */
+/* Dimmed, still clickable: the data may miss a rare version. */
+.mobileChoiceOption.isSpecUnavailable {
+  opacity: 0.45;
+}
+
+.mobileChoiceOption.isSpecUnavailable:has(input:checked) {
+  opacity: 0.8;
+}
+
+/* The same in the lists of doors, seats and the sliding door. */
+.mobileComboMenu button.isSpecUnavailable {
+  opacity: 0.45;
+}
+
+/* Generation headers inside the year list wrap instead of widening it. */
+.mobileComboMenu .mobileComboMenuGroup {
+  white-space: normal;
+}
+
+/* Mild hybrids under "Moc" (owner 2026-10-10): what to tell the client. */
+.mobileMildHint {
+  grid-column: 1 / -1;
+  margin: 0;
+  padding: var(--space-sm, 8px) var(--space-md, 12px);
+  border-left: 3px solid var(--color-success);
+  border-radius: var(--radius-md);
+  background: var(--color-surface-tint);
+  color: var(--color-ink);
+  font-size: var(--text-sm);
+  line-height: 1.45;
+}
+
+.mobileMildHint[hidden] {
+  display: none;
+}
+
+.mobileMildHint small {
+  color: var(--color-muted);
+  font-size: inherit;
+}
+
+/* "MHEV od 2020" under a power or engine size in the lists. */
+.mobileComboMenu .mobileComboNote {
+  display: block;
+  color: var(--color-success);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+/* B75 "Dostawcze": the van sections take no body, doors or sliding door —
+   those fields are dimmed (still editable; a car search uses them). */
+body.isVanSearch [data-mobile-body-choices],
+body.isVanSearch .mobileDoorsField,
+body.isVanSearch .mobileSlidingDoorField {
+  opacity: 0.45;
+}
+
+.mobileCategoryToggle {
+  margin-left: var(--space-sm, 8px);
+}
+
+/* B75 wave 2: the van card — which portal takes each field. */
+.mobileVanPortals {
+  margin-left: 4px;
+  color: var(--color-muted);
+  font-size: 12px;
+  font-weight: 500;
+  text-transform: none;
+  letter-spacing: 0;
+}

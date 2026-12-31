@@ -1,0 +1,2018 @@
+/* Page 1 "Wyszukiwanie" — design audit of 03.10.2026 (items 1–16, see
+   docs/PROJECT-MOBILE.md). Loaded after the other stylesheets, so these
+   rules win on source order. Page 2 "Analiza" keeps its own styles. */
+
+/* Readable small text: the pale grey reaches WCAG AA (4.5:1 even on the
+   page background) and the smallest size is 12px. Scoped to page 1's
+   blocks and the favourites bar above every page. */
+.mobileTopbar,
+.mobileFavoritesBar,
+.mobilePageTabs,
+.mobileListingSearch,
+.mobileMethodView[data-mobile-method-view="manual"],
+.mobileFooter {
+  --color-soft: oklch(52% 0.03 248);
+  --text-xs: 0.75rem;
+}
+
+.mobileSearchSummary .agSpecColumn h4,
+.mobileSearchSummary .agSpecColumn dt,
+.mobileSearchSummary .agSpecText,
+.mobileSearchSummaryFootLabel,
+.mobileSearchSummary .agSpecKicker {
+  font-size: 0.75rem;
+}
+
+/* A history row's empty star was washed out to 2.5:1; it stays lighter than
+   a saved one but readable. */
+.mobileMethodView[data-mobile-method-view="manual"] .mobileMarketHistoryFavoriteButton:not(.isPinned) {
+  opacity: 0.8;
+}
+
+/* White on the mobile.de orange was 3:1; this darker orange is 5:1. */
+.mobileLinkSource .isMobile input:checked + span {
+  background: #b84f00;
+}
+
+/* ---- Header: the page name once, with the language switch ---- */
+.mobileTopbar {
+  margin-bottom: var(--space-lg);
+}
+
+.mobileTopbarTitle {
+  margin: 0;
+  color: var(--color-brand-pressed);
+  font-family: var(--font-display);
+  font-size: var(--text-lg);
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+/* ---- One width for every block of the page ---- */
+.mobileManualPanel > .mobileManualForm {
+  width: auto;
+  max-width: none;
+  margin-inline: 0;
+}
+
+/* ---- The chosen filters scroll with the page; the slim bar below takes
+   over once they are gone (mobile-page1.js). ---- */
+.mobileManualPanel .mobilePanelHead {
+  position: static;
+  margin-top: 0;
+  padding-top: 0;
+}
+
+.mobileCompactBar {
+  position: fixed;
+  z-index: 900;
+  top: var(--ag-nav-height, 59px);
+  left: 50%;
+  transform: translateX(-50%);
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  width: min(1200px, calc(100% - 40px));
+  min-height: 52px;
+  border: var(--rule-thin) solid var(--color-rule);
+  border-top: 0;
+  border-radius: 0 0 var(--radius-lg) var(--radius-lg);
+  background: var(--color-surface);
+  box-shadow: 0 10px 24px -14px rgba(22, 43, 72, 0.35);
+  padding: 6px var(--space-md);
+}
+
+.mobileCompactBar[hidden],
+.mobileCompactBar [hidden] {
+  display: none;
+}
+
+.mobileCompactStar {
+  display: grid;
+  flex: 0 0 auto;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border: 0;
+  border-radius: var(--radius-md);
+  background: transparent;
+  padding: 0;
+  color: #b88900;
+  cursor: pointer;
+}
+
+.mobileCompactStar svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linejoin: round;
+}
+
+.mobileCompactStar[aria-pressed="true"] svg,
+.mobileCompactStar:hover svg {
+  fill: currentColor;
+}
+
+.mobileCompactSummary {
+  display: flex;
+  flex: 1 1 auto;
+  align-items: center;
+  gap: var(--space-sm);
+  min-width: 0;
+  overflow: hidden;
+}
+
+.mobileCompactName {
+  flex: 0 0 auto;
+  min-height: 36px;
+  border: 0;
+  border-radius: var(--radius-md);
+  background: transparent;
+  padding: 0 var(--space-xs);
+  color: var(--color-ink);
+  font: inherit;
+  cursor: pointer;
+}
+
+.mobileCompactName:hover {
+  background: color-mix(in srgb, var(--color-brand) 6%, transparent);
+}
+
+.mobileCompactName strong {
+  font-size: var(--text-base);
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.mobileCompactMarkets {
+  display: flex;
+  flex: 0 0 auto;
+  gap: var(--space-xs);
+}
+
+.mobileCompactMarket {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 34px;
+  border: var(--rule-thin) solid var(--color-rule);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  padding: 0 8px;
+  font: inherit;
+  cursor: pointer;
+}
+
+.mobileCompactMarket:hover {
+  border-color: var(--color-primary-rule);
+  background: var(--color-surface-tint);
+}
+
+.mobileCompactMarket img {
+  display: block;
+  width: auto;
+  height: 15px;
+}
+
+.mobileCompactMarket b {
+  color: var(--color-ink);
+  font-size: var(--text-sm);
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+.mobileCompactDone,
+.mobileCompactAnalysis {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  min-height: 36px;
+  border: var(--rule-thin) solid var(--color-brand);
+  border-radius: var(--radius-md);
+  padding: 0 var(--space-md);
+  font: inherit;
+  font-size: var(--text-sm);
+  font-weight: 800;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.mobileCompactAnalysis {
+  background: var(--color-brand);
+  color: #fff;
+}
+
+.mobileCompactDone {
+  border-color: var(--color-success);
+  background: color-mix(in srgb, var(--color-success) 12%, var(--color-surface));
+  color: var(--color-success);
+}
+
+.mobileCompactBar button:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+@media (max-width: 60rem) {
+  .mobileFilterChips.isCompact {
+    display: none;
+  }
+}
+
+@media (max-width: 40rem) {
+  .mobileCompactBar {
+    width: min(100% - 28px, 1200px);
+  }
+
+  .mobileCompactMarkets {
+    display: none;
+  }
+}
+
+/* ---- Market switches on the logos: always visible, 24 px ---- */
+.mobileSearchSummaryFoot .agMarketToggle {
+  width: 24px;
+  height: 24px;
+  font-size: 16px;
+  opacity: 1;
+}
+
+/* ---- Filter cards: "Pokaż" and the counter beside the heading ---- */
+.mobileFilterCardHead {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 var(--space-lg);
+  border-bottom: var(--rule-thin) solid var(--color-rule-soft);
+  padding-bottom: var(--space-sm);
+}
+
+.mobileFilterCardHead > .mobileFilterCardTitle {
+  flex: 0 1 auto;
+  margin: 0;
+  border: 0;
+  padding: 0;
+}
+
+.mobileFilterCardCollapsible:not(.isOpen) .mobileFilterCardHead {
+  margin-bottom: 0;
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+/* ---- Targets of at least 24 px ---- */
+.mobileUnitToggle button {
+  min-height: 24px;
+  padding: 3px 10px;
+}
+
+.mobileSearchSummary .agSpecColumn dl > div[data-mobile-summary-target] {
+  min-height: 24px;
+  align-items: center;
+}
+
+/* ---- A 2 px focus ring on page 1's fields ---- */
+.mobileListingSearch .mobileSearchControl input:focus-visible,
+.mobileMethodView[data-mobile-method-view="manual"] .mobileField > input:not([type="checkbox"]):not([type="radio"]):focus-visible,
+.mobileMethodView[data-mobile-method-view="manual"] .mobileChoiceOption:focus-within {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 1px;
+}
+
+.mobileMethodView[data-mobile-method-view="manual"] .mobileComboControl:focus-within {
+  border-color: var(--color-focus);
+  box-shadow: 0 0 0 2px var(--color-focus);
+}
+
+/* A range field's name puts the cursor in its "od" box. */
+.mobileManualForm .mobileRangeField > .mobileFieldLabel {
+  cursor: pointer;
+}
+
+/* ---- Favourites: four whole cards in view, the rest one swipe away ---- */
+.mobileFavoritesBar .mobileMarketFavoritesList {
+  display: grid;
+  grid-auto-columns: calc((100% - 3 * var(--space-sm)) / 4);
+  grid-auto-flow: column;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+}
+
+.mobileFavoritesBar .mobileMarketFavoriteItem {
+  min-width: 0;
+  scroll-snap-align: start;
+}
+
+.mobileFavoritesBar .mobileMarketFavorite {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  max-width: none;
+  height: 100%;
+}
+
+.mobileFavoritesBar .mobileMarketFavorite b,
+.mobileFavoritesBar .mobileMarketFavorite small {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+@media (max-width: 72rem) {
+  .mobileFavoritesBar .mobileMarketFavoritesList {
+    grid-auto-columns: calc((100% - 2 * var(--space-sm)) / 3);
+  }
+}
+
+@media (max-width: 60rem) {
+  .mobileFavoritesBar .mobileMarketFavoritesList {
+    grid-auto-columns: calc((100% - var(--space-sm)) / 2);
+  }
+}
+
+@media (max-width: 36rem) {
+  .mobileFavoritesBar .mobileMarketFavoritesList {
+    grid-auto-columns: 85%;
+  }
+}
+
+/* ---- Search history: the page scrolls, not the list; 8 rows, then
+   "Pokaż wszystkie" (the selected row always stays in view) ---- */
+.mobileMethodView[data-mobile-method-view="manual"] .mobileMarketHistoryList {
+  max-block-size: none;
+  overflow: visible;
+}
+
+.mobileMarketHistoryList:not(.isExpanded):not(.isFiltering) > .mobileMarketHistoryItem:nth-child(n + 9):not(.isSelected),
+.mobileMarketHistoryList > .mobileMarketHistoryItem.isFilteredOut {
+  display: none;
+}
+
+.mobileHistoryMore {
+  display: block;
+  width: 100%;
+  min-height: 40px;
+  margin-top: var(--space-sm);
+  border: var(--rule-thin) dashed var(--color-field);
+  border-radius: var(--radius-md);
+  background: transparent;
+  color: var(--color-brand-pressed);
+  font: inherit;
+  font-size: var(--text-sm);
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.mobileHistoryMore:hover {
+  border-style: solid;
+  background: var(--color-surface-tint);
+}
+
+.mobileHistoryMore:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+.mobileHistoryMore[hidden] {
+  display: none;
+}
+
+/* ---- Order of narrowing (04.10): Marka · Model · Rok in one row, the body
+   with its seats and doors, then engine, gearbox, "Wersja", price and
+   mileage, one folded "Wyposażenie". ---- */
+.mobileVehicleTripleRow > .mobileYearField {
+  min-width: 0;
+}
+
+/* "Wersja" in the second row of "Pojazd", under Marka and Model (after
+   Rok): brand, model and years already tell which versions were made. */
+.mobileVehicleTripleRow > .mobileVersionField {
+  display: grid;
+  gap: 6px;
+}
+
+/* Owner 04.10: row 1 Marka · Model, row 2 Rok · Wersja (two equal columns);
+   the body choices fill the whole row, right edge like the other fields. */
+.mobileVehicleTripleRow {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+[data-mobile-body-choices] .mobileChoiceOption {
+  flex: 1 1 auto;
+}
+
+.mobileVersionField .mobileFieldNote {
+  color: var(--color-muted);
+  font-size: var(--text-xs);
+  line-height: 1.35;
+}
+
+.mobileEquipmentPart {
+  display: grid;
+  gap: var(--space-xl);
+  min-width: 0;
+}
+
+.mobileEquipmentPart + .mobileEquipmentPart {
+  padding-top: var(--space-xl);
+  border-top: var(--rule-thin) solid var(--color-rule-soft);
+}
+
+.mobileEquipmentPartTitle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  color: var(--color-ink);
+  font-size: var(--text-base);
+  font-weight: 800;
+  letter-spacing: 0.01em;
+}
+
+@media (max-width: 760px) {
+  .mobileVehicleTripleRow {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+}
+
+/* ---- B18 (04.10): the values set as chips with ×, under the chosen
+   filters and in the slim bar ---- */
+.mobileFilterChips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: var(--space-xs);
+}
+
+.mobileFilterChips[hidden] {
+  display: none;
+}
+
+.mobileFilterChips.isCompact {
+  flex-wrap: nowrap;
+  min-width: 0;
+  margin: 0;
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 24px), transparent);
+  mask-image: linear-gradient(to right, #000 calc(100% - 24px), transparent);
+}
+
+.mobileFilterChip {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 2px;
+  min-height: 28px;
+  border: var(--rule-thin) solid var(--color-field);
+  border-radius: 999px;
+  background: var(--color-surface-tint, var(--color-surface));
+  padding: 0 2px 0 10px;
+  color: var(--color-ink);
+  font-size: var(--text-sm);
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.mobileFilterChip button {
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  padding: 0;
+  color: var(--color-muted);
+  font: 700 16px/1 var(--font-sans, system-ui);
+  cursor: pointer;
+}
+
+.mobileFilterChip button:hover {
+  background: color-mix(in srgb, var(--color-error) 12%, transparent);
+  color: var(--color-error);
+}
+
+.mobileFilterChip button:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 1px;
+}
+
+/* ---- "od" above "do": the field says so ---- */
+.mobileRangeField.isRangeInvalid .mobileComboControl,
+.mobileRangeField.isRangeInvalid .mobileRangePair input {
+  border-color: var(--color-error);
+}
+
+.mobileRangeError {
+  display: block;
+  margin-top: 4px;
+  color: var(--color-error);
+  font-size: var(--text-xs);
+  font-weight: 700;
+}
+
+.mobileRangeError[hidden] {
+  display: none;
+}
+
+/* ---- "Więcej filtrów": condition and purchase terms in one folded card ---- */
+.mobileMoreFiltersCard .mobileEquipmentPart + .mobileEquipmentPart {
+  margin-top: var(--space-lg);
+}
+
+/* ---- B19 (04.10): compact history rows — the search, the client's note
+   under it, "Analiza →" beside the star and the cross; a search box from
+   6 searches; a pencil on a favourite edits its note. ---- */
+.mobileMethodView[data-mobile-method-view="manual"] .mobileMarketHistoryItem {
+  grid-template-areas:
+    "main actions"
+    "note actions";
+  row-gap: 6px;
+  column-gap: var(--space-lg);
+  padding-top: var(--space-md);
+  padding-bottom: var(--space-md);
+}
+
+.mobileMethodView[data-mobile-method-view="manual"] .mobileMarketHistorySelect {
+  grid-area: main;
+}
+
+.mobileMethodView[data-mobile-method-view="manual"] .mobileMarketHistoryMain {
+  gap: 2px;
+}
+
+.mobileMethodView[data-mobile-method-view="manual"] .mobileMarketHistoryActions {
+  grid-area: actions;
+  gap: 6px;
+}
+
+.mobileMethodView[data-mobile-method-view="manual"] .mobileMarketHistoryItem button {
+  min-height: 36px;
+}
+
+.mobileMethodView[data-mobile-method-view="manual"] .mobileMarketHistoryItem button.mobileMarketHistoryIconButton {
+  width: 36px;
+  font-size: var(--text-lg);
+}
+
+.mobileMethodView[data-mobile-method-view="manual"] .mobileMarketHistoryFavoriteButton {
+  font-size: 19px !important;
+}
+
+.mobileMethodView[data-mobile-method-view="manual"] .mobileMarketHistoryItem button.isDelete {
+  margin-left: 0;
+}
+
+.mobileMarketHistoryItem button.mobileMarketHistoryOpen {
+  padding: 0 var(--space-md);
+  background: color-mix(in srgb, var(--color-brand) 9%, var(--color-surface));
+}
+
+.mobileMarketHistoryNote {
+  grid-area: note;
+  box-sizing: border-box;
+  width: min(100%, 420px);
+  min-height: 30px;
+  margin-left: calc(18px + var(--space-md));
+  border: var(--rule-thin) dashed var(--color-field);
+  border-radius: var(--radius-md);
+  background: transparent;
+  color: var(--color-ink);
+  padding: 0 var(--space-sm);
+  font: inherit;
+  font-size: var(--text-sm);
+}
+
+.mobileMarketHistoryNote:not(:placeholder-shown) {
+  border-style: solid;
+  border-color: var(--color-rule);
+  background: var(--color-surface);
+  font-weight: 700;
+}
+
+.mobileMarketHistoryNote::placeholder {
+  color: var(--color-muted);
+  font-weight: 600;
+}
+
+.mobileMarketHistoryNote:hover {
+  border-color: var(--color-brand);
+}
+
+.mobileMarketHistoryNote:focus-visible,
+.mobileHistorySearch:focus-visible,
+.mobileMarketFavoriteNoteInput:focus-visible,
+.mobileMarketFavoriteNoteEdit:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 1px;
+}
+
+.mobileMarketHistoryHead {
+  align-items: center;
+}
+
+.mobileHistorySearch {
+  box-sizing: border-box;
+  flex: 1 1 240px;
+  max-width: 340px;
+  min-height: 36px;
+  margin-left: auto;
+  border: var(--rule-thin) solid var(--color-field);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  color: var(--color-ink);
+  padding: 0 var(--space-sm);
+  font: inherit;
+  font-size: var(--text-sm);
+}
+
+.mobileHistorySearch[hidden],
+.mobileHistoryNoMatch[hidden] {
+  display: none;
+}
+
+.mobileHistoryNoMatch {
+  margin: 0;
+  padding: var(--space-lg) 0 0;
+  color: var(--color-muted);
+  font-size: var(--text-sm);
+}
+
+@media (max-width: 48rem) {
+  .mobileMethodView[data-mobile-method-view="manual"] .mobileMarketHistoryItem {
+    grid-template-areas:
+      "main"
+      "note"
+      "actions";
+  }
+
+  .mobileMethodView[data-mobile-method-view="manual"] .mobileMarketHistoryActions {
+    justify-content: flex-start;
+  }
+
+  .mobileMarketHistoryNote {
+    width: calc(100% - 18px - var(--space-md));
+  }
+
+  .mobileHistorySearch {
+    flex-basis: 100%;
+    width: 100%;
+    max-width: none;
+    margin-left: 0;
+  }
+
+  .mobileMarketHistoryHead {
+    flex-wrap: wrap;
+  }
+}
+
+.mobileMarketFavoriteNote {
+  color: var(--color-brand-pressed) !important;
+  font-weight: 700;
+}
+
+.mobileMarketFavoriteNoteEdit {
+  position: absolute;
+  right: 6px;
+  bottom: 6px;
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border: var(--rule-thin) solid transparent;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--color-muted);
+  font-size: 14px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.mobileMarketFavoriteNoteEdit:hover {
+  border-color: var(--color-brand);
+  color: var(--color-brand-pressed);
+}
+
+.mobileMarketFavoriteNoteInput {
+  position: absolute;
+  right: 4px;
+  bottom: 4px;
+  left: 4px;
+  z-index: 1;
+  box-sizing: border-box;
+  min-height: 30px;
+  border: var(--rule-thin) solid var(--color-brand);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  color: var(--color-ink);
+  padding: 0 var(--space-sm);
+  font: inherit;
+  font-size: var(--text-sm);
+}
+
+/* ---- "Kraj i pochodzenie" (04.10): one row per portal group — mobile.de and
+   AutoScout24: Kraj; otomoto: registered in Poland, country of origin. A row
+   whose portals are all off is greyed out with a note. ---- */
+.mobilePortalFilterRow {
+  display: grid;
+  grid-template-columns: 150px minmax(0, 1fr);
+  gap: var(--space-xs) var(--space-lg);
+  align-items: start;
+}
+
+.mobilePortalFilterRow + .mobilePortalFilterRow {
+  padding-top: var(--space-lg);
+  border-top: var(--rule-thin) solid var(--color-rule-soft);
+}
+
+.mobilePortalFilterLogos {
+  display: grid;
+  gap: 8px;
+  justify-items: start;
+  padding-top: 26px;
+}
+
+.mobilePortalFilterLogos img {
+  height: 20px;
+  width: auto;
+  max-width: 130px;
+}
+
+.mobilePortalFilterFields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-lg);
+  align-items: start;
+}
+
+.mobilePortalFilterFields > .mobileCountryField:only-child {
+  grid-column: 1;
+}
+
+.mobilePortalFilterOff {
+  display: none;
+  grid-column: 2;
+  color: var(--color-muted);
+  font-size: var(--text-xs);
+}
+
+.mobilePortalFilterRow.isOff .mobilePortalFilterLogos,
+.mobilePortalFilterRow.isOff .mobilePortalFilterFields {
+  opacity: 0.45;
+}
+
+.mobilePortalFilterRow.isOff .mobilePortalFilterOff {
+  display: block;
+}
+
+.mobileMoreFiltersCard .mobileVehicleChecks .mobileCheckOption {
+  flex-wrap: wrap;
+  row-gap: 2px;
+}
+
+.mobileMoreFiltersCard .mobileTradeGrid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+@media (max-width: 760px) {
+  .mobilePortalFilterRow,
+  .mobilePortalFilterFields,
+  .mobileMoreFiltersCard .mobileTradeGrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .mobilePortalFilterLogos {
+    grid-auto-flow: column;
+    justify-content: start;
+    padding-top: 0;
+  }
+
+  .mobilePortalFilterOff {
+    grid-column: 1;
+  }
+}
+
+/* "Kraj pochodzenia" looks like "Kraj" (same open select, no frame). */
+.mobileOriginField {
+  min-width: 0;
+  margin: 0;
+  border: 0;
+  padding: 0;
+}
+
+.mobileOriginField legend {
+  margin-bottom: var(--space-xs);
+  padding: 0;
+}
+
+/* Chips with × only in the slim bar (when the chosen filters are out of
+   view), not under the chosen filters themselves (owner 04.10). */
+.mobileSearchSummary .mobileFilterChips[data-mobile-filter-chips] {
+  display: none !important;
+}
+
+/* "Kraj i pochodzenie" as the first part of "Więcej filtrów". */
+.mobileMoreFiltersCard .mobilePortalFiltersCard {
+  display: grid;
+  gap: var(--space-lg);
+}
+
+/* What a portal will not take: yellow, with "!". */
+.mobileFilterWarnings {
+  margin: var(--space-sm) 0 0;
+  border: var(--rule-thin) solid #e9c46a;
+  border-radius: var(--radius-md);
+  background: #fff8e1;
+  padding: 10px 14px;
+  color: #6b4e00;
+  font-size: var(--text-sm);
+  line-height: 1.45;
+}
+
+.mobileFilterWarningsTitle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 4px;
+  font-weight: 800;
+}
+
+.mobileFilterWarningsTitle b {
+  display: inline-grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #f4b400;
+  color: #3d2c00;
+  font-size: 13px;
+  font-weight: 900;
+}
+
+.mobileFilterWarnings ul {
+  margin: 0;
+  padding-left: 28px;
+}
+
+.mobileFilterWarnings li {
+  font-size: var(--text-sm);
+}
+
+.mobileFilterWarnings li strong {
+  display: inline;
+  color: inherit;
+  font-size: inherit;
+  font-weight: 800;
+  line-height: inherit;
+}
+
+/* ---- Slim bar in two rows (owner 04.10): star, car and every chip in the
+   first row — the chips scroll sideways with a visible scrollbar; the
+   compared portals with their counts, "Gotowe" and "Analiza rynku" in the
+   second row, bottom right. ---- */
+.mobileCompactBar {
+  flex-wrap: wrap;
+  row-gap: 4px;
+  padding-bottom: 8px;
+}
+
+.mobileCompactSummary {
+  flex: 1 1 calc(100% - 48px);
+}
+
+.mobileFilterChips.isCompact {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding-bottom: 6px;
+  -webkit-mask-image: none;
+  mask-image: none;
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-muted) transparent;
+}
+
+.mobileFilterChips.isCompact::-webkit-scrollbar {
+  height: 6px;
+}
+
+.mobileFilterChips.isCompact::-webkit-scrollbar-thumb {
+  border-radius: 3px;
+  background: var(--color-muted);
+}
+
+.mobileCompactMarkets {
+  margin-left: auto;
+}
+
+/* ---- B67 (04.10): history rows — one row per car, the whole row picks it
+   (no radio), the note folded into "+ notatka" (a filled note is a line under
+   the car), a borderless star and cross, the portals' marks by the time and
+   "Dziś / Wczoraj / Wcześniej" over the rows. ---- */
+.mobileMethodView[data-mobile-method-view="manual"] .mobileMarketHistoryItem {
+  grid-template-areas: "main actions";
+  cursor: pointer;
+}
+
+.mobileMethodView[data-mobile-method-view="manual"] .mobileMarketHistoryItem.isGroupStart {
+  grid-template-areas:
+    "group group"
+    "main actions";
+}
+
+.mobileMarketHistoryItem.isGroupStart::before {
+  content: attr(data-group);
+  grid-area: group;
+  color: var(--color-muted);
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.mobileMarketHistoryItem.isGroupStart + .mobileMarketHistoryItem,
+.mobileMarketHistoryItem + .mobileMarketHistoryItem.isGroupStart {
+  border-top: var(--rule-thin) solid var(--color-rule-soft);
+}
+
+.mobileMethodView[data-mobile-method-view="manual"] .mobileMarketHistorySelect {
+  display: block;
+}
+
+.mobileMarketHistoryTitleRow strong[role="button"] {
+  cursor: pointer;
+}
+
+.mobileMarketHistoryTitleRow strong[role="button"]:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+.mobileMarketHistoryWhen {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 6px;
+  color: var(--color-soft);
+  font-size: 0.75rem;
+}
+
+.mobileMarketHistoryMarks {
+  display: inline-flex;
+  gap: 3px;
+}
+
+.mobileMarketHistoryMarks img {
+  display: block;
+  width: 14px;
+  height: 14px;
+  border-radius: 3px;
+}
+
+.mobileMarketHistoryNoteSlot {
+  display: flex;
+  min-width: 0;
+}
+
+.mobileMarketHistoryNoteSlot .mobileMarketHistoryNote {
+  grid-area: auto;
+  width: min(100%, 420px);
+  margin: 2px 0;
+}
+
+.mobileMethodView[data-mobile-method-view="manual"] .mobileMarketHistoryItem button.mobileMarketHistoryNoteAdd,
+.mobileMethodView[data-mobile-method-view="manual"] .mobileMarketHistoryItem button.mobileMarketHistoryNoteText {
+  min-height: 0;
+  max-width: 100%;
+  border: 0;
+  background: none;
+  padding: 1px 0;
+  font-size: 0.8125rem;
+  text-align: left;
+  transform: none;
+}
+
+.mobileMarketHistoryItem button.mobileMarketHistoryNoteAdd {
+  color: var(--color-muted);
+  font-weight: 700;
+}
+
+.mobileMarketHistoryItem button.mobileMarketHistoryNoteText {
+  display: block;
+  overflow: hidden;
+  color: var(--color-brand-pressed);
+  font-weight: 700;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.mobileMarketHistoryItem button.mobileMarketHistoryNoteAdd:hover,
+.mobileMarketHistoryItem button.mobileMarketHistoryNoteText:hover {
+  background: none;
+  color: var(--color-brand);
+  text-decoration: underline;
+}
+
+.mobileMethodView[data-mobile-method-view="manual"] .mobileMarketHistoryItem button.mobileMarketHistoryFavoriteButton,
+.mobileMethodView[data-mobile-method-view="manual"] .mobileMarketHistoryItem button.isDelete {
+  width: 28px;
+  min-height: 28px;
+  border: 0;
+  background: none;
+  font-size: 17px !important;
+}
+
+.mobileMethodView[data-mobile-method-view="manual"] .mobileMarketHistoryItem button.isDelete {
+  color: var(--color-muted);
+  font-size: 20px !important;
+}
+
+.mobileMethodView[data-mobile-method-view="manual"] .mobileMarketHistoryItem button.isDelete:hover {
+  color: var(--color-error);
+}
+
+.mobileMarketHistoryHead .mobileMarketHistoryHint {
+  margin: 2px 0 0;
+  font-size: 0.75rem;
+}
+
+@media (max-width: 48rem) {
+  .mobileMethodView[data-mobile-method-view="manual"] .mobileMarketHistoryItem {
+    grid-template-areas:
+      "main"
+      "actions";
+  }
+
+  .mobileMethodView[data-mobile-method-view="manual"] .mobileMarketHistoryItem.isGroupStart {
+    grid-template-areas:
+      "group"
+      "main"
+      "actions";
+  }
+
+  .mobileMarketHistoryNoteSlot .mobileMarketHistoryNote {
+    width: 100%;
+  }
+}
+
+/* Owner 04.10: the category names of the chosen filters ("Nadwozie i silnik",
+   "Przebieg i napęd"…) centred over their columns, page 1 and page 2. */
+.mobileSearchSummary .agSpecColumn h4,
+.mobileMarketSearchCard .agSpecColumn h4 {
+  justify-content: center;
+  text-align: center;
+}
+
+/* ---- B68 (04.10): "Aktualne oferty" in country columns (page 1 and the
+   analysis): the label and the buttons on one line, below them six columns —
+   Niemcy, Holandia · Belgia, Polska, Szwecja, Francja, Białoruś: flag,
+   country, switch; the main portal on a tinted plate, the others under it; a
+   switched-off column is dashed and shows its main portal only. ---- */
+.mobileSearchSummaryFoot {
+  align-items: center;
+}
+
+.agMarketColumns {
+  flex: 1 0 100%;
+  display: grid;
+  /* Owner 04.10: every country in one row — Niemcy a little wider (three
+     portals), then Holandia, Belgia, Polska, Szwecja, Francja, Białoruś. */
+  grid-template-columns: minmax(0, 1.25fr) repeat(6, minmax(0, 1fr));
+  gap: 6px;
+  align-items: start;
+  margin-top: 2px;
+}
+
+.agMarketColumn {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+  border: var(--rule-thin) solid var(--color-rule);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  padding: 7px 8px 8px;
+}
+
+.agMarketColumn.isOff {
+  border-style: dashed;
+  background: transparent;
+  cursor: pointer;
+}
+
+.agMarketColumn.isOff:hover {
+  border-color: var(--color-primary-rule);
+}
+
+.agMarketColumnHeadWrap {
+  display: grid;
+  gap: 5px;
+  min-width: 0;
+}
+
+.agMarketColumnHead {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+}
+
+.agMarketColumnFlags {
+  display: inline-flex;
+  flex: none;
+  gap: 3px;
+}
+
+.agMarketColumnFlags .agFlag {
+  display: block;
+  border-radius: 2px;
+  box-shadow: 0 0 0 0.5px rgb(0 0 0 / 0.25);
+}
+
+.agMarketColumnName {
+  min-width: 0;
+  color: var(--color-ink);
+  font-size: 0.8125rem;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.agMarketColumn.isOff .agMarketColumnName {
+  color: var(--color-muted);
+}
+
+.agMarketColumn.isOff .agMarketColumnFlags {
+  filter: grayscale(0.6);
+  opacity: 0.6;
+}
+
+.agMarketSwitch {
+  position: relative;
+  flex: none;
+  width: 30px;
+  height: 18px;
+  margin-left: auto;
+  border: 0;
+  border-radius: 9px;
+  background: var(--color-brand);
+  padding: 0;
+  cursor: pointer;
+}
+
+.agMarketSwitch::after {
+  content: "";
+  position: absolute;
+  top: 2px;
+  left: 14px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #fff;
+  transition: left 0.12s ease;
+}
+
+.agMarketSwitch[aria-checked="false"] {
+  background: #b9c1cc;
+}
+
+.agMarketSwitch[aria-checked="false"]::after {
+  left: 2px;
+}
+
+.agMarketSwitch:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+.mobileSearchSummaryFoot .agMarketColumn .mobileSearchCountMarket {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-width: 0;
+  border-radius: var(--radius-md);
+  padding: 1px 2px;
+}
+
+.mobileSearchSummaryFoot .agMarketColumn .mobileSearchCountMarket[hidden] {
+  display: none;
+}
+
+.mobileSearchSummaryFoot .agMarketColumn .mobileSearchCountMarket.isMain {
+  background: color-mix(in srgb, var(--color-brand) 8%, var(--color-surface));
+  padding: 4px 6px;
+}
+
+.mobileSearchSummaryFoot .agMarketColumn.isOff .mobileSearchCountMarket.isMain {
+  background: none;
+  padding: 1px 2px;
+}
+
+.mobileSearchSummaryFoot .agMarketColumn .agBrandLink {
+  min-height: 24px;
+  min-width: 0;
+  padding: 0 6px;
+}
+
+.mobileSearchSummaryFoot .agMarketColumn .agBrandLink img {
+  height: 12px;
+}
+
+.mobileSearchSummaryFoot .agMarketColumn .isMain .agBrandLink {
+  min-height: 30px;
+}
+
+.mobileSearchSummaryFoot .agMarketColumn .isMain .agBrandLink img {
+  height: 16px;
+}
+
+.mobileSearchSummaryFoot .agMarketColumn .mobileSearchCountMarket strong {
+  flex: none;
+  font-size: 0.875rem;
+  font-weight: 800;
+}
+
+.mobileSearchSummaryFoot .agMarketColumn .mobileSearchCountMarket.isMain strong {
+  font-size: var(--text-lg);
+  font-weight: 900;
+}
+
+/* Narrow columns: the count goes under the logo instead of beside it; on a
+   phone the row scrolls sideways rather than wrapping. */
+.mobileSearchSummaryFoot .agMarketColumn .mobileSearchCountMarket {
+  flex-wrap: wrap;
+  row-gap: 2px;
+}
+
+.agMarketColumnHead {
+  gap: 4px;
+}
+
+.agMarketColumnName {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+@media (max-width: 48rem) {
+  .agMarketColumns {
+    grid-template-columns: minmax(150px, 1.25fr) repeat(6, minmax(118px, 1fr));
+    overflow-x: auto;
+    padding-bottom: 4px;
+  }
+}
+
+/* The slim bar: the switched-on countries' flags with the main portal's count. */
+.mobileCompactMarket .agFlag {
+  display: block;
+  border-radius: 2px;
+  box-shadow: 0 0 0 0.5px rgb(0 0 0 / 0.25);
+}
+
+.mobileCompactMarketFlags {
+  display: inline-flex;
+  gap: 2px;
+}
+
+/* B68: the rows of "Kraj i pochodzenie" named by their market (flags). */
+.mobilePortalFilterFlags .agFlag {
+  display: block;
+  border-radius: 2px;
+  box-shadow: 0 0 0 0.5px rgb(0 0 0 / 0.25);
+}
+
+.mobilePortalFilterLogos.hasFlags {
+  gap: 2px;
+}
+
+.mobilePortalFilterFlags {
+  display: inline-flex;
+  gap: 3px;
+}
+
+.mobilePortalFilterLogos.hasFlags b {
+  color: var(--color-ink);
+  font-size: 0.8125rem;
+  font-weight: 800;
+}
+
+.mobilePortalFilterLogos.hasFlags small {
+  color: var(--color-muted);
+  font-size: 0.75rem;
+}
+
+/* Owner 04.10: "Najbardziej popularne" over the pinned brands and models. */
+.mobileComboMenu .mobileComboMenuGroup.isPopularCaption {
+  margin-top: 0;
+  border-top: 0;
+  padding-top: 6px;
+  font-size: 0.75rem;
+}
+
+/* B70 (04.10): a "Więcej filtrów" field none of the compared countries'
+   portals takes — dimmed, still clickable; the tooltip names the portals. */
+.mobileMoreFiltersCard .isMarketUnavailable {
+  opacity: 0.45;
+}
+
+.mobileMoreFiltersCard .isMarketUnavailable:has(input:checked) {
+  opacity: 0.75;
+}
+
+/* ---- 04.10: no frame around "Parametry poszukiwania" and the filter cards;
+   every card on page 1 is one width (the link card's, the history's) ---- */
+.mobileMethodView[data-mobile-method-view="manual"] .mobileManualPanel {
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  padding: 0;
+}
+
+/* Without the frame its dividers had nothing to divide: no short line under
+   "Parametry poszukiwania", none between the summary and "Pojazd". */
+.mobileMethodView[data-mobile-method-view="manual"] .mobileManualPanel > .mobilePanelHead {
+  border-bottom: 0;
+}
+
+.mobileMethodView[data-mobile-method-view="manual"] .mobileManualPanel .mobileManualPanelTitle {
+  border-bottom: 0;
+}
+
+/* Three pages, three equal tabs across the whole width (the grid kept a
+   fourth, empty column from when there were four pages). */
+.mobilePageTabs,
+.mobilePageTabs[data-mobile-page-tabs] {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+/* A phone: the names fit their third without the number circle. */
+@media (max-width: 36rem) {
+  .mobilePageTabs button {
+    gap: 0;
+    padding-inline: 4px;
+  }
+
+  .mobilePageTabs button b {
+    display: none;
+  }
+}
+
+/* ---- 05.10: a country's total in its column head. ---- */
+.agMarketColumnTotal {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 6px;
+  color: var(--color-muted);
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.agMarketColumnTotal b {
+  color: var(--color-ink);
+  font-size: 0.875rem;
+  font-weight: 900;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---- 05.10: the slim bar — reset left of "Analiza rynku", a country's total
+   with its portals' own counts under it on hover or click. ---- */
+.mobileCompactReset {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 6px;
+  min-height: 36px;
+  border: var(--rule-thin) solid var(--color-rule);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  color: var(--color-muted);
+  padding: 0 10px;
+  font: inherit;
+  font-size: var(--text-sm);
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.mobileCompactReset svg {
+  width: 15px;
+  height: 15px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.mobileCompactReset:hover {
+  border-color: var(--color-primary-rule);
+  color: var(--color-ink);
+}
+
+.mobileCompactMarketWrap {
+  position: relative;
+}
+
+.mobileCompactPortals {
+  position: absolute;
+  z-index: 2;
+  top: calc(100% + 4px);
+  right: 0;
+  display: none;
+  min-width: 170px;
+  border: var(--rule-thin) solid var(--color-rule);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  box-shadow: 0 8px 24px rgb(15 23 42 / 0.12);
+  padding: 4px;
+}
+
+.mobileCompactMarketWrap.isOpen .mobileCompactPortals {
+  display: grid;
+  gap: 2px;
+}
+
+.mobileCompactPortals button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 32px;
+  border: 0;
+  border-radius: calc(var(--radius-md) - 2px);
+  background: none;
+  padding: 0 8px;
+  font: inherit;
+  cursor: pointer;
+}
+
+.mobileCompactPortals button:hover,
+.mobileCompactPortals button:focus-visible {
+  background: var(--color-surface-tint);
+  outline: 0;
+}
+
+.mobileCompactPortals img {
+  display: block;
+  height: 14px;
+  width: auto;
+}
+
+.mobileCompactPortals b {
+  color: var(--color-ink);
+  font-size: var(--text-sm);
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---- 05.10 (owner): the favourites bar split into the PL / RU lists (the
+   language is switched top right only). ---- */
+.mobileFavoritesLang {
+  display: inline-flex;
+  flex: none;
+  gap: 2px;
+  border: var(--rule-thin) solid var(--color-rule);
+  border-radius: 999px;
+  padding: 2px;
+}
+
+.mobileFavoritesLang button {
+  border: 0;
+  border-radius: 999px;
+  background: none;
+  color: var(--color-muted);
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.75rem;
+  font-weight: 800;
+  padding: 2px 9px;
+}
+
+.mobileFavoritesLang button[aria-pressed="true"] {
+  background: var(--color-ink);
+  color: var(--color-surface);
+}
+
+.mobileFavoritesLang button:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 1px;
+}
+
+.mobileFavoritesLang small {
+  margin-left: 4px;
+  font-size: 0.6875rem;
+  font-weight: 600;
+  opacity: 0.75;
+}
+
+.mobileMarketFavoritesHead {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.mobileMarketFavoritesHead .mobileFavoritesLang {
+  width: max-content;
+}
+
+/* 05.10: "Język sprawdzenia" left of PL/RU (page 1); the portal list right of
+   "Link ogłoszenia", a little duller; the star right after the car's name. */
+.mobileLangLabel {
+  align-self: center;
+  color: var(--color-muted);
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.mobileLangLabel[hidden] {
+  display: none;
+}
+
+.mobileListingLinkHead {
+  justify-content: flex-start;
+}
+
+.mobileSearchSummary .agSpecTitleLine {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.mobileSearchSummary .agSpecTitleLine .mobileSearchSummaryStar {
+  position: static;
+  flex: none;
+}
+
+/* 05.10: a favourite's ad (the link the analysis started from) — a small
+   square with its portal's mark, on the card's right edge. */
+.mobileMarketFavoriteAd {
+  position: absolute;
+  top: 50%;
+  right: 7px;
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  transform: translateY(-50%);
+  border: var(--rule-thin) solid var(--color-rule);
+  border-radius: 5px;
+  background: #fff;
+  overflow: hidden;
+}
+
+.mobileMarketFavoriteAd img {
+  display: block;
+  width: 16px;
+  height: 16px;
+  object-fit: contain;
+}
+
+.mobileMarketFavoriteAd:hover {
+  border-color: var(--color-brand);
+}
+
+.mobileMarketFavoriteAd:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 1px;
+}
+
+/* 07.10 (owner): the page does not jump while the offer counts come in
+   (mobile-page1.js holds its place). The portal rows keep one height
+   whatever the count ("…" or "25 181"): the count stays beside the logo,
+   the logo shrinks. */
+
+.mobileSearchSummaryFoot .agMarketColumn .mobileSearchCountMarket {
+  flex-wrap: nowrap;
+}
+
+.mobileSearchSummaryFoot .agMarketColumn .mobileSearchCountMarket > .agBrandLink {
+  flex: 0 1 auto;
+  min-width: 0;
+}
+
+.mobileSearchSummaryFoot .agMarketColumn .mobileSearchCountMarket > .agBrandLink img {
+  max-width: 100%;
+  object-fit: contain;
+}
+
+.mobileSearchSummaryFoot .agMarketColumn .mobileSearchCountMarket strong {
+  flex: none;
+  white-space: nowrap;
+}
+
+/* 07.10 (owner): "−" / "+" on each portal of a switched-on country — a
+   small square on the logo's top-left corner, taking no room in the row. */
+.mobileSearchSummaryFoot .agMarketColumn .mobileSearchCountMarket {
+  position: relative;
+}
+
+.agRowToggle {
+  position: absolute;
+  z-index: 1;
+  top: -5px;
+  left: -5px;
+  display: grid;
+  place-items: center;
+  width: 16px;
+  height: 16px;
+  border: var(--rule-thin) solid var(--color-rule);
+  border-radius: 4px;
+  background: var(--color-surface);
+  padding: 0;
+  color: var(--color-muted);
+  font: 700 12px/1 var(--font-sans, system-ui);
+  cursor: pointer;
+}
+
+.agRowToggle:hover {
+  border-color: var(--color-muted);
+  color: var(--color-ink);
+}
+
+.agRowToggle.isAdd {
+  border-color: var(--color-primary-rule);
+  color: var(--color-brand-pressed);
+}
+
+.agRowToggle:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 1px;
+}
+
+/* 07.10 (owner): the favourites in two rows, the newest top left, read left
+   to right (row 1, then row 2); more than fit scroll sideways. */
+.mobileFavoritesBar .mobileMarketFavoritesList {
+  grid-auto-flow: row;
+  grid-template-columns: repeat(var(--favorite-columns, 1), calc((100% - 3 * var(--space-sm)) / 4));
+  grid-auto-columns: unset;
+  row-gap: var(--space-sm);
+}
+
+@media (max-width: 72rem) {
+  .mobileFavoritesBar .mobileMarketFavoritesList {
+    grid-template-columns: repeat(var(--favorite-columns, 1), calc((100% - 2 * var(--space-sm)) / 3));
+  }
+}
+
+@media (max-width: 60rem) {
+  .mobileFavoritesBar .mobileMarketFavoritesList {
+    grid-template-columns: repeat(var(--favorite-columns, 1), calc((100% - var(--space-sm)) / 2));
+  }
+}
+
+@media (max-width: 36rem) {
+  .mobileFavoritesBar .mobileMarketFavoritesList {
+    grid-template-columns: repeat(var(--favorite-columns, 1), 85%);
+  }
+}
+
+/* Page 1, "Aktualne oferty": the whole country block switches it (owner
+   2026-10-08), not only its name. */
+.mobileManualPanel .agMarketColumn {
+  cursor: pointer;
+  transition: border-color 0.15s ease;
+}
+
+.mobileManualPanel .agMarketColumn:hover {
+  border-color: var(--color-primary-rule);
+}
+
+/* Page 1: the section rail on the left (owner 2026-10-08) — in the empty
+   margin beside the page, a little see-through until hovered. Owner 10.10:
+   icons only (the name shows beside the icon on hover), larger, each
+   section in its own colour — the same as its heading's icon on the page —
+   with a border and a shadow; none on screens too narrow for it. */
+.mobileBody {
+  --ag-section-link: #2563eb;
+  --ag-section-offers: #0f766e;
+  --ag-section-vehicle: #7c3aed;
+  --ag-section-engine: #ca8a04;
+  --ag-section-gearbox: #0891b2;
+  --ag-section-price: #16a34a;
+  --ag-section-equipment: #db2777;
+  --ag-section-more: #c2410c;
+  --ag-section-history: #475569;
+  /* Page 2 (owner 10.10): its own sections, each its colour. */
+  --ag-section-a-search: #0f766e;
+  --ag-section-a-stats: #2563eb;
+  --ag-section-a-segments: #7c3aed;
+  --ag-section-a-chart: #16a34a;
+  --ag-section-a-conclusion: #c2410c;
+  --ag-section-a-offers: #db2777;
+  /* Page 3 "Monitoring" (owner 10.10). */
+  --ag-section-m-head: #0f766e;
+  --ag-section-m-settings: #7c3aed;
+  --ag-section-m-results: #2563eb;
+  --ag-section-m-trend: #16a34a;
+  --ag-section-m-offers: #ca8a04;
+  --ag-section-m-prices: #db2777;
+}
+
+.mobileSectionRail [data-section="link"],
+#mobile-listing-link-heading { --ag-section: var(--ag-section-link); }
+.mobileSectionRail [data-section="offers"],
+.mobileManualPanelHeadRow .mobileFilterCardTitle { --ag-section: var(--ag-section-offers); }
+.mobileSectionRail [data-section="vehicle"],
+#mobile-filter-group-vehicle { --ag-section: var(--ag-section-vehicle); }
+.mobileSectionRail [data-section="engine"],
+#mobile-filter-group-engine { --ag-section: var(--ag-section-engine); }
+.mobileSectionRail [data-section="gearbox"],
+#mobile-filter-group-gearbox { --ag-section: var(--ag-section-gearbox); }
+.mobileSectionRail [data-section="price"],
+#mobile-filter-group-price { --ag-section: var(--ag-section-price); }
+.mobileSectionRail [data-section="equipment"],
+#mobile-filter-group-equipment { --ag-section: var(--ag-section-equipment); }
+.mobileSectionRail [data-section="more"],
+#mobile-filter-group-more { --ag-section: var(--ag-section-more); }
+.mobileSectionRail [data-section="history"],
+.mobileMarketHistoryTitle { --ag-section: var(--ag-section-history); }
+.mobileSectionRail [data-section="a-search"],
+.mobileMarketSearchCard .mobileMarketBlockTitle { --ag-section: var(--ag-section-a-search); }
+.mobileSectionRail [data-section="a-stats"],
+.mobileMarketStatsCard .mobileMarketBlockTitle { --ag-section: var(--ag-section-a-stats); }
+.mobileSectionRail [data-section="a-segments"],
+.mobileMarketSegmentsCard .mobileMarketBlockTitle { --ag-section: var(--ag-section-a-segments); }
+.mobileSectionRail [data-section="a-chart"],
+.mobileMarketChartCard .mobileMarketBlockTitle { --ag-section: var(--ag-section-a-chart); }
+.mobileSectionRail [data-section="a-conclusion"],
+.mobileMarketSummaryCard .mobileMarketBlockTitle { --ag-section: var(--ag-section-a-conclusion); }
+.mobileSectionRail [data-section="a-offers"],
+.mobileMarketOffersCard .mobileMarketBlockTitle { --ag-section: var(--ag-section-a-offers); }
+.mobileSectionRail [data-section="m-head"],
+.mobileMonitoringHead .mobileMarketBlockTitle { --ag-section: var(--ag-section-m-head); }
+.mobileSectionRail [data-section="m-settings"],
+.mobileMonitoringSettings > summary { --ag-section: var(--ag-section-m-settings); }
+.mobileSectionRail [data-section="m-results"],
+.mobileMonitoringResults > .mobileMarketBlockTitle { --ag-section: var(--ag-section-m-results); }
+.mobileSectionRail [data-section="m-trend"],
+.mobileMonitoringTrend .mobileMarketBlockTitle { --ag-section: var(--ag-section-m-trend); }
+.mobileSectionRail [data-section="m-offers"],
+.mobileMarketOfferHistory .mobileMarketBlockTitle { --ag-section: var(--ag-section-m-offers); }
+.mobileSectionRail [data-section="m-prices"],
+.mobileMarketPriceHistory .mobileMarketBlockTitle { --ag-section: var(--ag-section-m-prices); }
+
+/* The sections' headings on page 1: the icon in its section's colour, a
+   size larger. */
+#mobile-listing-link-heading .mobileFieldIcon,
+.mobileManualPanelHeadRow .mobileFilterCardTitle .mobileFieldIcon,
+#mobile-filter-group-vehicle .mobileFieldIcon,
+#mobile-filter-group-engine .mobileFieldIcon,
+#mobile-filter-group-gearbox .mobileFieldIcon,
+#mobile-filter-group-price .mobileFieldIcon,
+#mobile-filter-group-equipment .mobileFieldIcon,
+#mobile-filter-group-more .mobileFieldIcon,
+.mobileMarketHistoryTitle .mobileFieldIcon,
+.mobileMarketSearchCard .mobileMarketBlockTitle .mobileFieldIcon,
+.mobileMarketStatsCard .mobileMarketBlockTitle .mobileFieldIcon,
+.mobileMarketSegmentsCard .mobileMarketBlockTitle .mobileFieldIcon,
+.mobileMarketChartCard .mobileMarketBlockTitle .mobileFieldIcon,
+.mobileMarketSummaryCard .mobileMarketBlockTitle .mobileFieldIcon,
+.mobileMarketOffersCard .mobileMarketBlockTitle .mobileFieldIcon,
+.mobileMonitoringHead .mobileMarketBlockTitle .mobileFieldIcon,
+.mobileMonitoringSettings > summary .mobileFieldIcon,
+.mobileMonitoringResults > .mobileMarketBlockTitle .mobileFieldIcon,
+.mobileMonitoringTrend .mobileMarketBlockTitle .mobileFieldIcon,
+.mobileMarketOfferHistory .mobileMarketBlockTitle .mobileFieldIcon,
+.mobileMarketPriceHistory .mobileMarketBlockTitle .mobileFieldIcon {
+  box-sizing: content-box;
+  padding: 6px;
+  border-radius: var(--radius-lg);
+  width: 18px;
+  height: 18px;
+  border: var(--rule-thin) solid color-mix(in srgb, var(--ag-section) 22%, transparent);
+  background: color-mix(in srgb, var(--ag-section) 11%, var(--color-surface));
+  color: var(--ag-section);
+  box-shadow: 0 2px 6px -3px color-mix(in srgb, var(--ag-section) 45%, transparent);
+  /* Outlined like the rail's icons (they were filled black inside). */
+  fill: none;
+  stroke-width: 1.9;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* Page 2's headings: room for the framed icon. */
+.mobileMarketCard .mobileMarketBlockTitle {
+  gap: 10px;
+}
+
+/* Owner 10.10: the buttons in one frame of one colour, a little further
+   left. */
+.mobileSectionRail {
+  position: fixed;
+  z-index: 800;
+  top: 50%;
+  /* Owner 11.10: almost flush with the window's left edge, on every page. */
+  left: 10px;
+  transform: translateY(-50%);
+  display: grid;
+  gap: 9px;
+  /* Owner 10.10: a "liquid glass" frame, like the new iPhones — a
+     see-through, blurred and brightened pane with a light edge and a sheen
+     on top. */
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  border-radius: 20px;
+  background: linear-gradient(160deg, rgba(255, 255, 255, 0.62) 0%, rgba(255, 255, 255, 0.28) 55%, rgba(255, 255, 255, 0.45) 100%);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  backdrop-filter: blur(20px) saturate(180%);
+  padding: 8px;
+  box-shadow:
+    inset 0 1px 1px rgba(255, 255, 255, 0.9),
+    inset 0 -1px 1px rgba(255, 255, 255, 0.35),
+    inset 0 0 0 0.5px rgba(22, 43, 72, 0.06),
+    0 12px 32px -12px rgba(22, 43, 72, 0.32),
+    0 2px 6px rgba(22, 43, 72, 0.06);
+  transition: box-shadow 0.2s ease;
+}
+
+.mobileSectionRail::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: radial-gradient(120% 45% at 30% 0%, rgba(255, 255, 255, 0.75), transparent 70%);
+  pointer-events: none;
+}
+
+.mobileSectionRail button {
+  z-index: 1;
+}
+
+.mobileSectionRail:hover,
+.mobileSectionRail:focus-within {
+  box-shadow:
+    inset 0 1px 1px rgba(255, 255, 255, 0.95),
+    inset 0 -1px 1px rgba(255, 255, 255, 0.4),
+    inset 0 0 0 0.5px rgba(22, 43, 72, 0.08),
+    0 16px 36px -12px rgba(22, 43, 72, 0.4),
+    0 2px 6px rgba(22, 43, 72, 0.08);
+}
+
+.mobileSectionRail[hidden] {
+  display: none;
+}
+
+.mobileSectionRail button {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border: var(--rule-thin) solid color-mix(in srgb, var(--ag-section) 30%, var(--color-rule));
+  border-radius: 11px;
+  background: rgba(255, 255, 255, 0.78);
+  color: var(--ag-section);
+  font: inherit;
+  padding: 0;
+  box-shadow: 0 3px 8px -3px rgba(22, 43, 72, 0.28), 0 1px 2px rgba(22, 43, 72, 0.08);
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.mobileSectionRail button:hover,
+.mobileSectionRail button:focus-visible {
+  border-color: var(--ag-section);
+  background: color-mix(in srgb, var(--ag-section) 10%, var(--color-surface));
+  box-shadow: 0 6px 14px -5px color-mix(in srgb, var(--ag-section) 55%, transparent), 0 1px 2px rgba(22, 43, 72, 0.1);
+}
+
+/* The section in view: filled with its colour. */
+.mobileSectionRail button.isCurrent {
+  border-color: var(--ag-section);
+  background: var(--ag-section);
+  color: #fff;
+  box-shadow: 0 6px 14px -5px color-mix(in srgb, var(--ag-section) 70%, transparent);
+}
+
+.mobileSectionRail svg {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* The name, beside the icon on hover. */
+.mobileSectionRail span {
+  position: absolute;
+  top: 50%;
+  left: calc(100% + 18px);
+  border: var(--rule-thin) solid color-mix(in srgb, var(--ag-section) 35%, var(--color-rule));
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  color: var(--ag-section);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  line-height: 1.2;
+  white-space: nowrap;
+  padding: 6px 10px;
+  box-shadow: 0 6px 16px -6px rgba(22, 43, 72, 0.35);
+  opacity: 0;
+  pointer-events: none;
+  transform: translate(-4px, -50%);
+  transition: opacity 0.15s ease, transform 0.15s ease;
+}
+
+.mobileSectionRail button:hover span,
+.mobileSectionRail button:focus-visible span {
+  opacity: 1;
+  transform: translate(0, -50%);
+}
+
+@media (max-width: 1359px) {
+  .mobileSectionRail {
+    display: none;
+  }
+}
+
+/* Favourites: a card is dragged anywhere in the bar (owner 2026-10-09). */
+.mobileFavoritesBar .mobileMarketFavoriteItem[draggable="true"] {
+  cursor: grab;
+}
+
+.mobileFavoritesBar .mobileMarketFavoriteItem.isDragging {
+  opacity: 0.4;
+}
+
+.mobileFavoritesBar .mobileMarketFavoriteItem.isDragging .mobileMarketFavorite {
+  border-style: dashed;
+}
+
+/* Page 1 (owner 2026-10-10): the link's portal is told by the link — its
+   logo next to "Link ogłoszenia"; the portals taken are listed under the
+   field. */
+.mobileLinkSourceBadge {
+  display: inline-flex;
+  align-items: center;
+  height: 28px;
+  border: var(--rule-thin) solid var(--color-rule);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  padding: 0 10px;
+  box-shadow: 0 2px 6px -3px rgba(22, 43, 72, 0.3);
+}
+
+.mobileLinkSourceBadge[hidden] {
+  display: none;
+}
+
+.mobileLinkSourceBadge img {
+  display: block;
+  max-width: 110px;
+  height: 16px;
+  object-fit: contain;
+}
+
+.mobileLinkPortals {
+  margin: 6px 0 0;
+  color: var(--color-muted);
+  font-size: 0.75rem;
+  line-height: 1.4;
+}
+
+/* Page 3: the results card's heading over its check line. */
+.mobileMonitoringResults > .mobileMarketBlockTitle {
+  margin-bottom: 0;
+}
+
+/* Page 3: the car's name keeps its own letters (not the blocks' capitals). */
+.mobileMonitoringHead .mobileMarketBlockTitle {
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+/* Owner 11.10: the rail a touch smaller (buttons 36 px, icons 18 px) and its
+   colours a touch duller. */
+.mobileSectionRail {
+  gap: 8px;
+  padding: 7px;
+  border-radius: 18px;
+}
+
+.mobileSectionRail button {
+  border-radius: 10px;
+  filter: saturate(0.72) brightness(1.04);
+}
+
+/* Moving to the platform (2026-10-15): the copy button under the history and its message. */
+.mobileHistoryExportStatus {
+  margin: var(--space-xs) 0 0;
+  color: var(--color-muted);
+  font-size: var(--text-sm);
+}
+
+.mobileHistoryExportText {
+  display: block;
+  width: 100%;
+  margin-top: var(--space-xs);
+  font: inherit;
+  font-size: var(--text-xs);
+}

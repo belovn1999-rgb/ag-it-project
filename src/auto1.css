@@ -1,0 +1,435 @@
+.auto1App {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 340px;
+  gap: 18px;
+  align-items: stretch;
+}
+
+.auctionHeaderControls {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.auctionLanguage {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  border: 1px solid #c9d5e1;
+  border-radius: 8px;
+  background: #fff;
+  padding: 3px;
+}
+
+.auctionLanguage button {
+  appearance: none;
+  border: 0;
+  border-radius: 5px;
+  background: transparent;
+  color: #526173;
+  padding: 6px 8px;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 900;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.auctionLanguage button:hover,
+.auctionLanguage button:focus-visible,
+.auctionLanguage button.isActive {
+  background: #005b82;
+  color: #fff;
+  outline: none;
+}
+
+.auto1Main,
+.auto1Side,
+.auto1Preview {
+  border: 1px solid #d5e0ea;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 12px 28px rgba(15, 35, 52, 0.06);
+}
+
+.auto1Main {
+  display: grid;
+  gap: 18px;
+  padding: 24px;
+}
+
+.auto1Intro {
+  max-width: 760px;
+}
+
+.auto1Intro h1 {
+  margin: 0;
+  color: #102033;
+  font-size: clamp(32px, 5vw, 54px);
+  line-height: 1;
+  letter-spacing: 0;
+}
+
+.auto1Intro p:last-child {
+  max-width: 680px;
+  margin: 10px 0 0;
+  color: #526173;
+  font-size: 18px;
+  line-height: 1.45;
+  font-weight: 700;
+}
+
+.auto1Drop {
+  display: grid;
+  place-items: center;
+  gap: 10px;
+  min-height: 230px;
+  border: 2px dashed #9db4c7;
+  border-radius: 8px;
+  background: #f8fbfd;
+  padding: 26px;
+  text-align: center;
+  cursor: pointer;
+  transition:
+    border-color 160ms ease,
+    background 160ms ease,
+    transform 160ms ease;
+}
+
+.auto1Drop:hover,
+.auto1Drop.isDragging {
+  border-color: #005b82;
+  background: #eef8fb;
+  transform: translateY(-1px);
+}
+
+.auto1Drop input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.auto1DropIcon {
+  display: grid;
+  place-items: center;
+  width: 74px;
+  height: 74px;
+  border-radius: 8px;
+  background: #005b82;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 900;
+}
+
+.auto1Drop strong {
+  color: #102033;
+  font-size: 22px;
+  line-height: 1.2;
+}
+
+.auto1Drop small {
+  max-width: 520px;
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.auto1Actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.primaryButton,
+.secondaryButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  border: 1px solid #005b82;
+  border-radius: 8px;
+  padding: 11px 16px;
+  font-size: 14px;
+  font-weight: 900;
+  cursor: pointer;
+}
+
+.primaryButton {
+  background: #005b82;
+  color: #fff;
+}
+
+.primaryButton:hover,
+.primaryButton:focus-visible {
+  background: #007c89;
+  border-color: #007c89;
+}
+
+.primaryButton:disabled {
+  border-color: #cbd5e1;
+  background: #e2e8f0;
+  color: #64748b;
+  cursor: not-allowed;
+}
+
+.secondaryButton {
+  background: #fff;
+  color: #005b82;
+  text-decoration: none;
+}
+
+.secondaryButton.isDisabled {
+  border-color: #cbd5e1;
+  color: #94a3b8;
+  pointer-events: none;
+}
+
+.auto1Progress {
+  display: grid;
+  gap: 8px;
+}
+
+.auto1ProgressBar {
+  height: 10px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: #e2e8f0;
+}
+
+.auto1ProgressBar span {
+  display: block;
+  width: 0;
+  height: 100%;
+  border-radius: inherit;
+  background: #005b82;
+  transition: width 180ms ease;
+}
+
+.auto1Progress p {
+  margin: 0;
+  color: #475569;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.auto1Side {
+  display: grid;
+  align-content: start;
+  gap: 12px;
+  padding: 22px;
+}
+
+.auto1Side h2,
+.auto1Preview h2 {
+  margin: 0;
+  color: #102033;
+  font-size: 24px;
+  line-height: 1.18;
+}
+
+.auto1HistoryHeader {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.auto1HistoryHeader .eyebrow {
+  margin-bottom: 4px;
+}
+
+.auto1HistoryHeader > span {
+  flex: 0 0 auto;
+  border-radius: 999px;
+  background: #e8f3f7;
+  color: #005b82;
+  padding: 5px 9px;
+  font-size: 12px;
+  font-weight: 900;
+}
+
+.auto1HistoryHint,
+.auto1HistoryEmpty {
+  margin: 0;
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.auto1HistoryList {
+  display: grid;
+  gap: 9px;
+  max-block-size: min(42vh, 420px);
+  overflow: auto;
+}
+
+.auto1HistoryEmpty {
+  border: 1px dashed #cbd5e1;
+  border-radius: 8px;
+  background: #f8fbfd;
+  padding: 18px 14px;
+  text-align: center;
+}
+
+.auto1HistoryItem {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 10px;
+  align-items: center;
+  border: 1px solid #d5e0ea;
+  border-radius: 8px;
+  background: #f8fbfd;
+  padding: 11px 10px 11px 12px;
+}
+
+.auto1HistoryInfo {
+  min-width: 0;
+}
+
+.auto1HistoryInfo strong,
+.auto1HistoryInfo span {
+  display: block;
+}
+
+.auto1HistoryInfo strong {
+  overflow: hidden;
+  color: #102033;
+  font-size: 13px;
+  line-height: 1.3;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.auto1HistoryInfo span {
+  margin-top: 3px;
+  color: #64748b;
+  font-size: 11px;
+  line-height: 1.35;
+}
+
+.auto1HistoryDownload {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 34px;
+  border: 1px solid #b8cbd9;
+  border-radius: 8px;
+  background: #fff;
+  color: #005b82;
+  padding: 7px 10px;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 900;
+  cursor: pointer;
+}
+
+.auto1HistoryDownload:hover,
+.auto1HistoryDownload:focus-visible {
+  border-color: #005b82;
+  background: #eef8fb;
+}
+
+.auto1HistoryDownload:disabled {
+  cursor: wait;
+  opacity: 0.6;
+}
+
+.auto1HistoryActions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.auto1HistoryIconButton {
+  display: inline-grid;
+  place-items: center;
+  width: 34px;
+  min-height: 34px;
+  padding: 0;
+  border: 1px solid #b8cbd9;
+  border-radius: 8px;
+  background: #fff;
+  color: #8a6d00;
+  font: inherit;
+  font-size: 17px;
+  cursor: pointer;
+}
+
+.auto1HistoryIconButton:hover,
+.auto1HistoryIconButton:focus-visible,
+.auto1HistoryIconButton.isPinned {
+  border-color: #c4a000;
+  background: #fff8db;
+}
+
+.auto1HistoryIconButton.isDelete {
+  color: #b42318;
+}
+
+.auto1Preview {
+  display: grid;
+  gap: 0;
+  margin-top: 18px;
+  overflow: hidden;
+}
+
+.auto1PreviewHeader {
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+  align-items: center;
+  border-bottom: 1px solid #d5e0ea;
+  padding: 16px 18px;
+}
+
+.auto1PreviewHeader span {
+  color: #64748b;
+  font-size: 13px;
+  font-weight: 700;
+  text-align: right;
+}
+
+.auto1Preview iframe {
+  width: 100%;
+  height: 680px;
+  border: 0;
+  background: #f8fbfd;
+}
+
+@media (max-width: 900px) {
+  .auctionHeaderControls {
+    justify-content: flex-start;
+  }
+
+  .auto1App {
+    grid-template-columns: 1fr;
+  }
+
+  .auto1Preview iframe {
+    height: 560px;
+  }
+}
+
+@media (max-width: 560px) {
+  .auto1Main,
+  .auto1Side {
+    padding: 18px;
+  }
+
+  .auto1Actions {
+    display: grid;
+  }
+
+  .auto1PreviewHeader {
+    display: grid;
+  }
+
+  .auto1PreviewHeader span {
+    text-align: left;
+  }
+}

@@ -1,0 +1,1500 @@
+/* Page 2 "Analiza" — design audit of 03.10.2026 (items 17–28, see
+   docs/PROJECT-MOBILE.md). Loaded after the other stylesheets, so these rules
+   win on source order. Page 3 "Monitoring" is not touched. */
+
+/* 17. Readable grey text (4.5:1 even on the page background) and nothing
+   under 12px, as on page 1. */
+.mobileMarketAnalysisView {
+  --color-soft: oklch(52% 0.03 248);
+  --text-xs: 0.75rem;
+}
+
+/* 17. Market colours as text: mobile.de orange and AutoScout24 olive were
+   3:1; their text is a shade darker (5:1). Dots and lines keep the colours. */
+.mobileMarketAnalysisView .mobileMarketKeyTick.isMobile,
+.mobileMarketAnalysisView .mobileMarketPanel.isMobile .mobileMarketPanelHead b,
+.mobileMarketAnalysisView .mobileMarketPointTooltip b.isMobile {
+  color: #b84f00;
+}
+
+.mobileMarketAnalysisView .mobileMarketKeyTick.isAutoscout,
+.mobileMarketAnalysisView .mobileMarketPanel.isAutoscout .mobileMarketPanelHead b,
+.mobileMarketAnalysisView .mobileMarketPointTooltip b.isAutoscout {
+  color: #7a6600;
+}
+
+/* Other markets' medians: full strength, the dashed line says "guide". */
+.mobileMarketAnalysisView .mobileMarketKeyTick.isGuide {
+  opacity: 1;
+}
+
+/* The comparison strip's medians in their row's colour, a shade darker. */
+.mobileMarketAnalysisView .mobileMarketCompareTrack b {
+  color: color-mix(in srgb, var(--row) 70%, #000);
+}
+
+/* "Kopiuj raport / listę" while the picture is drawn: full contrast, the
+   waiting is shown by the cursor and three dots, not by a faded button. */
+.mobileMarketAnalysisView .mobileMarketImportClear.isPreparing {
+  opacity: 1;
+}
+
+.mobileMarketAnalysisView .mobileMarketImportClear.isPreparing::after {
+  content: " …";
+}
+
+/* 19. Chart labels: 12px, not 10–11px. */
+.mobileMarketAnalysisView .mobileMarketPanel .mobileMarketKeyTick,
+.mobileMarketAnalysisView .mobileMarketCompareAxis em,
+.mobileMarketAnalysisView .mobileMarketCompareTrack b,
+.mobileMarketAnalysisView .mobileMarketGrossNote {
+  font-size: 0.75rem;
+}
+
+.mobileMarketSearchCard .agSpecKicker,
+.mobileMarketSearchCard .agSpecColumn h4,
+.mobileMarketSearchCard .agSpecColumn dt,
+.mobileMarketSearchCard .agSpecText {
+  font-size: 0.75rem;
+}
+
+@media (max-width: 720px) {
+  .mobileMarketAnalysisView .mobileMarketKeyTick {
+    font-size: 0.75rem;
+  }
+}
+
+/* 21. Highest / lowest: an arrow as well as the colour. */
+.mobileMarketToneMark {
+  margin-right: 4px;
+  font-size: 0.8em;
+  vertical-align: 0.1em;
+}
+
+.mobileMarketToneLegend {
+  margin: var(--space-xs) 0 0;
+  color: var(--color-muted);
+  font-size: var(--text-xs);
+  font-weight: 600;
+}
+
+/* 24. Złoty first: the price in Poland is the cell's main line (its colour
+   is the comparison's), the ad's euro price under it. */
+.mobileMarketStatsRow b .mobileMarketStatsTurnkey {
+  display: block;
+}
+
+.mobileMarketStatsRow b .mobileMarketStatsTurnkey small {
+  font-size: var(--text-xs);
+  font-weight: 700;
+}
+
+.mobileMarketStatsRow b .mobileMarketStatsAdPrice {
+  display: block;
+  margin-top: 2px;
+  color: var(--color-muted);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  white-space: normal;
+}
+
+/* 27. The market's name has room in the first column, and the whole table
+   still fits its card at 1024px (the columns' minimums add up to ~900px). */
+.mobileMarketStatsTable.isCompared .mobileMarketStatsRow {
+  grid-template-columns: minmax(120px, 0.85fr) minmax(64px, 0.55fr) repeat(3, minmax(122px, 1.4fr)) minmax(150px, 1.4fr) minmax(76px, 0.65fr) minmax(104px, 0.85fr);
+}
+
+.mobileMarketStatsTable.isCompared .mobileMarketStatsRow > * {
+  padding-inline: 10px;
+}
+
+.mobileMarketStatsSource {
+  white-space: nowrap;
+}
+
+@media (max-width: 72rem) {
+  .mobileMarketStatsTable.isCompared .mobileMarketStatsRow b {
+    font-size: var(--text-base);
+  }
+}
+
+/* 20. "Aktualne oferty" fits its card: the columns keep their shares of the
+   card's width (no 980px minimum), long names and the ad's own price wrap,
+   the link column is just its icon (header "Link"). Narrow screens scroll. */
+.mobileMarketAnalysisView .mobileMarketOffersTable {
+  min-width: 0;
+}
+
+@media (max-width: 60rem) {
+  .mobileMarketAnalysisView .mobileMarketOffersTable {
+    min-width: 760px;
+  }
+}
+
+.mobileMarketAnalysisView .mobileMarketOffersTable .mobileMarketTableTitle b,
+.mobileMarketAnalysisView .mobileMarketOffersTable .mobileMarketTableTitle small,
+.mobileMarketAnalysisView .mobileMarketOffersTable td.isNum small {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+/* Row numbers up to 999 fit their column. */
+.mobileMarketAnalysisView .mobileMarketOffersTable th:nth-child(1) { width: 5.5%; }
+.mobileMarketAnalysisView .mobileMarketOffersTable th:nth-child(2) { width: 29.5%; }
+
+/* "Analiza rynków": the "− / +" on every country chip is always visible
+   (it was shown only on hover), 22px, with room between the chips. */
+.mobileMarketAnalysisView .mobileMarketChip .agMarketToggle {
+  width: 22px;
+  height: 22px;
+  font-size: 15px;
+  opacity: 1;
+}
+
+.mobileMarketAnalysisView .mobileMarketSourcesList {
+  column-gap: 14px;
+}
+
+/* ---- B20 (04.10): "Cena a parametry" — the median price by the open
+   parameters, one small table each, two side by side on a wide card ---- */
+.mobileMarketSegmentsLead {
+  margin: var(--space-xs) 0 var(--space-md);
+  color: var(--color-muted);
+  font-size: var(--text-sm);
+  line-height: 1.5;
+}
+
+.mobileMarketSegments {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+  gap: var(--space-lg) var(--space-xl);
+  align-items: start;
+}
+
+.mobileMarketSegmentScroll {
+  min-width: 0;
+  overflow-x: auto;
+}
+
+.mobileMarketSegmentTable {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--text-sm);
+  font-variant-numeric: tabular-nums;
+}
+
+.mobileMarketSegmentTable caption {
+  padding-bottom: var(--space-xs);
+  color: var(--color-ink);
+  font-weight: 800;
+  text-align: left;
+}
+
+.mobileMarketSegmentTable th,
+.mobileMarketSegmentTable td {
+  border-top: var(--rule-thin) solid var(--color-rule-soft);
+  padding: 6px var(--space-sm);
+  text-align: left;
+  vertical-align: top;
+}
+
+.mobileMarketSegmentTable thead th {
+  border-top: 0;
+  color: var(--color-muted);
+  font-size: var(--text-xs);
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.mobileMarketSegmentTable tbody th {
+  color: var(--color-ink);
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.mobileMarketSegmentTable .isNum {
+  text-align: right;
+}
+
+.mobileMarketSegmentTable td b {
+  display: block;
+  color: var(--color-ink);
+  white-space: nowrap;
+}
+
+.mobileMarketSegmentTable td small {
+  display: block;
+  color: var(--color-muted);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.mobileMarketSegmentTable td.isBelow small span,
+.mobileMarketOffersTable td.isBelow {
+  color: var(--color-success);
+  font-weight: 800;
+}
+
+.mobileMarketSegmentTable td.isAbove small span,
+.mobileMarketOffersTable td.isAbove {
+  color: #b84f00;
+  font-weight: 800;
+}
+
+.mobileMarketSegmentTable td.isFew b,
+.mobileMarketSegmentTable td.isEmpty {
+  color: var(--color-soft);
+}
+
+/* ---- B21 (04.10): "Aktualne oferty" — search, the columns the search
+   leaves open, 2–3 offers compared side by side ---- */
+.mobileMarketTableFind {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  margin-bottom: var(--space-sm);
+}
+
+.mobileMarketTableSearch {
+  box-sizing: border-box;
+  flex: 0 1 360px;
+  min-width: 0;
+  min-height: 36px;
+  border: var(--rule-thin) solid var(--color-field);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  color: var(--color-ink);
+  padding: 0 var(--space-sm);
+  font: inherit;
+  font-size: var(--text-sm);
+}
+
+.mobileMarketTableSearch:focus-visible,
+.mobileMarketOffersTable .mobileMarketPickCol input:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 1px;
+}
+
+.mobileMarketTableFindCount {
+  color: var(--color-muted);
+  font-size: var(--text-sm);
+  font-weight: 700;
+}
+
+.mobileMarketTableNoMatch {
+  margin: 0 0 var(--space-sm);
+  color: var(--color-muted);
+  font-size: var(--text-sm);
+}
+
+.mobileMarketTableNoMatch[hidden],
+.mobileMarketOffersTable tr[hidden] {
+  display: none;
+}
+
+.mobileMarketOffersTable th.mobileMarketPickCol {
+  padding-left: 2px;
+  padding-right: 2px;
+  font-size: 10px;
+  letter-spacing: 0;
+  text-align: center;
+}
+
+.mobileMarketOffersTable td.mobileMarketPickCol {
+  text-align: center;
+}
+
+.mobileMarketOffersTable .mobileMarketPickCol input {
+  width: 18px;
+  height: 18px;
+  margin: 0;
+  accent-color: var(--color-brand);
+  cursor: pointer;
+}
+
+.mobileMarketOffersTable .mobileMarketPickCol input:disabled {
+  cursor: not-allowed;
+  opacity: 0.35;
+}
+
+/* The report fits the table to its page; the screen scrolls it. */
+.isReportCapture .mobileMarketOffersTable {
+  min-width: 0 !important;
+}
+
+.mobileMarketCarCompare {
+  margin-bottom: var(--space-md);
+  border: var(--rule-thin) solid var(--color-primary-rule);
+  border-radius: var(--radius-card);
+  background: var(--color-surface-tint);
+  padding: var(--space-md);
+}
+
+.mobileMarketCarCompareHead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-xs) var(--space-md);
+  margin-bottom: var(--space-sm);
+}
+
+.mobileMarketCarCompareHead strong {
+  color: var(--color-ink);
+}
+
+.mobileMarketCarCompareHead span {
+  flex: 1 1 auto;
+  color: var(--color-muted);
+  font-size: var(--text-sm);
+}
+
+.mobileMarketCarCompareScroll {
+  overflow-x: auto;
+}
+
+.mobileMarketCarCompareTable {
+  width: 100%;
+  min-width: 520px;
+  border-collapse: collapse;
+  table-layout: fixed;
+  font-size: var(--text-sm);
+  font-variant-numeric: tabular-nums;
+}
+
+.mobileMarketCarCompareTable th,
+.mobileMarketCarCompareTable td {
+  border-top: var(--rule-thin) solid var(--color-rule-soft);
+  padding: 6px var(--space-sm);
+  text-align: left;
+  vertical-align: top;
+}
+
+.mobileMarketCarCompareTable thead th {
+  position: relative;
+  border-top: 0;
+  padding-right: 30px;
+  color: var(--color-ink);
+  font-weight: 800;
+}
+
+.mobileMarketCarCompareTable thead th:first-child {
+  width: 22%;
+}
+
+.mobileMarketCarCompareTable thead th small {
+  display: block;
+  color: var(--color-muted);
+  font-size: var(--text-xs);
+  font-weight: 600;
+}
+
+.mobileMarketCarCompareTable thead th button {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  width: 24px;
+  height: 24px;
+  border: var(--rule-thin) solid transparent;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--color-muted);
+  font-size: 16px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.mobileMarketCarCompareTable thead th button:hover {
+  border-color: var(--color-error);
+  color: var(--color-error);
+}
+
+.mobileMarketCarCompareTable tbody th {
+  color: var(--color-muted);
+  font-size: var(--text-xs);
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.mobileMarketCarCompareTable td {
+  color: var(--color-ink);
+  font-weight: 700;
+}
+
+.mobileMarketCarCompareTable td small {
+  display: block;
+  color: var(--color-muted);
+  font-size: var(--text-xs);
+  font-weight: 600;
+}
+
+.mobileMarketCarCompareTable td .mobileMarketCheapest {
+  color: var(--color-success);
+  font-weight: 800;
+}
+
+@media (max-width: 48rem) {
+  .mobileMarketTableFind {
+    flex-wrap: wrap;
+  }
+
+  .mobileMarketTableSearch {
+    flex-basis: 100%;
+  }
+}
+
+.mobileMarketTableFindHint {
+  margin-left: auto;
+  color: var(--color-muted);
+  font-size: var(--text-xs);
+  font-weight: 600;
+}
+
+/* Narrow columns: their headings wrap instead of being cut. */
+.mobileMarketAnalysisView .mobileMarketOffersTable th,
+.mobileMarketAnalysisView .mobileMarketOffersTable th button {
+  white-space: normal;
+  line-height: 1.2;
+  vertical-align: bottom;
+}
+
+.mobileMarketAnalysisView .mobileMarketOffersTable thead th,
+.mobileMarketAnalysisView .mobileMarketOffersTable thead th button {
+  font-size: 11px;
+  letter-spacing: 0.02em;
+}
+
+.mobileMarketOffersTable td.mobileMarketSellerCell small {
+  display: block;
+  color: var(--color-muted);
+  font-size: var(--text-xs);
+  font-weight: 600;
+}
+
+/* ---- 05.10 (owner) -------------------------------------------------------- */
+
+/* The car from the link: a yellow diamond on the chart, its price written on
+   the price scale in yellow (not over the dots). */
+.mobileMarketCar i {
+  background: #ffcc00;
+  box-shadow: 0 0 0 2px var(--color-ink);
+}
+
+.mobileMarketLegend .isCar i {
+  background: #ffcc00;
+  box-shadow: 0 0 0 1.5px var(--color-ink);
+}
+
+.mobileMarketTick.isCarPrice {
+  z-index: 4;
+  left: 4px;
+  width: 78px;
+  box-sizing: border-box;
+  border-radius: 4px;
+  background: #ffd84d;
+  color: var(--color-ink);
+  font-weight: 800;
+  padding: 1px 5px;
+}
+
+/* Statistics: the cheapest green, the dearest red, the median blue — the
+   chart's colours; the ▲▼ of the market comparison stay neutral. */
+.mobileMarketStatsRow b.isCheapest {
+  color: var(--color-success);
+}
+
+.mobileMarketStatsRow b.isDearest {
+  color: var(--color-error);
+}
+
+.mobileMarketStatsRow b.isMedianPrice,
+.mobileMarketStatsRow b.isRangePrice {
+  color: #1d5fd0;
+}
+
+.mobileMarketStatsRow b:is(.isCheapest, .isDearest, .isMedianPrice, .isRangePrice) .mobileMarketToneMark {
+  color: var(--color-ink);
+  opacity: 0.55;
+}
+
+/* The categories of the search ("Nadwozie i silnik", "Wyposażenie"…) unlike
+   the fields under them: larger, heavier, navy, a rule under them. */
+.mobileSearchSummary .agSpecColumn h4,
+.mobileMarketAnalysisView .agSpecColumn h4 {
+  padding-bottom: 4px;
+  border-bottom: var(--rule-thin) solid var(--color-rule);
+  color: oklch(0.335 0.073 240);
+  font-size: 0.8125rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+}
+
+.mobileSearchSummary .agSpecColumn dt,
+.mobileMarketAnalysisView .agSpecColumn dt {
+  font-weight: 500;
+}
+
+/* "Aktualne oferty": the country's total large with a thin rule under it;
+   every portal's count the same smaller size, the numbers in one column. */
+.agMarketColumnTotal {
+  margin-bottom: 2px;
+  padding-bottom: 4px;
+  border-bottom: var(--rule-thin) solid var(--color-rule);
+  font-size: 0.8125rem;
+}
+
+.agMarketColumnTotal b {
+  font-size: 1.25rem;
+}
+
+.mobileSearchSummaryFoot .agMarketColumn .mobileSearchCountMarket,
+.mobileSearchSummaryFoot .agMarketColumn .mobileSearchCountMarket.isMain,
+.mobileSearchSummaryFoot .agMarketColumn.isOff .mobileSearchCountMarket.isMain {
+  flex-wrap: nowrap;
+  padding: 3px 6px;
+}
+
+.mobileSearchSummaryFoot .agMarketColumn .mobileSearchCountMarket strong,
+.mobileSearchSummaryFoot .agMarketColumn .mobileSearchCountMarket.isMain strong {
+  font-size: 0.875rem;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+.mobileSearchSummaryFoot .agMarketColumn .agBrandLink,
+.mobileSearchSummaryFoot .agMarketColumn .isMain .agBrandLink {
+  min-height: 26px;
+}
+
+.mobileSearchSummaryFoot .agMarketColumn .agBrandLink img,
+.mobileSearchSummaryFoot .agMarketColumn .isMain .agBrandLink img {
+  height: 14px;
+}
+
+/* Copying refused by the browser: the finished picture in a window, copied
+   from there (button or right click). */
+.mobileReportCopyDialog {
+  width: min(1100px, 94vw);
+  max-height: 92vh;
+  padding: 0;
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 20px 60px rgb(0 0 0 / 0.35);
+}
+
+.mobileReportCopyDialog::backdrop {
+  background: rgb(15 23 42 / 0.55);
+}
+
+.mobileReportCopyBar {
+  position: sticky;
+  top: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-bottom: var(--rule-thin) solid var(--color-rule);
+  background: var(--color-surface);
+  padding: 12px 16px;
+}
+
+.mobileReportCopyBar p {
+  flex: 1;
+  margin: 0;
+  color: var(--color-ink);
+  font-size: 0.8125rem;
+  line-height: 1.4;
+}
+
+.mobileReportCopyDialog img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* 05.10 (owner): "Cena a parametry" opens and closes on its title; "Cena a
+   przebieg" first, a row per market; every table ruled like a table. */
+.mobileMarketSegmentsCard > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm);
+  cursor: pointer;
+  list-style: none;
+}
+
+.mobileMarketSegmentsCard > summary::-webkit-details-marker {
+  display: none;
+}
+
+.mobileMarketSegmentsCard > summary .agBlockTitle {
+  margin: 0;
+}
+
+.mobileMarketSegmentsToggle::after {
+  content: "";
+  display: block;
+  width: 9px;
+  height: 9px;
+  border-right: 2px solid var(--color-ink);
+  border-bottom: 2px solid var(--color-ink);
+  transform: rotate(45deg) translate(-2px, -2px);
+  transition: transform 0.15s ease;
+}
+
+.mobileMarketSegmentsCard[open] .mobileMarketSegmentsToggle::after {
+  transform: rotate(-135deg) translate(-2px, -2px);
+}
+
+.mobileMarketSegmentsCard[open] > summary {
+  margin-bottom: var(--space-md);
+}
+
+.mobileMarketMileageTable {
+  margin-bottom: var(--space-lg);
+}
+
+.mobileMarketSegmentTable.isRuled {
+  border: var(--rule-thin) solid var(--color-rule);
+  border-collapse: collapse;
+}
+
+.mobileMarketSegmentTable.isRuled th,
+.mobileMarketSegmentTable.isRuled td {
+  border: var(--rule-thin) solid var(--color-rule);
+}
+
+.mobileMarketSegmentTable.isRuled thead th {
+  background: color-mix(in srgb, var(--color-brand) 6%, var(--color-surface));
+}
+
+.mobileMarketSegmentTable.isRuled tbody th {
+  background: color-mix(in srgb, var(--color-ink) 3%, var(--color-surface));
+}
+
+.mobileMarketSegmentTable.isRuled caption {
+  padding-bottom: 6px;
+}
+
+/* The "na gotowo" footnote: one item per line. */
+.mobileMarketAxisNote.isTurnkey {
+  line-height: 1.55;
+}
+
+/* 05.10: the copy window's buttons wrap under the reason on a narrow window. */
+.mobileReportCopyBar {
+  flex-wrap: wrap;
+}
+
+.mobileReportCopyBar p {
+  min-width: min(100%, 420px);
+}
+
+.mobileReportCopyActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+/* A long header word (RU "Объявлений") breaks at its soft hyphen. */
+.mobileMarketStatsRow.isHead > span {
+  hyphens: manual;
+}
+
+/* Ruled tables need their full width: two side by side, not three. */
+.mobileMarketSegmentsCard .mobileMarketSegments {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr));
+}
+
+/* ---- 05.10 (owner) ---------------------------------------------------- */
+/* The price scale: the currency under the number, inside the scale. */
+.mobileMarketTick .mobileMarketTickUnit {
+  display: block;
+  font-size: 0.85em;
+  line-height: 1.05;
+}
+
+/* "Aktualne oferty": the country's head switches it — no knob. */
+.agMarketColumnHead.isToggle {
+  width: 100%;
+  border: 0;
+  background: none;
+  color: inherit;
+  cursor: pointer;
+  font: inherit;
+  padding: 0;
+  text-align: left;
+}
+
+.agMarketColumnHead.isToggle:hover .agMarketColumnName {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.agMarketColumnHead.isToggle:focus-visible {
+  border-radius: 4px;
+  outline: 2px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+/* The offer list: one sort control; the country's flag after the town. */
+.mobileMarketSortPick {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--color-muted);
+  font-size: var(--text-sm);
+  font-weight: 700;
+}
+
+.mobileMarketSortPick select {
+  min-height: 32px;
+  border: var(--rule-thin) solid var(--color-rule);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  color: var(--color-ink);
+  font: inherit;
+  font-weight: 700;
+  padding: 0 8px;
+}
+
+.mobileMarketPlaceFlag {
+  display: inline-flex;
+  margin-left: 6px;
+  vertical-align: -1px;
+}
+
+.mobileMarketPlaceFlag .agFlag {
+  border-radius: 2px;
+  box-shadow: 0 0 0 0.5px rgb(0 0 0 / 0.25);
+}
+
+/* 05.10 (owner): every block's heading like "Statystyki" — icon, 15px,
+   600, capitals. */
+.mobileMarketAnalysisView .mobileMarketCard .agBlockTitle {
+  font-weight: 600;
+}
+
+.mobileMarketSummaryCard .agBlockTitle,
+.mobileMarketSearchCard > .agBlockTitle {
+  margin-bottom: var(--space-sm);
+}
+
+/* 05.10 (owner): the linked car a little smaller, its yellow on the scale
+   only around the figure. */
+.mobileMarketCar i {
+  left: -7px;
+  top: -7px;
+  width: 14px;
+  height: 14px;
+  border-width: 2px;
+}
+
+.mobileMarketTick.isCarPrice {
+  left: auto;
+  right: calc(100% - 79px);
+  width: auto;
+  border-radius: 3px;
+  padding: 0 3px;
+}
+
+/* 05.10 (owner): the ad the search started from — a yellow diamond with its
+   price, on the favourite and by the report's title; a click opens the ad. */
+.mobileLinkedCarChip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 26px;
+  border: var(--rule-thin) solid #e6b800;
+  border-radius: 999px;
+  background: #fff6cc;
+  color: var(--color-ink);
+  font-size: 0.75rem;
+  font-weight: 800;
+  padding: 2px 9px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.mobileLinkedCarChip i {
+  width: 9px;
+  height: 9px;
+  border: 1.5px solid var(--color-ink);
+  background: #ffcc00;
+  transform: rotate(45deg);
+}
+
+.mobileLinkedCarChip b {
+  color: var(--color-muted);
+  font-weight: 700;
+}
+
+a.mobileLinkedCarChip:hover {
+  border-color: var(--color-ink);
+}
+
+.mobileMarketFavoriteItem .mobileLinkedCarChip {
+  margin-top: 4px;
+}
+
+.mobileMarketFavorite .mobileMarketFavoriteCar {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  width: max-content;
+  margin-top: 2px;
+  border-radius: 999px;
+  background: #fff6cc;
+  color: var(--color-ink);
+  font-weight: 800;
+  padding: 0 7px;
+}
+
+.mobileMarketFavoriteCar i {
+  width: 7px;
+  height: 7px;
+  border: 1.5px solid var(--color-ink);
+  background: #ffcc00;
+  transform: rotate(45deg);
+}
+
+/* ---- 05.10 (owner): expected auction price — a violet line 15 % under the
+   chart's median, switched on per chart by the button left of it. ---- */
+.mobileMarketAuctionLine {
+  position: absolute;
+  z-index: 2;
+  right: 18px;
+  left: 86px;
+  height: 0;
+  border-top: 2px dashed #7b3fe4;
+  pointer-events: none;
+}
+
+.mobileMarketKeyTick.isAuction {
+  color: #6a2fd1;
+  font-weight: 800;
+}
+
+.mobileMarketChartTools {
+  display: flex;
+  margin-bottom: var(--space-xs);
+}
+
+.mobileMarketPanelHead:has(.mobileAuctionToggle) {
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  column-gap: 8px;
+}
+
+.mobileMarketPanelHead .mobileAuctionToggle {
+  grid-row: span 2;
+}
+
+.mobileAuctionToggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 28px;
+  border: var(--rule-thin) solid var(--color-rule);
+  border-radius: 999px;
+  background: var(--color-surface);
+  color: var(--color-muted);
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.75rem;
+  font-weight: 800;
+  padding: 2px 10px 2px 4px;
+}
+
+.mobileAuctionToggle i {
+  position: relative;
+  width: 26px;
+  height: 16px;
+  border-radius: 8px;
+  background: #c9cfd8;
+  transition: background 0.12s ease;
+}
+
+.mobileAuctionToggle i::after {
+  content: "";
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #fff;
+  transition: left 0.12s ease;
+}
+
+.mobileAuctionToggle[aria-pressed="true"] {
+  border-color: #7b3fe4;
+  color: #6a2fd1;
+}
+
+.mobileAuctionToggle[aria-pressed="true"] i {
+  background: #7b3fe4;
+}
+
+.mobileAuctionToggle[aria-pressed="true"] i::after {
+  left: 12px;
+}
+
+.mobileAuctionToggle:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+.mobileMarketAxisNote.isAuction i {
+  display: inline-block;
+  width: 18px;
+  margin-right: 6px;
+  border-top: 2px dashed #7b3fe4;
+  vertical-align: middle;
+}
+
+@media (max-width: 60rem) {
+  .mobileMarketAuctionLine {
+    left: 68px;
+  }
+}
+
+/* 06.10: the report buttons beside "Odśwież dane". */
+.agSpecAside .mobileMarketReportActions {
+  order: -10;
+  display: inline-flex;
+  gap: 8px;
+  margin: 0;
+}
+
+/* 07.10 (owner): two report pictures — the search with the statistics, and
+   the chart with its footnote. The PDF keeps everything. */
+.isReportStats .mobileMarketChartCard,
+.isReportStats .mobileMarketSummaryCard,
+.isReportStats .mobileMarketOffersCard,
+.isReportChart .mobileMarketSearchCard,
+.isReportChart .mobileMarketStatsCard,
+.isReportChart .mobileMarketSegmentsCard,
+.isReportChart .mobileMarketSummaryCard,
+.isReportChart .mobileMarketOffersCard {
+  display: none !important;
+}
+
+/* 10.10 (audit): when the prices were read, by the title; older than two
+   days in yellow. The report has its own date in the AUTOGOOD line. */
+.agSpecDate.isDataAge {
+  font-size: var(--text-sm);
+  font-weight: 600;
+}
+
+.agSpecDate.isDataAge.isStale {
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #fff4cc;
+  color: #7a5400;
+}
+
+.isReportCapture .agSpecDate.isDataAge {
+  display: none;
+}
+
+/* 10.10 (audit): the manager's hint under the conclusion (not in the
+   client's picture), and the one year of all offers above the chart. */
+.mobileMarketConclusion p.mobileMarketConclusionHint {
+  margin-top: 4px;
+  padding-top: 8px;
+  border-top: 1px dashed var(--color-line, #d9dee7);
+  color: var(--color-muted);
+  font-size: var(--text-sm);
+  font-style: italic;
+}
+
+.mobileMarketChartTitleRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 14px;
+}
+
+.mobileMarketSingleYear {
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--color-surface-muted, #eef2f7);
+  color: var(--color-ink);
+  font-size: var(--text-sm);
+  font-weight: 800;
+}
+
+/* 10.10 (audit): on a phone the statistics are cards — one per market, the
+   column's name above each value — instead of a table scrolled sideways. */
+@media (max-width: 40rem) {
+  .mobileMarketStatsTable {
+    gap: 10px;
+    overflow: visible;
+    border-block: 0;
+  }
+
+  .mobileMarketStatsTable .mobileMarketStatsRow,
+  .mobileMarketStatsTable.isCompared .mobileMarketStatsRow,
+  .mobileMarketStatsTable.hasPolishShares .mobileMarketStatsRow {
+    min-width: 0;
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+    border: var(--rule-thin) solid var(--color-rule);
+    border-radius: 12px;
+  }
+
+  .mobileMarketStatsTable .mobileMarketStatsRow.isHead {
+    display: none;
+  }
+
+  .mobileMarketStatsTable .mobileMarketStatsRow > *,
+  .mobileMarketStatsTable.isCompared .mobileMarketStatsRow > * {
+    padding: 8px 12px;
+    border-left: 0;
+  }
+
+  .mobileMarketStatsTable .mobileMarketStatsRow > .mobileMarketStatsSource {
+    grid-column: 1 / -1;
+    border-bottom: var(--rule-thin) solid var(--color-rule);
+  }
+
+  .mobileMarketStatsTable .mobileMarketStatsRow b.isWide {
+    grid-column: 1 / -1;
+  }
+
+  .mobileMarketStatsTable .mobileMarketStatsRow b[data-label]::before {
+    content: attr(data-label);
+    display: block;
+    margin-bottom: 2px;
+    color: var(--color-muted);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+}
+
+/* 10.10 (B22 on page 2): days in the offer and the price drop — one line
+   each, the "Do negocjacji" tag under the days. */
+.mobileMarketOffersTable td.mobileMarketLiquidityCell {
+  white-space: nowrap;
+}
+
+.mobileMarketOffersTable td.mobileMarketLiquidityCell.isBelow > span {
+  color: var(--color-success);
+  font-weight: 800;
+}
+
+.mobileMarketDealTag {
+  display: inline-block;
+  margin-top: 3px;
+  padding: 1px 7px;
+  border-radius: 999px;
+  background: #fff1d6;
+  color: #8a5300;
+  font-size: 11px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.mobileMarketOffersTable td.mobileMarketLiquidityCell small:not(.mobileMarketDealTag) {
+  display: block;
+  color: var(--color-muted);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  white-space: normal;
+}
+
+/* Pages 1 and 2, the parameters block (owner 2026-10-11) — as in the offer:
+   the equipment a ticked list, room between each category's border and its
+   rows, all its text half a size larger; the same on both pages. */
+.mobileSearchSummary .agSpecColumns > .agSpecColumn + .agSpecColumn,
+.mobileMarketSearchCard .agSpecColumns > .agSpecColumn + .agSpecColumn {
+  padding-left: 16px;
+}
+
+.mobileSearchSummary .agSpecColumns .agSpecColumn h4,
+.mobileMarketSearchCard .agSpecColumns .agSpecColumn h4 {
+  font-size: 14px;
+}
+
+.mobileSearchSummary .agSpecColumns .agSpecColumn dt,
+.mobileMarketSearchCard .agSpecColumns .agSpecColumn dt {
+  font-size: 13px;
+}
+
+.mobileSearchSummary .agSpecColumns .agSpecColumn dd,
+.mobileMarketSearchCard .agSpecColumns .agSpecColumn dd {
+  font-size: 13.5px;
+}
+
+.mobileSearchSummary .agSpecColumns .agSpecText,
+.mobileMarketSearchCard .agSpecColumns .agSpecText {
+  font-size: 13px;
+}
+
+.agSpecChecks {
+  display: grid;
+  gap: 5px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.mobileSearchSummary .agSpecColumns .agSpecChecks li,
+.mobileMarketSearchCard .agSpecColumns .agSpecChecks li {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  color: var(--color-ink);
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.agSpecChecks li::before {
+  content: "✓";
+  flex: none;
+  color: #1e8e4e;
+  font-weight: 800;
+}
+
+.agSpecChecks li[data-mobile-summary-target] {
+  cursor: pointer;
+}
+
+.agSpecChecks li[data-mobile-summary-target]:hover {
+  color: var(--color-brand);
+}
+
+/* 12.10 (owner): "Cena a parametry" is one table — a row per market, each
+   parameter's groups under its heading, a thicker rule between parameters. */
+.mobileMarketSegmentTables {
+  display: grid;
+  gap: var(--space-lg);
+}
+
+.mobileMarketSegmentTable.isCombined th.mobileMarketSegmentGroup {
+  color: var(--color-ink);
+  font-weight: 800;
+  text-align: center;
+  text-transform: none;
+}
+
+.mobileMarketSegmentTable.isCombined .isGroupStart,
+.mobileMarketSegmentTable.isCombined th.mobileMarketSegmentGroup {
+  border-left: 2px solid var(--color-rule);
+}
+
+/* The report has no scroll bars: the tables fit the page. */
+.isReportCapture .mobileMarketSegmentScroll {
+  overflow: visible !important;
+  max-height: none !important;
+}
+
+.isReportCapture .mobileMarketSegmentTable {
+  min-width: 0 !important;
+}
+
+.isReportCapture .mobileMarketSegmentTable.isCombined {
+  width: 100%;
+  table-layout: fixed;
+  font-size: var(--text-xs);
+}
+
+.isReportCapture .mobileMarketSegmentTable.isCombined th,
+.isReportCapture .mobileMarketSegmentTable.isCombined td {
+  padding: 5px 6px;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.isReportCapture .mobileMarketSegmentTable.isCombined tbody th {
+  width: 110px;
+}
+
+/* 13.10 (owner): the parameters down, a column per market — the table fits
+   the page; each parameter starts with its heading row. */
+.mobileMarketSegmentTable.isCombined .mobileMarketSegmentGroupRow th {
+  background: color-mix(in srgb, var(--color-brand) 10%, var(--color-surface));
+  color: var(--color-ink);
+  font-weight: 800;
+  text-align: left;
+}
+
+.mobileMarketSegmentTable.isCombined tbody th[scope="row"] {
+  width: 34%;
+  white-space: nowrap;
+}
+
+.mobileMarketSegmentsCard .mobileMarketSegmentScroll {
+  overflow-x: visible;
+}
+
+/* 13.10 (owner): the "na gotowo" footnote as a table, like the offer's
+   calculation — "+" and the cost left, the amount right, thin rules. */
+.mobileMarketAxisNote.isTurnkey .mobileMarketCostHead {
+  margin: 0 0 6px;
+}
+
+.mobileMarketCostTable {
+  width: 100%;
+  max-width: 760px;
+  border-collapse: collapse;
+  font-size: var(--text-sm);
+}
+
+.mobileMarketCostTable th,
+.mobileMarketCostTable td {
+  padding: 5px 6px;
+  border-bottom: 1px solid var(--color-rule-soft, #e6e9ef);
+  text-align: left;
+  vertical-align: top;
+  font-weight: 500;
+}
+
+.mobileMarketCostTable td.mobileMarketCostSign {
+  width: 14px;
+  color: var(--color-muted);
+  font-weight: 800;
+}
+
+.mobileMarketCostTable td.mobileMarketCostValue {
+  text-align: right;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.mobileMarketCostRate {
+  display: block;
+}
+
+.mobileMarketCostRate small {
+  color: var(--color-muted);
+  font-weight: 500;
+}
+
+.mobileMarketAxisNote.isTurnkey .mobileMarketCostContact {
+  margin: 8px 0 0;
+}
+
+/* 13.10 (owner): each parameter a band — heading row, its groups as
+   columns, a row per market; the bands stacked with no gap, no scroll. */
+.mobileMarketSegmentTables:has(.isBand) {
+  gap: 0;
+}
+
+.mobileMarketSegmentTable.isBand {
+  width: 100%;
+  table-layout: fixed;
+}
+
+.mobileMarketSegmentTable.isBand + .mobileMarketSegmentTable.isBand {
+  border-top: 0;
+}
+
+.mobileMarketSegmentTable.isBand tbody th[scope="row"],
+.mobileMarketSegmentTable.isBand thead tr:last-child th:first-child {
+  width: 150px;
+  white-space: nowrap;
+}
+
+.mobileMarketSegmentTable.isBand thead tr:last-child th {
+  white-space: normal;
+}
+
+/* The footnote's amounts near their names, not at the far edge. */
+.mobileMarketCostTable {
+  width: auto;
+  max-width: 100%;
+}
+
+.mobileMarketCostTable td.mobileMarketCostValue {
+  padding-left: 32px;
+  text-align: left;
+}
+
+/* Every band's market column the same width, so the bands line up. */
+.mobileMarketSegmentTable.isBand col.mobileMarketSegmentLabelCol {
+  width: 150px;
+}
+
+/* 14.10 (owner): the search history under the analysis on page 2. */
+.mobileMarketHistorySlot {
+  margin-top: var(--space-lg);
+}
+
+.mobileMarketHistorySlot:empty {
+  display: none;
+}
+
+/* Page 2's parameters open their field on page 1. */
+.mobileMarketSearchCard [data-mobile-summary-target] {
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.mobileMarketSearchCard [data-mobile-summary-target]:hover,
+.mobileMarketSearchCard [data-mobile-summary-target]:focus-visible {
+  background: color-mix(in srgb, var(--color-brand) 8%, transparent);
+  outline: none;
+}
+
+/* 14.10 (owner): the client's budget on the chart and the chance to buy. */
+.mobileMarketBudgetLine {
+  position: absolute;
+  left: 0;
+  right: 0;
+  z-index: 2;
+  border-top: 2px solid #0f7a3d;
+  pointer-events: none;
+}
+
+.mobileMarketKeyTick.isBudget {
+  color: #0f7a3d;
+  font-weight: 800;
+}
+
+.mobileMarketLegend .isBudget i {
+  display: inline-block;
+  width: 18px;
+  height: 0;
+  border-top: 2px solid #0f7a3d;
+  vertical-align: middle;
+}
+
+.mobileMarketCompare.isBudget input {
+  border-color: #0f7a3d;
+}
+
+.mobileMarketChance {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 10px;
+  margin: 8px 0 4px;
+  font-size: var(--text-sm);
+}
+
+.mobileMarketChanceItem {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: #eef2f7;
+}
+
+.mobileMarketChanceItem strong { font-weight: 800; }
+.mobileMarketChanceItem small { color: var(--color-muted); }
+.mobileMarketChanceItem.isLevel0 { background: #fde8e6; color: #9b1c12; }
+.mobileMarketChanceItem.isLevel1 { background: #fff0dc; color: #8a4b00; }
+.mobileMarketChanceItem.isLevel2 { background: #fff8d6; color: #6f5700; }
+.mobileMarketChanceItem.isLevel3 { background: #e5f5ea; color: #16642f; }
+.mobileMarketChanceItem.isLevel4 { background: #d5f0df; color: #0d5426; }
+
+/* All markets on one chart: no zones, each market's middle half as a bar. */
+.mobileMarketScale.isOverlay {
+  background: var(--color-surface);
+}
+
+.mobileMarketOverlayBand {
+  position: absolute;
+  z-index: 2;
+  width: 6px;
+  border-radius: 3px;
+  background: currentColor;
+  opacity: 0.55;
+}
+
+.mobileMarketOverlayBand.isOtomoto { color: var(--market-otomoto); }
+.mobileMarketOverlayBand.isMobile { color: var(--market-mobile); }
+.mobileMarketOverlayBand.isBlocket { color: var(--market-blocket); }
+.mobileMarketOverlayBand.isAvby { color: var(--market-avby); }
+.mobileMarketOverlayBand.isAutoscout { color: var(--market-autoscout); }
+.mobileMarketOverlayBand.isAutoscoutFr { color: var(--market-autoscoutfr); }
+.mobileMarketOverlayBand.isMarktplaats { color: var(--market-marktplaats); }
+.mobileMarketOverlayBand.isDehands { color: var(--market-dehands); }
+.mobileMarketOverlayBand.isKleinanzeigen { color: var(--market-kleinanzeigen); }
+.mobileMarketOverlayBand.isParuvendu { color: var(--market-paruvendu); }
+
+.mobileMarketScale.isOverlay .mobileMarketKeyTick {
+  right: 40px;
+}
+
+.mobileMarketScale.isOverlay .mobileMarketKeyTick.isLeftLabel {
+  right: auto;
+  left: 70px;
+}
+
+.mobileMarketLegend .isOverlayNote {
+  color: var(--color-muted);
+}
+
+/* 14.10 (owner): each picture's button on top of its zone, the PDF stays
+   in the search's head. */
+.mobileMarketZoneCopy {
+  margin-left: auto;
+}
+
+.isReportConclusion .mobileMarketSearchCard,
+.isReportConclusion .mobileMarketStatsCard,
+.isReportConclusion .mobileMarketSegmentsCard,
+.isReportConclusion .mobileMarketChartCard,
+.isReportConclusion .mobileMarketOffersCard {
+  display: none !important;
+}
+
+/* The conclusion in sections: a heading, a list, bold leads. */
+.mobileMarketConclusion.isSections {
+  display: grid;
+  gap: 14px;
+}
+
+.mobileMarketConclusionBlock h4 {
+  margin: 0 0 6px;
+  color: var(--color-ink);
+  font-size: var(--text-base);
+  font-weight: 800;
+}
+
+.mobileMarketConclusionBlock ul,
+.mobileMarketConclusionBlock ol {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  padding-left: 20px;
+  line-height: 1.5;
+}
+
+.mobileMarketConclusionBlock p {
+  margin: 0 0 6px;
+}
+
+.mobileMarketConclusionBlock li b {
+  font-weight: 800;
+}
+
+.mobileMarketConclusionBlock.isBudget .mobileMarketChanceList {
+  list-style: none;
+  padding-left: 0;
+}
+
+.mobileMarketConclusionBlock.isAlternatives {
+  padding: 12px 14px;
+  border-left: 4px solid #e08a00;
+  border-radius: 8px;
+  background: #fff8ec;
+}
+
+.mobileMarketConclusionBlock.isWhy {
+  color: var(--color-muted);
+}
+
+.mobileMarketConclusion .mobileMarketChanceItem strong {
+  text-transform: none;
+  letter-spacing: 0;
+}

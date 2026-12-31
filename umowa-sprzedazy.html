@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AUTOGOOD Umowa Sprzedaży</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./src/pdf.css?v=umowa-wzor-20261015-1" />
+    <link rel="stylesheet" href="./src/sale-contract.css?v=history20-20260923" />
+    <link rel="stylesheet" href="./src/global-navigation.css?v=global-navigation-20260923" />
+    <script defer src="./src/global-navigation.js?v=nav-offer-1010" data-ag-global-nav></script>
+  </head>
+  <body>
+    <main class="app-shell saleWorkspace">
+      <header class="topbar">
+        <div class="brand">
+          <a href="./" aria-label="AUTOGOOD Tools">
+            <img src="./assets/autogood-logo.png" alt="AUTOGOOD" />
+          </a>
+          <span class="brandDivider" aria-hidden="true"></span>
+          <h1 class="brandTitle" aria-label="Umowa sprzedaży">Umowa<span class="badge-pill">Sprzedaż</span></h1>
+        </div>
+        <div class="actions">
+          <div class="document-flow" aria-label="Proces przygotowania dokumentu">
+            <button id="pullSaleCrmDataBtn" class="secondary-top-btn" type="button" disabled title="Integracja z CRM — w przygotowaniu, jeszcze niepodłączona">Wyciągnij dane<span class="soon-badge">wkrótce</span></button>
+            <span class="flow-arrow" aria-hidden="true">→</span>
+            <button id="generateSaleDocx" class="secondary-top-btn" type="button">DOCX</button>
+            <span class="flow-arrow" aria-hidden="true">→</span>
+            <button id="generateSalePdf" class="primary-btn" type="button">PDF</button>
+            <span class="flow-arrow" aria-hidden="true">→</span>
+            <button id="encryptSalePdf" class="secondary-top-btn" type="button">Zaszyfruj</button>
+          </div>
+        </div>
+      </header>
+
+      <section class="workspace">
+        <section class="utility-column">
+          <aside class="paste-panel paste-panel-top">
+            <div class="section-title">Dane wejściowe</div>
+            <div class="input-card">
+              <textarea id="rawSaleData" spellcheck="false" placeholder="Wklej dane: klient, telefon, e-mail, marka i model, VIN, przebieg, cena, badanie techniczne..."></textarea>
+              <div class="example-actions">
+                <button id="parseSaleData" class="secondary-btn" type="button">Rozpoznaj dane</button>
+              </div>
+              <div id="saleStatus" class="status" aria-live="polite"></div>
+            </div>
+          </aside>
+
+          <section class="contract-card sale-summary-panel">
+            <div class="card-head">PODSUMOWANIE:</div>
+            <dl class="saleSummaryList">
+              <div>
+                <dt>Kupujący</dt>
+                <dd id="saleSummaryBuyer">Nie wskazano</dd>
+              </div>
+              <div>
+                <dt>Auto</dt>
+                <dd id="saleSummaryVehicle">Nie wskazano</dd>
+              </div>
+              <div>
+                <dt>VIN</dt>
+                <dd id="saleSummaryVin">Nie wskazano</dd>
+              </div>
+              <div>
+                <dt>Cena</dt>
+                <dd id="saleSummaryPrice">Nie wskazano</dd>
+              </div>
+            </dl>
+          </section>
+
+          <section class="contract-history history-strip">
+            <div class="history-title">Historia zmian</div>
+            <div id="saleHistoryList" class="history-list"></div>
+          </section>
+        </section>
+
+        <section class="form-section">
+          <div class="contract-form-actions" aria-label="Akcje danych umowy">
+            <button id="resetSaleContract" class="ghost-btn action-icon-btn contract-action-icon" type="button" aria-label="Wyzeruj dane" title="Wyzeruj dane">
+              <svg class="button-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg>
+            </button>
+            <button id="saveSaleContract" class="ghost-btn action-icon-btn contract-action-icon" type="button" aria-label="Zapisz" title="Zapisz">
+              <svg class="button-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2Z"/><path d="M17 21v-8H7v8"/><path d="M7 3v5h8"/></svg>
+            </button>
+          </div>
+          <form id="saleContractForm">
+            <section class="contract-grid">
+              <div class="contract-card">
+                <div class="card-head">UMOWA SPRZEDAŻY:</div>
+                <div class="two-fields">
+                  <label class="field">
+                    <span>Data zawarcia:</span>
+                    <input name="contractDate" type="date" />
+                  </label>
+                  <label class="field">
+                    <span>Miejsce zawarcia:</span>
+                    <select name="contractPlace">
+                      <option value="seller" selected>U sprzedawcy - lokal lub plac sprzedaży</option>
+                      <option value="buyer">U kupującego / inne miejsce / na odległość</option>
+                    </select>
+                  </label>
+                </div>
+
+                <div class="card-head compact">NABYWCA:</div>
+                <label class="field">
+                  <span>Imię i nazwisko / Nazwa:</span>
+                  <input name="buyerName" type="text" />
+                </label>
+                <label class="field">
+                  <span>Adres:</span>
+                  <input name="buyerAddress" type="text" />
+                </label>
+                <div class="field">
+                  <div class="client-kind identifier-kind" role="radiogroup" aria-label="Rodzaj numeru identyfikacyjnego">
+                    <label><input name="buyerIdentifierType" type="radio" value="pesel" checked /><span>PESEL</span></label>
+                    <label><input name="buyerIdentifierType" type="radio" value="nip" /><span>NIP</span></label>
+                  </div>
+                </div>
+                <label class="field">
+                  <span id="buyerIdentifierLabel">Numer PESEL:</span>
+                  <input id="buyerIdentifier" name="buyerIdentifier" type="text" />
+                </label>
+                <label class="field">
+                  <span>Telefon:</span>
+                  <input name="buyerPhone" type="text" />
+                </label>
+                <label class="field">
+                  <span>E-mail:</span>
+                  <input name="buyerEmail" type="email" />
+                </label>
+                <label class="field">
+                  <span>Kupuje przedsiębiorca zawierając umowę o charakterze zawodowym:</span>
+                  <select name="buyerProfessional">
+                    <option value="">Nie wskazano</option>
+                    <option value="tak">Tak</option>
+                    <option value="nie">Nie</option>
+                  </select>
+                </label>
+
+              </div>
+
+              <div class="contract-card">
+                <div class="card-head">OZNACZENIE I HISTORIA POJAZDU:</div>
+                <label class="field">
+                  <span>Data pierwszej rejestracji:</span>
+                  <input name="firstRegistration" type="date" lang="pl" />
+                </label>
+                <div class="two-fields">
+                  <label class="field">
+                    <span>Typ paliwa:</span>
+                    <select name="fuelType">
+                      <option value="">Nie wskazano</option>
+                      <option value="ON">ON</option>
+                      <option value="LPG">LPG</option>
+                      <option value="B">B</option>
+                      <option value="H">H</option>
+                      <option value="EL">EL</option>
+                    </select>
+                  </label>
+                  <label class="field">
+                    <span>Data ostatniego badania technicznego:</span>
+                    <input name="lastTechnicalInspection" type="date" lang="pl" />
+                  </label>
+                </div>
+
+                <div class="card-head compact">STAN POJAZDU:</div>
+                <label class="field">
+                  <span>Ogólne zużycie:</span>
+                  <select name="generalWear">
+                    <option value="">Nie wskazano</option>
+                    <option value="brak">Brak</option>
+                    <option value="przecietne">Przeciętne</option>
+                    <option value="skrajne">Skrajne</option>
+                  </select>
+                </label>
+                <div class="damageMap">
+                  <div class="damageMapHead">
+                    <span>Oznaczenia miejsc korekt lakieru, napraw, uszkodzeń:</span>
+                    <button id="clearDamageMarks" type="button">Wyczyść X</button>
+                  </div>
+                  <div id="damageMapCanvas" class="damageMapCanvas" aria-label="Mapa uszkodzeń pojazdu">
+                    <img src="./assets/sale-car-damage-map.png?v=20260613-3" alt="Schemat pojazdu do oznaczenia uszkodzeń" />
+                  </div>
+                  <input id="damageMarks" name="damageMarks" type="hidden" />
+                </div>
+              </div>
+
+              <div class="contract-card sale-layout-card">
+                <div class="card-head">PRZEDMIOT UMOWY:</div>
+                <label class="field">
+                  <span>Marka i model:</span>
+                  <input name="vehicleMakeModel" type="text" />
+                </label>
+                <div class="two-fields">
+                  <label class="field">
+                    <span>VIN:</span>
+                    <input name="vehicleVin" type="text" />
+                  </label>
+                  <label class="field">
+                    <span>Stan licznika:</span>
+                    <input name="vehicleMileage" type="text" />
+                  </label>
+                </div>
+              </div>
+
+              <div class="contract-card sale-layout-card">
+                <div class="card-head">CENA:</div>
+                <label class="field">
+                  <span>Cena sprzedaży:</span>
+                  <div class="amount-control">
+                    <input name="salePrice" type="text" inputmode="decimal" placeholder="np. 124 700" />
+                    <select name="saleCurrency">
+                      <option value="PLN" selected>PLN</option>
+                      <option value="EUR">EUR</option>
+                    </select>
+                  </div>
+                </label>
+                <label class="field">
+                  <span>Zniżka lub dodatkowa korzyść po negocjacjach:</span>
+                  <textarea name="discountBenefit" placeholder="Kwota rabatu, opis korzyści albo '-' jeśli nie było."></textarea>
+                </label>
+              </div>
+
+              <div class="contract-card sale-layout-card">
+                <div class="card-head">NABYCIE I SPRAWDZENIE POJAZDU:</div>
+                <div id="purchaseChecklist" class="yesNoChecklist"></div>
+              </div>
+
+              <div class="contract-card sale-layout-card">
+                <div class="card-head">DOKUMENTY I EMISJE:</div>
+                <div id="documentsChecklist" class="yesNoChecklist"></div>
+              </div>
+
+              <div class="contract-card contract-card-wide">
+                <div class="card-head">STAN TECHNICZNY I WYPOSAŻENIE:</div>
+                <div id="technicalChecklists" class="saleChecklistGroups"></div>
+              </div>
+
+              <div class="contract-card contract-card-wide">
+                <div class="card-head">UWAGI:</div>
+                <label class="field">
+                  <span>Informacje dodatkowe do umowy:</span>
+                  <textarea name="notes"></textarea>
+                </label>
+              </div>
+            </section>
+          </form>
+        </section>
+      </section>
+      <section class="contract-pdf-preview" aria-labelledby="salePdfPreviewTitle">
+        <div class="contract-pdf-preview-head">
+          <div>
+            <h2 id="salePdfPreviewTitle">Ostatnia wersja PDF</h2>
+            <span id="salePdfPreviewMeta">Po przygotowaniu dokumentu zobaczysz go tutaj.</span>
+          </div>
+          <div class="contract-pdf-preview-actions">
+            <a id="salePdfPreviewDownload" class="secondary-top-btn preview-download-icon is-disabled" aria-label="Pobierz PDF" title="Pobierz PDF" aria-disabled="true" download>
+              <svg class="button-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+            </a>
+            <button id="salePdfPreviewPrint" class="secondary-top-btn" type="button" disabled>Drukuj</button>
+          </div>
+        </div>
+        <iframe id="salePdfPreview" title="Podgląd ostatniej wersji PDF"></iframe>
+      </section>
+    </main>
+
+    <script src="./vendor/jszip.min.js"></script>
+    <dialog id="pdfEncryptionDialog" class="password-dialog">
+      <form method="dialog" class="password-dialog-form">
+        <div class="password-dialog-head">
+          <strong>Zaszyfruj PDF</strong>
+          <button class="dialog-close" type="button" data-password-cancel aria-label="Zamknij">&times;</button>
+        </div>
+        <p>Ustaw hasło potrzebne do otwarcia pliku PDF.</p>
+        <label>
+          <span>Hasło</span>
+          <input id="pdfPassword" type="password" autocomplete="new-password" maxlength="64" required />
+        </label>
+        <label>
+          <span>Powtórz hasło</span>
+          <input id="pdfPasswordConfirm" type="password" autocomplete="new-password" maxlength="64" required />
+        </label>
+        <div id="pdfPasswordError" class="password-error" aria-live="polite"></div>
+        <div class="password-dialog-actions">
+          <button class="ghost-btn" type="button" data-password-cancel>Anuluj</button>
+          <button class="primary-btn" type="submit">Zaszyfruj PDF</button>
+        </div>
+      </form>
+    </dialog>
+
+    <script src="./src/pdf-config.js?v=contract-pdf-preview-20260909-2"></script>
+    <script src="./src/pdf-encryption.js?v=20260809-pdf-encryption-1"></script>
+    <script src="./src/client-recognition.js?v=nip-20261016-1"></script>
+    <script src="./src/sale-contract.js?v=wzor-20261223-1"></script>
+  </body>
+</html>

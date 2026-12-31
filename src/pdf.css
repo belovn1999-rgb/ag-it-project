@@ -1,0 +1,1814 @@
+:root {
+  --brand: #14507a;
+  --brand-dark: #0f3d5e;
+  --brand-tint: #eef3f7;
+  --brand-ring: rgba(20, 80, 122, 0.16);
+  --text: #1a2430;
+  --muted: #5a6b7b;
+  --soft: #8494a3;
+  --line: #e0e6ec;
+  --line-strong: #d5dde5;
+  --bg: #f4f6f8;
+  --panel: #ffffff;
+  --field: #fbfcfd;
+  /* Shared page frame — same recipe as .umowyPage / .partslinkShell */
+  --shell-max: 1200px;
+  --shell-gutter: 40px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Public Sans", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+  transition: transform 140ms ease, border-color 140ms ease, background-color 140ms ease, box-shadow 140ms ease;
+}
+
+button:not(:disabled):hover {
+  transform: translateY(-1px);
+  box-shadow: 0 3px 10px rgb(16 46 69 / 12%);
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.soon-badge {
+  display: inline-block;
+  margin-left: 7px;
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: var(--brand-tint);
+  color: var(--brand-dark);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  vertical-align: middle;
+}
+
+.app-shell {
+  display: flex;
+  flex-direction: column;
+  width: min(var(--shell-max), calc(100% - var(--shell-gutter)));
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 0 0 64px;
+}
+
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  min-height: 76px;
+  padding: 22px 0 16px;
+  background: var(--bg);
+  border-bottom: 1px solid var(--line);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-width: 0;
+  color: var(--brand-dark);
+  font-size: 18px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.brand img {
+  width: 164px;
+  max-width: 40vw;
+  height: auto;
+  display: block;
+  /* The wordmark PNG ships with an opaque white background while the topbar is
+     grey, which framed the logo in a white plate on every page. */
+  mix-blend-mode: multiply;
+}
+
+.brandDivider {
+  flex: 0 0 auto;
+  width: 1px;
+  height: 26px;
+  background: var(--line-strong);
+}
+
+.brandTitle {
+  margin: 0;
+  color: var(--brand-dark);
+  font-size: 18px;
+  font-weight: 800;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.badge-pill {
+  display: inline-flex;
+  align-items: center;
+  height: 26px;
+  margin-left: 10px;
+  padding: 0 10px;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  color: var(--brand);
+  background: #f7fafc;
+  font-size: 12px;
+  font-weight: 800;
+  vertical-align: middle;
+}
+
+body.export-contract .brandTitle::after {
+  content: "Eksport do Białorusi";
+  display: inline-flex;
+  align-items: center;
+  height: 26px;
+  margin-left: 12px;
+  padding: 0 10px;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  color: var(--brand);
+  background: #f7fafc;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.actions {
+  display: flex;
+  align-items: end;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+.document-flow {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.flow-arrow {
+  flex: 0 0 auto;
+  width: 12px;
+  color: var(--soft);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1;
+  text-align: center;
+}
+
+.date-field,
+.sequence-field {
+  display: grid;
+  gap: 5px;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.date-field input,
+.sequence-field input,
+.field input,
+.field select,
+.field textarea,
+.inline-input,
+#rawClient {
+  border: 1px solid var(--line-strong);
+  border-radius: 6px;
+  background: var(--field);
+  color: var(--text);
+  outline: none;
+}
+
+.date-field input,
+.sequence-field input {
+  height: 36px;
+  padding: 0 9px;
+  background: #fff;
+}
+
+.sequence-field input {
+  width: 74px;
+}
+
+.primary-btn,
+.secondary-btn,
+.secondary-top-btn,
+.ghost-btn {
+  height: 38px;
+  border-radius: 6px;
+  padding: 0 15px;
+  font-weight: 800;
+}
+
+.primary-btn,
+.secondary-btn {
+  border: 1px solid var(--brand-dark);
+  background: var(--brand-dark);
+  color: #fff;
+}
+
+.primary-btn:not(:disabled):hover,
+.secondary-btn:not(:disabled):hover {
+  background: var(--brand);
+  border-color: var(--brand);
+}
+
+.secondary-top-btn {
+  border: 1px solid var(--line-strong);
+  background: #fff;
+  color: var(--brand-dark);
+}
+
+.ghost-btn {
+  border: 1px solid var(--line-strong);
+  background: #fff;
+  color: var(--brand-dark);
+}
+
+.secondary-top-btn:not(:disabled):hover,
+.ghost-btn:not(:disabled):hover {
+  border-color: var(--brand);
+  background: var(--brand-tint);
+}
+
+.password-dialog {
+  width: min(420px, calc(100vw - 32px));
+  padding: 0;
+  border: 1px solid var(--line-strong);
+  border-radius: 8px;
+  color: var(--text);
+  background: #fff;
+  box-shadow: 0 18px 50px rgb(16 46 69 / 22%);
+}
+
+.password-dialog::backdrop {
+  background: rgb(16 46 69 / 42%);
+}
+
+.password-dialog-form {
+  display: grid;
+  gap: 16px;
+  padding: 22px;
+}
+
+.password-dialog-head,
+.password-dialog-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.password-dialog-head strong {
+  color: var(--brand-dark);
+  font-size: 18px;
+}
+
+.password-dialog-form p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.password-dialog-form label {
+  display: grid;
+  gap: 6px;
+  color: var(--brand-dark);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.password-dialog-form input {
+  width: 100%;
+  height: 40px;
+  padding: 0 10px;
+  border: 1px solid var(--line-strong);
+  border-radius: 6px;
+  color: var(--text);
+  background: var(--field);
+}
+
+.dialog-close {
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border: 0;
+  border-radius: 6px;
+  color: var(--muted);
+  background: transparent;
+  font-size: 26px;
+  line-height: 1;
+}
+
+.password-error {
+  min-height: 18px;
+  color: #a02525;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.password-dialog-actions {
+  justify-content: flex-end;
+}
+
+.workspace {
+  display: grid;
+  grid-template-columns: minmax(240px, 0.82fr) repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  align-items: stretch;
+  padding: 24px 0 0;
+}
+
+.utility-column {
+  display: grid;
+  grid-template-rows: auto auto auto;
+  gap: 18px;
+  min-width: 0;
+  min-height: 0;
+  align-self: start;
+  margin-top: 78px;
+}
+
+.form-section {
+  min-width: 0;
+  grid-column: span 2;
+}
+
+.contract-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin: 0 0 14px;
+}
+
+.contract-form-actions .ghost-btn {
+  width: auto;
+}
+
+.contract-action-icon,
+.preview-download-icon {
+  width: 64px;
+  height: 64px;
+  padding: 0;
+  border-radius: 14px;
+}
+
+.contract-action-icon .button-icon,
+.preview-download-icon .button-icon {
+  width: 30px;
+  height: 30px;
+  opacity: 1;
+}
+
+.preview-download-icon {
+  color: #fff;
+  border-color: var(--brand);
+  background: var(--brand);
+}
+
+.preview-download-icon:not(:disabled):hover {
+  color: #fff;
+  border-color: var(--brand-dark);
+  background: var(--brand-dark);
+}
+
+.contract-action-icon.is-saved {
+  color: #fff;
+  border-color: var(--brand);
+  background: var(--brand);
+}
+
+.paste-panel,
+.contract-card {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+.paste-panel {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  gap: 12px;
+  min-width: 0;
+  min-height: 500px;
+  padding: 14px;
+  overflow: hidden;
+}
+
+.input-card {
+  display: grid;
+  grid-template-rows: 220px auto minmax(150px, 1fr);
+  gap: 10px;
+  min-width: 0;
+  min-height: 0;
+}
+
+.section-title,
+.history-title {
+  color: var(--brand-dark);
+  font-size: 13px;
+  font-weight: 900;
+  letter-spacing: 0;
+}
+
+.section-title {
+  margin-bottom: 2px;
+}
+
+#rawClient,
+#rawSaleData {
+  width: 100%;
+  min-width: 0;
+  height: 220px;
+  min-height: 150px;
+  max-height: 260px;
+  resize: vertical;
+  padding: 11px;
+  line-height: 1.4;
+}
+
+/* Primary action leads; the quiet ones follow. In the narrow rail they stack,
+   because "Zapisz dane" wraps to two lines at half of 220px. */
+.example-actions {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 8px;
+}
+
+.example-actions .secondary-btn {
+  grid-column: 1 / -1;
+}
+
+.secondary-btn,
+.save-data-btn {
+  width: 100%;
+}
+
+.action-icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+}
+
+.button-icon {
+  flex: 0 0 auto;
+  width: 15px;
+  height: 15px;
+  opacity: 0.68;
+}
+
+.status {
+  min-height: 20px;
+  min-width: 0;
+  max-width: 100%;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.35;
+}
+
+/* Sits above the download rows and holds only the transient progress line, so
+   a new message no longer wipes files the user already generated. */
+.status-message:not(:empty) {
+  margin-bottom: 6px;
+}
+
+.download-list {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.download-row {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.download-row a {
+  color: var(--brand-dark);
+  font-weight: 800;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.contract-pdf-preview {
+  display: grid;
+  gap: 16px;
+  margin-top: 22px;
+  overflow: hidden;
+  padding: 22px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--panel);
+}
+
+.contract-pdf-preview-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.contract-pdf-preview-head h2 {
+  margin: 0;
+  color: var(--brand-dark);
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.contract-pdf-preview-head span {
+  display: block;
+  margin-top: 4px;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.contract-pdf-preview-actions {
+  display: flex;
+  flex: 0 0 auto;
+  gap: 8px;
+}
+
+.contract-pdf-preview-actions .secondary-top-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.contract-pdf-preview-actions .is-disabled {
+  pointer-events: none;
+  opacity: 0.5;
+}
+
+.contract-pdf-preview iframe {
+  display: block;
+  width: 100%;
+  height: min(74vh, 860px);
+  min-height: 520px;
+  border: 1px solid var(--line-strong);
+  border-radius: 7px;
+  background: #fff;
+}
+
+.contract-history {
+  min-width: 0;
+}
+
+.contract-summary-panel {
+  min-width: 0;
+}
+
+.contractSummaryList {
+  display: grid;
+  gap: 10px;
+  margin: 14px 16px;
+}
+
+.contractSummaryList > div {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--line);
+}
+
+.contractSummaryList > div:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+.contractSummaryList dt {
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.contractSummaryList dd {
+  margin: 0;
+  color: var(--text);
+  font-size: 14px;
+  font-weight: 800;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+.history-list {
+  display: grid;
+  gap: 8px;
+  min-width: 0;
+  max-width: 100%;
+  max-block-size: min(42vh, 400px);
+  overflow: auto;
+}
+
+.history-strip {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  gap: 8px;
+  align-items: start;
+  min-height: 0;
+  padding: 14px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+.history-empty {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.35;
+}
+
+.history-item {
+  position: relative;
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  border: 1px solid var(--line-strong);
+  border-radius: 8px;
+  background: #fff;
+}
+
+.history-restore {
+  width: 100%;
+  min-width: 0;
+  border: 0;
+  border-radius: 8px;
+  padding: 9px 34px 9px 10px;
+  background: transparent;
+  color: var(--text);
+  text-align: left;
+}
+
+.history-restore strong,
+.history-restore span {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.history-restore strong {
+  color: var(--brand-dark);
+  font-size: 13px;
+}
+
+.history-restore span {
+  margin-top: 3px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.history-delete {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  padding: 0;
+  border: 0;
+  border-radius: 5px;
+  color: #b42318;
+  background: transparent;
+  font-size: 19px;
+  line-height: 1;
+  opacity: 0;
+  transition: opacity 140ms ease, background-color 140ms ease;
+}
+
+.history-item:hover .history-delete,
+.history-item:focus-within .history-delete {
+  opacity: 0.76;
+}
+
+.history-delete:hover,
+.history-delete:focus-visible {
+  opacity: 1;
+  background: #fff1f0;
+}
+
+.history-favorite {
+  position: absolute;
+  top: 5px;
+  right: 31px;
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  padding: 0;
+  border: 0;
+  border-radius: 5px;
+  color: #8a6d00;
+  background: transparent;
+  font-size: 17px;
+  line-height: 1;
+  opacity: 0.75;
+}
+
+.history-favorite:hover,
+.history-favorite:focus-visible,
+.history-favorite.is-pinned {
+  opacity: 1;
+  background: #fff8db;
+}
+
+.contract-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 18px;
+  align-items: start;
+}
+
+.contract-card {
+  overflow: hidden;
+  padding-bottom: 16px;
+}
+
+/* One solid band per card. Sub-sections inside it step down to a tinted
+   rule, so nesting is legible instead of five identical navy bars. */
+.card-head {
+  padding: 12px 16px;
+  background: var(--brand);
+  color: #fff;
+  text-align: center;
+  font-size: 12.5px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+}
+
+.card-head.compact {
+  margin-top: 22px;
+  padding: 9px 16px;
+  background: var(--brand-tint);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  color: var(--brand-dark);
+  text-align: left;
+  font-size: 11.5px;
+  letter-spacing: 0.09em;
+}
+
+.export-only {
+  display: none;
+}
+
+body.export-contract .export-only {
+  display: block;
+}
+
+body.export-contract .client-identifier-field {
+  display: none;
+}
+
+body.export-contract .company-only {
+  display: none;
+}
+
+.field,
+.field-row,
+.checkbox-line,
+.checkbox-group,
+.options-block,
+.two-fields {
+  margin: 14px 16px;
+}
+
+.field {
+  display: grid;
+  gap: 6px;
+}
+
+/* The filled-in data is the content; the label is scaffolding around it. */
+.field > span,
+.option-title,
+.date-field > span,
+.sequence-field > span {
+  color: var(--muted);
+  font-size: 12.5px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  text-decoration: none;
+}
+
+.field input,
+.field select,
+.field textarea,
+.inline-input {
+  width: 100%;
+  min-height: 40px;
+  padding: 9px 11px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.date-field input,
+.sequence-field input,
+.field input,
+.field select,
+.field textarea,
+.inline-input,
+#rawClient {
+  transition: border-color 160ms ease, box-shadow 160ms ease, background-color 160ms ease;
+}
+
+.date-field input:hover,
+.sequence-field input:hover,
+.field input:hover,
+.field select:hover,
+.field textarea:hover,
+.inline-input:hover {
+  border-color: var(--soft);
+}
+
+.date-field input:focus-visible,
+.sequence-field input:focus-visible,
+.field input:focus-visible,
+.field select:focus-visible,
+.field textarea:focus-visible,
+.inline-input:focus-visible,
+#rawClient:focus-visible {
+  border-color: var(--brand);
+  box-shadow: 0 0 0 3px var(--brand-ring);
+}
+
+button:focus-visible,
+.client-kind label:focus-within,
+.checkbox-group label:focus-within,
+.checkbox-line:focus-within,
+.commission-options label:focus-within,
+.options-block label:focus-within {
+  outline: 2px solid var(--brand);
+  outline-offset: 2px;
+}
+
+.field input:disabled,
+.field select:disabled,
+.field textarea:disabled {
+  background: #eef2f6;
+  color: var(--soft);
+  cursor: not-allowed;
+}
+
+.amount-control {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 82px;
+  gap: 8px;
+}
+
+.document-control {
+  display: grid;
+  grid-template-columns: minmax(128px, 0.48fr) minmax(0, 1fr);
+  gap: 8px;
+}
+
+.amount-control select {
+  font-weight: 800;
+  color: var(--brand-dark);
+}
+
+.field textarea {
+  min-height: 78px;
+  resize: vertical;
+  line-height: 1.35;
+}
+
+.two-fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.two-fields .field {
+  margin: 0;
+}
+
+.client-kind {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+input[type="checkbox"],
+input[type="radio"] {
+  width: 17px;
+  height: 17px;
+  accent-color: var(--brand);
+  flex: 0 0 auto;
+}
+
+.checkbox-group {
+  display: grid;
+  gap: 8px;
+}
+
+.commission-options {
+  display: grid;
+  gap: 8px;
+  margin: 14px 16px;
+}
+
+.options-block {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.option-title {
+  flex-basis: 100%;
+  margin-bottom: -2px;
+}
+
+/* One selectable-row language at two widths: a chip for short options, a
+   full-width row for options that are whole sentences. The <span> is the
+   control surface, so input:checked + span drives every selected state. */
+.client-kind label,
+.checkbox-group label,
+.checkbox-line,
+.commission-options label,
+.options-block label {
+  display: flex;
+  min-width: 0;
+  cursor: pointer;
+}
+
+.client-kind label > input,
+.checkbox-group label > input,
+.checkbox-line > input,
+.commission-options label > input,
+.options-block label > input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.client-kind label > span,
+.checkbox-group label > span,
+.checkbox-line > span,
+.commission-options label > span,
+.options-block label > span {
+  display: flex;
+  flex: 1;
+  gap: 10px;
+  align-items: center;
+  min-width: 0;
+  min-height: 38px;
+  padding: 8px 12px;
+  border: 1px solid var(--line-strong);
+  border-radius: 8px;
+  background: #fff;
+  color: var(--text);
+  font-size: 13px;
+  line-height: 1.35;
+  transition: border-color 160ms ease, background-color 160ms ease;
+}
+
+.checkbox-group label > span,
+.checkbox-line > span,
+.commission-options label > span {
+  align-items: flex-start;
+}
+
+/* The tick box travels with the label text instead of floating beside it. */
+.client-kind label > span::before,
+.checkbox-group label > span::before,
+.checkbox-line > span::before,
+.commission-options label > span::before,
+.options-block label > span::before {
+  content: "";
+  flex: 0 0 auto;
+  width: 17px;
+  height: 17px;
+  border: 1.5px solid var(--soft);
+  border-radius: 4px;
+  background: #fff;
+  transition: border-color 160ms ease, background-color 160ms ease, box-shadow 160ms ease;
+}
+
+.client-kind label > input[type="radio"] + span::before,
+.checkbox-group label > input[type="radio"] + span::before,
+.commission-options label > input[type="radio"] + span::before,
+.options-block label > input[type="radio"] + span::before {
+  border-radius: 999px;
+}
+
+.client-kind label:hover > span,
+.checkbox-group label:hover > span,
+.checkbox-line:hover > span,
+.commission-options label:hover > span,
+.options-block label:hover > span {
+  border-color: var(--brand);
+  background: var(--brand-tint);
+}
+
+.client-kind label > input:checked + span,
+.checkbox-group label > input:checked + span,
+.checkbox-line > input:checked + span,
+.commission-options label > input:checked + span,
+.options-block label > input:checked + span {
+  border-color: var(--brand);
+  background: var(--brand-tint);
+  color: var(--brand-dark);
+  font-weight: 700;
+}
+
+.client-kind label > input:checked + span::before,
+.checkbox-group label > input:checked + span::before,
+.checkbox-line > input:checked + span::before,
+.commission-options label > input:checked + span::before,
+.options-block label > input:checked + span::before {
+  border-color: var(--brand);
+  background: var(--brand) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' d='M2.5 6.2l2.4 2.4 4.6-5.2'/%3E%3C/svg%3E") center / 12px no-repeat;
+}
+
+.client-kind label > input[type="radio"]:checked + span::before,
+.checkbox-group label > input[type="radio"]:checked + span::before,
+.commission-options label > input[type="radio"]:checked + span::before,
+.options-block label > input[type="radio"]:checked + span::before {
+  background-image: none;
+  background-color: #fff;
+  box-shadow: inset 0 0 0 4.5px var(--brand);
+}
+
+/* Fixed contract wording on the export variant: a statement, not an option. */
+.checkbox-group label.fixed-term {
+  cursor: default;
+}
+
+.checkbox-group label.fixed-term > span,
+.checkbox-group label.fixed-term:hover > span {
+  border-style: dashed;
+  border-color: var(--line);
+  background: var(--field);
+  color: var(--muted);
+}
+
+.checkbox-group label.fixed-term > span::before {
+  display: none;
+}
+
+/* "inne:" and its free-text field wrap as one unit instead of the input
+   orphaning onto the next line. */
+.option-with-input {
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  min-width: 0;
+}
+
+.inline-input {
+  width: min(180px, 100%);
+  min-height: 38px;
+}
+
+/* Laptops: drop the side rail above the form, but keep the two contract
+   columns — one full-width card per row is what made this feel stretched. */
+@media (max-width: 1100px) {
+  .workspace {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .form-section {
+    grid-column: auto;
+  }
+
+  .utility-column {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    grid-template-rows: auto;
+    min-height: 0;
+    margin-top: 0;
+  }
+
+  .paste-panel {
+    height: auto;
+    min-height: 0;
+  }
+
+  .example-actions {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 820px) {
+  .contract-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .utility-column {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto auto auto;
+  }
+
+  .example-actions {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .topbar {
+    position: static;
+    align-items: stretch;
+    flex-direction: column;
+    padding: 18px 0 16px;
+  }
+
+  .contract-pdf-preview-head {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .contract-pdf-preview iframe {
+    height: 560px;
+  }
+
+  .actions {
+    justify-content: stretch;
+  }
+}
+
+@media (max-width: 720px) {
+  :root {
+    --shell-gutter: 32px;
+  }
+
+  .app-shell {
+    padding-bottom: 40px;
+  }
+
+  /* Logo + label + variant pill no longer fit on one line inside the column. */
+  .brand {
+    flex-wrap: wrap;
+    gap: 10px 12px;
+  }
+
+  .brandDivider {
+    display: none;
+  }
+
+  .brandTitle {
+    white-space: normal;
+  }
+
+  body.export-contract .brandTitle::after {
+    margin-left: 10px;
+  }
+
+  .document-flow {
+    display: grid;
+    grid-template-columns:
+      minmax(0, 1.35fr) 10px minmax(0, 0.8fr) 10px
+      minmax(0, 0.7fr) 10px minmax(0, 1.05fr);
+    gap: 4px;
+    width: 100%;
+  }
+
+  .document-flow .primary-btn,
+  .document-flow .secondary-top-btn {
+    width: 100%;
+    min-width: 0;
+    padding: 0 7px;
+    font-size: 13px;
+    white-space: nowrap;
+  }
+
+  .document-flow .flow-arrow {
+    width: 10px;
+    font-size: 12px;
+  }
+
+  .primary-btn,
+  .secondary-top-btn,
+  #encryptBtn,
+  #encryptSalePdf {
+    flex: 1;
+  }
+
+  .workspace {
+    padding-top: 18px;
+  }
+
+  .contract-pdf-preview iframe {
+    min-height: 0;
+    height: 460px;
+  }
+
+  .contract-pdf-preview-actions {
+    width: 100%;
+  }
+
+  .contract-pdf-preview-actions .secondary-top-btn {
+    flex: 1;
+  }
+
+  .contract-pdf-preview-actions .preview-download-icon {
+    flex: 0 0 48px;
+    width: 48px;
+    height: 48px;
+  }
+
+  .contract-action-icon {
+    width: 48px;
+    height: 48px;
+  }
+
+  .contract-action-icon .button-icon,
+  .preview-download-icon .button-icon {
+    width: 24px;
+    height: 24px;
+  }
+
+  .history-strip {
+    grid-template-columns: 1fr;
+  }
+
+  .two-fields,
+  .document-control {
+    grid-template-columns: 1fr;
+  }
+
+}
+
+/* --- Umowa zamówienia pojazdu (pdf.html): the form laid out as page 1 of
+   the contract. Colours, rules and type are taken from the PDF template so the
+   page and the document read as the same thing. Scoped to .order-sheet:
+   pdf.css is shared with the sale contract and the declaration. --- */
+@font-face {
+  font-family: "Carlito";
+  src: url("../assets/fonts/Carlito-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Carlito";
+  src: url("../assets/fonts/Carlito-Bold.ttf") format("truetype");
+  font-weight: 700 900;
+  font-display: swap;
+}
+
+.order-sheet {
+  --order-ink: #111111;
+  --order-text: #1b2128;
+  --order-label: #5b6470;
+  --order-blue: #0b70c0;
+  --order-blue-dark: #0a4f8a;
+  --order-cell: #f2f5f9;
+  --order-fee: #eaf2fa;
+  --order-rule: #d5dee8;
+  padding: 26px 30px 30px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 1px 3px rgb(16 46 69 / 5%);
+  color: var(--order-text);
+  font-family: "Carlito", "Calibri", "Public Sans", system-ui, sans-serif;
+  font-size: 14px;
+  line-height: 1.35;
+  accent-color: var(--order-blue);
+}
+
+.order-sheet input,
+.order-sheet select,
+.order-sheet textarea {
+  font-family: inherit;
+}
+
+.order-sheet-head h2 {
+  margin: 0;
+  color: var(--order-ink);
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: 0.01em;
+  line-height: 1.1;
+}
+
+.order-sheet-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 22px;
+  margin-top: 8px;
+  color: #333;
+  font-size: 14px;
+}
+
+.order-meta-number strong {
+  color: var(--order-ink);
+  font-weight: 700;
+}
+
+.order-inline-field {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.order-inline-field > span {
+  white-space: nowrap;
+}
+
+.order-sheet-meta .order-inline-field > span:first-child:not(:only-of-type) {
+  color: var(--order-label);
+}
+
+.order-section {
+  margin-top: 22px;
+}
+
+.order-section-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+  padding-bottom: 5px;
+  border-bottom: 2px solid var(--order-blue);
+}
+
+.order-section-head h3 {
+  margin: 0;
+  color: var(--order-ink);
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: 0.01em;
+}
+
+.order-num {
+  margin-right: 3px;
+  color: var(--order-blue);
+  font-size: 19px;
+}
+
+.order-label {
+  color: var(--order-label);
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+/* Inputs read as the shaded value boxes of the document. */
+.order-sheet input[type="text"],
+.order-sheet input[type="email"],
+.order-sheet input[type="number"],
+.order-sheet input[type="date"],
+.order-sheet select,
+.order-sheet textarea {
+  width: 100%;
+  min-width: 0;
+  min-height: 34px;
+  padding: 6px 9px;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  outline: none;
+  background: var(--order-cell);
+  color: var(--order-ink);
+  font-size: 14.5px;
+  transition: border-color 140ms ease, box-shadow 140ms ease, background-color 140ms ease;
+}
+
+.order-sheet input:hover,
+.order-sheet select:hover,
+.order-sheet textarea:hover {
+  border-color: var(--order-rule);
+}
+
+.order-sheet input:focus-visible,
+.order-sheet select:focus-visible,
+.order-sheet textarea:focus-visible {
+  border-color: var(--order-blue);
+  background: #fff;
+  box-shadow: 0 0 0 3px rgb(11 112 192 / 14%);
+}
+
+.order-sheet input:disabled,
+.order-sheet select:disabled {
+  color: var(--soft);
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.order-sheet textarea {
+  min-height: 52px;
+  resize: vertical;
+}
+
+.order-sheet .is-invalid {
+  border-color: #c0392b !important;
+  box-shadow: 0 0 0 3px rgb(192 57 43 / 14%) !important;
+}
+
+.order-sheet-meta input[type="number"] {
+  width: 62px;
+}
+
+.order-sheet-meta input[type="date"] {
+  width: 158px;
+}
+
+/* 1 · Zleceniodawca — label | value rows, labels bottom-aligned like the PDF. */
+.order-kind {
+  display: inline-flex;
+  gap: 6px;
+}
+
+.order-kind label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 30px;
+  padding: 0 11px;
+  border: 1px solid var(--order-rule);
+  border-radius: 999px;
+  color: var(--order-text);
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.order-kind label:has(input:checked) {
+  border-color: var(--order-blue);
+  background: var(--order-fee);
+  color: var(--order-blue-dark);
+  font-weight: 700;
+}
+
+.order-rows {
+  display: grid;
+  gap: 4px;
+}
+
+.order-row {
+  display: grid;
+  grid-template-columns: minmax(170px, 0.42fr) minmax(0, 1fr);
+  align-items: end;
+  gap: 14px;
+}
+
+.order-row .order-label {
+  padding-bottom: 8px;
+}
+
+.order-check {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  margin-top: 12px;
+  color: var(--order-text);
+  font-size: 13.5px;
+  cursor: pointer;
+}
+
+.order-check input,
+.order-options input,
+.order-variant input,
+.order-check-cell input {
+  width: 17px;
+  height: 17px;
+  flex: 0 0 auto;
+  margin: 1px 0 0;
+}
+
+/* 2 · Przedmiot umowy — the three variant cards of the document. */
+.order-variants {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.order-variant {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  grid-template-rows: auto 1fr;
+  gap: 8px 9px;
+  overflow: hidden;
+  border: 1px solid var(--order-rule);
+  border-top: 2px solid var(--order-blue);
+  border-radius: 6px;
+  background: #fff;
+  cursor: pointer;
+  transition: border-color 140ms ease, box-shadow 140ms ease;
+}
+
+.order-variant > input {
+  margin: 12px 0 0 12px;
+}
+
+.order-variant-title {
+  padding: 10px 12px 0 0;
+  color: var(--order-ink);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.order-variant-title b {
+  color: var(--order-blue);
+}
+
+.order-variant-fee {
+  grid-column: 1 / -1;
+  align-self: end;
+  padding: 8px 12px;
+  background: var(--order-fee);
+  color: #333;
+  font-size: 12.5px;
+}
+
+.order-variant-fee b {
+  color: var(--order-blue-dark);
+}
+
+.order-variant:has(input:checked) {
+  border-color: var(--order-blue);
+  box-shadow: 0 0 0 2px rgb(11 112 192 / 18%);
+}
+
+.order-variant[hidden] {
+  display: none;
+}
+
+.order-variant.fixed-term {
+  cursor: default;
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.order-variant.fixed-term .order-variant-title {
+  padding-left: 12px;
+  font-weight: 400;
+}
+
+body.export-contract .order-variant-fee {
+  display: none;
+}
+
+/* The export contract still runs on the old DOCX template: it has one fixed
+   subject sentence and no place for the link, other Euro norm, currency box
+   or purpose of the advance. */
+body.export-contract .order-sheet .standard-only {
+  display: none;
+}
+
+body.export-contract .order-variants {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.order-indicated {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+  margin-top: 12px;
+}
+
+.order-indicated .order-check {
+  margin-top: 0;
+  align-items: center;
+}
+
+.order-indicated .order-inline-field {
+  flex: 1 1 260px;
+  color: #333;
+  font-size: 13.5px;
+}
+
+/* 3 · Kryteria — the 3-column grid of the document. */
+.order-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1px;
+  overflow: hidden;
+  border: 1px solid var(--order-rule);
+  border-radius: 6px;
+  background: var(--order-rule);
+}
+
+.order-cell {
+  display: grid;
+  align-content: start;
+  gap: 7px;
+  min-width: 0;
+  padding: 9px 11px 11px;
+  background: #fff;
+}
+
+.order-span-2 {
+  grid-column: span 2;
+}
+
+.order-span-3 {
+  grid-column: 1 / -1;
+}
+
+.order-options {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 7px 14px;
+  font-size: 13.5px;
+}
+
+.order-options label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+.order-option-input {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.order-sheet .order-option-input .inline-input {
+  width: 92px;
+  min-height: 28px;
+  padding: 3px 7px;
+  font-size: 13.5px;
+}
+
+.order-check-cell {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+/* 4 · Budżet i zaliczka — one currency for the contract (pkt 11). */
+.order-budget {
+  grid-template-columns: minmax(0, 0.75fr) minmax(0, 1.15fr) minmax(0, 1.15fr) minmax(0, 1.25fr);
+}
+
+body.export-contract .order-budget {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.order-sheet .amount-control {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 8px;
+}
+
+body.export-contract .order-sheet .amount-control {
+  grid-template-columns: minmax(0, 1fr) 82px;
+}
+
+body:not(.export-contract) .order-export-currency,
+body:not(.export-contract) .order-docx-step {
+  display: none;
+}
+
+.order-sheet .export-only {
+  margin-top: 14px;
+}
+
+.order-sheet .commission-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  margin-top: 8px;
+  font-size: 13.5px;
+}
+
+@media (max-width: 1100px) {
+  .order-variants {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .order-budget {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 820px) {
+  .order-sheet {
+    padding: 18px 16px 22px;
+  }
+
+  .order-grid,
+  .order-budget,
+  body.export-contract .order-budget {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .order-span-2,
+  .order-span-3 {
+    grid-column: auto;
+  }
+
+  .order-row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 4px;
+  }
+
+  .order-row .order-label {
+    padding-bottom: 0;
+  }
+
+  .order-section-head {
+    flex-wrap: wrap;
+  }
+}
+
+/* A− / A+ next to long fields: the size of that value in the contract PDF. */
+.order-sheet .font-fit {
+  display: flex;
+  flex: 1 1 auto;
+  align-items: flex-start;
+  gap: 6px;
+  min-width: 0;
+}
+
+.order-sheet .font-fit > input,
+.order-sheet .font-fit > textarea {
+  flex: 1 1 auto;
+}
+
+.font-size-control {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  margin-top: 4px;
+  border: 1px solid var(--order-rule);
+  border-radius: 4px;
+  background: #fff;
+  overflow: hidden;
+}
+
+.font-size-control button {
+  min-width: 26px;
+  height: 26px;
+  padding: 0 5px;
+  border: 0;
+  background: transparent;
+  color: var(--order-label);
+  font: 700 12px/1 "Carlito", "Calibri", system-ui, sans-serif;
+  cursor: pointer;
+}
+
+.font-size-control button:hover {
+  background: var(--order-cell);
+  color: var(--order-ink);
+}
+
+.font-size-control button:focus-visible {
+  outline: 2px solid var(--order-blue);
+  outline-offset: -2px;
+}
+
+.font-size-control button:disabled {
+  color: var(--order-rule);
+  cursor: default;
+}
+
+.font-size-control .font-size-value {
+  min-width: 40px;
+  border-inline: 1px solid var(--order-rule);
+  font-weight: 400;
+  font-variant-numeric: tabular-nums;
+}
+
+.font-size-control.is-manual .font-size-value {
+  color: var(--order-blue);
+  font-weight: 700;
+}
+
+/* PESEL/NIP: the one that does not apply is struck through, as in the PDF. */
+.client-identifier-field:not(.is-company) .identifier-nip,
+.client-identifier-field.is-company .identifier-pesel {
+  text-decoration: line-through;
+  opacity: 0.55;
+}

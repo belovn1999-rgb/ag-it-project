@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AUTOGOOD Autobid</title>
+    <link rel="stylesheet" href="./src/tools.css?v=header-unified-20260721" />
+    <link rel="stylesheet" href="./src/auto1.css?v=20260814-auction-language" />
+    <link rel="stylesheet" href="./src/global-navigation.css?v=global-navigation-20260923" />
+    <script defer src="./src/global-navigation.js?v=nav-offer-1010" data-ag-global-nav></script>
+    <script src="https://unpkg.com/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+    <script type="module" src="./src/auction-language.js?v=20261229-wheel-table"></script>
+    <script type="module" src="./src/autobit.js?v=20260814-pl-ru"></script>
+  </head>
+  <body>
+    <main class="workspaceShell">
+      <header class="workspaceHeader">
+        <a class="brand compact" href="./" aria-label="AUTOGOOD Tools">
+          <img src="./assets/autogood-logo.png" alt="AUTOGOOD" />
+          <span class="brandDivider" aria-hidden="true"></span>
+          <span>Autobid</span>
+        </a>
+        <div class="auctionHeaderControls">
+          <nav class="workspaceNav" aria-label="Workspace navigation">
+            <a href="./" data-i18n="nav.tools">Narzędzia</a>
+            <a href="./auctions.html" data-i18n="nav.auctions">Aukcje</a>
+            <a href="./auto1.html">Auto1</a>
+            <a href="./autobit.html" aria-current="page">Autobid</a>
+          </nav>
+          <div class="auctionLanguage" aria-label="Language">
+            <button type="button" data-language="pl">PL</button>
+            <button type="button" data-language="ru">RU</button>
+          </div>
+        </div>
+      </header>
+
+      <section class="auto1App" aria-label="Autobid PDF cleanup">
+        <div class="auto1Main">
+          <div class="auto1Intro">
+            <p class="eyebrow">AUTOBID CLIENT PDF</p>
+            <h1 data-i18n="autobid.title">Przygotuj czysty raport dla klienta</h1>
+            <p data-i18n="autobid.intro">
+              Wgraj oryginalny raport PDF pobrany z Autobid. Dokument jest
+              czyszczony lokalnie w przeglądarce i pozostaje plikiem PDF.
+            </p>
+          </div>
+
+          <label class="auto1Drop" id="dropZone">
+            <input id="pdfInput" type="file" accept="application/pdf,.pdf" />
+            <span class="auto1DropIcon">PDF</span>
+            <strong id="dropTitle" data-i18n="upload.prompt">Wybierz albo przeciągnij plik PDF</strong>
+            <small id="fileMeta" data-i18n="upload.local">Plik pozostaje na tym urządzeniu i nie jest wysyłany na serwer.</small>
+          </label>
+
+          <div class="auto1Actions">
+            <button class="primaryButton" id="processButton" type="button" disabled data-i18n="action.cleanDownload">
+              Oczyść i pobierz PDF
+            </button>
+            <a class="secondaryButton isDisabled" id="downloadButton" download data-i18n="action.download">
+              Pobierz gotowy PDF
+            </a>
+          </div>
+
+          <div class="auto1Progress" aria-live="polite">
+            <div class="auto1ProgressBar">
+              <span id="progressBar"></span>
+            </div>
+            <p id="statusText" data-i18n="autobid.waiting">Czekam na plik PDF z Autobid.</p>
+          </div>
+        </div>
+
+        <aside class="auto1Side" aria-label="Autobid cleanup status">
+          <h2 data-i18n="sidebar.removed">Automatycznie usuwane</h2>
+          <ul>
+            <li data-i18n="autobid.rule1">logo Autobid w prawym górnym rogu każdej strony</li>
+            <li data-i18n="autobid.rule2">numer aukcji, numer kategorii, data aukcji i czas wydruku w stopce</li>
+            <li data-i18n="autobid.rule3">cena wywoławcza na pierwszej stronie</li>
+          </ul>
+          <p data-i18n="autobid.footerRetained">Numer strony w stopce zostaje zachowany.</p>
+        </aside>
+      </section>
+
+      <section class="auto1Preview" aria-label="Preview">
+        <div class="auto1PreviewHeader">
+          <h2 data-i18n="preview.title">Podgląd wyniku</h2>
+          <span id="resultMeta" data-i18n="autobid.previewEmpty">Gotowy PDF pojawi się tutaj.</span>
+        </div>
+        <iframe id="resultPreview" title="Autobid cleaned PDF preview"></iframe>
+      </section>
+    </main>
+  </body>
+</html>

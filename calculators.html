@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AUTOGOOD Kalkulatory</title>
+    <link rel="stylesheet" href="./src/styles.css?v=cost-breakdown-20261017" />
+    <link rel="stylesheet" href="./src/global-navigation.css?v=global-navigation-20260923" />
+    <link rel="stylesheet" href="./src/calculator-embed.css?v=offer-06-1011c" />
+    <script>
+      // Opened in the "Oblicz na gotowo" window of mobile.html (B42): only the calculator;
+      // embed=offer — inside program 06 "Oferta" (no print / save, no link field).
+      const embed = new URLSearchParams(location.search).get("embed");
+      if (embed === "1" || embed === "offer") document.documentElement.classList.add("agEmbed");
+      if (embed === "offer") document.documentElement.classList.add("agEmbedOffer");
+    </script>
+    <script defer src="./src/global-navigation.js?v=nav-offer-1010" data-ag-global-nav></script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script src="./vendor/react.production.min.js"></script>
+    <script src="./vendor/react-dom.production.min.js"></script>
+    <script src="./vendor/html2canvas.min.js"></script>
+    <script src="./src/main.compiled.js?v=fee-brutto-1224"></script>
+  </body>
+</html>

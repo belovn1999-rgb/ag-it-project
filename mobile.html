@@ -1,0 +1,836 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AUTOGOOD Wyszukiwanie i analiza</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  <link rel="stylesheet" href="./src/mobile.css?v=pv-1005" />
+    <link rel="stylesheet" href="./src/mobile-market-analysis.css?v=edit3-1014" />
+    <link rel="stylesheet" href="./src/mobile-favorites-watch.css?v=fav-watch-20260930" />
+    <link rel="stylesheet" href="./src/global-navigation.css?v=global-navigation-20260923" />
+    <link rel="stylesheet" href="./src/mobile-page1.css?v=export-1015" />
+    <link rel="stylesheet" href="./src/mobile-model-specs.css?v=van3-1011" />
+    <link rel="stylesheet" href="./src/mobile-monitoring.css?v=edit3-1014" />
+    <link rel="stylesheet" href="./src/calculator-popup.css?v=b42-20261004" />
+    <link rel="stylesheet" href="./src/offer-link.css?v=b71-1" />
+    <link rel="stylesheet" href="./src/mobile-page2.css?v=p2e-1014" />
+    <link rel="stylesheet" href="./src/mobile-rates.css?v=flags-20261004" />
+    <script defer src="./src/global-navigation.js?v=nav-offer-1010" data-ag-global-nav data-ag-nav-follow-lang></script>
+  </head>
+  <body class="mobileBody">
+    <main class="mobileShell">
+      <!-- The page name once (the logo and the calculators link are in the
+           navigation bar above), with the language switch. -->
+      <header class="mobileTopbar">
+        <h1 class="mobileTopbarTitle" data-i18n="appName">Wyszukiwanie i analiza</h1>
+        <div class="mobileTopActions">
+          <!-- Owner 2026-10-05: named on page 1 only (mobile-page1.js). -->
+          <span class="mobileLangLabel" data-i18n="checkLang" data-mobile-lang-label hidden>Język sprawdzenia</span>
+          <div class="mobileLang" aria-label="Language">
+            <button type="button" data-lang-button="pl" class="isActive">PL</button>
+            <button type="button" data-lang-button="ru">RU</button>
+          </div>
+        </div>
+      </header>
+
+      <!-- Favourite cars, pinned above every page. -->
+      <div class="mobileFavoritesBar" data-mobile-favorites-bar></div>
+
+      <!-- The four pages of the tool. -->
+      <nav class="mobilePageTabs" aria-label="Strony" data-mobile-page-tabs>
+        <button type="button" data-mobile-page-tab="search"><b>1</b><span data-i18n="pageSearch">Wyszukiwanie</span></button>
+        <button type="button" data-mobile-page-tab="analysis"><b>2</b><span data-i18n="pageAnalysis">Analiza</span></button>
+        <button type="button" data-mobile-page-tab="history"><b>3</b><span data-i18n="pageHistory">Monitoring</span></button>
+      </nav>
+
+      <section class="mobileListingSearch">
+        <section class="mobileFilterCard mobileListingLinkCard" aria-labelledby="mobile-listing-link-heading">
+          <div class="mobileListingLinkHead">
+            <h2 id="mobile-listing-link-heading" class="mobileFilterCardTitle mobileManualPanelTitle"><svg class="mobileFieldIcon" aria-hidden="true"><use href="./src/mobile-icons.svg?v=listing-frame-20260921#link"></use></svg><span data-i18n="inputLabel">Link ogłoszenia</span><!-- Owner 2026-10-10: no portal list — the pasted link's portal shows here (mobile.js). --><span class="mobileLinkSourceBadge" data-mobile-link-source-badge hidden></span></h2>
+          </div>
+          <form class="mobileSearch" data-mobile-form>
+            <label class="srOnly" for="mobile-url" data-i18n="inputLabel">Link ogłoszenia</label>
+            <div class="mobileSearchControl">
+              <input
+                id="mobile-url"
+                name="url"
+                type="url"
+                inputmode="url"
+                autocomplete="url"
+                placeholder="https://…"
+                aria-describedby="mobile-helper"
+                data-mobile-url
+              />
+              <button type="submit" data-mobile-submit>
+                <span data-i18n="loadButton">Rozpoznaj</span>
+              </button>
+            </div>
+            <p class="mobileLinkPortals" data-i18n="linkPortalsHint">Przyjmujemy linki do ogłoszeń: mobile.de, AutoScout24 (DE, NL, BE, FR), Kleinanzeigen, Marktplaats, 2dehands · 2ememain, otomoto.pl, blocket.se, ParuVendu, av.by.</p>
+            <p id="mobile-helper" class="mobileHelper" data-mobile-status></p>
+            <p class="mobileBookmarkletRow" data-mobile-bookmarklet-row hidden><span data-i18n="bookmarkletInstall">Zakładka do mobile.de:</span> <a class="mobileBookmarkletLink" href="#" data-autogood-bookmarklet draggable="true">AUTOGOOD ↦ mobile.de</a> <em data-i18n="bookmarkletHint">Przeciągnij ten przycisk na pasek zakładek. Potem klikaj go na stronie ogłoszenia albo listy wyników mobile.de.</em></p>
+          </form>
+        </section>
+      </section>
+
+      <section class="mobileMethodView" data-mobile-method-view="manual">
+        <article class="mobilePanel mobileManualPanel">
+          <div class="mobilePanelHead">
+            <div class="mobileManualPanelHeadRow">
+              <h2 class="mobileFilterCardTitle mobileManualPanelTitle"><svg class="mobileFieldIcon" aria-hidden="true"><use href="./src/mobile-icons.svg#list"></use></svg><span data-i18n="manualEyebrow">PARAMETRY POSZUKIWANIA</span></h2>
+              <button class="mobileManualIconButton" type="button" data-mobile-manual-reset aria-label="Wyczyść filtry" title="Wyczyść filtry">
+                <svg aria-hidden="true"><use href="./src/mobile-icons.svg?v=manual-filter-navigation-20260831#rotate-ccw"></use></svg>
+              </button>
+            </div>
+            <!-- The chosen filters (or the recognised ad's, with its price) in the
+                 analysis' layout, the favourite star and the live offer count
+                 with a link per compared market. -->
+            <section class="mobileSearchSummary">
+              <button class="mobileSearchCountSaveButton mobileSearchSummaryStar" type="button" data-mobile-market-history-save aria-pressed="false" aria-label="Zapisz na stałe" title="Zapisz na stałe"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2.5 2.9 6 6.6 1-4.8 4.7 1.1 6.6-5.8-3.1-5.8 3.1 1.1-6.6-4.8-4.7 6.6-1z" /></svg></button>
+              <div class="mobileSelectedFilters mobileSearchSummaryBody" data-mobile-selected-filters aria-live="polite"></div>
+              <!-- The values set, each with × to clear it (mobile-page1.js). -->
+              <div class="mobileFilterChips" data-mobile-filter-chips hidden></div>
+              <div class="mobileSearchSummaryFoot">
+                <span class="mobileSearchSummaryFootLabel" data-i18n="offerCountLabel">Aktualne oferty</span>
+                <div class="mobileSearchSummaryActions">
+                  <button class="mobileSearchSummaryDone" type="button" data-mobile-history-done hidden><span data-market-i18n="historyDone">Gotowe</span> ✓</button>
+                  <button class="mobileSearchSummaryAnalysis" type="button" data-mobile-market-analysis-open><span data-market-i18n="analysisButton">Analiza rynku</span> <i aria-hidden="true">&#8594;</i></button>
+                </div>
+                <!-- B68 (owner 2026-10-04): the markets in country columns — the
+                     column's switch takes its country into the search and the
+                     analysis; the main portal on top, the others under it; the
+                     head (flags, name, switch) is drawn by
+                     mobile-market-analysis.js. -->
+                <div class="agMarketColumns" data-market-columns>
+                  <section class="agMarketColumn" data-market-group="de">
+                    <div class="agMarketColumnHeadWrap" data-market-group-head></div>
+                    <div class="mobileSearchCountMarket isMain" data-market="mobile" data-market-row="mobile">
+                      <a class="agBrandLink isMobile" href="#" target="_blank" rel="noopener" data-mobile-market-search aria-label="Szukaj na mobile.de" title="Szukaj na mobile.de"><img src="./assets/brands/mobile-de-logo.svg" alt="" /></a>
+                      <strong data-mobile-search-count-mobilede aria-live="polite">—</strong>
+                    </div>
+                    <div class="mobileSearchCountMarket" data-market="autoscout" data-market-row="autoscout">
+                      <a class="agBrandLink isAutoscout" href="#" target="_blank" rel="noopener" data-mobile-autoscout-search aria-label="Szukaj na AutoScout24" title="Szukaj na AutoScout24"><img src="./assets/brands/autoscout24-logo.svg?v=2" alt="" /></a>
+                      <strong data-mobile-search-count-autoscout aria-live="polite">—</strong>
+                    </div>
+                    <div class="mobileSearchCountMarket" data-market="kleinanzeigen" data-market-row="kleinanzeigen">
+                      <a class="agBrandLink isKleinanzeigen" href="#" target="_blank" rel="noopener" data-mobile-kleinanzeigen-search aria-label="Szukaj na Kleinanzeigen (Niemcy)" title="Szukaj na Kleinanzeigen (Niemcy)"><img src="./assets/brands/kleinanzeigen-logo.svg" alt="" /></a>
+                      <strong data-mobile-search-count-kleinanzeigen aria-live="polite">—</strong>
+                    </div>
+                  </section>
+                  <section class="agMarketColumn" data-market-group="nl">
+                    <div class="agMarketColumnHeadWrap" data-market-group-head></div>
+                    <div class="mobileSearchCountMarket isMain" data-market="autoscout" data-market-row="autoscoutnl">
+                      <a class="agBrandLink isAutoscout" href="#" target="_blank" rel="noopener" data-mobile-autoscoutnl-search aria-label="Szukaj na AutoScout24 (Holandia)" title="Szukaj na AutoScout24 (Holandia)"><img src="./assets/brands/autoscout24-logo.svg?v=2" alt="" /></a>
+                      <strong data-mobile-search-count-autoscoutnl aria-live="polite">—</strong>
+                    </div>
+                    <div class="mobileSearchCountMarket" data-market="marktplaats" data-market-row="marktplaats">
+                      <a class="agBrandLink isMarktplaats" href="#" target="_blank" rel="noopener" data-mobile-marktplaats-search aria-label="Szukaj na Marktplaats (Holandia)" title="Szukaj na Marktplaats (Holandia)"><img src="./assets/brands/marktplaats-logo.svg" alt="" /></a>
+                      <strong data-mobile-search-count-marktplaats aria-live="polite">—</strong>
+                    </div>
+                  </section>
+                  <section class="agMarketColumn" data-market-group="be">
+                    <div class="agMarketColumnHeadWrap" data-market-group-head></div>
+                    <div class="mobileSearchCountMarket isMain" data-market="autoscout" data-market-row="autoscoutbe">
+                      <a class="agBrandLink isAutoscout" href="#" target="_blank" rel="noopener" data-mobile-autoscoutbe-search aria-label="Szukaj na AutoScout24 (Belgia)" title="Szukaj na AutoScout24 (Belgia)"><img src="./assets/brands/autoscout24-logo.svg?v=2" alt="" /></a>
+                      <strong data-mobile-search-count-autoscoutbe aria-live="polite">—</strong>
+                    </div>
+                    <div class="mobileSearchCountMarket" data-market="dehands" data-market-row="dehands">
+                      <a class="agBrandLink isDehands" href="#" target="_blank" rel="noopener" data-mobile-dehands-search aria-label="Szukaj na 2dehands (Belgia)" title="Szukaj na 2dehands (Belgia)"><img src="./assets/brands/2dehands-logo.svg" alt="" /></a>
+                      <strong data-mobile-search-count-dehands aria-live="polite">—</strong>
+                    </div>
+                  </section>
+                  <section class="agMarketColumn" data-market-group="pl">
+                    <div class="agMarketColumnHeadWrap" data-market-group-head></div>
+                    <div class="mobileSearchCountMarket isMain" data-market="otomoto" data-market-row="otomoto">
+                      <a class="agBrandLink isOtomoto" href="#" target="_blank" rel="noopener" data-mobile-otomoto-search aria-label="Szukaj na otomoto.pl" title="Szukaj na otomoto.pl"><img src="./assets/brands/otomoto-logo.svg" alt="" /></a>
+                      <strong data-mobile-search-count aria-live="polite">—</strong>
+                    </div>
+                  </section>
+                  <section class="agMarketColumn" data-market-group="se">
+                    <div class="agMarketColumnHeadWrap" data-market-group-head></div>
+                    <div class="mobileSearchCountMarket isMain" data-market="blocket" data-market-row="blocket">
+                      <a class="agBrandLink isBlocket" href="#" target="_blank" rel="noopener" data-mobile-blocket-search aria-label="Szukaj na blocket.se" title="Szukaj na blocket.se"><img src="./assets/brands/blocket-logo.svg" alt="" /></a>
+                      <strong data-mobile-search-count-blocket aria-live="polite">—</strong>
+                    </div>
+                  </section>
+                  <section class="agMarketColumn" data-market-group="fr">
+                    <div class="agMarketColumnHeadWrap" data-market-group-head></div>
+                    <div class="mobileSearchCountMarket isMain" data-market="autoscoutfr" data-market-row="autoscoutfr">
+                      <a class="agBrandLink isAutoscoutFr" href="#" target="_blank" rel="noopener" data-mobile-autoscoutfr-search aria-label="Szukaj na AutoScout24 (Francja)" title="Szukaj na AutoScout24 (Francja)"><img src="./assets/brands/autoscout24-fr-logo.svg" alt="" /></a>
+                      <strong data-mobile-search-count-autoscoutfr aria-live="polite">—</strong>
+                    </div>
+                    <div class="mobileSearchCountMarket" data-market="paruvendu" data-market-row="paruvendu">
+                      <a class="agBrandLink isParuvendu" href="#" target="_blank" rel="noopener" data-mobile-paruvendu-search aria-label="Szukaj na ParuVendu (Francja)" title="Szukaj na ParuVendu (Francja)"><img src="./assets/brands/paruvendu-logo.svg" alt="" /></a>
+                      <strong data-mobile-search-count-paruvendu aria-live="polite">—</strong>
+                    </div>
+                  </section>
+                  <section class="agMarketColumn" data-market-group="by">
+                    <div class="agMarketColumnHeadWrap" data-market-group-head></div>
+                    <div class="mobileSearchCountMarket isMain" data-market="avby" data-market-row="avby">
+                      <a class="agBrandLink isAvby" href="#" target="_blank" rel="noopener" data-mobile-avby-search aria-label="Szukaj na av.by" title="Szukaj na av.by"><img src="./assets/brands/avby-logo.svg" alt="" /></a>
+                      <strong data-mobile-search-count-avby aria-live="polite">—</strong>
+                    </div>
+                  </section>
+                </div>
+              </div>
+            </section>
+            <p class="mobileMarketSearchStatus" aria-live="polite" data-mobile-market-search-status></p>
+            <div class="mobileFilterWarnings" role="status" aria-live="polite" data-mobile-filter-warnings hidden></div>
+          </div>
+          <div class="mobileManualForm">
+            <section class="mobileFilterCard" aria-labelledby="mobile-filter-group-vehicle">
+              <h2 id="mobile-filter-group-vehicle" class="mobileFilterCardTitle"><svg class="mobileFieldIcon" aria-hidden="true"><use href="./src/mobile-icons.svg#car"></use></svg><span data-i18n="filterGroupVehicle">Pojazd</span>
+                <span class="mobileUnitToggle mobileCategoryToggle" role="group" aria-label="Osobowe / Dostawcze" data-mobile-category-toggle title="Dostawcze: dział aut dostawczych portali (otomoto, mobile.de, AutoScout24); inne portale ich nie mają">
+                  <button type="button" data-mobile-category-choice="" aria-pressed="true" data-i18n="categoryCars">Osobowe</button>
+                  <button type="button" data-mobile-category-choice="van" aria-pressed="false" data-i18n="categoryVans">Dostawcze</button>
+                  <button type="button" data-mobile-category-choice="both" aria-pressed="false" data-i18n="categoryBoth">Oba</button>
+                </span>
+                <input data-mobile-category type="hidden" />
+              </h2>
+              <div class="mobileFilterCardBody">
+                <div class="mobileVehicleTripleRow mobileWideField">
+                  <label class="mobileField">
+                    <span class="mobileFieldLabel"><svg class="mobileFieldIcon" aria-hidden="true"><use href="./src/mobile-icons.svg#tag"></use></svg><span data-i18n="brandLabel">Marka</span></span>
+                    <div class="mobileComboControl mobileTextComboControl mobileBrandCombo" data-mobile-options="brand" data-mobile-options-target="data-mobile-brand">
+                      <input data-mobile-brand type="text" autocomplete="off" />
+                    </div>
+                  </label>
+                  <label class="mobileField">
+                    <span class="mobileFieldLabel"><svg class="mobileFieldIcon" aria-hidden="true"><use href="./src/mobile-icons.svg#car"></use></svg><span data-i18n="modelLabel">Model</span></span>
+                    <div class="mobileComboControl mobileTextComboControl mobileModelCombo" data-mobile-options="model" data-mobile-options-target="data-mobile-model">
+                      <input data-mobile-model type="text" autocomplete="off" />
+                    </div>
+                    <small class="mobileFieldHint" data-mobile-model-hint hidden data-i18n="modelOutsideCatalog">Model spoza katalogu — szukamy po nazwie</small>
+                  </label>
+                  <div class="mobileField mobileRangeField mobileYearField">
+                    <span class="mobileFieldLabel"><svg class="mobileFieldIcon" aria-hidden="true"><use href="./src/mobile-icons.svg#calendar"></use></svg><span data-i18n="yearRangeLabel">Rok</span></span>
+                    <div class="mobileRangePair">
+                      <div class="mobileComboControl" data-mobile-options="year" data-mobile-options-target="data-mobile-year-from">
+                        <input data-mobile-year-from inputmode="numeric" autocomplete="off" />
+                        <em aria-hidden="true"></em>
+                      </div>
+                      <div class="mobileComboControl" data-mobile-options="yearTo" data-mobile-options-target="data-mobile-year-to">
+                        <input data-mobile-year-to inputmode="numeric" autocomplete="off" />
+                        <em aria-hidden="true"></em>
+                      </div>
+                    </div>
+                  </div>
+                    <label class="mobileField mobileVersionField">
+                      <span class="mobileFieldLabel"><svg class="mobileFieldIcon" aria-hidden="true"><use href="./src/mobile-icons.svg#list"></use></svg><span data-i18n="versionLabel">Wersja</span></span>
+                      <div class="mobileComboControl mobileTextComboControl mobileVersionCombo" data-mobile-options="version" data-mobile-options-target="data-mobile-version">
+                        <input data-mobile-version type="text" autocomplete="off" aria-describedby="mobile-version-hint" />
+                      </div>
+                      <small class="mobileFieldNote" id="mobile-version-hint" data-i18n="versionHint">Linia wyposażenia lub oznaczenie z ogłoszenia, np. M Sport, S line, R-Line (nie działa na otomoto)</small>
+                    </label>
+                </div>
+                <fieldset class="mobileField mobileChoiceField mobileWideField">
+                  <legend class="mobileFieldLegend"><svg class="mobileFieldIcon" aria-hidden="true"><use href="./src/mobile-icons.svg#car"></use></svg><span data-i18n="bodyLabel">Nadwozie</span></legend>
+                  <div class="mobileChoiceGroup mobileInlineChoiceGroup" data-mobile-body-choices></div>
+                  <input data-mobile-body type="hidden" />
+                </fieldset>
+                <div class="mobileVehicleCapacityRow mobileWideField">
+                  <div class="mobileField mobileRangeField mobileSeatsField">
+                    <span class="mobileFieldLabel"><svg class="mobileFieldIcon" aria-hidden="true"><use href="./src/mobile-icons.svg#armchair"></use></svg><span data-i18n="seatsRangeLabel">Liczba miejsc</span></span>
+                    <div class="mobileRangePair">
+                      <div class="mobileComboControl" data-mobile-options="seats" data-mobile-options-target="data-mobile-seats-from">
+                        <input data-mobile-seats-from inputmode="numeric" autocomplete="off" />
+                      </div>
+                      <div class="mobileComboControl" data-mobile-options="seatsTo" data-mobile-options-target="data-mobile-seats-to">
+                        <input data-mobile-seats-to inputmode="numeric" autocomplete="off" />
+                      </div>
+                    </div>
+                  </div>
+                                  <label class="mobileField mobileDoorsField">
+                    <span class="mobileFieldLabel"><svg class="mobileFieldIcon" aria-hidden="true"><use href="./src/mobile-icons.svg#car"></use></svg><span data-i18n="doorsLabel">Liczba drzwi</span></span>
+                    <div class="mobileComboControl mobileTextComboControl mobileSelectCombo" data-mobile-options="doorsGroup" data-mobile-options-target="data-mobile-doors-label" data-mobile-value-target="data-mobile-doors-group">
+                      <input data-mobile-doors-label type="text" autocomplete="off" readonly />
+                      <input data-mobile-doors-group type="hidden" />
+                    </div>
+                    <input data-mobile-doors-from type="hidden" />
+                    <input data-mobile-doors-to type="hidden" />
+                  </label>
+                  <label class="mobileField mobileSlidingDoorField">
+                    <span class="mobileFieldLabel"><svg class="mobileFieldIcon" aria-hidden="true"><use href="./src/mobile-icons.svg#car"></use></svg><span data-i18n="slidingDoorLabel">Drzwi przesuwne</span></span>
+                    <div class="mobileComboControl mobileTextComboControl mobileSelectCombo" data-mobile-options="slidingDoor" data-mobile-options-target="data-mobile-sliding-door-label" data-mobile-value-target="data-mobile-sliding-door">
+                      <input data-mobile-sliding-door-label type="text" autocomplete="off" readonly />
+                      <input data-mobile-sliding-door type="hidden" />
+                    </div>
+                  </label>
+                </div>
+              </div>
+            </section>
+            <section class="mobileFilterCard mobileVanCard" aria-labelledby="mobile-filter-group-van" data-mobile-van-card hidden>
+              <h2 id="mobile-filter-group-van" class="mobileFilterCardTitle"><svg class="mobileFieldIcon" aria-hidden="true"><use href="./src/mobile-icons.svg#car"></use></svg><span data-i18n="filterGroupVan">Dostawczy</span></h2>
+              <div class="mobileFilterCardBody">
+                <fieldset class="mobileField mobileChoiceField mobileWideField">
+                  <legend class="mobileFieldLegend"><span data-i18n="vanBodyLabel">Typ zabudowy</span> <small class="mobileVanPortals">otomoto, mobile.de</small></legend>
+                  <div class="mobileChoiceGroup mobileInlineChoiceGroup">
+                    <label class="mobileChoiceOption"><input data-mobile-van-body name="mobile-van-body" type="radio" value="" checked /> <span data-i18n="vanAny">Dowolna</span></label>
+                    <label class="mobileChoiceOption"><input data-mobile-van-body name="mobile-van-body" type="radio" value="furgon" /> <span data-i18n="vanBodyFurgon">Furgon (blaszak)</span></label>
+                    <label class="mobileChoiceOption"><input data-mobile-van-body name="mobile-van-body" type="radio" value="skrzynia" /> <span data-i18n="vanBodySkrzynia">Skrzynia</span></label>
+                    <label class="mobileChoiceOption"><input data-mobile-van-body name="mobile-van-body" type="radio" value="plandeka" /> <span data-i18n="vanBodyPlandeka">Plandeka</span></label>
+                    <label class="mobileChoiceOption"><input data-mobile-van-body name="mobile-van-body" type="radio" value="wywrotka" /> <span data-i18n="vanBodyWywrotka">Wywrotka</span></label>
+                    <label class="mobileChoiceOption"><input data-mobile-van-body name="mobile-van-body" type="radio" value="chlodnia" /> <span data-i18n="vanBodyChlodnia">Chłodnia / izoterma</span></label>
+                    <label class="mobileChoiceOption"><input data-mobile-van-body name="mobile-van-body" type="radio" value="kontener" /> <span data-i18n="vanBodyKontener">Kontener</span></label>
+                    <label class="mobileChoiceOption"><input data-mobile-van-body name="mobile-van-body" type="radio" value="mikrobus" /> <span data-i18n="vanBodyMikrobus">Mikrobus / kombi do 9 miejsc</span></label>
+                    <label class="mobileChoiceOption"><input data-mobile-van-body name="mobile-van-body" type="radio" value="doka" /> <span data-i18n="vanBodyDoka">Podwójna kabina</span></label>
+                    <label class="mobileChoiceOption"><input data-mobile-van-body name="mobile-van-body" type="radio" value="podwozie" /> <span data-i18n="vanBodyPodwozie">Podwozie do zabudowy</span></label>
+                    <label class="mobileChoiceOption"><input data-mobile-van-body name="mobile-van-body" type="radio" value="autolaweta" /> <span data-i18n="vanBodyAutolaweta">Autolaweta</span></label>
+                  </div>
+                </fieldset>
+                <div class="mobileField mobileRangeField">
+                  <span class="mobileFieldLabel"><span data-i18n="vanGvwLabel">DMC (dopuszczalna masa całkowita)</span> <small class="mobileVanPortals">otomoto, mobile.de</small></span>
+                  <div class="mobileRangePair">
+                    <div class="mobileComboControl"><input data-mobile-van-gvw-from inputmode="numeric" autocomplete="off" placeholder="od" /><em>kg</em></div>
+                    <div class="mobileComboControl"><input data-mobile-van-gvw-to inputmode="numeric" autocomplete="off" placeholder="do" /><em>kg</em></div>
+                  </div>
+                </div>
+                <div class="mobileField mobileRangeField">
+                  <span class="mobileFieldLabel"><span data-i18n="vanPayloadLabel">Ładowność</span> <small class="mobileVanPortals">otomoto</small></span>
+                  <div class="mobileRangePair">
+                    <div class="mobileComboControl"><input data-mobile-van-payload-from inputmode="numeric" autocomplete="off" placeholder="od" /><em>kg</em></div>
+                    <div class="mobileComboControl"><input data-mobile-van-payload-to inputmode="numeric" autocomplete="off" placeholder="do" /><em>kg</em></div>
+                  </div>
+                </div>
+                <div class="mobileField mobileRangeField">
+                  <span class="mobileFieldLabel"><span data-i18n="vanVolumeLabel">Pojemność ładunkowa</span> <small class="mobileVanPortals">otomoto</small></span>
+                  <div class="mobileRangePair">
+                    <div class="mobileComboControl"><input data-mobile-van-volume-from inputmode="decimal" autocomplete="off" placeholder="od" /><em>m³</em></div>
+                    <div class="mobileComboControl"><input data-mobile-van-volume-to inputmode="decimal" autocomplete="off" placeholder="do" /><em>m³</em></div>
+                  </div>
+                </div>
+                <fieldset class="mobileField mobileChoiceField">
+                  <legend class="mobileFieldLegend"><span data-i18n="vanLengthLabel">Długość</span> <small class="mobileVanPortals">mobile.de</small></legend>
+                  <div class="mobileChoiceGroup mobileInlineChoiceGroup">
+                    <label class="mobileChoiceOption"><input data-mobile-van-length name="mobile-van-length" type="radio" value="" checked /> <span data-i18n="vanAny">Dowolna</span></label>
+                    <label class="mobileChoiceOption"><input data-mobile-van-length name="mobile-van-length" type="radio" value="L1" /> <span>L1</span></label>
+                    <label class="mobileChoiceOption"><input data-mobile-van-length name="mobile-van-length" type="radio" value="L2" /> <span>L2</span></label>
+                    <label class="mobileChoiceOption"><input data-mobile-van-length name="mobile-van-length" type="radio" value="L3" /> <span>L3</span></label>
+                    <label class="mobileChoiceOption"><input data-mobile-van-length name="mobile-van-length" type="radio" value="L4" /> <span>L4</span></label>
+                    <label class="mobileChoiceOption"><input data-mobile-van-length name="mobile-van-length" type="radio" value="L5" /> <span>L5</span></label>
+                  </div>
+                </fieldset>
+                <fieldset class="mobileField mobileChoiceField">
+                  <legend class="mobileFieldLegend"><span data-i18n="vanHeightLabel">Wysokość</span> <small class="mobileVanPortals">mobile.de</small></legend>
+                  <div class="mobileChoiceGroup mobileInlineChoiceGroup">
+                    <label class="mobileChoiceOption"><input data-mobile-van-height name="mobile-van-height" type="radio" value="" checked /> <span data-i18n="vanAny">Dowolna</span></label>
+                    <label class="mobileChoiceOption"><input data-mobile-van-height name="mobile-van-height" type="radio" value="H1" /> <span>H1</span></label>
+                    <label class="mobileChoiceOption"><input data-mobile-van-height name="mobile-van-height" type="radio" value="H2" /> <span>H2</span></label>
+                    <label class="mobileChoiceOption"><input data-mobile-van-height name="mobile-van-height" type="radio" value="H3" /> <span>H3</span></label>
+                  </div>
+                </fieldset>
+                <small class="mobileFieldNote mobileWideField" data-i18n="vanFiltersNote">AutoScout24 nie przyjmuje tych filtrów — liczy wszystkie dostawcze modelu. Pola z nazwą portalu działają tylko na nim.</small>
+              </div>
+            </section>
+            <section class="mobileFilterCard" aria-labelledby="mobile-filter-group-engine">
+              <h2 id="mobile-filter-group-engine" class="mobileFilterCardTitle"><svg class="mobileFieldIcon" aria-hidden="true"><use href="./src/mobile-icons.svg#zap"></use></svg><span data-i18n="filterGroupEngine">Silnik</span></h2>
+              <div class="mobileFilterCardBody isTwoColumn">
+                <fieldset class="mobileField mobileChoiceField mobileWideField">
+                  <legend class="mobileFieldLegend"><svg class="mobileFieldIcon" aria-hidden="true"><use href="./src/mobile-icons.svg#fuel"></use></svg><span data-i18n="fuelTypeLabel">Typ</span></legend>
+                  <div class="mobileChoiceGroup mobileInlineChoiceGroup mobileFuelChoiceGroup">
+                    <label class="mobileChoiceOption"><input data-mobile-fuel type="checkbox" value="petrol" /> <span data-i18n="fuelPetrol">Benzyna</span></label>
+                    <label class="mobileChoiceOption"><input data-mobile-fuel type="checkbox" value="diesel" /> <span data-i18n="fuelDiesel">Diesel</span></label>
+                    <label class="mobileChoiceOption"><input data-mobile-fuel type="checkbox" value="hybrid_diesel" /> <span data-i18n="fuelHybridDiesel">Hybryda diesel</span></label>
+                    <label class="mobileChoiceOption"><input data-mobile-fuel type="checkbox" value="hybrid_petrol" /> <span data-i18n="fuelHybridPetrol">Hybryda benzyna</span></label>
+                    <label class="mobileChoiceOption"><input data-mobile-fuel type="checkbox" value="electric" /> <span data-i18n="fuelElectric">Elektryk</span></label>
+                    <label class="mobileChoiceOption"><input data-mobile-fuel type="checkbox" value="plugin" /> <span data-i18n="pluginLabel">Plug-in</span></label>
+                  </div>
+                </fieldset>
+                <div class="mobileField mobileRangeField mobileWideField">
+                  <span class="mobileFieldLabel"><svg class="mobileFieldIcon" aria-hidden="true"><use href="./src/mobile-icons.svg#settings"></use></svg><span data-i18n="displacementRangeLabel">Pojemność</span></span>
+                  <div class="mobileRangePair">
+                    <div class="mobileComboControl" data-mobile-options="displacement" data-mobile-options-target="data-mobile-displacement-from">
+                      <input data-mobile-displacement-from inputmode="numeric" autocomplete="off" />
+                      <em>ccm</em>
+                    </div>
+                    <div class="mobileComboControl" data-mobile-options="displacementTo" data-mobile-options-target="data-mobile-displacement-to">
+                      <input data-mobile-displacement-to inputmode="numeric" autocomplete="off" />
+                      <em>ccm</em>
+                    </div>
+                  </div>
+                </div>
+                <div class="mobileField mobileRangeField mobileWideField">
+                  <span class="mobileFieldLabel"><svg class="mobileFieldIcon" aria-hidden="true"><use href="./src/mobile-icons.svg#zap"></use></svg><span data-i18n="powerRangeLabel">Moc</span>
+                    <span class="mobileUnitToggle" role="group" aria-label="KM / kW">
+                      <button type="button" data-mobile-power-unit-choice="" aria-pressed="true">KM</button>
+                      <button type="button" data-mobile-power-unit-choice="kw" aria-pressed="false">kW</button>
+                    </span>
+                    <input data-mobile-power-unit type="hidden" />
+                  </span>
+                  <div class="mobileRangePair">
+                    <div class="mobileComboControl" data-mobile-options="power" data-mobile-options-target="data-mobile-power-from">
+                      <input data-mobile-power-from inputmode="numeric" autocomplete="off" />
+                      <em data-mobile-power-unit-label>KM</em>
+                    </div>
+                    <div class="mobileComboControl" data-mobile-options="powerTo" data-mobile-options-target="data-mobile-power-to">
+                      <input data-mobile-power-to inputmode="numeric" autocomplete="off" />
+                      <em data-mobile-power-unit-label>KM</em>
+                    </div>
+                  </div>
+                </div>
+                <p class="mobileMildHint mobileWideField" data-mobile-mild-hint hidden></p>
+              </div>
+            </section>
+            <section class="mobileFilterCard" aria-labelledby="mobile-filter-group-gearbox">
+              <h2 id="mobile-filter-group-gearbox" class="mobileFilterCardTitle"><svg class="mobileFieldIcon" aria-hidden="true"><use href="./src/mobile-icons.svg#git-branch"></use></svg><span data-i18n="filterGroupGearbox">Skrzynia biegów i napęd</span></h2>
+              <div class="mobileFilterCardBody isTwoColumn">
+                <fieldset class="mobileField mobileChoiceField mobileDrivetrainGearbox">
+                  <legend class="mobileFieldLegend"><svg class="mobileFieldIcon" aria-hidden="true"><use href="./src/mobile-icons.svg#git-branch"></use></svg><span data-i18n="gearboxLabel">Skrzynia biegów</span></legend>
+                  <div class="mobileChoiceGroup mobileChoiceGroupTwo">
+                    <label class="mobileChoiceOption">
+                      <input data-mobile-gearbox name="mobile-gearbox" type="radio" value="any" checked />
+                      <span data-i18n="gearboxAny">Dowolny</span>
+                    </label>
+                    <label class="mobileChoiceOption">
+                      <input data-mobile-gearbox name="mobile-gearbox" type="radio" value="automatic" />
+                      <span data-i18n="gearboxAutomatic">Automatyczna</span>
+                    </label>
+                    <label class="mobileChoiceOption">
+                      <input data-mobile-gearbox name="mobile-gearbox" type="radio" value="manual" />
+                      <span data-i18n="gearboxManual">Manualna</span>
+                    </label>
+                  </div>
+                </fieldset>
+                <fieldset class="mobileField mobileChoiceField mobileDrivetrainDrive">
+                  <legend class="mobileFieldLegend"><svg class="mobileFieldIcon" aria-hidden="true"><use href="./src/mobile-icons.svg#route"></use></svg><span data-i18n="driveLabel">Napęd</span></legend>
+                  <div class="mobileChoiceGroup">
+                    <label class="mobileChoiceOption">
+                      <input data-mobile-drive name="mobile-drive" type="radio" value="any" checked />
+                      <span data-i18n="driveAny">Dowolny</span>
+                    </label>
+                    <label class="mobileChoiceOption">
+                      <input data-mobile-drive name="mobile-drive" type="radio" value="awd" />
+                      <span data-i18n="driveAwd">AWD</span>
+                    </label>
+                    <label class="mobileChoiceOption">
+                      <input data-mobile-drive name="mobile-drive" type="radio" value="fwd" />
+                      <span data-i18n="driveFwd">FWD</span>
+                    </label>
+                    <label class="mobileChoiceOption">
+                      <input data-mobile-drive name="mobile-drive" type="radio" value="rwd" />
+                      <span data-i18n="driveRwd">RWD</span>
+                    </label>
+                  </div>
+                </fieldset>
+              </div>
+            </section>
+            <section class="mobileFilterCard" aria-labelledby="mobile-filter-group-price">
+              <h2 id="mobile-filter-group-price" class="mobileFilterCardTitle"><svg class="mobileFieldIcon" aria-hidden="true"><use href="./src/mobile-icons.svg#tag"></use></svg><span data-i18n="filterGroupPrice">Przebieg i cena</span></h2>
+              <div class="mobileFilterCardBody isTwoColumn">
+                <div class="mobileField mobileRangeField mobileWideField">
+                  <span class="mobileFieldLabel"><svg class="mobileFieldIcon" aria-hidden="true"><use href="./src/mobile-icons.svg#gauge"></use></svg><span data-i18n="mileageRangeLabel">Przebieg</span></span>
+                  <div class="mobileRangePair">
+                    <div class="mobileComboControl" data-mobile-options="mileage" data-mobile-options-target="data-mobile-mileage-from">
+                      <input data-mobile-mileage-from inputmode="numeric" autocomplete="off" />
+                      <em>km</em>
+                    </div>
+                    <div class="mobileComboControl" data-mobile-options="mileageTo" data-mobile-options-target="data-mobile-mileage-to">
+                      <input data-mobile-mileage-to inputmode="numeric" autocomplete="off" />
+                      <em>km</em>
+                    </div>
+                  </div>
+                </div>
+                <div class="mobileField mobileRangeField mobileWideField">
+                  <span class="mobileFieldLabel"><svg class="mobileFieldIcon" aria-hidden="true"><use href="./src/mobile-icons.svg#tag"></use></svg><span data-i18n="priceRangeLabel">Cena (EUR)</span></span>
+                  <div class="mobileRangePair">
+                    <div class="mobileComboControl" data-mobile-options="price" data-mobile-options-target="data-mobile-price-from">
+                      <input data-mobile-price-from inputmode="numeric" autocomplete="off" />
+                      <em>EUR</em>
+                    </div>
+                    <div class="mobileComboControl" data-mobile-options="priceTo" data-mobile-options-target="data-mobile-price-to">
+                      <input data-mobile-price-to inputmode="numeric" autocomplete="off" />
+                      <em>EUR</em>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+            <section class="mobileFilterCard mobileFilterCardCollapsible" data-mobile-collapsible aria-labelledby="mobile-filter-group-equipment">
+              <h2 id="mobile-filter-group-equipment" class="mobileFilterCardTitle"><svg class="mobileFieldIcon" aria-hidden="true"><use href="./src/mobile-icons.svg#armchair"></use></svg><span data-i18n="filterGroupEquipment">Wyposażenie</span></h2>
+              <div class="mobileFilterCardBody">
+                <div class="mobileEquipmentPart isComfort" role="group" aria-labelledby="mobile-filter-group-comfort">
+                  <h3 id="mobile-filter-group-comfort" class="mobileEquipmentPartTitle"><svg class="mobileFieldIcon" aria-hidden="true"><use href="./src/mobile-icons.svg#armchair"></use></svg><span data-i18n="filterGroupComfort">Komfort</span></h3>
+                <fieldset class="mobileField mobileChoiceField mobileWideField">
+                  <legend class="mobileFieldLegend"><svg class="mobileFieldIcon" aria-hidden="true"><use href="./src/mobile-icons.svg#armchair"></use></svg><span data-i18n="interiorMaterialLabel">Typ salonu</span></legend>
+                  <div class="mobileChoiceGroup mobileInteriorMaterialGroup">
+                    <label class="mobileChoiceOption"><input data-mobile-interior-material type="checkbox" value="alcantara" /> <span data-i18n="materialAlcantara">Alcantara</span></label>
+                    <label class="mobileChoiceOption"><input data-mobile-interior-material type="checkbox" value="cloth" /> <span data-i18n="materialCloth">Materiał</span></label>
+                    <label class="mobileChoiceOption"><input data-mobile-interior-material type="checkbox" value="part_leather" /> <span data-i18n="materialPartLeather">Skóra częściowa</span></label>
+                    <label class="mobileChoiceOption"><input data-mobile-interior-material type="checkbox" value="full_leather" /> <span data-i18n="materialFullLeather">Skóra</span></label>
+                  </div>
+                </fieldset>
+                <fieldset class="mobileField mobileChoiceField">
+                  <legend class="mobileFieldLegend"><svg class="mobileFieldIcon" aria-hidden="true"><use href="./src/mobile-icons.svg#car"></use></svg><span data-i18n="parkingSensorsLabel">Asystenci parkowania</span></legend>
+                  <div class="mobileOpenChoiceRow">
+                    <label class="mobileChoiceOption mobileFeatureOption"><input data-mobile-parking-sensor type="checkbox" value="REAR_VIEW_CAM" /> <span data-i18n="parkingCamera">Kamera tylna</span></label>
+                    <label class="mobileChoiceOption mobileFeatureOption"><input data-mobile-parking-sensor type="checkbox" value="CAM_360_DEGREES" /> <span data-i18n="parkingCamera360">Kamera 360</span></label>
+                    <label class="mobileChoiceOption mobileFeatureOption"><input data-mobile-parking-sensor type="checkbox" value="FRONT_REAR_SENSORS" /> <span data-i18n="parkingFrontRear">Asystenci przód + tył</span></label>
+                    <label class="mobileChoiceOption mobileFeatureOption"><input data-mobile-parking-sensor type="checkbox" value="FRONT_SENSORS" /> <span data-i18n="parkingFront">Przód</span></label>
+                    <label class="mobileChoiceOption mobileFeatureOption"><input data-mobile-parking-sensor type="checkbox" value="REAR_SENSORS" /> <span data-i18n="parkingRear">Tył</span></label>
+                    <label class="mobileChoiceOption mobileFeatureOption"><input data-mobile-feature type="checkbox" value="BLIND_SPOT_MONITOR" /> <span data-i18n="featureBlindSpotAssist">Asystent martwego pola</span></label>
+                  </div>
+                </fieldset>
+                <fieldset class="mobileField mobileChoiceField">
+                  <legend class="mobileFieldLegend"><svg class="mobileFieldIcon" aria-hidden="true"><use href="./src/mobile-icons.svg#gauge"></use></svg><span data-i18n="cruiseControlLabel">Tempomat</span></legend>
+                  <div class="mobileOpenChoiceRow">
+                    <label class="mobileChoiceOption mobileFeatureOption"><input data-mobile-cruise-control name="mobile-cruise-control" type="radio" value="any" checked /> <span data-i18n="cruiseControlAny">Dowolny</span></label>
+                    <label class="mobileChoiceOption mobileFeatureOption"><input data-mobile-cruise-control name="mobile-cruise-control" type="radio" value="CRUISE_CONTROL" /> <span data-i18n="cruiseControlStandard">Tempomat</span></label>
+                    <label class="mobileChoiceOption mobileFeatureOption"><input data-mobile-cruise-control name="mobile-cruise-control" type="radio" value="ADAPTIVE_CRUISE_CONTROL" /> <span data-i18n="cruiseControlAdaptive">Adaptacyjny tempomat</span></label>
+                  </div>
+                </fieldset>
+                <fieldset class="mobileField mobileChoiceField">
+                  <legend class="mobileFieldLegend"><span data-i18n="heatingVentilationLabel">Podgrzewanie i wentylacja</span></legend>
+                  <div class="mobileOpenChoiceRow">
+                    <label class="mobileChoiceOption mobileFeatureOption"><input data-mobile-feature type="checkbox" value="ELECTRIC_HEATED_SEATS" /> <span data-i18n="featureHeatedSeats">Podgrzewane przednie fotele</span></label>
+                    <label class="mobileChoiceOption mobileFeatureOption"><input data-mobile-feature type="checkbox" value="HEATED_STEERING_WHEEL" /> <span data-i18n="featureHeatedSteeringWheel">Podgrzewana kierownica</span></label>
+                    <label class="mobileChoiceOption mobileFeatureOption"><input data-mobile-feature type="checkbox" value="ELECTRIC_HEATED_REAR_SEATS" /> <span data-i18n="featureHeatedRearSeats">Podgrzewane tylne fotele</span></label>
+                    <label class="mobileChoiceOption mobileFeatureOption"><input data-mobile-feature type="checkbox" value="HEATED_WINDSHIELD" /> <span data-i18n="featureHeatedWindshield">Podgrzewana przednia szyba</span></label>
+                    <label class="mobileChoiceOption mobileFeatureOption"><input data-mobile-feature type="checkbox" value="VENTILATED_SEATS" /> <span data-i18n="featureSeatVentilation">Wentylowane fotele</span></label>
+                  </div>
+                </fieldset>
+                <fieldset class="mobileField mobileChoiceField">
+                  <legend class="mobileFieldLegend"><span data-i18n="electricControlsLabel">Elektryka</span></legend>
+                  <div class="mobileOpenChoiceRow">
+                    <label class="mobileChoiceOption mobileFeatureOption"><input data-mobile-feature type="checkbox" value="ELECTRIC_ADJUSTABLE_SEATS" /> <span data-i18n="featureElectricSeatAdjustment">Elektryczna regulacja fotela kierowcy</span></label>
+                    <label class="mobileChoiceOption mobileFeatureOption"><input data-mobile-feature type="checkbox" value="ELECTRIC_FRONT_SEATS" /> <span data-i18n="featureElectricFrontSeats">Elektryczna regulacja obu przednich foteli</span></label>
+                    <label class="mobileChoiceOption mobileFeatureOption"><input data-mobile-feature type="checkbox" value="ELECTRIC_TAILGATE" /> <span data-i18n="electricTailgate">Elektryczna klapa bagażnika</span></label>
+                    <label class="mobileChoiceOption mobileFeatureOption"><input data-mobile-feature type="checkbox" value="MEMORY_SEATS" /> <span data-i18n="featureMemorySeats">Pamięć ustawień foteli</span></label>
+                  </div>
+                </fieldset>
+                <fieldset class="mobileField mobileChoiceField">
+                  <legend class="mobileFieldLegend"><span data-i18n="seatOptionsLabel">Fotele</span></legend>
+                  <div class="mobileOpenChoiceRow">
+                    <label class="mobileChoiceOption mobileFeatureOption"><input data-mobile-feature type="checkbox" value="SPORT_SEATS" /> <span data-i18n="featureSportSeats">Fotele sportowe</span></label>
+                    <label class="mobileChoiceOption mobileFeatureOption"><input data-mobile-feature type="checkbox" value="COMFORT_SEATS" /> <span data-i18n="featureComfortSeats">Fotele komfortowe</span></label>
+                    <label class="mobileChoiceOption mobileFeatureOption"><input data-mobile-feature type="checkbox" value="MASSAGE_SEATS" /> <span data-i18n="featureMassageSeats">Fotele z masażem</span></label>
+                    <label class="mobileChoiceOption mobileFeatureOption"><input data-mobile-feature type="checkbox" value="LUMBAR_SUPPORT" /> <span data-i18n="featureLumbarSupport">Podparcie lędźwiowe</span></label>
+                  </div>
+                </fieldset>
+                <fieldset class="mobileField mobileChoiceField">
+                  <legend class="mobileFieldLegend"><span data-i18n="lightingOptionsLabel">Reflektory</span></legend>
+                  <div class="mobileOpenChoiceRow">
+                    <label class="mobileChoiceOption mobileFeatureOption"><input data-mobile-feature type="checkbox" value="LED_HEADLIGHTS" /> <span data-i18n="featureLedHeadlights">LED</span></label>
+                    <label class="mobileChoiceOption mobileFeatureOption"><input data-mobile-feature type="checkbox" value="XENON_HEADLIGHTS" /> <span data-i18n="featureXenonHeadlights">Ksenon</span></label>
+                    <label class="mobileChoiceOption mobileFeatureOption"><input data-mobile-feature type="checkbox" value="BI_XENON_HEADLIGHTS" /> <span data-i18n="featureBiXenonHeadlights">Bi-ksenon</span></label>
+                    <label class="mobileChoiceOption mobileFeatureOption"><input data-mobile-feature type="checkbox" value="HALOGEN_HEADLIGHTS" /> <span data-i18n="featureHalogenHeadlights">Halogen</span></label>
+                    <label class="mobileChoiceOption mobileFeatureOption"><input data-mobile-feature type="checkbox" value="LASER_HEADLIGHTS" /> <span data-i18n="featureLaserHeadlights">Reflektory laserowe</span></label>
+                    <label class="mobileChoiceOption mobileFeatureOption"><input data-mobile-feature type="checkbox" value="GLARE_FREE_HIGH_BEAM" /> <span data-i18n="featureMatrixHeadlights">Światła bezodblaskowe (np. Matrix LED)</span></label>
+                  </div>
+                </fieldset>
+                <fieldset class="mobileField mobileChoiceField">
+                  <legend class="mobileFieldLegend"><svg class="mobileFieldIcon" aria-hidden="true"><use href="./src/mobile-icons.svg#settings"></use></svg><span data-i18n="airConditioningLabel">Klimatyzacja</span></legend>
+                  <div class="mobileOpenChoiceRow">
+                    <label class="mobileChoiceOption mobileFeatureOption"><input data-mobile-air-conditioning name="mobile-air-conditioning" type="radio" value="" checked /> <span data-i18n="airConditioningAny">Dowolna</span></label>
+                    <label class="mobileChoiceOption mobileFeatureOption"><input data-mobile-air-conditioning name="mobile-air-conditioning" type="radio" value="automatic" /> <span data-i18n="airConditioningAutomatic">Automatyczna</span></label>
+                    <label class="mobileChoiceOption mobileFeatureOption"><input data-mobile-air-conditioning name="mobile-air-conditioning" type="radio" value="automatic_2_zones" /> <span data-i18n="airConditioningAutomatic2Zones">Automatyczna, 2 strefy</span></label>
+                    <label class="mobileChoiceOption mobileFeatureOption"><input data-mobile-air-conditioning name="mobile-air-conditioning" type="radio" value="automatic_3_zones" /> <span data-i18n="airConditioningAutomatic3Zones">Automatyczna, 3 strefy</span></label>
+                    <label class="mobileChoiceOption mobileFeatureOption"><input data-mobile-air-conditioning name="mobile-air-conditioning" type="radio" value="automatic_4_zones" /> <span data-i18n="airConditioningAutomatic4Zones">Automatyczna, 4 strefy</span></label>
+                  </div>
+                </fieldset>
+                </div>
+                <div class="mobileEquipmentPart isOptions mobileFeatureOptionsSection" role="group" aria-labelledby="mobile-filter-group-options">
+                  <h3 id="mobile-filter-group-options" class="mobileEquipmentPartTitle"><svg class="mobileFieldIcon" aria-hidden="true"><use href="./src/mobile-icons.svg#settings"></use></svg><span data-i18n="featureOptionsLabel">Opcje</span></h3>
+                <div class="mobileFeatureChoiceGroup">
+                <!-- Owner 2026-10-05: one tow bar, first of the options (any kind:
+                     fixed, detachable or swivelling — the portals' "all"). -->
+                <label class="mobileChoiceOption mobileFeatureOption"><input data-mobile-trailer-coupling type="checkbox" value="all" /> <span data-i18n="trailerCouplingLabel">Hak holowniczy</span></label>
+                <label class="mobileChoiceOption mobileFeatureOption"><input data-mobile-feature type="checkbox" value="PANORAMIC_GLASS_ROOF" /> <span data-i18n="featurePanoramicRoof">Dach panoramiczny</span></label>
+                <label class="mobileChoiceOption mobileFeatureOption"><input data-mobile-feature type="checkbox" value="ROOF_RAILS" /> <span data-i18n="featureRoofRails">Relingi dachowe</span></label>
+                <label class="mobileChoiceOption mobileFeatureOption"><input data-mobile-feature type="checkbox" value="AIR_SUSPENSION" /> <span data-i18n="featureAirSuspension">Zawieszenie pneumatyczne</span></label>
+                <label class="mobileChoiceOption mobileFeatureOption"><input data-mobile-feature type="checkbox" value="PERFORMANCE_HANDLING_SYSTEM" /> <span data-i18n="featureSportsSuspension">Sportowe zawieszenie</span></label>
+                <label class="mobileChoiceOption mobileFeatureOption"><input data-mobile-feature type="checkbox" value="LED_RUNNING_LIGHTS" /> <span data-i18n="featureLedRunningLights">Światła do jazdy dziennej LED</span></label>
+                <label class="mobileChoiceOption mobileFeatureOption"><input data-mobile-feature type="checkbox" value="ADAPTIVE_BENDING_LIGHTS" /> <span data-i18n="featureAdaptiveLighting">Adaptacyjne światła</span></label>
+                <label class="mobileChoiceOption mobileFeatureOption"><input data-mobile-feature type="checkbox" value="SPORT_PACKAGE" /> <span data-i18n="featureSportsPackage">Pakiet sportowy</span></label>
+                <label class="mobileChoiceOption mobileFeatureOption"><input data-mobile-feature type="checkbox" value="KEYLESS_ENTRY" /> <span data-i18n="featureKeylessCentralLocking">Bezkluczykowy centralny zamek</span></label>
+                <label class="mobileChoiceOption mobileFeatureOption"><input data-mobile-feature type="checkbox" value="NIGHT_VISION_ASSIST" /> <span data-i18n="featureNightVisionAssist">Asystent noktowizyjny</span></label>
+                <label class="mobileChoiceOption mobileFeatureOption"><input data-mobile-feature type="checkbox" value="ALLOY_WHEELS" /> <span data-i18n="featureAlloyWheels">Felgi aluminiowe</span></label>
+                <label class="mobileChoiceOption mobileFeatureOption"><input data-mobile-feature type="checkbox" value="TRAFFIC_SIGN_RECOGNITION" /> <span data-i18n="featureTrafficSignRecognition">Rozpoznawanie znaków drogowych</span></label>
+                <label class="mobileChoiceOption mobileFeatureOption"><input data-mobile-feature type="checkbox" value="CARPLAY" /> <span data-i18n="featureAppleCarplay">Apple CarPlay</span></label>
+                <label class="mobileChoiceOption mobileFeatureOption"><input data-mobile-feature type="checkbox" value="ANDROID_AUTO" /> <span data-i18n="featureAndroidAuto">Android Auto</span></label>
+                <label class="mobileChoiceOption mobileFeatureOption"><input data-mobile-feature type="checkbox" value="AMBIENT_LIGHTING" /> <span data-i18n="featureAmbientLighting">Oświetlenie ambientowe</span></label>
+                <label class="mobileChoiceOption mobileFeatureOption"><input data-mobile-feature type="checkbox" value="DIGITAL_COCKPIT" /> <span data-i18n="featureDigitalCockpit">Cyfrowy kokpit</span></label>
+                <label class="mobileChoiceOption mobileFeatureOption"><input data-mobile-feature type="checkbox" value="HEAD_UP_DISPLAY" /> <span data-i18n="featureHeadUpDisplay">Wyświetlacz Head-up (HUD)</span></label>
+                <label class="mobileChoiceOption mobileFeatureOption"><input data-mobile-feature type="checkbox" value="NAVIGATION_SYSTEM" /> <span data-i18n="featureNavigationSystem">Nawigacja fabryczna</span></label>
+                <label class="mobileChoiceOption mobileFeatureOption"><input data-mobile-feature type="checkbox" value="SOUND_SYSTEM" /> <span data-i18n="featureSoundSystem">Ulepszony system audio</span></label>
+                <label class="mobileChoiceOption mobileFeatureOption"><input data-mobile-parking-sensor type="checkbox" value="REAR_TRAFFIC_ALERT" /> <span data-i18n="parkingRearTrafficAlert">Asystent ruchu poprzecznego z tyłu</span></label>
+                <label class="mobileChoiceOption mobileFeatureOption"><input data-mobile-parking-sensor type="checkbox" value="AUTOMATIC_PARKING" /> <span data-i18n="parkingSelfSteering">Systemy samoparkowania</span></label>
+                <label class="mobileChoiceOption mobileFeatureOption"><input data-mobile-feature type="checkbox" value="WIRELESS_CHARGING" /> <span data-i18n="featureWirelessCharging">Ładowanie indukcyjne smartfona</span></label>
+                <label class="mobileChoiceOption mobileFeatureOption"><input data-mobile-feature type="checkbox" value="WINTER_TIRES" /> <span data-i18n="featureWinterTyres">Opony zimowe</span></label>
+                <label class="mobileChoiceOption mobileFeatureOption"><input data-mobile-feature type="checkbox" value="SUMMER_TIRES" /> <span data-i18n="featureSummerTyres">Opony letnie</span></label>
+                </div>
+                </div>
+                <div class="mobileEquipmentPart isColors" role="group" aria-labelledby="mobile-filter-group-colors">
+                  <h3 id="mobile-filter-group-colors" class="mobileEquipmentPartTitle"><svg class="mobileFieldIcon" aria-hidden="true"><use href="./src/mobile-icons.svg#palette"></use></svg><span data-i18n="filterGroupColors">Kolory</span></h3>
+                <fieldset class="mobileField mobileChoiceField mobileWideField mobileColorField">
+                  <legend class="mobileFieldLegend"><svg class="mobileFieldIcon" aria-hidden="true"><use href="./src/mobile-icons.svg#palette"></use></svg><span data-i18n="exteriorColorLabel">Kolor nadwozia</span></legend>
+                  <div class="mobileSwatchGroup mobileColorGroup">
+                    <label class="mobileColorOption"><input data-mobile-exterior-color type="checkbox" value="beige" /><i class="isBeige"></i><span data-i18n="colorBeige">beżowy</span></label>
+                    <label class="mobileColorOption"><input data-mobile-exterior-color type="checkbox" value="blue" /><i class="isBlue"></i><span data-i18n="colorBlue">niebieski</span></label>
+                    <label class="mobileColorOption"><input data-mobile-exterior-color type="checkbox" value="brown" /><i class="isBrown"></i><span data-i18n="colorBrown">brązowy</span></label>
+                    <label class="mobileColorOption"><input data-mobile-exterior-color type="checkbox" value="yellow" /><i class="isYellow"></i><span data-i18n="colorYellow">żółty</span></label>
+                    <label class="mobileColorOption"><input data-mobile-exterior-color type="checkbox" value="gold" /><i class="isGold"></i><span data-i18n="colorGold">złoty</span></label>
+                    <label class="mobileColorOption"><input data-mobile-exterior-color type="checkbox" value="green" /><i class="isGreen"></i><span data-i18n="colorGreen">zielony</span></label>
+                    <label class="mobileColorOption"><input data-mobile-exterior-color type="checkbox" value="grey" /><i class="isGrey"></i><span data-i18n="colorGrey">szary</span></label>
+                    <label class="mobileColorOption"><input data-mobile-exterior-color type="checkbox" value="orange" /><i class="isOrange"></i><span data-i18n="colorOrange">pomarańczowy</span></label>
+                    <label class="mobileColorOption"><input data-mobile-exterior-color type="checkbox" value="red" /><i class="isRed"></i><span data-i18n="colorRed">czerwony</span></label>
+                    <label class="mobileColorOption"><input data-mobile-exterior-color type="checkbox" value="black" /><i class="isBlack"></i><span data-i18n="colorBlack">czarny</span></label>
+                    <label class="mobileColorOption"><input data-mobile-exterior-color type="checkbox" value="silver" /><i class="isSilver"></i><span data-i18n="colorSilver">srebrny</span></label>
+                    <label class="mobileColorOption"><input data-mobile-exterior-color type="checkbox" value="purple" /><i class="isPurple"></i><span data-i18n="colorPurple">fioletowy</span></label>
+                    <label class="mobileColorOption"><input data-mobile-exterior-color type="checkbox" value="white" /><i class="isWhite"></i><span data-i18n="colorWhite">biały</span></label>
+                    <label class="mobileCheckOption"><input data-mobile-matte type="checkbox" /> <span data-i18n="matteLabel">Matowy</span></label>
+                    <label class="mobileCheckOption"><input data-mobile-metallic type="checkbox" /> <span data-i18n="metallicLabel">Metallic</span></label>
+                  </div>
+                </fieldset>
+                <fieldset class="mobileField mobileChoiceField mobileWideField">
+                  <legend class="mobileFieldLegend"><svg class="mobileFieldIcon" aria-hidden="true"><use href="./src/mobile-icons.svg#palette"></use></svg><span data-i18n="interiorColorLabel">Kolor wnętrza</span></legend>
+                  <div class="mobileSwatchGroup mobileColorGroup">
+                    <label class="mobileColorOption"><input data-mobile-interior-color type="checkbox" value="beige" /><i class="isBeige"></i><span data-i18n="colorBeige">beżowy</span></label>
+                    <label class="mobileColorOption"><input data-mobile-interior-color type="checkbox" value="black" /><i class="isBlack"></i><span data-i18n="colorBlack">czarny</span></label>
+                    <label class="mobileColorOption"><input data-mobile-interior-color type="checkbox" value="blue" /><i class="isBlue"></i><span data-i18n="colorBlue">niebieski</span></label>
+                    <label class="mobileColorOption"><input data-mobile-interior-color type="checkbox" value="brown" /><i class="isBrown"></i><span data-i18n="colorBrown">brązowy</span></label>
+                    <label class="mobileColorOption"><input data-mobile-interior-color type="checkbox" value="grey" /><i class="isGrey"></i><span data-i18n="colorGrey">szary</span></label>
+                    <label class="mobileColorOption"><input data-mobile-interior-color type="checkbox" value="red" /><i class="isRed"></i><span data-i18n="colorRed">czerwony</span></label>
+                    <label class="mobileColorOption"><input data-mobile-interior-color type="checkbox" value="other" /><i class="isOther"></i><span data-i18n="colorOther">inny</span></label>
+                  </div>
+                </fieldset>
+                </div>
+              </div>
+            </section>
+            <!-- Rarely changed: vehicle condition and purchase terms, folded in one
+                 card (owner 2026-10-04, B18). Their own headings stay (h3). -->
+            <section class="mobileFilterCard mobileFilterCardCollapsible mobileMoreFiltersCard" data-mobile-collapsible aria-labelledby="mobile-filter-group-more">
+              <h2 id="mobile-filter-group-more" class="mobileFilterCardTitle"><svg class="mobileFieldIcon" aria-hidden="true"><use href="./src/mobile-icons.svg?v=sliders-1010#sliders"></use></svg><span data-i18n="filterGroupMore">Więcej filtrów</span></h2>
+              <div class="mobileFilterCardBody">
+                <div class="mobileEquipmentPart mobilePortalFiltersCard" role="group" aria-labelledby="mobile-filter-group-portals">
+                  <h3 id="mobile-filter-group-portals" class="mobileEquipmentPartTitle"><svg class="mobileFieldIcon" aria-hidden="true"><use href="./src/mobile-icons.svg#map-pin"></use></svg><span data-i18n="filterGroupPortals">Kraj i pochodzenie</span></h3>
+                <div class="mobilePortalFilterRow" data-mobile-portal-row="mobile autoscout">
+                  <div class="mobilePortalFilterLogos"><img src="./assets/brands/mobile-de-logo.svg" alt="mobile.de" /><img src="./assets/brands/autoscout24-logo.svg?v=2" alt="AutoScout24" /></div>
+                  <div class="mobilePortalFilterFields">
+                      <fieldset class="mobileField mobileCountryField">
+                        <legend class="mobileFieldLegend"><svg class="mobileFieldIcon" aria-hidden="true"><use href="./src/mobile-icons.svg#map-pin"></use></svg><span data-i18n="countryLabel">Kraj</span></legend>
+                        <details class="mobileMultiSelect" data-mobile-country-select>
+                          <summary data-mobile-country-summary></summary>
+                          <div class="mobileMultiSelectMenu">
+                            <!-- mobile.de + AutoScout24 countries (owner, 2026-10-03); other
+                                 countries come with their own portals later. -->
+                            <label><input data-mobile-country type="checkbox" value="DE" checked /> <span data-i18n="countryGermany">Niemcy</span></label>
+                            <label><input data-mobile-country type="checkbox" value="NL" /> <span data-i18n="countryNetherlands">Holandia</span></label>
+                            <label><input data-mobile-country type="checkbox" value="BE" /> <span data-i18n="countryBelgium">Belgia</span></label>
+                            <label><input data-mobile-country type="checkbox" value="AT" /> <span data-i18n="countryAustria">Austria</span></label>
+                            <label><input data-mobile-country type="checkbox" value="LU" /> <span data-i18n="countryLuxembourg">Luksemburg</span></label>
+                          </div>
+                        </details>
+                      </fieldset>
+                  </div>
+                  <small class="mobilePortalFilterOff" data-i18n="portalRowOff">Rynek nie jest wybrany — filtr nie działa</small>
+                </div>
+                <div class="mobilePortalFilterRow" data-mobile-portal-row="otomoto">
+                  <div class="mobilePortalFilterLogos"><img src="./assets/brands/otomoto-logo.svg" alt="otomoto" /></div>
+                  <div class="mobilePortalFilterFields">
+                    <fieldset class="mobileField mobileChoiceField mobileRegisteredField">
+                      <legend class="mobileFieldLegend"><svg class="mobileFieldIcon" aria-hidden="true"><use href="./src/mobile-icons.svg#check"></use></svg><span data-i18n="registeredLabel">Zarejestrowany w Polsce</span></legend>
+                      <div class="mobileChoiceGroup mobileInlineChoiceGroup">
+                        <label class="mobileChoiceOption"><input data-mobile-registered name="mobile-registered" type="radio" value="" checked /> <span data-i18n="registeredAny">Dowolnie</span></label>
+                        <label class="mobileChoiceOption"><input data-mobile-registered name="mobile-registered" type="radio" value="yes" /> <span data-i18n="registeredYes">Tak</span></label>
+                        <label class="mobileChoiceOption"><input data-mobile-registered name="mobile-registered" type="radio" value="no" /> <span data-i18n="registeredNo">Nie</span></label>
+                      </div>
+                    </fieldset>
+                    <fieldset class="mobileField mobileOriginField">
+                      <legend class="mobileFieldLegend"><svg class="mobileFieldIcon" aria-hidden="true"><use href="./src/mobile-icons.svg#map-pin"></use></svg><span data-i18n="originLabel">Kraj pochodzenia</span></legend>
+                      <details class="mobileMultiSelect" data-mobile-origin-select>
+                        <summary data-mobile-origin-summary></summary>
+                        <div class="mobileMultiSelectMenu">
+                          <label><input data-mobile-origin type="checkbox" value="pl" /> <span data-i18n="originPoland">Polska</span></label>
+                          <label><input data-mobile-origin type="checkbox" value="d" /> <span data-i18n="originGermany">Niemcy</span></label>
+                          <label><input data-mobile-origin type="checkbox" value="f" /> <span data-i18n="originFrance">Francja</span></label>
+                          <label><input data-mobile-origin type="checkbox" value="b" /> <span data-i18n="originBelgium">Belgia</span></label>
+                          <label><input data-mobile-origin type="checkbox" value="nl" /> <span data-i18n="originNetherlands">Holandia</span></label>
+                          <label><input data-mobile-origin type="checkbox" value="i" /> <span data-i18n="originItaly">Włochy</span></label>
+                          <label><input data-mobile-origin type="checkbox" value="a" /> <span data-i18n="originAustria">Austria</span></label>
+                          <label><input data-mobile-origin type="checkbox" value="ch" /> <span data-i18n="originSwitzerland">Szwajcaria</span></label>
+                          <label><input data-mobile-origin type="checkbox" value="s" /> <span data-i18n="originSweden">Szwecja</span></label>
+                          <label><input data-mobile-origin type="checkbox" value="dk" /> <span data-i18n="originDenmark">Dania</span></label>
+                          <label><input data-mobile-origin type="checkbox" value="e" /> <span data-i18n="originSpain">Hiszpania</span></label>
+                          <label><input data-mobile-origin type="checkbox" value="cz" /> <span data-i18n="originCzechia">Czechy</span></label>
+                          <label><input data-mobile-origin type="checkbox" value="gb" /> <span data-i18n="originUk">Wielka Brytania</span></label>
+                          <label><input data-mobile-origin type="checkbox" value="usa" /> <span data-i18n="originUsa">Stany Zjednoczone</span></label>
+                          <label><input data-mobile-origin type="checkbox" value="cdn" /> <span data-i18n="originCanada">Kanada</span></label>
+                          <label><input data-mobile-origin type="checkbox" value="others" /> <span data-i18n="originOther">Inny</span></label>
+                        </div>
+                      </details>
+                    </fieldset>
+                  </div>
+                  <small class="mobilePortalFilterOff" data-i18n="portalRowOff">Rynek nie jest wybrany — filtr nie działa</small>
+                </div>
+                </div>
+                <div class="mobileEquipmentPart mobileVehicleConditionSection" role="group" aria-labelledby="mobile-filter-group-condition">
+                  <h3 id="mobile-filter-group-condition" class="mobileEquipmentPartTitle"><svg class="mobileFieldIcon" aria-hidden="true"><use href="./src/mobile-icons.svg#calendar"></use></svg><span data-i18n="vehicleHistoryLabel">Historia pojazdu</span></h3>
+                  <fieldset class="mobileField mobileChoiceField mobileNewUsedField">
+                    <legend class="mobileFieldLegend"><svg class="mobileFieldIcon" aria-hidden="true"><use href="./src/mobile-icons.svg#car"></use></svg><span data-i18n="newUsedLabel">Nowy / używany</span></legend>
+                    <div class="mobileChoiceGroup mobileInlineChoiceGroup">
+                      <label class="mobileChoiceOption"><input data-mobile-new-used-choice name="mobile-new-used" type="radio" value="" checked /> <span data-i18n="newUsedAny">Dowolny</span></label>
+                      <label class="mobileChoiceOption"><input data-mobile-new-used-choice name="mobile-new-used" type="radio" value="new" /> <span data-i18n="newUsedNew">Nowy</span></label>
+                      <label class="mobileChoiceOption"><input data-mobile-new-used-choice name="mobile-new-used" type="radio" value="used" /> <span data-i18n="newUsedUsed">Używany</span></label>
+                    </div>
+                    <input data-mobile-new-used type="hidden" />
+                    <input data-mobile-new-used-label type="hidden" />
+                  </fieldset>
+                  <div class="mobileVehicleChecks">
+                    <label class="mobileCheckOption">
+                      <input data-mobile-first-owner type="checkbox" />
+                      <svg class="mobileFieldIcon" aria-hidden="true"><use href="./src/mobile-icons.svg#check"></use></svg><span data-i18n="firstOwnerLabel">Pierwszy właściciel</span>
+                    </label>
+                    <label class="mobileCheckOption">
+                      <input data-mobile-service-history type="checkbox" />
+                      <svg class="mobileFieldIcon" aria-hidden="true"><use href="./src/mobile-icons.svg#check"></use></svg><span data-i18n="serviceHistoryLabel">Serwisowany w ASO</span>
+                    </label>
+                    <label class="mobileCheckOption mobileNonSmokingField">
+                      <input data-mobile-non-smoking type="checkbox" />
+                      <svg class="mobileFieldIcon" aria-hidden="true"><use href="./src/mobile-icons.svg#smoke-off"></use></svg><span data-i18n="nonSmokingLabel">Auto niepalącego</span>
+                    </label>
+                  </div>
+                </div>
+                <div class="mobileEquipmentPart mobileDamageSection" role="group" aria-labelledby="mobile-filter-group-damage">
+                  <h3 id="mobile-filter-group-damage" class="mobileEquipmentPartTitle"><svg class="mobileFieldIcon" aria-hidden="true"><use href="./src/mobile-icons.svg#alert"></use></svg><span data-i18n="damageGroupLabel">Wypadki i uszkodzenia</span></h3>
+                  <div class="mobileVehicleChecks">
+                    <label class="mobileCheckOption">
+                      <input data-mobile-accident-free type="checkbox" />
+                      <svg class="mobileFieldIcon" aria-hidden="true"><use href="./src/mobile-icons.svg#check"></use></svg><span data-i18n="accidentFreeLabel">Bezwypadkowy</span>
+                    </label>
+                    <label class="mobileCheckOption mobileRoadworthyField">
+                      <input data-mobile-roadworthy type="checkbox" checked />
+                      <svg class="mobileFieldIcon" aria-hidden="true"><use href="./src/mobile-icons.svg?v=manual-seats-roadworthy-20260902#check"></use></svg><span data-i18n="roadworthyLabel">Sprawny technicznie</span>
+                    </label>
+                    <label class="mobileCheckOption">
+                      <input data-mobile-damaged-check type="checkbox" />
+                      <svg class="mobileFieldIcon" aria-hidden="true"><use href="./src/mobile-icons.svg#alert"></use></svg><span data-i18n="damagedShowLabel">Pokaż też uszkodzone</span>
+                      <input data-mobile-damaged-vehicles type="hidden" />
+                    </label>
+                  </div>
+                </div>
+                <div class="mobileEquipmentPart mobileTradeSection" role="group" aria-labelledby="mobile-filter-group-trade">
+                  <h3 id="mobile-filter-group-trade" class="mobileEquipmentPartTitle"><svg class="mobileFieldIcon" aria-hidden="true"><use href="./src/mobile-icons.svg#receipt"></use></svg><span data-i18n="tradeConditionsLabel">Sprzedawca i zakup</span></h3>
+                  <div class="mobileTradeGrid">
+                  <label class="mobileField">
+                    <span class="mobileFieldLabel"><svg class="mobileFieldIcon" aria-hidden="true"><use href="./src/mobile-icons.svg#store"></use></svg><span data-i18n="sellerTypeLabel">Sprzedawca</span></span>
+                    <div class="mobileComboControl mobileTextComboControl mobileSelectCombo" data-mobile-options="seller" data-mobile-options-target="data-mobile-seller-label" data-mobile-value-target="data-mobile-seller">
+                      <input data-mobile-seller-label type="text" autocomplete="off" readonly />
+                      <input data-mobile-seller type="hidden" />
+                    </div>
+                  </label>
+                  <label class="mobileField">
+                    <span class="mobileFieldLabel"><svg class="mobileFieldIcon" aria-hidden="true"><use href="./src/mobile-icons.svg#percent"></use></svg><span data-i18n="vatLabel">VAT</span></span>
+                    <div class="mobileComboControl mobileTextComboControl mobileSelectCombo" data-mobile-options="vat" data-mobile-options-target="data-mobile-vat-label" data-mobile-value-target="data-mobile-vat">
+                      <input data-mobile-vat-label type="text" autocomplete="off" readonly />
+                      <input data-mobile-vat type="hidden" />
+                    </div>
+                  </label>
+                  </div>
+                  <div class="mobileVehicleChecks">
+                    <label class="mobileCheckOption">
+                      <input data-mobile-warranty type="checkbox" />
+                      <svg class="mobileFieldIcon" aria-hidden="true"><use href="./src/mobile-icons.svg#check"></use></svg><span data-i18n="warrantyLabel">Gwarancja</span>
+                    </label>
+                  </div>
+                </div>
+              </div>
+            </section>
+          </div>
+        </article>
+
+        <section class="mobileMarketHistory" data-mobile-market-history>
+          <header class="mobileMarketHistoryHead">
+            <div>
+              <h2 class="mobileFilterCardTitle mobileMarketHistoryTitle"><svg class="mobileFieldIcon" aria-hidden="true"><use href="./src/mobile-icons.svg#calendar"></use></svg><span data-market-i18n="historyHeading">Historia wyszukiwania</span></h2>
+              <p class="mobileMarketHistoryHint" data-market-i18n="historyLimitHint">Bez gwiazdki zostaje 20 ostatnich wyszukiwań, starsze znikają. ★ zapisuje na stałe.</p>
+            </div>
+            <input class="mobileHistorySearch" type="search" autocomplete="off" data-mobile-history-search hidden />
+            <span data-mobile-market-history-count>0 / 20</span>
+          </header>
+          <div class="mobileMarketHistoryList" data-mobile-market-history-list></div>
+          <p class="mobileHistoryNoMatch" data-mobile-history-nomatch hidden></p>
+          <button class="mobileHistoryMore" type="button" data-mobile-history-more aria-expanded="false" hidden></button>
+          <!-- Moving to the platform (2026-10-15): copies the history and favourites as text; nothing is changed here. -->
+          <button class="mobileHistoryMore mobileHistoryExport" type="button" data-mobile-history-export>Skopiuj dla platformy</button>
+          <p class="mobileHistoryExportStatus" data-mobile-history-export-status role="status" hidden></p>
+        </section>
+
+        <!-- Scrolled past the chosen filters: one slim line with the car, the
+             set filters, the offer counts and "Analiza rynku" (mobile-page1.js). -->
+        <div class="mobileCompactBar" data-mobile-compact-bar hidden>
+          <button class="mobileCompactStar" type="button" data-compact-star aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2.5 2.9 6 6.6 1-4.8 4.7 1.1 6.6-5.8-3.1-5.8 3.1 1.1-6.6-4.8-4.7 6.6-1z" /></svg></button>
+          <div class="mobileCompactSummary"><button class="mobileCompactName" type="button" data-compact-summary><strong data-compact-name></strong></button><span class="mobileFilterChips isCompact" data-compact-filters></span></div>
+          <div class="mobileCompactMarkets" data-compact-markets></div>
+          <button class="mobileCompactDone" type="button" data-compact-done hidden></button>
+          <button class="mobileCompactReset" type="button" data-compact-reset><svg aria-hidden="true"><use href="./src/mobile-icons.svg?v=manual-filter-navigation-20260831#rotate-ccw"></use></svg><span data-compact-reset-text>Wyczyść</span></button>
+          <button class="mobileCompactAnalysis" type="button" data-compact-analysis></button>
+        </div>
+      </section>
+
+      <section class="mobileMethodView mobilePageView" data-mobile-page-view="history" hidden>
+        <!-- Page 3 "Monitoring": one favourite car's search, portals, checks
+             and day-by-day history (mobile-market-analysis.js). -->
+        <div class="mobileMarketAnalysisPanel" data-mobile-price-history-page></div>
+      </section>
+
+      <section class="mobileMethodView mobilePageView" data-mobile-page-view="favorites" hidden>
+        <div data-mobile-favorites-page></div>
+      </section>
+
+      <section class="mobileMethodView mobileMarketAnalysisView" data-mobile-market-analysis-view hidden>
+        <!-- Hidden: tab 1 above does the same. The element stays, the
+             analysis script looks it up when it starts. -->
+        <button class="mobileBackButton" type="button" data-mobile-market-analysis-back hidden>
+          <span data-market-i18n="backToFilters">&#8592; Wróć do filtrów</span>
+        </button>
+        <div data-mobile-market-analysis-content></div>
+      </section>
+
+      <footer class="mobileFooter">
+        <span>AUTOGOOD Tools</span>
+        <span data-i18n="footer">Mobile.de → kalkulatory operacyjne</span>
+      </footer>
+    </main>
+    <script src="./src/market-proxy-queue.js?v=m15-1011"></script>
+    <script src="./src/mobile-model-catalog.generated.js?v=mobile-de-ids-20260921"></script>
+    <script src="./src/otomoto-catalog.generated.js?v=otomoto-catalog-20260921"></script>
+    <script src="./src/blocket-catalog.generated.js?v=blocket-20260927"></script>
+    <script src="./src/avby-catalog.generated.js?v=avby-20261002"></script>
+    <script src="./src/market-badges.js?v=pv-1005"></script>
+    <script src="./src/mobile-rates.js?v=page3-20261004"></script>
+    <script src="./src/model-specs/index.js?v=b61-bodies-1224"></script>
+    <script src="./src/mobile-model-specs.js?v=b61-bodies-1224"></script>
+    <script src="./src/engine-class.js?v=mhev3-1011"></script>
+    <script src="./src/mobile.js?v=vanportals-1011"></script>
+    <script src="./src/blocket-search.js?v=vanportals-1011"></script>
+    <script src="./src/marktplaats-catalog.generated.js?v=w2-1010"></script>
+    <script src="./src/marktplaats-search.js?v=retry-1011"></script>
+    <script src="./src/kleinanzeigen-catalog.generated.js?v=w2-1010"></script>
+    <script src="./src/kleinanzeigen-search.js?v=photo-1011"></script>
+    <script src="./src/paruvendu-catalog.generated.js?v=w2-1010"></script>
+    <script src="./src/paruvendu-van-catalog.generated.js?v=van-1011"></script>
+    <script src="./src/paruvendu-search.js?v=vanportals-1011"></script>
+    <script src="./src/avby-search.js?v=w2-1010"></script>
+    <script src="./src/autoscout-search.js?v=oba-1011"></script>
+    <script src="./src/turnkey-estimate.js?v=fee-brutto-1224"></script>
+    <script src="./src/turnkey-belarus.js?v=rates-20261004"></script>
+    <script src="./src/mobile-ad-details.js?v=w2data-1010"></script>
+    <script src="./src/mobile-monitoring.js?v=edit3-1014"></script>
+    <script src="./src/mobile-market-analysis.js?v=fee-brutto-1224"></script>
+    <script src="./src/calculator-popup.js?v=van2-1011"></script>
+    <script src="./src/offer-store.js?v=b71-looks-2"></script>
+    <script src="./src/offer-market.js?v=o9-1012"></script>
+    <script src="./src/offer-link.js?v=o9-1012"></script>
+    <script src="./src/mobile-favorites-watch.js?v=oba-1011"></script>
+    <script src="./src/mobile-bridge.js?v=turnkey-20260926"></script>
+    <script src="./src/mobile-page1.js?v=p2e-1014"></script>
+    <script src="./src/mobile-filter-warnings.js?v=w2-filters-1010"></script>
+    <script src="./src/mobile-page2.js?v=page2-audit2-20261003"></script>
+    <script src="./src/platform-export.js?v=export4-1017"></script>
+  </body>
+</html>

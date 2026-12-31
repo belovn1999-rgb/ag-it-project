@@ -1,0 +1,1243 @@
+/* AUTOGOOD "Oferta dla klienta" (B71) — oferta.html.
+ * Two A4 sheets (794 × 1123 px at 96 dpi) on a grey desk, the manager's panel
+ * on the right. Colours are literal hex: the picture/PDF capture draws the
+ * page itself, and oklch() values break it (see the calculators' history). */
+:root {
+  --of-ink: #17222c;
+  --of-text: #2b3640;
+  --of-muted: #5b6a78;
+  --of-faint: #8794a1;
+  --of-line: #e2e8ee;
+  --of-line-strong: #cfd8e1;
+  --of-soft: #f4f7fa;
+  --of-navy: #0f3d5e;
+  --of-brand: #145a85;
+  --of-brand-soft: #e6eff6;
+  --of-green: #1d6a3b;
+  --of-green-bg: #e8f4ec;
+  --of-green-line: #c9e3d2;
+  --of-amber: #855700;
+  --of-amber-bg: #fbf1dc;
+  --of-amber-line: #f0dcb0;
+  --of-red: #a12b2b;
+  --of-red-bg: #fbeaea;
+  --of-red-line: #f1c9c9;
+  --of-desk: #e6ebf0;
+  --of-page-w: 794px;
+  --of-page-h: 1123px;
+  --of-scale: 1;
+  /* Public Sans has no Cyrillic: a Russian offer (2026-10-10) draws those letters in Inter. */
+  --of-font: "Public Sans", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+.offerBody {
+  margin: 0;
+  background: var(--of-desk);
+  color: var(--of-ink);
+  font-family: var(--of-font);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ---- Manager's frame (screen only) ------------------------------------- */
+.offerBar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 10px 20px;
+  background: #ffffff;
+  border-bottom: 1px solid var(--of-line-strong);
+}
+.offerBack {
+  color: var(--of-brand);
+  font-weight: 600;
+  font-size: 14px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.offerBack:hover { text-decoration: underline; }
+.offerBarTitle { display: flex; flex-direction: column; min-width: 0; flex: 1; }
+.offerBarTitle b { font-size: 15px; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.offerStatus { font-size: 12px; color: var(--of-muted); min-height: 16px; }
+.offerStatus.isError { color: var(--of-red); }
+.offerBarActions { display: flex; gap: 8px; flex-wrap: wrap; justify-content: flex-end; }
+.offerButton {
+  min-height: 36px;
+  padding: 0 14px;
+  border: 1px solid var(--of-line-strong);
+  border-radius: 8px;
+  background: #ffffff;
+  color: var(--of-ink);
+  font: 600 13px var(--of-font);
+  cursor: pointer;
+}
+.offerButton:hover { border-color: var(--of-brand); color: var(--of-brand); }
+.offerButton:focus-visible, .offerPanel :focus-visible, .ofPage :focus-visible { outline: 2px solid var(--of-brand); outline-offset: 2px; }
+.offerButton[aria-pressed="true"] { background: var(--of-brand-soft); border-color: var(--of-brand); color: var(--of-navy); }
+.offerButton.isPrimary { background: var(--of-navy); border-color: var(--of-navy); color: #ffffff; }
+.offerButton.isPrimary:hover { background: var(--of-brand); color: #ffffff; }
+.offerButton:disabled { opacity: 0.55; cursor: progress; }
+.offerButton.isSmall { min-height: 30px; padding: 0 10px; font-size: 12px; }
+
+.offerWork {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 340px;
+  gap: 20px;
+  padding: 20px;
+  align-items: start;
+}
+.offerStage { display: flex; flex-direction: column; align-items: center; gap: 20px; min-width: 0; }
+.offerWaiting, .offerProblem {
+  margin: 80px auto;
+  max-width: 520px;
+  padding: 20px 24px;
+  border-radius: 12px;
+  background: #ffffff;
+  border: 1px solid var(--of-line-strong);
+  color: var(--of-muted);
+  font-size: 15px;
+  line-height: 1.5;
+  text-align: center;
+}
+.offerProblem { color: var(--of-red); text-align: left; }
+.offerProblem a { color: var(--of-brand); }
+
+/* A sheet scaled to the window, at its real size when there is room. */
+.ofSheet {
+  width: calc(var(--of-page-w) * var(--of-scale));
+  height: calc(var(--of-page-h) * var(--of-scale));
+  flex: none;
+}
+.ofSheet > .ofPage { transform: scale(var(--of-scale)); transform-origin: top left; }
+.ofSheet.isHiddenPage { opacity: 0.45; }
+
+/* ---- The document --------------------------------------------------------- */
+.ofPage {
+  position: relative;
+  width: var(--of-page-w);
+  height: var(--of-page-h);
+  padding: 34px 40px 30px;
+  background: #ffffff;
+  color: var(--of-text);
+  font-size: 12px;
+  line-height: 1.45;
+  overflow: hidden;
+  box-shadow: 0 1px 2px rgba(15, 61, 94, 0.08), 0 8px 24px rgba(15, 61, 94, 0.08);
+  display: flex;
+  flex-direction: column;
+}
+.ofPage p { margin: 0; }
+.ofPage b, .ofPage strong { font-weight: 600; color: var(--of-ink); }
+.ofPage a { color: var(--of-brand); text-decoration: none; }
+
+.ofHead {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  padding-bottom: 12px;
+  border-bottom: 1.5px solid var(--of-navy);
+}
+.ofLogo { height: 30px; width: auto; display: block; }
+.ofLogoText { display: none; align-items: center; gap: 7px; font: 400 22px/1 Arial, "Helvetica Neue", sans-serif; letter-spacing: 0.01em; }
+.ofLogoText img { height: 24px; width: auto; display: block; }
+.ofHeadMeta { text-align: right; font-size: 11px; color: var(--of-muted); line-height: 1.5; }
+.ofHeadMeta b { color: var(--of-ink); font-weight: 600; }
+.ofPageNo { font-size: 10.5px; color: var(--of-faint); }
+
+/* Hero: the photo first, the price beside it. */
+.ofHero {
+  display: grid;
+  grid-template-columns: 1.08fr 1fr;
+  gap: 22px;
+  margin-top: 18px;
+}
+.ofPhotoColumn { display: flex; flex-direction: column; min-width: 0; }
+.ofPhoto {
+  margin: 0;
+  position: relative;
+  aspect-ratio: 3 / 2;
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--of-soft);
+}
+.ofPhoto img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.ofPhotoEmpty {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  color: var(--of-faint);
+  font-size: 11.5px;
+  text-align: center;
+  padding: 16px;
+}
+.ofPhotoEmpty svg { width: 34px; height: 34px; }
+.ofPhotoCount {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: rgba(23, 34, 44, 0.66);
+  color: #ffffff;
+  font-size: 10.5px;
+  font-weight: 600;
+}
+.ofHeroInfo { display: flex; flex-direction: column; min-width: 0; }
+.ofKicker {
+  font-size: 10.5px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--of-muted);
+  font-weight: 600;
+}
+.ofTitle {
+  margin: 4px 0 4px;
+  font-size: 21px;
+  line-height: 1.2;
+  font-weight: 700;
+  color: var(--of-ink);
+  letter-spacing: -0.01em;
+}
+.ofSub { color: var(--of-muted); font-size: 12px; }
+.ofPriceBox {
+  margin-top: 14px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: var(--of-soft);
+  border: 1px solid var(--of-line);
+}
+.ofLabel { font-size: 10.5px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--of-muted); font-weight: 600; }
+.ofPrice { margin: 2px 0 0; font-size: 29px; line-height: 1.15; font-weight: 700; color: var(--of-navy); letter-spacing: -0.01em; }
+.ofPriceNote { font-size: 11px; color: var(--of-muted); margin-top: 3px; }
+.ofAdPrice { margin-top: 8px; font-size: 11.5px; color: var(--of-text); }
+.ofChips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.ofChip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 9px;
+  border-radius: 999px;
+  border: 1px solid var(--of-line);
+  background: #ffffff;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--of-text);
+  line-height: 1.3;
+}
+.ofChip svg { width: 13px; height: 13px; flex: none; }
+.ofChip.isGood { background: var(--of-green-bg); border-color: var(--of-green-line); color: var(--of-green); }
+.ofChip.isWarn { background: var(--of-amber-bg); border-color: var(--of-amber-line); color: var(--of-amber); }
+.ofChip.isRisk { background: var(--of-red-bg); border-color: var(--of-red-line); color: var(--of-red); }
+.ofChip.isStrong { border-color: var(--of-brand); color: var(--of-navy); }
+.ofAdLink {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-top: 9px;
+  font-size: 11.5px;
+  color: var(--of-brand);
+}
+.ofAdLink svg { width: 14px; height: 14px; flex: none; }
+.ofAdLink small { display: block; color: var(--of-muted); font-size: 10.5px; }
+
+/* Key data: one row of labelled values. */
+.ofSpecs {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px 14px;
+  margin-top: 16px;
+  padding: 12px 0;
+  border-top: 1px solid var(--of-line);
+  border-bottom: 1px solid var(--of-line);
+}
+.ofSpec { min-width: 0; }
+.ofSpec span { display: block; font-size: 10px; letter-spacing: 0.05em; text-transform: uppercase; color: var(--of-faint); font-weight: 600; }
+.ofSpec b { display: block; font-size: 12.5px; font-weight: 600; color: var(--of-ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+.ofGrid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 14px; margin-top: 14px; }
+.ofGrid.isWide { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); }
+.ofCard {
+  position: relative;
+  border: 1px solid var(--of-line);
+  border-radius: 12px;
+  padding: 13px 15px 14px;
+  min-width: 0;
+}
+.ofCard.isFull { margin-top: 14px; }
+.ofCardHead {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-bottom: 9px;
+  font-size: 10.5px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--of-navy);
+  font-weight: 700;
+}
+.ofCardHead svg { width: 15px; height: 15px; color: var(--of-brand); flex: none; }
+.ofSmall { font-size: 10.5px; color: var(--of-muted); }
+.ofLine + .ofLine { margin-top: 5px; }
+
+/* Price against the market: the typical band, the median, this car. */
+.ofBar { position: relative; height: 34px; margin: 4px 6px 2px; }
+.ofBarTrack { position: absolute; left: 0; right: 0; top: 15px; height: 4px; border-radius: 2px; background: var(--of-line); }
+.ofBarBand { position: absolute; top: 12px; height: 10px; border-radius: 3px; background: #cfe0ec; }
+.ofBarMedian { position: absolute; top: 8px; width: 2px; height: 18px; margin-left: -1px; background: var(--of-navy); }
+.ofBarCar {
+  position: absolute;
+  top: 9px;
+  width: 16px;
+  height: 16px;
+  margin-left: -8px;
+  border-radius: 50%;
+  background: var(--of-green);
+  border: 3px solid #ffffff;
+  box-shadow: 0 0 0 1px var(--of-green);
+}
+.ofBarCar.isDear { background: var(--of-amber); box-shadow: 0 0 0 1px var(--of-amber); }
+.ofBarLegend { display: flex; justify-content: space-between; gap: 8px; font-size: 10.5px; color: var(--of-muted); }
+.ofBarLegend b { color: var(--of-ink); }
+.ofBarLegend .isCar { color: var(--of-green); font-weight: 700; }
+.ofMarketLead { margin-top: 9px; font-size: 12px; }
+.ofMarketLead b { color: var(--of-green); }
+/* O9: where the market's figures come from; O8: what the room to negotiate rests on. */
+.ofBasis { margin-top: 3px; font-size: 9.5px; color: var(--of-faint); }
+.ofNegoWhy { margin: 3px 0 2px; font-size: 11px; line-height: 1.4; color: var(--of-text); }
+.ofPoland { margin-top: 8px; padding-top: 8px; border-top: 1px dashed var(--of-line); font-size: 11.5px; }
+
+/* Verdict: a seal and the checks. */
+.ofVerdict {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  font-size: 11.5px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+.ofVerdict svg { width: 14px; height: 14px; }
+.ofVerdict.isOk { background: var(--of-green-bg); color: var(--of-green); }
+.ofVerdict.isCheck { background: var(--of-amber-bg); color: var(--of-amber); }
+.ofVerdict.isRisk { background: var(--of-red-bg); color: var(--of-red); }
+.ofChecks { list-style: none; margin: 0; padding: 0; display: grid; gap: 5px; }
+.ofCheck { display: grid; grid-template-columns: 16px minmax(0, 1fr); gap: 6px; align-items: start; font-size: 11.5px; line-height: 1.4; }
+.ofCheck svg { width: 14px; height: 14px; margin-top: 1.5px; }
+.ofCheck.isOk svg { color: var(--of-green); }
+.ofCheck.isWarn svg { color: var(--of-amber); }
+.ofCheck.isRisk svg { color: var(--of-red); }
+.ofCheck.isRisk { color: var(--of-red); font-weight: 600; }
+.ofCheck.isInfo svg { color: var(--of-faint); }
+.ofCheck q { display: block; quotes: "„" "”"; color: var(--of-muted); font-size: 10.5px; font-style: italic; margin-top: 1px; }
+.ofInspect { margin-top: 9px; padding-top: 8px; border-top: 1px dashed var(--of-line); font-size: 10.5px; color: var(--of-muted); }
+
+/* Equipment chips. */
+.ofOptions { display: flex; flex-wrap: wrap; gap: 5px; }
+.ofOption { padding: 3px 9px; border-radius: 999px; background: var(--of-brand-soft); color: var(--of-navy); font-size: 11px; font-weight: 600; line-height: 1.3; }
+.ofOptionsMore { margin-top: 7px; font-size: 10.5px; color: var(--of-muted); }
+.ofAllOptions { columns: 4; column-gap: 16px; font-size: 10.5px; line-height: 1.5; color: var(--of-text); margin: 0; padding: 0; list-style: none; }
+.ofAllOptions li { break-inside: avoid; padding-left: 10px; position: relative; }
+.ofAllOptions li::before { content: ""; position: absolute; left: 0; top: 0.62em; width: 4px; height: 4px; border-radius: 50%; background: var(--of-line-strong); }
+.ofAllOptions li.isStrong { font-weight: 600; color: var(--of-navy); }
+.ofAllOptions li.isStrong::before { background: var(--of-brand); }
+.ofAllOptions li.isMore { color: var(--of-muted); font-style: italic; }
+.ofAllOptions li.isMore::before { display: none; }
+.isScreen .ofPage.isOverflow { outline: 2px solid var(--of-red); outline-offset: 4px; }
+
+/* Seller. */
+.ofSellerName { font-size: 13px; font-weight: 700; color: var(--of-ink); }
+.ofStars { display: inline-flex; align-items: center; gap: 4px; color: var(--of-ink); font-weight: 600; }
+.ofStars svg { width: 13px; height: 13px; color: #c99a1c; }
+.ofFacts { display: flex; flex-wrap: wrap; gap: 4px 12px; margin-top: 5px; font-size: 11px; color: var(--of-muted); }
+.ofFacts span b { color: var(--of-ink); }
+.ofAdAge { margin-top: 8px; padding-top: 8px; border-top: 1px dashed var(--of-line); font-size: 11.5px; }
+
+/* Costs: every line of the calculator. */
+.ofCosts { width: 100%; border-collapse: collapse; font-size: 12px; }
+.ofCosts td { padding: 5px 0; border-bottom: 1px solid var(--of-line); vertical-align: top; }
+.ofCosts td:last-child { text-align: right; white-space: nowrap; padding-left: 12px; font-variant-numeric: tabular-nums; }
+.ofCosts td small { display: block; color: var(--of-faint); font-size: 10.5px; }
+.ofCosts tr.isTotal td { border-bottom: 0; padding-top: 10px; font-size: 13px; font-weight: 700; color: var(--of-navy); }
+.ofCosts tr.isTotal td:last-child { font-size: 18px; }
+.ofMethod { display: inline-block; margin-bottom: 8px; padding: 3px 9px; border-radius: 999px; background: var(--of-soft); border: 1px solid var(--of-line); font-size: 11px; font-weight: 600; color: var(--of-text); }
+
+/* Negotiation. */
+.ofBig { font-size: 26px; font-weight: 700; color: var(--of-navy); line-height: 1.1; }
+.ofReasons { margin: 8px 0 0; padding: 0; list-style: none; display: grid; gap: 4px; font-size: 11.5px; }
+.ofReasons li { padding-left: 12px; position: relative; }
+.ofReasons li::before { content: ""; position: absolute; left: 0; top: 0.6em; width: 5px; height: 5px; border-radius: 50%; background: var(--of-brand); }
+
+/* Process. */
+.ofSteps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px 16px; counter-reset: step; }
+.ofStep { position: relative; padding-top: 30px; font-size: 11px; line-height: 1.4; }
+.ofStep::before {
+  counter-increment: step;
+  content: counter(step);
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--of-navy);
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.ofStep::after { content: ""; position: absolute; top: 11px; left: 28px; right: -6px; height: 1px; background: var(--of-line-strong); }
+.ofStep:nth-child(3n)::after, .ofStep:last-child::after { display: none; }
+.ofStep b { display: block; font-size: 11.5px; margin-bottom: 2px; }
+
+/* Contact and the foot of each sheet. */
+.ofContact { display: grid; grid-template-columns: auto minmax(0, 1fr) minmax(0, 1fr); gap: 16px; align-items: center; }
+.ofAvatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--of-brand-soft);
+  color: var(--of-navy);
+  font-weight: 700;
+  font-size: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.ofContactLines { display: grid; gap: 2px; font-size: 11.5px; }
+.ofContactLines svg { width: 12px; height: 12px; vertical-align: -1.5px; margin-right: 5px; color: var(--of-brand); }
+.ofFoot {
+  margin-top: auto;
+  padding-top: 10px;
+  border-top: 1px solid var(--of-line);
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  font-size: 10.5px;
+  color: var(--of-muted);
+}
+.ofFoot b { color: var(--of-ink); }
+.ofFoot > span:first-child { flex: none; }
+.ofNote { margin-top: 12px; font-size: 10px; color: var(--of-faint); line-height: 1.5; }
+
+/* ---- Editing (screen only) ------------------------------------------------ */
+.isEditing [data-edit] { outline: 1px dashed #9fb6c8; outline-offset: 2px; border-radius: 3px; cursor: text; }
+.isEditing [data-edit]:focus { outline: 2px solid var(--of-brand); background: #fbfdff; }
+[data-edit].isEdited { box-shadow: inset 0 -2px 0 #d7c46a; }
+.ofHideToggle {
+  display: none;
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  z-index: 2;
+  border: 1px solid var(--of-line-strong);
+  background: #ffffff;
+  color: var(--of-muted);
+  border-radius: 6px;
+  font: 600 10.5px var(--of-font);
+  padding: 2px 7px;
+  cursor: pointer;
+}
+.isEditing .ofHideToggle { display: inline-block; }
+.ofBlockHidden { display: none; }
+.isEditing .ofBlockHidden { display: block; opacity: 0.35; }
+.isEditing .ofCheck.ofBlockHidden { display: grid; text-decoration: line-through; }
+.ofCheck .ofHideToggle { position: static; padding: 0 5px; margin-left: 4px; font-size: 10px; }
+.ofDraftBadge { display: none; margin-left: 6px; padding: 1px 6px; border-radius: 4px; background: var(--of-amber-bg); color: var(--of-amber); font-size: 9.5px; letter-spacing: 0; text-transform: none; }
+.isScreen .ofDraftBadge { display: inline; }
+
+/* ---- Panel ------------------------------------------------------------------ */
+.offerPanel {
+  position: sticky;
+  top: 76px;
+  max-height: calc(100vh - 96px);
+  overflow: auto;
+  display: grid;
+  gap: 14px;
+  font-size: 13px;
+}
+.ofPanelCard { background: #ffffff; border: 1px solid var(--of-line-strong); border-radius: 12px; padding: 14px 16px; display: grid; gap: 10px; }
+.ofPanelCard h2 { margin: 0; font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--of-navy); }
+.ofPanelCard p { margin: 0; color: var(--of-muted); font-size: 12.5px; line-height: 1.45; }
+.ofPanelCard label { display: grid; gap: 4px; font-size: 12px; color: var(--of-muted); font-weight: 600; }
+.ofPanelCard input, .ofPanelCard select, .ofPanelCard textarea {
+  width: 100%;
+  min-height: 34px;
+  padding: 6px 9px;
+  border: 1px solid var(--of-line-strong);
+  border-radius: 7px;
+  font: 400 13px var(--of-font);
+  color: var(--of-ink);
+  background: #ffffff;
+}
+.ofPanelRow { display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 8px; }
+.ofToggleList { display: grid; gap: 6px; }
+.ofToggleList label { display: flex; align-items: center; gap: 8px; font-weight: 500; color: var(--of-ink); }
+.ofToggleList input { width: auto; min-height: 0; }
+.ofPanelCard details { font-size: 12.5px; }
+.ofPanelCard summary { cursor: pointer; font-weight: 600; color: var(--of-ink); }
+.ofDescription { white-space: pre-wrap; max-height: 260px; overflow: auto; margin-top: 8px; padding: 8px; background: var(--of-soft); border-radius: 8px; font-size: 12px; color: var(--of-text); }
+.ofPanelError { color: var(--of-red) !important; }
+.ofPanelOk { color: var(--of-green) !important; }
+
+/* ---- Narrow windows: the panel under the sheets. --------------------------- */
+@media (max-width: 1180px) {
+  .offerWork { grid-template-columns: minmax(0, 1fr); }
+  .offerPanel { position: static; max-height: none; overflow: visible; }
+}
+@media (max-width: 640px) {
+  .offerBar { flex-wrap: wrap; padding: 10px 12px; }
+  .offerWork { padding: 12px; }
+  .offerBarActions { width: 100%; justify-content: stretch; }
+  .offerBarActions .offerButton { flex: 1; }
+}
+
+/* ---- Printing: the sheets alone, one per page. ------------------------------ */
+@page { size: A4; margin: 0; }
+@media print {
+  .offerBody { background: #ffffff; }
+  [data-offer-hide], .ag-global-nav, .agGlobalNav, header.agNav { display: none !important; }
+  .offerWork { display: block; padding: 0; }
+  .offerStage { display: block; }
+  .ofSheet { width: auto; height: auto; }
+  .ofSheet > .ofPage { transform: none; box-shadow: none; break-after: page; }
+  .ofSheet.isHiddenPage { display: none; }
+  .ofHideToggle, .ofDraftBadge { display: none !important; }
+  .isEditing [data-edit] { outline: none; }
+}
+
+/* The calculator window (wave 3): the same look as "Oblicz na gotowo". */
+.ofCalcActions { display: flex; align-items: center; gap: 10px; flex: none; }
+.ofCalcDialog .agCalcPopupKicker { color: var(--of-navy); }
+
+/* ---- Look "Premium" (wave 5, for the owner to compare with "Jasny") -------- */
+.ofPage.isPremium { --of-gold: #b39256; --of-gold-soft: #d9c08a; padding-top: 30px; }
+.isPremium .ofHead { border-bottom: 1px solid var(--of-gold); }
+.isPremium .ofHero { grid-template-columns: minmax(0, 1fr); gap: 14px; margin-top: 16px; }
+.isPremium .ofPhotoColumn { position: relative; }
+.isPremium .ofPhoto { aspect-ratio: 2.5 / 1; border-radius: 14px; }
+.isPremium .ofAdLink {
+  position: absolute;
+  left: 12px;
+  bottom: 12px;
+  padding: 5px 11px 5px 9px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.94);
+  color: var(--of-navy);
+}
+.isPremium .ofAdLink small { display: inline; margin-left: 6px; }
+.isPremium .ofPhotoCount { top: 12px; bottom: auto; }
+.isPremium .ofHeroInfo {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 272px;
+  grid-template-areas: "title price" "chips price";
+  column-gap: 22px;
+  align-items: start;
+}
+.isPremium .ofHeroTitle { grid-area: title; }
+.isPremium .ofTitle { font-size: 24px; }
+.isPremium .ofKicker { color: var(--of-gold); }
+.isPremium .ofChips { grid-area: chips; align-self: end; }
+.isPremium .ofPriceBox {
+  grid-area: price;
+  margin-top: 0;
+  padding: 14px 16px;
+  border: 0;
+  border-radius: 12px;
+  background: var(--of-navy);
+  color: #ffffff;
+}
+.isPremium .ofPriceBox .ofLabel { color: var(--of-gold-soft); }
+.isPremium .ofPriceBox .ofPrice { color: #ffffff; font-size: 30px; }
+.isPremium .ofPriceBox .ofPriceNote, .isPremium .ofPriceBox .ofAdPrice { color: rgba(255, 255, 255, 0.82); }
+.isPremium .ofPriceBox b { color: #ffffff; }
+.isPremium .ofSpecs { border-top: 0; border-bottom: 1px solid var(--of-line); padding-top: 4px; }
+.isPremium .ofCard { border: 0; background: var(--of-soft); border-radius: 14px; }
+.isPremium .ofCardHead svg, .isPremium .ofStep::after { color: var(--of-gold); }
+.isPremium .ofStep::after { background: var(--of-gold-soft); }
+.isPremium .ofBarBand { background: #d6e2ec; }
+.isPremium .ofMethod { background: #ffffff; }
+.isPremium .ofCosts td { border-bottom-color: #e3e9ef; }
+.isPremium .ofCosts tr.isTotal td { color: var(--of-navy); }
+.isPremium .ofOption { background: #ffffff; border: 1px solid #dfe7ef; }
+.isPremium .ofFoot { border-top-color: var(--of-gold-soft); }
+
+/* ---- Looks with their own layout (wave 5): the first sheet as a grid ------
+ * The hero, its info column and the card rows step aside (display: contents)
+ * and every block takes its place in the look's areas. Each look still fits
+ * one A4 page (autoFit trims the least important lines). */
+.ofKpis { display: none; }
+.ofStyleList label { align-items: flex-start; }
+.ofStyleList span { display: grid; gap: 1px; }
+.ofStyleList small { color: var(--of-muted); font-weight: 400; font-size: 11.5px; }
+.ofPage.isGrid[data-page="1"] { display: grid; column-gap: 24px; row-gap: 12px; align-content: stretch; }
+.isGrid[data-page="1"] .ofHero,
+.isGrid[data-page="1"] .ofHeroInfo,
+.isGrid[data-page="1"] > .ofGrid { display: contents; }
+.isGrid[data-page="1"] > *,
+.isGrid[data-page="1"] .ofHero > *,
+.isGrid[data-page="1"] .ofHeroInfo > *,
+.isGrid[data-page="1"] > .ofGrid > * { margin: 0; min-width: 0; }
+.isGrid[data-page="1"] .ofHead { grid-area: head; }
+.isGrid[data-page="1"] .ofPhotoColumn { grid-area: photo; }
+.isGrid[data-page="1"] .ofHeroTitle { grid-area: title; }
+.isGrid[data-page="1"] .ofPriceBox { grid-area: price; }
+.isGrid[data-page="1"] .ofChips { grid-area: chips; align-self: start; }
+.isGrid[data-page="1"] .ofKpis { grid-area: kpis; }
+.isGrid[data-page="1"] .ofSpecs { grid-area: specs; }
+.isGrid[data-page="1"] [data-block="market"] { grid-area: market; }
+.isGrid[data-page="1"] [data-block="verdict"] { grid-area: verdict; }
+.isGrid[data-page="1"] [data-block="equipment"] { grid-area: equipment; }
+.isGrid[data-page="1"] [data-block="seller"] { grid-area: seller; }
+.isGrid[data-page="1"] .ofFoot { grid-area: foot; }
+/* Blocks above a painted band or column. */
+.isGrid .ofHead, .isGrid .ofPhotoColumn, .isGrid .ofHeroTitle, .isGrid .ofPriceBox, .isGrid .ofChips,
+.isGrid .ofKpis, .isGrid .ofSpecs, .isGrid .ofCard, .isGrid .ofFoot, .isGrid .ofNote, .isGrid .ofGrid { position: relative; z-index: 1; }
+.isGrid::before { content: ""; position: absolute; z-index: 0; pointer-events: none; }
+
+/* "Magazyn": a cream column with the price, the data and the seller; serif titles. */
+.ofPage.isMagazyn { --of-cream: #f6f0e4; --of-brown: #6b5532; --of-sand: #ddd0b6; }
+.isMagazyn[data-page="1"] {
+  grid-template-columns: 222px minmax(0, 1fr);
+  grid-template-rows: auto auto auto auto auto auto auto auto 1fr auto;
+  grid-template-areas:
+    "head head"
+    "price photo"
+    "specs photo"
+    "specs title"
+    "specs chips"
+    "specs market"
+    "seller verdict"
+    "seller equipment"
+    ". ."
+    "foot foot";
+}
+.isMagazyn[data-page="1"]::before { top: 0; bottom: 0; left: 0; width: 274px; background: var(--of-cream); }
+.isMagazyn .ofHead { border-bottom: 1px solid var(--of-sand); }
+.isMagazyn .ofLogo { mix-blend-mode: multiply; }
+.isMagazyn .ofTitle, .isMagazyn .ofPrice, .isMagazyn .ofBig, .isMagazyn .ofSellerName, .isMagazyn .ofCosts tr.isTotal td { font-family: "Playfair Display", Georgia, serif; letter-spacing: 0; }
+.isMagazyn .ofTitle { font-size: 27px; }
+.isMagazyn .ofKicker, .isMagazyn .ofLabel, .isMagazyn .ofCardHead { color: var(--of-brown); }
+.isMagazyn .ofCardHead svg { color: #a68548; }
+.isMagazyn .ofPriceBox { padding: 2px 0 12px; border: 0; border-bottom: 1px solid var(--of-sand); border-radius: 0; background: transparent; }
+.isMagazyn .ofPrice { font-size: 31px; }
+.isMagazyn .ofPhoto { aspect-ratio: 1.9 / 1; border-radius: 4px; }
+.isMagazyn[data-page="1"] .ofSpecs { grid-template-columns: minmax(0, 1fr); align-content: start; gap: 9px; padding: 0; border: 0; }
+.isMagazyn .ofSpec span { color: #8f7d5e; }
+.isMagazyn .ofCard { border: 0; border-top: 1px solid var(--of-sand); border-radius: 0; padding: 10px 0 0; background: transparent; }
+.isMagazyn[data-page="1"] [data-block="seller"] { padding-top: 12px; }
+.isMagazyn .ofOption { background: var(--of-cream); color: var(--of-brown); }
+.isMagazyn .ofVerdict.isOk { background: #eef3e6; }
+.isMagazyn .ofBarBand { background: #e6dcc6; }
+.isMagazyn .ofBarMedian, .isMagazyn .ofStep::before { background: var(--of-brown); }
+.isMagazyn .ofFoot { border-top-color: var(--of-sand); }
+.isMagazyn .ofMethod { background: var(--of-cream); border-color: var(--of-sand); }
+
+/* "Raport": the price and three figures first, the market across the page. */
+.isRaport[data-page="1"] {
+  grid-template-columns: 290px minmax(0, 1fr);
+  grid-template-rows: auto auto auto auto auto auto auto 1fr auto;
+  grid-template-areas:
+    "head head"
+    "price kpis"
+    "photo title"
+    "photo specs"
+    "market market"
+    "verdict equipment"
+    "verdict seller"
+    ". ."
+    "foot foot";
+}
+.isRaport[data-page="1"] .ofChips { display: none; }
+.isRaport .ofKpis { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.ofKpi { display: flex; flex-direction: column; gap: 3px; padding: 12px 14px; border-radius: 10px; background: var(--of-soft); }
+.ofKpi span { font-size: 10px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--of-muted); font-weight: 700; }
+.ofKpi b { font-size: 21px; line-height: 1.15; color: var(--of-navy); font-weight: 700; }
+.ofKpi small { font-size: 10.5px; color: var(--of-muted); }
+.ofKpi.isGood b { color: var(--of-green); }
+.ofKpi.isWarn b { color: var(--of-amber); }
+.ofKpi.isRisk b { color: var(--of-red); }
+.isRaport .ofPriceBox { padding: 12px 14px; border: 0; border-radius: 10px; background: var(--of-navy); color: #ffffff; }
+.isRaport .ofPriceBox .ofLabel { color: #b7cde0; }
+.isRaport .ofPriceBox .ofPrice { color: #ffffff; font-size: 27px; }
+.isRaport .ofPriceBox .ofPriceNote, .isRaport .ofPriceBox .ofAdPrice { color: rgba(255, 255, 255, 0.8); }
+.isRaport .ofPriceBox b { color: #ffffff; }
+.isRaport .ofPhoto { aspect-ratio: 4 / 3; border-radius: 10px; }
+.isRaport[data-page="1"] .ofSpecs { grid-template-columns: repeat(2, minmax(0, 1fr)); align-content: start; border-top: 0; padding-top: 4px; }
+.isRaport .ofTitle { font-size: 22px; }
+.isRaport .ofCard { border-radius: 8px; }
+.isRaport[data-page="1"] [data-block="market"] .ofBar { height: 40px; margin: 6px 6px 4px; }
+.isRaport .ofCardHead::before { content: ""; width: 6px; height: 6px; border-radius: 1px; background: var(--of-navy); }
+.isRaport .ofCardHead svg { display: none; }
+
+/* "Noc": a dark band with the name and the price, the photo reaching into it. */
+.ofPage.isNoc { --of-night: #0e1a24; --of-gold: #b39256; --of-gold-soft: #d9c08a; }
+.isNoc[data-page="1"] {
+  grid-template-columns: minmax(0, 1fr) 248px;
+  grid-template-rows: auto auto auto auto auto auto auto 1fr auto;
+  grid-template-areas:
+    "head head"
+    "title price"
+    "chips price"
+    "photo photo"
+    "specs specs"
+    "market verdict"
+    "equipment seller"
+    ". ."
+    "foot foot";
+}
+.isNoc[data-page="1"]::before { top: 0; left: 0; right: 0; height: var(--of-band, 330px); background: var(--of-night); }
+.isNoc[data-page="2"]::before { top: 0; left: 0; right: 0; height: 92px; background: var(--of-night); }
+.isNoc .ofHead { border-bottom: 1px solid rgba(217, 192, 138, 0.45); }
+.isNoc .ofLogo { display: none; }
+.isNoc .ofLogoText { display: inline-flex; color: #ffffff; }
+.isNoc .ofLogoText img { filter: brightness(0) invert(1); }
+.isNoc .ofHeadMeta, .isNoc .ofPageNo { color: rgba(255, 255, 255, 0.7); }
+.isNoc .ofHeadMeta b { color: #ffffff; }
+.isNoc[data-page="1"] .ofKicker { color: var(--of-gold-soft); }
+.isNoc[data-page="1"] .ofTitle { color: #ffffff; font-size: 24px; }
+.isNoc[data-page="1"] .ofSub { color: rgba(255, 255, 255, 0.74); }
+.isNoc .ofPriceBox { padding: 14px 16px; border: 1px solid rgba(217, 192, 138, 0.55); border-radius: 12px; background: rgba(255, 255, 255, 0.06); color: #ffffff; }
+.isNoc .ofPriceBox .ofLabel { color: var(--of-gold-soft); }
+.isNoc .ofPriceBox .ofPrice { color: #ffffff; font-size: 30px; }
+.isNoc .ofPriceBox .ofPriceNote, .isNoc .ofPriceBox .ofAdPrice { color: rgba(255, 255, 255, 0.78); }
+.isNoc .ofPriceBox b { color: #ffffff; }
+.isNoc[data-page="1"] .ofChip { background: rgba(255, 255, 255, 0.08); border-color: rgba(255, 255, 255, 0.2); color: #ffffff; }
+.isNoc[data-page="1"] .ofChip.isGood { background: rgba(46, 160, 90, 0.16); border-color: rgba(159, 224, 181, 0.45); color: #a6e3bb; }
+.isNoc .ofPhoto { aspect-ratio: 3.3 / 1; border-radius: 14px; box-shadow: 0 10px 28px rgba(0, 0, 0, 0.28); }
+.isNoc[data-page="1"] { row-gap: 10px; }
+.isNoc[data-page="1"] .ofSpecs { border-top: 0; padding: 6px 0 8px; }
+.isNoc .ofCardHead { color: var(--of-night); }
+.isNoc .ofCardHead svg { color: var(--of-gold); }
+.isNoc .ofStep::after { background: var(--of-gold-soft); }
+.isNoc .ofFoot { border-top-color: var(--of-gold-soft); }
+
+/* ---- Premium, owner 2026-10-05: the name over the photo -----------------
+ * The car's name sits on the lower left of the photo over a soft shade; the
+ * price plate rises into the photo's lower edge; the ad link goes under it. */
+.isPremium[data-page="1"] {
+  grid-template-columns: minmax(0, 1.12fr) minmax(0, 0.88fr);
+  grid-template-rows: auto auto auto auto auto auto auto auto 1fr auto;
+  grid-template-areas:
+    "head head"
+    "photo photo"
+    "link price"
+    "specs price"
+    "specs chips"
+    "market verdict"
+    "equipment seller"
+    ". ."
+    "foot foot";
+  row-gap: 12px;
+}
+.isPremium[data-page="1"] .ofSpecs { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px 12px; border-bottom: 0; padding: 2px 0 0; align-self: start; }
+.isPremium[data-page="1"] .ofPhotoColumn { display: contents; }
+.isPremium[data-page="1"] .ofPhoto { grid-area: photo; align-self: start; aspect-ratio: auto; height: 308px; border-radius: 14px; position: relative; z-index: 1; }
+.isPremium[data-page="1"] .ofPhoto::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(10, 22, 34, 0) 32%, rgba(10, 22, 34, 0.6) 64%, rgba(10, 22, 34, 0.88) 100%);
+  pointer-events: none;
+}
+.isPremium[data-page="1"] .ofHeroTitle {
+  grid-area: photo;
+  align-self: end;
+  z-index: 2;
+  padding: 0 22px 18px;
+}
+.isPremium[data-page="1"] .ofSub, .isPremium[data-page="1"] .ofTitle { max-width: 400px; }
+.isPremium[data-page="1"] .ofKicker { color: var(--of-gold-soft); }
+.isPremium[data-page="1"] .ofTitle { color: #ffffff; font-size: 27px; text-shadow: 0 1px 12px rgba(0, 0, 0, 0.35); }
+.isPremium[data-page="1"] .ofSub { color: rgba(255, 255, 255, 0.86); }
+.isPremium[data-page="1"] .ofPriceBox { grid-area: price; justify-self: end; width: 272px; margin-top: -70px; z-index: 3; box-shadow: 0 12px 30px rgba(10, 22, 34, 0.28); align-self: start; }
+.isPremium[data-page="1"] .ofAdLink { grid-area: link; position: static; padding: 0; background: transparent; align-self: start; }
+.isPremium[data-page="1"] .ofAdLink small { display: inline; margin-left: 6px; }
+/* Owner 2026-10-06: the price's market badges sit under the price plate. */
+.isPremium[data-page="1"] .ofChips { align-self: start; justify-self: end; width: 272px; margin-top: 0; }
+.ofPhoto img { transition: none; }
+
+/* Owner 2026-10-06: the country's flag beside the town; the ad link one size up. */
+.ofPlaceLine { display: inline-flex; align-items: center; gap: 5px; }
+.ofPlaceLine .agFlag { width: 16px; height: 11px; border-radius: 2px; box-shadow: 0 0 0 0.5px rgba(23, 34, 44, 0.25); flex: none; }
+.ofAdLink { font-size: 13px; }
+.ofAdLink small { font-size: 12px; }
+.ofAdLink svg { width: 16px; height: 16px; }
+
+/* ---- Market card: active similar cars, the ad's price line (Carvago) ------- */
+.ofPage .ofActive { margin-top: 6px; font-size: 11.5px; color: var(--of-text); }
+.ofTrend { margin-top: 8px; }
+.ofTrend svg { display: block; width: 100%; height: 34px; }
+.ofPage .ofTrend p { margin-top: 2px; }
+
+/* ---- Sheet 2: "Co dalej" — three layouts of the process (owner 2026-10-06) -- */
+.ofPageTwo { margin-top: 16px; display: flex; flex-direction: column; gap: 12px; }
+.ofTwoCols { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: 14px; align-items: start; }
+.ofSideCol { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.ofBottomRow { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 14px; align-items: start; }
+.ofPage .ofProcessNote { margin-top: 12px; }
+.ofStepTitle { display: block; font-size: 12.5px; color: var(--of-ink); margin-bottom: 1px; }
+.ofStepText { font-size: 11px; line-height: 1.42; color: var(--of-text); }
+.ofTimeNo {
+  flex: none;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--of-navy);
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+/* Stage colours: free (green), first commitment (amber), purchase (navy), delivery (gold). */
+.ofProcess { --st-free: #1d6a3b; --st-deposit: #b06d00; --st-purchase: #0f3d5e; --st-delivery: #9a7a3c; }
+.is-free .ofTimeNo { background: var(--st-free); }
+.is-deposit .ofTimeNo { background: var(--st-deposit); }
+.is-purchase .ofTimeNo { background: var(--st-purchase); }
+.is-delivery .ofTimeNo { background: var(--st-delivery); }
+.ofMark { display: inline-flex; align-items: center; gap: 5px; margin-top: 5px; padding: 3px 8px; border-radius: 999px; font-size: 10.5px; font-weight: 700; line-height: 1.2; }
+.ofMark svg { width: 12px; height: 12px; flex: none; }
+.ofMark.isPay { background: #fbf1dc; color: #7a4d00; border: 1px solid #f0dcb0; }
+.ofMark.isDecision { background: var(--of-brand-soft); color: var(--of-navy); border: 1px solid #cfdfec; }
+
+/* A: "Oś czasu" — one line down the page, stage headings on it. */
+.ofTimeline { list-style: none; margin: 0; padding: 0; position: relative; }
+.ofTimeline::before { content: ""; position: absolute; left: 10px; top: 8px; bottom: 8px; width: 2px; background: var(--of-line-strong); }
+.ofTimeStage { position: relative; display: flex; align-items: baseline; gap: 8px; margin: 10px 0 6px 32px; font-size: 10.5px; letter-spacing: 0.06em; text-transform: uppercase; font-weight: 700; }
+.ofTimeStage:first-child { margin-top: 2px; }
+.ofTimeStage small { text-transform: none; letter-spacing: 0; font-weight: 600; color: var(--of-muted); font-size: 10.5px; }
+.ofTimeStage::before { content: ""; position: absolute; left: -26px; top: 2px; width: 10px; height: 10px; border-radius: 3px; background: currentColor; }
+.ofTimeStage.is-free { color: var(--st-free); }
+.ofTimeStage.is-deposit { color: var(--st-deposit); }
+.ofTimeStage.is-purchase { color: var(--st-purchase); }
+.ofTimeStage.is-delivery { color: var(--st-delivery); }
+.ofTimeStep { position: relative; display: grid; grid-template-columns: 22px minmax(0, 1fr); gap: 10px; margin-bottom: 9px; }
+.ofTimeStep .ofTimeNo { position: relative; z-index: 1; box-shadow: 0 0 0 3px #ffffff; }
+
+/* B: "Droga" — four steps a row, the client's decisions and payments under them. */
+.ofRoad { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+.ofRoadStep { position: relative; padding: 10px 10px 10px; border-radius: 10px; background: var(--of-soft); border-top: 3px solid var(--of-line-strong); }
+.ofRoadStep.is-free { border-top-color: var(--st-free); }
+.ofRoadStep.is-deposit { border-top-color: var(--st-deposit); }
+.ofRoadStep.is-purchase { border-top-color: var(--st-purchase); }
+.ofRoadStep.is-delivery { border-top-color: var(--st-delivery); }
+.ofRoadStep .ofTimeNo { margin-bottom: 6px; }
+.ofRoadStep:not(:last-child)::after { content: "→"; position: absolute; right: -10px; top: 12px; width: 10px; text-align: center; color: var(--of-faint); font-size: 12px; }
+.ofLane { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; position: relative; margin: 2px 0 10px; min-height: 24px; border-top: 1px dashed var(--of-line-strong); padding-top: 6px; }
+.ofLaneLabel { position: absolute; left: 0; top: 11px; max-width: calc(25% - 12px); font-size: 9.5px; line-height: 1.3; letter-spacing: 0.06em; text-transform: uppercase; font-weight: 700; color: var(--of-muted); }
+.ofLaneCell .ofMark { margin-top: 2px; }
+
+/* C: "Etapy" — four columns from "no commitment" to the keys. */
+.ofStages { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+.ofStageCol { border-radius: 10px; background: var(--of-soft); padding: 0 10px 10px; overflow: hidden; }
+.ofPage .ofStageHead { margin: 0 -10px 10px; padding: 8px 10px; min-height: 50px; color: #ffffff; display: grid; gap: 1px; align-content: start; }
+.ofStageHead b { color: #ffffff; font-size: 11.5px; }
+.ofStageHead small { color: rgba(255, 255, 255, 0.85); font-size: 10.5px; }
+.ofStageCol.is-free .ofStageHead { background: var(--st-free); }
+.ofStageCol.is-deposit .ofStageHead { background: var(--st-deposit); }
+.ofStageCol.is-purchase .ofStageHead { background: var(--st-purchase); }
+.ofStageCol.is-delivery .ofStageHead { background: var(--st-delivery); }
+.ofStageStep { display: grid; grid-template-columns: 22px minmax(0, 1fr); column-gap: 8px; row-gap: 3px; align-items: center; }
+.ofStageStep > .ofStepText, .ofStageStep > .ofMark { grid-column: 1 / -1; }
+.ofStageStep > .ofMark { justify-self: start; }
+.ofStageStep > .ofStepTitle { margin: 0; }
+.ofStageStep + .ofStageStep { margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--of-line); }
+
+/* Side cards of sheet 2: compact. */
+.ofCostsCard .ofCosts { font-size: 11px; }
+.ofCostsCard .ofCosts td { padding: 4px 0; }
+.ofCostsCard .ofCosts td small { font-size: 9.5px; }
+.ofCostsCard .ofCosts tr.isTotal td:last-child { font-size: 16px; }
+.ofNegoCard .ofBig { font-size: 20px; }
+.ofContactMini { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 12px; align-items: center; }
+.ofContactMini .ofAvatar { width: 38px; height: 38px; font-size: 13px; }
+.ofCompanyLine { margin-top: 8px; display: flex; gap: 5px; align-items: flex-start; }
+.ofCompanyLine svg { width: 12px; height: 12px; flex: none; margin-top: 2px; color: var(--of-brand); }
+.isPremium .ofRoadStep, .isPremium .ofStageCol { background: #ffffff; }
+.ofPage .ofTrendLine { margin-top: 2px; }
+
+/* Without Monitoring (program 06): mobile.de's own scale of prices, five
+   bands from "bardzo dobra" (green) to "wysoka cena" (red). */
+.ofBands { position: relative; display: flex; height: 8px; margin: 14px 4px 6px; border-radius: 999px; overflow: visible; }
+.ofBand { height: 100%; }
+.ofBand:first-child { border-radius: 999px 0 0 999px; }
+.ofBand:nth-last-child(2) { border-radius: 0 999px 999px 0; }
+.ofBand.is0 { background: #1d6a3b; }
+.ofBand.is1 { background: #6fae7f; }
+.ofBand.is2 { background: #c9d5df; }
+.ofBand.is3 { background: #e6b56a; }
+.ofBand.is4 { background: #c46a4f; }
+.ofBands .ofBarCar { top: 50%; margin-top: -8px; }
+/* No market card at all: the verdict takes the whole row. */
+.isPremium[data-page="1"]:not(:has([data-block="market"])) [data-block="verdict"] { grid-column: market-start / verdict-end; }
+
+/* ---- Owner 2026-10-10, wave 1 of page 1 ------------------------------------
+ * The photo carries only the car's name, low on the photo (more car in view);
+ * the price plate: the turnkey sum with the ad's gross price, how the car can
+ * be bought, the footnote of what the sum holds; bigger data of the car; the
+ * ad's days on sale and price changes in the market card; the seller as
+ * figures across its card. */
+.isPremium[data-page="1"] .ofHeroTitle { padding: 0 22px 12px; }
+.isPremium[data-page="1"] .ofPhoto::after { background: linear-gradient(180deg, rgba(10, 22, 34, 0) 58%, rgba(10, 22, 34, 0.5) 80%, rgba(10, 22, 34, 0.82) 100%); }
+.ofPrice .ofPriceAd { font-size: 12px; font-weight: 600; letter-spacing: 0; white-space: nowrap; opacity: 0.85; }
+.ofPage .ofBuyAs { margin-top: 6px; font-size: 11.5px; font-weight: 600; }
+.ofPage .ofPriceAsk { margin-top: 6px; font-size: 11px; font-weight: 600; }
+.ofPage .ofPriceFoot { margin-top: 8px; padding-top: 6px; border-top: 1px solid rgba(127, 150, 170, 0.35); font-size: 10px; line-height: 1.4; opacity: 0.85; }
+.isPremium .ofPriceBox .ofBuyAs, .isPremium .ofPriceBox .ofPriceAsk { color: #ffffff; }
+.isPremium .ofPriceBox .ofPriceFoot { color: rgba(255, 255, 255, 0.78); border-top-color: rgba(255, 255, 255, 0.22); }
+.isPremium[data-page="1"] .ofSpecs { gap: 10px 14px; }
+.ofSpec span { font-size: 10.5px; }
+.ofSpec b { font-size: 14.5px; }
+.ofPage .ofAdAge { position: relative; margin-top: 8px; padding-top: 8px; border-top: 1px dashed var(--of-line); font-size: 11.5px; }
+.ofMoves { list-style: none; margin: 5px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: 11px; }
+.ofMoves li { display: inline-flex; align-items: center; gap: 4px; color: var(--of-muted); }
+.ofMoves li span { font-weight: 700; font-size: 12px; }
+.ofMoves li.isDown span, .ofMoves li.isDown b { color: #1d6a3b; }
+.ofMoves li.isUp span, .ofMoves li.isUp b { color: #b3261e; }
+.ofSellerFacts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 12px; margin-top: 10px; }
+.ofSellerFacts div { display: flex; flex-direction: column; gap: 1px; min-width: 0; }
+.ofSellerFacts b { display: inline-flex; align-items: center; gap: 4px; font-size: 15px; font-weight: 700; color: var(--of-ink); }
+.ofSellerFacts b svg { width: 13px; height: 13px; color: #c99a2e; }
+.ofSellerFacts span { font-size: 10.5px; color: var(--of-muted); }
+.ofPage .ofSellerName { font-size: 14px; }
+.ofPage .ofPlace { margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--of-line); }
+.ofHeadMeta { font-size: 12px; }
+/* No badges (the usual case now): no row kept for them under the specs. */
+.isPremium[data-page="1"]:not(:has(.ofChips)) {
+  grid-template-rows: auto auto auto auto auto auto 1fr auto;
+  grid-template-areas:
+    "head head"
+    "photo photo"
+    "link price"
+    "specs price"
+    "market verdict"
+    "equipment seller"
+    ". ."
+    "foot foot";
+}
+/* The ad's gross price right of the turnkey sum, in two short lines. */
+.ofPage .ofPrice { display: flex; align-items: center; gap: 10px; }
+.ofPrice .ofPriceAd { max-width: 78px; white-space: normal; font-size: 11.5px; line-height: 1.25; }
+/* Bigger data may take two lines rather than be cut. */
+.ofSpec b { white-space: normal; overflow: visible; text-overflow: clip; line-height: 1.25; }
+.ofFoot span { white-space: nowrap; }
+.isPremium[data-page="1"] .ofPhoto { height: 296px; }
+
+/* ---- Owner 2026-10-10, wave 2: page 2 ---------------------------------------
+ * Ten steps on one line whose colour goes from green to deep navy (each group
+ * of steps its own shade, --st); headings where the work, the purchase and the
+ * delivery begin; the time it takes in plain view; the contact card with the
+ * firm's Google rating and its place on the map. Without the full calculation
+ * the steps take the page's width (bigger text), the rest goes under them. */
+.ofTimeline::before { background: linear-gradient(180deg, #3a9d5d 0%, #23806b 25%, #1d6585 55%, #1a4d7a 75%, #13365c 100%); width: 3px; left: 9.5px; }
+.ofTimeStep .ofTimeNo { background: var(--st, var(--of-navy)); }
+.ofTimeStage { color: var(--st, var(--of-navy)); }
+.ofTimeStage::before { background: var(--st, currentColor); }
+.ofStepLink { display: inline-flex; align-items: center; gap: 4px; margin-top: 4px; font-size: 11px; font-weight: 600; color: var(--of-brand); text-decoration: underline; text-underline-offset: 2px; }
+.ofStepLink svg { width: 12px; height: 12px; }
+.ofPage .ofProcessNote { margin-top: 12px; padding: 8px 12px; border-radius: 10px; background: #eef4ea; color: #1d4f2e; font-size: 12.5px; font-weight: 600; line-height: 1.4; }
+.isPremium .ofProcessNote { background: #ffffff; }
+.ofMethodLine { margin-top: 6px; font-size: 11px; font-weight: 700; letter-spacing: 0.02em; color: var(--of-gold-soft, #d9c08a); }
+.ofTrust { display: flex; align-items: center; gap: 6px; margin-top: 10px; padding: 7px 10px; border-radius: 8px; background: #fff8e6; font-size: 11.5px; color: var(--of-text); }
+.ofTrust svg { width: 14px; height: 14px; color: #c99a2e; flex: none; }
+.ofTrust b { font-size: 14px; color: var(--of-ink); }
+.ofCompanyLine a { display: inline-flex; align-items: flex-start; gap: 5px; color: var(--of-ink); text-decoration: none; }
+.ofCompanyLine a span:first-of-type { text-decoration: underline; text-decoration-color: rgba(20, 90, 133, 0.35); text-underline-offset: 2px; }
+.ofMapsTag { flex: none; margin-left: 2px; padding: 0 6px; border-radius: 999px; background: var(--of-brand-soft); color: var(--of-brand); font-size: 10px; font-weight: 700; line-height: 1.7; }
+.ofPage .ofCompanyLine { font-size: 11.5px; }
+.ofPage .ofHours { margin-top: 3px; padding-left: 17px; }
+.ofContactCard .ofContactLines b { font-size: 14px; }
+.ofContactCard .ofContactLines span { font-size: 12px; }
+/* Without the full calculation: the steps wide and larger, the rest under them. */
+.isProcessWide .ofProcess { width: 100%; max-width: 680px; margin: 0 auto; }
+.isProcessWide .ofStepTitle { font-size: 14px; }
+.isProcessWide .ofStepText { font-size: 12.5px; }
+.isProcessWide .ofTimeStage { font-size: 11.5px; }
+.isProcessWide .ofBottomRow { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: stretch; }
+.isProcessWide .ofStepTitle { font-size: 13.5px; }
+.isProcessWide .ofStepText { font-size: 12px; line-height: 1.38; }
+.isProcessWide .ofTimeStep { margin-bottom: 6px; }
+.isProcessWide .ofTimeStage { margin: 6px 0 4px 32px; }
+.isProcessWide .ofMark { margin-top: 3px; }
+.isProcessWide .ofProcessNote { margin-top: 8px; padding: 6px 12px; }
+.isProcessWide .ofPageTwo { gap: 10px; }
+.isProcessWide .ofTimeStep { margin-bottom: 5px; }
+.isPremium[data-page="1"] .ofSpecs { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.2fr); }
+.ofSpec b { font-size: 14px; }
+
+/* ---- Owner 2026-10-11 ---------------------------------------------------------
+ * Card headings one size up on both pages; year and mileage over the name on
+ * the photo (gold, as before); the rest of the data half a size up; the way of
+ * buying as a coloured subheading over the price; the calculator's own picture
+ * on page 2; the time it takes in orange; settings under one closed group; the
+ * client's e-mail line. */
+.ofCardHead { font-size: 11.5px; }
+.ofCardHead svg { width: 16px; height: 16px; }
+.isPremium[data-page="1"] .ofKicker { display: block; margin-bottom: 2px; font-size: 12px; letter-spacing: 0.06em; color: var(--of-gold-soft); text-shadow: 0 1px 8px rgba(0, 0, 0, 0.35); }
+.ofSpec span { font-size: 11px; }
+.ofSpec b { font-size: 15px; }
+.ofPage .ofMethodLine { margin: 0 0 4px; font-size: 12px; font-weight: 700; letter-spacing: 0.02em; text-transform: none; color: #f2b45c; }
+.ofCalcShotCard { padding: 6px; }
+.ofCalcShot { display: block; width: 100%; height: auto; border-radius: 8px; }
+.ofPage .ofProcessNote { background: #fff1e0; color: #a1520a; border: 1px solid #f6cf9f; }
+.isPremium .ofProcessNote { background: #fff1e0; }
+.ofAdvanced { border: 1px solid var(--of-line); border-radius: 12px; background: #ffffff; }
+.ofAdvanced > summary { cursor: pointer; padding: 12px 14px; font-weight: 700; font-size: 13px; color: var(--of-navy); }
+.ofAdvanced[open] > summary { border-bottom: 1px solid var(--of-line); }
+.ofAdvanced > .ofPanelCard { margin: 10px; }
+.offerMailRow { display: flex; align-items: flex-end; gap: 8px; flex-basis: 100%; justify-content: flex-end; padding-top: 8px; }
+.offerMailRow[hidden] { display: none; }
+.offerMailRow label { display: grid; gap: 3px; font-size: 11.5px; color: var(--of-muted); font-weight: 600; }
+.offerMailRow input { min-width: 260px; min-height: 34px; padding: 0 10px; border: 1px solid var(--of-line); border-radius: 8px; font: inherit; }
+/* The way of buying at the head of the steps, black (owner 2026-10-11). */
+.ofPage .ofProcessMethod { margin: 0 0 6px; font-size: 13px; font-weight: 700; color: #111a22; }
+.ofTimeline::before { background: linear-gradient(180deg, #2e9a5a 0%, #2f6db5 22%, #8a56c2 52%, #cf7a1d 72%, #d4a514 86%, #d4a514 100%); }
+
+/* ---- Owner 2026-10-11 (audit of program 06 and the PDF) ---------------------
+ * Year and mileage over the name half a size larger and clearer on a light
+ * photo; the page number bottom right; the phone and e-mail as links (in the
+ * PDF too); page 2 a little tighter when a few pixels too tall; the advanced
+ * settings opened and closed by one clear button. */
+.isPremium[data-page="1"] .ofKicker { font-size: 13.5px; font-weight: 700; color: #f1d9a4; text-shadow: 0 1px 2px rgba(0, 0, 0, 0.55), 0 0 12px rgba(0, 0, 0, 0.45); }
+.ofKicker { font-size: 12px; }
+.ofPageNo { margin-left: auto; color: var(--of-muted); font-variant-numeric: tabular-nums; }
+.ofContactLink { color: inherit; text-decoration: none; }
+.ofContactLink:hover { text-decoration: underline; }
+.ofPage.isTight .ofTimeStep { margin-bottom: 7px; }
+.ofPage.isTight .ofTimeStage { margin-top: 7px; margin-bottom: 3px; }
+.ofPage.isTight .ofStepText { line-height: 1.36; }
+.ofPage.isTighter .ofTimeStep { margin-bottom: 5px; }
+.ofPage.isTighter .ofStepText { line-height: 1.32; }
+.ofPage.isTighter .ofProcessNote { margin-top: 6px; padding-top: 5px; padding-bottom: 5px; }
+.ofAdvanced > summary { display: flex; align-items: center; justify-content: space-between; gap: 8px; list-style: none; }
+.ofAdvanced > summary::-webkit-details-marker { display: none; }
+.ofAdvanced > summary::after { content: attr(data-open); flex: none; padding: 5px 12px; border-radius: 8px; background: var(--of-navy); color: #ffffff; font-size: 12px; font-weight: 700; }
+.ofAdvanced[open] > summary::after { content: attr(data-close); background: #ffffff; color: var(--of-navy); box-shadow: inset 0 0 0 1px var(--of-line-strong); }
+.ofAdvanced > summary:focus-visible { outline: 2px solid var(--of-brand); outline-offset: 2px; border-radius: 12px; }
+.ofFacts { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 10px; }
+
+/* ---- Owner 2026-10-11, round 2 ----------------------------------------------
+ * The price plate down to the bottom of the car's data, with how the car is
+ * bought, the ad's gross price and the dealer's fee; the footnote at its
+ * foot. The calculation's picture under a heading like the steps'. */
+.isPremium[data-page="1"] .ofPriceBox { align-self: stretch; display: flex; flex-direction: column; }
+.isPremium[data-page="1"] .ofPriceBox .ofPriceFoot { margin-top: auto; }
+.ofPriceFacts { display: grid; gap: 5px; margin: 10px 0 12px; padding: 10px 0 0; border-top: 1px solid rgba(255, 255, 255, 0.22); }
+.ofPriceFacts > div { display: flex; justify-content: space-between; gap: 10px; font-size: 11.5px; line-height: 1.3; }
+.ofPriceFacts dt { color: var(--of-gold-soft); font-weight: 600; }
+.ofPriceFacts dd { margin: 0; color: #ffffff; font-weight: 700; text-align: right; }
+.ofPage:not(.isPremium):not(.isRaport) .ofPriceFacts dt { color: var(--of-muted); }
+.ofPage:not(.isPremium):not(.isRaport) .ofPriceFacts dd { color: var(--of-ink); }
+.ofPage:not(.isPremium):not(.isRaport) .ofPriceFacts { border-top-color: var(--of-line); }
+.ofCalcShotCard .ofCardHead { margin: 6px 6px 8px; }
+.ofContactCard .ofTrust { margin-top: 10px; }
+/* Under the portal's bar (owner 2026-10-11): its whole scale band by band, or
+   this car's price changes when Carvago knows them. */
+.ofBandList { list-style: none; margin: 8px 0 0; padding: 8px 0 0; border-top: 1px dashed var(--of-line); display: grid; gap: 4px; font-size: 11px; }
+.ofBandList li { display: grid; grid-template-columns: 10px minmax(0, 1fr) auto auto; align-items: center; gap: 7px; color: var(--of-muted); }
+.ofBandList i { width: 10px; height: 10px; border-radius: 3px; }
+.ofBandList b { color: var(--of-text); font-weight: 600; }
+.ofBandList li.isHere span, .ofBandList li.isHere b { color: var(--of-ink); font-weight: 800; }
+.ofBandList em { font-style: normal; font-weight: 700; color: #1d6a3b; }
+.ofPriceFacts { gap: 8px; margin: 12px 0 14px; padding-top: 12px; }
+.ofPriceFacts > div { font-size: 12.5px; }
+.ofCalcShot[style*="height"] { width: auto; max-width: 100%; margin: 0 auto; }
+.ofBandList { gap: 2px; margin-top: 6px; padding-top: 6px; font-size: 11px; }
+.ofMoveHead { margin: 8px 0 0; padding-top: 6px; border-top: 1px dashed var(--of-line); font-size: 11px; font-weight: 700; color: var(--of-ink); }
+.ofMoveList { margin-top: 2px; padding-top: 2px; border-top: 0; grid-template-columns: none; }
+.ofMoveList li { grid-template-columns: 14px minmax(0, 1fr) auto; }
+.ofMoveList i { width: auto; height: auto; font-style: normal; font-weight: 800; text-align: center; }
+.ofMoveList li.isDown i, .ofMoveList li.isDown b { color: #1d6a3b; }
+.ofMoveList li.isUp i, .ofMoveList li.isUp b { color: #b4442b; }
+.ofMoveList li.isSince b { color: var(--of-ink); }
+/* The price plate a little narrower (owner 2026-10-11), right-aligned. */
+.isPremium[data-page="1"] .ofPriceBox { width: 88%; justify-self: end; }
+.ofPage .ofPrice { white-space: nowrap; }
+.ofPage .ofPrice .ofPriceAd { white-space: normal; }
+/* Round 3 (owner 2026-10-11): the plate as tall as its content — the ad's
+   price right under the sum (no line between), the way of buying, then the
+   line and the footnote. */
+.isPremium[data-page="1"] .ofPriceBox { align-self: start; display: block; }
+.isPremium[data-page="1"] .ofPriceBox .ofPriceFoot { margin-top: 10px; }
+.ofPriceFacts { margin: 6px 0 0; padding-top: 0; border-top: 0; gap: 5px; }
+.ofPriceFacts > div { font-size: 12px; align-items: baseline; }
+.ofPriceFacts dd { white-space: normal; }
+/* Round 3: the room to negotiate and the manager's card tighter, so the
+   right column ends above the orange time note of the steps. */
+.ofNegoCard, .ofContactCard { padding: 10px 13px 11px; }
+.ofNegoCard .ofCardHead { margin-bottom: 4px; }
+.ofNegoCard p { margin: 0; }
+.ofNegoCard .ofSmall { line-height: 1.35; }
+.ofContactCard .ofContactMini { gap: 10px; }
+.ofContactCard .ofContactLines { gap: 1px; }
+.ofContactCard .ofCompanyLine { margin-top: 6px; }
+.ofContactCard .ofHours { margin-top: 2px; line-height: 1.35; }
+.ofContactCard .ofTrust { margin-top: 7px; padding: 5px 9px; }
+.ofSideCol { gap: 10px; }
+.ofPriceFacts dt { white-space: nowrap; }
+.ofPriceFacts dd span { display: block; text-align: right; }
+.ofPriceFacts > div:first-child dd span { white-space: nowrap; }
+.ofPriceFacts dd { display: grid; justify-items: end; }
+
+/* ---- Owner 2026-10-11: "Auto od dealera" beside the logo, as the auction
+ * offer's "Auto z aukcji", in this offer's own colours (navy, gold). */
+.ofHeadBrand { display: flex; align-items: center; gap: 12px; min-width: 0; }
+.ofHeadTag { display: inline-flex; align-items: center; gap: 6px; padding: 4px 11px; border-radius: 999px; background: var(--of-navy); color: #ffffff; font-size: 10.5px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; white-space: nowrap; }
+.ofHeadTag svg { width: 12px; height: 12px; color: var(--of-gold-soft, #d9c08a); }
+.isNoc[data-page="1"] .ofHeadTag { background: var(--of-gold-soft, #d9c08a); color: var(--of-night, #0e1a24); }
+.isNoc[data-page="1"] .ofHeadTag svg { color: var(--of-night, #0e1a24); }
+
+/* ---- Inside program 06 (oferta.html?embed=1): no site bar, no way back, the
+ * settings in the page's flow (the frame grows with the page). */
+.ofEmbed .agGlobalNav, .ofEmbed .offerBack { display: none !important; }
+.ofEmbed body { padding-top: 0 !important; }
+.ofEmbed .offerBar { position: static; }
+.ofEmbed .offerPanel { position: static; max-height: none; overflow: visible; }
+
+/* ---- The offer as a web page (owner 2026-10-11) ------------------------------
+ * Program 06 (oferta.html?embed=1&view=web) and the client's link
+ * (?view=client): the sheets' blocks one after another on a white page,
+ * larger type than A4; the sheets themselves wait out of sight for the PDF. */
+.ofSheetsHold { position: absolute; left: -12000px; top: 0; width: 794px; visibility: hidden; pointer-events: none; }
+.offerStage.isWeb { align-items: stretch; }
+.ofWeb { box-sizing: border-box; position: relative; width: 100%; max-width: 1040px; margin: 0 auto; padding: 22px 26px 18px; border-radius: 16px; background: #ffffff; box-shadow: 0 1px 2px rgba(16, 32, 48, 0.06), 0 10px 30px -12px rgba(16, 32, 48, 0.18); color: var(--of-ink); font-size: 14px; }
+.ofWeb .ofHead { margin-bottom: 16px; }
+.ofWeb .ofCardHead { font-size: 12.5px; margin-bottom: 10px; }
+.ofWeb .ofCard { padding: 16px 18px; }
+.owHero { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 20px; align-items: start; }
+.owPhoto .ofPhoto { aspect-ratio: 3 / 2; border-radius: 14px; }
+.owPhoto .ofPhoto img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.owSide { display: grid; gap: 12px; align-content: start; min-width: 0; }
+.owTitle .ofKicker { margin: 0 0 4px; font-size: 13px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--of-gold, #b39256); text-shadow: none; }
+.owTitle .ofTitle { margin: 0; font-size: 28px; line-height: 1.15; color: var(--of-navy); text-shadow: none; }
+.owTitle .ofAdLink { position: static; margin-top: 8px; display: inline-flex; padding: 0; background: transparent; }
+.ofWeb .ofPriceBox { margin: 0; width: auto; padding: 16px 18px; border-radius: 14px; background: var(--of-navy); color: #ffffff; }
+.ofWeb .ofPriceBox .ofLabel { color: var(--of-gold-soft, #d9c08a); }
+.ofWeb .ofPriceBox .ofPrice { color: #ffffff; font-size: 34px; }
+.ofWeb .ofPriceFacts > div { font-size: 13.5px; }
+.ofWeb .ofPriceFacts dt { color: var(--of-gold-soft, #d9c08a); }
+.ofWeb .ofPriceFacts dd { color: #ffffff; }
+.ofWeb .ofPriceBox .ofPriceFoot { color: rgba(255, 255, 255, 0.78); border-top-color: rgba(255, 255, 255, 0.22); font-size: 11.5px; }
+.ofWeb .ofSpecs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px 18px; margin: 18px 0 4px; padding: 14px 0; border-top: 1px solid var(--of-line); border-bottom: 1px solid var(--of-line); }
+.ofWeb .ofSpec span { font-size: 11.5px; }
+.ofWeb .ofSpec b { font-size: 16px; white-space: normal; }
+.owGrid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 14px; margin-top: 14px; align-items: start; }
+.owStack { display: grid; gap: 14px; }
+.ofWeb > .ofCard, .ofWeb > .ofProcess { margin-top: 14px; }
+.ofWeb .ofOption { font-size: 13px; }
+.ofWeb .ofChecks li { font-size: 13.5px; }
+.ofWeb .ofStepText { font-size: 13px; }
+.ofWeb .ofFoot { margin-top: 18px; }
+.owAll { margin-top: 10px; font-size: 13px; }
+.owAll summary { cursor: pointer; color: var(--of-brand); font-weight: 700; }
+.owAll ul { columns: 2; column-gap: 22px; margin: 8px 0 0; padding-left: 18px; }
+.owAll li { break-inside: avoid; margin: 2px 0; }
+.owAll li.isStrong { font-weight: 700; }
+@media (max-width: 760px) {
+  .ofWeb { padding: 16px 14px; border-radius: 0; }
+  .owHero, .owGrid { grid-template-columns: minmax(0, 1fr); }
+  .ofWeb .ofSpecs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .owTitle .ofTitle { font-size: 22px; }
+  .owAll ul { columns: 1; }
+}
+
+/* Program 06's frame: the settings to the right of the page (from 900 px),
+ * moved down with 06's scroll by offer.js. */
+.ofEmbed .offerWork { padding: 14px 0 0; gap: 16px; }
+@media (min-width: 900px) {
+  .ofEmbed .offerWork { grid-template-columns: minmax(0, 1fr) 320px; }
+  .ofEmbed .offerPanel { position: relative; overflow: auto; }
+}
+
+/* The client's page: the offer only — no site bar, tools or settings. */
+.ofClient .agGlobalNav, .ofClient .offerBack, .ofClient .offerPanel, .ofClient [data-offer-edit],
+.ofClient [data-offer-link], .ofClient [data-offer-copy], .ofClient [data-offer-mail], .ofClient .offerStatus, .ofClient .ofHideToggle { display: none !important; }
+.ofClient .offerWork { grid-template-columns: minmax(0, 1fr); padding: 18px 12px 40px; }
+.ofClient .offerBar { justify-content: space-between; }
+/* The web page follows its own width (06's frame is narrower than a window). */
+.ofWeb { container-type: inline-size; }
+.ofWeb .ofPriceBox { min-width: 0; }
+@container (max-width: 760px) {
+  .owHero, .owGrid { grid-template-columns: minmax(0, 1fr); }
+  .ofWeb .ofSpecs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .owTitle .ofTitle { font-size: 24px; }
+  .owAll ul { columns: 1; }
+}
+/* The manager's "from the ad" list in the panel. */
+.ofPanelFacts { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; font-size: 12.5px; line-height: 1.4; }
+.ofPanelFacts li { padding: 7px 9px; border-radius: 8px; background: #f3f6f9; color: var(--of-ink); overflow-wrap: anywhere; }
+.ofPanelFacts li.isWarn { background: #fbf1dc; color: #6b4300; }
+.ofPanelFacts li.isGood { background: #e6f4ea; color: #1d5b33; }
+.ofPanelFacts q { display: block; margin-top: 4px; color: var(--of-muted); font-size: 11.5px; font-style: italic; }
+/* The sheet's named grid areas (price, chips…) mean nothing on the web page. */
+.ofWeb .ofPriceBox, .ofWeb .ofChips, .ofWeb .ofKpis, .ofWeb .ofSpecs, .ofWeb .ofHeroTitle, .ofWeb .ofCard, .ofWeb .ofPhoto { grid-area: auto; }
+/* Screen-size type in the web page's cards (the sheets' own is for A4). */
+.ofWeb .ofCard { zoom: 1.12; }
+.ofWeb .ofHead { flex-wrap: wrap; gap: 8px 16px; }
+@container (max-width: 560px) {
+  .ofWeb .ofHeadBrand { flex-wrap: wrap; gap: 8px; }
+  .ofWeb .ofHeadMeta { width: 100%; text-align: left; }
+}
+/* Written on the page in "Edytuj ofertę" (owner 2026-10-11): the manager, the
+ * firm and the verdict instead of the panel's cards; an option taken off the
+ * offer with its "×" (the next strongest takes its place). Screen only: the
+ * PDF's copy of a sheet drops [data-offer-hide]. */
+.isEditing .ofLive { outline: 1px dashed #9fb6c8; outline-offset: 2px; border-radius: 3px; cursor: text; min-width: 2ch; }
+.isEditing .ofLive:focus { outline: 2px solid var(--of-brand); background: #fbfdff; }
+.ofLive:empty::before { content: attr(data-placeholder); color: #8a99a8; font-weight: 400; }
+.isEditing .ofOption { display: inline-flex; align-items: center; gap: 2px; }
+.ofOptionRemove { min-width: 18px; margin: -2px -5px -2px 0; padding: 0 3px; border: 0; border-radius: 999px; background: none; color: inherit; font: 700 13px/18px var(--of-font); opacity: 0.6; cursor: pointer; }
+.ofOptionRemove:hover, .ofOptionRemove:focus-visible { opacity: 1; background: #fde8e6; color: #b42318; }
+.ofLiveLink { display: inline-block; margin-top: 8px; border: 0; padding: 0; background: none; color: var(--of-brand); font: 600 11px var(--of-font); text-decoration: underline; text-underline-offset: 2px; cursor: pointer; }
+.ofLiveSelect { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 6px 0 2px; color: var(--of-muted); font-size: 11px; font-weight: 600; }
+.ofLiveSelect select { max-width: 100%; padding: 2px 4px; border: 1px solid var(--of-line-strong); border-radius: 6px; background: #ffffff; color: var(--of-ink); font: 600 11.5px var(--of-font); }
+.ofLiveRow { color: var(--of-muted); overflow-wrap: anywhere; }
+/* What the price is made of (owner 2026-10-11): the calculator's coloured
+ * bar and its legend under the cost table, on the page and in the PDF. */
+.ofShares { margin-top: 10px; }
+.ofSharesBar { display: flex; height: 10px; overflow: hidden; border-radius: 999px; background: var(--of-line); }
+.ofSharesBar span { display: block; height: 100%; flex: none; }
+.ofSharesLegend { display: flex; flex-wrap: wrap; gap: 4px 12px; margin: 7px 0 0; padding: 0; list-style: none; color: var(--of-ink); font-size: 10.5px; }
+.ofSharesLegend li { display: inline-flex; align-items: center; gap: 5px; white-space: nowrap; }
+.ofSharesLegend i { width: 8px; height: 8px; border-radius: 50%; flex: none; }
+.ofSharesLegend b { font-variant-numeric: tabular-nums; }
+.ofWeb .ofSharesLegend { font-size: 12px; }
+
+/* The panel's "Kalkulacja" (owner 2026-10-11): the calculator's settings. */
+.ofCalcField { display: grid; gap: 6px; font-size: 12px; color: var(--of-muted); font-weight: 600; }
+.ofSegment { display: flex; flex-wrap: wrap; gap: 0; }
+.ofSegment label { display: block; }
+.ofSegment input { position: absolute; opacity: 0; width: 1px; height: 1px; min-height: 0; pointer-events: none; }
+.ofSegment span { display: block; min-height: 32px; padding: 7px 10px; border: 1px solid var(--of-line-strong); margin-left: -1px; background: #ffffff; color: var(--of-ink); font-size: 12px; font-weight: 600; cursor: pointer; }
+.ofSegment label:first-child span { margin-left: 0; border-radius: 7px 0 0 7px; }
+.ofSegment label:last-child span { border-radius: 0 7px 7px 0; }
+.ofSegment input:checked + span { position: relative; background: var(--of-navy); border-color: var(--of-navy); color: #ffffff; }
+.ofSegment input:focus-visible + span { outline: 2px solid var(--of-brand); outline-offset: 2px; }
+.ofPanelCard .ofCheckRow { display: flex; align-items: center; gap: 8px; color: var(--of-ink); font-weight: 500; font-size: 12.5px; }
+.ofPanelCard .ofCheckRow input { width: auto; min-height: 0; }
+.ofCalcCard .ofPanelRow { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+.ofExtra { display: grid; grid-template-columns: minmax(0, 1fr) 72px 62px auto 28px; gap: 4px; align-items: center; }
+.ofPanelCard .ofExtra input, .ofPanelCard .ofExtra select { min-height: 32px; padding: 5px 6px; font-size: 12px; }
+.ofPanelCard .ofExtraVat { display: flex; align-items: center; gap: 3px; font-size: 11px; color: var(--of-ink); }
+.ofPanelCard .ofExtraVat input { width: auto; min-height: 0; }
+.ofExtraRemove { width: 28px; height: 32px; border: 0; border-radius: 7px; background: none; color: var(--of-muted); font: 700 16px/1 var(--of-font); cursor: pointer; }
+.ofExtraRemove:hover, .ofExtraRemove:focus-visible { background: #fde8e6; color: #b42318; }
+.ofCalcFee { padding: 6px 8px; border-radius: 7px; background: #f3f6f9; }
+.ofCalcCard .offerButton.isSmall { justify-self: start; }
+
+/* Program 06's frame does not scroll: its bar is moved down with 06's
+ * window (offer.js) and stays on top under the site's bar. */
+.ofEmbed .offerBar { position: relative; z-index: 30; will-change: transform; }
+.ofEmbed .offerBar.isStuck { box-shadow: 0 6px 16px -10px rgba(16, 32, 48, 0.35); }

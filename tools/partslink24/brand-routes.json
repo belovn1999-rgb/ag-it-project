@@ -1,0 +1,277 @@
+{
+  "languages": ["RU", "PL", "ENG"],
+  "brands": {
+    "Abarth": {
+      "route": "pending_demo",
+      "brandTile": "Abarth"
+    },
+    "Alfa Romeo": {
+      "route": "general_vin_search",
+      "brandTile": "Alfa Romeo"
+    },
+    "Alpine": {
+      "route": "pending_demo",
+      "brandTile": "Alpine"
+    },
+    "Audi": {
+      "route": "general_vin_search",
+      "brandTile": "Audi",
+      "sampleVin": "WAUZZZ4M3RD016484",
+      "sampleLanguage": "PL",
+      "expectedKeywords": ["partslink24", "Audi"],
+      "expectedTextAny": ["identyfikacja pojazdu", "Data produkcji", "Wyposazenie"]
+    },
+    "Bentley": {
+      "route": "pending_demo",
+      "brandTile": "Bentley"
+    },
+    "BMW": {
+      "route": "brand_first_search",
+      "brandTile": "BMW",
+      "notes": [
+        "Общий поиск VIN со стартовой страницы находит не каждый BMW (проверено 09.09.2026 на BMW i, VIN WBY…): сначала плитка BMW, потом VIN.",
+        "Рядом стоят BMW Classic, BMW Motorrad и BMW Motorrad Classic — нужна простая плитка BMW."
+      ],
+      "sampleVin": "WBA31AA0905V40977",
+      "sampleLanguage": "RU",
+      "expectedKeywords": ["partslink24", "BMW"],
+      "expectedTextAny": ["Идентификация автомобиля", "Серийная комплектация", "Спецоборудование"]
+    },
+    "BMW Classic": {
+      "route": "pending_demo",
+      "brandTile": "BMW Classic"
+    },
+    "BMW Motorrad": {
+      "route": "pending_demo",
+      "brandTile": "BMW Motorrad"
+    },
+    "BMW Motorrad Classic": {
+      "route": "pending_demo",
+      "brandTile": "BMW Motorrad Classic"
+    },
+    "Citroen": {
+      "route": "brand_first_search",
+      "brandTile": "Citroën",
+      "brandTileAliases": ["Citroen"]
+    },
+    "Cupra": {
+      "route": "general_vin_search",
+      "brandTile": "Cupra"
+    },
+    "Dacia": {
+      "route": "general_vin_search",
+      "brandTile": "Dacia"
+    },
+    "DS": {
+      "route": "brand_first_search",
+      "brandTile": "DS Automobiles",
+      "brandTileAliases": ["Citroën DS", "DS"]
+    },
+    "Fiat": {
+      "route": "brand_first_search",
+      "brandTile": "Fiat",
+      "notes": [
+        "Общий поиск VIN со стартовой страницы не находит авто (проверено 01.09.2026): сначала плитка Fiat, потом VIN.",
+        "Плитка Fiat — первая во втором ряду, рядом стоит Fiat Professional."
+      ]
+    },
+    "Fiat Professional": {
+      "route": "brand_first_search",
+      "brandTile": "Fiat Professional",
+      "brandTileAliases": ["FIAT PROFESSIONAL"],
+      "notes": ["Выбирает второй логотип FIAT во втором ряду главной страницы PartsLink24."]
+    },
+    "Ford": {
+      "route": "two_file_print",
+      "brandTile": "Ford",
+      "brandTileAliases": ["Ford"],
+      "sampleVin": "WF0MXXGBWMEL10535",
+      "sampleLanguage": "ENG",
+      "expectedKeywords": ["partslink24", "Ford"],
+      "expectedTextAny": ["Vehicle identification", "Vehicle data", "Equipment"],
+      "notes": ["Скачивает 2 PDF: параметры автомобиля и оснащение."]
+    },
+    "Ford Pro": {
+      "route": "two_file_print",
+      "brandTile": "Ford Commercial",
+      "brandTileAliases": ["Ford Pro", "Ford PRO"],
+      "notes": ["Использует проверенный двухфайловый сценарий Ford."]
+    },
+    "Hyundai": {
+      "route": "two_file_print",
+      "brandTile": "Hyundai",
+      "sampleVin": "KMHS5811DMU002130",
+      "sampleLanguage": "PL",
+      "expectedKeywords": ["partslink24", "Hyundai"],
+      "expectedTextAny": ["identyfikacja pojazdu", "Wyposazenie", "parametry pojazdu"],
+      "notes": ["Скачивает 2 PDF: параметры автомобиля и оснащение."]
+    },
+    "Infiniti": {
+      "route": "pending_demo",
+      "brandTile": "Infiniti"
+    },
+    "Iveco": {
+      "route": "two_file_print",
+      "brandTile": "Iveco",
+      "brandTileAliases": ["IVECO"],
+      "notes": ["Скачивает 2 PDF: параметры автомобиля и оснащение."]
+    },
+    "Jaguar": {
+      "route": "general_vin_search",
+      "brandTile": "Jaguar"
+    },
+    "Jeep": {
+      "route": "general_vin_search",
+      "brandTile": "Jeep"
+    },
+    "Kia": {
+      "route": "two_file_print",
+      "brandTile": "Kia",
+      "brandTileAliases": ["KIA"],
+      "notes": ["Скачивает 2 PDF: параметры автомобиля и оснащение."]
+    },
+    "Land Rover": {
+      "route": "general_vin_search",
+      "brandTile": "Land Rover"
+    },
+    "Lexus": {
+      "route": "general_vin_search",
+      "brandTile": "Lexus"
+    },
+    "Lancia": {
+      "route": "pending_demo",
+      "brandTile": "Lancia"
+    },
+    "MAN": {
+      "route": "pending_demo",
+      "brandTile": "MAN"
+    },
+    "Mercedes-Benz": {
+      "route": "brand_first_search",
+      "brandTile": "Mercedes-Benz",
+      "sampleVin": "WDD2120481A322032",
+      "sampleLanguage": "PL",
+      "expectedKeywords": ["partslink24", "Mercedes-Benz"],
+      "expectedTextAny": ["identyfikacja pojazdu", "Wyposazenie", "SAA Numbers"]
+    },
+    "Mercedes Classic": {
+      "route": "pending_demo",
+      "brandTile": "Mercedes Classic"
+    },
+    "Mercedes Trucks": {
+      "route": "brand_first_search",
+      "brandTile": "Trucks",
+      "brandTileAliases": ["Mercedes-Benz Trucks", "Mercedes Trucks"]
+    },
+    "Mercedes Unimog": {
+      "route": "pending_demo",
+      "brandTile": "Mercedes Unimog"
+    },
+    "Mercedes Vans": {
+      "route": "brand_first_search",
+      "brandTile": "Vans",
+      "brandTileAliases": ["Mercedes-Benz Vans", "Mercedes Vans"]
+    },
+    "Mini": {
+      "route": "general_vin_search",
+      "brandTile": "MINI"
+    },
+    "Mini Classic": {
+      "route": "pending_demo",
+      "brandTile": "MINI Classic"
+    },
+    "Mitsubishi": {
+      "route": "general_vin_search",
+      "brandTile": "Mitsubishi"
+    },
+    "Nissan": {
+      "route": "two_file_print",
+      "brandTile": "Nissan",
+      "notes": ["Скачивает 2 PDF: параметры автомобиля и оснащение."]
+    },
+    "Opel": {
+      "route": "brand_first_search",
+      "brandTile": "Opel"
+    },
+    "Opel Legacy": {
+      "route": "pending_demo",
+      "brandTile": "Opel Legacy"
+    },
+    "Peugeot": {
+      "route": "brand_first_search",
+      "brandTile": "Peugeot",
+      "sampleVin": "VR3FPHNSTPY610770",
+      "sampleLanguage": "RU",
+      "expectedKeywords": ["partslink24", "Peugeot"],
+      "expectedTextAny": ["Идентификация автомобиля", "Модель", "Оснащение"],
+      "notes": ["Дата производства не обязательна."]
+    },
+    "Polestar": {
+      "route": "pending_demo",
+      "brandTile": "Polestar"
+    },
+    "Porsche": {
+      "route": "general_vin_search",
+      "brandTile": "Porsche"
+    },
+    "Porsche Classic": {
+      "route": "pending_demo",
+      "brandTile": "Porsche Classic"
+    },
+    "Renault": {
+      "route": "brand_first_search",
+      "brandTile": "Renault"
+    },
+    "Seat": {
+      "route": "brand_first_search",
+      "brandTile": "SEAT"
+    },
+    "Skoda": {
+      "route": "brand_first_search",
+      "brandTile": "Škoda",
+      "brandTileAliases": ["Skoda"]
+    },
+    "Smart": {
+      "route": "general_vin_search",
+      "brandTile": "smart"
+    },
+    "Suzuki": {
+      "route": "general_vin_search",
+      "brandTile": "Suzuki"
+    },
+    "Toyota": {
+      "route": "general_vin_search",
+      "brandTile": "Toyota"
+    },
+    "Volvo": {
+      "route": "general_vin_search",
+      "brandTile": "Volvo",
+      "sampleVin": "YV1ZZK5V2P2106956",
+      "sampleLanguage": "PL",
+      "expectedKeywords": ["partslink24", "Volvo"],
+      "expectedTextAny": ["identyfikacja pojazdu", "Wyposazenie", "Informacje techniczne"]
+    },
+    "Vauxhall": {
+      "route": "pending_demo",
+      "brandTile": "Vauxhall"
+    },
+    "Vauxhall Legacy": {
+      "route": "pending_demo",
+      "brandTile": "Vauxhall Legacy"
+    },
+    "Volkswagen": {
+      "route": "brand_first_search",
+      "brandTile": "Volkswagen",
+      "brandTileAliases": ["VW"]
+    },
+    "Volkswagen Classic Parts": {
+      "route": "pending_demo",
+      "brandTile": "Volkswagen Classic Parts"
+    },
+    "Vw Nutzfahrzeuge": {
+      "route": "brand_first_search",
+      "brandTile": "Volkswagen Commercial Vehicles",
+      "brandTileAliases": ["Volkswagen Nutzfahrzeuge", "VW Nutzfahrzeuge", "Nutzfahrzeuge"]
+    }
+  }
+}
